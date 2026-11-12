@@ -34,6 +34,8 @@ Lista viva: cresce com as correções do autor. Base técnica: `ferramentas/home
 - `#` no meio de página (atravessa as colunas e rebalanceia).
 - Variável `[nome]:`, ícone `:nome:` ou `^` colado em `|` de tabela por acidente.
 
-## Fora (vai para a Fase 3)
+## Conferência visual (`node ferramentas/conferir.mjs`)
 
-- Contar linhas por coluna: só o print renderizado mede.
+- TRANSBORDO (erro): linha de texto fora da folha, à direita (3ª coluna) ou abaixo.
+- MASCARA (aviso): linha de texto sobre a área de uma imagem `imageMask`; a máscara desbota nas bordas, então conferir no print.
+- Substitui a ideia de contar linhas por coluna: o renderizado mede de verdade.

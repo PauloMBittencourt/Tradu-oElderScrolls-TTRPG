@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "type": "module",
+  "description": "Renderiza o livro como o Homebrewery V3 e confere transbordo (node ferramentas/conferir.mjs)",
+  "dependencies": {
+    "marked": "15.0.12",
+    "marked-hbfm": "1.0.3",
+    "puppeteer-core": "25.17.0"
+  }
+}

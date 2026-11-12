@@ -48,7 +48,9 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 ## Pendências conhecidas
 
-- Cap. 3: as 11 caixas `{{desc` viraram `{{descriptive` (12/11); conferir no Homebrewery se a moldura não empurrou texto para a 3ª coluna.
+- Cap. 3: as 11 caixas `{{desc` viraram `{{descriptive` (12/11) e isso causou transbordo nas págs. 28, 30, 32, 34 e 35 (com `{{desc` não havia). Decidir com o autor: reequilibrar essas páginas ou voltar ao `{{desc`.
+- Transbordo que já existia antes: p17 (subtipos Khajiit), p24 (Cap. 2), p52 (Cap. 6).
+- Texto sobre arte com máscara (avisos do conferir.mjs): p02, p03, p19, p20, p44, p45.
 - Rodapés `{{footnote ... | ...}}` mantêm o `|` (a fonte do rodapé não é a dos títulos); confirmar visualmente na Fase 3.
 - O "Como Usar Este Livro" da Introdução cita "Capítulo 9, Monstros e Tesouros", mas o livro tem 7 capítulos.
 - `arquivo/rascunhos/`: "Um Mundo de Magicka" (Maravilhas Ancestrais, Escolas, Signos, Deuses Andam Entre Nós) ainda não entrou no livro.
@@ -63,6 +65,6 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 - Fase 1 (feita): pastas, este arquivo, `montar.py`, git.
 - Fase 2 (feita): `ferramentas/checar.py` (regras em `ferramentas/regras-rascunho.md`, teste em `test_checar.py`). Hook em `.claude/settings.json` roda após cada Edit/Write em `livro/` e trava (exit 2) só erros **novos** em relação ao último commit; os antigos não travam. `python ferramentas/checar.py` confere o livro inteiro; `--avisos` lista os avisos. Regra nova vira teste em `test_checar.py`.
-- Fase 3: conferência visual no Homebrewery pelo navegador embutido (transbordo e texto sobre máscara).
+- Fase 3 (feita): `node ferramentas/conferir.mjs [páginas...]` renderiza o livro como o site (marked-hbfm 1.0.3, marked 15.0.12, CSS do preview + tema 5ePHB baixados do site para `dist/site/`) num Chrome sem janela. Acusa TRANSBORDO (texto fora da folha, exit 1) e MASCARA (texto sobre imageMask: aviso, conferir no print). Gera `dist/paginas/pNN.png` e `dist/preview.html`. Calibrado contra o site real na p07. Rodar depois de toda mudança de diagramação, antes de mostrar ao autor. Instalar dependências uma vez: `cd ferramentas && npm install`.
 - Fase 4: skills `/pagina N` e `/lore termo`.
 - O harness cresce no uso: quando o autor corrigir algo ou um erro aparecer no Homebrewery, propor em uma linha transformar isso em regra (`ferramentas/regras-rascunho.md` e, se der, no `checar.py`). Não pedir regras em abstrato.
