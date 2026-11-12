@@ -5,6 +5,9 @@ Lista em construção com o autor. Nada aqui é regra valendo até ele aprovar. 
 ## Regras do autor
 
 - **R0. Toda alteração segue as regras do Homebrewery.** Qualquer mudança em `livro/` é conferida contra `ferramentas/homebrewery-v3.md` antes de ser mostrada ao autor. O que der para automatizar vira checagem no `checar.py`; o resto é conferido por leitura (e, na Fase 3, pelo print renderizado).
+- **R1. Todo fato de lore precisa de fonte.** Toda afirmação de lore nova ou alterada em `livro/` (nome, data, lugar, evento, personagem, divindade, facção) é conferida na UESP: primeiro o namespace `Lore:`, depois as páginas dos jogos (`Skyrim:`, `Oblivion:`, `Morrowind:`, `Online:`). Ao propor o bloco, mostro o link de cada afirmação. O que contradiz a UESP, não tem fonte ou se passa depois de 4E 201 só entra marcado com `^A^` e com o aval do autor. Quando a UESP registra versões contraditórias (Lorkhan, Tiber Septim), o livro pode escolher uma, sem apresentá-la como verdade única. Não vale para diagramação, ortografia nem regras de Pathfinder.
+  - Acesso: a página da UESP bloqueia leitor automático (403); usar a API do wiki, que devolve o texto com as referências aos livros do jogo: `https://en.uesp.net/w/api.php?action=parse&page=Lore:Red_Year&prop=wikitext&format=json&formatversion=2` (busca: `action=query&list=search&srsearch=...`).
+  - Texto antigo (Cap. 2, Cap. 3 do original) nunca foi conferido: revisão à parte, capítulo por capítulo, quando o autor pedir.
 
 ## Candidatas: erros (travariam a edição)
 
