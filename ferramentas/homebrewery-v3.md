@@ -39,7 +39,7 @@ Lido direto do código-fonte em 12/11/2026: repositório `naturalcrit/homebrewer
 - `:nome_do_icone:` vira ícone (FontAwesome, dados, game-icons). Evitar `:palavra:` colada.
 - Tabelas: `||` no fim de uma célula = mescla colunas; `^` colado antes de `|` = mescla linhas. Em célula de tabela, deixar espaço entre `^A^` e o `|`.
 - Smartypants: `--` vira travessão curto, `---` vira travessão longo, aspas viram curvas. `---` ou `___` sozinho na linha = linha horizontal.
-- Quebra de linha simples junta as linhas no mesmo parágrafo. Para quebrar sem parágrafo novo: dois espaços no fim da linha. Para parágrafo novo: linha em branco.
+- Quebra de linha simples junta as linhas no mesmo parágrafo. Para quebrar sem parágrafo novo: dois espaços ou `\` no fim da linha (regra `br` do marked 15.0.12, versão travada no site: `^( {2,}|\\)\n(?!\s*$)`; não vale se a linha seguinte for em branco). Para parágrafo novo: linha em branco.
 - HTML cru é aceito; o editor acusa `<div>`, `<span>` ou `<a>` sem fechar. `<div>` que envolve o bloco inteiro tem o markdown de dentro processado.
 - Imagens precisam estar hospedadas online (link direto do Imgur).
 

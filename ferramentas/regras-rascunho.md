@@ -1,6 +1,6 @@
-# Regras do harness: RASCUNHO (nada implementado)
+# Regras do harness
 
-Lista em construção com o autor. Nada aqui é regra valendo até ele aprovar. Base técnica: `ferramentas/homebrewery-v3.md`.
+Lista viva: cresce com as correções do autor. Base técnica: `ferramentas/homebrewery-v3.md`. Erros e avisos abaixo estão implementados em `ferramentas/checar.py` (12/11/2026), com teste em `ferramentas/test_checar.py`. O hook trava só erros novos em relação ao último commit.
 
 ## Regras do autor
 
@@ -9,9 +9,10 @@ Lista em construção com o autor. Nada aqui é regra valendo até ele aprovar. 
   - Acesso: a página da UESP bloqueia leitor automático (403); usar a API do wiki, que devolve o texto com as referências aos livros do jogo: `https://en.uesp.net/w/api.php?action=parse&page=Lore:Red_Year&prop=wikitext&format=json&formatversion=2` (busca: `action=query&list=search&srsearch=...`).
   - Texto antigo (Cap. 2, Cap. 3 do original) nunca foi conferido: revisão à parte, capítulo por capítulo, quando o autor pedir.
 
-## Candidatas: erros (travariam a edição)
+## Erros (travam a edição)
 
-- `|` em título `#` a `####` (fonte MrEaves desenha "1"). Hoje: 6 títulos de capítulo.
+- `|` em título `#` a `####` (fonte MrEaves desenha "1"). Os 6 títulos de capítulo já foram corrigidos para `—`.
+- Quebra de linha perdida: linha que tinha 2 espaços no fim no último commit e perdeu (Edit/Write apagam os espaços que escrevem). Use `\` no fim.
 - BOM no início do arquivo.
 - Abertura `{{` inválida: espaço ou aspas simples nas tags, conteúdo na mesma linha sem fechar.
 - `}}` com qualquer coisa depois, inclusive espaço.
@@ -24,12 +25,12 @@ Lista em construção com o autor. Nada aqui é regra valendo até ele aprovar. 
 - `<div>`, `<span>` ou `<a>` sem fechar.
 - Classe inexistente no tema 5ePHB e no `estilo.css`. Hoje: `{{desc` (11x no Cap. 3; deveria ser `{{descriptive`).
 
-## Candidatas: avisos (não travam)
+## Avisos (não travam)
 
 - Nome em inglês solto fora de `^T^(...)`. Hoje: 105.
 - Grafia variante (Martelfeira, Malhocaido...). Hoje: 2.
 - Termo traduzido que nunca recebe `^T^`. Hoje: 0.
-- Quebra de linha simples (sem linha em branco e sem dois espaços no fim). Hoje: 35.
+- Quebra de linha simples (sem linha em branco, sem dois espaços e sem `\` no fim). Hoje: 13.
 - `#` no meio de página (atravessa as colunas e rebalanceia).
 - Variável `[nome]:`, ícone `:nome:` ou `^` colado em `|` de tabela por acidente.
 

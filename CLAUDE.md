@@ -39,7 +39,7 @@ Renderer V3 (https://homebrewery.naturalcrit.com/), tema 5ePHB, duas colunas por
   - `{{classe,propriedade:valor` sozinho na linha, sem espaço após vírgulas, sem BOM no início do arquivo.
   - `}}` sozinho na linha.
   - Espaço vertical extra: `:` sozinho na linha.
-  - Quebra de linha simples não vale: parágrafo novo precisa de linha em branco.
+  - Quebra de linha simples não vale: parágrafo novo precisa de linha em branco. Para quebrar a linha sem parágrafo novo, use `\` no fim da linha: as ferramentas Edit/Write apagam os dois espaços do fim que eu escrevo (os que já existem no arquivo ficam).
   - Dentro de `{{note}}` e `{{descriptive}}`, linha em branco antes de listas e parágrafos novos.
 
 ## Estado atual (12/11/2026)
@@ -48,7 +48,8 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 ## Pendências conhecidas
 
-- Títulos de capítulo e rodapés ainda usam `|` (`# Capítulo 2 | Tamriel`, `{{footnote CAPÍTULO 1 | RAÇAS DE TAMRIEL}}`...).
+- Cap. 3: 11 caixas `{{desc` (classe que não existe, saem sem estilo) devem virar `{{descriptive`. Aguardando o ok do autor; a troca pode mudar a altura das caixas.
+- Rodapés `{{footnote ... | ...}}` mantêm o `|` (a fonte do rodapé não é a dos títulos); confirmar visualmente na Fase 3.
 - O "Como Usar Este Livro" da Introdução cita "Capítulo 9, Monstros e Tesouros", mas o livro tem 7 capítulos.
 - `arquivo/rascunhos/`: "Um Mundo de Magicka" (Maravilhas Ancestrais, Escolas, Signos, Deuses Andam Entre Nós) ainda não entrou no livro.
 - Cap. 1: lista de nomes femininos dos Imperiais repete "Severa"; revisar atributos de Bosmer (+2 Des/+2 For x "ágeis e perceptivos"), Dunmer (+2 Int avulso), Orsimer ("menos de o ponto de vida"), Bretões (RM 6 + nível, forte demais); padronizar Malhocaído e Predecessores/Antepassados; integrar a página de subtipos Khajiit logo após a dos Khajiit.
@@ -61,7 +62,7 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 ## Harness (em construção)
 
 - Fase 1 (feita): pastas, este arquivo, `montar.py`, git.
-- Fase 2: `ferramentas/checar.py` com as regras da seção 3, rodando por hook a cada edição em `livro/`.
+- Fase 2 (feita): `ferramentas/checar.py` (regras em `ferramentas/regras-rascunho.md`, teste em `test_checar.py`). Hook em `.claude/settings.json` roda após cada Edit/Write em `livro/` e trava (exit 2) só erros **novos** em relação ao último commit; os antigos não travam. `python ferramentas/checar.py` confere o livro inteiro; `--avisos` lista os avisos. Regra nova vira teste em `test_checar.py`.
 - Fase 3: conferência visual no Homebrewery pelo navegador embutido (transbordo e texto sobre máscara).
 - Fase 4: skills `/pagina N` e `/lore termo`.
 - O harness cresce no uso: quando o autor corrigir algo ou um erro aparecer no Homebrewery, propor em uma linha transformar isso em regra (`ferramentas/regras-rascunho.md` e, se der, no `checar.py`). Não pedir regras em abstrato.

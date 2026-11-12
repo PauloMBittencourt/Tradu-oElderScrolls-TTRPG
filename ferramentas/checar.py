@@ -131,12 +131,19 @@ def checar(livro, css, original):
 
 def quebras_perdidas(nome, antes, agora):
     """Edit/Write tiram os espaços do fim das linhas que escrevem: acusa quebra '  ' que sumiu."""
-    if not antes or not agora:
+    if not antes or not agora or antes == agora:
         return []
-    tinham = {l.rstrip("\r").rstrip() for l in antes.split("\n") if l.rstrip("\r").endswith("  ") and l.strip()}
-    return [("E-QUEBRA-PERDIDA", nome, i, l.strip(), "linha perdeu os 2 espaços do fim (quebra de linha); use '\\' no fim")
-            for i, l in enumerate(agora.split("\n"), 1)
-            if l.rstrip("\r") in tinham and not l.rstrip("\r").endswith(("  ", "\\"))]
+    from collections import Counter
+    def quebras(txt):  # quantas vezes cada texto aparece COM quebra no fim
+        ls = [l.rstrip("\r") for l in txt.split("\n")]
+        return Counter(l.rstrip().rstrip("\\") for l in ls if l.strip() and l.endswith(("  ", "\\"))), ls
+    (antes_q, _), (agora_q, ls) = quebras(antes), quebras(agora)
+    out = []
+    for t, n in antes_q.items():
+        if agora_q[t] < n:
+            i = next((i for i, l in enumerate(ls, 1) if l == t), 0)
+            out.append(("E-QUEBRA-PERDIDA", nome, i, t.strip(), "linha perdeu os 2 espaços do fim (quebra de linha); use '\\' no fim"))
+    return out
 
 
 def ler_atual():
