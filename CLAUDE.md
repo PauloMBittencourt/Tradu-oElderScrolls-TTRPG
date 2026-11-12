@@ -48,7 +48,7 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 ## Pendências conhecidas
 
-- Cap. 3: as 11 caixas `{{desc` viraram `{{descriptive` (12/11) e isso causou transbordo nas págs. 28, 30, 32, 34 e 35 (com `{{desc` não havia). Decidir com o autor: reequilibrar essas páginas ou voltar ao `{{desc`.
+- Cap. 3: as 11 caixas `{{desc` viraram `{{descriptive` (12/11), o que estourou 5 páginas; p28, p30, p32 e p35 foram reequilibradas só movendo `\column`. Falta a p34 (Stendarr): não cabe nem sem `\column`; o vitral a 120px (em vez de 140px) resolve, aguardando o autor.
 - Transbordo que já existia antes: p17 (subtipos Khajiit), p24 (Cap. 2), p52 (Cap. 6).
 - Texto sobre arte com máscara (avisos do conferir.mjs): p02, p03, p19, p20, p44, p45.
 - Rodapés `{{footnote ... | ...}}` mantêm o `|` (a fonte do rodapé não é a dos títulos); confirmar visualmente na Fase 3.
@@ -65,6 +65,6 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 - Fase 1 (feita): pastas, este arquivo, `montar.py`, git.
 - Fase 2 (feita): `ferramentas/checar.py` (regras em `ferramentas/regras-rascunho.md`, teste em `test_checar.py`). Hook em `.claude/settings.json` roda após cada Edit/Write em `livro/` e trava (exit 2) só erros **novos** em relação ao último commit; os antigos não travam. `python ferramentas/checar.py` confere o livro inteiro; `--avisos` lista os avisos. Regra nova vira teste em `test_checar.py`.
-- Fase 3 (feita): `node ferramentas/conferir.mjs [páginas...]` renderiza o livro como o site (marked-hbfm 1.0.3, marked 15.0.12, CSS do preview + tema 5ePHB baixados do site para `dist/site/`) num Chrome sem janela. Acusa TRANSBORDO (texto fora da folha, exit 1) e MASCARA (texto sobre imageMask: aviso, conferir no print). Gera `dist/paginas/pNN.png` e `dist/preview.html`. Calibrado contra o site real na p07. Rodar depois de toda mudança de diagramação, antes de mostrar ao autor. Instalar dependências uma vez: `cd ferramentas && npm install`.
+- Fase 3 (feita): `node ferramentas/conferir.mjs [páginas...]` renderiza o livro como o site (marked-hbfm 1.0.3, marked 15.0.12, CSS do preview + tema 5ePHB baixados do site para `dist/site/`) num Chrome sem janela. Acusa TRANSBORDO (texto fora da folha, exit 1) e MASCARA (texto sobre imageMask: aviso, conferir no print). Gera `dist/paginas/pNN.png` e `dist/preview.html`. Calibrado contra o site real na p07 (posições idênticas ao pixel, com as imagens carregadas). O site usa `loading="lazy"`; o conferir força o carregamento de todas as imagens, porque medir sem elas esconde transbordo. Rodar depois de toda mudança de diagramação, antes de mostrar ao autor. Instalar dependências uma vez: `cd ferramentas && npm install`.
 - Fase 4: skills `/pagina N` e `/lore termo`.
 - O harness cresce no uso: quando o autor corrigir algo ou um erro aparecer no Homebrewery, propor em uma linha transformar isso em regra (`ferramentas/regras-rascunho.md` e, se der, no `checar.py`). Não pedir regras em abstrato.

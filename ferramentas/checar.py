@@ -140,8 +140,8 @@ def quebras_perdidas(nome, antes, agora):
     (antes_q, _), (agora_q, ls) = quebras(antes), quebras(agora)
     out = []
     for t, n in antes_q.items():
-        if agora_q[t] < n:
-            i = next((i for i, l in enumerate(ls, 1) if l == t), 0)
+        i = next((i for i, l in enumerate(ls, 1) if l.rstrip() == t), 0)  # mesma linha, agora sem a quebra
+        if agora_q[t] < n and i:
             out.append(("E-QUEBRA-PERDIDA", nome, i, t.strip(), "linha perdeu os 2 espaços do fim (quebra de linha); use '\\' no fim"))
     return out
 

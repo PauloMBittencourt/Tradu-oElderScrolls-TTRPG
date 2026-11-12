@@ -66,7 +66,8 @@ ${TEMA.map((t) => `<link rel="stylesheet" href="site${t}">`).join('\n')}
 </head><body><div class="brewRenderer"><div class="pages">${paginas.join('\n')}</div></div></body></html>`;
 fs.mkdirSync(path.join(RAIZ, 'dist/paginas'), { recursive: true });
 const previewPath = path.join(RAIZ, 'dist/preview.html');
-fs.writeFileSync(previewPath, html);
+// o site usa loading="lazy"; o leitor rola e as imagens carregam. Medir sem elas esconde transbordo.
+fs.writeFileSync(previewPath, html.replaceAll('loading="lazy"', 'loading="eager"'));
 
 // servidor local só para dist/ (mesma origem para página, fontes e máscaras)
 const TIPOS = { '.html': 'text/html', '.css': 'text/css', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf',
@@ -86,6 +87,8 @@ const page = await browser.newPage();
 await page.setViewport({ width: 1000, height: 1200 });
 await page.goto(`http://127.0.0.1:${servidor.address().port}/preview.html`, { waitUntil: 'networkidle0', timeout: 120000 });
 await page.evaluate(() => document.fonts.ready);
+const semImagem = await page.evaluate(() => [...document.images].filter((i) => !i.complete || !i.naturalHeight).map((i) => i.src));
+if (semImagem.length) console.warn(`aviso: ${semImagem.length} imagem(ns) não carregaram (a medida dessas páginas pode mudar):\n  ${semImagem.join('\n  ')}`);
 const fontes = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family));
 if (!fontes.some((f) => /BookInsanity/i.test(f))) console.warn('aviso: fonte BookInsanity não carregou; medidas não são confiáveis');
 

@@ -62,6 +62,7 @@ for txt, esperado in casos.items():
 from checar import quebras_perdidas
 assert quebras_perdidas("a.md", "linha\x20\x20\nB\n", "linha\nB\n")[0][0] == "E-QUEBRA-PERDIDA"
 assert quebras_perdidas("a.md", "linha\x20\x20\nB\n", "linha\\\nB\n") == []
+assert quebras_perdidas("a.md", "linha\x20\x20\nB\n", "linha reescrita B\n") == []  # linha reescrita de propósito
 assert "A-QUEBRA-SIMPLES" not in codigos("linha um\x20\x20\nlinha dois\n\\page\n")
 
 # imagem do original que sumiu

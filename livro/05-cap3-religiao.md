@@ -169,10 +169,10 @@ Akatosh esteve envolvido na formação do **Pacto** com o novo Império da human
 
 Durante a **Crise de Oblivion**, Martin Septim conseguiu invocar o espírito de Akatosh e se transformar em seu avatar, que apareceu como um dragão gigante feito de fogo. Esse avatar derrotou Mehrunes Dagon e restabeleceu a barreira mística entre Tamriel e os Reinos Daedricos. O avatar então se transformou em uma estátua, agora localizada dentro do Templo do Um em ruínas.  
 
+\column
 #### Adoração e Rituais  
 Os devotos de Akatosh usam **implementos ritualísticos** associados à divindade, como óleos sagrados, sementes, ferramentas de metalurgia abençoadas por Akatosh e Zenithar, escamas douradas de dragão ou chamas de dragão eternas capturadas.  
 
-\column
 ![Vitral_Akatosh](https://i.imgur.com/hV4PYxV.png) {width:140px,margin-right:20px,wrapRight}  
 
 ::
@@ -282,7 +282,6 @@ Uma **Casa de Dibella** geralmente abriga **três ou quatro gatos brancos**, con
 ##### Adoração em Pântano Negro
 
 A maioria da população de **Pântano Negro** venera os **Hist**, e, na **Segunda Era**, o culto a Dibella entre os argonianos era limitado a uma **minoria assimilada** à cultura do Império.
-\column
 ![Vitral_Dibella](https://i.imgur.com/QjtDhwP.png) {width:140px,margin-right:20px,wrapRight}
 
 Os **Kothringi**, humanos nativos de Pântano Negro, adoravam Dibella como parte de uma **trindade chamada Dibe-Mara-Kin**, junto com **Mara e Kynareth**, consideradas **"mães do Mundo ao Nosso Redor"**. Dibella era altamente reverenciada, e um **Templo de Dibella** existia na cidade de **Gideon** durante a Segunda Era.
@@ -388,11 +387,10 @@ Os imperiais de Cyrodiil veneram Mara como membro do panteão local. Durante o f
 uma catedral dedicada à deusa – estava situada na Cidade Imperial. No século V da Segunda Era, a Cidade Imperial também abrigava uma capela Yokudana no distrito do Mercado, com um santuário a Morwha em formato de colmeia.
 Contudo, um wayshrine de Mara a noroeste de Anvil foi destruído durante a Crise de Oblivion em 3E 433, e a Grande Capela de Mara em Bravil foi profanada por Aurorans, daedra a serviço de Meridia, resultando na morte de vários sacerdotes.
 :
-**Em Hammerfell**  
-Em Hammerfell, a adoração de Mara divide-se entre os  
 \column
 ![Vitral_Mara](https://i.imgur.com/bmKIkde.png) {width:140px,margin-right:20px,wrapRight}
-**Crowns** (conservadores) e os **Forebears** (redguards cosmopolitas).
+**Em Hammerfell**  
+Em Hammerfell, a adoração de Mara divide-se entre os **Crowns** (conservadores) e os **Forebears** (redguards cosmopolitas).
 Entre os Forebears, os nomes Mara e Morwha são usados de forma intercambiável, e a deusa é considerada a esposa favorita de Akatosh (ou Ruptga, conforme a tradição). Ela é sempre representada com quatro braços, simbolizando sua capacidade de "abraçar mais maridos". Mara é cultuada em toda Hammerfell.
 :
 **Em High Rock**  
@@ -463,7 +461,6 @@ Em Elsweyr, Stendarr é cultuado como S'rendarr, segundo os Khajiit, Ahnurr e Fa
 ##### Adoração em Morrowind
 A maioria da população de Morrowind não venera Stendarr; contudo, no final da Terceira Era, o culto a Stendarr e aos Divinos foi praticado por uma pequena minoria de Dunmer na Ilha de Vvardenfell. Em Vvardenfell, o culto ao Divino no final da Terceira Era estava largamente confinado à população não-Dunmer, que podia orar em santuários operados pelo Culto Imperial, um grupo missionário que combinava aa doração dos Divinos e prestava serviços para todos os Divinos em santuários encontrados em fortes imperiais.
 
-\column
 ![Vitral_Stendarr](https://i.imgur.com/AenxBa6.png) {width:140px,margin-right:20px,wrapRight}
 
 ##### Adoração em Skyrim
@@ -505,8 +502,8 @@ Zenithar apareceu ao Nerevarine durante seu serviço ao Culto Imperial, na forma
 #### Culto e Templos
 Os templos dedicados a Zenithar são às vezes chamados de "Resoluções". Sua adoração é particularmente forte em regiões como Leyawiin, Totambu e Kambria. A bigorna de ferreiro é seu símbolo, representando trabalho e produção. A Guilda dos Mercadores de Daggerfall concede pequenas bigornas douradas em nome de Zenithar a membros respeitáveis. Seus devotos frequentemente mantêm pequenas bigornas devocionais em casa e pesos de balança de estanho gravados com uma estrela azul em suas bolsas de moedas, buscando sorte financeira em tempos difíceis.
 :
-Uma forma de oferenda a Zenithar é queimar colheitas em seus santuários como agradecimento pela prosperidade. 
 \column
+Uma forma de oferenda a Zenithar é queimar colheitas em seus santuários como agradecimento pela prosperidade. 
 ![Vitral_Zenithar](https://i.imgur.com/orsuhp3.png) {width:140px,margin-right:20px,wrapRight}
 
 Os devotos também utilizam contas de oração especiais para atrair sorte e sucesso em todos os tipos de negociações. Durante celebrações especiais dedicadas a Zenithar, muitas cidades por toda Tamriel são decoradas com imagens da estrela azul, moedas e colheitas.
