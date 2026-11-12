@@ -29,7 +29,7 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 
 ## 3. Diagramação no Homebrewery V3
 
-Renderer V3 (https://homebrewery.naturalcrit.com/), duas colunas por página. Erro de sintaxe ou excesso de linhas quebra o layout.
+Renderer V3 (https://homebrewery.naturalcrit.com/), tema 5ePHB, duas colunas por página. Erro de sintaxe ou excesso de linhas quebra o layout. **Antes de mexer na diagramação, ler `ferramentas/homebrewery-v3.md`** (regras tiradas do código-fonte do site).
 
 - **Proibido `|` em títulos (`#`, `##`, `###`) e em `{{footnote}}`:** a fonte renderiza `|` como `1`. Use `—` ou `:`.
 - **Páginas de raça são calibradas milimetricamente:** as 10 raças têm banner no topo, duas colunas de lore e `{{featclass,wide,height:...}}` no rodapé com retrato em `shape-outside`. **Nunca** inserir `# Título` acima delas.
