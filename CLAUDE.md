@@ -64,3 +64,4 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 - Fase 2: `ferramentas/checar.py` com as regras da seção 3, rodando por hook a cada edição em `livro/`.
 - Fase 3: conferência visual no Homebrewery pelo navegador embutido (transbordo e texto sobre máscara).
 - Fase 4: skills `/pagina N` e `/lore termo`.
+- O harness cresce no uso: quando o autor corrigir algo ou um erro aparecer no Homebrewery, propor em uma linha transformar isso em regra (`ferramentas/regras-rascunho.md` e, se der, no `checar.py`). Não pedir regras em abstrato.
