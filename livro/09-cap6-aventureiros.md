@@ -1,4 +1,4 @@
-# Capítulo 6 | Aventureiros em Tamriel
+# Capítulo 6 — Aventureiros em Tamriel
 
 ## Classes em Tamriel
 \page

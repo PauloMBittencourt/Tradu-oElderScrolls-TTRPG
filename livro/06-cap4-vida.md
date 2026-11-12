@@ -1,4 +1,4 @@
-# Capítulo 4 | A Vida em Tamriel
+# Capítulo 4 — A Vida em Tamriel
 
 ## Economia e Comércio
 Como o **Império** tem uma inspiração muito forte no imperio romano da vida real eles criaram uma moeda própria chamada **Septim** (Usando de inspiração *Timber Septim*)

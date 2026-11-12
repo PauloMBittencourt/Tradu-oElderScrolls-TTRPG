@@ -1,4 +1,4 @@
-# Capítulo 5 | Facções
+# Capítulo 5 — Facções
 
 ## Facções e Guildas
 O mundo de TES é cheio de guildas que se formam para formalizar algum tipo de serviço, vou tirar daqui algumas guildas como a *Guilda dos Peludos* ou *Casa Guilmard* que ambos são respectivamente, uma guilda de comerciantes (Essa em especifico de peles de animais e roupas) e uma casa/familia, pois poluira de informações que não são tão relevantes.

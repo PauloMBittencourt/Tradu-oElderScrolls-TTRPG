@@ -1,4 +1,4 @@
-# Capítulo 3 | Religião
+# Capítulo 3 — Religião
 
 ## Religião e Panteão
 :

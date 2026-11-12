@@ -1,4 +1,4 @@
-# Capítulo 2 | Tamriel
+# Capítulo 2 — Tamriel
 
 ## História
 ### As Eras

@@ -1,4 +1,4 @@
-# Capítulo 7 | Monstros de Tamriel
+# Capítulo 7 — Monstros de Tamriel
 
 {{note
 ##### Em construção
