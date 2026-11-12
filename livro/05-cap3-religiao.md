@@ -89,7 +89,7 @@ Mesmo sendo um domínio de caos e mutabilidade, **Oblivion é uma força constan
 **Origem:** Pantheon Imperial estabelecido por Santa Alessia  
 **Influências:** Fusão das tradições Aldmeri e Nórdica  
 :
-{{desc
+{{descriptive
 Os **Divinos** são as divindades Aedras que compõem o panteão oficial do **Império Cyrodilico**, venerados em toda Tamriel. Criados por **Santa Alessia** como uma síntese entre os deuses **Aldmeri** (dos Ayleids) e o panteão **Nórdico**, foram originalmente "Os Oito". Com a ascensão de **Talos** (Tiber Septim), tornaram-se "Os Nove Divinos" — até a proibição de seu culto pelo **Concordata de Ouro Branco** no 4ª Era.  
 }}
 
@@ -157,7 +157,7 @@ As mágias divinas ainda são um mistério no mundo de TES e existem magos que a
 
 }}
 
-{{desc
+{{descriptive
 Akatosh é a principal divindade dos Nove Divinos (os cultos religiosos prescritos de Cyrodiil e suas províncias). Ele está presente na maioria das religiões de Tamriel. Seu avatar é um dragão dourado, e ele é frequentemente chamado de Deus Dragão do Tempo e Senhor dos Dragões. Geralmente, ele é considerado o primeiro dos deuses a se formar no Lugar do Começo. Após seu estabelecimento, outros espíritos acharam o processo mais fácil, e os vários panteões do mundo emergiram. O espírito Aedra é o Deus supremo do Império Cyrodilico, onde ele personifica as qualidades de resistência, invencibilidade e legitimidade eterna, promovendo as virtudes de dever, serviço e obediência.
 }}
 
@@ -209,7 +209,7 @@ Senhor da Roda da Vida, Deus do Ciclo de Nascimento e Morte, Luz das Luzes, Port
 
 }}
 
-{{desc
+{{descriptive
 Arkay é um dos Divinos, venerado como o deus dos **ritos funerários, ciclos naturais (estações, vida e morte)** e protetor das almas contra a necromancia. Seus sacerdotes são ferrenhos opositores dos mortos-vivos e têm o poder de **abençoar túmulos**, impedindo que corpos sejam ressuscitados contra sua vontade (*Lei de Arkay*). Por essa razão, necromantes o veem como seu maior inimigo. Em culturas onde **Akatosh** (seu "pai" divino) é menos associado ao tempo, Arkay ganha maior destaque.  
 }}
 
@@ -255,7 +255,7 @@ Uma fonte confundiu Arkay com a deusa yokudana Morwha no passado, embora não se
 
 }}
 
-{{desc
+{{descriptive
 Dibella é a deusa da beleza, amor, arte e música, uma das divindades mais populares dos Nove Divinos. Seus cultos variam desde adoração artística até instrução erótica, e ela é especialmente venerada por mulheres e artistas em toda Tamriel. Seus templos abrigam segredos profundos, incluindo a seleção de crianças como Sibilas para comunicar sua vontade.
 }}
 
@@ -314,7 +314,7 @@ O **Culto da Mãe Mariposa** era uma antiga religião de Atmora que reverenciava
 **Afiliação:** Os Oito/Nove Divinos
 }}
 
-{{desc
+{{descriptive
 Kynareth é a deusa que governa os céus, os ventos, o mar e os elementos. Padroeira dos viajantes e marinheiros, ela é invocada para trazer sorte ao nascimento e proteção no dia a dia. Sua influência é percebida na chuva e nas mudanças das estações, marcando o ciclo natural da vida.
 }}
 
@@ -365,7 +365,7 @@ Os espíritos do ar **Amaro, Pina e Tallatha** são considerados os **Dedos de K
 **Afiliação:** Os Nove Divinos
 }}
 
-{{desc
+{{descriptive
 Mara é a deusa que irradia amor e compaixão, governando a fertilidade, a agricultura e os ritos sagrados do casamento. Originalmente venerada na Era Merética como deusa da fertilidade, sua influência se expandiu para englobar o amor e os laços familiares, tornando-a a Mãe-Goddess para muitos povos de Tamriel.
 }}
 
@@ -417,7 +417,7 @@ Mara desempenha um papel menor no panteão, sendo considerada como serva de Kyne
 **Afiliação:** Divinos de Cyrodiil
 }}
 
-{{desc
+{{descriptive
 Julianos é o Deus Aedrico da Sabedoria e da Lógica, regendo os domínios da literatura, da lei, da história e da contradição. Geralmente associado à magia, ele é amplamente venerado por feiticeiros e estudiosos. Originalmente, os Nórdicos adoravam Jhunal, o pai da linguagem e da matemática, mas após sua queda de favor, ele foi reconfigurado nos panteões imperiais como Julianos. Ordens monásticas fundadas por Tiber Septim e dedicadas a ele são as guardiãs dos Elder Scrolls.
 }}
 
@@ -445,7 +445,7 @@ Após a imperialização e a perda de independência, alguns Reachmen passaram a
 **Afiliação:** Os Nove Divinos
 }}
 
-{{desc
+{{descriptive
 Stendarr é o Deus da Misericórdia, da Caridade, da Boa Sorte e da Justiça. Ele também é aclamado como o Deus da Compaixão e da Regulação Justa pelo Poder e pela Benevolência. Stendarr é o Apologista dos Homens, patrono da Legião Imperial, dos magistrados, governantes e dos cavaleiros errantes, e um dos Divinos.
 }}
 
@@ -491,7 +491,7 @@ A misericórdia de Stendarr manifesta-se em milagres de cura – feridas são fe
 **Afiliação:** Os Nove Divinos
 }}
 
-{{desc
+{{descriptive
 Zenithar é o Deus do Trabalho e do Comércio, o Provedor de Nossa Comodidade e um dos Divinos. O Deus Mercador é frequentemente identificado como o mesmo que o deus bosmeri Z'en. No Império, no entanto, Zenithar é visto como um deus mais refinado dos mercadores e da nobreza média, sendo a divindade da riqueza, do trabalho, do comércio, da comunicação e da comunidade.
 }}
 
@@ -524,7 +524,7 @@ Durante o Interregnum, a cidade livre de Markarth foi uma das muitas que foram d
 **Afiliação:** Os Nove Divinos (ascendido como Talos)
 }}
 
-{{desc
+{{descriptive
 Tiber Septim, que ascendeu como Talos após sua morte, é uma figura lendária que unificou Tamriel e deixou um legado duradouro tanto como governante quanto como divindade. Sua ascensão transformou o panteão, de oito para nove deuses, e o culto a Talos se espalhou por todo o continente.
 }}
 
@@ -566,7 +566,7 @@ Em Summerset, apesar de ser uma divindade mais controversa entre os Elfos, grupo
 :
 São considerados contrapartes e, de certa forma, opostos dos **Aedra**, embora a distinção entre os dois seja confusa para leigos. Os termos "Aedra" e "Daedra" são
 :
-{{desc
+{{descriptive
 frequentemente usados de forma intercambiável como "deuses" e "demônios", mas são títulos élficos precisos: **Aedra** significa "ancestrais", enquanto **Daedra** traduz-se literalmente como "não nossos ancestrais", refletindo a genealogia mítica percebida pelos elfos. Acredita-se que a divisão entre ambos surgiu após o nascimento desses seres, durante a criação do Mundus. A maioria das culturas afirma que os Aedra tiveram um papel central na criação de **Nirn**, enquanto os Daedra recusaram-se a participar do projeto.
 }}
 

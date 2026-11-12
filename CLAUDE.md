@@ -48,7 +48,7 @@ O livro (`livro/`) é o antigo V1.9, sem mudanças de texto, com 54 páginas: Ca
 
 ## Pendências conhecidas
 
-- Cap. 3: 11 caixas `{{desc` (classe que não existe, saem sem estilo) devem virar `{{descriptive`. Aguardando o ok do autor; a troca pode mudar a altura das caixas.
+- Cap. 3: as 11 caixas `{{desc` viraram `{{descriptive` (12/11); conferir no Homebrewery se a moldura não empurrou texto para a 3ª coluna.
 - Rodapés `{{footnote ... | ...}}` mantêm o `|` (a fonte do rodapé não é a dos títulos); confirmar visualmente na Fase 3.
 - O "Como Usar Este Livro" da Introdução cita "Capítulo 9, Monstros e Tesouros", mas o livro tem 7 capítulos.
 - `arquivo/rascunhos/`: "Um Mundo de Magicka" (Maravilhas Ancestrais, Escolas, Signos, Deuses Andam Entre Nós) ainda não entrou no livro.
