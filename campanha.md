@@ -53,7 +53,7 @@ Depois da guerra, Olarfknir e Ulfric decidiram juntos que **Ulfric** seria o Alt
 
 Então vieram os acontecimentos de Solstheim, e Olarfknir foi **sozinho** enfrentar Miraak, deixando o grupo como conselheiros de Ulfric (foi um pedido do próprio Olarfknir). Só o Argoniano recusou: preferiu se focar na reestruturação da Irmandade Sombria. [A]
 
-Em Solstheim, Olarfknir leu uns **5 a 7 Livros Negros**: o Bárbaro virou um **mago nível 20 na hora**, com um conhecimento do mundo absurdo, intelectual e sábio. Ficou **meses** fora. [A]
+Em Solstheim, Olarfknir leu uns **5 a 7 Livros Negros** e voltou com um conhecimento do mundo absurdo: deixou de ser o Bárbaro frenético de antes e se tornou um homem intelectual e sábio. Ficou **meses** fora. [A]
 
 ### 6. Os Anos Perdidos e a Revolta das Orelhas Pontudas
 
