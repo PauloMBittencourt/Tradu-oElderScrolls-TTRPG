@@ -1,4 +1,12 @@
 {
+  "permissions": {
+    "ask": [
+      "Edit(/campanha.md)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/livro/**)",
+      "Bash(git commit *)"
+    ]
+  },
   "hooks": {
     "PostToolUse": [
       {
