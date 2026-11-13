@@ -35,7 +35,13 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 - **Marcação de adaptação:** toda mudança na história original criada para a campanha recebe `^A^` no título/texto ou entra num bloco `{{descriptive}}`.
 - **Época:** Quarta Era, **4E 221**, exatamente 20 anos após a derrota de Alduin em 4E 201 pelo Último Draconato, o nórdico **Olarfknir**^A^. Ele se aliou a Ulfric Tempesmanto, expulsou o Império e o Thalmor de Orlacéu e virou Alto Rei, com capital em Marcha Branca. A caça aos Thalmor virou a **Revolta das Orelhas Pontudas**^A^; os elfos vencidos se esconderam nos **Refúgios Silenciosos**^A^.
 - **Rigor no cânone:** tudo que não estiver marcado com `^A^` segue a UESP (https://en.uesp.net/).
-- **A lore do autor está em `campanha.md`.** Consultar antes de escrever qualquer coisa da Quarta Era. Nunca inventar fato `^A^`: só o autor cria lore da campanha.
+- **A lore do autor está em `campanha.md`.** Consultar antes de escrever qualquer coisa da Quarta Era.
+- **Inventar ou reescrever lore só com permissão:** sempre que eu quiser criar ou mudar um fato de lore marcado com `^A^`, ou reescrever com outras palavras um fato do autor, antes de escrever eu apresento:
+  1. **O que** quero inventar, mudar ou reescrever, com o texto exato (e o original dele, se for reescrita).
+  2. **O que existe hoje:** o que diz o cânone (com o link da UESP) e o que diz `campanha.md`.
+  3. **Por quê:** a explicação detalhada de como isso serve ao livro e à mesa.
+  4. **O que afeta:** outros capítulos, a coerência com a lore que já existe, ganchos.
+  5. **O pedido de permissão.** Só com o sim do autor o fato entra no livro e no `campanha.md`.
 
 ## 3. Diagramação no Homebrewery V3
 
