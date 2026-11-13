@@ -15,6 +15,7 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 ## 1. Comportamento e escrita
 
 - **Zero estética robótica de IA:** nunca use divisórias `---` soltas, listas genéricas com emojis ou texto prolixo de assistente. Com o autor: direto, técnico, enxuto. No livro: prosa épica e densa, digna de um livro oficial Paizo/Bethesda.
+- **Pensar primeiro, pedir permissão depois:** toda vez que o autor falar algo, primeiro pensar (ler, pesquisar, analisar) e responder com o que entendi e o que proponho fazer; só executar depois que ele autorizar. Ler e pesquisar para pensar pode sem pedir; editar arquivos, rodar algo que mude o projeto ou commitar, não.
 - **Passo a passo:** nunca reescreva ou reestruture o livro inteiro sem autorização. Uma página ou seção por vez, mostrando o bloco **antes** de aplicar.
 - **Versionamento por git:** cada passo aprovado vira um commit. Quando um capítulo inteiro é concluído e aprovado, cria-se uma tag (`v2`, `v3`...). Não criar mais cópias `V1.x.txt`.
 - **Não repetir regras básicas do sistema:** o jogador já tem o *Livro Básico* de Pathfinder 1e. Nada de "O que é RPG", "Como rolar dados", Glossário de regras, Exemplo de jogo ou regras de combate inalteradas. Só o que é próprio de Tamriel ou muda em Tamriel.
