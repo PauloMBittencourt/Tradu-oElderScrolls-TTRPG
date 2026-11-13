@@ -6,7 +6,7 @@
 
 O mundo deveria ter acabado.
 
-Estava escrito. Os nórdicos de outrora o gravaram em pedra na Muralha de Alduin, e os próprios Pergaminhos Anciões o confirmavam: quando os dragões voltassem a cruzar os céus de *Orlacéu^T^(Skyrim)*, o Devorador de Mundos despertaria para engolir Nirn e encerrar o kalpa. Em 4E 201, o céu escureceu sobre Helgen e a profecia começou a se cumprir. Túmulos milenares se abriram, dragões renasceram dos próprios ossos, e a Voz voltou a trovejar sobre as montanhas.
+Estava escrito. Os antigos *Lâminas^T^(Blades)* o gravaram em pedra na Muralha de Alduin, e os próprios Pergaminhos Anciões o confirmavam: quando os dragões voltassem a cruzar os céus de *Orlacéu^T^(Skyrim)*, o Devorador de Mundos despertaria para engolir Nirn e encerrar o kalpa. Em 4E 201, o céu escureceu sobre Helgen e a profecia começou a se cumprir. Túmulos milenares se abriram, dragões renasceram dos próprios ossos, e a Voz voltou a trovejar sobre as montanhas.
 
 Mas o fim não veio. Um nórdico de antiga linhagem de Bruma ouviu o próprio sangue rugir com a alma dos dragões. Seu nome era ***Olarfknir***^A^, e ele perseguiu o Primogênito de Akatosh até os salões de Sovngarde, onde o derrubou diante dos heróis mortos.
 
@@ -22,7 +22,7 @@ O Império, sangrado pela Grande Guerra e humilhado pelo *Concordato de Ouro-Bra
 
 De *Marcha Branca^T^(Whiterun)*, Olarfknir expulsou legionários e Thalmor, mas não conseguiu deter o ódio que veio depois. A caça aos Thalmor virou caça a todo *Mer*. Os elfos se levantaram na **Revolta das Orelhas Pontudas** e, vencidos, sumiram em ruínas dwemer e florestas fechadas: os ***Refúgios Silenciosos***^A^.
 
-Hoje é 4E 221. Os Pergaminhos se calaram, e nenhuma profecia resta para dizer o que vem a seguir. É nesse silêncio que nascem os heróis.
+Hoje é 4E 221. Os Pergaminhos se calaram^A^, e nenhuma profecia resta para dizer o que vem a seguir. O que vier agora, ninguém leu antes.
 
 {{note
 ##### Tamriel em 4E 221
@@ -49,27 +49,18 @@ Ao norte, além das Montanhas Jerall, Orlacéu jurou lealdade a um Alto Rei Drac
 
 No oeste, *Malhocaído^T^(Hammerfell)* expulsou o Domínio sozinho e não responde a ninguém. Os Predecessores dominam os portos, as Coroas guardam o deserto de Alik'r, e um Alto Elfo raramente cruza a fronteira vivo^A^.
 
+\column
+
 A leste, *Ventálva^T^(Morrowind)* ainda tosse as cinzas do Ano Vermelho. Com *Fortelamento^T^(Mournhold)* saqueada, a Casa Redoran governa de *Luz Negra^T^(Blacklight)*. Mais ao sul, os brejos do *Pântano Negro^T^(Black Marsh)* pertencem aos Argonianos e às árvores Hist, e o An-Xileel trata todo estrangeiro como invasor.
 
 
-{{note
-##### Regiões de Tamriel
-
-**O Império:** Cyrodília e Alta Rocha.
-
-**Os Reinos Livres:** Orlacéu, Malhocaído, Ventálva e Pântano Negro.
-
-**O Domínio Aldmeri:** Ilhas do Solstício, Valenverde e Alhure.
-}}
-
-\column
 
 ### O Domínio Aldmeri
-Nas *Ilhas do Solstício^T^(Summerset Isles)*, cidades de mármore e a torre de Cristal-Like-Law, em Alinor, abrigam os Thalmor, que governam no lugar dos antigos reis. Em *Valenverde^T^(Valenwood)*, onde até a cidade-árvore de Falinesti caminha com as estações, os Bosmer guardam o Pacto Verde sob o olhar dos juízes altmer.
+Nas *Ilhas do Solstício^T^(Summerset Isles)*, cidades de mármore e a torre de Crystal-Like-Law, em Alinor, abrigam os Thalmor, que governam no lugar dos antigos reis. Em *Valenverde^T^(Valenwood)*, onde a cidade-árvore de Falinesti, que caminhava com as estações, fincou raízes no fim da Terceira Era, os Bosmer guardam o Pacto Verde sob o olhar dos juízes altmer.
 
 Em *Alhure^T^(Elsweyr)*, as savanas de Anequina e as selvas de Pellitine seguem as luas e o Mane, mas muitas cidades khajiit já pagam tributo aos Thalmor^A^.
 
-{{imageMaskCorner17,--offsetX:0%,--offsetY:-30%,--rotation:0
+{{imageMaskCorner17,--offsetX:0%,--offsetY:-36%,--rotation:0
   ![dragons_returns](https://images.uesp.net/thumb/f/f2/SR-concept-Alduin_Attack.jpg/1200px-SR-concept-Alduin_Attack.jpg){height:620px,width:930px}
 }}
 
@@ -80,7 +71,7 @@ Em *Alhure^T^(Elsweyr)*, as savanas de Anequina e as selvas de Pellitine seguem 
 
 ## O Povo de Tamriel
 <!-- ARTE: ilustração de personagem (cole aqui um bloco de imagem, ex.: ![](LINK){width:280px,wrapRight}) -->
-Tamriel não pertence a um único povo, e nunca pertenceu. Os Mer, descendentes dos Aldmer, chegaram primeiro e ergueram torres quando os Homens ainda atravessavam o mar em barcos de couro. Os Homens vieram de Atmora e de Yokuda, tomaram terras à força de espada e de Voz e fundaram impérios. O Povo-Besta já estava aqui antes de todos, nos brejos e nas savanas, e jamais esqueceu quem o acorrentou.
+Tamriel não pertence a um único povo, e nunca pertenceu. Os Mer, descendentes dos Aldmer, chegaram primeiro e ergueram torres quando os Homens ainda atravessavam o mar em barcos de couro. Os Homens vieram de Atmora e de Yokuda, tomaram terras à força de espada e de Voz e fundaram impérios. O Povo-Besta já vivia nos brejos e nas savanas quando os outros chegaram, e os argonianos jamais esqueceram as correntes dunmer.
 
 ### Os Mer
 Os **Altmer** das Ilhas do Solstício se consideram os herdeiros legítimos do mundo, e o Domínio Aldmeri é a prova de que não estão brincando. Os **Bosmer** de Valenverde vivem sob o Pacto Verde, caçadores sem igual que não ferem a madeira viva. Os **Dunmer**, de pele cinza e olhos rubros, carregam a maldição de Azura e as cinzas de uma terra que explodiu. Os **Orsimer**, o Povo Pária, seguem Malacath e o Código de Malacath, e não pedem licença a ninguém para existir.
@@ -114,14 +105,14 @@ Nem todo povo tem uma província para chamar de sua. Os Dunmer que fugiram das c
 }}
 
 ### Povos Selvagens e Monstros
-Fora das muralhas, Tamriel não é gentil. Nas montanhas de Orlacéu vivem gigantes que pastoreiam mamutes e trolls que se regeneram mais rápido do que se pode feri-los. Nos túmulos nórdicos, os **draugr** guardam tesouros de reis esquecidos e não gostam de visitas. Sob a terra, os **Falmer**, elfos da neve cegados por séculos de escravidão aos Dwemer, caçam pelo som. No Alcance, os *Renegados^T^(Forsworn)* e suas *corvas-bruxas^T^(Hagravens)* cobram sangue pela terra que dizem ser deles. E em qualquer lugar onde alguém tenha aberto a porta errada, há **Daedra**.
+Nas montanhas de Orlacéu vivem gigantes que pastoreiam mamutes e trolls que se regeneram mais rápido do que se pode feri-los. Nos túmulos nórdicos, os **draugr** guardam tesouros de reis esquecidos e não gostam de visitas. Sob a terra, os **Falmer**, elfos da neve cegados por séculos de escravidão aos Dwemer, caçam pelo som. No Alcance, os *Renegados^T^(Forsworn)* e suas *corvas-bruxas^T^(Hagravens)* cobram sangue pela terra que dizem ser deles. E em qualquer lugar onde alguém tenha aberto a porta errada, há **Daedra**.
 
-Os monstros mais perigosos, porém, andam entre os homens: os vampiros do clã Volkihar, os lobisomens abençoados por Hircine e os necromantes que ainda sonham com o Culto do Verme.
+Outros entram pela porta da frente: os vampiros do clã Volkihar, os lobisomens abençoados por Hircine e os necromantes que ainda sonham com o Culto do Verme.
 
 ### Heróis e Vilões
-A história de Tamriel é feita por poucos. O Nerevarino derrotou o falso deus Dagoth Ur em Ventálva, o Herói de Kvatch fechou os Portões de Oblivion ao lado de Martin Septim, e o Draconato derrubou o Devorador de Mundos. Nenhum deles nasceu herói; todos começaram como prisioneiros, andarilhos ou desconhecidos.
+O Nerevarino derrotou o falso deus Dagoth Ur em Ventálva, o Herói de Kvatch fechou os Portões de Oblivion ao lado de Martin Septim, e o Draconato derrubou o Devorador de Mundos. Nenhum deles nasceu herói. Todos começaram do mesmo jeito: presos. Num navio-prisão atracando em Seyda Neen, numa cela sob a Cidade Imperial, numa carroça a caminho de Helgen.
 
-Do outro lado estão os Thalmor e sua guerra contra os deuses dos homens, a Irmandade Sombria e seus contratos, cultos daédricos que trocam almas por poder e reis dispostos a queimar uma província para governar as cinzas.
+Do outro lado estão os Thalmor e sua guerra contra os deuses dos homens, a Irmandade Sombria e seus contratos e os cultos daédricos que trocam almas por poder.
 
 {{pageNumber,auto}}
 {{footnote INTRODUÇÃO}}
