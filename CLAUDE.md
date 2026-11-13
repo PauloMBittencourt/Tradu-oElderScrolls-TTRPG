@@ -19,6 +19,14 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 - **Versionamento por git:** cada passo aprovado vira um commit. Quando um capítulo inteiro é concluído e aprovado, cria-se uma tag (`v2`, `v3`...). Não criar mais cópias `V1.x.txt`.
 - **Não repetir regras básicas do sistema:** o jogador já tem o *Livro Básico* de Pathfinder 1e. Nada de "O que é RPG", "Como rolar dados", Glossário de regras, Exemplo de jogo ou regras de combate inalteradas. Só o que é próprio de Tamriel ou muda em Tamriel.
 
+## A alma do livro
+
+- **Feito por um fã para os amigos da mesa.** Quem ler deve sentir alguém que viveu cada lugar, não um manual.
+- **Teste do genérico:** se uma frase serve para Forgotten Realms ou qualquer fantasia, está errada. Reescrever com o que só Tamriel tem: o nome do lugar, o livro do jogo, o detalhe que quem jogou reconhece.
+- **Lugares e momentos que o fã viveu** valem mais que descrição abstrata (a carroça para Helgen, a Garganta do Mundo, a Cidade Imperial vista de Weye). Com medida, nunca como meme ("flecha no joelho" só se o autor pedir).
+- **Citar os livros do jogo** como fonte quando houver ("segundo *O Monomito*..."). É assim que Tamriel conta a própria história.
+- **As escolhas do autor são a campanha dele.** Traduções, adaptações e Olarfknir não são meus para mudar: eu proponho, ele decide.
+
 ## 2. Lore (Cânone + Campanha)
 
 - **Traduções com "aura" (estilo Warcraft) são sagradas:** *Orlacéu* (Skyrim), *Ventálva* (Morrowind), *Malhocaído* (Hammerfell), *Alhure* (Elsweyr), *Valenverde* (Valenwood), *Ilhas do Solstício* (Summerset Isles), *Pântano Negro* (Black Marsh), *Cyrodília* (Cyrodiil), *Alta Rocha* (High Rock), *Tempesmanto* (Stormcloaks), *Marcha Branca* (Whiterun), *Dobravento* (Windhelm), *Fortelamento* (Mournhold), *Luz Negra* (Blacklight).
