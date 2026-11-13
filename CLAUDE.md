@@ -34,6 +34,7 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 - **Marcação de adaptação:** toda mudança na história original criada para a campanha recebe `^A^` no título/texto ou entra num bloco `{{descriptive}}`.
 - **Época:** Quarta Era, **4E 221**, exatamente 20 anos após a derrota de Alduin em 4E 201 pelo Último Draconato, o nórdico **Olarfknir**^A^. Ele se aliou a Ulfric Tempesmanto, expulsou o Império e o Thalmor de Orlacéu e virou Alto Rei, com capital em Marcha Branca. A caça aos Thalmor virou a **Revolta das Orelhas Pontudas**^A^; os elfos vencidos se esconderam nos **Refúgios Silenciosos**^A^.
 - **Rigor no cânone:** tudo que não estiver marcado com `^A^` segue a UESP (https://en.uesp.net/).
+- **A lore do autor está em `campanha.md`.** Consultar antes de escrever qualquer coisa da Quarta Era. Nunca inventar fato `^A^`: só o autor cria lore da campanha.
 
 ## 3. Diagramação no Homebrewery V3
 
