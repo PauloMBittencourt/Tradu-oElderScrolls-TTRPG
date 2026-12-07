@@ -1,0 +1,59 @@
+@@ 1 titulo
+Introduction
+
+@@ 2 centro
+*“Go ye now in peace. Let thy fate be written in the Elder Scrolls...”*
+
+@@ 3 par
+Welcome to the Unofficial Elder Scrolls Role-playing Game! Known as the UESRPG for short, this is a fan made role-playing game designed for play in the Elder Scrolls setting.
+
+@@ 4 titulo
+Purpose
+
+@@ 5 par
+Rather than attempting to focus on a particular era or region within the greater Elder Scrolls setting, we have chosen to take a “toolbox” approach. This means that instead of using a specific story, location, time, or place as the focus of the game, we have provided a set of tools to allow players and their game master (GM) to work together to create their own adventures in the world of the Elder Scrolls.
+
+@@ 6 par
+We’ve provided you with rules and content, but it’s up to each group to decide how to use it all. In many other role-playing games, the players are agents of some group or organization with an explicit mission. However, the UESRPG provides no such context, simply existing to give you the tools you need to create the story you want. Admittedly we have had to do some framing: we assume that most campaigns will take place in Tamriel, probably during the third or fourth eras. But there is no reason that you cannot explore other parts of the setting.
+
+@@ 7 titulo
+What’s New in Third Edition?
+
+@@ 8 par
+Third edition has been our opportunity to polish and streamline all of the cool, but awkwardly-executed ideas from second edition. You’ll find the game is simpler, more streamlined, better balanced, and generally easier to understand.
+
+@@ 9 titulo
+Lore, Design, and Canon
+
+@@ 10 par
+The guiding principle of all our design decisions has always been the spirit of Elder Scrolls lore. Due to the nature of video games as a medium there are a number of holes in our knowledge about the setting. Unfortunately there is no official Elder Scrolls role-playing game and so most of those holes will remain, officially, unfilled.
+
+@@ 11 par
+Because of this, and because of the level of detailed knowledge required to create a role-playing game for a specific setting, we have had to build our own interpretation of the Elder Scrolls. Conflicting game mechanics, contradictory lore, and differences in themes and presentation are all obstacles to any unified vision of the setting. We have had to make many tough choices about how we want things to work in “our” Elder Scrolls, and you may disagree with some of our decisions. That’s okay; just understand that everything in the game is the way it is for a specific reason.
+
+@@ 12 par
+*The Elder Scrolls: Arena*
+
+@@ 13 par
+With that in mind, it is also worth noting that “canon” in this setting is a rather fuzzy concept. We have tried to build an interpretation of the setting that is generally agreeable. Fortunately it should be quite simple for one to expand or alter the game to fit their own vision of the Elder Scrolls universe.
+
+@@ 14 titulo
+Using this Book
+
+@@ 15 par
+This book contains all the information needed to create characters, and role-play in the Elder Scrolls setting. It includes all of the mechanics of the game, and is intended for use by players and GMs alike.
+
+@@ 16 par
+**On Roleplaying Games** This rulebook assumes that the reader is familiar with how role-playing games work, including concepts such as: the distinction between players and Game Masters, the difference between PCs and NPCs, and basic dice mechanics. If you are not, we recommend you do some cursory online research before proceeding, or ask your GM to help you.
+
+@@ 17 par
+But the UESRPG is not just one book! Three books make up the core of the game: this book, the {GM Handbook}, and the {Player Handbook}. These books offer optional rules, additional character choices, and advice for both players and GMs.
+
+@@ 18 par
+On top of that we have planned a total of seven supplements to expand upon the core books. These books are entirely content focused, and are packed with rules for monsters, strange magic, and powerful artifacts! These supplements are: {Arcane Arts}, {Planes of Oblivion}, {Tamrielic Artifacts}, {Secrets of the} {Dwemer}, {Inhabitants of Tamriel}, {Heroes of Tamriel}, and {Dark Paths}.
+
+@@ 19 par
+Finally, because we plan on consistently updating and expanding the game, your feedback is critical in helping to make it the best it can be. Drop by our file/link compendium if you want to find the latest version, have questions, or want to get involved. Thanks for your support, and enjoy the game!
+
+@@ 20 centro
+Seht

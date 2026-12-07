@@ -1,0 +1,83 @@
+@@ 1 titulo
+Unremarkable
+
+@@ 2 par
+**2 Trait Points** The character is exceptionally average looking, which for better or worse makes them harder to remember and recognize. Whenever this character attempts to blend in with a crowd (that being the general public, or dressed similarly to any group in which they’re trying to pass for a member by looks alone) they gain a +10 to all Subterfuge and Stealth tests made to fit in. Additionally when appropriate and at the GM’s discretion, any character or NPC trying to remember or describe the character will either have trouble doing so, such as wrongly describing them, or simply being unable to remember them entirely (for better or worse).
+
+@@ 3 titulo
+Negative Traits
+
+@@ 4 par
+Characters can gain the listed Trait Points in exchange for taking on one or more of the following negative traits.
+
+@@ 5 titulo
+Addiction (X)
+
+@@ 6 par
+**+2 Trait Points** The character is addicted to some substance, such as alcohol, moonsugar, skooma, or even more alien or outlandish drugs such as felldew. Should the character not be able to indulge in the drug regularly (more accessible drugs require more frequent access), they suffer a -10 penalty on all tests, which increases in severity by an additional -10 to a maximum of -30 for each passing day until they get their fix.
+
+@@ 7 titulo
+Aversion (X, Y)
+
+@@ 8 par
+**+1 Trait Point per Y** The character is afraid of or averse to something (X). This can be used to represent a phobia, compulsive avoidance, or strong dislike of a certain thing. When exposed to their aversion, the character suffers a -10 per Y on all tests.
+
+@@ 9 titulo
+Bad Reflexes
+
+@@ 10 par
+**+2 Trait Points** The character is generally slow to react. When rolling for Initiative, the character rolls twice and takes the lowest.
+
+@@ 11 titulo
+Combat Paralysis
+
+@@ 12 par
+**+3 Trait Points** The character has a habit of freezing in dangerous situations, and must make a Willpower test any time combat breaks out. If they fail, they cannot take any actions or reactions during the first Round.
+
+@@ 13 titulo
+Dampened Senses (X)
+
+@@ 14 par
+**+1 Trait Point** The character suffers a -10 penalty on Perception tests based on the selected sense.
+
+@@ 15 titulo
+Disturbing Voice
+
+@@ 16 par
+**+1 Trait Point** The character has an intimidating, disturbing voice. They gain a +10 bonus to Persuade tests made to intimidate, but suffers a -10 to all other Personality based tests that involve speaking.
+
+@@ 17 titulo
+Illiterate
+
+@@ 18 par
+**+3 Trait Points** The character cannot read or write.
+
+@@ 19 titulo
+Incompetent (X, Y)
+
+@@ 20 par
+**+1 Trait Point per X** The character is particularly bad at something. Pick a skill that the character possesses, and choose something related to that skill the character would be considered incompetent in, just like you would choose a specialty. It must be something general enough that the character could conceivably be forced to roll at some point and must be a skill that the character has trained to at least +0, like Swimming for Athletics (the GM is the final arbiter of what qualifies as such). Whenever the character is forced to make a roll with the chosen skill that would be affected by the chosen Incompetence, gain a -10 penalty to said roll per X.
+
+@@ 21 titulo
+Low Pain Tolerance
+
+@@ 22 par
+**+3 Trait Points** The character has a low threshold for pain, suffering a -10 penalty to resist the Shock Test inflicted by Wounds, as well as against any Willpower test to resist the effects of pain. Additionally, the passive Wound penalty is increased to -30 instead of -20.
+
+@@ 23 titulo
+Naive
+
+@@ 24 par
+**+2 Trait Points** The character lacks experience in certain settings. Whenever they see fit to do so, the GM can call for the character to make an Intelligence test in order to not misunderstand a certain social situation.
+
+@@ 25 titulo
+Oblivious
+
+@@ 26 par
+**+2 Trait Points** The character is often oblivious to danger. The character suffers a -20 on Perception based tests that would determine if the character is surprised by an enemy or not.
+
+@@ 27 titulo
+Social Stigma (X)
+
+@@ 28 par
+**+1 Trait Points** The character suffers from a stigma (chosen when the trait is gained) in certain social situations. They suffer a -10 penalty to socially related tests in these situations. The character may have multiple instances of this trait for different stigmas.

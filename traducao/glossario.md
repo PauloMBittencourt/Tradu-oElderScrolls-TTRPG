@@ -1,0 +1,282 @@
+# Glossário: UESRPG 3e (v4) → português
+
+Proposta para o autor aprovar. Toda página traduzida usa exatamente estes termos. Termo novo entra aqui antes de entrar na tradução.
+
+Regras:
+- Nomes de lugares seguem o `CLAUDE.md` (Orlacéu, Cyrodília, Ventálva, Malhocaído, Alhure, Valenverde, Ilhas do Solstício, Pântano Negro, Alta Rocha).
+- Nomes de raças e de subtipos khajiit ficam no original (Altmer, Ohmes-Raht, Pahmar...). Exceções já usadas no livro: Bretão, Imperial, Nórdico, Redguard, Argoniano.
+- Siglas de regra ficam em português quando a palavra muda (PV, PM, PE); siglas de bônus seguem o atributo (BFo = Bônus de Força).
+
+## Características (Characteristics)
+
+| Original | Sigla | Português | Sigla |
+|---|---|---|---|
+| Strength | Str | Força | For |
+| Endurance | End | Resistência | Res |
+| Agility | Ag | Agilidade | Agi |
+| Intelligence | Int | Inteligência | Int |
+| Willpower | Wp | Vontade | Von |
+| Perception | Prc | Percepção | Per |
+| Personality | Prs | Personalidade | Pre |
+| Luck | Lck | Sorte | Sor |
+| Characteristic Bonus: SB, EB, AB, IB, WB, PcB, PsB, LB | | Bônus: BFo, BRe, BAg, BIn, BVo, BPe, BPr, BSo | |
+| Score | | Valor | |
+| Characteristic Baseline | | Atributos Básicos | |
+| Favored Characteristics | | Características Favoritas | |
+
+## Atributos (Attributes)
+
+| Original | Português |
+|---|---|
+| Health Points (HP) | Pontos de Vida (PV) |
+| Wound Threshold (WT) | Limiar de Ferimento (LF) |
+| Stamina Points (SP) | Pontos de Vigor (PVg) |
+| Magicka Points (MP) | Pontos de Magicka (PM) |
+| Linguistics | Línguas |
+| Initiative Rating (IR) | Iniciativa (IN) |
+| Size Category | Categoria de Tamanho |
+| Speed | Deslocamento |
+| Carry Rating (CR) | Capacidade de Carga (CC) |
+| Action Points (AP) | Pontos de Ação (PA) |
+| Luck Points (LP) | Pontos de Sorte (PS) |
+| Lucky / Unlucky Numbers | Números da Sorte / do Azar |
+| Experience Points (XP) | Pontos de Experiência (XP) |
+| Encumbrance (ENC) / Encumbrance Value | Carga (CAR) / Valor de Carga |
+| Player Character (PC) | Personagem do Jogador (PJ) |
+| Armor Rating (AR) | Proteção (AR) |
+
+## Testes
+
+| Original | Português |
+|---|---|
+| Test | Teste |
+| Degree of Success / Failure (DoS / DoF) | Grau de Sucesso / Fracasso (GS / GF) |
+| Critical Success / Failure | Sucesso / Fracasso Crítico |
+| Target Number (TN) | Número-Alvo (NA) |
+| Modifier / Bonus / Penalty | Modificador / Bônus / Penalidade |
+| Difficulty | Dificuldade |
+| Effortless / Simple / Easy / Ordinary / Average | Sem Esforço / Simples / Fácil / Comum / Média |
+| Challenging / Difficult / Hard / Very Hard | Desafiadora / Difícil / Árdua / Muito Árdua |
+| Characteristic Test / Skill Test | Teste de Característica / Teste de Perícia |
+| Standard / Simple / Opposed / Extended / Group Test | Teste Padrão / Simples / Resistido / Estendido / em Grupo |
+| Teamwork | Trabalho em Equipe |
+| Limited Skill Test | Teste de Perícia Limitado |
+| Burning Luck | Queimar Sorte |
+| Game Master (GM) | Mestre |
+| Luck Test | Teste de Sorte |
+| Non-Player Character (NPC) | Personagem do Mestre (PdM) |
+
+## Perícias (Skills)
+
+| Original | Português |
+|---|---|
+| Skill Rank | Grau de Perícia |
+| Untrained / Novice / Apprentice / Journeyman / Adept / Expert / Master | Destreinado / Novato / Aprendiz / Oficial / Adepto / Perito / Mestre |
+| Governing Characteristics | Características Regentes |
+| Specialization | Especialização |
+| Acrobatics | Acrobacia |
+| Alchemy | Alquimia |
+| Athletics | Atletismo |
+| Combat Style [Field] | Estilo de Combate [Campo] |
+| Command | Comando |
+| Commerce | Comércio |
+| Deceive | Enganação |
+| Enchant | Encantamento |
+| Evade | Esquiva |
+| Investigate | Investigação |
+| Logic | Lógica |
+| Lore | Conhecimento |
+| Navigate | Navegação |
+| Observe | Observação |
+| Persuade | Persuasão |
+| Profession [Field] | Ofício [Campo] |
+| Ride | Montaria |
+| Stealth | Furtividade |
+| Subterfuge | Subterfúgio |
+| Survival | Sobrevivência |
+| Alteration / Conjuration / Destruction / Illusion / Mysticism / Restoration | Alteração / Conjuração / Destruição / Ilusão / Misticismo / Restauração |
+
+## Talentos, traços e poderes
+
+| Original | Português |
+|---|---|
+| Necromancy | Necromancia |
+| Talent | Talento |
+| Trait | Traço |
+| Power | Poder |
+| Birthsign | Signo |
+| Bonds | Laços |
+| Dark Sight | Visão no Escuro |
+| Natural Weapons (Claws / Fangs) | Armas Naturais (Garras / Presas) |
+| Natural Toughness | Robustez Natural |
+| Power Well (X) | Poço de Poder (X) |
+| Quadruped | Quadrúpede |
+| Strong Jaws | Mandíbulas Fortes |
+| Catfall | Queda Felina |
+
+## Combate
+
+| Original | Português |
+|---|---|
+| Round / Turn | Rodada / Turno |
+| Surprise | Surpresa |
+| Primary / Secondary Action | Ação Principal / Secundária |
+| Reaction / Free Action / Special Action | Reação / Ação Livre / Ação Especial |
+| Attack | Atacar |
+| Disengage | Desengajar |
+| Cast Magic | Conjurar Magia |
+| Delay Turn | Adiar Turno |
+| Defensive Stance | Postura Defensiva |
+| Aim | Mirar |
+| Dash | Disparada |
+| Sprint | Corrida |
+| Hide | Esconder-se |
+| Ready Weapon / Drink Potion | Sacar Arma / Beber Poção |
+| Attack of Opportunity | Ataque de Oportunidade |
+| Block / Parry / Evade | Bloquear / Aparar / Esquivar |
+| Counter-Attack | Contra-Ataque |
+| Arise | Levantar-se |
+| Bash | Empurrão |
+| Blind Opponent | Cegar Oponente |
+| Disarm | Desarmar |
+| Feint | Finta |
+| Force Movement | Forçar Movimento |
+| Resist | Resistir |
+| Trip | Derrubar |
+| Grapple | Agarrão |
+| Hit Location | Local de Acerto |
+| Wound | Ferimento |
+| Slashing / Splitting / Crushing damage | dano Cortante / Fendente / Esmagamento |
+
+## Condições (Conditions)
+
+| Original | Português |
+|---|---|
+| Bleeding (X) | Sangrando (X) |
+| Blinded | Cego |
+| Burning (X) | Em Chamas (X) |
+| Chameleon (X) | Camaleão (X) |
+| Crippled Body Part | Membro Aleijado |
+| Dazed | Zonzo |
+| Deafened | Surdo |
+| Entangled | Enredado |
+| Fatigued | Fatigado |
+| Frenzied | Frenético |
+| Hidden | Escondido |
+| Immobilized | Imobilizado |
+| Invisible | Invisível |
+| Lost Body Part (Ear / Eye / Foot-Leg / Hand-Arm) | Membro Perdido (Orelha / Olho / Pé-Perna / Mão-Braço) |
+| Organ Damage | Dano a Órgão |
+| Muffled (X) | Abafado (X) |
+| Prone | Caído |
+| Paralyzed | Paralisado |
+| Restrained | Contido |
+| Silenced | Silenciado |
+| Slowed | Lento |
+| Stunned | Atordoado |
+| Unconscious | Inconsciente |
+
+## Vigor (gastos)
+
+| Original | Português |
+|---|---|
+| Stamina | Vigor |
+| Physical Exertion | Esforço Físico |
+| Power Draw | Puxada Forte |
+| Power Attack | Ataque Poderoso |
+| Power Block | Bloqueio Poderoso |
+| Heroic Action | Ação Heroica |
+| Block Rating (BR) | BR (fica a sigla) |
+
+## Descanso, viagem e carga
+
+| Original | Português |
+|---|---|
+| Long Rest / Short Rest | Descanso Longo / Curto |
+| Travel Pace | Ritmo de Viagem |
+| Exhaustion | Exaustão |
+| Encumbrance Levels | Níveis de Carga |
+| Fast / Normal / Slow (pace) | Rápido / Normal / Lento |
+| Minimal / Moderate / Severe / Crushing (encumbrance) | Mínima / Moderada / Severa / Esmagadora |
+| Test / Speed / Stamina Penalty | Penalidade em Testes / de Deslocamento / de Vigor (em tabela: Pen.) |
+
+## Línguas
+
+| Original | Português |
+|---|---|
+| Cyrodilic / Nordic / Daedric / Bretic / Orcish | Cyrodílico / Nórdico / Daédrico / Brético / Orc |
+| Reachfolk / Reach-tongue | Povo do Alcance / Língua do Alcance |
+| Aldmeri, Dunmeri, Bosmeri, Jel, Yoku, Ta'Agra, Dwemeris, Falmer, Ayleidoon, Dovahzul, Ehlnofex, Akaviri | ficam no original |
+| Common / Exotic | Comuns / Exóticas |
+
+## Avanço
+
+| Original | Português |
+|---|---|
+| Character Advancement | Avanço do Personagem |
+| Characteristic Advance | Avanço de Característica |
+| Specialization | Especialização |
+| Conventional / Unconventional Spell | Feitiço Convencional / Não Convencional |
+| Downtime | tempo livre |
+| Elite Advance | Avanço de Elite |
+
+## Livro e sistema
+
+| Original | Português |
+|---|---|
+| Core Rulebook | Livro Básico |
+| Rules Compendium | Compêndio de Regras |
+| The Elder Scrolls (os pergaminhos, na fala de personagem) | Pergaminhos Antigos |
+| Alternate Wounds (regra opcional) | Ferimentos Alternativos |
+| Shadow Magic | Magia das Sombras |
+| Blight disease | doença de praga |
+| Nomes de suplementos e livros (Player Handbook, Tamrielic Artifacts...) | ficam no original, em vermelho |
+
+## Raças, traços raciais e poderes (Cap. 2)
+
+| Original | Português |
+|---|---|
+| Characteristic Baseline (título de tabela) | Atributos Básicos dos X |
+| Core Races / Core Racial Variants / Expanded Races | Raças Principais / Variantes das Raças Principais / Raças Expandidas |
+| Khajiit Furstocks / Lunar Lattice | Linhagens Khajiit / Treliça Lunar |
+| Unglamoured / Glamour | Sem Encanto / Encanto |
+| Reachmen / Hagravens | Povo do Alcance / bruxas-corvo |
+| Ashlanders, Great Houses | Ashlanders (fica), Grandes Casas |
+| Crowns / Forebears / Warrior Wave | Coroas / Antepassados / Onda Guerreira |
+| Colovian / Nibenese | Coloviano / Nibenense |
+| Disease Resistance (X%) / Resistance (X, Y) / Immunity / Weakness | Resistência a Doenças / Resistência / Imunidade / Fraqueza |
+| Frost / Shock / Fire / Poison / Magic (dano) | Gelo / Choque / Fogo / Veneno / Magia |
+| Tough / Resilient / Vicious / Amphibious / Swimmer / Climber / Crawler / Regeneration | Robusto / Resiliente / Feroz / Anfíbio / Nadador / Escalador / Rastejante / Regeneração |
+| Telepathy / Tiny / Large | Telepatia / Minúsculo / Grande |
+| Silver-Scarred / Sun-Scarred / Weak Bones | Marcado pela Prata / Marcado pelo Sol / Ossos Fracos |
+| Spell Absorption / Stunted Magicka | Absorção de Feitiço / Magicka Atrofiada |
+| Adrenaline Rush / Akaviri Danger-Sense / Ancestor Guardian / The Calling | Surto de Adrenalina / Sentido de Perigo Akaviri / Guardião Ancestral / O Chamado |
+| Blessed Touch / Blessed Word / Mara's Gift / Moonshadow / Treasure Seeker / War Cry | Toque Abençoado / Palavra Abençoada / Dádiva de Mara / Sombra da Lua / Caçador de Tesouros / Grito de Guerra |
+| Shock Test / Panic Test / Horror Test | Teste de Choque / de Pânico / de Horror |
+| All Out Attack | Ataque Total |
+| Spell / Spell Level / Spellcasting Level | Feitiço / Nível do Feitiço / Nível de Conjuração |
+| Weapon qualities: Thrown / Reach | Arremesso / Alcance |
+| Profession [Smithing] / [Animal Training] / Animal Handling | Ofício [Ferraria] / [Adestramento] / Trato com Animais |
+
+## Signos
+
+| Original | Português |
+|---|---|
+| Warrior / Lady / Steed / Lord | O Guerreiro / A Dama / O Corcel / O Lorde |
+| Mage / Apprentice / Atronach (Golem) / Ritual | O Mago / O Aprendiz / O Atronach (Golem) / O Ritual |
+| Thief / Lover / Shadow / Tower / Serpent | O Ladrão / A Amante / A Sombra / A Torre / A Serpente |
+| Star-Cursed | Amaldiçoado pelas Estrelas (em tabela: Amaldiçoada) |
+| Guardian Constellation / Charges | Constelação Guardiã / Regidas |
+| Meses: Morning Star, Sun's Dawn, First Seed, Rain's Hand, Second Seed, Mid Year | Estrela da Manhã, Aurora do Sol, Primeira Semente, Mão da Chuva, Segunda Semente, Meio do Ano |
+| Sun's Height, Last Seed, Heartfire, Frostfall, Sun's Dusk, Evening Star | Auge do Sol, Última Semente, Fogo do Coração, Geada, Crepúsculo do Sol, Estrela da Tarde |
+
+## Criação de personagem
+
+| Original | Português |
+|---|---|
+| Campaign Power Level: Low / Medium / High / Legendary | Nível de Poder da Campanha: Baixo / Médio / Alto / Lendário |
+| Point Buy | Compra de Pontos |
+| Bonds / Exploit a Bond | Laços / Explorar um Laço |
+| Character Traits / Trait Points | Traços de Personagem / Pontos de Traço |
+| drakes (moeda) | drakes (fica) |
+| Nomes de personagem | ficam no original; só os rótulos são traduzidos |

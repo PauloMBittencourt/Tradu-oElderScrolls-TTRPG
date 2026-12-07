@@ -1,0 +1,717 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.945899963378906,
+    51.932647705078125,
+    51.87201690673828,
+    90.83515930175781
+   ],
+   [
+    52.338199615478516,
+    56.913002014160156,
+    301.48492431640625,
+    70.89399719238281
+   ],
+   [
+    52.14899826049805,
+    69.91300201416016,
+    299.17596435546875,
+    83.89399719238281
+   ],
+   [
+    36.0077018737793,
+    82.91300201416016,
+    299.53564453125,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    298.9891357421875,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    299.1893005371094,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.54498291015625,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    154.5800018310547,
+    148.8939971923828
+   ]
+  ],
+  "en": "Legendary heroes fill the history of the Elder Scrolls setting, but even the greatest heroes need to start somewhere. The world of Tamriel is a vast and diverse one, and there are an enormous number of potential characters a player may want to create. However there are some things that all characters have in common, and it is on this common ground that we can start to build up a new character.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    160.91299438476562,
+    299.3719177246094,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    184.70899963378906,
+    187.8939971923828
+   ]
+  ],
+  "en": "Character creation and advancement is accomplished through the use of experience points, or XP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    199.91299438476562,
+    299.471435546875,
+    213.8939971923828
+   ],
+   [
+    36.543399810791016,
+    212.91299438476562,
+    298.98504638671875,
+    226.8939971923828
+   ],
+   [
+    36.222198486328125,
+    225.91299438476562,
+    299.39495849609375,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.901611328125,
+    252.8939971923828
+   ],
+   [
+    36.277198791503906,
+    251.91299438476562,
+    299.41845703125,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    298.6300964355469,
+    278.8940124511719
+   ]
+  ],
+  "en": "Standard character creation is a five step process. It is necessary to go through these steps in the correct order, and it is recommended you read through this list before moving on in order to inform your future decisions. When you actually start building the character, write down the details from each step on a character sheet as you go along so you don’t lose track of things.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    290.3919982910156,
+    93.03520202636719,
+    304.3840026855469
+   ]
+  ],
+  "en": "Step 1: Race",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    303.9129943847656,
+    299.44427490234375,
+    317.8940124511719
+   ],
+   [
+    36.24420166015625,
+    316.9129943847656,
+    299.16619873046875,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.44622802734375,
+    343.8940124511719
+   ],
+   [
+    36.543399810791016,
+    342.9129943847656,
+    299.268310546875,
+    356.8940124511719
+   ],
+   [
+    36.0077018737793,
+    355.9129943847656,
+    299.26593017578125,
+    369.8940124511719
+   ],
+   [
+    36.299198150634766,
+    368.9129943847656,
+    298.97418212890625,
+    382.8940124511719
+   ],
+   [
+    36.277198791503906,
+    381.9129943847656,
+    299.5292663574219,
+    395.8940124511719
+   ],
+   [
+    36.222198486328125,
+    394.9129943847656,
+    298.6221923828125,
+    408.8940124511719
+   ]
+  ],
+  "en": "During this step you will choose your character’s race. In addition to the core playable races from the video games, we have also provided various races from the lore in this book. You should ask your GM which era the game is taking place in and which races are allowed for the campaign before you choose one for your character. Each race comes with their own characteristic baseline used to generate characteristics for members of that race, and many races have bonus powers, starting skills, or traits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    420.3919982910156,
+    187.9432373046875,
+    434.3840026855469
+   ]
+  ],
+  "en": "Step 2: Generate Characteristics",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    433.9129943847656,
+    299.0390930175781,
+    447.8940124511719
+   ],
+   [
+    36.45539855957031,
+    446.9129943847656,
+    299.10797119140625,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    299.447265625,
+    473.8940124511719
+   ],
+   [
+    36.222198486328125,
+    472.9129943847656,
+    141.09512329101562,
+    486.8940124511719
+   ]
+  ],
+  "en": "During this step you will get to choose your character’s favored characteristics and generate your characteristic scores using dice and the characteristic baseline appropriate to your choice of race in the previous step.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    498.3919982910156,
+    169.29281616210938,
+    512.3839721679688
+   ]
+  ],
+  "en": "Step 3: Determine Birthsign",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    511.9129943847656,
+    299.0923156738281,
+    525.8939819335938
+   ],
+   [
+    36.45539855957031,
+    524.9130249023438,
+    299.205810546875,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    299.30706787109375,
+    551.8939819335938
+   ],
+   [
+    36.45539855957031,
+    550.9130249023438,
+    301.4761962890625,
+    564.8939819335938
+   ],
+   [
+    36.222198486328125,
+    563.9130249023438,
+    299.0726623535156,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    115.98210906982422,
+    590.8939819335938
+   ]
+  ],
+  "en": "Next, you determine your character’s Birthsign, choosing the charge of the Warrior, Mage, or Thief and then rolling on the appropriate table. There is a chance during this step that the character will receive the Star-Cursed version of a sign instead, reflecting the threatening presence of the Serpent sign at the time of their birth.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    602.3920288085938,
+    205.22323608398438,
+    616.3839721679688
+   ]
+  ],
+  "en": "Step 4: Spend XP & Purchase Items",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    615.9130249023438,
+    299.4436340332031,
+    629.8939819335938
+   ],
+   [
+    36.277198791503906,
+    628.9130249023438,
+    299.2101745605469,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    187.29617309570312,
+    655.8939819335938
+   ]
+  ],
+  "en": "Next, you spend your remaining XP on any character advancements that you desire. Any XP remaining after this process is over is kept after character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    433.547119140625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 5: Finishing Touches",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    69.91300201416016,
+    578.6337280273438,
+    83.89399719238281
+   ],
+   [
+    315.2221984863281,
+    82.91300201416016,
+    578.6771240234375,
+    96.89399719238281
+   ],
+   [
+    315.0076904296875,
+    95.91300201416016,
+    578.4443359375,
+    109.89399719238281
+   ],
+   [
+    315.4554138183594,
+    108.91300201416016,
+    578.4325561523438,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.3994140625,
+    135.8939971923828
+   ],
+   [
+    315.4554138183594,
+    134.91299438476562,
+    522.6162719726562,
+    148.8939971923828
+   ]
+  ],
+  "en": "Finally, calculate your character’s attributes and finalize any remaining aspects of the character sheet. Characters also start with a budget of drakes which can be used in this step to purchase equipment and other items that the character will begin the game with. Once you’ve fleshed out your character and chosen your character’s bonds, you’re good to go!",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    160.39199829101562,
+    524.2901611328125,
+    174.38400268554688
+   ]
+  ],
+  "en": "Step 6: (Optional) Choose Character Traits",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1452941894531,
+    173.91299438476562,
+    578.5462646484375,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.4024658203125,
+    200.8939971923828
+   ],
+   [
+    315.4554138183594,
+    199.91299438476562,
+    578.1618041992188,
+    213.8939971923828
+   ],
+   [
+    315.2771911621094,
+    212.91299438476562,
+    415.3981018066406,
+    226.8939971923828
+   ]
+  ],
+  "en": "Your GM may instruct you to choose Character Traits from the section in this chapter of the same name. Here, you will choose positive and/or negative traits using a budget defined by the book/your GM.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1724853515625,
+    229.4199981689453,
+    502.58062744140625,
+    252.27999877929688
+   ]
+  ],
+  "en": "Optimizing Characters",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    264.9129943847656,
+    578.60693359375,
+    278.8940124511719
+   ],
+   [
+    314.94171142578125,
+    277.9129943847656,
+    578.4237060546875,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    578.7711181640625,
+    304.8940124511719
+   ],
+   [
+    315.4554138183594,
+    303.9129943847656,
+    496.27130126953125,
+    317.8940124511719
+   ]
+  ],
+  "en": "As you create your character, you may have questions about how you can make your character function well in the context of the game. This section will act as a guide during the character creation process to answer those questions.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    329.9129943847656,
+    578.1773681640625,
+    343.8940124511719
+   ],
+   [
+    315.2771911621094,
+    342.9129943847656,
+    578.5586547851562,
+    356.8940124511719
+   ],
+   [
+    315.25628662109375,
+    355.9129943847656,
+    578.1246337890625,
+    369.8940124511719
+   ],
+   [
+    315.4554138183594,
+    368.9129943847656,
+    578.6201782226562,
+    382.8940124511719
+   ],
+   [
+    315.24420166015625,
+    381.9129943847656,
+    580.4533081054688,
+    395.8940124511719
+   ],
+   [
+    314.9361877441406,
+    394.9129943847656,
+    578.7725219726562,
+    408.8940124511719
+   ],
+   [
+    315.0076904296875,
+    407.9129943847656,
+    578.5418701171875,
+    421.8940124511719
+   ],
+   [
+    315.25628662109375,
+    420.9129943847656,
+    578.222412109375,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    529.8091430664062,
+    447.8940124511719
+   ]
+  ],
+  "en": "One of the most important parts of this process is to gather as much information as possible, both from your GM and the other players. Even if your GM can’t give away particular details of the campaign, they should be able to give you a sense of the overall tone, as well as what kinds of skills will be important to have. It’s also important to talk to your fellow players, particularly while building your characters, so that you can make sure your party as a whole is capable of taking on a variety of challenges and that each member has an important job to do.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    459.3919982910156,
+    358.3726501464844,
+    473.3840026855469
+   ]
+  ],
+  "en": "Priorities",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    472.9129943847656,
+    578.8082275390625,
+    486.8940124511719
+   ],
+   [
+    314.94171142578125,
+    485.9129943847656,
+    578.6734008789062,
+    499.8940124511719
+   ],
+   [
+    315.24420166015625,
+    498.9129943847656,
+    577.9888305664062,
+    512.8939819335938
+   ],
+   [
+    315.54339599609375,
+    511.9129943847656,
+    578.3123168945312,
+    525.8939819335938
+   ],
+   [
+    314.94171142578125,
+    524.9130249023438,
+    578.4548950195312,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.423095703125,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    423.9264831542969,
+    564.8939819335938
+   ]
+  ],
+  "en": "When building your character it’s important to determine what your priorities are: what are your character’s most important traits, and how are you going to represent them within the system? You’re working with a limited budget of XP, and while you might have an idea of where you want the character to go in the future you’ll likely find that you have to focus on purchasing only the essentials at first.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    576.9130249023438,
+    578.391357421875,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    578.5322875976562,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    580.581298828125,
+    616.8939819335938
+   ],
+   [
+    313.95831298828125,
+    615.9130249023438,
+    578.3046875,
+    629.8939819335938
+   ],
+   [
+    315.189208984375,
+    628.9130249023438,
+    578.8809204101562,
+    642.8939819335938
+   ],
+   [
+    315.4664001464844,
+    641.9130249023438,
+    578.2703247070312,
+    655.8939819335938
+   ],
+   [
+    315.2221984863281,
+    654.9130249023438,
+    578.3301391601562,
+    668.8939819335938
+   ],
+   [
+    315.2991943359375,
+    667.9130249023438,
+    579.277099609375,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    574.7222290039062,
+    694.8939819335938
+   ]
+  ],
+  "en": "Magically oriented characters should ensure that they have enough Magicka Points to support the types of spells they want to cast, and a high enough Willpower to reliably cast them. The best way to increase one’s Magicka Points is through the use of the Power Well trait, a trait that increases the amount of one’s Magicka Points and that can be attained as both a racial bonus or through the use of certain Birthsigns. Though for some characters there may be no need for lots of magicka: a high Intelligence will suffice for an Alchemist or Enchanter.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ }
+]

@@ -1,0 +1,47 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Bosmer
+
+@@ 9 par
+Os Bosmer (ou Elfos da Floresta, como também são conhecidos) são uma raça de Mer da floresta, nativa da província de Valenverde. Na própria língua, chamam a si mesmos de Boiche, o “Povo da Seiva”, uma referência ao pacto com o Aedra Y’ffre. Como os outros elfos, os Bosmer vieram das Ilhas do Solstício; mas desprezaram o modo de vida rígido e formal dos ancestrais aldmeri e foram para o continente de Tamriel viver uma vida mais simples e despreocupada. Cronologicamente, a Primeira Era começa oficialmente quando os Bosmer se uniram sob o Rei Eplear, o primeiro da Dinastia Camoran. Os Bosmer são conhecidos em toda Tamriel como arqueiros competentes e mortais; há até boatos de que os Elfos da Floresta foram os primeiros a inventar o arco e usá-lo como arma.
+
+@@ 10 par
+Apesar do alto status que a maioria dos panteões mer dá a Auri-El, os Bosmer têm Y’ffre na mais alta estima. Primeiro dos Aedra a ajudar a estabilizar Nirn ao se tornar um osso da terra, Y’ffre ajudou os Elfos da Floresta a manter a sua forma na Era do Alvorecer. Gratos, os Bosmer aceitaram a sua proteção com um juramento conhecido como Pacto Verde, prometendo nunca comer nem ferir nenhuma planta que cresça em Valenverde (as plantas de fora da província não têm essa proteção). Por causa do juramento, os Bosmer nativos de Valenverde (e até alguns que saem de lá) são carnívoros, chegando ao canibalismo de vez em quando.
+
+@@ 11 centro
+**Atributos Básicos dos Bosmer**
+
+@@ 12 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 13 item
+**Resistência a Doenças (50%):** personagens com este traço têm chance de resistir a doenças. Sempre que o personagem for infectado por uma doença comum, role 1d100. Se o resultado for menor ou igual a 50, ele não contrai a doença.
+
+@@ 14 item
+**Resistência (Veneno, 1):** o personagem reduz em 1 todo dano de veneno recebido e ganha bônus de +10 nos testes para resistir a efeitos de veneno que não causam dano.
+
+@@ 15 item
+**(Racial) Arqueiros Natos:** os Bosmer somam arcos curtos a qualquer estilo de combate que usem, e isso não conta para os cinco tipos de equipamento treinados do estilo.
+
+@@ 16 item
+**(Racial) Língua das Feras:** os Bosmer falam com os animais e entendem o que eles dizem. Como isso funciona fica a critério do Mestre, mas recomendamos pedir um teste de Percepção quando o Bosmer encontrar a fala de um animal desconhecido, para saber se ele a entende e consegue responder. Além disso, o personagem ganha bônus de +20 em todos os testes de Ofício [Adestramento].

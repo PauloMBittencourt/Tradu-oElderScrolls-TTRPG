@@ -1,0 +1,62 @@
+@@ 1 par
+Heróis lendários enchem a história do cenário de The Elder Scrolls, mas até o maior dos heróis precisa começar em algum lugar. O mundo de Tamriel é vasto e diverso, e há um número enorme de personagens que um jogador pode querer criar. Ainda assim, há coisas que todo personagem tem em comum, e é sobre esse terreno comum que podemos começar a construir um personagem novo.
+
+@@ 2 par
+A criação e o avanço do personagem são feitos com pontos de experiência, ou XP.
+
+@@ 3 par
+A criação de personagem padrão tem cinco passos. É preciso seguir esses passos na ordem certa, e recomendamos ler a lista inteira antes de começar, para embasar as decisões futuras. Quando for de fato montar o personagem, anote os detalhes de cada passo na ficha à medida que avança, para não se perder.
+
+@@ 4 titulo
+Passo 1: Raça
+
+@@ 5 par
+Neste passo você escolhe a raça do personagem. Além das raças jogáveis principais dos videogames, este livro também traz várias raças da lore. Pergunte ao Mestre em que era o jogo se passa e quais raças são permitidas na campanha antes de escolher. Cada raça tem os próprios Atributos Básicos, usados para gerar as características dos seus membros, e muitas raças têm poderes bônus, perícias iniciais ou traços.
+
+@@ 6 titulo
+Passo 2: Gerar Características
+
+@@ 7 par
+Neste passo você escolhe as características favoritas do personagem e gera os valores de característica com dados e com os Atributos Básicos da raça escolhida no passo anterior.
+
+@@ 8 titulo
+Passo 3: Determinar o Signo
+
+@@ 9 par
+Em seguida, você determina o Signo do personagem, escolhendo a constelação regente do Guerreiro, do Mago ou do Ladrão e rolando na tabela correspondente. Neste passo, há uma chance de o personagem receber a versão Amaldiçoada pelas Estrelas de um signo, refletindo a presença ameaçadora da Serpente no momento do seu nascimento.
+
+@@ 10 titulo
+Passo 4: Gastar XP e Comprar Itens
+
+@@ 11 par
+Depois, você gasta o XP restante nos avanços de personagem que quiser. O XP que sobrar no fim desse processo fica guardado depois da criação do personagem.
+
+@@ 12 titulo
+Passo 5: Toques Finais
+
+@@ 13 par
+Por fim, calcule os atributos do personagem e finalize o que faltar na ficha. Os personagens também começam com uma verba em drakes, que pode ser usada neste passo para comprar o equipamento e os outros itens com que o personagem começa o jogo. Depois de dar corpo ao personagem e escolher os seus laços, está tudo pronto!
+
+@@ 14 titulo
+Passo 6: (Opcional) Escolher Traços de Personagem
+
+@@ 15 par
+O Mestre pode pedir que você escolha Traços de Personagem na seção de mesmo nome deste capítulo. Nela, você escolhe traços positivos e/ou negativos com uma verba definida pelo livro ou pelo Mestre.
+
+@@ 16 titulo
+Otimizando Personagens
+
+@@ 17 par
+Ao criar o personagem, você pode se perguntar como fazê-lo funcionar bem no contexto do jogo. Esta seção serve de guia durante a criação de personagem para responder a essas perguntas.
+
+@@ 18 par
+Uma das partes mais importantes do processo é reunir o máximo de informação possível, tanto do Mestre quanto dos outros jogadores. Mesmo que o Mestre não possa revelar detalhes da campanha, ele deve conseguir passar uma noção do tom geral e de quais perícias serão importantes. Também é importante conversar com os outros jogadores, principalmente enquanto montam os personagens, para garantir que o grupo como um todo consiga enfrentar desafios variados e que cada membro tenha um papel importante.
+
+@@ 19 titulo
+Prioridades
+
+@@ 20 par
+Ao montar o personagem, é importante definir as suas prioridades: quais são os traços mais importantes do personagem e como você vai representá-los no sistema? Você trabalha com uma verba limitada de XP e, mesmo que tenha uma ideia de aonde quer levar o personagem no futuro, provavelmente vai precisar comprar só o essencial no começo.
+
+@@ 21 par
+Personagens voltados à magia devem garantir Pontos de Magicka suficientes para o tipo de magia que querem conjurar e uma Vontade alta o bastante para conjurá-la com confiança. A melhor forma de aumentar os Pontos de Magicka é o traço Poço de Poder, que aumenta a quantidade de Pontos de Magicka e pode vir como bônus racial ou de certos Signos. Mas alguns personagens não precisam de muita magicka: uma Inteligência alta basta para um Alquimista ou um Encantador.

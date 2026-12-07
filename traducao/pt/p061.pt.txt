@@ -1,0 +1,11 @@
+@@ 1 par
+**Dádiva de Mara** O personagem pode pronunciar a palavra dos divinos por uma hora para remover um único ferimento e todos os seus efeitos (menos membros perdidos) **de si mesmo**. Isso também recupera PV iguais ao dano que causou o ferimento. O personagem pode queimar 2d6 de Sorte para que este poder também restaure membros perdidos. Ele precisa ficar parado durante todo o ritual. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 2 par
+**Sombra da Lua** O personagem tem uma forma simples e inata de magia das sombras. Este poder pode ser ativado uma vez por dia com a ação Conjurar Magia. O personagem fica Invisível por 18 segundos (3 rodadas). Pode gastar um Ponto de Sorte, ou queimar um de Sorte, para estender a duração em uma rodada (quantas vezes quiser). A invisibilidade se quebra se o personagem atacar e volta no começo da rodada seguinte, desde que ainda reste 1 rodada de duração. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 3 par
+**Caçador de Tesouros** O personagem tem jeito para achar tesouros e superar os obstáculos que os protegem. A qualquer momento, pode rolar de novo um teste de Subterfúgio fracassado para abrir uma fechadura ou desarmar uma armadilha, mas só uma vez por teste. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 4 par
+**Grito de Guerra** Os Nórdicos conseguem invocar uma forma muito simples do Thu’um e usá-la para assustar os inimigos na batalha. Como Ação Principal, soltam um poderoso grito de guerra que obriga todos os inimigos que o ouvem a fazer um teste de Pânico (+30). Quem passa no teste fica imune a este poder pelo resto do encontro. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.

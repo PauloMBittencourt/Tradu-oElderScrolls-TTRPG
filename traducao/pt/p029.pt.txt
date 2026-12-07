@@ -1,0 +1,47 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Argoniano
+
+@@ 9 par
+Os Argonianos são uma raça de humanoides reptilianos nativos do Pântano Negro, no sudeste de Tamriel. Em jel, a sua língua nativa, eles se chamam Saxhleel (“Povo da Raiz”), em sinal da reverência absoluta e da dependência que têm dos Hist, uma espécie de árvores sencientes que compartilham uma mente única e extremamente inteligente. O povo argoniano deve aos Hist toda a sua vida, cultura e forma, porque a seiva das árvores é o catalisador necessário para a metamorfose dos jovens argonianos na forma humanoide. Os Argonianos mais tradicionais também acreditam que os Hist guardam as suas almas e os reencarnam depois da morte.
+
+@@ 10 par
+Os Argonianos são naturalmente adaptados ao ambiente perigoso do Pântano Negro e resistentes à maioria das doenças e venenos. Graças aos Hist, também respiram debaixo d’água indefinidamente e têm uma resistência formidável a muitos tipos de dano. Na terra natal, costumam viver em aldeias desoladas e espalhadas ou nas ruínas de grandes cidades de pedra, restos dos Elfos e de outros habitantes extintos do Pântano Negro. Como os Hist são necessários ao seu modo de vida, a maioria raramente sai do Pântano Negro por vontade própria; mas alguns abandonam a sociedade argoniana e partem para o mundo como aventureiros e trabalhadores contratados. Infelizmente, outros são às vezes arrancados do Pântano Negro por escravistas e vendidos como propriedade por toda Tamriel.
+
+@@ 11 centro
+**Atributos Básicos dos Argonianos**
+
+@@ 12 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 13 item
+**Resistência a Doenças (75%):** personagens com este traço têm chance de resistir a doenças. Sempre que o personagem for infectado por uma doença comum, role 1d100. Se o resultado for menor ou igual a 75, ele não contrai a doença.
+
+@@ 14 item
+**Imunidade (Veneno):** o personagem é imune aos efeitos de veneno.
+
+@@ 15 item
+**Anfíbio:** o personagem respira na água e ignora o limite que a perícia Atletismo impõe às suas rolagens de combate quando luta na água.
+
+@@ 16 item
+**(Racial) Inescrutável:** os Argonianos sofrem penalidade de -10 nos testes de Persuasão com quem não é argoniano. Em compensação, os testes de Observação para descobrir as suas intenções sofrem penalidade de -10.

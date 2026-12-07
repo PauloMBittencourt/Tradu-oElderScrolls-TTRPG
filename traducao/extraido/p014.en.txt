@@ -1,0 +1,38 @@
+@@ 1 titulo
+Extended Tests
+
+@@ 2 par
+Sometimes the GM may rule that a single task may require more than one test to achieve. An extended test is simply a series of one or more tests made by a character where each successful test adds to the character’s total degrees of success. Once their total reaches a threshold decided by the GM, they pass the test. This can be used to simulate tasks like breaking down a door.
+
+@@ 3 par
+Most extended tests are also performed under some sort of time pressure. With infinite time it is assumed the character could eventually complete the task. However, if the task has a time limit, then “failure” is simply represented by not achieving success in the allotted time.
+
+@@ 4 par
+*Example: An Imperial soldier is attempting to bash down a door to help their comrade on the other side who is beset by foes. The GM rules that this requires an extended test and that each Turn the soldier can make a Strength test to attempt to damage the door. The GM has decided that 10 degrees of success are necessary to overcome the door. On their first Turn the soldier succeeds with 5 degrees. On their second, they fail. On their first Turn of the second round they succeed with 3 degrees. And on their second Turn of the second round, they succeed with 4 degrees and finally smash the door down. Fortunately their ally is still alive, and at the start of the third round the soldier draws their sword and rushes into the room...*
+
+@@ 5 titulo
+Characteristic & Skill Tests
+
+@@ 6 par
+Until now, we have simplified the concept of tests. Characters are largely defined by their characteristics, which provide the base target number for almost all tests. Characters also have skills, which can affect different tests in certain circumstances. All tests (regardless of the test’s type) can be divided into two categories based on whether a characteristic or a skill is used to determine the target number.
+
+@@ 7 par
+{Characteristic Tests} are tests made with a target number based on one of a character’s characteristic scores and modified as appropriate for the difficulty of the test. These tests are used when a character is performing a task that does not require or benefit from specialized training and relies only on their natural abilities.
+
+@@ 8 par
+{Skill Tests} are tests made with a target number based on one of a character’s characteristic scores and their relevant skill level. Like characteristic tests, skill tests are also modified as appropriate for the difficulty of the test; unlike characteristic tests, skill tests also take into account a character’s skill at whatever task they are attempting. Skill tests are used when a task requires some form of specialized training or skill to perform well.
+
+@@ 9 par
+Each skill has an associated set of governing characteristics (listed in parenthesis next to the skill, typically) which are the characteristics upon which that skill relies. Typically the player chooses which characteristic to use, but the GM may require that they must use a particular one if they feel the circumstances dictate it. Once the governing characteristic has been determined, add the character’s skill bonus (equal to ten times their skill rank) and any other applicable modifiers to the characteristic score. If a character instead has no training in the skill, they suffer a -20 penalty in addition to any other applicable modifiers. This value is the target number for the skill test.
+
+@@ 10 par
+*Example: A thief attempts to leap delicately between two rooftops. The GM rules this requires an Acrobatics test of Challenging difficulty (-10). The thief has the Acrobatics (Str, Ag) skill trained to the Journeyman rank (+20). The player chooses Agility as the base characteristic for the test as it is higher than their Strength and better fits the task at hand. They apply a net +10 modifier to their Agility score of 43. They then roll a 37, which is a success (with 3 degrees) against their target number of 53.*
+
+@@ 11 titulo
+Limited Skill Tests
+
+@@ 12 par
+In some circumstances the GM may rule that a character’s skill in one area is limited by their lack of skill in another. For example, a character fighting while balancing on a moving surface is limited by their ability to balance themself properly. In these cases the character may not take advantage of any of their ranks in the primary skill that would exceed their ranks in the limiting one.
+
+@@ 13 par
+*Example: A smuggler is dueling with a pirate on the deck of a ship on the high seas. The ship is rocking heavily in the waves, and unfortunately for the smuggler they are not able to balance themselves well enough to fight to their full potential in this environment. Their Combat Style skill, normally rank 3 (+30), is treated as being rank 1 (+10) because that is their Acrobatics skill rank.*

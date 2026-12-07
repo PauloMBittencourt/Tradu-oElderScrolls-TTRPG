@@ -1,0 +1,89 @@
+@@ 1 titulo
+Core Racial Variants
+
+@@ 2 par
+Some exceptional members of certain races deviate from the norm due to extraordinary circumstances, which may be cultural, societal, or based on their place of origin.
+
+@@ 3 par
+Listed below are several Racial Variants that can be incorporated into a campaign with the GM’s permission. However, it’s essential to carefully consider them, as most of these may require the GM to pay extra attention to the cultural changes associated with these variants.
+
+@@ 4 titulo
+Bosmer: Unglamoured
+
+@@ 5 par
+In the days before the Green Pact, the Bosmer constantly shifted between numerous bestial forms, unable to control or maintain any single shape. With the assistance of Y’ffre, they eventually acquired the ability to adopt a consistent form, evolving into the Bosmer known today. Yet, their original wild nature remains, concealed but ever-present.
+
+@@ 6 par
+Most Bosmer show no visible traces of this primal state, their true forms obscured by the wild magic of Glamour. This Glamour, however, is unpredictable. Some Bosmer lack this protective magic, and it remains uncertain whether this absence is due to divine retribution from Y’ffre or merely misfortune.
+
+@@ 7 par
+These particular Bosmer manifest in various forms—part mer, part beast, satyrs, redcaps, boggles, and other creatures of folklore—all marked by entirely black eyes. Within Bosmer society, they are regarded with suspicion and caution. They’re seldom found beyond Valenwood’s borders, but those who venture out quickly realize the broader world is as wary of them as their own kin.
+
+@@ 8 par
+Creating an Unglamoured Bosmer follows the basic profile of standard Bosmer characters. However, they gain additional rules to depict their unique status as shape-shifting outliers:
+
+@@ 9 item
+**(Racial) One With the Wild:** Being more in touch with the world than their brethren, the Unglamoured have no trouble surviving in the wilderness. They receive a +10 bonus on all Survival tests and gain a +20 on all Survival tests relating to the traits chosen on their Wild Shape racial trait.
+
+@@ 10 item
+**(Racial) The Beast Within:** The Unglamoured are on the verge of the Wild Hunt, which can be seen and felt by others in their presence. As a result of this uncanny aura, Unglamoured receive a -10 penalty on all social skill tests and a -20 on all social skill tests involving other Bosmer.
+
+@@ 11 item
+**(Racial) Wild Shape:** During character creation, the Unglamoured must pick one trait associated with their wild shape:
+
+@@ 12 item
+Amphibious
+
+@@ 13 item
+Climber (AB x 2)
+
+@@ 14 item
+Crawler
+
+@@ 15 item
+Dark Sight
+
+@@ 16 item
+Natural Toughness (1)
+
+@@ 17 item
+Natural Weapons (Horns or Claws, 1d6 Slashing or Crushing, 1m)
+
+@@ 18 item
+Natural Weapons (Fangs, 1d4 Slashing, 1m) and Strong Jaws.
+
+@@ 19 item
+Quadruped
+
+@@ 20 item
+Regeneration (1)
+
+@@ 21 item
+Swimmer However, their altered form is also a curse. They must also select one weakness:
+
+@@ 22 item
+Silver-Scarred (2)
+
+@@ 23 item
+Sun-Scarred (2)
+
+@@ 24 item
+Weakness (Fire, 2)
+
+@@ 25 item
+Weak Bones(1)
+
+@@ 26 titulo
+Breton or Nord: Reachmen
+
+@@ 27 par
+Before the Nords conquest of The Reach, it was the home of a tribal people known as the Reachmen, men and women of mixed Breton and Nordic descent. Both Nords and Bretons perceive the Reachmen as Mongrels and bloody savages.
+
+@@ 28 par
+Worshipping what they call the “Old Gods,” taking part in blasphemous rituals, utilizing dark magicks and their general xenophobic nature makes them feared amongst those that oppose them. Their most ill-famed ritual is the rite of the vengeance, in which a Reachman has their heart replaced by a Briar seed, and infused with a spirit of vengeance to deliver terrible retribution upon those that stole away their ancestral lands as an undead avenger.
+
+@@ 29 par
+They revere and glorify the Hagravens as their cultural leaders, a practice that most of Tamriel considers to be foul, or simply plain wrong. For these reasons, the Reachmen are regarded by most to be a savage people, full of madmen and Daedra worshippers.
+
+@@ 30 par
+The Reachmen persistently and unrelentingly battle the Nords that rule over them, raiding their settlements when they can, and pillaging for the sake of causing chaos. Using the land to their advantage, and even the very spirits on their side, they battle to take back the Reach. Driven by revenge for the conquering of their lands, these men utilize whatever means necessary to drive out those that claim the Reach to be theirs.

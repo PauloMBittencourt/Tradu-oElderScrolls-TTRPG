@@ -1,0 +1,44 @@
+@@ 1 titulo
+Definindo um Personagem
+
+@@ 2 par
+Em termos de jogo, um personagem é um conjunto de valores e outras informações que ajudam a definir e representar com precisão um ser no cenário de The Elder Scrolls. O mesmo sistema também define as várias pessoas, monstros e outros seres que povoam o cenário. Daqui em diante, os personagens dos jogadores serão chamados de PJs, e os personagens do Mestre, de PdMs. Até monstros e outras criaturas são classificados como personagens! Os personagens, principalmente os PJs, se dividem em duas partes principais: o conceito e o perfil do personagem.
+
+@@ 3 titulo
+Conceito do Personagem
+
+@@ 4 par
+O conceito do personagem define quem ele é dentro do cenário do jogo. Pode ir de uma ideia simples na cabeça do jogador (um patife elegante que luta de rapieira!) a uma história de fundo detalhada, escrita antes do jogo começar. Por mais extenso que seja, todo personagem deve ter um conceito básico, até os PdMs que o Mestre cria para o grupo interagir.
+
+@@ 5 centro
+*“Quem... é você?”*
+
+@@ 6 centro
+*- Hadvar*
+
+@@ 7 titulo
+Perfil do Personagem
+
+@@ 8 par
+O perfil do personagem define quem ele é dentro das regras do jogo, com um conjunto de valores usados para resolver as muitas situações dramáticas em que o personagem pode se meter. Esses valores são o foco da maior parte das regras deste livro e também do resto desta seção. Todo perfil de personagem é formado pelos seguintes elementos:
+
+@@ 9 item
+**Características**: oito valores que representam as capacidades físicas e mentais gerais do personagem.
+
+@@ 10 item
+**Atributos**: valores derivados que medem capacidades mais específicas do personagem e os seus recursos atuais.
+
+@@ 11 item
+**Perícias**: um conjunto de categorias, cada uma com o seu grau, que refletem a capacidade do personagem de realizar certas ações.
+
+@@ 12 item
+**Talentos**: habilidades únicas que o personagem adquiriu com treinamento ou experiência.
+
+@@ 13 item
+**Traços**: regras que refletem fatos físicos inerentes ao personagem, habilidades que ele tem naturalmente ou características marcantes da sua personalidade.
+
+@@ 14 item
+**Magia:** o conjunto de todas as habilidades mágicas do personagem.
+
+@@ 15 par
+A principal forma de um personagem evoluir é acumular e gastar os {Pontos de Experiência} (XP) que o Mestre concede. Os jogadores podem gastar XP entre as sessões para melhorar ou mudar o perfil do personagem de várias formas.

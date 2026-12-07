@@ -1,0 +1,546 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    56.391998291015625,
+    63.492000579833984,
+    70.38400268554688
+   ]
+  ],
+  "en": "Timid",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    70.11100006103516,
+    102.20791625976562,
+    83.3219985961914
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    299.6797790527344,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.77667236328125,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    180.68186950683594,
+    122.89399719238281
+   ]
+  ],
+  "en": "**+3 Trait Points** The character is timid and scares easily. They suffer a -10 penalty on Willpower based tests to resist Panic tests or intimidation, and a -20 penalty on Horror tests.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    134.39199829101562,
+    58.032005310058594,
+    148.38400268554688
+   ]
+  ],
+  "en": "Ugly",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    148.11099243164062,
+    102.20791625976562,
+    161.32200622558594
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.82281494140625,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7872009277344,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    75.86400604248047,
+    200.8939971923828
+   ]
+  ],
+  "en": "**+2 Trait Points** The character is ugly and suffers a -10 penalty to any Personality based tests where their appearance plays a major role in the outcome.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    212.39199829101562,
+    164.96401977539062,
+    226.38400268554688
+   ]
+  ],
+  "en": "Weak Immune System (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    226.11099243164062,
+    125.53892517089844,
+    239.32200622558594
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.5028991699219,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7410583496094,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.8745422363281,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.7247619628906,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.88153076171875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.791015625,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    227.1997528076172,
+    330.8940124511719
+   ]
+  ],
+  "en": "**+1 Trait Point per X** The character suffers a -10 * X penalty to Endurance tests made to resist contracting diseases when exposed. If the character has the Disease Resistance trait, first subtract this value from the percentage on that trait. Any overflow is applied to the penalty. For example, if a character has Disease Resistance (25%) and they take this trait at a 3 X value, then they suffer a -5 penalty to their Endurance tests for resisting diseases.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    338.9360046386719,
+    181.54879760742188,
+    357.2239990234375
+   ]
+  ],
+  "en": "Severe Negative Traits",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    355.9129943847656,
+    299.9119873046875,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.6130065917969,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    297.0785827636719,
+    395.8940124511719
+   ]
+  ],
+  "en": "These negative traits follow the same rules as above, but the effects from picking one of these aren’t necessarily limited to just the gaining of Trait Points, so be sure to read each entry carefully.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    408.1109924316406,
+    299.689453125,
+    421.3219909667969
+   ],
+   [
+    36.0,
+    421.1109924316406,
+    299.7841796875,
+    434.3219909667969
+   ],
+   [
+    36.0,
+    434.1109924316406,
+    299.6358947753906,
+    447.3219909667969
+   ],
+   [
+    36.0,
+    447.1109924316406,
+    125.71600341796875,
+    460.3219909667969
+   ]
+  ],
+  "en": "**Choosing any of these traits should only be done after careful deliberation (from both player and GM), as they can greatly affect the tone and amount of work required by the GM by being implemented.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    56.391998291015625,
+    356.11199951171875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Amnesia",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    70.11100006103516,
+    381.2078857421875,
+    83.3219985961914
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    576.0001220703125,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.6650390625,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.566162109375,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    458.6468505859375,
+    135.8939971923828
+   ]
+  ],
+  "en": "**+5 Trait Points** The character has a gap in their memory, they cannot remember anything that happened during that time period. This is something that should be worked out with the GM, and should come back to haunt the character.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    147.39199829101562,
+    339.8759765625,
+    161.38400268554688
+   ]
+  ],
+  "en": "Blind",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    161.11099243164062,
+    381.2078857421875,
+    174.32200622558594
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.5067138671875,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    578.8829345703125,
+    200.8939971923828
+   ],
+   [
+    315.0,
+    199.91299438476562,
+    578.8400268554688,
+    213.8939971923828
+   ],
+   [
+    315.0,
+    212.91299438476562,
+    363.0480041503906,
+    226.8939971923828
+   ]
+  ],
+  "en": "**+4 Trait Points** Character has the Blinded condition while they have this trait. However, luck favors those who suffer, granting them a free reroll on any one test not related to their lacking sight once per session.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    238.39199829101562,
+    338.2200012207031,
+    252.38400268554688
+   ]
+  ],
+  "en": "Deaf",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    252.11099243164062,
+    381.2078857421875,
+    265.3219909667969
+   ],
+   [
+    315.0,
+    264.9129943847656,
+    578.7713012695312,
+    278.8940124511719
+   ],
+   [
+    315.0,
+    277.9129943847656,
+    578.8829345703125,
+    291.8940124511719
+   ],
+   [
+    315.0,
+    290.9129943847656,
+    578.7472534179688,
+    304.8940124511719
+   ],
+   [
+    315.0,
+    303.9129943847656,
+    363.0480041503906,
+    317.8940124511719
+   ]
+  ],
+  "en": "**+4 Trait Points** Character has the deafened condition while they have this trait. However, luck favors those who suffer, granting them a free reroll on any one test not related to their missing hearing once per session.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    329.3919982910156,
+    389.7947692871094,
+    343.3840026855469
+   ]
+  ],
+  "en": "Lingering Injury",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    343.1109924316406,
+    381.2078857421875,
+    356.3219909667969
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    578.5183715820312,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    578.6011962890625,
+    382.8940124511719
+   ],
+   [
+    315.0,
+    381.9129943847656,
+    578.7572631835938,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    578.927490234375,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.736083984375,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    575.9959106445312,
+    434.8940124511719
+   ]
+  ],
+  "en": "**+4 Trait Points** The character has an old injury that comes back to bug them at the worst times. The GM and the player should work out the specifics of the injury, and how it affects the character. However, living with a painful injury has made the character tough, granting 1 Stamina Point to the character as powering through exhaustion and pain is everyday life for the character.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    446.3919982910156,
+    372.45599365234375,
+    460.3840026855469
+   ]
+  ],
+  "en": "Star Cursed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    460.1109924316406,
+    381.2078857421875,
+    473.3219909667969
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    576.0001220703125,
+    486.8940124511719
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.5711059570312,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.7462158203125,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    353.66497802734375,
+    525.8939819335938
+   ]
+  ],
+  "en": "**+5 Trait Points** The character was born beneath an unlucky star and is considered to be ill-fated. Add 2 unlucky numbers to the character. Additionally, things simply tend to go horribly wrong in their presence.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ }
+]

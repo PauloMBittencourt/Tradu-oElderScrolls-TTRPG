@@ -1,0 +1,51 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Redguard
+
+@@ 9 par
+Os Redguards vêm do continente de Yokuda, muito a oeste de Tamriel. São mestres da espada renomados e ergueram em Yokuda um império que rivalizava com o de Tamriel. Depois de um desastre que destruiu a maior parte da sua terra natal, emigraram para o leste e desembarcaram em Malhocaído. Lá, a sociedade redguard se dividiu em dois grupos principais: os Antepassados, que vieram na Onda Guerreira para expurgar Malhocaído dos seus habitantes, e os Coroas, a classe alta que veio depois.
+
+@@ 10 par
+Os Redguards mantêm até hoje uma forte tradição de esgrima e de honra, embora a presença expressiva de piratas redguards sugira definições curiosas de honra. Os guerreiros redguards rendem mais com as suas famosas cimitarras, em geral uma só, com escudo (há também quem lute com duas cimitarras, os chamados “dervixes”). Preferem armaduras leves e tecido ao metal pesado, pela liberdade e rapidez de movimento. Os Redguards são fortes guerreiros individuais, mas é raro encontrar um que não faça parte de uma sociedade ou bando. São conhecidos pelo rígido código de ética no campo de batalha e preferem lutar com honra mesmo contra criaturas que consideram inferiores.
+
+@@ 11 centro
+**Atributos Básicos dos Redguards**
+
+@@ 12 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 13 item
+**Resistência a Doenças (75%):** personagens com este traço têm chance de resistir a doenças. Sempre que o personagem for infectado por uma doença comum, role 1d100. Se o resultado for menor ou igual a 75, ele não contrai a doença.
+
+@@ 14 item
+**Resistência (Veneno, 3):** o personagem reduz em 3 todo dano de veneno recebido e ganha bônus de +30 nos testes para resistir a efeitos de veneno que não causam dano.
+**Poderes** (veja a seção de Poderes, mais adiante neste capítulo)
+
+@@ 15 item
+Surto de Adrenalina
+
+@@ 16 par
+**Outros**
+
+@@ 17 item
+Na criação de personagem, os Redguards podem começar com uma perícia Estilo de Combate [Campo] treinada no grau Novato, de graça.

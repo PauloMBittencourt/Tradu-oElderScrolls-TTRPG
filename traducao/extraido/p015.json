@@ -1,0 +1,434 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    54.00001525878906,
+    210.8966064453125,
+    76.86001586914062
+   ]
+  ],
+  "en": "Defining a Character",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    95.91300201416016,
+    299.6054992675781,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.8712463378906,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.5782775878906,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7359313964844,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.7557067871094,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.44854736328125,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.70648193359375,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.7602844238281,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.7789001464844,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    107.2129135131836,
+    226.8939971923828
+   ]
+  ],
+  "en": "In game terms, a character is simply a collection of statistics and other information that help define and accurately represent a being in the Elder Scrolls setting. This same system is also used to define the various people, monsters, and other beings that populate the setting. From this point forward, the player characters will be referred to as PCs, while non-player characters will be referred to as NPCs. Even monsters and other creatures are classified as characters! Characters, particularly PCs, can be divided into two main parts: the character concept and the character profile.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    238.39199829101562,
+    125.81998443603516,
+    252.38400268554688
+   ]
+  ],
+  "en": "Character Concept",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    251.91299438476562,
+    299.9739074707031,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.75579833984375,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.6920166015625,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.5555419921875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.8580627441406,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.88623046875,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    190.8788604736328,
+    343.8940124511719
+   ]
+  ],
+  "en": "A character concept simply defines who the character is within the context of the game setting. This can range from a simple idea in a player’s head (a dashing rogue who fights with a rapier!) to an in depth back-story written before the game begins. However extensive it may be, all characters should have a basic concept associated with them, even the NPCs that the GM creates for the party to interact with.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    54.0,
+    369.8299865722656,
+    123.45909881591797,
+    382.3800048828125
+   ]
+  ],
+  "en": "*“Who... are you?”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    216.0,
+    382.8299865722656,
+    250.3000030517578,
+    395.3800048828125
+   ]
+  ],
+  "en": "*- Hadvar*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    56.391998291015625,
+    395.11083984375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Character Profile",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    69.91300201416016,
+    578.6835327148438,
+    83.89399719238281
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    578.790283203125,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.780029296875,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.7459106445312,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    578.7506103515625,
+    135.8939971923828
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    427.6499938964844,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    571.5718994140625,
+    161.8939971923828
+   ]
+  ],
+  "en": "A character profile defines who the character is within the context of the game rules, providing a suite of stats which can be used to resolve a variety of dramatic scenarios in which the character may find themselves. These values are the focus of the majority of the rules in this book, and will be the focus of the rest of this section as well. Each character profile is made up of the following elements:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    173.91299438476562,
+    578.78759765625,
+    187.8939971923828
+   ],
+   [
+    333.84490966796875,
+    186.91299438476562,
+    538.7496337890625,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Characteristics**: Eight values that represent the broad physical and mental capabilities of the character.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    199.91299438476562,
+    578.7683715820312,
+    213.8939971923828
+   ],
+   [
+    333.84490966796875,
+    212.91299438476562,
+    578.7970581054688,
+    226.8939971923828
+   ],
+   [
+    333.84490966796875,
+    225.91299438476562,
+    377.6689147949219,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Attributes**: Derived statistics that represent more specific measurements of a character capabilities and their current resources.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    238.91299438476562,
+    578.7817993164062,
+    252.8939971923828
+   ],
+   [
+    333.84490966796875,
+    251.91299438476562,
+    532.105712890625,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Skills**: A set of categories and associated ranks that reflect a character’s ability to perform certain actions.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    264.9129943847656,
+    578.6567993164062,
+    278.8940124511719
+   ],
+   [
+    333.84490966796875,
+    277.9129943847656,
+    509.7228698730469,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Talents**: A set of unique abilities the character has come to possess through training or experience.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    290.9129943847656,
+    578.7814331054688,
+    304.8940124511719
+   ],
+   [
+    333.84490966796875,
+    303.9129943847656,
+    576.0001220703125,
+    317.8940124511719
+   ],
+   [
+    333.84490966796875,
+    316.9129943847656,
+    470.4077453613281,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Traits**: Rules that reflect inherent physical facts about the character, certain abilities they naturally possess, or particular features of their personality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    329.9129943847656,
+    576.1680908203125,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Magic:** The set of all magical abilities the character possesses.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    355.9129943847656,
+    578.7804565429688,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    578.8010864257812,
+    382.8940124511719
+   ],
+   [
+    315.0,
+    381.9129943847656,
+    578.7520141601562,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    578.7229614257812,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    403.97900390625,
+    421.8940124511719
+   ]
+  ],
+  "en": "The primary means by which characters progress is through the accumulation and use of {Experience Points} (XP) awarded by the GM. XP can be spent by the players between game sessions in order to improve or change their character’s profile in a number of ways.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

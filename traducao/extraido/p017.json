@@ -1,0 +1,1316 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    58.88019943237305,
+    228.25987243652344,
+    78.37019348144531,
+    240.26988220214844
+   ]
+  ],
+  "en": "**Race**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    114.1603012084961,
+    222.25987243652344,
+    153.59030151367188,
+    234.26988220214844
+   ]
+  ],
+  "en": "**Language**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    175.28050231933594,
+    222.25987243652344,
+    222.9695281982422,
+    234.26988220214844
+   ]
+  ],
+  "en": "**Exotic Race**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    244.66029357910156,
+    222.25987243652344,
+    284.09033203125,
+    234.26988220214844
+   ]
+  ],
+  "en": "**Language**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    243.6841278076172,
+    72.56000518798828,
+    256.3941345214844
+   ]
+  ],
+  "en": "Imperial",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    243.6841278076172,
+    141.17001342773438,
+    256.3941345214844
+   ]
+  ],
+  "en": "Cyrodilic",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    243.6841278076172,
+    203.9500274658203,
+    256.3941345214844
+   ]
+  ],
+  "en": "Dwemer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    243.6841278076172,
+    275.0000305175781,
+    256.3941345214844
+   ]
+  ],
+  "en": "Dwemeris",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    258.9339904785156,
+    66.68000030517578,
+    271.6440124511719
+   ]
+  ],
+  "en": "Khajiit",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    258.9339904785156,
+    134.49000549316406,
+    271.6440124511719
+   ]
+  ],
+  "en": "Ta’Agra",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    258.9339904785156,
+    197.0600128173828,
+    271.6440124511719
+   ]
+  ],
+  "en": "Falmer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    258.9339904785156,
+    262.30999755859375,
+    271.6440124511719
+   ]
+  ],
+  "en": "Falmer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    274.1839904785156,
+    60.65999984741211,
+    286.8940124511719
+   ]
+  ],
+  "en": "Nord",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    274.1839904785156,
+    132.48001098632812,
+    286.8940124511719
+   ]
+  ],
+  "en": "Nordic",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    274.1839904785156,
+    198.69000244140625,
+    286.8940124511719
+   ]
+  ],
+  "en": "Daedra",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    274.1839904785156,
+    266.47003173828125,
+    286.8940124511719
+   ]
+  ],
+  "en": "Daedric",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    289.43389892578125,
+    66.91999816894531,
+    302.1439208984375
+   ]
+  ],
+  "en": "Altmer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    289.43389892578125,
+    136.76002502441406,
+    302.1439208984375
+   ]
+  ],
+  "en": "Aldmeri",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    289.43389892578125,
+    195.20001220703125,
+    302.1439208984375
+   ]
+  ],
+  "en": "Ayleid",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    289.43389892578125,
+    275.41998291015625,
+    302.1439208984375
+   ]
+  ],
+  "en": "Ayleidoon",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    304.68377685546875,
+    75.9800033569336,
+    317.393798828125
+   ]
+  ],
+  "en": "Argonian",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    304.68377685546875,
+    114.83000946044922,
+    317.393798828125
+   ]
+  ],
+  "en": "Jel",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 22
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    304.68377685546875,
+    200.11001586914062,
+    317.393798828125
+   ]
+  ],
+  "en": "Dragon",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 23
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    304.68377685546875,
+    272.94000244140625,
+    317.393798828125
+   ]
+  ],
+  "en": "Dovahzul",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 24
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    319.9336853027344,
+    73.19999694824219,
+    332.6437072753906
+   ]
+  ],
+  "en": "Dunmer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 25
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    319.9336853027344,
+    141.02001953125,
+    332.6437072753906
+   ]
+  ],
+  "en": "Dunmeri",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 26
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    319.9336853027344,
+    205.19000244140625,
+    332.6437072753906
+   ]
+  ],
+  "en": "Ehlnofey",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 27
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    319.9336853027344,
+    270.3799743652344,
+    332.6437072753906
+   ]
+  ],
+  "en": "Ehlnofex",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 28
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    335.18359375,
+    77.27000427246094,
+    347.89361572265625
+   ]
+  ],
+  "en": "Redguard",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 29
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    335.18359375,
+    124.8499984741211,
+    347.89361572265625
+   ]
+  ],
+  "en": "Yoku",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 30
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    335.18359375,
+    195.80001831054688,
+    347.89361572265625
+   ]
+  ],
+  "en": "Akavir",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 31
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    335.18359375,
+    263.6200256347656,
+    347.89361572265625
+   ]
+  ],
+  "en": "Akaviri",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 32
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    350.4334716796875,
+    69.29000091552734,
+    363.14349365234375
+   ]
+  ],
+  "en": "Bosmer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 33
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    350.4334716796875,
+    137.1100311279297,
+    363.14349365234375
+   ]
+  ],
+  "en": "Bosmeri",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 34
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5,
+    350.4334716796875,
+    209.02999877929688,
+    363.14349365234375
+   ]
+  ],
+  "en": "Reachfolk",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 35
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    235.75,
+    350.4334716796875,
+    289.1499938964844,
+    363.14349365234375
+   ]
+  ],
+  "en": "Reach-tongue",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 36
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    365.6833801269531,
+    66.29000091552734,
+    378.3934020996094
+   ]
+  ],
+  "en": "Breton",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 37
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    365.6833801269531,
+    128.0,
+    378.3934020996094
+   ]
+  ],
+  "en": "Bretic",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 38
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.0,
+    380.93328857421875,
+    72.15999603271484,
+    393.643310546875
+   ]
+  ],
+  "en": "Orsimer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 39
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    105.25,
+    380.93328857421875,
+    131.35000610351562,
+    393.643310546875
+   ]
+  ],
+  "en": "Orcish",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 40
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    52.85599899291992,
+    223.10032653808594,
+    71.51200103759766
+   ]
+  ],
+  "en": "Linguistics (IB - 2, to a maximum of 4 )",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 41
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    69.91300201416016,
+    299.9359436035156,
+    83.89399719238281
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    299.7673034667969,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.9075927734375,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7492370605469,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.76275634765625,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.659912109375,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.74359130859375,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.9227600097656,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    291.3760070800781,
+    187.8939971923828
+   ]
+  ],
+  "en": "A character’s Linguistics is equal to their Intelligence bonus minus two to a maximum of four and reflects the maximum number languages that they can start with at character creation. Every character starts with Cyrodilic, which is the common tongue around Tamriel and doesn’t count as one of the languages known from this attribute. One Exotic language counts as 2 languages known. Players should check in with their GM if they choose from the list of Exotic Languages. Additionally, GMs may expand this list of languages to fit setting of their game.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    142.8448944091797,
+    200.11099243164062,
+    190.1558837890625,
+    213.32200622558594
+   ]
+  ],
+  "en": "**Languages**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    49.210201263427734,
+    216.25987243652344,
+    90.44020080566406,
+    228.26988220214844
+   ]
+  ],
+  "en": "**Common**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 16777215,
+  "id": 44
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.0,
+    409.010009765625,
+    250.506591796875,
+    421.0199890136719
+   ],
+   [
+    54.0,
+    421.8299865722656,
+    277.1790466308594,
+    434.5400085449219
+   ],
+   [
+    54.0,
+    434.8299865722656,
+    274.70703125,
+    447.5400085449219
+   ],
+   [
+    54.0,
+    447.8299865722656,
+    279.21807861328125,
+    460.5400085449219
+   ],
+   [
+    54.0,
+    460.8299865722656,
+    281.2470397949219,
+    473.5400085449219
+   ],
+   [
+    54.0,
+    473.8299865722656,
+    115.5990982055664,
+    486.5400085449219
+   ]
+  ],
+  "en": "**Important Note: Languages and Your Character** Of all of the Attributes, Linguistics is the most malleable. Think about this formula and chart as a starting point; if what you end up with needs some tweaking to fit the idea you have for your character, consider discussing your ideas with your GM.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 45
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.0,
+    499.8299865722656,
+    276.4600524902344,
+    512.5399780273438
+   ],
+   [
+    54.0,
+    512.8300170898438,
+    261.8280029296875,
+    525.5399780273438
+   ],
+   [
+    54.0,
+    525.8300170898438,
+    185.86001586914062,
+    538.5399780273438
+   ]
+  ],
+  "en": "Throughout the course of the game, Characters that wish to pursue learning languages can do so. Please discuss with your GM on ways to do this.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 46
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    550.3920288085938,
+    194.00401306152344,
+    564.3839721679688
+   ]
+  ],
+  "en": "Initiative Rating (AB + IB + PcB)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 47
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    563.9130249023438,
+    297.00006103515625,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    299.7087097167969,
+    590.8939819335938
+   ],
+   [
+    36.0,
+    589.9130249023438,
+    299.7343444824219,
+    603.8939819335938
+   ],
+   [
+    36.0,
+    602.9130249023438,
+    78.82260131835938,
+    616.8939819335938
+   ]
+  ],
+  "en": "A character’s Initiative Rating (IR) is used when making initiative rolls and is equal to the sum of their Agility, Intelligence, and Perception bonuses. For information on initiative, see Combat (page 97).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 48
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    628.3920288085938,
+    209.91241455078125,
+    642.3839721679688
+   ]
+  ],
+  "en": "Size Category (Standard by default)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 49
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    641.9130249023438,
+    299.81231689453125,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    299.5034484863281,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    297.0000915527344,
+    681.8939819335938
+   ],
+   [
+    36.0,
+    680.9130249023438,
+    208.07188415527344,
+    694.8939819335938
+   ]
+  ],
+  "en": "A character’s Size Category reflects their physical size and the effects thereof. All roughly human sized characters are Standard size, but some characters can be larger or smaller. For information see Movement & Size in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 50
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    52.85599899291992,
+    423.6448059082031,
+    71.51200103759766
+   ]
+  ],
+  "en": "Speed (SB + [2 x AB])",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 51
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    69.91300201416016,
+    578.7250366210938,
+    83.89399719238281
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    578.8207397460938,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.5908813476562,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.5106201171875,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    578.7024536132812,
+    135.8939971923828
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    578.7645263671875,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    360.7270202636719,
+    161.8939971923828
+   ]
+  ],
+  "en": "A character’s Speed, equal to the sum of their Strength bonus and twice their Agility bonus, is a character’s movement ‘budget” for each combat round. Every meter that they move during a given round comes out of this total, and once a character has used all of their movement for the round they cannot voluntarily move any further. For information, see Movement & Size in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 52
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    169.8560028076172,
+    481.14208984375,
+    188.51199340820312
+   ]
+  ],
+  "en": "Carry Rating ([4 x SB] + [2 x EB])",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 53
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    186.91299438476562,
+    578.6099243164062,
+    200.8939971923828
+   ],
+   [
+    315.0,
+    199.91299438476562,
+    578.7427368164062,
+    213.8939971923828
+   ],
+   [
+    315.0,
+    212.91299438476562,
+    578.8710327148438,
+    226.8939971923828
+   ],
+   [
+    315.0,
+    225.91299438476562,
+    578.7615966796875,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    378.0179443359375,
+    252.8939971923828
+   ]
+  ],
+  "en": "A character’s Carry Rating (CR), equal to the sum of twice their Endurance bonus and quadruple their Strength bonus, provides a measure how much weight they can carry, lift, or push. For information, see Items & Encumbrance at the end of this chapter.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 54
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    264.3919982910156,
+    378.6348571777344,
+    278.3840026855469
+   ]
+  ],
+  "en": "Action Points",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 55
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    277.9129943847656,
+    578.7638549804688,
+    291.8940124511719
+   ],
+   [
+    315.0,
+    290.9129943847656,
+    576.0001220703125,
+    304.8940124511719
+   ],
+   [
+    315.0,
+    303.9129943847656,
+    578.723876953125,
+    317.8940124511719
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    397.2456970214844,
+    330.8940124511719
+   ]
+  ],
+  "en": "A character’s Action Points (AP) maximum determines how often a character can act in a combat round. Spent AP regenerates at the start of each new round. A character always has a maximum of **3 AP**.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 56
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    342.3919982910156,
+    395.9520263671875,
+    356.3840026855469
+   ]
+  ],
+  "en": "Luck Points (LB)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 57
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    355.9129943847656,
+    578.7471313476562,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    578.7484741210938,
+    382.8940124511719
+   ],
+   [
+    315.0,
+    381.9129943847656,
+    576.0000610351562,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    474.4210510253906,
+    408.8940124511719
+   ]
+  ],
+  "en": "A character’s Luck Point (LP) maximum is equal to their Luck Bonus. LP can be spent for a number of unique effects, and return to full at the start of each game session . For more information, see Luck later in this chapter.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 58
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    420.3919982910156,
+    432.2147521972656,
+    434.3840026855469
+   ]
+  ],
+  "en": "Lucky/Unlucky Numbers",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 59
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    433.9129943847656,
+    578.8118286132812,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    578.6255493164062,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    576.0000610351562,
+    473.8940124511719
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    578.7130126953125,
+    486.8940124511719
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.8606567382812,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.7337646484375,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    578.7556762695312,
+    525.8939819335938
+   ],
+   [
+    315.0,
+    524.9130249023438,
+    578.9185791015625,
+    538.8939819335938
+   ],
+   [
+    315.0,
+    537.9130249023438,
+    499.4795227050781,
+    551.8939819335938
+   ]
+  ],
+  "en": "A character has a number of Lucky Numbers equal to their Luck bonus, and a number of Unlucky numbers equal to five minus their Luck bonus. These numbers determine when they critically succeed or critically fail, and are determined at character creation. If a character’s Luck bonus drops by one or more, then change one or more of their existing Lucky numbers (player’s choice as to which ones) into Unlucky numbers so that their total number of Lucky/Unlucky numbers remains the same. See Critical Successes & Failures for details.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 60
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    563.3920288085938,
+    399.5268249511719,
+    577.3839721679688
+   ]
+  ],
+  "en": "Experience Points",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 61
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    576.9130249023438,
+    578.7857666015625,
+    590.8939819335938
+   ],
+   [
+    315.0,
+    589.9130249023438,
+    578.6995239257812,
+    603.8939819335938
+   ],
+   [
+    315.0,
+    602.9130249023438,
+    545.2163696289062,
+    616.8939819335938
+   ]
+  ],
+  "en": "The character’s current amount of Experience Points (XP), which increase throughout a campaign, can be spent on advancements. See Character Advancement at the end of this chapter.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 62
+ }
+]

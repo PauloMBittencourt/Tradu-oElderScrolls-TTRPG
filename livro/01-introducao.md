@@ -8,7 +8,7 @@ O mundo deveria ter acabado.
 
 Estava escrito. Os antigos *Lâminas^T^(Blades)* o gravaram em pedra na Muralha de Alduin, e os próprios Pergaminhos Anciões o confirmavam: quando os dragões voltassem a cruzar os céus de *Orlacéu^T^(Skyrim)*, o Devorador de Mundos despertaria para engolir Nirn e encerrar o kalpa. Em 4E 201, o céu escureceu sobre Helgen e a profecia começou a se cumprir. Túmulos milenares se abriram, dragões renasceram dos próprios ossos, e a Voz voltou a trovejar sobre as montanhas.
 
-Mas o fim não veio. Um nórdico de antiga linhagem de Bruma ouviu o próprio sangue rugir com a alma dos dragões. Seu nome era ***Olarfknir***^A^, e ele perseguiu o Primogênito de Akatosh até os salões de Sovngarde, onde o derrubou diante dos heróis mortos.
+Mas o fim não veio. Um nórdico de antiga linhagem de Bruma ouviu o próprio sangue rugir com a alma dos dragões. Seu nome era ***Olarfknir***^A^, e os bardos cantam que ele venceu sozinho. Não venceu. Foram anos de guerra ao lado de um grupo de companheiros, até que em Skuldafn todos juntos abriram caminho entre vinte dragões e três Sacerdotes-Dragão. Só Olarfknir atravessou o portal, e em Sovngarde, ao lado de todos os heróis mortos, derrubou o Primogênito de Akatosh^A^.
 
 {{imageMaskCorner37,--offsetX:-5%,--offsetY:15%,--rotation:0
   ![dragons_returns](https://images.uesp.net/thumb/f/f2/SR-concept-Alduin_Attack.jpg/1200px-SR-concept-Alduin_Attack.jpg){height:540px,width:816px}
@@ -18,11 +18,11 @@ Mas o fim não veio. Um nórdico de antiga linhagem de Bruma ouviu o próprio sa
 
 O mundo sobreviveu. Os reinos, nem tanto.
 
-O Império, sangrado pela Grande Guerra e humilhado pelo *Concordato de Ouro-Branco*, perdeu Orlacéu para a espada dos *Tempesmanto^T^(Stormcloaks)*. Ulfric derrubou o General Tulius, cingiu a coroa de Alto Rei e, num gesto que nenhum bardo previu, depositou-a aos pés do Draconato^A^.
+Com Alduin morto, acabou a trégua que o Draconato tinha arrancado do Império e dos *Tempesmanto^T^(Stormcloaks)*. Olarfknir lutou com os seus, e a guerra durou poucas estações: Ulfric matou o General Tulius, legionários e Thalmor foram expulsos, e o Império, já sangrado pela Grande Guerra e humilhado pelo *Concordato de Ouro-Branco*, perdeu Orlacéu. A coroa de Alto Rei ficou com Ulfric^A^.
 
-De *Marcha Branca^T^(Whiterun)*, Olarfknir expulsou legionários e Thalmor, mas não conseguiu deter o ódio que veio depois. A caça aos Thalmor virou caça a todo *Mer*. Os elfos se levantaram na **Revolta das Orelhas Pontudas** e, vencidos, sumiram em ruínas dwemer e florestas fechadas: os ***Refúgios Silenciosos***^A^.
+Então Olarfknir partiu sozinho para Solstheim. Nos meses em que esteve fora, a caça aos Thalmor virou caça a todo *Mer*, e os elfos responderam com a **Revolta das Orelhas Pontudas**^A^. Quando voltou, o Draconato pediu a coroa a Ulfric, com toda a educação de um bárbaro, e fez de *Marcha Branca^T^(Whiterun)* a capital, prometendo encerrar a perseguição. Os elfos que não confiaram na promessa se esconderam em ruínas dwemer e florestas fechadas: os ***Refúgios Silenciosos***^A^.
 
-Hoje é 4E 221. Os Pergaminhos se calaram^A^, e nenhuma profecia resta para dizer o que vem a seguir. O que vier agora, ninguém leu antes.
+Hoje é 4E 221.
 
 {{note
 ##### Tamriel em 4E 221
@@ -45,9 +45,9 @@ No coração do continente fica Cyrodília, terra das florestas de Colóvia, das
 Ao noroeste, a *Alta Rocha^T^(High Rock)* dos Bretões é um mosaico de reinos rivais, como Daggerfall e Wayrest, que só concordam em duas coisas: desconfiar uns dos outros e manter a bandeira imperial hasteada. É tudo o que sobrou ao trono.
 
 ### Os Reinos Livres
-Ao norte, além das Montanhas Jerall, Orlacéu jurou lealdade a um Alto Rei Draconato em Marcha Branca. A independência ainda tem gosto de sangue: no oeste os Mer são tolerados; no leste, mal sobrevivem^A^.
+Ao norte, além das Montanhas Jerall, Orlacéu jurou lealdade a um Alto Rei Draconato em Marcha Branca. A independência ainda tem gosto de sangue: no oeste os Mer são tolerados; no leste, o preconceito ainda manda^A^.
 
-No oeste, *Malhocaído^T^(Hammerfell)* expulsou o Domínio sozinho e não responde a ninguém. Os Predecessores dominam os portos, as Coroas guardam o deserto de Alik'r, e um Alto Elfo raramente cruza a fronteira vivo^A^.
+No oeste, *Malhocaído^T^(Hammerfell)* expulsou o Domínio sozinho e não responde a ninguém. Os Predecessores dominam os portos e as Coroas guardam o deserto de Alik'r.
 
 \column
 
@@ -56,9 +56,9 @@ A leste, *Ventálva^T^(Morrowind)* ainda tosse as cinzas do Ano Vermelho. Com *F
 
 
 ### O Domínio Aldmeri
-Nas *Ilhas do Solstício^T^(Summerset Isles)*, cidades de mármore e a torre de Crystal-Like-Law, em Alinor, abrigam os Thalmor, que governam no lugar dos antigos reis. Em *Valenverde^T^(Valenwood)*, onde a cidade-árvore de Falinesti, que caminhava com as estações, fincou raízes no fim da Terceira Era, os Bosmer guardam o Pacto Verde sob o olhar dos juízes altmer.
+Nas *Ilhas do Solstício^T^(Summerset Isles)*, cidades de mármore e a torre de Crystal-Like-Law, em Alinor, abrigam os Thalmor, que governam no lugar dos antigos reis. Em *Valenverde^T^(Valenwood)*, onde a cidade-árvore de Falinesti, que caminhava com as estações, fincou raízes no fim da Terceira Era, os Bosmer guardam o Pacto Verde.
 
-Em *Alhure^T^(Elsweyr)*, as savanas de Anequina e as selvas de Pellitine seguem as luas e o Mane, mas muitas cidades khajiit já pagam tributo aos Thalmor^A^.
+Em *Alhure^T^(Elsweyr)*, as savanas de Anequina e as selvas de Pellitine seguem as luas e o Mane, mas desde 4E 115 os dois reinos são clientes do Domínio e respondem aos Thalmor.
 
 {{imageMaskCorner17,--offsetX:0%,--offsetY:-36%,--rotation:0
   ![dragons_returns](https://images.uesp.net/thumb/f/f2/SR-concept-Alduin_Attack.jpg/1200px-SR-concept-Alduin_Attack.jpg){height:620px,width:930px}

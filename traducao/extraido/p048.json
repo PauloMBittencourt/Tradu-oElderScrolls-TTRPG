@@ -1,0 +1,570 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    54.00001525878906,
+    243.22610473632812,
+    76.86001586914062
+   ]
+  ],
+  "en": "Generate Characteristics",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    95.91300201416016,
+    297.0001525878906,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.9267578125,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    292.2966003417969,
+    135.8939971923828
+   ]
+  ],
+  "en": "During this step you will choose your character’s favored characteristics and then roll for your characteristic scores, using the characteristic baseline appropriate to your choice of race.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    147.39199829101562,
+    186.4307861328125,
+    161.38400268554688
+   ]
+  ],
+  "en": "Choose Favored Characteristics",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    160.91299438476562,
+    299.7469787597656,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7689208984375,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    297.0001220703125,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.96453857421875,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.7404479980469,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.77886962890625,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.9833679199219,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.6131591796875,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    265.1109924316406,
+    299.3766174316406,
+    278.3219909667969
+   ],
+   [
+    36.0,
+    278.1109924316406,
+    299.3636169433594,
+    291.3219909667969
+   ],
+   [
+    36.0,
+    291.1109924316406,
+    299.6369934082031,
+    304.3219909667969
+   ],
+   [
+    36.0,
+    304.1109924316406,
+    103.59500122070312,
+    317.3219909667969
+   ]
+  ],
+  "en": "Not all characteristics are created equal! Some characters excel in certain areas over others, beyond a simple difference in raw characteristic score. Favored Characteristics are those characteristics a character is naturally gifted in; improving those characteristics, or skills and abilities associated with them, is easier than usual. Each player can choose their character’s two favored characteristics (they must be different characteristics). before they generate their characteristic scores. **Learning and ranking skills (including specializations) or talents governed by a favored characteristic, or advancing that characteristic, costs 75% of the usual XP cost (round down to the nearest multiple of 5).**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    325.9360046386719,
+    224.1567840576172,
+    344.2239990234375
+   ]
+  ],
+  "en": "Rolling Characteristic Scores",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    342.9129943847656,
+    299.7635803222656,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.7469787597656,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    97.67701721191406,
+    382.8940124511719
+   ]
+  ],
+  "en": "Once you have chosen your two favored characteristics and have a characteristic baseline from your race, you can generate characteristics:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    381.9129943847656,
+    299.7499084472656,
+    395.8940124511719
+   ],
+   [
+    54.84489822387695,
+    394.9129943847656,
+    299.9378356933594,
+    408.8940124511719
+   ],
+   [
+    54.84489822387695,
+    407.9129943847656,
+    299.6791076660156,
+    421.8940124511719
+   ],
+   [
+    54.84489822387695,
+    420.9129943847656,
+    91.12290954589844,
+    434.8940124511719
+   ]
+  ],
+  "en": "Roll 2d10 seven times, and assign each roll to one of your Characteristics (excluding Luck). Add each roll to the assigned Characteristic score listed in your Characteristic baseline.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    433.9129943847656,
+    299.9192199707031,
+    447.8940124511719
+   ],
+   [
+    54.84489822387695,
+    446.9129943847656,
+    299.7043762207031,
+    460.8940124511719
+   ],
+   [
+    54.84489822387695,
+    460.1109924316406,
+    179.54969787597656,
+    473.3219909667969
+   ]
+  ],
+  "en": "Roll 2d10, add 30 to the result, and assign the resulting two digit value to your Luck score. **Luck cannot exceed 50 and cannot be advanced.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    472.9129943847656,
+    299.75,
+    486.8940124511719
+   ],
+   [
+    54.84489822387695,
+    485.9129943847656,
+    299.64996337890625,
+    499.8940124511719
+   ],
+   [
+    54.84489822387695,
+    498.9129943847656,
+    299.7010498046875,
+    512.8939819335938
+   ],
+   [
+    54.84489822387695,
+    511.9129943847656,
+    206.9077911376953,
+    525.8939819335938
+   ]
+  ],
+  "en": "If the GM allows it, you may reroll up to three of the sets of 2d10 from amongst the pool of rolls (but not the one for Luck) after all rolls are completed but before you assign the results. The new values are final.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.0,
+    551.8300170898438,
+    226.94720458984375,
+    564.5399780273438
+   ],
+   [
+    54.0,
+    564.8300170898438,
+    278.05908203125,
+    577.5399780273438
+   ],
+   [
+    54.0,
+    577.8300170898438,
+    281.23004150390625,
+    590.5399780273438
+   ],
+   [
+    54.0,
+    590.8300170898438,
+    261.8780822753906,
+    603.5399780273438
+   ],
+   [
+    54.0,
+    603.8300170898438,
+    279.1370544433594,
+    616.5399780273438
+   ],
+   [
+    54.0,
+    616.8300170898438,
+    193.5000457763672,
+    629.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule - Point Buy Characteristics** Instead of rolling for characteristics, with GM permission players can instead choose to distribute 80 points amongst their various characteristic scores (not including luck, which is rolled using the standard rule). No more than 20 points may go to one characteristic.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    654.9130249023438,
+    299.6894226074219,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    299.80499267578125,
+    681.8939819335938
+   ],
+   [
+    36.0,
+    680.9130249023438,
+    299.8659973144531,
+    694.8939819335938
+   ],
+   [
+    36.0,
+    693.9130249023438,
+    299.7705383300781,
+    707.8939819335938
+   ],
+   [
+    36.0,
+    706.9130249023438,
+    299.68768310546875,
+    720.8939819335938
+   ],
+   [
+    36.0,
+    719.9130249023438,
+    122.06291961669922,
+    733.8939819335938
+   ]
+  ],
+  "en": "For convenience, all of the characteristics are reprinted here. For more information see “Defining a Character” on page 15. Additionally, from this point onward throughout the process a player may choose to permanently reduce their character’s starting Luck score for certain benefits. These will be explained when they come up.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    394.9129943847656,
+    578.7665405273438,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.7031860351562,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    415.30908203125,
+    434.8940124511719
+   ]
+  ],
+  "en": "{Strength} (Str / SB) measures a character’s physical prowess and their ability to employ that prowess and push themselves to their physical limits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    446.9129943847656,
+    578.9053955078125,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    550.5628051757812,
+    473.8940124511719
+   ]
+  ],
+  "en": "{Endurance} (End / EB) measures a character’s physical health, stamina and toughness, and their resistance to damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    485.9129943847656,
+    578.7293701171875,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.8339233398438,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    376.2138977050781,
+    525.8939819335938
+   ]
+  ],
+  "en": "{Agility} (Ag / AB) measures a character’s physical speed, reflexes, and coordination, reflecting their overall ability to move quickly and gracefully.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    537.9130249023438,
+    578.7808227539062,
+    551.8939819335938
+   ],
+   [
+    315.0,
+    550.9130249023438,
+    578.8126831054688,
+    564.8939819335938
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    497.3690490722656,
+    577.8939819335938
+   ]
+  ],
+  "en": "{Intelligence} (Int / IB) measures a character’s mental prowess, problem solving, reasoning, ability to recall information, and understanding of the mysteries of magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    589.9130249023438,
+    578.7991943359375,
+    603.8939819335938
+   ],
+   [
+    315.0,
+    602.9130249023438,
+    557.074951171875,
+    616.8939819335938
+   ]
+  ],
+  "en": "{Willpower} (Wp / WB) measures a character’s mental control, resilience, and their ability to control and shape magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    628.9130249023438,
+    576.0001220703125,
+    642.8939819335938
+   ],
+   [
+    315.0,
+    641.9130249023438,
+    576.1524047851562,
+    655.8939819335938
+   ]
+  ],
+  "en": "{Perception} (Prc / PcB) measures a character’s physical awareness, as well as the accuracy of their “gut instincts” and intuition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    667.9130249023438,
+    578.7652587890625,
+    681.8939819335938
+   ],
+   [
+    315.0,
+    680.9130249023438,
+    500.49188232421875,
+    694.8939819335938
+   ]
+  ],
+  "en": "{Personality} (Prs / PsB) measures a character’s natural charisma, presence, expressiveness, and social abilities.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    706.9130249023438,
+    578.6005859375,
+    720.8939819335938
+   ],
+   [
+    315.0,
+    719.9130249023438,
+    565.0277099609375,
+    733.8939819335938
+   ]
+  ],
+  "en": "{Luck} (Lck / LkB) measures a character’s good fortune and how often events tend to go their way. See “Luck” in Chapter 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ }
+]

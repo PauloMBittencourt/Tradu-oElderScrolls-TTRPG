@@ -1,0 +1,1055 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.80120086669922,
+    450.2599182128906,
+    79.56119537353516,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.01460266113281,
+    450.2599182128906,
+    112.75460815429688,
+    462.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.61709594726562,
+    450.2599182128906,
+    140.70709228515625,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.21890258789062,
+    450.2599182128906,
+    172.5388946533203,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.53469848632812,
+    450.2599182128906,
+    204.564697265625,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.4364013671875,
+    450.2599182128906,
+    234.8964080810547,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.63540649414062,
+    450.2599182128906,
+    265.6353759765625,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    346.80120849609375,
+    385.2599182128906,
+    358.5611877441406,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    375.01458740234375,
+    385.2599182128906,
+    391.75457763671875,
+    397.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    408.6170959472656,
+    385.2599182128906,
+    419.70709228515625,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    439.218994140625,
+    385.2599182128906,
+    451.53900146484375,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    468.5347900390625,
+    385.2599182128906,
+    483.5647888183594,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    500.4364013671875,
+    385.2599182128906,
+    513.8963623046875,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    531.6353759765625,
+    385.2599182128906,
+    544.6353759765625,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    346.80120849609375,
+    619.2598876953125,
+    358.5611877441406,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    375.01458740234375,
+    619.2598876953125,
+    391.75457763671875,
+    631.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    408.6170959472656,
+    619.2598876953125,
+    419.70709228515625,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    439.218994140625,
+    619.2598876953125,
+    451.53900146484375,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    468.5347900390625,
+    619.2598876953125,
+    483.5647888183594,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    500.4364013671875,
+    619.2598876953125,
+    513.8963623046875,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    531.6353759765625,
+    619.2598876953125,
+    544.6353759765625,
+    631.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    179.44949340820312,
+    76.86001586914062
+   ]
+  ],
+  "en": "Khajiit Furstocks",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    95.91300201416016,
+    299.13653564453125,
+    109.89399719238281
+   ],
+   [
+    36.299198150634766,
+    108.91300201416016,
+    299.77001953125,
+    122.89399719238281
+   ],
+   [
+    35.84489822387695,
+    121.91300201416016,
+    299.32354736328125,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    300.2001647949219,
+    148.8939971923828
+   ],
+   [
+    36.0077018737793,
+    147.91299438476562,
+    299.6781005859375,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    301.37933349609375,
+    174.8939971923828
+   ],
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.4532775878906,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.35357666015625,
+    200.8939971923828
+   ],
+   [
+    36.543399810791016,
+    199.91299438476562,
+    134.35540771484375,
+    213.8939971923828
+   ]
+  ],
+  "en": "Khajiit are each subtly bound to the Lunar Lattice, a mysterious force entitled the Ja-Kha’jay in their native tongue. The Lunar Lattice determines the form a Khajiit assumes in life, according to the phases of Masser and Secunda at the time of their birth; while Khajiiti newborns appear incredibly similar to one another at birth, their future form becomes clear in a matter of weeks. This is due in part to the fact that, although born smaller than the children of either man or mer, the Khajiiti mature at a significantly faster rate.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    225.91299438476562,
+    299.18817138671875,
+    239.8939971923828
+   ],
+   [
+    36.11220169067383,
+    238.91299438476562,
+    299.4863586425781,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.2530212402344,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.5093994140625,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    299.35345458984375,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    298.98565673828125,
+    304.8940124511719
+   ],
+   [
+    36.25630187988281,
+    303.9129943847656,
+    299.283935546875,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    298.6934509277344,
+    330.8940124511719
+   ]
+  ],
+  "en": "Rules for playing Suthay-Raht characters can be found in the Core Races section on page 34. Below are the rules for creating Khajiit characters of the major remaining types. Some of the redundant variations have been left out, as well as a few types that would otherwise be incapable of communicating with others or about which we know nothing. Assuming you have the permission of your GM, treat these Khajiit just as you would any other race and follow the usual steps for character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    338.9360046386719,
+    67.66999816894531,
+    357.2239990234375
+   ]
+  ],
+  "en": "Alfiq",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    355.9129943847656,
+    301.2838439941406,
+    369.8940124511719
+   ],
+   [
+    36.543399810791016,
+    368.9129943847656,
+    301.521240234375,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.2809753417969,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.3410949707031,
+    408.8940124511719
+   ],
+   [
+    36.18920135498047,
+    407.9129943847656,
+    115.33311462402344,
+    421.8940124511719
+   ]
+  ],
+  "en": "A quadrupedal form of Khajiit, the Alfiq is, in many respects, similar to a common housecat. Although diminutive in form, the Alfiq retain the keen intelligence of the Khajiiti, having the ability to understand the spoken word of others, although unable to respond.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    108.19239807128906,
+    435.010009765625,
+    223.71142578125,
+    447.0199890136719
+   ]
+  ],
+  "en": "**Alfiq Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    485.9129943847656,
+    270.5820617675781,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    498.9129943847656,
+    299.26055908203125,
+    512.8939819335938
+   ],
+   [
+    55.0890998840332,
+    511.9129943847656,
+    299.1351318359375,
+    525.8939819335938
+   ],
+   [
+    54.852500915527344,
+    524.9130249023438,
+    157.93350219726562,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Dark Sight:** The Alfiq can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    299.6360778808594,
+    551.8939819335938
+   ],
+   [
+    55.0890007019043,
+    550.9130249023438,
+    299.3712158203125,
+    564.8939819335938
+   ],
+   [
+    55.0890007019043,
+    563.9130249023438,
+    201.71678161621094,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Quadruped:** The Alfiq moves up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    576.9130249023438,
+    299.4992980957031,
+    590.8939819335938
+   ],
+   [
+    54.24420166015625,
+    589.9130249023438,
+    299.42755126953125,
+    603.8939819335938
+   ],
+   [
+    52.99020004272461,
+    602.9130249023438,
+    102.44619750976562,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Telepathy (3):** The Alfiq can broadcast a complex sentence each round as a Free Action to all characters within WB*100m.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    629.1110229492188,
+    63.02920150756836,
+    642.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    299.3297119140625,
+    655.8939819335938
+   ],
+   [
+    55.0890007019043,
+    654.9130249023438,
+    115.01591491699219,
+    668.8939819335938
+   ]
+  ],
+  "en": "During character creation, the Alfiq may learn the Catfall talent for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    667.9130249023438,
+    299.36083984375,
+    681.8939819335938
+   ],
+   [
+    55.12200164794922,
+    680.9130249023438,
+    262.2926330566406,
+    694.8939819335938
+   ]
+  ],
+  "en": "Alfiq can purchase the Thought Caster talent without meeting any talent or characteristic prerequisites.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    299.0112609863281,
+    707.8939819335938
+   ],
+   [
+    55.38819885253906,
+    706.9130249023438,
+    299.6008605957031,
+    720.8939819335938
+   ],
+   [
+    55.31119918823242,
+    719.9130249023438,
+    158.8531036376953,
+    733.8939819335938
+   ]
+  ],
+  "en": "Alfiq are Tiny sized characters. Attempts to hit the Alfiq suffer a -20 penalty. However, the character’s Carry Rating and total HP are halved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    56.913002014160156,
+    577.1265869140625,
+    70.89399719238281
+   ],
+   [
+    334.089111328125,
+    69.91300201416016,
+    578.441650390625,
+    83.89399719238281
+   ],
+   [
+    334.3113098144531,
+    82.91300201416016,
+    578.61376953125,
+    96.89399719238281
+   ],
+   [
+    333.8800964355469,
+    95.91300201416016,
+    578.2066040039062,
+    109.89399719238281
+   ],
+   [
+    334.0902099609375,
+    108.91300201416016,
+    430.9233093261719,
+    122.89399719238281
+   ]
+  ],
+  "en": "The Alfiq cannot speak normally, and must communicate telepathically. Additionally, the Alfiq does not have opposable thumbs, and will suffer penalties to any tasks requiring fine motor skills or grip, such as using a weapon. This is left to GM arbitration.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.13800048828125,
+    299.9360046386719,
+    360.56201171875,
+    318.2239990234375
+   ]
+  ],
+  "en": "Cathay",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 37
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    316.9129943847656,
+    578.2064208984375,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.29736328125,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    554.383056640625,
+    356.8940124511719
+   ]
+  ],
+  "en": "The Cathay are similar to the Suthay-Raht in appearance and bi-pedalism, however possess greater stature and strength, and are often described by non-khajiit races as “jaguar-men.”",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    382.86041259765625,
+    370.010009765625,
+    507.43939208984375,
+    382.0199890136719
+   ]
+  ],
+  "en": "**Cathay Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    420.9129943847656,
+    549.5821533203125,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    433.9129943847656,
+    578.3359375,
+    447.8940124511719
+   ],
+   [
+    333.8525085449219,
+    446.9129943847656,
+    578.3652954101562,
+    460.8940124511719
+   ],
+   [
+    334.3111877441406,
+    459.9129943847656,
+    460.4812927246094,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Dark Sight:** The Cathay can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    473.1109924316406,
+    511.4364929199219,
+    486.3219909667969
+   ]
+  ],
+  "en": "**Natural Weapons (Claws; 1d6 Slashing)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.13800048828125,
+    494.9360046386719,
+    362.97802734375,
+    513.2239990234375
+   ]
+  ],
+  "en": "Ohmes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 43
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    511.9129943847656,
+    578.8827514648438,
+    525.8939819335938
+   ],
+   [
+    315.54339599609375,
+    524.9130249023438,
+    578.98876953125,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    578.16552734375,
+    551.8939819335938
+   ],
+   [
+    315.0902099609375,
+    550.9130249023438,
+    578.1798095703125,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.7813110351562,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    576.1433715820312,
+    590.8939819335938
+   ]
+  ],
+  "en": "Similar in many ways to the Bosmer, although generally of lesser stature. In order to avoid being mistaken as one of the Bosmer many Ohmes tattoo their faces to resemble a feline-aspect. The Ohmes is the most common form seen outside of the province of Elsweyr, taking advantage of other races’ preference to their appearance to serve in positions of ambassadorship and trade.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 44
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    382.83538818359375,
+    604.010009765625,
+    507.46435546875,
+    616.02001953125
+   ]
+  ],
+  "en": "**Ohmes Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 45
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    654.9130249023438,
+    549.5821533203125,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 46
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    667.9130249023438,
+    578.1737060546875,
+    681.8939819335938
+   ],
+   [
+    333.8525085449219,
+    680.9130249023438,
+    578.3652954101562,
+    694.8939819335938
+   ],
+   [
+    334.3111877441406,
+    693.9130249023438,
+    460.4812927246094,
+    707.8939819335938
+   ]
+  ],
+  "en": "**Dark Sight:** The Ohmes can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 47
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    707.1110229492188,
+    511.4364929199219,
+    720.322021484375
+   ]
+  ],
+  "en": "**Natural Weapons (Claws; 1d4 Slashing)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 48
+ }
+]

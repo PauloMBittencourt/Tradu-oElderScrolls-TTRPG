@@ -1,0 +1,56 @@
+@@ 1 titulo
+Tímido
+
+@@ 2 par
+**+3 Pontos de Traço** O personagem é tímido e se assusta fácil. Sofre penalidade de -10 nos testes de Vontade para resistir a Testes de Pânico ou a intimidação, e de -20 nos Testes de Horror.
+
+@@ 3 titulo
+Feio
+
+@@ 4 par
+**+2 Pontos de Traço** O personagem é feio e sofre penalidade de -10 em todo teste de Personalidade em que a aparência pese muito no resultado.
+
+@@ 5 titulo
+Imunidade Fraca (X)
+
+@@ 6 par
+**+1 Ponto de Traço por X** O personagem sofre penalidade de -10 x X nos testes de Resistência para não contrair doenças quando exposto. Se tiver o traço Resistência a Doenças, subtraia primeiro esse valor da porcentagem daquele traço e aplique o excedente à penalidade. Por exemplo, se o personagem tem Resistência a Doenças (25%) e pega este traço com X igual a 3, sofre penalidade de -5 nos testes de Resistência para resistir a doenças.
+
+@@ 7 titulo
+Traços Negativos Graves
+
+@@ 8 par
+Estes traços negativos seguem as mesmas regras acima, mas os seus efeitos não se limitam necessariamente a dar Pontos de Traço; leia cada um com atenção.
+
+@@ 9 par
+**Só escolha um destes traços depois de muita reflexão (do jogador e do Mestre), porque eles podem mudar muito o tom do jogo e o trabalho que o Mestre terá para aplicá-los.**
+
+@@ 10 titulo
+Amnésia
+
+@@ 11 par
+**+5 Pontos de Traço** O personagem tem uma lacuna na memória e não lembra de nada do que aconteceu nesse período. Isso deve ser combinado com o Mestre e deve voltar para assombrar o personagem.
+
+@@ 12 titulo
+Cego
+
+@@ 13 par
+**+4 Pontos de Traço** O personagem fica na condição Cego enquanto tiver este traço. Mas a sorte favorece quem sofre: uma vez por sessão, ele pode rolar de novo de graça um teste que não dependa da visão que lhe falta.
+
+@@ 14 titulo
+Surdo
+
+@@ 15 par
+**+4 Pontos de Traço** O personagem fica na condição Surdo enquanto tiver este traço. Mas a sorte favorece quem sofre: uma vez por sessão, ele pode rolar de novo de graça um teste que não dependa da audição que lhe falta.
+
+@@ 16 titulo
+Ferimento Crônico
+
+@@ 17 par
+**+4 Pontos de Traço** O personagem tem um ferimento antigo que volta a incomodar nas piores horas. O Mestre e o jogador devem combinar os detalhes do ferimento e como ele afeta o personagem. Mas viver com um ferimento doloroso o endureceu: ele ganha 1 Ponto de Vigor, porque superar o cansaço e a dor faz parte do seu dia a dia.
+
+@@ 18 titulo
+Amaldiçoado pelas Estrelas
+
+@@ 19 par
+**+5 Pontos de Traço** O personagem nasceu sob uma estrela azarada e é tido como malfadado. Some 2 números do azar ao personagem. Além disso, as coisas simplesmente tendem a dar terrivelmente errado perto dele.

@@ -1,0 +1,83 @@
+@@ 1 celula
+**Ritmo**
+
+@@ 2 celula
+**Velocidade**
+
+@@ 3 celula
+**Efeito**
+
+@@ 4 celula
+Rápido
+
+@@ 5 celula
+7 km/h / 56 km/dia
+
+@@ 6 celula
+-20 em Observação
+
+@@ 7 celula
+Normal
+
+@@ 8 celula
+5 km/h / 40 km/dia
+
+@@ 9 celula
+Lento
+
+@@ 10 celula
+3 km/h / 24 km/dia
+
+@@ 11 celula
+Pode se mover furtivamente
+
+@@ 12 titulo
+Descanso e Viagem
+
+@@ 13 par
+Esta seção traz as regras de como os personagens se recuperam descansando e de como conduzir viagens longas.
+
+@@ 14 titulo
+Descanso
+
+@@ 15 par
+Nas aventuras, os personagens muitas vezes passam longos períodos em ambientes e situações perigosas e costumam precisar de algum tempo para se recuperar depois. Uma forma de fazer isso é descansar. Há dois tipos de descanso: longo e curto.
+
+@@ 16 titulo
+Descanso Longo
+
+@@ 17 par
+Um descanso longo é um período de 8 horas sem atividade física pesada.
+
+@@ 18 par
+No fim de um descanso longo, o personagem remove níveis de fadiga/recupera PVg (removendo primeiro toda a fadiga) em quantidade igual ao seu bônus de Resistência, cura Pontos de Vida em quantidade igual ao seu bônus de Resistência (desde que não tenha ferimentos sem tratamento) e recupera todos os Pontos de Magicka que faltam. Muitos poderes também se renovam no fim de um descanso longo.
+
+@@ 19 par
+A cura natural dobra se o personagem se dedicar inteiramente a se curar ou se outra pessoa cuidar dele.
+
+@@ 20 par
+Um personagem não pode aproveitar mais de um descanso longo em 24 horas e precisa estar consciente no começo do descanso para ganhar os benefícios.
+
+@@ 21 titulo
+Descanso Curto
+
+@@ 22 par
+Um descanso curto é um período de uma hora sem atividade física pesada. No fim de um descanso curto, o personagem recupera um Ponto de Vigor **ou** remove um nível de fadiga. Além disso, recupera Pontos de Magicka iguais ao seu PM Máximo sem o dígito das unidades. Assim, se a Magicka Máxima de um personagem é 56, ele recupera 5 de Magicka.
+
+@@ 23 par
+O Mestre deve usar o bom senso para decidir com que frequência o grupo faz Descansos Curtos num mesmo dia.
+
+@@ 24 titulo
+Viagem
+
+@@ 25 par
+Aventureiros costumam ser andarilhos, que viajam longe por Tamriel em busca de fama e fortuna.
+
+@@ 26 titulo
+Ritmo de Viagem
+
+@@ 27 par
+Um personagem, ou um grupo, pode viajar em ritmo lento, normal ou rápido. Isso define a distância percorrida num certo tempo e o quanto a jornada cansa. **Personagens que atravessam terreno especialmente difícil viajam à metade da velocidade normal do seu ritmo.**
+
+@@ 28 centro
+**Ritmo de Viagem**

@@ -1,0 +1,71 @@
+@@ 1 par
+Making a Reachman follows the base profile of making any Breton or Nord character, representing the mixed blood that makes up their numbers, but replaces their usual Racial Traits, Powers, and any benefits listed as “Other” with the traits below:
+
+@@ 2 item
+**(Racial) Fury of the Old Gods:** The witch-men of the reach are blessed by the Old Gods with a righteous fury towards any and all invaders, and will not helm until every last one of them are dead at their feet. Any social interaction test except Intimidation with people not sympathetic with the Reachmen suffers a -10 penalty as their native language and culture is difficult for outsiders to interpret. However, the Reachmen gain a +10 bonus to all Combat Style tests made while Frenzied or using the All Out Attack action as they fight with the fervor of the Old Gods themselves.
+
+@@ 3 item
+**(Racial) Accustomed to the Profane:** The men and women of the reach are raised in tribal societies, surrounded by profane practices and dark rites, which has tempered their wills against the petty horrors of the world. They gain a +30 bonus to resist Panic Tests, and a +20 bonus to resist Horror Tests.
+
+@@ 4 par
+**Other Benefits**
+
+@@ 5 item
+During character creation, a Reachman may choose to begin with the Survival skill, or one of the traditional hedge magics (Alteration, Destruction, or Mysticism) trained to Novice rank for free.
+
+@@ 6 item
+Reachmen do not count as their parent race for the purpose of Elite Advances (example: Tongue advance for Nords), but can still take the Racial Talents of their parent race found later in this book.
+
+@@ 7 titulo
+Dunmer: Ashlanders
+
+@@ 8 par
+The Ashlanders of Morrowind isolate themselves from most of “modern” Dunmer society, and have become nomads that travel the wastes. They are very distrusting of outsiders, and are traditionalist in their way of life.
+
+@@ 9 par
+After the Tribunal rose to power directly following the Battle of Red Mountain, these Dunmer refused to accept the new Tribunal, believing that they betrayed and killed Lord Nerevar at the Battle of Red Mountain. They follow the traditional old ways of ancestor worship as well as worshipping Daedra, specifically Boethiah, Azura, and Mephala.
+
+@@ 10 par
+The Ashlanders were slowly forced into the most dangerous and inhospitable parts of Morrowind by the Great Houses. This, their nomadic lifestyle, and their clan based culture caused them to become more hardy and adaptable in the hot wilderness around the slopes of Red Mountain.
+
+@@ 11 par
+Making an Ashlander follows the base profile of making a Dunmer character, but gain the following Traits and bonuses to represent their harsher lifestyle:
+
+@@ 12 item
+**(Racial) Life in the Wasteland:** Ashlanders are adapted to life in the volcanic grasslands and deserts around Red Mountain, and as a result gain a +10 bonus on all Survival tests made in hot climates, and count their Resistance (Fire) trait as being one point higher while in these environments.
+
+@@ 13 item
+**(Racial) Pride and Prejudice:** Any social test except Intimidation made by or towards an Ashlander suffers a -10 penalty unless the other character is familiar with Ashlander customs and traditions. Additionally, Ashlander characters should keep in mind that most slights are resolved in their society by ritualized duels, often to first blood, but sometimes to the death if the perceived insult is grave enough to warrant it.
+
+@@ 14 par
+**Other Benefits**
+
+@@ 15 item
+During character creation, Ashlanders may choose to begin with the Survival skill trained to Novice rank for free, instead of Destruction.
+
+@@ 16 titulo
+Redguard: Crowns and Forebears
+
+@@ 17 par
+While Redguard society as a whole consists of a single race with no great bodily variation, a cultural divide between the Crowns and the Forebears split their people down the middle.
+
+@@ 18 par
+The people of the Crowns, the old nobility of Yokuda are a more aristocratic people, focusing on trade and positive relations, while the Forebears, also known as the Warrior Wave or Ra’Gada, were the common folk of Yokuda who invaded Hammerfell and made it theirs by the sword. In most games, the difference will not matter as most people aren’t affiliated with the politics between the two factions, but for the games where the difference matters, you can choose one of the following profile changes and apply it to the Redguard base profile.
+
+@@ 19 titulo
+Crowns
+
+@@ 20 item
+The character gains +1 Personality, and -2 Endurance.
+
+@@ 21 item
+The character replace Combat Style with Commerce or Persuade as their free starting skill.
+
+@@ 22 titulo
+Forebears
+
+@@ 23 item
+The character gains +1 Willpower, and -2 Personality.
+
+@@ 24 item
+The character picks one additional weapon for their Combat Style at character creation, but it must be a Sword or variant of a Sword such as a Sabre or Dagger.

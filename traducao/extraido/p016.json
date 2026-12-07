@@ -1,0 +1,736 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    52.93600082397461,
+    133.29440307617188,
+    71.51200103759766
+   ]
+  ],
+  "en": "Characteristics",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    69.91300201416016,
+    299.76837158203125,
+    83.89399719238281
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    299.5955505371094,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    297.0000305175781,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    226.80484008789062,
+    122.89399719238281
+   ]
+  ],
+  "en": "The eight {Characteristics} are values that define the broad physical and mental capabilities of each character. Characteristics have two pieces of information associated with them: the characteristic score, and the characteristic bonus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    134.91299438476562,
+    299.6129455566406,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.79986572265625,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.7359619140625,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    297.0001525878906,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.7198791503906,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.9588623046875,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.6904602050781,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.5592956542969,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    101.54901123046875,
+    252.8939971923828
+   ]
+  ],
+  "en": "A Characteristic’s {Score} is a numerical value representing that specific Characteristic. It has a minimum of zero, but there is no upper limit on its value. The scores tend to hover in the 35-45 range on average. Higher values are better. A given characteristic’s {Bonus} is a value equal to the tens digit of the associated characteristic score and is used for certain calculations where the full score is too large. Below is a list of all the characteristics that define a character, how they are abbreviated, and what they each represent.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    54.0,
+    278.8299865722656,
+    163.52810668945312,
+    291.3800048828125
+   ]
+  ],
+  "en": "*“Look at the muscles on you!”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    180.0,
+    291.8299865722656,
+    269.8800048828125,
+    304.3800048828125
+   ]
+  ],
+  "en": "*- The Cyrodilic Populace*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    329.9129943847656,
+    299.7662658691406,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.7016296386719,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    136.30902099609375,
+    369.8940124511719
+   ]
+  ],
+  "en": "{Strength} (Str / SB) measures a character’s physical prowess and their ability to employ that prowess and push themselves to their physical limits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    381.9129943847656,
+    299.90545654296875,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    271.5627136230469,
+    408.8940124511719
+   ]
+  ],
+  "en": "{Endurance} (End / EB) measures a character’s physical health, stamina and toughness, and their resistance to damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    420.9129943847656,
+    299.729248046875,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.8337097167969,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    97.21391296386719,
+    460.8940124511719
+   ]
+  ],
+  "en": "{Agility} (Ag / AB) measures a character’s physical speed, reflexes, and coordination, reflecting their overall ability to move quickly and gracefully.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    472.9129943847656,
+    299.78082275390625,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    299.8126525878906,
+    499.8940124511719
+   ],
+   [
+    36.0,
+    498.9129943847656,
+    218.3689727783203,
+    512.8939819335938
+   ]
+  ],
+  "en": "{Intelligence} (Int / IB) measures a character’s mental prowess, problem solving, reasoning, ability to recall information, and understanding of the mysteries of magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    524.9130249023438,
+    299.799072265625,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    278.07470703125,
+    551.8939819335938
+   ]
+  ],
+  "en": "{Willpower} (Wp / WB) measures a character’s mental control, resilience, and their ability to control and shape magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    563.9130249023438,
+    297.0000915527344,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    297.1524963378906,
+    590.8939819335938
+   ]
+  ],
+  "en": "{Perception} (Prc / PcB) measures a character’s physical awareness, as well as the accuracy of their “gut instincts” and intuition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    602.9130249023438,
+    299.7652893066406,
+    616.8939819335938
+   ],
+   [
+    36.0,
+    615.9130249023438,
+    221.49185180664062,
+    629.8939819335938
+   ]
+  ],
+  "en": "{Personality} (Prs / PsB) measures a character’s natural charisma, presence, expressiveness, and social abilities.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    641.9130249023438,
+    299.7564392089844,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    277.57977294921875,
+    668.8939819335938
+   ]
+  ],
+  "en": "{Luck} (Lck / LB) measures a character’s good fortune and how often events tend to go their way. See Luck in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    56.391998291015625,
+    426.3587951660156,
+    70.38400268554688
+   ]
+  ],
+  "en": "Favored Characteristics",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    69.91300201416016,
+    578.74609375,
+    83.89399719238281
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    578.7691650390625,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    576.0000610351562,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.964599609375,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    578.7202758789062,
+    135.8939971923828
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    578.6631469726562,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    578.8204956054688,
+    161.8939971923828
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.7251586914062,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.736083984375,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    424.967041015625,
+    200.8939971923828
+   ]
+  ],
+  "en": "Not all characteristics are created equal! Some characters excel in certain areas over others, beyond a simple difference in raw characteristic score. {Favored Characteristics} are those characteristics a character is naturally gifted in; improving those characteristics, or skills and abilities associated with them (including specializations), is easier than usual. Each PC has two favored characteristics. Advancing or learning skills or talents governed by a favored characteristic, or advancing that characteristic, costs 75% of the usual XP cost (round down to the nearest multiple of 5).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    208.93600463867188,
+    381.9280700683594,
+    227.51199340820312
+   ]
+  ],
+  "en": "Attributes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    225.91299438476562,
+    578.76708984375,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    578.92919921875,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    578.729736328125,
+    265.8940124511719
+   ],
+   [
+    315.0,
+    264.9129943847656,
+    578.9518432617188,
+    278.8940124511719
+   ],
+   [
+    315.0,
+    277.9129943847656,
+    578.8953857421875,
+    291.8940124511719
+   ]
+  ],
+  "en": "A character’s {Attributes} are statistics derived from a character’s characteristics that represent more specific measurements of a character’s capabilities. While characteristics reflect general aptitude in a certain area, attributes measure specific values with very precise meanings used for particular game mechanics.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    299.8559875488281,
+    462.2975158691406,
+    318.5119934082031
+   ]
+  ],
+  "en": "Health Points (Endurance / 2)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    316.9129943847656,
+    578.71337890625,
+    330.8940124511719
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    578.5833740234375,
+    343.8940124511719
+   ],
+   [
+    315.0,
+    342.9129943847656,
+    578.9639282226562,
+    356.8940124511719
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    578.8453369140625,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    512.93212890625,
+    382.8940124511719
+   ]
+  ],
+  "en": "A character’s Health Points (HP) maximum is equal to half their Endurance score (round up) and reflects how much damage they can withstand before they die. Damage that characters take reduce their current HP by the equivalent amount. For information, see Physical Health in Chapter 5.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    394.3919982910156,
+    488.3519592285156,
+    408.3840026855469
+   ]
+  ],
+  "en": "Wound Threshold (EB + SB + WB)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    407.9129943847656,
+    578.8491821289062,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    578.755859375,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    578.60400390625,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    530.2017822265625,
+    460.8940124511719
+   ]
+  ],
+  "en": "A character’s Wound Threshold (WT) is equal to the sum of their Endurance, Strength, and Willpower bonuses and reflects the amount of damage an attack must deal to wound the character. For information, see Physical Health in Chapter 5.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0,
+    474.010009765625,
+    494.16790771484375,
+    486.0199890136719
+   ],
+   [
+    333.0,
+    486.8299865722656,
+    547.5480346679688,
+    499.5400085449219
+   ],
+   [
+    333.0,
+    498.9129943847656,
+    553.0723266601562,
+    512.8939819335938
+   ],
+   [
+    333.0,
+    512.8300170898438,
+    502.2080078125,
+    525.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in Chapter 5, then your character will not have a Wound Threshold Attribute.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    537.3920288085938,
+    483.7320251464844,
+    551.3839721679688
+   ]
+  ],
+  "en": "Stamina Points (Endurance Bonus)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    550.9130249023438,
+    578.714111328125,
+    564.8939819335938
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    578.9497680664062,
+    577.8939819335938
+   ],
+   [
+    315.0,
+    576.9130249023438,
+    578.9584350585938,
+    590.8939819335938
+   ],
+   [
+    315.0,
+    589.9130249023438,
+    578.8057250976562,
+    603.8939819335938
+   ],
+   [
+    315.0,
+    602.9130249023438,
+    360.7270202636719,
+    616.8939819335938
+   ]
+  ],
+  "en": "A character’s Stamina Point (SP) maximum is equal to their Endurance bonus, though it may be modified in other ways. When characters fall below zero SP they gain a level of the fatigue condition. For information, see Physical Health in Chapter 5.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    628.3920288085938,
+    455.408447265625,
+    642.3839721679688
+   ]
+  ],
+  "en": "Magicka Points (Intelligence)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    641.9130249023438,
+    578.7250366210938,
+    655.8939819335938
+   ],
+   [
+    315.0,
+    654.9130249023438,
+    578.5994262695312,
+    668.8939819335938
+   ],
+   [
+    315.0,
+    667.9130249023438,
+    578.9295043945312,
+    681.8939819335938
+   ],
+   [
+    315.0,
+    680.9130249023438,
+    578.742919921875,
+    694.8939819335938
+   ],
+   [
+    315.0,
+    693.9130249023438,
+    357.9765930175781,
+    707.8939819335938
+   ]
+  ],
+  "en": "A character’s Magicka Points (MP) maximum, which is equal to their Intelligence score, is a measure of how much magical energy (known as magicka) the character is naturally able to draw upon from their reserves. For information, see Chapter 6: Magic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

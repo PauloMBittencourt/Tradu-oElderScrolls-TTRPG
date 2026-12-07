@@ -1,0 +1,418 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    275.0399169921875,
+    164.6046905517578,
+    297.89990234375
+   ]
+  ],
+  "en": "Expanded Races",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    316.9129943847656,
+    299.4829406738281,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.7029724121094,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.6098937988281,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.753662109375,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.96038818359375,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.90338134765625,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.7447814941406,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.7909851074219,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    247.4606170654297,
+    434.8940124511719
+   ]
+  ],
+  "en": "This section contains a set of rules for additional playable races. Some of these can be used in any campaign, while others only have a place in certain adventures. **When choosing a race from this section, always consult your GM first.** Depending on when and where your campaign is set, your GM may choose to prohibit the use of some or all of these races when you are creating a character. The relevant section for each race will provide some advice in this matter to help you and your GM decide if a certain type of character is appropriate.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    442.9360046386719,
+    145.6864013671875,
+    461.2239990234375
+   ]
+  ],
+  "en": "The Proto-Races",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    459.9129943847656,
+    299.90679931640625,
+    473.8940124511719
+   ],
+   [
+    36.0,
+    472.9129943847656,
+    299.9054260253906,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    299.7876892089844,
+    499.8940124511719
+   ],
+   [
+    36.0,
+    498.9129943847656,
+    299.76898193359375,
+    512.8939819335938
+   ],
+   [
+    36.0,
+    511.9129943847656,
+    296.9397277832031,
+    525.8939819335938
+   ],
+   [
+    36.0,
+    524.9130249023438,
+    299.7898864746094,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.74334716796875,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    299.7789001464844,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.927001953125,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    297.0000305175781,
+    590.8939819335938
+   ],
+   [
+    36.0,
+    589.9130249023438,
+    299.95196533203125,
+    603.8939819335938
+   ],
+   [
+    36.0,
+    602.9130249023438,
+    299.92364501953125,
+    616.8939819335938
+   ],
+   [
+    36.0,
+    615.9130249023438,
+    299.75469970703125,
+    629.8939819335938
+   ],
+   [
+    36.0,
+    628.9130249023438,
+    299.8912048339844,
+    642.8939819335938
+   ],
+   [
+    36.0,
+    641.9130249023438,
+    299.8646545410156,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    299.7466125488281,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    239.1567840576172,
+    681.8939819335938
+   ]
+  ],
+  "en": "Between the Aldmer, Atmorans, Nedes, Chimer, and others, there are a variety of races that can be classified as “proto-races:” ancestors of one or more of the “modern” peoples of Tamriel. Much of what we know about these races tends to come from myths and legends maintained by their descendants, and thus cannot be taken entirely at face value. On the other hand, the Elder Scrolls setting is a strange place, and more often than not myths have truth to them. Thus we have decided to leave it to individual groups to decide which of these interpretations is more appropriate to their campaign. Our general recommendation is to utilize the appropriate modern race as a template for their predecessors (Nords for Atmorans, Altmer for Aldmer, etc), making tweaks as appropriate. Groups that favor a more powerful vision of the ancestral races of Tamriel should feel free to tack on points and traits as they see fit, while groups looking for a more down to earth game should be able to get by just fine with the races found in the Core Rulebook.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    286.9360046386719,
+    361.9120178222656,
+    305.2239990234375
+   ]
+  ],
+  "en": "Ayleids",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    303.9129943847656,
+    578.7802124023438,
+    317.8940124511719
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    578.7557983398438,
+    330.8940124511719
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    578.7141723632812,
+    343.8940124511719
+   ],
+   [
+    315.0,
+    342.9129943847656,
+    578.9032592773438,
+    356.8940124511719
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    578.7362060546875,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    578.5941772460938,
+    382.8940124511719
+   ],
+   [
+    315.0,
+    381.9129943847656,
+    578.595703125,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    578.8818969726562,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.5552368164062,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    578.7174072265625,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    578.7460327148438,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    470.74798583984375,
+    460.8940124511719
+   ]
+  ],
+  "en": "The Ayleids were descendants of the Aldmer that emigrated to Cyrodiil (from Summerset Isle). At one point they controlled the entirety of what is now the Imperial Province of Cyrodiil, and enslaved the indigenous Cyrodilic and Nordic populations. These slaves were used in various ways- to build and maintain roads and temples and to drain fields. Some Ayleids are even said to have tortured slaves for amusement. During the Slave Rebellion of 1E 242 the nearby human kingdom of Skyrim lent help to their enslaved relatives in the Ayleid Empire, which played a part in the Ayleids being overthrown by the Slave Queen Alessia and her supporters, and the subsequent shift in power from Mer to Men on Tamriel.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    472.9129943847656,
+    578.5921630859375,
+    486.8940124511719
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.7691650390625,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.77294921875,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    578.8034057617188,
+    525.8939819335938
+   ],
+   [
+    315.0,
+    524.9130249023438,
+    578.7791137695312,
+    538.8939819335938
+   ],
+   [
+    315.0,
+    537.9130249023438,
+    578.5244140625,
+    551.8939819335938
+   ],
+   [
+    315.0,
+    550.9130249023438,
+    578.6802978515625,
+    564.8939819335938
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    578.9448852539062,
+    577.8939819335938
+   ],
+   [
+    315.0,
+    576.9130249023438,
+    578.7567138671875,
+    590.8939819335938
+   ],
+   [
+    315.0,
+    589.9130249023438,
+    578.6929321289062,
+    603.8939819335938
+   ],
+   [
+    315.0,
+    602.9130249023438,
+    578.5194702148438,
+    616.8939819335938
+   ],
+   [
+    315.0,
+    615.9130249023438,
+    408.31304931640625,
+    629.8939819335938
+   ]
+  ],
+  "en": "It also appears that Alessia’s rebellion coincided with a civil war within the Ayleid Empire which led to many rebel Ayleid lords joining forces and aiding her in her rebellion. Though the Ayleids would continue to have a presence in Cyrodiil for several hundred years more, they were never again a major military or political power. This event signaled the beginning of the Late Ayleid Period. Their greatest fortress, White Gold Tower, was turned into the Imperial Palace by Alessia and her descendants, and it remains so to this day. The last of the Ayleids who opposed Alessia held out at a village in the vicinity of modern day Bravil and it took Alessia’s forces, led by Bravillius Tasus, four attempts to finally defeat them.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    641.9130249023438,
+    578.6163330078125,
+    655.8939819335938
+   ],
+   [
+    315.0,
+    654.9130249023438,
+    578.7703247070312,
+    668.8939819335938
+   ],
+   [
+    315.0,
+    667.9130249023438,
+    352.86199951171875,
+    681.8939819335938
+   ]
+  ],
+  "en": "In 1E 393 the Alessian Order sacked the ancient Ayleid temple of Malada in their attempts to eradicate all Elven presence in Cyrodiil.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ }
+]

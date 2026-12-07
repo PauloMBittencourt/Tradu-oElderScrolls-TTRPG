@@ -1,0 +1,50 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Khajiit
+
+@@ 9 par
+Os Khajiit são uma raça de humanoides felinos nativa da província de Alhure, no sul de Tamriel. Na língua nativa, o ta’agra, a palavra Khajiit significa “andarilhos do deserto”, um epíteto adequado para uma raça nômade. Ao contrário das outras raças de Tamriel, há várias “linhagens” diferentes de Khajiit, de bípedes a quadrúpedes, do tamanho de tigres ao de gatos domésticos, e muitas no meio-termo. Algumas nem conseguem falar, enquanto outras mal se distinguem dos elfos. Tudo isso, e mais, é determinado pelas luas, o que as põe no centro da sociedade khajiit. Além de determinar a forma e as aptidões de cada Khajiit, as luas também são a base do seu sistema de governo.
+
+@@ 10 par
+A maioria dos Khajiit valoriza a agilidade e a astúcia acima da força bruta, porque são trunfos valiosos para sobreviver nos desertos áridos e nas selvas tropicais que eles chamam de lar. A aptidão acrobática natural, a inteligência e a agilidade sem igual fazem dos Khajiit excelentes guerrilheiros, aventureiros e ladrões.
+
+@@ 11 par
+Cada linhagem khajiit conta como uma raça própria, mas só os Suthay-Raht são apresentados aqui. As outras linhagens estão mais adiante neste capítulo.
+
+@@ 12 titulo
+Suthay-Raht
+
+@@ 13 par
+Parecidos em altura e porte com as raças humanas, os Suthay-Raht são uma das linhagens khajiit mais comuns. A pelagem vai do marrom-escuro e do laranja ao amarelo-claro, com ou sem listras e manchas. As outras raças muitas vezes chamam os Suthay-Raht de “Ja’Khajiit” (“filhote”), o que os Khajiit costumam achar estranho, já que esse título é um dos nomes que eles dão a Mehrunes Dagon.
+
+@@ 14 centro
+**Atributos Básicos dos Suthay-Raht**
+
+@@ 15 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 16 item
+**Visão no Escuro:** o personagem com este traço enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 17 item
+**Armas Naturais (Garras; 1d4; Cortante)**

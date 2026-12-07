@@ -1,0 +1,56 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Nord
+
+@@ 9 par
+The Nords are a race of tall, fair haired men hailing from Skyrim but found all along the coasts of Tamriel. Originating from the continent of Atmora, the Nords are a fierce and proud people, known for their natural aptitude as both warriors and seafarers. Possessing great physical strength and endurance, Nords also enjoy impressive resistance to magical frost and lightning. Natural conquerors, the warlike and enterprising spirit of the Nords has greatly influenced the history of Tamriel since their arrival from Atmora in the late Merethic Era, with their armies driving the Snow Elves into ruin and providing the strength and impetus to forge the first empires of man.
+
+@@ 10 par
+The Nords consider themselves the sons and daughters of Kyne, formed when the great Northern Winds broke upon the ground at the Throat of the World. As such, they consider their breath their very essence and some are able to channel their strength and power into their voices in magical shouts known as the Thu’um.
+
+@@ 11 par
+Honor and heroism are important virtues to a Nord, for they believe that an honorable life or a valiant death will grant them access to Sovngarde, Shor’s Hall. This belief makes Nords all but fearless in battle, making war with an energy and enthusiasm that terrifies their enemies. This leads many down the path of the warrior; consequently, most Nords encountered outside Skyrim pursue some martial enterprise, be it sellsword, brigand, or wandering adventurer.
+
+@@ 12 centro
+**Nord Characteristic Baseline**
+
+@@ 13 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 14 item
+**Tough (1):** Increase the character’s Wound Threshold by 1.
+
+@@ 15 item
+**Resistance (Frost, 2):** This character reduces all incoming frost damage by 2 and gains a +20 bonus to tests made to resist non-damaging frost/cold effects.
+
+@@ 16 item
+**Resistance (Shock, 1):** This character reduces all incoming shock damage by 1 and gains a +10 bonus to tests made to resist non-damaging shock effects.
+
+@@ 17 par
+**Powers** (see the Powers section later in the Chapter)
+
+@@ 18 item
+War Cry
+
+@@ 19 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds, replace the text for the Nord’s Tough trait with “Character gains a +10 bonus to Shock Tests”.

@@ -1,0 +1,62 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Dwemer
+
+@@ 9 par
+The Dwemer, the “people of the deep”, are a fabled “Lost Race” of Mer from Dwemereth, which mostly consisted of modern-day Morrowind, where they are believed to have been the most prolific, though they also had a strong presence in Hammerfell, High Rock, and Skyrim. Meric races use the term “Dwemer”, which translates to “Deep-Elves” or “Deep Folk”. Men commonly refer to them as Dwarves. The early history of the Dwemer is still clouded in mystery. There is no known story of their dissociation from the Aldmer, which must have occurred very early in Tamrielic history, as their society bore few correlations with that of the Altmer besides some similar legal principles. The Dwemer built elaborate underground cities near and beneath mountain ranges, including the Velothi Mountains and Red Mountain, and in the mountains of the isle Stros M’Kai.
+
+@@ 10 par
+Many misconceptions about them have abounded for centuries: scholars long thought that most Dwemer ruins which dotted Tamriel outside Morrowind were mere outposts and that there were few significant Dwemer settlements elsewhere until 1E 420. Their society consisted of free-thinking yet reclusive clans devoted to the secrets of science, engineering, and the arcane until they mysteriously disappeared around 1E 700.
+
+@@ 11 titulo
+Dwemer Player Characters
+
+@@ 12 par
+Below are the rules for creating Dwemer characters. Assuming you have the permission of your GM, treat the Dwemer just as you would any other race and follow the usual steps for character creation.
+
+@@ 13 centro
+**Dwemer Characteristic Baseline**
+
+@@ 14 par
+**Traits (**simplified: full rules can be found in Chapter 4)
+
+@@ 15 item
+**Power Well (5)**
+
+@@ 16 item
+**Weakness (Frost, 1):** The character increases all incoming frost damage by 1 after mitigation, and suffers a -10 penalty tests made to resist non-damaging frost effects. This trait can stack.
+
+@@ 17 par
+**Powers** (see the Powers section later in the Chapter)
+
+@@ 18 item
+The Calling
+
+@@ 19 par
+**Other**
+
+@@ 20 item
+Dwemer characters suffer a -10 penalty to Survival skill tests made while above ground.
+
+@@ 21 item
+During character creation, Dwemer characters may choose to begin with the Logic skill trained to Novice rank for free.

@@ -1,0 +1,143 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+**Str**
+
+@@ 9 celula
+**End**
+
+@@ 10 celula
+**Ag**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Wp**
+
+@@ 13 celula
+**Prc**
+
+@@ 14 celula
+**Prs**
+
+@@ 15 celula
+**Str**
+
+@@ 16 celula
+**End**
+
+@@ 17 celula
+**Ag**
+
+@@ 18 celula
+**Int**
+
+@@ 19 celula
+**Wp**
+
+@@ 20 celula
+**Prc**
+
+@@ 21 celula
+**Prs**
+
+@@ 22 titulo
+Khajiit Furstocks
+
+@@ 23 par
+Khajiit are each subtly bound to the Lunar Lattice, a mysterious force entitled the Ja-Kha’jay in their native tongue. The Lunar Lattice determines the form a Khajiit assumes in life, according to the phases of Masser and Secunda at the time of their birth; while Khajiiti newborns appear incredibly similar to one another at birth, their future form becomes clear in a matter of weeks. This is due in part to the fact that, although born smaller than the children of either man or mer, the Khajiiti mature at a significantly faster rate.
+
+@@ 24 par
+Rules for playing Suthay-Raht characters can be found in the Core Races section on page 34. Below are the rules for creating Khajiit characters of the major remaining types. Some of the redundant variations have been left out, as well as a few types that would otherwise be incapable of communicating with others or about which we know nothing. Assuming you have the permission of your GM, treat these Khajiit just as you would any other race and follow the usual steps for character creation.
+
+@@ 25 titulo
+Alfiq
+
+@@ 26 par
+A quadrupedal form of Khajiit, the Alfiq is, in many respects, similar to a common housecat. Although diminutive in form, the Alfiq retain the keen intelligence of the Khajiiti, having the ability to understand the spoken word of others, although unable to respond.
+
+@@ 27 centro
+**Alfiq Characteristic Baseline**
+
+@@ 28 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 29 item
+**Dark Sight:** The Alfiq can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 30 item
+**Quadruped:** The Alfiq moves up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.
+
+@@ 31 item
+**Telepathy (3):** The Alfiq can broadcast a complex sentence each round as a Free Action to all characters within WB*100m.
+
+@@ 32 par
+**Other**
+
+@@ 33 item
+During character creation, the Alfiq may learn the Catfall talent for free.
+
+@@ 34 item
+Alfiq can purchase the Thought Caster talent without meeting any talent or characteristic prerequisites.
+
+@@ 35 item
+Alfiq are Tiny sized characters. Attempts to hit the Alfiq suffer a -20 penalty. However, the character’s Carry Rating and total HP are halved.
+
+@@ 36 item
+The Alfiq cannot speak normally, and must communicate telepathically. Additionally, the Alfiq does not have opposable thumbs, and will suffer penalties to any tasks requiring fine motor skills or grip, such as using a weapon. This is left to GM arbitration.
+
+@@ 37 titulo
+Cathay
+
+@@ 38 par
+The Cathay are similar to the Suthay-Raht in appearance and bi-pedalism, however possess greater stature and strength, and are often described by non-khajiit races as “jaguar-men.”
+
+@@ 39 centro
+**Cathay Characteristic Baseline**
+
+@@ 40 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 41 item
+**Dark Sight:** The Cathay can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 42 item
+**Natural Weapons (Claws; 1d6 Slashing)**
+
+@@ 43 titulo
+Ohmes
+
+@@ 44 par
+Similar in many ways to the Bosmer, although generally of lesser stature. In order to avoid being mistaken as one of the Bosmer many Ohmes tattoo their faces to resemble a feline-aspect. The Ohmes is the most common form seen outside of the province of Elsweyr, taking advantage of other races’ preference to their appearance to serve in positions of ambassadorship and trade.
+
+@@ 45 centro
+**Ohmes Characteristic Baseline**
+
+@@ 46 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 47 item
+**Dark Sight:** The Ohmes can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 48 item
+**Natural Weapons (Claws; 1d4 Slashing)**

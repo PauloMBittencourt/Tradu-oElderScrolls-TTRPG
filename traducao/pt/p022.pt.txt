@@ -1,0 +1,104 @@
+@@ 1 celula
+**Nível (Valor)**
+
+@@ 2 celula
+**CAR Total**
+
+@@ 3 celula
+**Pen. em Testes**
+
+@@ 4 celula
+**Pen. de Deslocamento**
+
+@@ 5 celula
+**Pen. de Vigor**
+
+@@ 6 celula
+Mínima (0)
+
+@@ 7 celula
+<= 1 vez a Capacidade de Carga
+
+@@ 8 celula
+Nenhuma
+
+@@ 9 celula
+Nenhuma
+
+@@ 10 celula
+Nenhuma
+
+@@ 11 celula
+Moderada (1)
+
+@@ 12 celula
+> 1 vez a Capacidade de Carga
+
+@@ 13 celula
+-1 metro
+
+@@ 14 celula
+-1 PVg máx.
+
+@@ 15 celula
+Severa (2)
+
+@@ 16 celula
+> 2 vezes a Capacidade de Carga
+
+@@ 17 celula
+1/2 Deslocamento (para baixo)
+
+@@ 18 celula
+-3 PVg máx.
+
+@@ 19 celula
+Esmagadora (3)
+
+@@ 20 celula
+> 3 vezes a Capacidade de Carga
+
+@@ 21 celula
+Imobilizado
+
+@@ 22 celula
+-5 PVg máx.
+
+@@ 23 titulo
+Viagem e Exaustão
+
+@@ 24 par
+O ritmo de viagem supõe que os personagens viajam cerca de 8 horas por dia. Para cada hora além disso, eles precisam fazer um teste de Resistência, começando em +0 na primeira hora, com uma penalidade cumulativa de -10 a cada hora seguinte. Se fracassar, o personagem perde 1 PVg.
+
+@@ 25 titulo
+Itens e Carga
+
+@@ 26 par
+A Carga representa a massa e o volume dos itens que o personagem veste, empunha ou leva consigo. O {Valor de Carga} (CAR) de um item é um número de um dígito que representa isso. Itens com CAR zero são, sozinhos, irrelevantes. Mas, se o personagem carregar muitos deles, cada 10 itens de CAR zero contam como CAR total um.
+
+@@ 27 par
+Recipientes como o saco, a mochila ou o baú comportam a CAR indicada em Roupas e Joias (página 182), mas reduzem à metade o valor efetivo da CAR guardada dentro deles, desde que os objetos caibam de forma razoável.
+
+@@ 28 centro
+**Níveis de Carga e Efeitos**
+
+@@ 29 par
+**Quando vestida, a CAR de uma peça de armadura cai à metade (arredondada para baixo). Escudos não se beneficiam disso.**
+
+@@ 30 titulo
+Níveis de Carga
+
+@@ 31 par
+O número de vezes que a CAR total do personagem (a soma da CAR de todo o equipamento que ele carrega) excede a sua Capacidade de Carga define o seu {Nível de Carga}. Níveis de carga maiores aplicam penalidades específicas:
+
+@@ 32 item
+**Penalidade em Testes**: penalidade em todos os Testes de Perícia e de Característica físicos ou de movimento.
+
+@@ 33 item
+**Penalidade de Deslocamento**: redução do Deslocamento base do personagem.
+
+@@ 34 item
+**Penalidade de Vigor**: redução do máximo de PVg do personagem. Para cada nível que o levaria abaixo de 0, o personagem ganha um nível de fadiga.
+
+@@ 35 par
+Essas penalidades representam a pura dificuldade de carregar algo pesado demais para o seu personagem. Por isso, elas se acumulam com as penalidades de vestir armaduras muito pesadas, que representam a dificuldade de lutar com o corpo sobrecarregado.

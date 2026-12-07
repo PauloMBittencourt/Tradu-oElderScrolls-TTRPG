@@ -1,0 +1,56 @@
+@@ 1 titulo
+Character Names
+
+@@ 2 titulo
+Altmer Names
+
+@@ 3 par
+**Male Names:** Aldaril, Anarenen, Andil, Angoril, Armion, Aronil, Arrille, Athellor, Carecalmo, Caryarel, Earmil, Eraamion, Erundil, Fainertil, Falanaamo, Fanildil, Fiiriel, Gladroon, Hecerinde, Hyarnarenquar, Ilmiril, Inganar, Iroroon, Itermerel, Kardryn, Landorume, Meanen, Meryaran, Mollimo, Moranarg, Mororurg, Mossanon, Nande, Nelacar, Norionil, Olquar, Qorwynn, Rimintil, Rumare, Sanyon, Seanwen, Sinyaramen, Sorcalin, Tauryon, Telinturco, Tragrim, Tunengore, Tusamircil, Tyermaillin, Umbacano, Undil, Uulernil, Volanaro, Yakov, Yanniss, Yarnar.
+
+@@ 4 par
+**Female Names:** Anirne, Ardarume, Calmaninde, Camandil, Celria, Ciralinde, Culumaire, Cumanya, Dhaunayne, Elanande, Elante, Eldafire, Elenwen, Erissare, Erranil, Estalenya, Estirdalin, Estoril, Faire, Fistelle, Helende, Hession, Iirenoore, Imare, Iniel, Irinwe, Lorurmend, Mirkrand, Nalcarya, Siltalaure, Sirilonwe, Sondaale, Taarie, Tarerane, Tenyeminwe, Termanwe, Viraninde.
+
+@@ 5 titulo
+Argonian Names
+
+@@ 6 par
+**Male Names (1-Word):** Asum, Bunish, Busheeus, Chalureel, Chiwish, Chulz, Chuna, Haran, Hathei, Heedul, Huleeya, Huzei, Inee, Itan, Meer, Milos, Neetinei, Nelix, Okaw, Peeradeeh, Rasha, Reemukeeus, Reesa, Seewul, Skeetul, Tanan, Teegla, Tul, Ukawei, Ula, Utadeek, Weeltul, Weer, Weerhat.
+
+@@ 7 par
+**Male Names (Hyphenated):** An-Zaw, Bun-Teemeeta, Dan-Ru, Effe-Tei, Eleedal-Lei, Gah-Julan, Gam-Kur, Geel-Lah, Haj- Ei, Han-Tulm, Heem-La, Heir-Zish, Im-Kilaya, Jeelus-Tei, Jeer-Maht, Junal-Lei, Keerasa-Tan, Miun-Gei, Mush-Mere, Okan-Shei, Oleen-Gei, Olink-Nur, Reeh-Jah, Silm-Dar, Tee- Lan, Vistha-Kai, Wanan-Dum, Wud-Neeus, Wuleen-Shei.
+
+@@ 8 par
+**Male Names (Cyrodilic):** Also-He-Washes, Basks- In-The-Sun, Big Head, Dreaded-Water, Fine-Mouth, Grey-Throat, Hides-His-Eyes, Hides-His-Foot, High-Heart, Morning-Star-Steals-Away-Clouds, Fly-Breath, Nine-Toes, Only-He-Stands-There, Skinkin-Tree’s-Shade, Smart-Snake, Smokeskin-Killer, Stream-Murk, Swims-In-Swells, Ten-Tongues, Tongue-Toad, Twice-Bitten, Wind-In-His-Hair.
+
+@@ 9 par
+**Female Names (1-Word):** Ahaht, Akish, Banalz, Beekatan, Eutei, Gilm, Gish, Hul, Kasa, Milah, Nakuma, Neesha, Nuralg, Nush, Okur, Onasha, Shatalg, Tasha, Wusha.
+
+@@ 10 par
+**Female Names (Hyphenated):** Ah-Meesei, Am-Ra, An-Deesei, Chanil-Lee, Cheesh-Meeus, Deesh-Meeus, El-Lurasha, Ereel- Lei, Gih-Ja, Jeed-Ei, Kal-Ma, Keel-Raniur, Meeh-Mei, Meen-Sa, Muz-Ra, Nam-La, Olank-Neeus, On-Wan, On-Wazei, Seen-Rei.
+
+@@ 11 par
+**Female Names (Cyrodilic):** Breech-Star, Snail-Tail, Tern- Feather, Travelling-New-Woman.
+
+@@ 12 titulo
+Bosmer Names
+
+@@ 13 par
+**Male Names:** Aengoth, Agarond, Allimir, Alveleg, Amring, Anglalos, Anruin, Arannir, Arathor, Baradras, Berengeval, Bolrin, Bragor, Brallion, Brithroth, Brolmir, Celegorn, Cingor, Clendil, Cun, Dangor, Denegor, Dirding, Dondir, Elberoth, Elegal, Eloroth, Endring, Engaer, Eradan, Erradan, Erval, Faldan, Fargoth, Faulgor, Fillin, Findulain, Foronir, Gaeldol, Gaenor, Galmir, Galthragoth, Gazalem, Gerrilgor, Glaum, Glonagoth, Godros, Gorchalas, Hingor, Meldor, Menelras, Minedhel, Minglos, Monthadan, Morth, Nalion, Nedhelas, Nedhelorn, Pegasai, Peragon, Rithrannir, Tarhiel, Thoromlallor, Thoronor, Tuundir, Ulwaen, Ungeleb.
+
+@@ 14 par
+**Female Names:** Aerin, Aglaril, Anrel, Aradraen, Arangaer, Aranwen, Ardhil, Aredhel, Bauril, Baurin, Belwen, Berwen, Borwen, Celegil, Cirwedh, Cuunel, Distel, Dondreth, Dothiel, Dothruviel, Eindel, Elegnan, Elphiron, Emelin, Eraldil, Estinan, Falion, Fara, Filbeneth, Galbedir, Galdiir, Gelduin, Gildan, Giningil, Glathel, Hyna, Iingail, Indrel, Irwaen, Kirsty, Liette, Lorchel, Mara, Menelin, Milbereth, Nael, Natesse, Nathien, Nilioniel, Nona, Penglithil, Radras, Samia, Thaeril.
+
+@@ 15 titulo
+Breton Names
+
+@@ 16 par
+**Male Names:** Alodie, Andre, Arnand, Astien, Barnand, Bereditte, Birard, Ciel, Cirges, Danders, Daric, Debentien, Detritus, Dilborn, Elbert, Ernand, Ernard, Faric, Fenas, Ferarilie, Francois, Frizkav, Frostien, Gaban, Geon, Geor, Idhdean, Inwold, Irbran, Jadier, Jeanciele, Jerian, Jocien, Joncis, Juillen, Lanie, Listien, Louis, Manis, Marcel, Mebestien, Merard, Merthierry, Myn, Noleon, Ormax, Orrent, Paur, Perien, Phane, Relien, Rerlas, Roberto, Ruran, Simine, Socucius, Thetrard, Varnis, Verick.
+
+@@ 17 par
+**Female Names:** Abelle, Aditte, Ales, Ama, Amarie, Arbene, Arielle, Asciene, Aurane, Aurnie, Belene, Bovkinna, Cienne, Dabienne, Darene, Derelle, Edre, Edwinna, Emusette, Fasele, Fasile, Frelene, Gulitte, Helviane, Heniele, Janand, Jeanne, Jeberilie, Joslin, Leles, Lielle, Lirielle, Mabrelle, Malielle, Maline, Maranique, Marelle, Marielle, Marthe, Masalinie, Maurrie, Melie, Milie, Mitanne, Muriel, Pierlette, Piernette, Relie, Rianciene, Ronerelie, Sosia, Surane, Synette, Vienne, Virene.
+
+@@ 18 titulo
+Dunmer Names
+
+@@ 19 par
+**Male Names:** Adril, Ambarys, Arvel, Athis, Aval, Belyn, Bradyn, Casimir, Daynas, Dravin, Drelas, Drevis, Drovas, Erandur, Evul, Falas, Faldrus, Faryl, Feran, Fethis, Galdrus, Garan, Garyn, Geldis, Indaryn, Jiub, Lleril, Malthyr, Malur, Maluril, Malyn, Meden, Mithorpa, Modyn, Naris, Neloth, Othreloth, Orini,

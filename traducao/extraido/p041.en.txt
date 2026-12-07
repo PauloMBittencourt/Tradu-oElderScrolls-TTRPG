@@ -1,0 +1,146 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+**Str**
+
+@@ 9 celula
+**End**
+
+@@ 10 celula
+**Ag**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Wp**
+
+@@ 13 celula
+**Prc**
+
+@@ 14 celula
+**Prs**
+
+@@ 15 celula
+**Str**
+
+@@ 16 celula
+**End**
+
+@@ 17 celula
+**Ag**
+
+@@ 18 celula
+**Int**
+
+@@ 19 celula
+**Wp**
+
+@@ 20 celula
+**Prc**
+
+@@ 21 celula
+**Prs**
+
+@@ 22 titulo
+Ohmes-Raht
+
+@@ 23 par
+Similar to the race of men, save for their short, light-colored fur, the Ohmes-raht may easily be mistaken as men at a distance. Unlike the many other species of Khajiit who walk like cats upon the balls of their feet, the Ohmes-raht walk upon their heels. They often serve in positions of ambassadorship and trade.
+
+@@ 24 centro
+**Ohmes-Raht Characteristic Baseline**
+
+@@ 25 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 26 item
+**Dark Sight:** The Ohmes-Raht can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 27 item
+**Natural Weapons (Claws; 1d4 Slashing)**
+
+@@ 28 titulo
+Dagi-Raht
+
+@@ 29 par
+Similar in all respects to the Dagi, while somewhat larger, however not overly so as they are able to dwell in higher tree branches of the Tenmar forest, like the Dagi. It can be assumed that, like their smaller cousins, they are naturally skilled in the use of magic.
+
+@@ 30 centro
+**Dagi-Raht Characteristic Baseline**
+
+@@ 31 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 32 item
+**Dark Sight:** The Dagi-Raht can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 33 item
+**Natural Weapons (Claws; 1d4 Slashing)**
+
+@@ 34 item
+**Power Well (20):** Increase the Dagi-Raht’s MP max by 20. This trait can stack.
+
+@@ 35 par
+**Other**
+
+@@ 36 item
+During character creation, the Dagi-Raht may start with the Acrobatics skill trained to Novice, they can take the Catfall talent for free, or both together for 100 XP.
+
+@@ 37 titulo
+Pahmar
+
+@@ 38 par
+The Pahmar are similar in appearance and size to tigers. It is unknown exactly how they communicate, but most believe it is by means of a more primal form of Ta’agra.
+
+@@ 39 centro
+**Pahmar Characteristic Baseline**
+
+@@ 40 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 41 item
+**Dark Sight:** The Pahmar can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 42 item
+**Quadruped:** The Pahmar moves up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.
+
+@@ 43 item
+**Natural Weapons (Claws; 1d10 Slashing)**
+
+@@ 44 item
+**Natural Weapons (Fangs; 1d8 Splitting):** Attacks made using this natural weapon do not require a free hand
+
+@@ 45 item
+**Strong Jaws:** An attack made by this character’s Fangs that deals damage automatically starts a Grapple. The test to contest this Grapple is made against the original test made by the attacker. If the target Counter Attacks a Bite attack, the Counter Attack ignores the creature’s AR and Natural Toughness trait.
+
+@@ 46 par
+**Other**
+
+@@ 47 item
+During character creation, the Pahmar may learn the Catfall talent for free.
+
+@@ 48 item
+Looted armor must be modified by a smith before the Pahmar can equip it.
+
+@@ 49 item
+The Pahmar does not have opposable thumbs, and will suffer penalties to any tasks requiring fine motor skills or grip, such as using a weapon. This is left to GM arbitration.

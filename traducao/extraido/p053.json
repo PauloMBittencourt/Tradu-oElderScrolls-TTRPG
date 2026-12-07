@@ -1,0 +1,600 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    229.18077087402344,
+    84.2239990234375
+   ]
+  ],
+  "en": "Fill Out Your Character Sheet",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.5892333984375,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.8057556152344,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7688293457031,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.73590087890625,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.5550231933594,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    283.3746032714844,
+    161.8939971923828
+   ]
+  ],
+  "en": "Once you have finalized your attributes and purchased your gear, you should finish filling out your character sheet, noting any aspects that still need to be finished. Do not forget to fill out relevant aspects of the character state, including things gained from equipment, magic, encumbrance level (taking into account everything the character will be on carrying), and so forth.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    169.93600463867188,
+    202.0383758544922,
+    188.2239990234375
+   ]
+  ],
+  "en": "Flesh Out Your Character",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    186.91299438476562,
+    299.7569274902344,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.8636779785156,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.9921569824219,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.8963623046875,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.7879943847656,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.77996826171875,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.7128601074219,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    133.4600067138672,
+    291.8940124511719
+   ]
+  ],
+  "en": "Despite how much time we spend on them, the numbers on a character sheet aren’t everything. Much of the fun of role-playing is creating a character who feels like a believable part of their world, but it can often be difficult to decide where to start. You can spend as much or as little time on this before your game as you like, but it’s always good to put at least some thought into it. The following are a number of questions to consider when building any character:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    303.3919982910156,
+    142.176025390625,
+    317.3840026855469
+   ]
+  ],
+  "en": "Where Are You From?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    316.9129943847656,
+    299.7689208984375,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.8834533691406,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.6850891113281,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.8857421875,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    285.50970458984375,
+    382.8940124511719
+   ]
+  ],
+  "en": "This is a critical question, especially in a complex and divided world like Nirn. Were you born in your racial homeland? How does your character view their birthplace? How were they treated there? Would they rather have been born somewhere else? How do other people view them in light of where they are from?",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    394.3919982910156,
+    159.55322265625,
+    408.3840026855469
+   ]
+  ],
+  "en": "What Is Your Family Like?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    407.9129943847656,
+    299.8216247558594,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    296.99688720703125,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.9025573730469,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    165.8428955078125,
+    460.8940124511719
+   ]
+  ],
+  "en": "Are you an only child, or do you have brothers and sisters? What’s your place in the family? Are you the eldest and the heir apparent, or the disowned wild child? Are your parents still alive? If not, how did they die?",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    472.3919982910156,
+    163.11602783203125,
+    486.3840026855469
+   ]
+  ],
+  "en": "What Is Your Social Class?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    485.9129943847656,
+    299.89239501953125,
+    499.8940124511719
+   ],
+   [
+    36.0,
+    498.9129943847656,
+    299.65936279296875,
+    512.8939819335938
+   ],
+   [
+    36.0,
+    511.9129943847656,
+    299.81158447265625,
+    525.8939819335938
+   ],
+   [
+    36.0,
+    524.9130249023438,
+    299.7777404785156,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.75146484375,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    276.9407043457031,
+    564.8939819335938
+   ]
+  ],
+  "en": "Those in the upper classes seem to have all the advantages, but often the greatest heroes come from the lowest of places. What part of society did your parents come from? Did they pull themselves out of poverty? Are they still there? Or is your noble family destitute and on the verge of ruin? How has this influenced your life and your goals? How do you view it?",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    576.3920288085938,
+    156.34800720214844,
+    590.3839721679688
+   ]
+  ],
+  "en": "Why Are You Here Now?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    589.9130249023438,
+    299.89306640625,
+    603.8939819335938
+   ],
+   [
+    36.0,
+    602.9130249023438,
+    299.81182861328125,
+    616.8939819335938
+   ],
+   [
+    36.0,
+    615.9130249023438,
+    207.78482055664062,
+    629.8939819335938
+   ]
+  ],
+  "en": "What did you do before you came to be in the place you are now (or with the party if that’s the case) and why did you stop? What did you see in an adventuring life?",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    641.3920288085938,
+    150.08042907714844,
+    655.3839721679688
+   ]
+  ],
+  "en": "How Religious Are You?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    654.9130249023438,
+    299.9087219238281,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    299.5973815917969,
+    681.8939819335938
+   ],
+   [
+    36.0,
+    680.9130249023438,
+    299.8402404785156,
+    694.8939819335938
+   ],
+   [
+    36.0,
+    693.9130249023438,
+    243.85379028320312,
+    707.8939819335938
+   ]
+  ],
+  "en": "Tamriel is a place where gods often walk amongst mortals, but not all of them are worthy of worship. How devout are you? Have you had an important religious experience in your life? Or do you believe the gods have abandoned you?",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    56.391998291015625,
+    549.095947265625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Who Are Your Best Friends and Worst Enemies?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    69.91300201416016,
+    576.0001220703125,
+    83.89399719238281
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    578.802001953125,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.83251953125,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    496.344970703125,
+    122.89399719238281
+   ]
+  ],
+  "en": "Ignoring the possibility that the other PCs fall into these categories, who in your life would you call a best friend or worst enemy? What happened to make things that way? Where are they now? Do you want to see them again?",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    134.39199829101562,
+    482.8427429199219,
+    148.38400268554688
+   ]
+  ],
+  "en": "What Are Your Prized Possessions?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    147.91299438476562,
+    578.8204345703125,
+    161.8939971923828
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.6905517578125,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.8324584960938,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    418.2900390625,
+    200.8939971923828
+   ]
+  ],
+  "en": "Do you have any Items of sentimental value? Something passed down by your family, a friend, or a mentor? You should also think about important things you’ve already lost that you would do anything to get back.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    212.39199829101562,
+    425.7960205078125,
+    226.38400268554688
+   ]
+  ],
+  "en": "Who Are You Loyal To?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    225.91299438476562,
+    578.7470703125,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    578.8804321289062,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    479.4478759765625,
+    265.8940124511719
+   ]
+  ],
+  "en": "Real loners are rare: Tamriel can be a dangerous place without allies. Are there people or organizations that you are loyal to? What did they do to earn your loyalty?",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0,
+    291.8299865722656,
+    556.0679931640625,
+    304.3800048828125
+   ],
+   [
+    333.0,
+    304.8299865722656,
+    560.4988403320312,
+    317.3800048828125
+   ],
+   [
+    333.0,
+    317.8299865722656,
+    556.7569580078125,
+    330.3800048828125
+   ],
+   [
+    333.0,
+    330.8299865722656,
+    558.3970947265625,
+    343.3800048828125
+   ],
+   [
+    333.0,
+    343.8299865722656,
+    483.7575988769531,
+    356.3800048828125
+   ]
+  ],
+  "en": "*“Yes. You’re in Morrowind. I don’t know why you’re here. Or why you were released from prison and shipped here. But your authorization comes directly from Emperor Uriel Septim VII himself. And I don’t need to know any more than that. When you leave this office, you are a free man.”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    351.0,
+    369.8299865722656,
+    554.2169799804688,
+    382.3800048828125
+   ]
+  ],
+  "en": "*Sellus Gravius, The Elder Scrolls III: Morrowind*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

@@ -1,0 +1,11 @@
+@@ 1 titulo
+Core Races
+
+@@ 2 par
+The races provided in this section encompass the core races portrayed in the Elder Scrolls games. Additional races can be found in “Expanded Races” on page 43. Each race comes with their own characteristic baseline used to generate characteristics for members of that race, and many races have bonus powers, starting skills, or traits. You should ask your GM which races are allowed in the campaign before you pick one. Some races have unique racial traits that are defined in their sections. Racial powers can be found in the Powers section later in this Chapter.
+
+@@ 3 par
+*“One might further wonder whether the proper classification of these same “races,” to use the imprecise but useful term, should be made from the assumption of a common heritage and the differences between them have arisen from magickal experimentation, the manipulations of the so-called “Earth Bones,” or from gradual changes from one generation to the next.”*
+
+@@ 4 centro
+*- Imperial University Council of Healers, Notes on Racial Phylogeny*

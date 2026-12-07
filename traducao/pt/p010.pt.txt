@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 1: Primeiros Passos
+
+@@ 2 centro
+*“Primeira coisa, peregrino. Você é novo. E tem cara disso. Tome 200 drakes. Vá arrumar uma arma decente. Ou armadura.*
+
+@@ 3 par
+*Ou um feitiço. E segunda coisa... você precisa de um disfarce. Por aqui, ‘aventureiro autônomo’ é uma profissão comum. Entre para a Guilda dos Guerreiros, ou a Guilda dos Magos, ou o Culto Imperial, ou a Legião Imperial, suba de posto, ganhe perícia e experiência. Ou siga por conta própria, procure trabalho avulso, ou encrenca. Depois, quando estiver pronto, volte, e eu terei ordens para você.”*
+
+@@ 4 centro
+*Caius Cosades, The Elder Scrolls III: Morrowind*

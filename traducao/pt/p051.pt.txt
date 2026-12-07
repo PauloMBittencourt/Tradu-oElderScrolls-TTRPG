@@ -1,0 +1,263 @@
+@@ 1 celula
+**Tipo de Avanço**
+
+@@ 2 celula
+**Custo**
+
+@@ 3 celula
+Avanço de Característica (+1 no valor)
+
+@@ 4 celula
+30 x (Bônus Atual) XP*
+
+@@ 5 celula
+Aprender uma Perícia
+
+@@ 6 celula
+Varia com o Grau**
+
+@@ 7 celula
+Grau Novato (0)
+
+@@ 8 celula
+100 XP
+
+@@ 9 celula
+Grau Aprendiz (1)
+
+@@ 10 celula
+200 XP (300 no total)
+
+@@ 11 celula
+Grau Oficial (2)
+
+@@ 12 celula
+300 XP (600 no total)
+
+@@ 13 celula
+Grau Adepto (3)
+
+@@ 14 celula
+400 XP (1000 no total)
+
+@@ 15 celula
+Grau Perito (4)
+
+@@ 16 celula
+500 XP (1500 no total)
+
+@@ 17 celula
+Grau Mestre (5)
+
+@@ 18 celula
+800 XP (2300 no total)
+
+@@ 19 celula
+Ganhar uma Especialização
+
+@@ 20 celula
+100 XP
+
+@@ 21 celula
+(soma um equipamento)
+
+@@ 22 celula
+25 XP
+
+@@ 23 celula
+Aprender um Talento
+
+@@ 24 celula
+Varia com o Nível do Talento
+
+@@ 25 celula
+Nível Novato
+
+@@ 26 celula
+100 XP
+
+@@ 27 celula
+Nível Aprendiz
+
+@@ 28 celula
+200 XP
+
+@@ 29 celula
+Nível Oficial
+
+@@ 30 celula
+300 XP
+
+@@ 31 celula
+Nível Adepto
+
+@@ 32 celula
+400 XP
+
+@@ 33 celula
+Nível Perito
+
+@@ 34 celula
+500 XP
+
+@@ 35 celula
+Nível Mestre
+
+@@ 36 celula
+800 XP
+
+@@ 37 celula
+Aprender Magia
+
+@@ 38 celula
+Varia com a Magia
+
+@@ 39 celula
+**Nível**
+
+@@ 40 celula
+**Custo em XP**
+
+@@ 41 celula
+**Mínima**
+
+@@ 42 celula
+Novato
+
+@@ 43 celula
+Aprendiz
+
+@@ 44 celula
+Oficial
+
+@@ 45 celula
+Adepto
+
+@@ 46 celula
+Perito
+
+@@ 47 celula
+Mestre
+
+@@ 48 celula
+**Grau de Perícia**
+
+@@ 49 celula
+**XP Total**
+
+@@ 50 celula
+Aprendiz
+
+@@ 51 celula
+Oficial
+
+@@ 52 celula
+Adepto
+
+@@ 53 celula
+Perito
+
+@@ 54 celula
+Mestre
+
+@@ 55 celula
+**Nível de Poder**
+
+@@ 56 celula
+**XP Inicial**
+
+@@ 57 celula
+Baixo
+
+@@ 58 celula
+Médio
+
+@@ 59 celula
+Alto
+
+@@ 60 celula
+Lendário
+
+@@ 61 titulo
+Gastar XP
+
+@@ 62 par
+Chegou a hora de montar o grosso do personagem. Neste passo você pode gastar XP em qualquer avanço ou item da tabela abaixo e passar as mudanças para a ficha.
+
+@@ 63 titulo
+XP Inicial
+
+@@ 64 par
+**Poder da Campanha**
+
+@@ 65 par
+O XP inicial do personagem depende do {Nível de Poder} {da Campanha}: uma categoria escolhida pelo Mestre que dá uma base inicial de poder e experiência para os personagens.
+
+@@ 66 centro
+**Custos em XP na Criação de Personagem**
+
+@@ 67 par
+Ampliar um Estilo de Combate
+
+@@ 68 par
+Aprender Feitiço Convencional
+
+@@ 69 centro
+20 x (Nível do Feitiço) XP ou
+
+@@ 70 par
+(sem testes)
+
+@@ 71 centro
+custo padrão em drakes\*\*\*
+
+@@ 72 par
+Criar Feitiço Não Convencional
+
+@@ 73 centro
+30 x (Nível do Feitiço) XP ou
+
+@@ 74 par
+(sem testes)
+
+@@ 75 centro
+custo padrão em drakes\*\*\*
+
+@@ 76 par
+Rituais
+
+@@ 77 centro
+25 XP com permissão do Mestre
+
+@@ 78 centro
+\* Os personagens não podem avançar a Sorte.
+
+@@ 79 par
+\*\* Graus de perícia são comprados em ordem (veja “Capítulo 3:
+
+@@ 80 centro
+Perícias”, na página 62)
+
+@@ 81 par
+\*\*\* Feitiços acima do Nível de Conjuração do personagem não podem ser comprados sem avançar a perícia correspondente. Além disso, o Mestre pode restringir qual recurso pode ser usado na compra.
+
+@@ 82 titulo
+Custos de Avanço do Personagem
+
+@@ 83 par
+Lembre que aprender talentos, melhorar perícias (inclusive especializações) regidas por uma característica favorita ou avançar essa característica (aumentar o valor em 1) custa **75%** do XP normal (arredondado para baixo, para o múltiplo de 5 mais próximo).
+
+@@ 84 centro
+**Custos e Requisitos dos Talentos**
+
+@@ 85 centro
+**Característica**
+
+@@ 86 titulo
+Grau Máximo de Perícia
+
+@@ 87 par
+Conforme o XP que o personagem tem, ele só pode comprar certa quantidade de Graus em cada perícia. Estes são os graus máximos de perícia que um personagem pode ter em relação ao seu XP total:
+
+@@ 88 centro
+**Grau Máximo de Perícia por XP Total**

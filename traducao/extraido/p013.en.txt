@@ -1,0 +1,38 @@
+@@ 1 titulo
+Types of Tests
+
+@@ 2 par
+You won’t always be testing your character in the same way every session. There are four different types of tests that a character can be called to make, each reflecting a different circumstance.
+
+@@ 3 titulo
+Standard Tests
+
+@@ 4 par
+Tests without any opposition are known as {Standard Tests}. They measure how well a character performs an action in a particular situation. Standard tests are handled as described on the previous page: a result less than or equal to the modified target number is a success, and a result above the target number is a failure. The GM can call for the character to calculate their degrees of success on the roll if it is required by the test, or if they just want to have that additional metric.
+
+@@ 5 par
+**Teamwork** Two or more characters can work together on a single task. The character leading the effort is the one who makes the actual test, and as long as having someone to assist them would be productive then they may reroll the test once if they fail initially. The helper(s) do not need to be trained in the skill being used as long as the GM decides that they can follow directions or make themselves useful in some other way.
+
+@@ 6 par
+**Group Test** Sometimes the GM may call for multiple characters to attempt to accomplish a task where each member of the group is expected to perform. In these cases the characters who are more skilled can help cover for their comrades. To make a group test, everyone in the group rolls the same test with the same modifiers. If at least half of the group succeeds, then the whole group does. Otherwise the group fails. This can be used to represent things like a group of characters attempting to navigate dangerous terrain or avoid detection by enemies.
+
+@@ 7 titulo
+Simple Tests
+
+@@ 8 par
+In many circumstances there is no chance that a character will fail a particular action, but the GM wants a simple gauge of how well the character performs. In this case, a {Simple Test} may be employed. This is handled just like a standard test, but rather than determining success or failure, the result of the test determines whether the character succeeds strongly (passes the test) or succeeds weakly (fails the test).
+
+@@ 9 titulo
+Opposed Tests
+
+@@ 10 par
+Whenever a character’s action is directly opposed by that of another character, the GM can call for an {Opposed Test}. Both characters make a test against each other, with the result determining the winner. To make an opposed test, each character rolls a standard test as appropriate to the situation. If only one of the characters succeeds, that character wins. If both succeed, then the characters have tied. If both fail, then nobody wins.
+
+@@ 11 par
+Note that both characters do not have to actually roll the same test: characters making different tests for different actions can still be acting in opposition to one another.
+
+@@ 12 par
+Opposed tests that result in a tie (both characters succeed) are typically broken by comparing degrees of success, with the character who has the greater success being the winner. Further ties can be broken by having the characters reroll. Sometimes the GM may rule that the test has simply resulted in a tie and the two characters remain locked against each other until one of them gives up or another opposed test is made.
+
+@@ 13 par
+If a character rolls a critical success during an opposed test, they automatically win the contest regardless of their opponent’s degrees of success (unless both rolled a critical success, in which case the tie is broken by a roll off).

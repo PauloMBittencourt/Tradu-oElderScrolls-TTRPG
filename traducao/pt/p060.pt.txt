@@ -1,0 +1,26 @@
+@@ 1 titulo
+Poderes
+
+@@ 2 par
+{Poderes} são habilidades mágicas inatas de certas pessoas, que não custam magicka, mas têm uso limitado. Em geral, vêm da raça do personagem ou do signo sob o qual ele nasceu. Alguns têm efeitos passivos; outros são habilidades ativadas.
+
+@@ 3 par
+**Surto de Adrenalina** O personagem pode ganhar 1 PVg a qualquer momento. Se estiver fatigado ao usar este poder, remove um nível de fadiga no lugar. Esse PVg dura só aquele encontro, e este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 4 par
+**Sentido de Perigo Akaviri** O personagem pode fazer um teste de Sorte para evitar a surpresa.
+
+@@ 5 par
+**Guardião Ancestral** Todo Dunmer consegue invocar o espírito guardião de um dos seus ancestrais e, com a ação Conjurar Magia, trazê-lo a Mundus para ajudá-lo. O espírito conta como um fantasma (veja o suplemento {Inhabitants of Tamriel}) que, se for morto, volta para de onde veio. O conjurador e os seus aliados não sofrem efeitos de medo do guardião ancestral. Fora isso, o espírito permanece até passarem 30 minutos ou até o fim do Encontro de Combate de que participar, o que vier primeiro. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 6 par
+Para fins de interpretação, o Mestre deve lembrar que os espíritos conseguem se comunicar com os mortais e que os Dunmer provavelmente sabem o nome do próprio espírito ancestral. O Mestre também pode personalizar o perfil do espírito além do de um fantasma genérico.
+
+@@ 7 par
+**Toque Abençoado** O personagem pode pronunciar a palavra dos divinos por uma hora para remover um único ferimento e todos os seus efeitos (menos membros perdidos) **de outro personagem**. Isso também recupera PV iguais ao dano que causou o ferimento. O personagem ou o alvo pode queimar 2d6 de Sorte para que este poder também restaure membros perdidos. O alvo precisa ficar parado durante todo o ritual. Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 8 par
+**Palavra Abençoada** Com a ação Conjurar Magia, o personagem pode começar a pronunciar a palavra dos divinos. Isso cria um círculo com raio, em metros, igual ao seu bônus de Vontade. Personagens com os traços Morto-Vivo ou Imorredouro precisam fugir do círculo, e nenhum personagem com esses traços pode entrar nele por vontade própria, a menos que passe num teste de Vontade -40 (que só pode tentar uma vez por rodada). O círculo acompanha o personagem, mas só dura enquanto ele continuar pronunciando as palavras e fizer a ação Conjurar Magia a cada Turno. A Palavra Abençoada se sustenta por no máximo 1 minuto (10 rodadas). Este poder só pode ser usado uma vez até o próximo descanso longo do personagem.
+
+@@ 9 par
+**O Chamado** Os Dwemer desenvolveram a capacidade de ligar a mente à de outros, o que permite uma comunicação silenciosa e instantânea a grandes distâncias. O Dwemer pode fazer isso a qualquer momento, mas não pode tentar contatar alguém que nunca conheceu. Para formar a ligação mental, o personagem precisa passar num teste de Vontade ou ganha um nível de fadiga. Formada a ligação, as duas mentes se comunicam como quiserem. Cada minuto de comunicação além do primeiro exige outro teste de Vontade, e o fracasso causa um nível de fadiga. Ou então ele pode se ligar a uma quantidade de pessoas igual ao seu bônus de Vontade, mas assim fracassa automaticamente nos testes de Vontade da comunicação normal.

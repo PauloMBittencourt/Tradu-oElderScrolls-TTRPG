@@ -1,0 +1,598 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.514400482177734,
+    65.93599700927734,
+    170.3287811279297,
+    84.2239990234375
+   ]
+  ],
+  "en": "Version 4 Addendum",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.410400390625,
+    82.91300201416016,
+    300.41168212890625,
+    96.89399719238281
+   ],
+   [
+    37.466400146484375,
+    95.91300201416016,
+    300.166259765625,
+    109.89399719238281
+   ],
+   [
+    37.145198822021484,
+    108.91300201416016,
+    300.36700439453125,
+    122.89399719238281
+   ],
+   [
+    37.24420166015625,
+    121.91300201416016,
+    300.482421875,
+    135.8939971923828
+   ],
+   [
+    37.24420166015625,
+    134.91299438476562,
+    300.2530822753906,
+    148.8939971923828
+   ],
+   [
+    37.24420166015625,
+    147.91299438476562,
+    284.4108581542969,
+    161.8939971923828
+   ]
+  ],
+  "en": "To preserve the recorded intent and vision of the original designers and contributors of UESRPG 3e, we have decided to leave Seht’s introduction from the Core Rulebook’s original release intact. The observant reader may notice, however, that a few things have changed since that introduction was penned and not every supplement listed there has seen the light of day.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.96699905395508,
+    173.39199829101562,
+    203.7501983642578,
+    187.38400268554688
+   ]
+  ],
+  "en": "An Abridged History of 3rd Edition",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.93619918823242,
+    186.91299438476562,
+    302.54571533203125,
+    200.8939971923828
+   ],
+   [
+    37.466400146484375,
+    199.91299438476562,
+    302.4112548828125,
+    213.8939971923828
+   ],
+   [
+    36.507198333740234,
+    212.91299438476562,
+    300.1380615234375,
+    226.8939971923828
+   ],
+   [
+    37.543399810791016,
+    225.91299438476562,
+    300.2575988769531,
+    239.8939971923828
+   ],
+   [
+    37.222198486328125,
+    238.91299438476562,
+    247.5509796142578,
+    252.8939971923828
+   ]
+  ],
+  "en": "In the bowels of the internet, floating in someone’s cloud drive, a fabled tome was unearthed: the first version of UESRPG 3e. At the time of its release, this first version wasn’t quite up to snuff, so the 3e development team got to work on updating the rules shortly thereafter, eventually releasing 3e v2.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.74039840698242,
+    264.9129943847656,
+    300.62127685546875,
+    278.8940124511719
+   ],
+   [
+    37.277198791503906,
+    277.9129943847656,
+    299.9590148925781,
+    291.8940124511719
+   ],
+   [
+    37.543399810791016,
+    290.9129943847656,
+    300.28515625,
+    304.8940124511719
+   ],
+   [
+    37.299198150634766,
+    303.9129943847656,
+    302.436767578125,
+    317.8940124511719
+   ],
+   [
+    37.24420166015625,
+    316.9129943847656,
+    251.93887329101562,
+    330.8940124511719
+   ]
+  ],
+  "en": "Upon 3e v2’s release, the rules for Conjuration - considered by many to be a core school of magic in the Elder Scrolls - were still not included. They were instead planned for release in the future in an expansion supplement. Despite this missing piece, the v2 ruleset was well received by the community.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.95830154418945,
+    342.9129943847656,
+    300.2991027832031,
+    356.8940124511719
+   ],
+   [
+    37.222198486328125,
+    355.9129943847656,
+    300.8785095214844,
+    369.8940124511719
+   ],
+   [
+    36.9031982421875,
+    368.9129943847656,
+    300.8062438964844,
+    382.8940124511719
+   ],
+   [
+    36.91419982910156,
+    381.9129943847656,
+    301.0749206542969,
+    395.8940124511719
+   ],
+   [
+    37.0901985168457,
+    394.9129943847656,
+    302.5387878417969,
+    408.8940124511719
+   ],
+   [
+    36.410400390625,
+    407.9129943847656,
+    300.0984191894531,
+    421.8940124511719
+   ],
+   [
+    37.543399810791016,
+    420.9129943847656,
+    302.5003356933594,
+    434.8940124511719
+   ],
+   [
+    37.222198486328125,
+    433.9129943847656,
+    300.32586669921875,
+    447.8940124511719
+   ],
+   [
+    37.299198150634766,
+    446.9129943847656,
+    302.6670837402344,
+    460.8940124511719
+   ],
+   [
+    37.416900634765625,
+    459.9129943847656,
+    242.17965698242188,
+    473.8940124511719
+   ]
+  ],
+  "en": "Then, over time, various iterations of the UESRPG 3e team released a great number of supplements: {Secrets of the} {Dwemer}, {Tamrielic Artifacts}, {The Book of Circles}, {The} {Player’s Handbook}, {The Scroll of Beasts},{The Scroll of} {Oblivion}, {The Scroll of People}, {The Scroll of Thu’um}, {The Scroll of Undeath}, and {Wonders of the Ayleids.} These supplements expanded on what The Core Rulebook provided, releasing rules for Conjuration and Necromancy, granting rules for additional races, introducing the concept of Elite Advances, giving GMs lore and bestaries, and much more.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.507198333740234,
+    485.9129943847656,
+    300.7275085449219,
+    499.8940124511719
+   ],
+   [
+    37.18920135498047,
+    498.9129943847656,
+    300.18072509765625,
+    512.8939819335938
+   ],
+   [
+    37.45539855957031,
+    511.9129943847656,
+    300.2849426269531,
+    525.8939819335938
+   ],
+   [
+    37.277198791503906,
+    524.9130249023438,
+    302.4431457519531,
+    538.8939819335938
+   ],
+   [
+    36.74039840698242,
+    537.9130249023438,
+    300.3127136230469,
+    551.8939819335938
+   ],
+   [
+    37.45539855957031,
+    550.9130249023438,
+    300.29534912109375,
+    564.8939819335938
+   ],
+   [
+    37.24420166015625,
+    563.9130249023438,
+    300.09259033203125,
+    577.8939819335938
+   ],
+   [
+    37.24530029296875,
+    576.9130249023438,
+    300.3186950683594,
+    590.8939819335938
+   ],
+   [
+    36.832801818847656,
+    589.9130249023438,
+    279.1484375,
+    603.8939819335938
+   ]
+  ],
+  "en": "After a time, StarryCharlotte undertook the herculean effort of updating the Core Rulebook and filling in much of the missed content. They also made valiant attempts at streamlining and balancing the system in the 3rd version of the Core Rulebook. Unfortunately, many of these changes were divisive among the community, creating a rift between those who preferred v2 and those who preferred v3. Many a whiteposter found themselves lost in a sea of confusion and doubt when trying to select which version of the core rulebook that they should run or play.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.95830154418945,
+    615.9130249023438,
+    300.6831970214844,
+    629.8939819335938
+   ],
+   [
+    37.0077018737793,
+    628.9130249023438,
+    302.3815612792969,
+    642.8939819335938
+   ],
+   [
+    35.95830154418945,
+    641.9130249023438,
+    300.38433837890625,
+    655.8939819335938
+   ],
+   [
+    37.24420166015625,
+    654.9130249023438,
+    300.19305419921875,
+    668.8939819335938
+   ],
+   [
+    37.299198150634766,
+    667.9130249023438,
+    300.3592529296875,
+    681.8939819335938
+   ],
+   [
+    37.466400146484375,
+    680.9130249023438,
+    85.80040740966797,
+    694.8939819335938
+   ]
+  ],
+  "en": "The community existed with this rift for another year or so, at which point Anon133 released The Black Book of Apocrypha. This book aimed to add additional material and resolve some issues that Anon133 and the Black Book’s core contributors found to be antithetical to the original UESRPG 3e vision and design.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.95831298828125,
+    69.91300201416016,
+    579.28125,
+    83.89399719238281
+   ],
+   [
+    316.24420166015625,
+    82.91300201416016,
+    581.5172729492188,
+    96.89399719238281
+   ],
+   [
+    314.95831298828125,
+    95.91300201416016,
+    579.615478515625,
+    109.89399719238281
+   ],
+   [
+    316.4664001464844,
+    108.91300201416016,
+    579.7984619140625,
+    122.89399719238281
+   ],
+   [
+    316.25628662109375,
+    121.91300201416016,
+    579.364990234375,
+    135.8939971923828
+   ],
+   [
+    316.24420166015625,
+    134.91299438476562,
+    581.1179809570312,
+    148.8939971923828
+   ]
+  ],
+  "en": "This book did much to bridge the gap between the community’s two camps, but unfortunately the rift was not healed completely. There were still those who either found that the Black Book did not resolve the issues with v3 in their entirety or simply preferred the simplicity of using v2 alongside the supplements instead of having to use The Black Book to patch their v3 games.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.95831298828125,
+    160.91299438476562,
+    579.7522583007812,
+    174.8939971923828
+   ],
+   [
+    316.0902099609375,
+    173.91299438476562,
+    579.68994140625,
+    187.8939971923828
+   ],
+   [
+    316.4664001464844,
+    186.91299438476562,
+    579.5801391601562,
+    200.8939971923828
+   ],
+   [
+    315.7403869628906,
+    199.91299438476562,
+    581.417236328125,
+    213.8939971923828
+   ],
+   [
+    315.84490966796875,
+    212.91299438476562,
+    579.4415893554688,
+    226.8939971923828
+   ],
+   [
+    316.24420166015625,
+    225.91299438476562,
+    579.1443481445312,
+    239.8939971923828
+   ],
+   [
+    316.4664001464844,
+    238.91299438476562,
+    534.4842529296875,
+    252.8939971923828
+   ]
+  ],
+  "en": "This division existed for another few years, at which point Greybard and the core v4 team members uptook the task of a fourth version with the goal of providing a unified vision of UESRPG 3e that would satisfy both sides of the v2/v3 debate. Later versions of v4 were promising in this effort, but the question of a community unification in the v4 ruleset can only be answered by releasing the final version of this book.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.78448486328125,
+    446.3919982910156,
+    379.032470703125,
+    460.3840026855469
+   ]
+  ],
+  "en": "The v4 Vision",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.95831298828125,
+    459.9129943847656,
+    579.0115356445312,
+    473.8940124511719
+   ],
+   [
+    316.24420166015625,
+    472.9129943847656,
+    579.3449096679688,
+    486.8940124511719
+   ],
+   [
+    316.24420166015625,
+    485.9129943847656,
+    579.705322265625,
+    499.8940124511719
+   ],
+   [
+    316.24420166015625,
+    498.9129943847656,
+    412.9991149902344,
+    512.8939819335938
+   ]
+  ],
+  "en": "The intent behind this version of UESRPG 3e is to return to the original vision of the Core Designers while incorporating the well received aspects of v3 and lessons learned throughout the many years of play.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.5072021484375,
+    524.9130249023438,
+    579.2103271484375,
+    538.8939819335938
+   ],
+   [
+    316.2221984863281,
+    537.9130249023438,
+    579.4404296875,
+    551.8939819335938
+   ],
+   [
+    316.54339599609375,
+    550.9130249023438,
+    579.2525024414062,
+    564.8939819335938
+   ],
+   [
+    316.4554138183594,
+    563.9130249023438,
+    579.6427001953125,
+    577.8939819335938
+   ],
+   [
+    316.24420166015625,
+    576.9130249023438,
+    580.1229858398438,
+    590.8939819335938
+   ],
+   [
+    315.410400390625,
+    589.9130249023438,
+    579.4926147460938,
+    603.8939819335938
+   ],
+   [
+    316.25628662109375,
+    602.9130249023438,
+    579.4450073242188,
+    616.8939819335938
+   ],
+   [
+    316.25628662109375,
+    615.9130249023438,
+    581.6522216796875,
+    629.8939819335938
+   ],
+   [
+    316.4664001464844,
+    628.9130249023438,
+    468.6405029296875,
+    642.8939819335938
+   ]
+  ],
+  "en": "As part of this effort, the team also decided to consolidate the rules spread out among the 10 supplements into 3 comprehensive books for ease of reference. The {Rules Compendium} would contain all rules relevant from these sources for the moment- to-moment gameplay for players and GMs, {Inhabitants of} {Tamriel} would consolidate the NPC Profiles from the supplements, and {Tamrielic Artifacts} would serve its original purpose as the consolidated catalog for the system’s relics, artifacts, and other mystical objects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.410400390625,
+    654.9130249023438,
+    579.6445922851562,
+    668.8939819335938
+   ],
+   [
+    315.89990234375,
+    667.9130249023438,
+    580.294921875,
+    681.8939819335938
+   ],
+   [
+    315.7403869628906,
+    680.9130249023438,
+    579.47314453125,
+    694.8939819335938
+   ],
+   [
+    316.25628662109375,
+    693.9130249023438,
+    581.4993896484375,
+    707.8939819335938
+   ],
+   [
+    316.4664001464844,
+    706.9130249023438,
+    579.24609375,
+    720.8939819335938
+   ],
+   [
+    316.24420166015625,
+    719.9130249023438,
+    490.02001953125,
+    733.8939819335938
+   ]
+  ],
+  "en": "To accomplish this goal, a high-level plan was laid out by Eygrima and executed in detail by Greybard and the v4 team: Using v2 and its errata as the foundation, they would incorporate changes from the black book, the various supplements, and the favorably viewed changes from v3 - some of which were included as optional rules in this version.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ }
+]

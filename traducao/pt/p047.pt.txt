@@ -1,0 +1,117 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+**For**
+
+@@ 9 celula
+**Res**
+
+@@ 10 celula
+**Agi**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Von**
+
+@@ 13 celula
+**Per**
+
+@@ 14 celula
+**Pre**
+
+@@ 15 titulo
+Maormer
+
+@@ 16 par
+Os Maormer, também chamados de Elfos do Mar ou Elfos Tropicais, são uma raça de mer que vive na ilha de Pyandonea, ao sul do continente de Tamriel. Têm olhos vazios e pele incolor, como a de um camaleão, capaz de se confundir com o ambiente. A princípio, acreditava-se que tinham vivido nas Ilhas do Solstício, terra dos Altmer, e sido exilados, mas tapeçarias encontradas na Torre de Cristal de Alinor revelam uma inimizade tão antiga que torna essa teoria impossível.
+
+@@ 17 par
+O seu líder é um mago imortal chamado Orgnum. Os Maormer praticam uma magia serpentina, que usam para domar serpentes marinhas.
+
+@@ 18 titulo
+Personagens Maormer
+
+@@ 19 par
+Abaixo estão as regras para criar personagens maormer. Com a permissão do Mestre, trate o Maormer como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 20 centro
+**Atributos Básicos dos Maormer**
+
+@@ 21 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 22 item
+**Fraqueza (Choque, 1):** o Maormer aumenta em 1 todo dano de Choque recebido e sofre penalidade de -10 em todos os testes para resistir a efeitos de Choque que não causam dano.
+
+@@ 23 item
+**Poço de Poder (5):** o Maormer aumenta em 5 o máximo de Pontos de Magicka.
+
+@@ 24 item
+**Nadador:** o Deslocamento de Natação do Maormer dobra.
+
+@@ 25 item
+**(Racial) Pele de Camaleão:** o Maormer ganha bônus de +10 nos testes de Furtividade para se confundir visualmente com o ambiente.
+
+@@ 26 item
+**(Racial) Fala Feiticeira das Serpentes:** os Maormer falam com as serpentes, da terra e do mar, e entendem o que elas dizem. Como isso funciona fica a critério do Mestre.
+
+@@ 27 par
+**Outros** Na criação de personagem, os Maormer podem começar com a perícia Atletismo treinada no grau Novato, de graça.
+
+@@ 28 titulo
+Sload
+
+@@ 29 par
+Os Sload são uma raça de povo-fera parecido com lesmas, que vive nos Reinos de Coral de Thras, em algum lugar a sudoeste de Tamriel. Aparentemente não sentem emoções como as raças de Tamriel, mas costumam ser bons atores e podem simulá-las de forma exagerada para agradar seres mais emotivos. Só honram leis, lealdades e amizades enquanto calculam que isso serve aos seus interesses. Também não têm escrúpulo algum contra blasfêmia, roubo, sequestro, assassinato, genocídio ou qualquer outra coisa que os ajude a chegar aos seus objetivos. Os Sload são muito hábeis em magia, sobretudo em necromancia e em magias de teletransporte.
+
+@@ 30 par
+Os Sload não são religiosos em nenhum sentido aparente, mas servem os Daedra de bom grado se tirarem proveito disso. Não se sabe ao certo como se reproduzem: acredita-se que sejam hermafroditas na juventude, mas os órgãos sexuais parecem ser absorvidos quando ficam grandes o bastante para sobreviver em terra. Os pais sload aparentemente não se interessam pelo destino dos filhotes e, ao chegar à idade adulta, o Sload se torna anfíbio e fica parecido com uma lesma grande, vagamente humanoide.
+
+@@ 31 par
+Com a idade, os Sload tendem a crescer em tamanho e corpulência, e muitos Sload mais velhos desabariam sob o próprio peso se não fossem sustentados pela água ou por magia. Não se conhece limite para a idade ou o tamanho de um Sload adulto.
+
+@@ 32 titulo
+Personagens Sload
+
+@@ 33 par
+Abaixo estão as regras para criar personagens sload. Com a permissão do Mestre, trate o Sload como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 34 centro
+**Atributos Básicos dos Sload**
+
+@@ 35 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 36 item
+**Poço de Poder (10):** o Sload aumenta em 10 o máximo de Pontos de Magicka.
+
+@@ 37 item
+**(Racial) Abominável:** os Sload sofrem penalidade de -20 em todos os testes de perícias sociais com quem não é sload. Em compensação, ganham bônus de +20 nos testes de Persuasão para intimidar.
+**Outros**
+
+@@ 38 item
+Na criação de personagem, o Sload pode começar com Necromancia, Misticismo ou Alteração treinada no grau Novato, de graça, ou com as três treinadas no grau Novato por 100 XP.
+
+@@ 39 item
+Os personagens sload têm memória perfeita: nunca precisam rolar nada para lembrar algo que viram ou ouviram e ganham +1 GS bônus em todo teste de Conhecimento bem-sucedido.

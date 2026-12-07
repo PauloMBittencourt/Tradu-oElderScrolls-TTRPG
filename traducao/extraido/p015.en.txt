@@ -1,0 +1,44 @@
+@@ 1 titulo
+Defining a Character
+
+@@ 2 par
+In game terms, a character is simply a collection of statistics and other information that help define and accurately represent a being in the Elder Scrolls setting. This same system is also used to define the various people, monsters, and other beings that populate the setting. From this point forward, the player characters will be referred to as PCs, while non-player characters will be referred to as NPCs. Even monsters and other creatures are classified as characters! Characters, particularly PCs, can be divided into two main parts: the character concept and the character profile.
+
+@@ 3 titulo
+Character Concept
+
+@@ 4 par
+A character concept simply defines who the character is within the context of the game setting. This can range from a simple idea in a player’s head (a dashing rogue who fights with a rapier!) to an in depth back-story written before the game begins. However extensive it may be, all characters should have a basic concept associated with them, even the NPCs that the GM creates for the party to interact with.
+
+@@ 5 centro
+*“Who... are you?”*
+
+@@ 6 centro
+*- Hadvar*
+
+@@ 7 titulo
+Character Profile
+
+@@ 8 par
+A character profile defines who the character is within the context of the game rules, providing a suite of stats which can be used to resolve a variety of dramatic scenarios in which the character may find themselves. These values are the focus of the majority of the rules in this book, and will be the focus of the rest of this section as well. Each character profile is made up of the following elements:
+
+@@ 9 item
+**Characteristics**: Eight values that represent the broad physical and mental capabilities of the character.
+
+@@ 10 item
+**Attributes**: Derived statistics that represent more specific measurements of a character capabilities and their current resources.
+
+@@ 11 item
+**Skills**: A set of categories and associated ranks that reflect a character’s ability to perform certain actions.
+
+@@ 12 item
+**Talents**: A set of unique abilities the character has come to possess through training or experience.
+
+@@ 13 item
+**Traits**: Rules that reflect inherent physical facts about the character, certain abilities they naturally possess, or particular features of their personality.
+
+@@ 14 item
+**Magic:** The set of all magical abilities the character possesses.
+
+@@ 15 par
+The primary means by which characters progress is through the accumulation and use of {Experience Points} (XP) awarded by the GM. XP can be spent by the players between game sessions in order to improve or change their character’s profile in a number of ways.

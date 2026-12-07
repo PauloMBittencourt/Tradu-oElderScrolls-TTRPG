@@ -1,0 +1,931 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    59.105098724365234,
+    359.2599182128906,
+    76.34510040283203,
+    371.2698974609375
+   ]
+  ],
+  "en": "**Roll**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    359.2599182128906,
+    114.21499633789062,
+    371.2698974609375
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    374.6841735839844,
+    135.5749969482422,
+    387.3941955566406
+   ]
+  ],
+  "en": "The Warrior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    389.93408203125,
+    124.61499786376953,
+    402.64410400390625
+   ]
+  ],
+  "en": "The Lady",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    405.1839904785156,
+    126.30499267578125,
+    417.8940124511719
+   ]
+  ],
+  "en": "The Steed",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    420.43389892578125,
+    124.23500061035156,
+    433.1439208984375
+   ]
+  ],
+  "en": "The Lord",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    435.68377685546875,
+    274.123046875,
+    448.393798828125
+   ]
+  ],
+  "en": "Reroll, take the Star-Cursed version of the result",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    59.105098724365234,
+    489.2599182128906,
+    76.34510040283203,
+    501.2698974609375
+   ]
+  ],
+  "en": "**Roll**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    489.2599182128906,
+    114.21499633789062,
+    501.2698974609375
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    504.6841735839844,
+    127.03499603271484,
+    517.3941650390625
+   ]
+  ],
+  "en": "The Mage",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    519.9341430664062,
+    147.85401916503906,
+    532.6441040039062
+   ]
+  ],
+  "en": "The Apprentice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    535.1840209960938,
+    141.37399291992188,
+    547.8939819335938
+   ]
+  ],
+  "en": "The Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    550.4338989257812,
+    129.2949981689453,
+    563.1438598632812
+   ]
+  ],
+  "en": "The Ritual",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    565.683837890625,
+    274.123046875,
+    578.393798828125
+   ]
+  ],
+  "en": "Reroll, take the Star-Cursed version of the result",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    59.105098724365234,
+    606.2598876953125,
+    76.34510040283203,
+    618.2698974609375
+   ]
+  ],
+  "en": "**Roll**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    606.2598876953125,
+    114.21499633789062,
+    618.2698974609375
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    621.6841430664062,
+    125.65499877929688,
+    634.3941040039062
+   ]
+  ],
+  "en": "The Thief",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    636.9341430664062,
+    127.3449935913086,
+    649.6441040039062
+   ]
+  ],
+  "en": "The Lover",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    652.1840209960938,
+    135.9650115966797,
+    664.8939819335938
+   ]
+  ],
+  "en": "The Shadow",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    667.4338989257812,
+    129.0850067138672,
+    680.1438598632812
+   ]
+  ],
+  "en": "The Tower",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.46499633789062,
+    682.683837890625,
+    274.123046875,
+    695.393798828125
+   ]
+  ],
+  "en": "Reroll, take the Star-Cursed version of the result",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    54.00001525878906,
+    202.506103515625,
+    76.86001586914062
+   ]
+  ],
+  "en": "Determine Birthsign",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    95.91300201416016,
+    299.6644287109375,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.80084228515625,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.9185791015625,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.9739074707031,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.8232727050781,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.7458190917969,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    215.68226623535156,
+    187.8939971923828
+   ]
+  ],
+  "en": "Next you roll for your character’s Birthsign, choosing the charge of the Warrior, Mage, or Thief and then rolling a d5 on the appropriate table. There is a chance during this step that the character will receive the Star-Cursed version of a sign instead, reflecting the threatening presence of the Serpent sign at the time of their birth. Powers granted by Birthsigns can be found in the Powers section later in this Chapter.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.0,
+    213.8300018310547,
+    77.20970153808594,
+    226.5399932861328
+   ],
+   [
+    54.0,
+    226.8300018310547,
+    245.74807739257812,
+    239.5399932861328
+   ],
+   [
+    54.0,
+    239.8300018310547,
+    275.8670654296875,
+    252.5399932861328
+   ],
+   [
+    54.0,
+    252.8300018310547,
+    257.58807373046875,
+    265.5400085449219
+   ],
+   [
+    54.0,
+    265.8299865722656,
+    265.3870849609375,
+    278.5400085449219
+   ],
+   [
+    54.0,
+    278.8299865722656,
+    262.02801513671875,
+    291.5400085449219
+   ],
+   [
+    54.0,
+    291.8299865722656,
+    275.1270446777344,
+    304.5400085449219
+   ],
+   [
+    54.0,
+    304.8299865722656,
+    276.507080078125,
+    317.5400085449219
+   ]
+  ],
+  "en": "**Luck** A player may choose to permanently reduce their character’s Luck score by 5 in order to choose a Birthsign of their choice (10 for the star-cursed version) either before or after rolling on the table. Alternatively, if the player decides to roll on the table and rolls a non-star- cursed sign, they can choose to permanently reduce their character’s Luck score by 5 to take the star-cursed version.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    117.95580291748047,
+    344.010009765625,
+    215.04481506347656,
+    356.0199890136719
+   ]
+  ],
+  "en": "**Warrior Birthsign Table**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    122.89559936523438,
+    474.010009765625,
+    210.10560607910156,
+    486.0199890136719
+   ]
+  ],
+  "en": "**Mage Birthsign Table**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    123.48059844970703,
+    591.010009765625,
+    209.5195770263672,
+    603.02001953125
+   ]
+  ],
+  "en": "**Thief Birthsign Table**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0,
+    57.83000183105469,
+    505.01739501953125,
+    70.54000091552734
+   ],
+   [
+    333.0,
+    70.83000183105469,
+    539.1069946289062,
+    83.54000091552734
+   ],
+   [
+    333.0,
+    83.83000183105469,
+    552.5680541992188,
+    96.54000091552734
+   ],
+   [
+    333.0,
+    96.83000183105469,
+    554.527099609375,
+    109.54000091552734
+   ],
+   [
+    333.0,
+    109.83000183105469,
+    391.678955078125,
+    122.54000091552734
+   ]
+  ],
+  "en": "**Optional Rule - Player Chosen Birthsigns** Some groups may not like the random element introduced by rolling for birthsigns. It is acceptable to simply pick birthsigns without any Luck cost if the whole group agrees to do so.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    143.93600463867188,
+    397.2320556640625,
+    162.2239990234375
+   ]
+  ],
+  "en": "The Warrior",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    160.91299438476562,
+    578.8026123046875,
+    174.71800231933594
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.7271728515625,
+    187.71800231933594
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    578.7689819335938,
+    200.71800231933594
+   ],
+   [
+    315.0,
+    199.91299438476562,
+    578.947265625,
+    213.71800231933594
+   ],
+   [
+    315.0,
+    212.91299438476562,
+    578.8758544921875,
+    226.71800231933594
+   ],
+   [
+    315.0,
+    225.91299438476562,
+    377.0829162597656,
+    239.71800231933594
+   ]
+  ],
+  "en": "*“The Warrior is the first Guardian Constellation and he protects his charges during their Seasons. The Warrior’s own season is Last Seed when his Strength is needed for the harvest. His Charges are the Lady, the Steed, and the Lord. Those born under the sign of the Warrior are skilled with weapons of all kinds, but prone to short tempers.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    251.91299438476562,
+    578.7847290039062,
+    265.8940124511719
+   ],
+   [
+    333.84478759765625,
+    264.9129943847656,
+    415.63970947265625,
+    278.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Warrior** increase their SP maximum by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    277.9129943847656,
+    578.7523803710938,
+    291.8940124511719
+   ],
+   [
+    333.84478759765625,
+    290.9129943847656,
+    426.0127258300781,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Star-Cursed Warrior:** As above, but also gain 5 Strength and lose 5 Willpower.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    316.3919982910156,
+    359.27996826171875,
+    330.3840026855469
+   ]
+  ],
+  "en": "The Lady",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 33
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    329.9129943847656,
+    578.7530517578125,
+    343.7179870605469
+   ],
+   [
+    315.0,
+    342.9129943847656,
+    578.759765625,
+    356.7179870605469
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    352.77288818359375,
+    369.7179870605469
+   ]
+  ],
+  "en": "*“The Lady is one of the Warrior’s Charges and her Season is Heartfire. Those born under the sign of the Lady are kind and tolerant.”*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    381.9129943847656,
+    575.9898071289062,
+    395.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Lady** gain 5 Personality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    394.9129943847656,
+    578.6527099609375,
+    408.8940124511719
+   ],
+   [
+    333.84478759765625,
+    407.9129943847656,
+    418.2478332519531,
+    421.8940124511719
+   ]
+  ],
+  "en": "**Star-Cursed Lady:** As above, but also gain 5 Endurance and lose 5 Strength.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    433.3919982910156,
+    364.031982421875,
+    447.3840026855469
+   ]
+  ],
+  "en": "The Steed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 37
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    446.9129943847656,
+    578.7986450195312,
+    460.7179870605469
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    578.7506103515625,
+    473.7179870605469
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    490.57867431640625,
+    486.7179870605469
+   ]
+  ],
+  "en": "*“The Steed is one of the Warrior’s Charges, and her Season is Mid Year. Those born under the sign of the Steed are impatient and always hurrying from one place to another.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    498.9129943847656,
+    576.0634765625,
+    512.8939819335938
+   ]
+  ],
+  "en": "Those born under the sign of the **Steed** increase Speed by 2.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    511.9129943847656,
+    578.7705078125,
+    525.8939819335938
+   ],
+   [
+    333.84478759765625,
+    524.9130249023438,
+    513.7706909179688,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Star-Cursed Steed:** As above, but also gain 5 Agility and lose 5 Willpower or Perception (pick one).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9999084472656,
+    550.3920288085938,
+    358.6919250488281,
+    564.3839721679688
+   ]
+  ],
+  "en": "The Lord",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 41
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9999084472656,
+    563.9130249023438,
+    578.76904296875,
+    577.718017578125
+   ],
+   [
+    314.9999084472656,
+    576.9130249023438,
+    578.9747314453125,
+    590.718017578125
+   ],
+   [
+    314.9999084472656,
+    589.9130249023438,
+    512.0065307617188,
+    603.718017578125
+   ]
+  ],
+  "en": "*“The Lord’s Season is First Seed and he oversees all of Tamriel during the planting. Those born under the sign of the Lord are stronger and healthier than those born under other signs.”*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    615.9130249023438,
+    578.7867431640625,
+    629.8939819335938
+   ],
+   [
+    333.84478759765625,
+    628.9130249023438,
+    385.8638000488281,
+    642.8939819335938
+   ]
+  ],
+  "en": "Those born under the sign of the **Lord** double their natural healing rate.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    641.9130249023438,
+    578.8233642578125,
+    655.8939819335938
+   ],
+   [
+    333.84478759765625,
+    654.9130249023438,
+    467.04266357421875,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Star-Cursed Lord:** As above, but also gain 5 Endurance and the Weakness (fire, 2) trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 44
+ }
+]

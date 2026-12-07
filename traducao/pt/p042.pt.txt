@@ -1,0 +1,110 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+**For**
+
+@@ 9 celula
+**Res**
+
+@@ 10 celula
+**Agi**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Von**
+
+@@ 13 celula
+**Per**
+
+@@ 14 celula
+**Pre**
+
+@@ 15 titulo
+Senche
+
+@@ 16 par
+Os Senche têm o tamanho de cavalos e muitas vezes servem de montaria às linhagens menores. Não se sabe ao certo como se comunicam, mas a maioria acredita que seja por uma forma mais primitiva de ta’agra.
+
+@@ 17 centro
+**Atributos Básicos dos Senche**
+
+@@ 18 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 19 item
+**Visão no Escuro:** o Senche enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 20 item
+**Quadrúpede:** o Senche se move até o dobro do Deslocamento quando usa a ação Disparada e até o triplo quando usa a habilidade de vigor Corrida.
+
+@@ 21 item
+**Armas Naturais (Garras; 1d10 Cortante)**
+
+@@ 22 item
+**Armas Naturais (Presas; 1d8 Fendente)**: ataques com esta arma natural não exigem uma mão livre.
+
+@@ 23 item
+**Feroz (BFo + 1):** o Senche trata o seu Bônus de Força como 1 ponto maior ao resolver o dano.
+
+@@ 24 item
+**Mandíbulas Fortes:** um ataque com as Presas deste personagem que causa dano inicia um Agarrão automaticamente. O teste para disputar esse Agarrão é feito contra o teste original do atacante. Se o alvo fizer um Contra-Ataque contra uma Mordida, o Contra-Ataque ignora a AR e o traço Robustez Natural da criatura.
+
+@@ 25 par
+**Outros**
+
+@@ 26 item
+Na criação de personagem, o Senche pode aprender o talento Queda Felina de graça.
+
+@@ 27 item
+Armaduras saqueadas precisam ser adaptadas por um ferreiro antes que o Senche possa vesti-las.
+
+@@ 28 item
+O Senche não tem polegares opositores e sofre penalidades em tarefas que exigem coordenação motora fina ou firmeza na pegada, como usar uma arma. Isso fica a critério do Mestre.
+
+@@ 29 item
+Os Senche são criaturas de tamanho Grande. Ataques à distância contra o personagem ganham bônus de +10.
+
+@@ 30 titulo
+Tojay
+
+@@ 31 par
+Os Tojay vivem nos pântanos e nas selvas do sul de Alhure.
+
+@@ 32 centro
+**Atributos Básicos dos Tojay**
+
+@@ 33 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 34 item
+**Visão no Escuro:** o Tojay enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 35 item
+**Armas Naturais (Presas; 1d4 Fendente)**: ataques com esta arma natural não exigem uma mão livre.
+
+@@ 36 item
+**Resistência a Doenças (50%):** sempre que o Tojay for infectado por uma doença comum, role 1d100. Com 50 ou menos, o personagem resiste à doença.
+
+@@ 37 item
+**Resistência (Veneno, 2):** o Tojay reduz em 2 pontos todo dano de Veneno recebido e ganha +20 para resistir a efeitos de Veneno que não causam dano.

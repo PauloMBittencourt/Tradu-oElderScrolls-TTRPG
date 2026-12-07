@@ -1,0 +1,83 @@
+@@ 1 celula
+**Pace**
+
+@@ 2 celula
+**Speed**
+
+@@ 3 celula
+**Effect**
+
+@@ 4 celula
+Fast
+
+@@ 5 celula
+7 kph / 56 km/day
+
+@@ 6 celula
+-20 to Observe
+
+@@ 7 celula
+Normal
+
+@@ 8 celula
+5 kph / 40 km/day
+
+@@ 9 celula
+Slow
+
+@@ 10 celula
+3 kph / 24 km/day
+
+@@ 11 celula
+Can move stealthily
+
+@@ 12 titulo
+Rest & Travel
+
+@@ 13 par
+This section describes the rules for how characters can recover when resting and how to handle travel across long distances.
+
+@@ 14 titulo
+Rest
+
+@@ 15 par
+During their adventures characters will often spend long periods of time in dangerous environments and situations, and will typically need some time to recover afterwards. One way to do that is by resting. There are two different types of rests; long rests and short rests.
+
+@@ 16 titulo
+Long Rests
+
+@@ 17 par
+A long rest is an 8 hour long period of downtime in which the character performs no strenuous physical activity.
+
+@@ 18 par
+At the end of a long rest, a character removes a number of levels of fatigue/regains SP (assuming all fatigue is removed first) equal to their Endurance bonus, heals an amount of Health Points equal to their Endurance bonus (as long as they have no untreated wounds), and regenerates all of their missing Magicka Points. Many powers also recharge at the end of a long rest.
+
+@@ 19 par
+Their natural healing is doubled if the character is focused entirely on healing themselves or if another person is caring for them.
+
+@@ 20 par
+A character cannot benefit from more than one long rest in a 24 hour period and must be conscious at the start to gain its benefits.
+
+@@ 21 titulo
+Short Rests
+
+@@ 22 par
+A short rest is an hour long period of downtime in which the character performs no strenuous physical activity. At the end of a short rest, a character regenerates one Stamina Point **or** removes one level of fatigue. Additionally, they recover a number of Magicka Points determined by dropping the ones place from their Maximum MP. So, if a character’s Maximum Magicka is 56, they recover 5 Magicka.
+
+@@ 23 par
+GMs should excercise common sense in determining how frequently the party takes a Short Rest in any given day.
+
+@@ 24 titulo
+Travel
+
+@@ 25 par
+Adventurers are often wanderers, traveling far across Tamriel in search of fame and fortune.
+
+@@ 26 titulo
+Travel Pace
+
+@@ 27 par
+A character, or group of characters, can travel at either a slow, normal, or fast pace. This determines how far they can move in a given period of time and how taxing the journey is. **Characters traveling through particularly difficult terrain travel at half the normal speed for their given pace.**
+
+@@ 28 centro
+**Travel Pace**

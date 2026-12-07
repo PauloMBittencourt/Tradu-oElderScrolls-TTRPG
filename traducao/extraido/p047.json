@@ -1,0 +1,964 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    333.2599182128906,
+    79.49999237060547,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    333.2599182128906,
+    112.95020294189453,
+    345.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    333.2599182128906,
+    141.08509826660156,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    333.2599182128906,
+    172.66009521484375,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    333.2599182128906,
+    204.97500610351562,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    333.2599182128906,
+    235.1501007080078,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    333.2599182128906,
+    265.88006591796875,
+    345.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    346.7401123046875,
+    502.2599182128906,
+    358.5000915527344,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    375.210205078125,
+    502.2599182128906,
+    391.9501953125,
+    514.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    408.9950866699219,
+    502.2599182128906,
+    420.0850830078125,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    439.340087890625,
+    502.2599182128906,
+    451.66009521484375,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    468.9450988769531,
+    502.2599182128906,
+    483.97509765625,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    500.6900939941406,
+    502.2599182128906,
+    514.1500854492188,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    531.8801879882812,
+    502.2599182128906,
+    544.8801879882812,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    99.56800079345703,
+    84.2239990234375
+   ]
+  ],
+  "en": "Maormer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7342834472656,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.75689697265625,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.86553955078125,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7854919433594,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.83831787109375,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.7906494140625,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.6480712890625,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    229.24574279785156,
+    187.8939971923828
+   ]
+  ],
+  "en": "The Maormer, also known as Sea Elves or Tropical Elves, are a race of mer that reside on the island of Pyandonea, south of the continent of Tamriel. They have blank eyes and colorless, chameleon-like skin, which is capable of blending in with the environment. It was originally believed that they had lived in the Altmer home of Summerset Isle and were exiled, but tapestries found in the Crystal Tower of Alinor reveal an enmity going back so far as to make that theory impossible.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    199.91299438476562,
+    299.99200439453125,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.9494323730469,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    88.82200622558594,
+    239.8939971923828
+   ]
+  ],
+  "en": "Their leader is an immortal wizard named Orgnum. The Maormer practice a snake-like magic which they use to tame sea-serpents.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    251.39199829101562,
+    169.34280395507812,
+    265.3840026855469
+   ]
+  ],
+  "en": "Maormer Player Characters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    264.9129943847656,
+    299.5835876464844,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.723876953125,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.7586669921875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    113.95591735839844,
+    317.8940124511719
+   ]
+  ],
+  "en": "Below are the rules for creating Maormer characters. Assuming you have the permission of your GM, treat the Maormer just as you would any other race and follow the usual steps for character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    99.68599700927734,
+    318.010009765625,
+    233.31399536132812,
+    330.0199890136719
+   ]
+  ],
+  "en": "**Maormer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    368.9129943847656,
+    271.1121520996094,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Traits (**simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    381.9129943847656,
+    299.80303955078125,
+    395.8940124511719
+   ],
+   [
+    54.0,
+    394.9129943847656,
+    299.57965087890625,
+    408.8940124511719
+   ],
+   [
+    54.0,
+    407.9129943847656,
+    237.59878540039062,
+    421.8940124511719
+   ]
+  ],
+  "en": "**Weakness (Shock, 1):** The Maormer increases all incoming Shock damage by 1, and suffers a -10 penalty to all tests made to resist non-damaging Shock effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    420.9129943847656,
+    299.8494873046875,
+    434.8940124511719
+   ],
+   [
+    54.0,
+    433.9129943847656,
+    143.29690551757812,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Power Well (5):** The Maormer increases their maximum Magicka Points by 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    446.9129943847656,
+    270.20123291015625,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Swimmer:** The Maormer’s Swim Speed is doubled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    459.9129943847656,
+    299.6895446777344,
+    473.8940124511719
+   ],
+   [
+    54.0,
+    472.9129943847656,
+    297.0000915527344,
+    486.8940124511719
+   ],
+   [
+    54.0,
+    485.9129943847656,
+    126.89591979980469,
+    499.8940124511719
+   ]
+  ],
+  "en": "**(Racial) Chameleon Skin:** The Maormer receives a +10 bonus to any Stealth skills made to blend into their environment visually.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    498.9129943847656,
+    299.7061767578125,
+    512.8939819335938
+   ],
+   [
+    54.0,
+    511.9129943847656,
+    299.565673828125,
+    525.8939819335938
+   ],
+   [
+    54.0,
+    524.9130249023438,
+    294.0496520996094,
+    538.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Sorcerous Serpent Speech:** Maormer can speak to, and understand, the speech of serpents, both land and sea. How exactly this functions is left to the GM’s discretion.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    551.1110229492188,
+    62.87300109863281,
+    564.322021484375
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.769287109375,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    269.7356262207031,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Other** During character creation, Maormer characters may choose to begin with the Athletics skill trained to Novice for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    65.93599700927734,
+    351.55999755859375,
+    84.2239990234375
+   ]
+  ],
+  "en": "Sload",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    82.91300201416016,
+    578.8151245117188,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.93896484375,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.925048828125,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    576.0001220703125,
+    135.8939971923828
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    578.6414794921875,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    576.0000610351562,
+    161.8939971923828
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.7559204101562,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.6571044921875,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    578.5196533203125,
+    200.8939971923828
+   ],
+   [
+    315.0,
+    199.91299438476562,
+    578.8856811523438,
+    213.8939971923828
+   ],
+   [
+    315.0,
+    212.91299438476562,
+    403.9009704589844,
+    226.8939971923828
+   ]
+  ],
+  "en": "The Sload are a race of slug-like beastfolk living in the Coral Kingdoms of Thras, somewhere southwest of Tamriel. They apparently do not experience emotions as the Tamrielic races do, but are often skilled at acting and may exaggeratedly simulate them for the benefit of more emotive beings. They will honor laws, loyalties and friendships only as long as they calculate it to be in their best interests to do so. They also have no compunctions against blasphemy, theft, kidnapping, murder, genocide or anything else that may help them reach their goals. Sload are quite skilled at magic, particularly necromancy and teleportation magics.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    238.91299438476562,
+    578.8635864257812,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    578.6812744140625,
+    265.8940124511719
+   ],
+   [
+    315.0,
+    264.9129943847656,
+    578.5946044921875,
+    278.8940124511719
+   ],
+   [
+    315.0,
+    277.9129943847656,
+    578.7142333984375,
+    291.8940124511719
+   ],
+   [
+    315.0,
+    290.9129943847656,
+    578.735107421875,
+    304.8940124511719
+   ],
+   [
+    315.0,
+    303.9129943847656,
+    578.7350463867188,
+    317.8940124511719
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    578.7745971679688,
+    330.8940124511719
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    541.0038452148438,
+    343.8940124511719
+   ]
+  ],
+  "en": "Sload are not religious in any apparent sense, but will willingly serve Daedra if they benefit from it. It is unknown exactly how they reproduce - they are believed to be hermaphrodites in their youths, though the sexual organs seem to be absorbed by the time they are old enough to survive on land. Sload parents seemingly have no interest in the fate of the young, and upon reaching adulthood the Sload becomes amphibious and has an appearance similar to a large, vaguely humanoid slug.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    355.9129943847656,
+    578.7086791992188,
+    369.8940124511719
+   ],
+   [
+    315.0,
+    368.9129943847656,
+    578.6264038085938,
+    382.8940124511719
+   ],
+   [
+    315.0,
+    381.9129943847656,
+    578.6763916015625,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    529.5528564453125,
+    408.8940124511719
+   ]
+  ],
+  "en": "As they age, Sload tend to grow in size and corpulence, and many older Sload would collapse under their own weight if not buoyed up by water or by magical means. There is no known limit to either the age or the size of an adult Sload.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    420.3919982910156,
+    428.6507873535156,
+    434.3840026855469
+   ]
+  ],
+  "en": "Sload Player Characters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    433.9129943847656,
+    578.7916870117188,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    578.816650390625,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    578.6376953125,
+    473.8940124511719
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    351.8170166015625,
+    486.8940124511719
+   ]
+  ],
+  "en": "Below are the rules for creating Sload characters. Assuming you have the permission of your GM, treat the Sload just as you would any other race and follow the usual steps for character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    386.410888671875,
+    487.010009765625,
+    504.5888366699219,
+    499.0199890136719
+   ]
+  ],
+  "en": "**Sload Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    537.9130249023438,
+    550.1123046875,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Traits (**simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    550.9130249023438,
+    578.7581176757812,
+    564.8939819335938
+   ],
+   [
+    332.9999084472656,
+    563.9130249023438,
+    427.7968444824219,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Power Well (10):** The Sload increases their maximum Magicka Points by 10.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    576.9130249023438,
+    578.6564331054688,
+    590.8939819335938
+   ],
+   [
+    332.9999084472656,
+    589.9130249023438,
+    578.5922241210938,
+    603.8939819335938
+   ],
+   [
+    332.9999084472656,
+    602.9130249023438,
+    565.02197265625,
+    616.8939819335938
+   ],
+   [
+    314.9999084472656,
+    616.1110229492188,
+    341.8728942871094,
+    629.322021484375
+   ]
+  ],
+  "en": "**(Racial) Abominable:** Sload receive a -20 penalty on all social skill based tests with non-Sload. Additionally, they gain a +20 bonus to Persuade tests made to intimidate. **Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    628.9130249023438,
+    578.7544555664062,
+    642.8939819335938
+   ],
+   [
+    332.9999084472656,
+    641.9130249023438,
+    578.723388671875,
+    655.8939819335938
+   ],
+   [
+    332.9999084472656,
+    654.9130249023438,
+    578.8884887695312,
+    668.8939819335938
+   ],
+   [
+    332.9999084472656,
+    667.9130249023438,
+    366.13189697265625,
+    681.8939819335938
+   ]
+  ],
+  "en": "During character creation, the Sload may choose to begin with Necromancy, Mysticism, or Alteration trained to Novice for free, or have all three trained to Novice for 100 XP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    323.9999084472656,
+    680.9130249023438,
+    578.7258911132812,
+    694.8939819335938
+   ],
+   [
+    332.9999084472656,
+    693.9130249023438,
+    578.7694091796875,
+    707.8939819335938
+   ],
+   [
+    332.9999084472656,
+    706.9130249023438,
+    578.617431640625,
+    720.8939819335938
+   ],
+   [
+    332.9999084472656,
+    719.9130249023438,
+    400.4409484863281,
+    733.8939819335938
+   ]
+  ],
+  "en": "Sload characters are blessed with flawless memory, and never need any kind of roll to remember anything they have seen or heard, and gain +1 bonus DoS on any successful Lore tests they make.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ }
+]

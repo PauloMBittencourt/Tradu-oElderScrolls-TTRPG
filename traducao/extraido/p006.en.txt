@@ -1,0 +1,26 @@
+@@ 1 titulo
+Changes and Additions to Look out For
+
+@@ 2 par
+For players and GMs migrating from the 2nd version of 3e, you will find most of the ruleset that you’re used to with some key additions - namely, optional support for some streamlined rules from v3 as well as some additional features and/or changes that migrants from both version will be interested in, listed later.
+
+@@ 3 par
+For those coming from the 3rd version of 3e, there are four major changes to look for related to wounds, armored spellcasting penalties, AP refreshing in combat, and enchanting.
+
+@@ 4 par
+On the subject of wounds, Wound Threshold has been restored as intended in the original versions of 3e with support for the v3 vision of wounds by way of the Alternate Wounds optional rule. Armored spellcasting penalties have been removed entirely and, as such, reinforced robes have been removed, seeing as they were included to support mages who wished to avoid those penalties. No optional rule was added to support this feature, as it is antithetical to the design of the system and its vision of the Elder Scrolls fiction.
+
+@@ 5 par
+In v3, characters regained AP at the start of their turn, while in v2 AP was regained at the start of the round. To retain the original intent of the system’s designers, AP refreshing has been
+
+@@ 6 par
+restored back to the v2 rules with the v3 version of AP refreshing included as an alternative optional rule.
+
+@@ 7 par
+The enchanting rules included in v3 made a great attempt at resolving some of the problematic power scaling from the v2 rule set, but they had various issues of their own that were revealed when they were released to the community. The resolution chosen by the v4 team was to restore the v2 ruleset with the intention that players and GMs should work together to create reasonable enchantments for their table.
+
+@@ 8 par
+Migrants of both versions will likely be interested in rules changes related to Bleeding, additional rules for blight disease, vampirism, lycanthropy, and the addition of the Shadow Magic Elite Advance. Lastly, the v4 team made some important changes to spellcasting. Specifically with spell costs, spell attributes, and when spells can be cast. It is recommended for veteran mages of the system to reread the Chapter 6 in its entirety and the cast magic action listings in Chapter 5.
+
+@@ 9 par
+Aside from these major changes, there are many other minor balance adjustments and rule clarifications, of which there are far too many to list here.

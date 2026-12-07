@@ -1,0 +1,59 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Falmer
+
+@@ 9 par
+Os Falmer (ou Elfos da Neve) já foram um povo orgulhoso, com uma aptidão incomum para a magia. Habitavam Orlacéu antes de os Nórdicos voltarem de Atmora e tinham uma civilização que rivalizava até com a dos Altmer das Ilhas do Solstício.
+
+@@ 10 par
+Depois da Noite das Lágrimas, no fim da Era Merética, Ysgramor e os seus Quinhentos Companheiros lançaram uma campanha para expulsar os elfos de Orlacéu. Empurrada até Solstheim, a civilização falmer foi aniquilada na Batalha de Moesring, que terminou com a morte do seu líder, o Príncipe da Neve.
+
+@@ 11 par
+Muitos Falmer buscaram refúgio no subterrâneo, com os Dwemer de Orlacéu. Com o tempo, foram forçados a servir os Dwemer e ficaram cegos por meios incertos, mas acabaram se rebelando contra os senhores anões, numa revolta que chegou ao auge na Guerra do Penhasco. Com o sumiço dos Dwemer, os Falmer ficaram livres para se espalhar por Blackreach. Mas séculos de escravidão subterrânea, somados à cegueira permanente, os deixaram aleijados, e anos de luta contra os Dwemer tornaram a raça sanguinária e brutal.
+
+@@ 12 par
+Um pequeno punhado de Falmer conseguiu escapar da escravidão dwemer, recolhendo-se em santuários escondidos como a Capela de Auri-El. Esses poucos Elfos da Neve que restam (como preferem se chamar) olham para os parentes deformados (a quem chamam de “os Traídos”) com pena, o que não muda a disposição agressiva dos falmer contra eles.
+
+@@ 13 titulo
+Personagens Falmer
+
+@@ 14 par
+Abaixo estão as regras para criar personagens falmer. Com a permissão do Mestre, trate o Falmer como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 15 centro
+**Atributos Básicos dos Falmer**
+
+@@ 16 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 17 item
+**Fraqueza (Fogo, 2):** o Falmer aumenta em 2 pontos todo dano de Fogo recebido e sofre -20 para resistir a efeitos de Fogo que não causam dano.
+
+@@ 18 item
+**Resistência (Gelo, 3):** o Falmer reduz em 3 pontos todo dano de Gelo recebido e ganha +30 para resistir a efeitos de Gelo que não causam dano.
+
+@@ 19 item
+**Poço de Poder (10):** o Falmer aumenta em 10 o máximo de Pontos de Magicka.
+
+@@ 20 item
+**(Racial) Fúria de Coração Gélido:** o dano de Gelo que o Falmer causa com feitiços ou encantamentos aumenta em 1.

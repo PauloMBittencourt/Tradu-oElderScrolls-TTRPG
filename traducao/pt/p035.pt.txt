@@ -1,0 +1,56 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Nórdico
+
+@@ 9 par
+Os Nórdicos são uma raça de homens altos e de cabelos claros vindos de Orlacéu, mas encontrados por todo o litoral de Tamriel. Originários do continente de Atmora, são um povo feroz e orgulhoso, conhecido pela aptidão natural como guerreiros e navegadores. Com grande força física e vigor, os Nórdicos também têm uma resistência impressionante ao gelo e ao raio mágicos. Conquistadores natos, o seu espírito guerreiro e empreendedor marcou profundamente a história de Tamriel desde que chegaram de Atmora, no fim da Era Merética: os seus exércitos arruinaram os Elfos da Neve e deram a força e o ímpeto para forjar os primeiros impérios dos homens.
+
+@@ 10 par
+Os Nórdicos se consideram filhos e filhas de Kyne, formados quando os grandes Ventos do Norte se quebraram sobre a terra na Garganta do Mundo. Por isso, consideram o próprio fôlego a sua essência, e alguns conseguem canalizar a sua força e o seu poder na voz, em gritos mágicos conhecidos como Thu’um.
+
+@@ 11 par
+Honra e heroísmo são virtudes importantes para um Nórdico, que acredita que uma vida honrada ou uma morte valente lhe darão acesso a Sovngarde, o Salão de Shor. Essa crença torna os Nórdicos quase destemidos na batalha, e eles guerreiam com uma energia e um entusiasmo que aterrorizam os inimigos. Isso leva muitos ao caminho do guerreiro; por isso, a maioria dos Nórdicos encontrados fora de Orlacéu segue alguma atividade marcial, seja como mercenário, bandoleiro ou aventureiro errante.
+
+@@ 12 centro
+**Atributos Básicos dos Nórdicos**
+
+@@ 13 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 14 item
+**Robusto (1):** aumente em 1 o Limiar de Ferimento do personagem.
+
+@@ 15 item
+**Resistência (Gelo, 2):** o personagem reduz em 2 todo dano de gelo recebido e ganha bônus de +20 nos testes para resistir a efeitos de gelo ou frio que não causam dano.
+
+@@ 16 item
+**Resistência (Choque, 1):** o personagem reduz em 1 todo dano de choque recebido e ganha bônus de +10 nos testes para resistir a efeitos de choque que não causam dano.
+
+@@ 17 par
+**Poderes** (veja a seção de Poderes, mais adiante neste capítulo)
+
+@@ 18 item
+Grito de Guerra
+
+@@ 19 par
+**Nota de Regra Opcional: Ferimentos Alternativos** Se você usa as regras de Ferimentos Alternativos, troque o texto do traço Robusto dos Nórdicos por “O personagem ganha bônus de +10 nos Testes de Choque”.

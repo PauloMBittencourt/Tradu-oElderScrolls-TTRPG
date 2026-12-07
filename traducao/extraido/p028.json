@@ -1,0 +1,495 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    424.2599182128906,
+    79.49999237060547,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    424.2599182128906,
+    112.95020294189453,
+    436.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    424.2599182128906,
+    141.08509826660156,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    424.2599182128906,
+    172.66009521484375,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    424.2599182128906,
+    204.97500610351562,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    424.2599182128906,
+    235.1501007080078,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    424.2599182128906,
+    265.88006591796875,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    81.91999816894531,
+    84.2239990234375
+   ]
+  ],
+  "en": "Altmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7127990722656,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.7579650878906,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.8385009765625,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7910461425781,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.677490234375,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.7041320800781,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.884033203125,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.77996826171875,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.868408203125,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.82916259765625,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.7019348144531,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    122.32801055908203,
+    239.8939971923828
+   ]
+  ],
+  "en": "The Altmer (or High Elves, as they are also known) are a race of Mer that make their home on the Summerset Isles, a set of islands off the south western coast of Tamriel. Many races of Tamriel consider the Altmer to be quite beautiful due to their fair, golden skinned complexion and the dazzling gem like colors of their eyes; as such, the Altmer are welcome guests in most parts of Tamriel, save for the Black Marsh and Vvardenfell. However, the combination of their fair appearance, long lives, propensity for magic, and resemblance to the Old Elves of Tamriel tends to give Altmer an elevated sense of their own importance. This can sometimes impact diplomatic relations with the other races.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    251.91299438476562,
+    299.8779602050781,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.46929931640625,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.8755798339844,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.7463073730469,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.7799377441406,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.8471374511719,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.9203186035156,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.79095458984375,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.5889587402344,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.5865478515625,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    296.2786560058594,
+    395.8940124511719
+   ]
+  ],
+  "en": "The use of magic is heavily emphasized in Altmer society, given the latent magical gifts of the Altmer race. Those Altmer that rarely or never leave the Summerset Isles are used to a culture in which Magic permeates every level of society. Unfortunately, the natural affinity of the Altmer race also leaves them vulnerable to magical attack; however, most choose to pay little heed to this drawback. Aside from their dependence on magic, Altmer also tend to place a high cultural value on living for as long as possible, often using magic to extend their longevity. Altmer born and raised on Summerset Isle tend to be haughty and more out of touch than those raised in other areas of Tamriel.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    104.61100006103516,
+    409.010009765625,
+    228.3900146484375,
+    421.0199890136719
+   ]
+  ],
+  "en": "**Altmer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    472.9129943847656,
+    271.0023498535156,
+    486.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    485.9129943847656,
+    299.662109375,
+    499.8940124511719
+   ],
+   [
+    54.84489822387695,
+    498.9129943847656,
+    299.74163818359375,
+    512.8939819335938
+   ],
+   [
+    54.84489822387695,
+    511.9129943847656,
+    299.8773498535156,
+    525.8939819335938
+   ],
+   [
+    54.84489822387695,
+    524.9130249023438,
+    293.8946533203125,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Disease Resistance (50%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 50, the character doesn’t get the disease.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    537.9130249023438,
+    299.7276306152344,
+    551.8939819335938
+   ],
+   [
+    54.84489822387695,
+    550.9130249023438,
+    299.5885925292969,
+    564.8939819335938
+   ],
+   [
+    54.84489822387695,
+    563.9130249023438,
+    116.46691131591797,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Power Well (20):** Characters with this trait have more magicka than usual. Increase their MP max by 20. This trait can stack.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    576.9130249023438,
+    299.6243591308594,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    299.59686279296875,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    265.8457946777344,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Weakness (Magic, 2):** This character increases all incoming magic damage by 2 after mitigation and suffers a -20 penalty tests made to resist non-damaging magical effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    615.9130249023438,
+    299.82330322265625,
+    629.8939819335938
+   ],
+   [
+    54.84489822387695,
+    628.9130249023438,
+    222.83575439453125,
+    642.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Mental Strength:** Altmer ignore penalties to Willpower tests made to resist paralysis.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    655.1110229492188,
+    65.51300048828125,
+    668.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    667.9130249023438,
+    299.566650390625,
+    681.8939819335938
+   ],
+   [
+    54.84489822387695,
+    680.9130249023438,
+    299.70111083984375,
+    694.8939819335938
+   ],
+   [
+    54.84489822387695,
+    693.9130249023438,
+    299.7457580566406,
+    707.8939819335938
+   ],
+   [
+    54.84489822387695,
+    706.9130249023438,
+    299.798583984375,
+    720.8939819335938
+   ],
+   [
+    54.84489822387695,
+    719.9130249023438,
+    109.89881134033203,
+    733.8939819335938
+   ]
+  ],
+  "en": "During character creation, Altmer characters may pick **one** of the traditional magic skills (Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Mysticism, Necromancy, or Restoration) to begin trained at Novice rank for free.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

@@ -1,0 +1,104 @@
+@@ 1 celula
+**Level (Value)**
+
+@@ 2 celula
+**Total ENC**
+
+@@ 3 celula
+**Test Penalty**
+
+@@ 4 celula
+**Speed Penalty**
+
+@@ 5 celula
+**Stamina Penalty**
+
+@@ 6 celula
+Minimal (0)
+
+@@ 7 celula
+<= 1 times Carry Rating
+
+@@ 8 celula
+No Penalty
+
+@@ 9 celula
+No Penalty
+
+@@ 10 celula
+No Penalty
+
+@@ 11 celula
+Moderate (1)
+
+@@ 12 celula
+> 1 times Carry Rating
+
+@@ 13 celula
+-1 meter
+
+@@ 14 celula
+-1 SP max
+
+@@ 15 celula
+Severe (2)
+
+@@ 16 celula
+> 2 times Carry Rating
+
+@@ 17 celula
+1/2 Speed (round down)
+
+@@ 18 celula
+-3 SP max
+
+@@ 19 celula
+Crushing (3)
+
+@@ 20 celula
+> 3 times Carry Rating
+
+@@ 21 celula
+Immobilized
+
+@@ 22 celula
+-5 SP max
+
+@@ 23 titulo
+Travel and Exhaustion
+
+@@ 24 par
+The travel pace assumes that characters travel roughly 8 hours in a day. For each hour traveled beyond this the characters must make an Endurance test, starting at +0 for the first hour, with a stacking -10 penalty for each subsequent hour. On failure, the character loses 1 SP.
+
+@@ 25 titulo
+Items & Encumbrance
+
+@@ 26 par
+Encumbrance represents the mass and bulk of the items the character is wearing, wielding, or carrying on their person. The {Encumbrance Value} (ENC) of an item is a single digit number that represents this. Items with an ENC of zero are, on their own, inconsequential. But if a character is carrying a large number of these items, treat every 10 zero ENC items as having a total ENC of one.
+
+@@ 27 par
+Containers like the sack, backpack, or chest hold the listed amount of ENC found in Clothing & Jewelry (page 182), but halve the total effective value of the ENC contained within them as long as the objects could reasonably fit.
+
+@@ 28 centro
+**Encumbrance Levels and Effects**
+
+@@ 29 par
+**When worn, the ENC of a given piece of armor is halved (round down). Shields do not benefit from this effect.**
+
+@@ 30 titulo
+Encumbrance Levels
+
+@@ 31 par
+The number of times that a character’s total ENC (the sum of the ENC of all the equipment they are carrying) exceeds their Carry Rating determines their {Encumbrance Level}. Higher encumbrance levels apply specific penalties:
+
+@@ 32 item
+**Test Penalty**: A penalty to all physical and movement based Skill Tests and Characteristic Tests.
+
+@@ 33 item
+**Speed Penalty**: A reduction of the character’s base Speed.
+
+@@ 34 item
+**Stamina Penalty**: A reduction of the character’s SP max. For each level this would reduce it below 0 the character gains a level of fatigue.
+
+@@ 35 par
+These penalties represent the raw difficulty of carrying something too heavy for your character. Thus they can stack with penalties for wearing particularly heavy armor, which represent the difficulties of fighting while weighed down.

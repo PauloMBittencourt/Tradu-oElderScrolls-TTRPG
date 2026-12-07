@@ -1,0 +1,266 @@
+@@ 1 celula
+**Skill**
+
+@@ 2 celula
+**Governing Characteristics**
+
+@@ 3 celula
+Acrobatics
+
+@@ 4 celula
+Strength, Agility
+
+@@ 5 celula
+Alchemy
+
+@@ 6 celula
+Intelligence
+
+@@ 7 celula
+Alteration
+
+@@ 8 celula
+Willpower
+
+@@ 9 celula
+Athletics
+
+@@ 10 celula
+Strength, Endurance
+
+@@ 11 celula
+Combat Style [Field]
+
+@@ 12 celula
+Strength, Agility
+
+@@ 13 celula
+Command
+
+@@ 14 celula
+Personality
+
+@@ 15 celula
+Commerce
+
+@@ 16 celula
+Intelligence, Personality
+
+@@ 17 celula
+Conjuration
+
+@@ 18 celula
+Willpower
+
+@@ 19 celula
+Deceive
+
+@@ 20 celula
+Intelligence, Personality
+
+@@ 21 celula
+Destruction
+
+@@ 22 celula
+Willpower
+
+@@ 23 celula
+Enchant
+
+@@ 24 celula
+Intelligence
+
+@@ 25 celula
+Evade
+
+@@ 26 celula
+Agility
+
+@@ 27 celula
+Illusion
+
+@@ 28 celula
+Willpower
+
+@@ 29 celula
+Investigate
+
+@@ 30 celula
+Intelligence, Perception
+
+@@ 31 celula
+Logic
+
+@@ 32 celula
+Intelligence, Perception
+
+@@ 33 celula
+Lore
+
+@@ 34 celula
+Intelligence
+
+@@ 35 celula
+Mysticism
+
+@@ 36 celula
+Willpower
+
+@@ 37 celula
+Navigate
+
+@@ 38 celula
+Intelligence, Perception
+
+@@ 39 celula
+Necromancy
+
+@@ 40 celula
+Intelligence
+
+@@ 41 celula
+Observe
+
+@@ 42 celula
+Perception
+
+@@ 43 celula
+Persuade
+
+@@ 44 celula
+Strength, Personality
+
+@@ 45 celula
+Profession [Field]
+
+@@ 46 celula
+(Varies)
+
+@@ 47 celula
+Restoration
+
+@@ 48 celula
+Willpower
+
+@@ 49 celula
+Ride
+
+@@ 50 celula
+Agility
+
+@@ 51 celula
+Stealth
+
+@@ 52 celula
+Agility, Perception
+
+@@ 53 celula
+Subterfuge
+
+@@ 54 celula
+Agility, Intelligence
+
+@@ 55 celula
+Survival
+
+@@ 56 celula
+Intelligence, Perception
+
+@@ 57 celula
+**Skill Rank (Value) (Bonus)**
+
+@@ 58 celula
+**Equivalence**
+
+@@ 59 celula
+(Untrained) (-20)
+
+@@ 60 celula
+No knowledge.
+
+@@ 61 celula
+Novice (0) (+0)
+
+@@ 62 celula
+Rudimentary knowledge.
+
+@@ 63 celula
+Apprentice (1) (+10)
+
+@@ 64 celula
+Basic proficiency.
+
+@@ 65 celula
+Adept (3) (+30)
+
+@@ 66 celula
+training.
+
+@@ 67 celula
+Expert (4) (+40)
+
+@@ 68 celula
+Professional level ability.
+
+@@ 69 celula
+Master (5) (+50)
+
+@@ 70 celula
+Complete mastery.
+
+@@ 71 titulo
+Skills
+
+@@ 72 par
+A character’s {Skills} are a set of categories and associated ranks that reflect a character’s ability to perform certain actions. The ranks reflect the character’s experience, training, and overall ability to perform these various actions. Skills are either trained or untrained. Each trained skill has a corresponding {Skill Rank}, which has an associated value from 0 to 5, which reflects how capable the character is at utilizing that skill. Each skill has one or more {Governing Characteristics}: a set of characteristics that reflect the different ways that a character can utilize a single skill.
+
+@@ 73 centro
+**Skills**
+
+@@ 74 centro
+Strength, Intelligence,
+
+@@ 75 centro
+**Skill Ranks**
+
+@@ 76 centro
+Hands on experience and/or
+
+@@ 77 par
+Journeyman (2) (+20)
+
+@@ 78 centro
+some professional training.
+
+@@ 79 centro
+Extensive experience or
+
+@@ 80 par
+When a character makes a skill test, they apply a bonus equal to +10 times the value of their skill rank (starting at +0 for novice [rank 0], and up to +50 at master [rank 5]) to the base characteristic. Typically the player chooses which characteristic to use as the base, but the GM may require that they must use a particular characteristic if they feel the circumstances dictate it. If a character attempts to use a skill that is untrained instead of trained, the test suffers a -20 penalty instead.
+
+@@ 81 titulo
+Specializations
+
+@@ 82 par
+Trained skills can also have accompanying {Specializations}, which represent areas of concentration and focus in a character’s training and experience with that skill. A character may take as many specializations as their rank in a given skill. When making a skill test in the listed area of specialization, the character gains a +10 bonus to the test. A character may not benefit from more than one specialization bonus on a single test.
+
+@@ 83 par
+For more information on skills, see Chapter 3.
+
+@@ 84 titulo
+Talents
+
+@@ 85 par
+A character’s {Talents} are the various unique abilities the character has come to possess through training or experience. They include everything from passive bonuses to activated abilities, and can even modify how the character uses certain skills. For more information see Chapter 4: Talents & Traits.
+
+@@ 86 titulo
+Traits
+
+@@ 87 par
+A character’s {Traits} are rules that reflect various natural facts about the character or certain abilities they possess. They include things such as the ability to fly, inherent physical weaknesses, personality traits, and so forth. For information, see Traits in Chapter 4.
+
+@@ 88 titulo
+Magic
+
+@@ 89 par
+A character’s magic encompasses the spells, rituals, powers, and other magical abilities they possess. For information, see Chapter 6.

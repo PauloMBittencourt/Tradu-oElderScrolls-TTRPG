@@ -1,0 +1,167 @@
+@@ 1 celula
+**Advance Type**
+
+@@ 2 celula
+**Cost**
+
+@@ 3 celula
+Characteristic Advance (+1 score)
+
+@@ 4 celula
+30 x (Current Bonus) XP*
+
+@@ 5 celula
+Learning a Skill
+
+@@ 6 celula
+Varies by Skill Rank**
+
+@@ 7 celula
+Novice Rank (0)
+
+@@ 8 celula
+100 XP
+
+@@ 9 celula
+Apprentice Rank (1)
+
+@@ 10 celula
+200 XP (300 total)
+
+@@ 11 celula
+Journeyman Rank (2)
+
+@@ 12 celula
+300 XP (600 total)
+
+@@ 13 celula
+Adept Rank (3)
+
+@@ 14 celula
+400 XP (1000 total)
+
+@@ 15 celula
+Expert Rank (4)
+
+@@ 16 celula
+500 XP (1500 total)
+
+@@ 17 celula
+Master Rank (5)
+
+@@ 18 celula
+800 XP (2300 total)
+
+@@ 19 celula
+Gaining a Specialization
+
+@@ 20 celula
+100 XP
+
+@@ 21 celula
+(adds one piece of equipment)
+
+@@ 22 celula
+25 XP
+
+@@ 23 celula
+Learning a Talent
+
+@@ 24 celula
+Varies by Talent Level
+
+@@ 25 celula
+Novice Level
+
+@@ 26 celula
+100 XP
+
+@@ 27 celula
+Apprentice Level
+
+@@ 28 celula
+200 XP
+
+@@ 29 celula
+Journeyman Level
+
+@@ 30 celula
+300 XP
+
+@@ 31 celula
+Adept Level
+
+@@ 32 celula
+400 XP
+
+@@ 33 celula
+Expert Level
+
+@@ 34 celula
+500 XP
+
+@@ 35 celula
+Master Level
+
+@@ 36 celula
+800 XP
+
+@@ 37 celula
+Learning Magic
+
+@@ 38 celula
+Varies by Magic
+
+@@ 39 celula
+Learning Conventional Spell
+
+@@ 40 celula
+from books or a teacher.
+
+@@ 41 celula
+Creating Unconventional Spell
+
+@@ 42 celula
+Created during downtime.
+
+@@ 43 celula
+Ritual
+
+@@ 44 celula
+25 XP w/ GM Persmission
+
+@@ 45 titulo
+Character Advancement
+
+@@ 46 par
+The primary means by which characters progress in the UESRPG is through the accumulation and use of {Experience Points} (also known as XP) awarded by the GM. XP can be spent by characters to purchase characteristic advances, train new skills, increase skill ranks, gain specializations, learn new magic, and purchase talents. Remember that **learning talents and ranking skills governed by a favored characteristic, or advancing that characteristic (increasing its score by 1), costs 75% of the usual XP cost (round down to the nearest multiple of 5).**
+
+@@ 47 par
+**Optional Rule - Training Time** If the GM decides they dislike the idea of characters gaining skills and talents “instantly” during downtime, they can impose a training time upon their players. We recommend a rate of 1 week per 100 XP spent, though this is only a rough guideline.
+
+@@ 48 par
+Keep in mind that this table is different from the Character Creation table found at the end of Chapter 2. Once characters are past character creation, they are more restricted in what they can purchase with XP; for example, spells cannot be purchased with XP after character creation.
+
+@@ 49 centro
+**Character Advancement XP Costs**
+
+@@ 50 par
+Expanding a Combat Style
+
+@@ 51 centro
+Learned during downtime
+
+@@ 52 centro
+Learned during downtime
+
+@@ 53 par
+Learn a Language
+
+@@ 54 centro
+from books or a teacher.
+
+@@ 55 centro
+* Characters cannot advance Luck.
+
+@@ 56 par
+** Skill ranks must be purchased in order (see Chapter 3: Skills)

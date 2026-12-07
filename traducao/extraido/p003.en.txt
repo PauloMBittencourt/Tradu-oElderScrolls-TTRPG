@@ -1,0 +1,368 @@
+@@ 1 titulo
+Credits
+
+@@ 2 centro
+This book is **{Version 4}** of the **{UESRPG} {3e Core Rulebook}**.
+
+@@ 3 centro
+The latest version of the game can always be found online through our file/link compendium.
+
+@@ 4 centro
+You can contact us by emailing seht.uesrpg@gmail.com
+
+@@ 5 par
+**Project Coordinators**
+
+@@ 6 centro
+**Designers**
+
+@@ 7 centro
+**Contributors**
+
+@@ 8 centro
+Seht
+
+@@ 9 centro
+Alice
+
+@@ 10 centro
+Anherso
+
+@@ 11 centro
+Anon133
+
+@@ 12 centro
+blindhamster
+
+@@ 13 centro
+Akulakhan’t
+
+@@ 14 centro
+StarryCharlotte
+
+@@ 15 centro
+Cyph
+
+@@ 16 centro
+Allie Foster
+
+@@ 17 centro
+spooky21st
+
+@@ 18 centro
+Brimcon
+
+@@ 19 centro
+Grail
+
+@@ 20 centro
+Greybard
+
+@@ 21 centro
+Dagoth.wav
+
+@@ 22 centro
+Ballamer
+
+@@ 23 centro
+DJ-Sheoth
+
+@@ 24 centro
+Baragei
+
+@@ 25 centro
+Herma Mora
+
+@@ 26 centro
+bored_1
+
+@@ 27 centro
+Madmartigan
+
+@@ 28 centro
+Caladbolg
+
+@@ 29 centro
+Redoran
+
+@@ 30 centro
+chromeliger
+
+@@ 31 centro
+sigmaphrenic
+
+@@ 32 centro
+eygrima
+
+@@ 33 centro
+Stormrider57
+
+@@ 34 centro
+ezioauditore1017
+
+@@ 35 centro
+TheSeventh
+
+@@ 36 centro
+Gavinfoxx
+
+@@ 37 centro
+TutorialTuna
+
+@@ 38 centro
+Geswut
+
+@@ 39 centro
+Vonfossen
+
+@@ 40 centro
+Gonk
+
+@@ 41 centro
+Zuka Brucal
+
+@@ 42 par
+Grail Horus Manbuilt IceFireWarden Karfumble
+
+@@ 43 titulo
+Intellectual Property
+
+@@ 44 par
+The authors of this book do not claim ownership of any of the intellectual properties found within. This is a purely unofficial, not for profit, fan made work, and its commercial distribution to anyone under any circumstances is strictly prohibited.
+
+@@ 45 titulo
+Art
+
+@@ 46 par
+The authors of this book do not claim ownership of any of the images that appear in this or connected works. All art is used without permission. All credit goes to the respective owners: *1Rich1*
+
+@@ 47 centro
+*greyannis*
+
+@@ 48 centro
+*nikoladun*
+
+@@ 49 par
+*Adam Adamowicz*
+
+@@ 50 centro
+*hyperionwitch*
+
+@@ 51 centro
+*pusiaty*
+
+@@ 52 par
+*adrianexile*
+
+@@ 53 centro
+*hieronymus7z*
+
+@@ 54 centro
+*Ray Lederer*
+
+@@ 55 par
+*aihito*
+
+@@ 56 centro
+*iriserelar*
+
+@@ 57 centro
+*RisingMonster*
+
+@@ 58 par
+*alteya*
+
+@@ 59 centro
+*Izz-noxfox*
+
+@@ 60 centro
+*shinigamiwyvern*
+
+@@ 61 par
+*arankin*
+
+@@ 62 centro
+*KoTnoneKoT*
+
+@@ 63 centro
+*swietopelk*
+
+@@ 64 par
+*Bethesda*
+
+@@ 65 centro
+*jedi-art-trick*
+
+@@ 66 centro
+*TheMyzel*
+
+@@ 67 par
+*Softworks*
+
+@@ 68 centro
+*Justine Cruz*
+
+@@ 69 centro
+*tigr3ss*
+
+@@ 70 par
+*Brad Rigney*
+
+@@ 71 centro
+*jorsch*
+
+@@ 72 centro
+*Voltriobix*
+
+@@ 73 par
+*cohenr*
+
+@@ 74 centro
+*laamdt*
+
+@@ 75 centro
+*z0h3*
+
+@@ 76 par
+*Daniel Erm*
+
+@@ 77 centro
+*leksotiger*
+
+@@ 78 centro
+*Elder Scrolls:*
+
+@@ 79 par
+*David Kaye*
+
+@@ 80 centro
+*Lelek1980*
+
+@@ 81 centro
+*Legends Card*
+
+@@ 82 par
+*foolishlittlemortal*
+
+@@ 83 centro
+*Michael Kirkbride*
+
+@@ 84 centro
+*Artists*
+
+@@ 85 par
+*ghostfire*
+
+@@ 86 centro
+*mospineq*
+
+@@ 87 centro
+Jyggalag, Prince of Order
+
+@@ 88 centro
+Soner
+
+@@ 89 centro
+LordPariah
+
+@@ 90 centro
+Teepo
+
+@@ 91 centro
+The Lusty Dovahkiin
+
+@@ 92 centro
+ThePanickingPichu
+
+@@ 93 centro
+Mceesh
+
+@@ 94 centro
+Vileo Sufora
+
+@@ 95 centro
+Mehrulun
+
+@@ 96 centro
+Volkow
+
+@@ 97 centro
+Mephala
+
+@@ 98 centro
+xXLamia-YuriXx
+
+@@ 99 par
+MyLittlePuny NullCascade
+
+@@ 100 centro
+**Special Thanks**
+
+@@ 101 centro
+Penguinraider
+
+@@ 102 centro
+Bethesda Softworks
+
+@@ 103 centro
+Perkele
+
+@@ 104 centro
+Our many beta testers
+
+@@ 105 centro
+Pifanjr
+
+@@ 106 centro
+Russ
+
+@@ 107 centro
+QuantumRipple
+
+@@ 108 centro
+Shor
+
+@@ 109 centro
+Roaper
+
+@@ 110 centro
+Happygrunt
+
+@@ 111 centro
+Shade
+
+@@ 112 centro
+/tg/
+
+@@ 113 centro
+Sheogorath (Aka
+
+@@ 114 centro
+/r/teslore users
+
+@@ 115 centro
+Skooma Cat)
+
+@@ 116 centro
+You, for your support!
+
+@@ 117 par
+Sloan Skelma
+
+@@ 118 titulo
+The Elder Scrolls®
+
+@@ 119 par
+Copyright © 1993-2016 Bethesda Softworks LLC, a ZeniMax Media company. The Elder Scrolls, Bethesda Softworks, ZeniMax and their respective logos are registered trademarks of ZeniMax Media Inc. All Rights Reserved.
+
+@@ 120 titulo
+Other Games
+
+@@ 121 par
+This game draws inspiration from a number of other role-playing games. In particular: Dark Heresy (Fantasy Flight Games), Eclipse Phase (Posthuman Studios), and RuneQuest Sixth Edition (The Design Mechanism). The authors of this book do not claim to own any of these games, or any of the mechanics drawn from and/or inspired by them. All credit goes to the respective owners.
+
+@@ 122 titulo
+This Book
+
+@@ 123 par
+The elements of this work that are not the intellectual property of any of the aforementioned groups/individuals, or any groups/individuals not mentioned, are licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported License.

@@ -1,0 +1,116 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+**Str**
+
+@@ 9 celula
+**End**
+
+@@ 10 celula
+**Ag**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Wp**
+
+@@ 13 celula
+**Prc**
+
+@@ 14 celula
+**Prs**
+
+@@ 15 titulo
+Maormer
+
+@@ 16 par
+The Maormer, also known as Sea Elves or Tropical Elves, are a race of mer that reside on the island of Pyandonea, south of the continent of Tamriel. They have blank eyes and colorless, chameleon-like skin, which is capable of blending in with the environment. It was originally believed that they had lived in the Altmer home of Summerset Isle and were exiled, but tapestries found in the Crystal Tower of Alinor reveal an enmity going back so far as to make that theory impossible.
+
+@@ 17 par
+Their leader is an immortal wizard named Orgnum. The Maormer practice a snake-like magic which they use to tame sea-serpents.
+
+@@ 18 titulo
+Maormer Player Characters
+
+@@ 19 par
+Below are the rules for creating Maormer characters. Assuming you have the permission of your GM, treat the Maormer just as you would any other race and follow the usual steps for character creation.
+
+@@ 20 centro
+**Maormer Characteristic Baseline**
+
+@@ 21 par
+**Traits (**simplified: full rules can be found in Chapter 4)
+
+@@ 22 item
+**Weakness (Shock, 1):** The Maormer increases all incoming Shock damage by 1, and suffers a -10 penalty to all tests made to resist non-damaging Shock effects.
+
+@@ 23 item
+**Power Well (5):** The Maormer increases their maximum Magicka Points by 5.
+
+@@ 24 item
+**Swimmer:** The Maormer’s Swim Speed is doubled.
+
+@@ 25 item
+**(Racial) Chameleon Skin:** The Maormer receives a +10 bonus to any Stealth skills made to blend into their environment visually.
+
+@@ 26 item
+**(Racial) Sorcerous Serpent Speech:** Maormer can speak to, and understand, the speech of serpents, both land and sea. How exactly this functions is left to the GM’s discretion.
+
+@@ 27 par
+**Other** During character creation, Maormer characters may choose to begin with the Athletics skill trained to Novice for free.
+
+@@ 28 titulo
+Sload
+
+@@ 29 par
+The Sload are a race of slug-like beastfolk living in the Coral Kingdoms of Thras, somewhere southwest of Tamriel. They apparently do not experience emotions as the Tamrielic races do, but are often skilled at acting and may exaggeratedly simulate them for the benefit of more emotive beings. They will honor laws, loyalties and friendships only as long as they calculate it to be in their best interests to do so. They also have no compunctions against blasphemy, theft, kidnapping, murder, genocide or anything else that may help them reach their goals. Sload are quite skilled at magic, particularly necromancy and teleportation magics.
+
+@@ 30 par
+Sload are not religious in any apparent sense, but will willingly serve Daedra if they benefit from it. It is unknown exactly how they reproduce - they are believed to be hermaphrodites in their youths, though the sexual organs seem to be absorbed by the time they are old enough to survive on land. Sload parents seemingly have no interest in the fate of the young, and upon reaching adulthood the Sload becomes amphibious and has an appearance similar to a large, vaguely humanoid slug.
+
+@@ 31 par
+As they age, Sload tend to grow in size and corpulence, and many older Sload would collapse under their own weight if not buoyed up by water or by magical means. There is no known limit to either the age or the size of an adult Sload.
+
+@@ 32 titulo
+Sload Player Characters
+
+@@ 33 par
+Below are the rules for creating Sload characters. Assuming you have the permission of your GM, treat the Sload just as you would any other race and follow the usual steps for character creation.
+
+@@ 34 centro
+**Sload Characteristic Baseline**
+
+@@ 35 par
+**Traits (**simplified: full rules can be found in Chapter 4)
+
+@@ 36 item
+**Power Well (10):** The Sload increases their maximum Magicka Points by 10.
+
+@@ 37 item
+**(Racial) Abominable:** Sload receive a -20 penalty on all social skill based tests with non-Sload. Additionally, they gain a +20 bonus to Persuade tests made to intimidate. **Other**
+
+@@ 38 item
+During character creation, the Sload may choose to begin with Necromancy, Mysticism, or Alteration trained to Novice for free, or have all three trained to Novice for 100 XP.
+
+@@ 39 item
+Sload characters are blessed with flawless memory, and never need any kind of roll to remember anything they have seen or heard, and gain +1 bonus DoS on any successful Lore tests they make.

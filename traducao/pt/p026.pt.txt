@@ -1,0 +1,41 @@
+@@ 1 par
+Personagens voltados ao combate devem pensar em como o personagem luta. Isso significa considerar tanto como pretendem enfrentar e derrotar os inimigos quanto como pretendem sobreviver ao combate.
+
+@@ 2 par
+Não seja “cavalo de um truque só”! Personagens focados num único estilo de combate devem ter opções reservas para situações inesperadas. Por exemplo, um bárbaro que prefere lutar corpo a corpo com um machado pode carregar também machados com a qualidade Arremesso, para atacar à distância quando chegar perto não for possível.
+
+@@ 3 par
+Personagens que não são naturalmente resistentes vão precisar de outra forma de reduzir o dano: magia, armadura ou esquiva. Na hora de vencer a luta, é importante pensar em como o personagem se posiciona em relação ao resto do grupo: ter uma “linha de frente” pode ser muito útil se alguns personagens pretendem lutar à distância, embora quem fica na linha de frente muitas vezes acabe lutando em menor número.
+
+@@ 4 par
+Há também uma grande variedade de personagens não voltados ao combate que alguém pode querer criar. São muitos para tratar aqui, mas, em geral, ainda é importante pensar em como eles vão se virar se o grupo entrar numa luta.
+
+@@ 5 titulo
+Perícias e Talentos
+
+@@ 6 par
+O UESRPG 3e tem muitas perícias e talentos para os jogadores escolherem na criação de personagem, o que pode levar a escolhas difíceis. Felizmente, há algumas orientações gerais que ajudam a navegar a criação de personagem.
+
+@@ 7 par
+Quanto às perícias, é importante decidir o quanto o personagem precisa ser especializado. Magos dedicados a uma escola de magia ou guerreiros devotados a um modo de combate se beneficiam de um grau alto na perícia correspondente. Já os personagens do tipo ladino podem adotar uma abordagem de “faz-tudo”, porque precisam se virar em situações muito variadas.
+
+@@ 8 par
+Há também perícias fora de combate que todo personagem deve pensar em aprender, mesmo que num grau bem baixo. Perícias como Observação, Sobrevivência, Conhecimento, Montaria, Navegação, Ofício: Medicina e Atletismo são extremamente úteis para todo tipo de aventureiro viajante.
+
+@@ 9 par
+Talentos são um pouco mais difíceis de escolher: vários têm efeitos poderosos, mas é fácil exagerar. Alguns talentos liberam a capacidade de fazer coisas que outros personagens não conseguem, enquanto outros reforçam uma perícia específica (por exemplo, permitindo rolar de novo ou substituindo graus de sucesso).
+
+@@ 10 par
+A decisão crucial é quais dessas habilidades são necessárias para o personagem e quais são só agradáveis de ter. Vale investir cedo nas primeiras; quanto às outras, muitas vezes é melhor trocá-las por graus de perícia extras, que farão toda a diferença com pouco XP.
+
+@@ 11 titulo
+Sobrevivendo ao Combate
+
+@@ 12 par
+Até personagens que brilham longe do campo de batalha devem esperar entrar em combate pelo menos uma vez na campanha. É importante que todo personagem tenha um plano quando as coisas ficarem violentas. Talvez a coisa mais importante a lembrar no combate seja não dar um passo maior que a perna: lutar em menor número é muito perigoso, mesmo para guerreiros habilidosos. Mas há formas de se preparar para isso: o uso esperto de flanqueamento e de armas de Alcance longo, ou o domínio da perícia Esquiva, permite sobreviver ao combate contra muitos inimigos, enquanto armaduras pesadas e magia de cura permitem aguentar mais tempo sob pressão.
+
+@@ 13 par
+Além disso, todo personagem se beneficia de aumentar a Resistência sempre que possível, seja qual for a sua abordagem do combate ou o seu arquétipo. Como a Resistência se liga diretamente aos PV e ao Limiar de Ferimento, um valor alto de Resistência aumenta a capacidade de sobrevivência do personagem. Em outras palavras, Resistência não é característica para se largar de lado!
+
+@@ 14 par
+Personagens que não conseguem lutar bem de armadura pesada nem têm a velocidade para dançar em volta dos inimigos se beneficiam mais de simplesmente não entrar num confronto direto. Personagens com armas de longo alcance ou magia à distância podem ter um impacto enorme na luta a uma distância segura, onde o risco de acabar com um machado enterrado no crânio é bem menor.

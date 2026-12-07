@@ -1,0 +1,146 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+**For**
+
+@@ 9 celula
+**Res**
+
+@@ 10 celula
+**Agi**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Von**
+
+@@ 13 celula
+**Per**
+
+@@ 14 celula
+**Pre**
+
+@@ 15 celula
+**For**
+
+@@ 16 celula
+**Res**
+
+@@ 17 celula
+**Agi**
+
+@@ 18 celula
+**Int**
+
+@@ 19 celula
+**Von**
+
+@@ 20 celula
+**Per**
+
+@@ 21 celula
+**Pre**
+
+@@ 22 titulo
+Ohmes-Raht
+
+@@ 23 par
+Parecidos com a raça dos homens, exceto pela pelagem curta e clara, os Ohmes-raht podem facilmente ser confundidos com homens à distância. Ao contrário das muitas outras espécies de Khajiit, que andam como gatos sobre a ponta dos pés, os Ohmes-raht apoiam-se nos calcanhares. Costumam ocupar cargos de embaixada e de comércio.
+
+@@ 24 centro
+**Atributos Básicos dos Ohmes-Raht**
+
+@@ 25 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 26 item
+**Visão no Escuro:** O Ohmes-Raht enxerga normalmente mesmo em escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 27 item
+**Armas Naturais (Garras; 1d4 Cortante)**
+
+@@ 28 titulo
+Dagi-Raht
+
+@@ 29 par
+Semelhantes aos Dagi em tudo, embora um pouco maiores, mas não tanto que não possam morar nos galhos altos da floresta de Tenmar, como os Dagi. Pode-se supor que, como os primos menores, tenham talento natural para a magia.
+
+@@ 30 centro
+**Atributos Básicos dos Dagi-Raht**
+
+@@ 31 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 32 item
+**Visão no Escuro:** O Dagi-Raht enxerga normalmente mesmo em escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 33 item
+**Armas Naturais (Garras; 1d4 Cortante)**
+
+@@ 34 item
+**Poço de Poder (20):** aumenta o PM máximo do Dagi-Raht em 20. Este traço é cumulativo.
+
+@@ 35 par
+**Outros**
+
+@@ 36 item
+Na criação de personagem, o Dagi-Raht pode começar com a perícia Acrobacia treinada em Novato, pegar o talento Queda Felina de graça, ou os dois juntos por 100 XP.
+
+@@ 37 titulo
+Pahmar
+
+@@ 38 par
+Os Pahmar se parecem com tigres na aparência e no tamanho. Não se sabe ao certo como se comunicam, mas a maioria acredita que seja por uma forma mais primitiva de Ta’agra.
+
+@@ 39 centro
+**Atributos Básicos dos Pahmar**
+
+@@ 40 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 41 item
+**Visão no Escuro:** O Pahmar enxerga normalmente mesmo em escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 42 item
+**Quadrúpede:** o Pahmar se move até o dobro do seu deslocamento ao usar a ação Disparada, e o triplo ao usar a habilidade de vigor Corrida.
+
+@@ 43 item
+**Armas Naturais (Garras; 1d10 Cortante)**
+
+@@ 44 item
+**Armas Naturais (Presas; 1d8 Fendente):** ataques com esta arma natural não exigem uma mão livre.
+
+@@ 45 item
+**Mandíbulas Fortes:** um ataque com as Presas deste personagem que cause dano inicia automaticamente um Agarrão. O teste para resistir ao Agarrão é feito contra o teste original do atacante. Se o alvo fizer um Contra-Ataque contra uma Mordida, o Contra-Ataque ignora a AR e o traço Robustez Natural da criatura.
+
+@@ 46 par
+**Outros**
+
+@@ 47 item
+Na criação de personagem, o Pahmar pode aprender o talento Queda Felina de graça.
+
+@@ 48 item
+Armaduras saqueadas precisam ser ajustadas por um ferreiro antes que o Pahmar possa vesti-las.
+
+@@ 49 item
+O Pahmar não tem polegares opositores e sofre penalidades em qualquer tarefa que exija coordenação fina ou firmeza, como usar uma arma. Isso fica a critério do Mestre.

@@ -1,0 +1,92 @@
+@@ 1 celula
+**Power Level**
+
+@@ 2 celula
+**Starting Drakes**
+
+@@ 3 celula
+Low
+
+@@ 4 celula
+Medium
+
+@@ 5 celula
+High
+
+@@ 6 celula
+Legendary
+
+@@ 7 celula
+GM discretion
+
+@@ 8 titulo
+Finishing Touches
+
+@@ 9 par
+You’re almost done! All that’s left is to calculate your attributes, purchase gear, generate lucky numbers, and make any other last minute touches. Then you’ll be ready to go!
+
+@@ 10 titulo
+Calculate Attributes
+
+@@ 11 par
+The player should now calculate all their attributes based on the finalized values of their characteristics. Some of these have already been determined. The player should calculate the following attributes and note the values on their character sheet:
+
+@@ 12 item
+**Health Points (HP):** Endurance / 2 (round up)
+
+@@ 13 item
+**Wound Threshold (WT):** EB + SB + WB
+
+@@ 14 item
+**Speed:** SB + [2 x AB]
+
+@@ 15 item
+**Initiative Rating (IR):** AB + IB + PcB
+
+@@ 16 item
+**Carry Rating (CR):** [4 x SB] + [2 x EB]
+
+@@ 17 item
+**Magicka Points (MP):** Intelligence
+
+@@ 18 item
+**Stamina Points (SP):** EB
+
+@@ 19 item
+**Luck Points (LP):** LB
+
+@@ 20 item
+**Action Points (AP):** 3
+
+@@ 21 item
+**Linguistics:** IB - 2, to a maximum of 4 (See “Languages” on page 17)
+
+@@ 22 item
+**Size Category:** Standard by default
+
+@@ 23 titulo
+Generate Lucky Numbers
+
+@@ 24 par
+Before finishing off the character, it is time to decide which numbers are tied to your fate! Each character has a set of Lucky and Unlucky numbers that, when rolled as a result of a test, cause a critical success or critical failure (respectively). To generate your Lucky and Unlucky numbers, follow these steps:
+
+@@ 25 item
+A character has a number of **Lucky Numbers** equal to their Luck bonus. Roll 1d100 this many times, rerolling any duplicates. These are your Lucky Numbers!
+
+@@ 26 item
+A character has a number of **Unlucky Numbers** equal to five minus their Luck bonus. Roll 1d100 this many times, rerolling any duplicates (and rerolling any of your Lucky Numbers). These are your Unlucky Numbers!
+
+@@ 27 par
+If a character’s Luck bonus changes later, then convert Lucky into Unlucky numbers as appropriate.
+
+@@ 28 titulo
+Purchase Gear & Equipment
+
+@@ 29 par
+Every adventurer needs equipment! The budget of drakes that your character has available to purchase gear before the start of the campaign is left to your GM, but we have provided some rough recommendations for their use below:
+
+@@ 30 centro
+**Campaign Starting Wealth**
+
+@@ 31 par
+These numbers can vary drastically depending on your campaign. Some legendary games will begin in prisons! It is also worth noting that you should run your final gear selection by your GM for their approval; simply having enough money to theoretically buy something does not mean your character could reasonably acquire it. The specifics will come down to where your campaign is set and the tone and power level your GM wants to set.

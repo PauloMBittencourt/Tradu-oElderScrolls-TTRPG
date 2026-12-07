@@ -1,0 +1,50 @@
+@@ 1 par
+Raleth, Ralis, Ravam, Ravyn, Revus, Revyn, Rirns, Romlyn, Saden, Sarthis, Savos, Servos, Sevan, Slitter, Sondas, Talvas, Talvur, Taron, Teldryn, Tolendos, Tythis, Ulves, Ulyn, Valin, Vals, Vanryth, Vendil, Veren, Wyndelius.
+
+@@ 2 par
+**Nomes Femininos:** Adosi, Alves, Arvena, Boderi, Bralsa, Davela, Dervera, Dovesi, Dralora, Drarana, Dredena, Falanu, Gadeneri, Glistel, Llathasa, Llensi, Llevana, Malyani, Melisi, Mensa, Mirili, Mivryna, Myvryna, Nardhil, Norasa, Noveni, Ralsa, Relmyna, Satha, Saveri, Tadrose, Tanasa, Tilse, Tivela, Tolisi, Tolvasa, Ulene, Undena, Uravasa, Urnsi.
+
+@@ 3 titulo
+Nomes Imperiais
+
+@@ 4 par
+**Nomes Masculinos:** Adonato, Adventus, Aerin, Agrius, Alethius, Aquillius, Aventus, Bassianus, Caius, Calixto, Cicero, Constantius, Corpulus, Crescius, Dexion, Dirge, Ennodius, Falx, Florentius, Gaius, Gallus, Gavros, Gian, Leontius, Lucan, Mallus, Marcurio, Maro, Metilius, Noster, Orthus, Paratus, Pavo, Plautis, Proventus, Quentin, Quintus, Reburrus, Rexus, Rogatus, Salvianus, Samuel, Septimus, Sergius, Severio, Silus, Sorex, Sulla, Tacitus, Taurinus, Telrav, Terek, Titus, Tyranus, Vantus, Varnius, Venarus, Verulus, Xander.
+
+@@ 5 par
+**Nomes Femininos:** Aia, Ariela, Arnora, Arriana, Astia, Astinia, Augusta, Aviera, Avresa, Britta, Bronsila, Buntara, Caelia, Caldana, Cargas, Carmana, Casta, Caula, Ciirta, Dumania, Dynari, Erina, Etira, Faustina, Gruiand, Herminia, Isa, Ita, Janonia, Jantus, Jastia, Jastira, Javolia, Julitta, Lenka, Lucina, Lyra, Marana, Mariana, Marlena, Martina, Millona, Narina, Naspia, Perennia, Pista, Praxedes, Rena, Renee, Restita, Romana, Rona, Rosentia, Rusia, Salonia, Schlera, Selena, Sibylla, Silana, Simplicia, Tertia, Una, Viera, Vilena, Vinicia, Ysabel.
+
+@@ 6 titulo
+Nomes Khajiit
+
+@@ 7 par
+**Nomes Masculinos:** Baadargo, Dro’Barri, Dro’farahn, Dro’Qanar, Dro’Sakhar, Dro’Shavir, Dro’Tasarr, Dro’Zah, Dro’Zaymar, Dro’zharim, Dro’Zhirr, J’Dato, J’Dhannar, J’Hanir, J’Jarsha, J’Jazha, J’Kara, Jobasha, Jodhur, Jo’Ren-Dar, Joshur, Jo’ThriDar, J’Raksa, J’Rasha, J’Saddha, J’Zamha, J’Zhirr, Ma’Dara, M’Aiq, Ma’Jidarr, Ma’Khar, Ma’Zahn, M’nashi, M’Shan, Qa’Dar, Ra’Karim, Ra’Kothre, Ra’Mhirr, Ra’Sava, Ra’Tesh, Ra’Virr, Ra’Zahr, Ra’Zhid, Ri’Darsha, Ri’Dumiwa, Ri’Shajirr, Ri’Vassa, Ri’Zaadha, S’Bakha, Sholani, S’Radirr, S’Rava, S’Raverr, S’Renji, S’Vandra, S’virr, Thengil, Urjorad, Wadarkhu.
+
+@@ 8 par
+**Nomes Femininos:** Abanji, Adanja, Addhiranirr, Adharanji, Affri, Ahdahni, Ahdni, Ahdri, Ahjara, Ahnarra, Ahnassi, Ahndahra, Ahnia, Ahnisa, Ahzini, Aina, Ajira, Anjari, Arabhi, Aravi, Ashidasha, Bahdahna, Bahdrashi, Baissa, Bhusari, Chirranirr, Dahleena, Dahnara, Ekapi, Harassa, Habasi, Idhassi, Inerri, Inorra, Kaasha, Khamuzi, Khazura, Khinjarsi, Kiseena, Kishni, Kisimba, Kisisa, Nisaba, Rabinna, Shaba, Shivani, Shotherra,
+
+@@ 9 par
+Shunari, Tsabhi, Tsajadhi, Tsalani, Tsani, Tsiya, Tsrazami, Ubaasi, Udarra, Unjara, Vanjirra, Zahraji.
+
+@@ 10 titulo
+Nomes Nórdicos
+
+@@ 11 par
+**Nomes Masculinos:** Agarmir, Agnar, Algot, Arctus, Beirir, Bittneld, Bjalfi, Burd, Carsten, Eitar, Erich, Esbern, Fafnir, Fjotreid, Geimund, Gromm, Gukimir, Gunder, Gundlar, Hafid, Hamlof, Hans, Havilstein, Heinrich, Henrik, Hil, Hjar, Hlofgar, Holger, Honmund, Horkvir, Hridi, Hrol, Irroke, Iver, Jayred, Jesper, Jofnhild, Jollring, Jorck, Jorundr, Kalthar, Keld, Larthjar, Logvaar, Lorenz, Lorkmir, Lynch, Manheim, Mogens, Msirae, Nels, Newheim, Niels, Olav, Olfand, Ongar, Orgnolf, Ortis, Regner, Reistr, Rolgarel, Roliand, Snar, Sten, Storn, Styrbjorn, Tolgan, Torbal, Torolf, Tove, Ulfgar, Valdemar, Vidkun, Vigge, Wilhelm, Wrath, Yngvar.
+
+@@ 12 par
+**Nomes Femininos:** Aeta, Aldi, Anja, Aumsi, Barri, Bergljot, Brasteir, Eigma, Eiruki, Ekkhi, Erna, Eydis, Fryfnhild, Fryssa, Greidil, Grerid, Haema, Heddvild, Helga, Hidar, Hjotra, Holmgeira, Horski, Hreirek, Hroa, Hrordis, Hyring, Igna, Ilfhild, Imsin, Ingokning, Jolding, Kar, Kili, Kjolver, Kolfinna, Lisaa, Merta, Mette, Olfeigr, Ondi, Rangela, Ringvild, Risi, Rostlogi, Runa, Siri, Sottilde, Svenja, Thalestris, Thunmund, Ulfrun, Ursine, Val, Vori, Ygfa.
+
+@@ 13 titulo
+Nomes Orsimer
+
+@@ 14 par
+**Nomes Masculinos:** Agronak, Bat, Bazur, Brugo, Bogrum, Brag, Brokil, Bugak, Buramog, Burz, Dubok, Dul, Dulfish, Dulphumph, Dumag, Gaturn, Ghola, Ghorub, Gogron, Gorgo, Graklak, Graman, Grommok, Gul, Hanz, Krognak, Kurdan, Kurz, Lum, Lumdum, Luronk, Magra, Magub, Maknok, Mug, Orok, Rugdumph, Shagol, Shagrol, Shobob, Shum, Ulmug, Urbul, Urul, Ushnar, Uzul. **Nomes Femininos:** Agrob, Badbog, Bashuk, Bogdub, Bugdurash, Bula, Bulak, Bulfim, Bum, Burub, Burzob, Dura, Durgat, Durz, Gashnakh, Ghob, Glasha, Glob, Gluronk, Gonk, Grat, Grazob, Gulfim, Kharzug, Lagakh, Lambug, Lazgar, Mogak, Morn, Murob, Murzush, Nargol, Orbul, Ragash, Rolfish, Rulfim, Shadbak, Shagar, Shagdub, Sharn, Sharog, Shelur, Sloomalah, Uloth, Ulumpha, Urzoth, Urzul, Ushug, Yazgash.
+
+@@ 15 titulo
+Nomes Redguards
+
+@@ 16 par
+**Nomes Masculinos:** Ahtar, Alesan, Amren, Ataf, Avidius, Azzada, Azzadal, Baral, Brenuin, Endon, Ennis, Falion, Fihada, Firir, Haldyn, Isran, Jawanan, Kayd, Kematu, Mani, Maramal, Namasur, Nazeem, Nazir, Razelan, Shadr, Talib.
+
+@@ 17 par
+**Nomes Femininos:** Adara, Ahlam, Anwen, Atmah, Braith, Eriana, Faleen, Iman, Jayri, Jonna, Kerah, Lu’ah, Niyya, Ramati, Rayya, Rochelle, Saadia, Saffir, Saliah, Salma, Sayma, Seren, Sudi, Tonilia, Umana, Yisra, Zaria.

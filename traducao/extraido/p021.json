@@ -1,0 +1,623 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    324.4382019042969,
+    645.2598876953125,
+    342.7582092285156,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Pace**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    402.1708984375,
+    645.2598876953125,
+    426.19091796875,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Speed**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    504.02740478515625,
+    645.2598876953125,
+    527.4573364257812,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    324.17529296875,
+    660.6841430664062,
+    339.4153137207031,
+    673.3941040039062
+   ]
+  ],
+  "en": "Fast",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    377.78759765625,
+    660.6841430664062,
+    450.5675964355469,
+    673.3941040039062
+   ]
+  ],
+  "en": "7 kph / 56 km/day",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    462.4039001464844,
+    660.6841430664062,
+    520.3329467773438,
+    673.3941040039062
+   ]
+  ],
+  "en": "-20 to Observe",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    324.3546142578125,
+    675.9341430664062,
+    354.4446105957031,
+    688.6441040039062
+   ]
+  ],
+  "en": "Normal",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    377.6330871582031,
+    675.9341430664062,
+    450.4130859375,
+    688.6441040039062
+   ]
+  ],
+  "en": "5 kph / 40 km/day",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    324.3985900878906,
+    691.1840209960938,
+    342.97857666015625,
+    703.8939819335938
+   ]
+  ],
+  "en": "Slow",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    377.7276916503906,
+    691.1840209960938,
+    450.5076904296875,
+    703.8939819335938
+   ]
+  ],
+  "en": "3 kph / 24 km/day",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    464.9184875488281,
+    691.1840209960938,
+    541.3684692382812,
+    703.8939819335938
+   ]
+  ],
+  "en": "Can move stealthily",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    324.0,
+    150.11990356445312,
+    346.8599853515625
+   ]
+  ],
+  "en": "Rest & Travel",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.8162841796875,
+    369.8940124511719
+   ],
+   [
+    36.0077018737793,
+    368.9129943847656,
+    290.8754577636719,
+    382.8940124511719
+   ]
+  ],
+  "en": "This section describes the rules for how characters can recover when resting and how to handle travel across long distances.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    390.9360046386719,
+    66.30799865722656,
+    409.2239990234375
+   ]
+  ],
+  "en": "Rest",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    407.9129943847656,
+    299.0107727050781,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.23162841796875,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    299.1815185546875,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.5650329589844,
+    460.8940124511719
+   ],
+   [
+    36.222198486328125,
+    459.9129943847656,
+    124.23210144042969,
+    473.8940124511719
+   ]
+  ],
+  "en": "During their adventures characters will often spend long periods of time in dangerous environments and situations, and will typically need some time to recover afterwards. One way to do that is by resting. There are two different types of rests; long rests and short rests.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    485.3919982910156,
+    90.2195053100586,
+    499.3840026855469
+   ]
+  ],
+  "en": "Long Rests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    498.9129943847656,
+    299.1991271972656,
+    512.8939819335938
+   ],
+   [
+    36.45539855957031,
+    511.9129943847656,
+    245.1880340576172,
+    525.8939819335938
+   ]
+  ],
+  "en": "A long rest is an 8 hour long period of downtime in which the character performs no strenuous physical activity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    537.9130249023438,
+    299.2991943359375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    300.02362060546875,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.3681945800781,
+    577.8939819335938
+   ],
+   [
+    35.91419982910156,
+    576.9130249023438,
+    299.1706848144531,
+    590.8939819335938
+   ],
+   [
+    36.18920135498047,
+    589.9130249023438,
+    299.0704650878906,
+    603.8939819335938
+   ],
+   [
+    35.91419982910156,
+    602.9130249023438,
+    287.3488464355469,
+    616.8939819335938
+   ]
+  ],
+  "en": "At the end of a long rest, a character removes a number of levels of fatigue/regains SP (assuming all fatigue is removed first) equal to their Endurance bonus, heals an amount of Health Points equal to their Endurance bonus (as long as they have no untreated wounds), and regenerates all of their missing Magicka Points. Many powers also recharge at the end of a long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    628.9130249023438,
+    299.27911376953125,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    299.56610107421875,
+    655.8939819335938
+   ],
+   [
+    36.299198150634766,
+    654.9130249023438,
+    76.04219818115234,
+    668.8939819335938
+   ]
+  ],
+  "en": "Their natural healing is doubled if the character is focused entirely on healing themselves or if another person is caring for them.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    680.9130249023438,
+    299.1448059082031,
+    694.8939819335938
+   ],
+   [
+    35.63370132446289,
+    693.9130249023438,
+    299.3021545410156,
+    707.8939819335938
+   ],
+   [
+    36.277198791503906,
+    706.9130249023438,
+    71.68620300292969,
+    720.8939819335938
+   ]
+  ],
+  "en": "A character cannot benefit from more than one long rest in a 24 hour period and must be conscious at the start to gain its benefits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    329.3919982910156,
+    372.718017578125,
+    343.3840026855469
+   ]
+  ],
+  "en": "Short Rests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    342.9129943847656,
+    578.1444702148438,
+    356.8940124511719
+   ],
+   [
+    315.4554138183594,
+    355.9129943847656,
+    578.251953125,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.631103515625,
+    382.8940124511719
+   ],
+   [
+    315.2221984863281,
+    381.9129943847656,
+    578.7053833007812,
+    395.8940124511719
+   ],
+   [
+    315.4664001464844,
+    394.9129943847656,
+    578.3497924804688,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    578.14208984375,
+    421.8940124511719
+   ],
+   [
+    314.25970458984375,
+    420.9129943847656,
+    431.8596496582031,
+    434.8940124511719
+   ]
+  ],
+  "en": "A short rest is an hour long period of downtime in which the character performs no strenuous physical activity. At the end of a short rest, a character regenerates one Stamina Point **or** removes one level of fatigue. Additionally, they recover a number of Magicka Points determined by dropping the ones place from their Maximum MP. So, if a character’s Maximum Magicka is 56, they recover 5 Magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    446.9129943847656,
+    578.4443359375,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    540.4242553710938,
+    473.8940124511719
+   ]
+  ],
+  "en": "GMs should excercise common sense in determining how frequently the party takes a Short Rest in any given day.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    312.97320556640625,
+    481.9360046386719,
+    350.74920654296875,
+    500.2239990234375
+   ]
+  ],
+  "en": "Travel",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    498.9129943847656,
+    578.3846435546875,
+    512.8939819335938
+   ],
+   [
+    315.54339599609375,
+    511.9129943847656,
+    431.71331787109375,
+    525.8939819335938
+   ]
+  ],
+  "en": "Adventurers are often wanderers, traveling far across Tamriel in search of fame and fortune.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    537.3920288085938,
+    365.3605041503906,
+    551.3839721679688
+   ]
+  ],
+  "en": "Travel Pace",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    550.9130249023438,
+    580.3152465820312,
+    564.8939819335938
+   ],
+   [
+    315.24420166015625,
+    563.9130249023438,
+    578.054931640625,
+    577.8939819335938
+   ],
+   [
+    315.4169006347656,
+    576.9130249023438,
+    577.8641967773438,
+    590.8939819335938
+   ],
+   [
+    315.3222961425781,
+    590.1110229492188,
+    578.3369140625,
+    603.322021484375
+   ],
+   [
+    315.3222961425781,
+    603.1110229492188,
+    484.11505126953125,
+    616.322021484375
+   ]
+  ],
+  "en": "A character, or group of characters, can travel at either a slow, normal, or fast pace. This determines how far they can move in a given period of time and how taxing the journey is. **Characters traveling through particularly difficult terrain travel at half the normal speed for their given pace.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    419.9049987792969,
+    629.1110229492188,
+    469.9439697265625,
+    642.322021484375
+   ]
+  ],
+  "en": "**Travel Pace**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ }
+]

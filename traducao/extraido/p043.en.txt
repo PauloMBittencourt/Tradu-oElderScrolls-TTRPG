@@ -1,0 +1,23 @@
+@@ 1 titulo
+Expanded Races
+
+@@ 2 par
+This section contains a set of rules for additional playable races. Some of these can be used in any campaign, while others only have a place in certain adventures. **When choosing a race from this section, always consult your GM first.** Depending on when and where your campaign is set, your GM may choose to prohibit the use of some or all of these races when you are creating a character. The relevant section for each race will provide some advice in this matter to help you and your GM decide if a certain type of character is appropriate.
+
+@@ 3 titulo
+The Proto-Races
+
+@@ 4 par
+Between the Aldmer, Atmorans, Nedes, Chimer, and others, there are a variety of races that can be classified as “proto-races:” ancestors of one or more of the “modern” peoples of Tamriel. Much of what we know about these races tends to come from myths and legends maintained by their descendants, and thus cannot be taken entirely at face value. On the other hand, the Elder Scrolls setting is a strange place, and more often than not myths have truth to them. Thus we have decided to leave it to individual groups to decide which of these interpretations is more appropriate to their campaign. Our general recommendation is to utilize the appropriate modern race as a template for their predecessors (Nords for Atmorans, Altmer for Aldmer, etc), making tweaks as appropriate. Groups that favor a more powerful vision of the ancestral races of Tamriel should feel free to tack on points and traits as they see fit, while groups looking for a more down to earth game should be able to get by just fine with the races found in the Core Rulebook.
+
+@@ 5 titulo
+Ayleids
+
+@@ 6 par
+The Ayleids were descendants of the Aldmer that emigrated to Cyrodiil (from Summerset Isle). At one point they controlled the entirety of what is now the Imperial Province of Cyrodiil, and enslaved the indigenous Cyrodilic and Nordic populations. These slaves were used in various ways- to build and maintain roads and temples and to drain fields. Some Ayleids are even said to have tortured slaves for amusement. During the Slave Rebellion of 1E 242 the nearby human kingdom of Skyrim lent help to their enslaved relatives in the Ayleid Empire, which played a part in the Ayleids being overthrown by the Slave Queen Alessia and her supporters, and the subsequent shift in power from Mer to Men on Tamriel.
+
+@@ 7 par
+It also appears that Alessia’s rebellion coincided with a civil war within the Ayleid Empire which led to many rebel Ayleid lords joining forces and aiding her in her rebellion. Though the Ayleids would continue to have a presence in Cyrodiil for several hundred years more, they were never again a major military or political power. This event signaled the beginning of the Late Ayleid Period. Their greatest fortress, White Gold Tower, was turned into the Imperial Palace by Alessia and her descendants, and it remains so to this day. The last of the Ayleids who opposed Alessia held out at a village in the vicinity of modern day Bravil and it took Alessia’s forces, led by Bravillius Tasus, four attempts to finally defeat them.
+
+@@ 8 par
+In 1E 393 the Alessian Order sacked the ancient Ayleid temple of Malada in their attempts to eradicate all Elven presence in Cyrodiil.

@@ -1,0 +1,53 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Altmer
+
+@@ 9 par
+Os Altmer (ou Altos Elfos, como também são conhecidos) são uma raça de Mer que vive nas Ilhas do Solstício, um conjunto de ilhas na costa sudoeste de Tamriel. Muitas raças de Tamriel acham os Altmer muito belos, pela pele clara e dourada e pelas cores deslumbrantes dos olhos, que lembram pedras preciosas; por isso, os Altmer são hóspedes bem-vindos na maior parte de Tamriel, exceto no Pântano Negro e em Vvardenfell. Mas a combinação da bela aparência, da vida longa, da propensão à magia e da semelhança com os Elfos Antigos de Tamriel costuma dar aos Altmer um senso elevado da própria importância, o que às vezes prejudica as relações diplomáticas com as outras raças.
+
+@@ 10 par
+A magia tem enorme peso na sociedade altmer, dados os dons mágicos latentes da raça. Os Altmer que raramente ou nunca saem das Ilhas do Solstício estão acostumados a uma cultura em que a Magia permeia todos os níveis da sociedade. Infelizmente, a afinidade natural da raça também os deixa vulneráveis a ataques mágicos, mas a maioria prefere dar pouca atenção a essa desvantagem. Além da dependência da magia, os Altmer costumam dar grande valor cultural a viver o máximo possível, muitas vezes usando magia para prolongar a vida. Os Altmer nascidos e criados nas Ilhas do Solstício tendem a ser arrogantes e mais desligados do mundo que os criados em outras partes de Tamriel.
+
+@@ 11 centro
+**Atributos Básicos dos Altmer**
+
+@@ 12 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 13 item
+**Resistência a Doenças (50%):** personagens com este traço têm chance de resistir a doenças. Sempre que o personagem for infectado por uma doença comum, role 1d100. Se o resultado for menor ou igual a 50, ele não contrai a doença.
+
+@@ 14 item
+**Poço de Poder (20):** personagens com este traço têm mais magicka que o normal. Aumente o PM máximo em 20. Este traço é cumulativo.
+
+@@ 15 item
+**Fraqueza (Magia, 2):** o personagem aumenta em 2 todo dano mágico recebido, depois da mitigação, e sofre penalidade de -20 nos testes para resistir a efeitos mágicos que não causam dano.
+
+@@ 16 item
+**(Racial) Força Mental:** os Altmer ignoram as penalidades nos testes de Vontade para resistir a paralisia.
+
+@@ 17 par
+**Outros**
+
+@@ 18 item
+Na criação de personagem, os Altmer podem escolher **uma** das perícias de magia tradicionais (Alquimia, Alteração, Conjuração, Destruição, Encantamento, Ilusão, Misticismo, Necromancia ou Restauração) para começar treinada no grau Novato, de graça.

@@ -1,0 +1,465 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    424.2599182128906,
+    79.49999237060547,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    424.2599182128906,
+    112.95020294189453,
+    436.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    424.2599182128906,
+    141.08509826660156,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    424.2599182128906,
+    172.66009521484375,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    424.2599182128906,
+    204.97500610351562,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    424.2599182128906,
+    235.1501007080078,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    424.2599182128906,
+    265.88006591796875,
+    436.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    91.47200775146484,
+    84.2239990234375
+   ]
+  ],
+  "en": "Orsimer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7581787109375,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.6748962402344,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7889099121094,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    297.0000915527344,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.8578186035156,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.4692077636719,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.7029724121094,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.9716491699219,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.8526916503906,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.7678527832031,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.95166015625,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.845458984375,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    279.4695739746094,
+    252.8939971923828
+   ]
+  ],
+  "en": "The Orcs, sometimes known as Orsimer, are barbaric tribes found in the north of Tamriel, concentrated in High Rock’s Wrothgarian mountain range and with settlements in High Rock, Skyrim, and Hammerfell. Known for their ugly appearance (including but not limited to green or red skin, prominent tusks, and unusual facial bone structure), propensity for violence, and skill in metalcraft, the Orcs are commonly held to be the least of the races. Although officially accepted as citizens by the Cyrodiilic Empire after the events of the Warp in the West, Tamriel’s populace still holds them in low regard, especially in the northwest. With the few exceptions of those living in cities or camps, most Orcs hail from Orsinium or a Stronghold, where they are raised from birth to defend their clan and family.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    264.9129943847656,
+    299.7359313964844,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.72491455078125,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.6691589355469,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.82568359375,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.7789001464844,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.77880859375,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.84405517578125,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.8565979003906,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.929443359375,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    292.6057434082031,
+    395.8940124511719
+   ]
+  ],
+  "en": "Orcs have been bred for centuries to survive harsh conditions and constant assault, and as such have a natural proficiency in hand-to-hand combat. Their sheer physical strength makes them formidable opponents when wearing heavy armor and wielding two-handed weapons, especially when using products of their own design. Most Orcs learn to work metal from a young age, and even those who do not choose the smithing profession have better skill to maintain their equipment. Orcs hailing from wilderness Strongholds are generally more ferocious than their Orsinium cousins, who tend to have more skill as craftsmen.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    101.7510986328125,
+    409.010009765625,
+    231.24911499023438,
+    421.0199890136719
+   ]
+  ],
+  "en": "**Orsimer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    472.9129943847656,
+    270.89227294921875,
+    486.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    485.9129943847656,
+    297.0146484375,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Tough (1):** Increase the character’s Wound Threshold by 1.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    498.9129943847656,
+    296.8846130371094,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Resilient (3):** Increase the character’s HP maximum by 3.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    511.9129943847656,
+    299.8263244628906,
+    525.8939819335938
+   ],
+   [
+    54.84489822387695,
+    524.9130249023438,
+    299.7036437988281,
+    538.8939819335938
+   ],
+   [
+    54.84489822387695,
+    537.9130249023438,
+    211.9138946533203,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Magic, 1):** This character reduces all incoming magic damage by 1 and gains a +10 bonus to tests made to resist non-damaging magic effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    564.1110229492188,
+    62.87300109863281,
+    577.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    576.9130249023438,
+    299.7762145996094,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    299.739501953125,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    142.4368133544922,
+    616.8939819335938
+   ]
+  ],
+  "en": "During character creation, Orsimer characters may choose to begin with the Profession [Smithing] skill trained to Novice rank for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.0,
+    630.010009765625,
+    215.1678924560547,
+    642.02001953125
+   ],
+   [
+    54.0,
+    642.8300170898438,
+    278.90802001953125,
+    655.5399780273438
+   ],
+   [
+    54.0,
+    655.8300170898438,
+    276.90911865234375,
+    668.5399780273438
+   ],
+   [
+    54.0,
+    668.8300170898438,
+    158.5690155029297,
+    681.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds, replace the text for the Orsimer’s Tough trait with “Character gains a +10 bonus to Shock Tests”.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

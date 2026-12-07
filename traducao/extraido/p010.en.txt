@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 1: Getting Started
+
+@@ 2 centro
+*“First thing, pilgrim. You’re new. And you look it. Here’s 200 drakes. Go get yourself a decent weapon. Or armor.*
+
+@@ 3 par
+*Or a spell. And second thing... you need a cover identity. Around here, ‘freelance adventurer’ is a common profession. Sign on with the Fighters Guild, or Mages Guild, or Imperial cult, or Imperial legion, advance in the ranks, gain skill and experience. Or go out on your own, look for freelance work, or trouble. Then, when you’re ready, come back, and I’ll have orders for you.”*
+
+@@ 4 centro
+*Caius Cosades, The Elder Scrolls III: Morrowind*

@@ -1,0 +1,830 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.17250061035156,
+    54.00001525878906,
+    208.90858459472656,
+    76.86001586914062
+   ]
+  ],
+  "en": "Core Racial Variants",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    95.91300201416016,
+    299.1817626953125,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    301.53717041015625,
+    122.89399719238281
+   ],
+   [
+    36.543399810791016,
+    121.91300201416016,
+    211.12435913085938,
+    135.8939971923828
+   ]
+  ],
+  "en": "Some exceptional members of certain races deviate from the norm due to extraordinary circumstances, which may be cultural, societal, or based on their place of origin.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    147.91299438476562,
+    299.47308349609375,
+    161.8939971923828
+   ],
+   [
+    36.222198486328125,
+    160.91299438476562,
+    301.6604919433594,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.9074401855469,
+    187.8939971923828
+   ],
+   [
+    36.222198486328125,
+    186.91299438476562,
+    299.19915771484375,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    162.5583038330078,
+    213.8939971923828
+   ]
+  ],
+  "en": "Listed below are several Racial Variants that can be incorporated into a campaign with the GM’s permission. However, it’s essential to carefully consider them, as most of these may require the GM to pay extra attention to the cultural changes associated with these variants.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    221.93600463867188,
+    182.6007843017578,
+    240.2239990234375
+   ]
+  ],
+  "en": "Bosmer: Unglamoured",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    238.91299438476562,
+    299.4022216796875,
+    252.8939971923828
+   ],
+   [
+    36.277198791503906,
+    251.91299438476562,
+    299.5349426269531,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.7799377441406,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    298.9452209472656,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    301.21820068359375,
+    304.8940124511719
+   ],
+   [
+    36.45539855957031,
+    303.9129943847656,
+    151.71231079101562,
+    317.8940124511719
+   ]
+  ],
+  "en": "In the days before the Green Pact, the Bosmer constantly shifted between numerous bestial forms, unable to control or maintain any single shape. With the assistance of Y’ffre, they eventually acquired the ability to adopt a consistent form, evolving into the Bosmer known today. Yet, their original wild nature remains, concealed but ever-present.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    329.9129943847656,
+    299.78887939453125,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.266845703125,
+    356.8940124511719
+   ],
+   [
+    36.0901985168457,
+    355.9129943847656,
+    299.3367004394531,
+    369.8940124511719
+   ],
+   [
+    36.25630187988281,
+    368.9129943847656,
+    299.1439514160156,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    294.6188049316406,
+    395.8940124511719
+   ]
+  ],
+  "en": "Most Bosmer show no visible traces of this primal state, their true forms obscured by the wild magic of Glamour. This Glamour, however, is unpredictable. Some Bosmer lack this protective magic, and it remains uncertain whether this absence is due to divine retribution from Y’ffre or merely misfortune.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    407.9129943847656,
+    301.5212707519531,
+    421.8940124511719
+   ],
+   [
+    36.25630187988281,
+    420.9129943847656,
+    299.44427490234375,
+    434.8940124511719
+   ],
+   [
+    36.24530029296875,
+    433.9129943847656,
+    301.6807861328125,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.3619689941406,
+    460.8940124511719
+   ],
+   [
+    36.299198150634766,
+    459.9129943847656,
+    299.3171691894531,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    299.2328186035156,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    96.52420806884766,
+    499.8940124511719
+   ]
+  ],
+  "en": "These particular Bosmer manifest in various forms—part mer, part beast, satyrs, redcaps, boggles, and other creatures of folklore—all marked by entirely black eyes. Within Bosmer society, they are regarded with suspicion and caution. They’re seldom found beyond Valenwood’s borders, but those who venture out quickly realize the broader world is as wary of them as their own kin.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    511.9129943847656,
+    299.5841369628906,
+    525.8939819335938
+   ],
+   [
+    36.543399810791016,
+    524.9130249023438,
+    299.3916931152344,
+    538.8939819335938
+   ],
+   [
+    36.222198486328125,
+    537.9130249023438,
+    288.023193359375,
+    551.8939819335938
+   ]
+  ],
+  "en": "Creating an Unglamoured Bosmer follows the basic profile of standard Bosmer characters. However, they gain additional rules to depict their unique status as shape-shifting outliers:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    563.9130249023438,
+    299.4561767578125,
+    577.8939819335938
+   ],
+   [
+    54.24420166015625,
+    576.9130249023438,
+    299.2361755371094,
+    590.8939819335938
+   ],
+   [
+    54.24420166015625,
+    589.9130249023438,
+    299.27874755859375,
+    603.8939819335938
+   ],
+   [
+    54.277198791503906,
+    602.9130249023438,
+    299.2388916015625,
+    616.8939819335938
+   ],
+   [
+    54.24420166015625,
+    615.9130249023438,
+    299.31494140625,
+    629.8939819335938
+   ],
+   [
+    54.24420166015625,
+    628.9130249023438,
+    74.67120361328125,
+    642.8939819335938
+   ]
+  ],
+  "en": "**(Racial) One With the Wild:** Being more in touch with the world than their brethren, the Unglamoured have no trouble surviving in the wilderness. They receive a +10 bonus on all Survival tests and gain a +20 on all Survival tests relating to the traits chosen on their Wild Shape racial trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    299.1541748046875,
+    655.8939819335938
+   ],
+   [
+    53.832801818847656,
+    654.9130249023438,
+    299.892333984375,
+    668.8939819335938
+   ],
+   [
+    54.466400146484375,
+    667.9130249023438,
+    301.2874450683594,
+    681.8939819335938
+   ],
+   [
+    53.74039840698242,
+    680.9130249023438,
+    299.1811828613281,
+    694.8939819335938
+   ],
+   [
+    54.466400146484375,
+    693.9130249023438,
+    292.67901611328125,
+    707.8939819335938
+   ]
+  ],
+  "en": "**(Racial) The Beast Within:** The Unglamoured are on the verge of the Wild Hunt, which can be seen and felt by others in their presence. As a result of this uncanny aura, Unglamoured receive a -10 penalty on all social skill tests and a -20 on all social skill tests involving other Bosmer.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    56.913002014160156,
+    578.2161865234375,
+    70.89399719238281
+   ],
+   [
+    332.7403869628906,
+    69.91300201416016,
+    578.663330078125,
+    83.89399719238281
+   ],
+   [
+    333.0076904296875,
+    82.91300201416016,
+    380.5057067871094,
+    96.89399719238281
+   ]
+  ],
+  "en": "**(Racial) Wild Shape:** During character creation, the Unglamoured must pick one trait associated with their wild shape:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    95.91300201416016,
+    412.78912353515625,
+    109.89399719238281
+   ]
+  ],
+  "en": "Amphibious",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    108.91300201416016,
+    435.3721008300781,
+    122.89399719238281
+   ]
+  ],
+  "en": "Climber (AB x 2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    121.91300201416016,
+    394.62811279296875,
+    135.8939971923828
+   ]
+  ],
+  "en": "Crawler",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    134.91299438476562,
+    407.3661193847656,
+    148.8939971923828
+   ]
+  ],
+  "en": "Dark Sight",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    147.91299438476562,
+    455.5153503417969,
+    161.8939971923828
+   ]
+  ],
+  "en": "Natural Toughness (1)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    160.91299438476562,
+    578.8009643554688,
+    174.8939971923828
+   ],
+   [
+    360.1122131347656,
+    173.91299438476562,
+    422.97723388671875,
+    187.8939971923828
+   ]
+  ],
+  "en": "Natural Weapons (Horns or Claws, 1d6 Slashing or Crushing, 1m)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    186.91299438476562,
+    578.3864135742188,
+    200.8939971923828
+   ],
+   [
+    360.14520263671875,
+    199.91299438476562,
+    412.4722595214844,
+    213.8939971923828
+   ]
+  ],
+  "en": "Natural Weapons (Fangs, 1d4 Slashing, 1m) and Strong Jaws.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    212.91299438476562,
+    410.19305419921875,
+    226.8939971923828
+   ]
+  ],
+  "en": "Quadruped",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    225.91299438476562,
+    432.1930847167969,
+    239.8939971923828
+   ]
+  ],
+  "en": "Regeneration (1)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    238.91299438476562,
+    401.4481506347656,
+    252.8939971923828
+   ],
+   [
+    332.9252014160156,
+    251.91299438476562,
+    578.1760864257812,
+    265.8940124511719
+   ],
+   [
+    333.54339599609375,
+    264.9129943847656,
+    418.561279296875,
+    278.8940124511719
+   ]
+  ],
+  "en": "Swimmer However, their altered form is also a curse. They must also select one weakness:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    277.9129943847656,
+    434.6559753417969,
+    291.8940124511719
+   ]
+  ],
+  "en": "Silver-Scarred (2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    290.9129943847656,
+    427.69293212890625,
+    304.8940124511719
+   ]
+  ],
+  "en": "Sun-Scarred (2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    303.9129943847656,
+    437.9339599609375,
+    317.8940124511719
+   ]
+  ],
+  "en": "Weakness (Fire, 2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    348.143310546875,
+    316.9129943847656,
+    424.61407470703125,
+    330.8940124511719
+   ]
+  ],
+  "en": "Weak Bones(1)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    338.9360046386719,
+    490.5768737792969,
+    357.2239990234375
+   ]
+  ],
+  "en": "Breton or Nord: Reachmen",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    355.9129943847656,
+    578.5802001953125,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.6995849609375,
+    382.8940124511719
+   ],
+   [
+    315.2771911621094,
+    381.9129943847656,
+    578.0279541015625,
+    395.8940124511719
+   ],
+   [
+    315.25628662109375,
+    394.9129943847656,
+    552.4569702148438,
+    408.8940124511719
+   ]
+  ],
+  "en": "Before the Nords conquest of The Reach, it was the home of a tribal people known as the Reachmen, men and women of mixed Breton and Nordic descent. Both Nords and Bretons perceive the Reachmen as Mongrels and bloody savages.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    420.9129943847656,
+    578.3938598632812,
+    434.8940124511719
+   ],
+   [
+    315.2771911621094,
+    433.9129943847656,
+    578.2901000976562,
+    447.8940124511719
+   ],
+   [
+    315.14190673828125,
+    446.9129943847656,
+    578.8916625976562,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    578.4443359375,
+    473.8940124511719
+   ],
+   [
+    315.4169006347656,
+    472.9129943847656,
+    578.9283447265625,
+    486.8940124511719
+   ],
+   [
+    315.54339599609375,
+    485.9129943847656,
+    574.733154296875,
+    499.8940124511719
+   ],
+   [
+    315.2221984863281,
+    498.9129943847656,
+    578.2103271484375,
+    512.8939819335938
+   ],
+   [
+    315.4664001464844,
+    511.9129943847656,
+    396.854248046875,
+    525.8939819335938
+   ]
+  ],
+  "en": "Worshipping what they call the “Old Gods,” taking part in blasphemous rituals, utilizing dark magicks and their general xenophobic nature makes them feared amongst those that oppose them. Their most ill-famed ritual is the rite of the vengeance, in which a Reachman has their heart replaced by a Briar seed, and infused with a spirit of vengeance to deliver terrible retribution upon those that stole away their ancestral lands as an undead avenger.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    537.9130249023438,
+    580.5422973632812,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    578.786865234375,
+    564.8939819335938
+   ],
+   [
+    315.25628662109375,
+    563.9130249023438,
+    578.3231201171875,
+    577.8939819335938
+   ],
+   [
+    315.2771911621094,
+    576.9130249023438,
+    578.2978515625,
+    590.8939819335938
+   ],
+   [
+    315.0076904296875,
+    589.9130249023438,
+    368.7757263183594,
+    603.8939819335938
+   ]
+  ],
+  "en": "They revere and glorify the Hagravens as their cultural leaders, a practice that most of Tamriel considers to be foul, or simply plain wrong. For these reasons, the Reachmen are regarded by most to be a savage people, full of madmen and Daedra worshippers.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    615.9130249023438,
+    578.3611450195312,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    578.2202758789062,
+    642.8939819335938
+   ],
+   [
+    315.25628662109375,
+    641.9130249023438,
+    578.8054809570312,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    578.008056640625,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.513916015625,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    578.1534423828125,
+    694.8939819335938
+   ],
+   [
+    315.4664001464844,
+    693.9130249023438,
+    521.8792724609375,
+    707.8939819335938
+   ]
+  ],
+  "en": "The Reachmen persistently and unrelentingly battle the Nords that rule over them, raiding their settlements when they can, and pillaging for the sake of causing chaos. Using the land to their advantage, and even the very spirits on their side, they battle to take back the Reach. Driven by revenge for the conquering of their lands, these men utilize whatever means necessary to drive out those that claim the Reach to be theirs.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ }
+]

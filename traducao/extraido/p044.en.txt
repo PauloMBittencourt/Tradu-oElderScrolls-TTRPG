@@ -1,0 +1,56 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 par
+Ayleid culture lingered in the city-states that survived as client kingdoms of Alessian Cyrodiil, but most of the Elven population was finally driven into exile (largely to Valenwood) by the intolerance of the Alessian Order, though some Ayleids remained in Cyrodiil, serving as mentors and tutors for the new human nobility. The last kingdom of the Ayleids was last heard of in 1E 482 at the Battle of Glenumbria Moors. Whether the King’s people made it through the next few centuries is unknown, but this was a significant event: the age of the Ayleids had ended.
+
+@@ 9 par
+Though the most recent reported sightings are over 1000 years old, it is possible that some tribes of Ayleids may continue to live deep within the forests of Cyrodiil even today. These Ayleids, or Wild Elves, are at best a rarity and may not have actually survived into the Third Era. The Ayleid Sage Tjurhane Fyrre talked and wrote extensively of the state of the Ayleid culture in the late First Era and early Second Era. According to Fyrre, the Ayleids of this time lived in a tribal society, with each “tribe” being substantially different from the next.
+
+@@ 10 titulo
+Ayleid Player Characters
+
+@@ 11 par
+Below are the rules for creating Ayleid characters. Assuming you have the permission of your GM, treat the Ayleid just as you would any other race and follow the usual steps for character creation.
+
+@@ 12 centro
+**Ayleid Characteristic Baseline**
+
+@@ 13 par
+**Traits (**simplified: full rules can be found in Chapter 4)
+
+@@ 14 item
+**Weakness (Magic, 1):** The character increases all incoming Magic damage by 1 point, and suffers a -10 penalty to all tests to resist non-damaging magical effects.
+
+@@ 15 item
+**Power Well (5):** The character increases their maximum Magicka Points by 5.
+
+@@ 16 item
+**(Racial) Empowered by Starlight:** Ayleid characters treat their Willpower Bonus as being 2 higher for the purpose of spell restraint while under direct starlight. The Ayleid can choose to forfeit this bonus as a Free Action for the rest of the night in order to absorb some of the radiating magicka, regaining 15 Magicka Points instantly.
+
+@@ 17 item
+**(Racial) Flesh Shaper:** When an Ayleid uses any Restoration spell that regenerates a target’s health, they can choose to inflict the specified amount as Magic damage instead. Any spells used in this way count as if they had the Attack attribute instead of the Instant attribute. Additionally, an Ayleid can use the Stabilize spell to Treat wounds.
+
+@@ 18 par
+**Other**
+
+@@ 19 item
+During character creation, Ayleid characters can choose to begin with the Restoration or Enchanting skill trained to Novice rank for free.

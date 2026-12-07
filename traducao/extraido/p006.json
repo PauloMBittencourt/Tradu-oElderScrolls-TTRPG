@@ -1,0 +1,338 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    56.391998291015625,
+    223.57131958007812,
+    70.38400268554688
+   ]
+  ],
+  "en": "Changes and Additions to Look out For",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    69.91300201416016,
+    299.1495056152344,
+    83.89399719238281
+   ],
+   [
+    36.0077018737793,
+    82.91300201416016,
+    299.8426208496094,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.2844543457031,
+    109.89399719238281
+   ],
+   [
+    36.299198150634766,
+    108.91300201416016,
+    299.6962890625,
+    122.89399719238281
+   ],
+   [
+    36.277198791503906,
+    121.91300201416016,
+    289.98773193359375,
+    135.8939971923828
+   ]
+  ],
+  "en": "For players and GMs migrating from the 2nd version of 3e, you will find most of the ruleset that you’re used to with some key additions - namely, optional support for some streamlined rules from v3 as well as some additional features and/or changes that migrants from both version will be interested in, listed later.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    147.91299438476562,
+    299.765869140625,
+    161.8939971923828
+   ],
+   [
+    36.277198791503906,
+    160.91299438476562,
+    299.468505859375,
+    174.8939971923828
+   ],
+   [
+    36.45539855957031,
+    173.91299438476562,
+    288.2662658691406,
+    187.8939971923828
+   ]
+  ],
+  "en": "For those coming from the 3rd version of 3e, there are four major changes to look for related to wounds, armored spellcasting penalties, AP refreshing in combat, and enchanting.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    199.91299438476562,
+    299.3876953125,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.7541809082031,
+    226.8939971923828
+   ],
+   [
+    35.832801818847656,
+    225.91299438476562,
+    298.5598449707031,
+    239.8939971923828
+   ],
+   [
+    35.507198333740234,
+    238.91299438476562,
+    301.4048156738281,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.6251525878906,
+    265.8940124511719
+   ],
+   [
+    36.0077018737793,
+    264.9129943847656,
+    299.2947082519531,
+    278.8940124511719
+   ],
+   [
+    36.25630187988281,
+    277.9129943847656,
+    301.4970397949219,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.5644226074219,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    138.42210388183594,
+    317.8940124511719
+   ]
+  ],
+  "en": "On the subject of wounds, Wound Threshold has been restored as intended in the original versions of 3e with support for the v3 vision of wounds by way of the Alternate Wounds optional rule. Armored spellcasting penalties have been removed entirely and, as such, reinforced robes have been removed, seeing as they were included to support mages who wished to avoid those penalties. No optional rule was added to support this feature, as it is antithetical to the design of the system and its vision of the Elder Scrolls fiction.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    329.9129943847656,
+    299.25592041015625,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.11224365234375,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.349853515625,
+    369.8940124511719
+   ]
+  ],
+  "en": "In v3, characters regained AP at the start of their turn, while in v2 AP was regained at the start of the round. To retain the original intent of the system’s designers, AP refreshing has been",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.2221984863281,
+    56.913002014160156,
+    578.2943115234375,
+    70.89399719238281
+   ],
+   [
+    315.24420166015625,
+    69.91300201416016,
+    482.7269287109375,
+    83.89399719238281
+   ]
+  ],
+  "en": "restored back to the v2 rules with the v3 version of AP refreshing included as an alternative optional rule.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    95.91300201416016,
+    578.5048828125,
+    109.89399719238281
+   ],
+   [
+    315.2221984863281,
+    108.91300201416016,
+    578.17724609375,
+    122.89399719238281
+   ],
+   [
+    315.54339599609375,
+    121.91300201416016,
+    578.4807739257812,
+    135.8939971923828
+   ],
+   [
+    315.0076904296875,
+    134.91299438476562,
+    578.5447998046875,
+    148.8939971923828
+   ],
+   [
+    315.4554138183594,
+    147.91299438476562,
+    578.357177734375,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    578.2102661132812,
+    174.8939971923828
+   ],
+   [
+    315.2221984863281,
+    173.91299438476562,
+    484.9742736816406,
+    187.8939971923828
+   ]
+  ],
+  "en": "The enchanting rules included in v3 made a great attempt at resolving some of the problematic power scaling from the v2 rule set, but they had various issues of their own that were revealed when they were released to the community. The resolution chosen by the v4 team was to restore the v2 ruleset with the intention that players and GMs should work together to create reasonable enchantments for their table.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    199.91299438476562,
+    578.34716796875,
+    213.8939971923828
+   ],
+   [
+    315.4554138183594,
+    212.91299438476562,
+    580.5259399414062,
+    226.8939971923828
+   ],
+   [
+    314.8327941894531,
+    225.91299438476562,
+    578.0947875976562,
+    239.8939971923828
+   ],
+   [
+    314.89990234375,
+    238.91299438476562,
+    578.2128295898438,
+    252.8939971923828
+   ],
+   [
+    315.24420166015625,
+    251.91299438476562,
+    578.4605712890625,
+    265.8940124511719
+   ],
+   [
+    315.0076904296875,
+    264.9129943847656,
+    578.1486206054688,
+    278.8940124511719
+   ],
+   [
+    315.4664001464844,
+    277.9129943847656,
+    578.293701171875,
+    291.8940124511719
+   ],
+   [
+    315.4554138183594,
+    290.9129943847656,
+    480.2464904785156,
+    304.8940124511719
+   ]
+  ],
+  "en": "Migrants of both versions will likely be interested in rules changes related to Bleeding, additional rules for blight disease, vampirism, lycanthropy, and the addition of the Shadow Magic Elite Advance. Lastly, the v4 team made some important changes to spellcasting. Specifically with spell costs, spell attributes, and when spells can be cast. It is recommended for veteran mages of the system to reread the Chapter 6 in its entirety and the cast magic action listings in Chapter 5.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    316.9129943847656,
+    578.682861328125,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.1321411132812,
+    343.8940124511719
+   ],
+   [
+    315.2991943359375,
+    342.9129943847656,
+    419.9631652832031,
+    356.8940124511719
+   ]
+  ],
+  "en": "Aside from these major changes, there are many other minor balance adjustments and rule clarifications, of which there are far too many to list here.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ }
+]

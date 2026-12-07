@@ -1,0 +1,38 @@
+@@ 1 titulo
+Testes Estendidos
+
+@@ 2 par
+Às vezes o Mestre decide que uma tarefa exige mais de um teste. Um teste estendido é uma série de um ou mais testes feitos por um personagem, em que cada teste bem-sucedido soma ao total de graus de sucesso. Quando o total chega a um limite definido pelo Mestre, o personagem passa no teste. Isso serve para simular tarefas como arrombar uma porta.
+
+@@ 3 par
+A maioria dos testes estendidos também é feita sob alguma pressão de tempo. Com tempo infinito, supõe-se que o personagem acabaria concluindo a tarefa. Mas, se a tarefa tiver prazo, o “fracasso” é simplesmente não chegar ao sucesso no tempo disponível.
+
+@@ 4 par
+*Exemplo: um soldado imperial tenta derrubar uma porta para socorrer um companheiro do outro lado, cercado de inimigos. O Mestre decide que isso exige um teste estendido e que, a cada Turno, o soldado pode fazer um teste de Força para danificar a porta. O Mestre define que são necessários 10 graus de sucesso para vencer a porta. No primeiro Turno, o soldado tem sucesso com 5 graus. No segundo, fracassa. No primeiro Turno da segunda rodada, tem sucesso com 3 graus. E, no segundo Turno da segunda rodada, tem sucesso com 4 graus e finalmente põe a porta abaixo. Por sorte, o aliado ainda está vivo, e no começo da terceira rodada o soldado saca a espada e invade a sala...*
+
+@@ 5 titulo
+Testes de Característica e de Perícia
+
+@@ 6 par
+Até aqui, simplificamos o conceito de teste. Os personagens são definidos principalmente pelas suas características, que dão o número-alvo base de quase todos os testes. Os personagens também têm perícias, que podem afetar testes em certas circunstâncias. Todo teste (qualquer que seja o tipo) pode ser dividido em duas categorias, conforme o número-alvo venha de uma característica ou de uma perícia.
+
+@@ 7 par
+{Testes de Característica} são testes com número-alvo baseado num dos valores de característica do personagem, modificado conforme a dificuldade. São usados quando o personagem realiza uma tarefa que não exige nem se beneficia de treinamento especializado, e depende só das suas aptidões naturais.
+
+@@ 8 par
+{Testes de Perícia} são testes com número-alvo baseado num dos valores de característica do personagem e no seu grau na perícia correspondente. Como os testes de característica, os testes de perícia também são modificados conforme a dificuldade; ao contrário deles, também levam em conta a habilidade do personagem na tarefa. São usados quando a tarefa exige algum treinamento ou habilidade especializada para ser bem feita.
+
+@@ 9 par
+Cada perícia tem um conjunto de características regentes (normalmente entre parênteses ao lado da perícia), que são as características em que a perícia se apoia. Em geral o jogador escolhe qual característica usar, mas o Mestre pode exigir uma específica se achar que a situação pede. Definida a característica regente, some ao valor da característica o bônus de perícia do personagem (dez vezes o grau na perícia) e quaisquer outros modificadores. Se o personagem não tiver treinamento na perícia, sofre uma penalidade de -20, além dos outros modificadores. Esse valor é o número-alvo do teste de perícia.
+
+@@ 10 par
+*Exemplo: um ladrão tenta saltar com leveza entre dois telhados. O Mestre decide que isso exige um teste de Acrobacia de dificuldade Desafiadora (-10). O ladrão tem a perícia Acrobacia (For, Agi) treinada no grau Oficial (+20). O jogador escolhe Agilidade como característica base, porque é maior que a sua Força e combina melhor com a tarefa. Ele aplica um modificador final de +10 ao seu valor de Agilidade, 43. Depois rola 37, um sucesso (com 3 graus) contra o seu número-alvo de 53.*
+
+@@ 11 titulo
+Testes de Perícia Limitados
+
+@@ 12 par
+Em algumas situações, o Mestre pode decidir que a habilidade de um personagem numa área fica limitada pela falta de habilidade em outra. Por exemplo, um personagem que luta equilibrado sobre uma superfície em movimento fica limitado pela sua capacidade de se equilibrar. Nesses casos, o personagem não pode aproveitar os graus da perícia principal que excedam os seus graus na perícia limitante.
+
+@@ 13 par
+*Exemplo: um contrabandista duela com um pirata no convés de um navio em alto-mar. O navio balança muito com as ondas e, para azar do contrabandista, ele não consegue se equilibrar o suficiente para lutar com todo o seu potencial nesse ambiente. A sua perícia Estilo de Combate, normalmente de grau 3 (+30), conta como grau 1 (+10), porque esse é o seu grau em Acrobacia.*

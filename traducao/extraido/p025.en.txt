@@ -1,0 +1,62 @@
+@@ 1 par
+Legendary heroes fill the history of the Elder Scrolls setting, but even the greatest heroes need to start somewhere. The world of Tamriel is a vast and diverse one, and there are an enormous number of potential characters a player may want to create. However there are some things that all characters have in common, and it is on this common ground that we can start to build up a new character.
+
+@@ 2 par
+Character creation and advancement is accomplished through the use of experience points, or XP.
+
+@@ 3 par
+Standard character creation is a five step process. It is necessary to go through these steps in the correct order, and it is recommended you read through this list before moving on in order to inform your future decisions. When you actually start building the character, write down the details from each step on a character sheet as you go along so you don’t lose track of things.
+
+@@ 4 titulo
+Step 1: Race
+
+@@ 5 par
+During this step you will choose your character’s race. In addition to the core playable races from the video games, we have also provided various races from the lore in this book. You should ask your GM which era the game is taking place in and which races are allowed for the campaign before you choose one for your character. Each race comes with their own characteristic baseline used to generate characteristics for members of that race, and many races have bonus powers, starting skills, or traits.
+
+@@ 6 titulo
+Step 2: Generate Characteristics
+
+@@ 7 par
+During this step you will get to choose your character’s favored characteristics and generate your characteristic scores using dice and the characteristic baseline appropriate to your choice of race in the previous step.
+
+@@ 8 titulo
+Step 3: Determine Birthsign
+
+@@ 9 par
+Next, you determine your character’s Birthsign, choosing the charge of the Warrior, Mage, or Thief and then rolling on the appropriate table. There is a chance during this step that the character will receive the Star-Cursed version of a sign instead, reflecting the threatening presence of the Serpent sign at the time of their birth.
+
+@@ 10 titulo
+Step 4: Spend XP & Purchase Items
+
+@@ 11 par
+Next, you spend your remaining XP on any character advancements that you desire. Any XP remaining after this process is over is kept after character creation.
+
+@@ 12 titulo
+Step 5: Finishing Touches
+
+@@ 13 par
+Finally, calculate your character’s attributes and finalize any remaining aspects of the character sheet. Characters also start with a budget of drakes which can be used in this step to purchase equipment and other items that the character will begin the game with. Once you’ve fleshed out your character and chosen your character’s bonds, you’re good to go!
+
+@@ 14 titulo
+Step 6: (Optional) Choose Character Traits
+
+@@ 15 par
+Your GM may instruct you to choose Character Traits from the section in this chapter of the same name. Here, you will choose positive and/or negative traits using a budget defined by the book/your GM.
+
+@@ 16 titulo
+Optimizing Characters
+
+@@ 17 par
+As you create your character, you may have questions about how you can make your character function well in the context of the game. This section will act as a guide during the character creation process to answer those questions.
+
+@@ 18 par
+One of the most important parts of this process is to gather as much information as possible, both from your GM and the other players. Even if your GM can’t give away particular details of the campaign, they should be able to give you a sense of the overall tone, as well as what kinds of skills will be important to have. It’s also important to talk to your fellow players, particularly while building your characters, so that you can make sure your party as a whole is capable of taking on a variety of challenges and that each member has an important job to do.
+
+@@ 19 titulo
+Priorities
+
+@@ 20 par
+When building your character it’s important to determine what your priorities are: what are your character’s most important traits, and how are you going to represent them within the system? You’re working with a limited budget of XP, and while you might have an idea of where you want the character to go in the future you’ll likely find that you have to focus on purchasing only the essentials at first.
+
+@@ 21 par
+Magically oriented characters should ensure that they have enough Magicka Points to support the types of spells they want to cast, and a high enough Willpower to reliably cast them. The best way to increase one’s Magicka Points is through the use of the Power Well trait, a trait that increases the amount of one’s Magicka Points and that can be attained as both a racial bonus or through the use of certain Birthsigns. Though for some characters there may be no need for lots of magicka: a high Intelligence will suffice for an Alchemist or Enchanter.

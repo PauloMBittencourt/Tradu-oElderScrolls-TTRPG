@@ -1,0 +1,53 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Altmer
+
+@@ 9 par
+The Altmer (or High Elves, as they are also known) are a race of Mer that make their home on the Summerset Isles, a set of islands off the south western coast of Tamriel. Many races of Tamriel consider the Altmer to be quite beautiful due to their fair, golden skinned complexion and the dazzling gem like colors of their eyes; as such, the Altmer are welcome guests in most parts of Tamriel, save for the Black Marsh and Vvardenfell. However, the combination of their fair appearance, long lives, propensity for magic, and resemblance to the Old Elves of Tamriel tends to give Altmer an elevated sense of their own importance. This can sometimes impact diplomatic relations with the other races.
+
+@@ 10 par
+The use of magic is heavily emphasized in Altmer society, given the latent magical gifts of the Altmer race. Those Altmer that rarely or never leave the Summerset Isles are used to a culture in which Magic permeates every level of society. Unfortunately, the natural affinity of the Altmer race also leaves them vulnerable to magical attack; however, most choose to pay little heed to this drawback. Aside from their dependence on magic, Altmer also tend to place a high cultural value on living for as long as possible, often using magic to extend their longevity. Altmer born and raised on Summerset Isle tend to be haughty and more out of touch than those raised in other areas of Tamriel.
+
+@@ 11 centro
+**Altmer Characteristic Baseline**
+
+@@ 12 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 13 item
+**Disease Resistance (50%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 50, the character doesn’t get the disease.
+
+@@ 14 item
+**Power Well (20):** Characters with this trait have more magicka than usual. Increase their MP max by 20. This trait can stack.
+
+@@ 15 item
+**Weakness (Magic, 2):** This character increases all incoming magic damage by 2 after mitigation and suffers a -20 penalty tests made to resist non-damaging magical effects.
+
+@@ 16 item
+**(Racial) Mental Strength:** Altmer ignore penalties to Willpower tests made to resist paralysis.
+
+@@ 17 par
+**Other**
+
+@@ 18 item
+During character creation, Altmer characters may pick **one** of the traditional magic skills (Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Mysticism, Necromancy, or Restoration) to begin trained at Novice rank for free.

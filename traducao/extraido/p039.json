@@ -1,0 +1,770 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    56.913002014160156,
+    299.99810791015625,
+    70.89399719238281
+   ],
+   [
+    35.9031982421875,
+    69.91300201416016,
+    299.8191223144531,
+    83.89399719238281
+   ],
+   [
+    36.277198791503906,
+    82.91300201416016,
+    301.5301513671875,
+    96.89399719238281
+   ],
+   [
+    35.91419982910156,
+    95.91300201416016,
+    297.3331298828125,
+    109.89399719238281
+   ]
+  ],
+  "en": "Making a Reachman follows the base profile of making any Breton or Nord character, representing the mixed blood that makes up their numbers, but replaces their usual Racial Traits, Powers, and any benefits listed as “Other” with the traits below:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    121.91300201416016,
+    299.2350158691406,
+    135.8939971923828
+   ],
+   [
+    54.222198486328125,
+    134.91299438476562,
+    299.96441650390625,
+    148.8939971923828
+   ],
+   [
+    54.24420166015625,
+    147.91299438476562,
+    299.6912841796875,
+    161.8939971923828
+   ],
+   [
+    54.24530029296875,
+    160.91299438476562,
+    299.4605407714844,
+    174.8939971923828
+   ],
+   [
+    54.24420166015625,
+    173.91299438476562,
+    299.49932861328125,
+    187.8939971923828
+   ],
+   [
+    54.24420166015625,
+    186.91299438476562,
+    299.2513122558594,
+    200.8939971923828
+   ],
+   [
+    54.466400146484375,
+    199.91299438476562,
+    301.5131530761719,
+    213.8939971923828
+   ],
+   [
+    54.24420166015625,
+    212.91299438476562,
+    299.170166015625,
+    226.8939971923828
+   ],
+   [
+    54.277198791503906,
+    225.91299438476562,
+    299.24822998046875,
+    239.8939971923828
+   ],
+   [
+    54.466400146484375,
+    238.91299438476562,
+    295.0110778808594,
+    252.8939971923828
+   ]
+  ],
+  "en": "**(Racial) Fury of the Old Gods:** The witch-men of the reach are blessed by the Old Gods with a righteous fury towards any and all invaders, and will not helm until every last one of them are dead at their feet. Any social interaction test except Intimidation with people not sympathetic with the Reachmen suffers a -10 penalty as their native language and culture is difficult for outsiders to interpret. However, the Reachmen gain a +10 bonus to all Combat Style tests made while Frenzied or using the All Out Attack action as they fight with the fervor of the Old Gods themselves.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    251.91299438476562,
+    299.34515380859375,
+    265.8940124511719
+   ],
+   [
+    54.466400146484375,
+    264.9129943847656,
+    299.9671630859375,
+    278.8940124511719
+   ],
+   [
+    54.25630187988281,
+    277.9129943847656,
+    299.9822998046875,
+    291.8940124511719
+   ],
+   [
+    54.0077018737793,
+    290.9129943847656,
+    299.4595642089844,
+    304.8940124511719
+   ],
+   [
+    52.550201416015625,
+    303.9129943847656,
+    299.50579833984375,
+    317.8940124511719
+   ],
+   [
+    53.925201416015625,
+    316.9129943847656,
+    109.9581069946289,
+    330.8940124511719
+   ]
+  ],
+  "en": "**(Racial) Accustomed to the Profane:** The men and women of the reach are raised in tribal societies, surrounded by profane practices and dark rites, which has tempered their wills against the petty horrors of the world. They gain a +30 bonus to resist Panic Tests, and a +20 bonus to resist Horror Tests.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    343.1109924316406,
+    101.66121673583984,
+    356.3219909667969
+   ]
+  ],
+  "en": "**Other Benefits**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    355.9129943847656,
+    299.1270751953125,
+    369.8940124511719
+   ],
+   [
+    54.277198791503906,
+    368.9129943847656,
+    298.91278076171875,
+    382.8940124511719
+   ],
+   [
+    54.277198791503906,
+    381.9129943847656,
+    299.2141418457031,
+    395.8940124511719
+   ],
+   [
+    53.850399017333984,
+    394.9129943847656,
+    141.44232177734375,
+    408.8940124511719
+   ]
+  ],
+  "en": "During character creation, a Reachman may choose to begin with the Survival skill, or one of the traditional hedge magics (Alteration, Destruction, or Mysticism) trained to Novice rank for free.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    407.9129943847656,
+    298.9412536621094,
+    421.8940124511719
+   ],
+   [
+    54.466400146484375,
+    420.9129943847656,
+    299.7648620605469,
+    434.8940124511719
+   ],
+   [
+    54.45539855957031,
+    433.9129943847656,
+    299.3020935058594,
+    447.8940124511719
+   ],
+   [
+    54.24530029296875,
+    446.9129943847656,
+    129.309326171875,
+    460.8940124511719
+   ]
+  ],
+  "en": "Reachmen do not count as their parent race for the purpose of Elite Advances (example: Tongue advance for Nords), but can still take the Racial Talents of their parent race found later in this book.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    468.9360046386719,
+    170.76239013671875,
+    487.2239990234375
+   ]
+  ],
+  "en": "Dunmer: Ashlanders",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.5702819824219,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.67724609375,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.12322998046875,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    173.51319885253906,
+    538.8939819335938
+   ]
+  ],
+  "en": "The Ashlanders of Morrowind isolate themselves from most of “modern” Dunmer society, and have become nomads that travel the wastes. They are very distrusting of outsiders, and are traditionalist in their way of life.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    550.9130249023438,
+    299.1964416503906,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.66680908203125,
+    577.8939819335938
+   ],
+   [
+    35.410400390625,
+    576.9130249023438,
+    299.8382873535156,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    299.2716064453125,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    301.4960632324219,
+    616.8939819335938
+   ],
+   [
+    36.543399810791016,
+    615.9130249023438,
+    217.2601776123047,
+    629.8939819335938
+   ]
+  ],
+  "en": "After the Tribunal rose to power directly following the Battle of Red Mountain, these Dunmer refused to accept the new Tribunal, believing that they betrayed and killed Lord Nerevar at the Battle of Red Mountain. They follow the traditional old ways of ancestor worship as well as worshipping Daedra, specifically Boethiah, Azura, and Mephala.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    641.9130249023438,
+    240.3040313720703,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    268.5960388183594,
+    668.8939819335938
+   ],
+   [
+    36.0901985168457,
+    667.9130249023438,
+    260.99615478515625,
+    681.8939819335938
+   ],
+   [
+    36.45539855957031,
+    680.9130249023438,
+    266.19805908203125,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    263.6581115722656,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    113.11441040039062,
+    720.8939819335938
+   ]
+  ],
+  "en": "The Ashlanders were slowly forced into the most dangerous and inhospitable parts of Morrowind by the Great Houses. This, their nomadic lifestyle, and their clan based culture caused them to become more hardy and adaptable in the hot wilderness around the slopes of Red Mountain.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    56.913002014160156,
+    517.1603393554688,
+    70.89399719238281
+   ],
+   [
+    315.2771911621094,
+    69.91300201416016,
+    533.6911010742188,
+    83.89399719238281
+   ],
+   [
+    314.410400390625,
+    82.91300201416016,
+    539.557373046875,
+    96.89399719238281
+   ]
+  ],
+  "en": "Making an Ashlander follows the base profile of making a Dunmer character, but gain the following Traits and bonuses to represent their harsher lifestyle:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    108.91300201416016,
+    578.3645629882812,
+    122.89399719238281
+   ],
+   [
+    333.24420166015625,
+    121.91300201416016,
+    578.4193725585938,
+    135.8939971923828
+   ],
+   [
+    332.8174133300781,
+    134.91299438476562,
+    578.5409545898438,
+    148.8939971923828
+   ],
+   [
+    333.24420166015625,
+    147.91299438476562,
+    579.2238159179688,
+    161.8939971923828
+   ],
+   [
+    333.24420166015625,
+    160.91299438476562,
+    577.4999389648438,
+    174.8939971923828
+   ]
+  ],
+  "en": "**(Racial) Life in the Wasteland:** Ashlanders are adapted to life in the volcanic grasslands and deserts around Red Mountain, and as a result gain a +10 bonus on all Survival tests made in hot climates, and count their Resistance (Fire) trait as being one point higher while in these environments.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    578.800537109375,
+    187.8939971923828
+   ],
+   [
+    332.9361877441406,
+    186.91299438476562,
+    578.2793579101562,
+    200.8939971923828
+   ],
+   [
+    333.4664001464844,
+    199.91299438476562,
+    578.49169921875,
+    213.8939971923828
+   ],
+   [
+    332.5072021484375,
+    212.91299438476562,
+    578.7901000976562,
+    226.8939971923828
+   ],
+   [
+    333.4554138183594,
+    225.91299438476562,
+    578.2455444335938,
+    239.8939971923828
+   ],
+   [
+    333.24420166015625,
+    238.91299438476562,
+    580.4657592773438,
+    252.8939971923828
+   ],
+   [
+    333.2771911621094,
+    251.91299438476562,
+    578.2023315429688,
+    265.8940124511719
+   ],
+   [
+    333.4664001464844,
+    264.9129943847656,
+    423.6774597167969,
+    278.8940124511719
+   ]
+  ],
+  "en": "**(Racial) Pride and Prejudice:** Any social test except Intimidation made by or towards an Ashlander suffers a -10 penalty unless the other character is familiar with Ashlander customs and traditions. Additionally, Ashlander characters should keep in mind that most slights are resolved in their society by ritualized duels, often to first blood, but sometimes to the death if the perceived insult is grave enough to warrant it.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    291.1109924316406,
+    380.6611633300781,
+    304.3219909667969
+   ]
+  ],
+  "en": "**Other Benefits**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    303.9129943847656,
+    578.0615234375,
+    317.8940124511719
+   ],
+   [
+    333.2771911621094,
+    316.9129943847656,
+    578.940185546875,
+    330.8940124511719
+   ],
+   [
+    333.2991943359375,
+    329.9129943847656,
+    451.8561096191406,
+    343.8940124511719
+   ]
+  ],
+  "en": "During character creation, Ashlanders may choose to begin with the Survival skill trained to Novice rank for free, instead of Destruction.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    351.9360046386719,
+    530.2088623046875,
+    370.2239990234375
+   ]
+  ],
+  "en": "Redguard: Crowns and Forebears",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    368.9129943847656,
+    578.4873657226562,
+    382.8940124511719
+   ],
+   [
+    315.24420166015625,
+    381.9129943847656,
+    577.9204711914062,
+    395.8940124511719
+   ],
+   [
+    315.4664001464844,
+    394.9129943847656,
+    542.5592651367188,
+    408.8940124511719
+   ]
+  ],
+  "en": "While Redguard society as a whole consists of a single race with no great bodily variation, a cultural divide between the Crowns and the Forebears split their people down the middle.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    420.9129943847656,
+    578.1976318359375,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    580.4589233398438,
+    447.8940124511719
+   ],
+   [
+    315.0076904296875,
+    446.9129943847656,
+    580.239013671875,
+    460.8940124511719
+   ],
+   [
+    315.0076904296875,
+    459.9129943847656,
+    578.5642700195312,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.2069091796875,
+    486.8940124511719
+   ],
+   [
+    315.0076904296875,
+    485.9129943847656,
+    575.4306030273438,
+    499.8940124511719
+   ],
+   [
+    315.2771911621094,
+    498.9129943847656,
+    578.1275024414062,
+    512.8939819335938
+   ],
+   [
+    315.2771911621094,
+    511.9129943847656,
+    578.2783203125,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    490.91424560546875,
+    538.8939819335938
+   ]
+  ],
+  "en": "The people of the Crowns, the old nobility of Yokuda are a more aristocratic people, focusing on trade and positive relations, while the Forebears, also known as the Warrior Wave or Ra’Gada, were the common folk of Yokuda who invaded Hammerfell and made it theirs by the sword. In most games, the difference will not matter as most people aren’t affiliated with the politics between the two factions, but for the games where the difference matters, you can choose one of the following profile changes and apply it to the Redguard base profile.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    550.3920288085938,
+    351.44329833984375,
+    564.3839721679688
+   ]
+  ],
+  "en": "Crowns",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    563.9130249023438,
+    560.7211303710938,
+    577.8939819335938
+   ]
+  ],
+  "en": "The character gains +1 Personality, and -2 Endurance.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    576.9130249023438,
+    578.69873046875,
+    590.8939819335938
+   ],
+   [
+    332.9142150878906,
+    589.9130249023438,
+    478.8831787109375,
+    603.8939819335938
+   ]
+  ],
+  "en": "The character replace Combat Style with Commerce or Persuade as their free starting skill.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    615.3920288085938,
+    362.2828063964844,
+    629.3839721679688
+   ]
+  ],
+  "en": "Forebears",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    628.9130249023438,
+    558.6079711914062,
+    642.8939819335938
+   ]
+  ],
+  "en": "The character gains +1 Willpower, and -2 Personality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    641.9130249023438,
+    578.586669921875,
+    655.8939819335938
+   ],
+   [
+    333.14520263671875,
+    654.9130249023438,
+    578.638427734375,
+    668.8939819335938
+   ],
+   [
+    333.4664001464844,
+    667.9130249023438,
+    491.84228515625,
+    681.8939819335938
+   ]
+  ],
+  "en": "The character picks one additional weapon for their Combat Style at character creation, but it must be a Sword or variant of a Sword such as a Sabre or Dagger.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ }
+]

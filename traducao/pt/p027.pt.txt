@@ -1,0 +1,11 @@
+@@ 1 titulo
+Raças Principais
+
+@@ 2 par
+As raças desta seção são as raças principais retratadas nos jogos de The Elder Scrolls. Há outras raças em “Raças Expandidas”, na página 43. Cada raça tem os próprios Atributos Básicos, usados para gerar as características dos seus membros, e muitas raças têm poderes bônus, perícias iniciais ou traços. Pergunte ao Mestre quais raças são permitidas na campanha antes de escolher. Algumas raças têm traços raciais únicos, definidos nas suas seções. Os poderes raciais estão na seção de Poderes, mais adiante neste capítulo.
+
+@@ 3 par
+*“Pode-se ainda perguntar se a classificação adequada dessas mesmas “raças”, para usar o termo impreciso mas útil, deve partir da suposição de uma herança comum, com as diferenças entre elas surgidas de experimentos mágicos, das manipulações dos chamados “Ossos da Terra” ou de mudanças graduais de uma geração para a outra.”*
+
+@@ 4 centro
+*- Conselho de Curandeiros da Universidade Imperial, Notas sobre a Filogenia Racial*

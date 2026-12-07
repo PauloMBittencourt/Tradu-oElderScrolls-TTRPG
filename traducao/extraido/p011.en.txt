@@ -1,0 +1,65 @@
+@@ 1 par
+As is true for most roleplaying games, the goal of the Unofficial Elder Scrolls RPG is to provide a framework for game masters and players to craft and enjoy characters, stories and adventures in the Elder Scrolls setting. In order to achieve this, a flexible set of core mechanics are needed, something capable of handling a number of different scenarios with ease. This Chapter will introduce you to these core mechanics, as well as the basic concepts necessary to understand the rest of the game.
+
+@@ 2 titulo
+The Two Golden Rules
+
+@@ 3 par
+This book contains quite a few rules, and it’s easy for one to get lost, especially if one isn’t used to role-playing games of this type. In other cases, certain rules might not fit well with the way your group prefers to play. Both of these cases can slow down, or otherwise harm, the gaming experience for a group.
+
+@@ 4 par
+To combat this, keep in mind these two golden rules above all others. First, **if a certain rule is slowing play down too much, just stop using it**. Second, **if you want to change something, do it.** While we have done our best to provide a ruleset that should be acceptable, nobody knows what works for your group better than you do.
+
+@@ 5 titulo
+Core Mechanics
+
+@@ 6 par
+The goal of most people who play role-playing games is to experience exciting, stressful, or dramatic situations in another world or time through the eyes of their character. Invariably, the players will want to know how well their characters perform certain actions in these situations. They do this by making tests.
+
+@@ 7 titulo
+Making Tests
+
+@@ 8 par
+A {Test} is a d100 roll made to determine whether or not a character has succeeded or failed at a certain action, and to what degree. Characters will be called to make tests in a variety of scenarios, but it’s important to remember that tests are not required for every action. There’s no need to make a test to have your character take a few steps across a room. If, on the other hand, you find your character forced to walk across a tightrope suspended above a lake of molten lava in order to escape angry Dremora (or something equally dramatic), then you will probably want to know if your character manages to cross in time. It is recommended that the GM only require tests if one or more of the following conditions hold true:
+
+@@ 9 item
+The activity is unusual for the character, and not something they attempt routinely.
+
+@@ 10 item
+The character is lacking the time and/or tools necessary to complete the task.
+
+@@ 11 item
+The circumstances and environment impose stress.
+
+@@ 12 item
+There are meaningful consequences for failing the action.
+
+@@ 13 par
+You make tests by making a percentile roll and comparing the result to a {Target Number}, often referred to as {TN}, and typically a value between 1 and 100. **If the roll is less than or equal to the target number, the character succeeds. If the roll is higher than the target number, they fail.**
+
+@@ 14 par
+*Example: A character is attempting a very difficult task at which they are relatively skilled. After accounting for modifiers, they determine that their target number for the test is 37. They manage to roll a 32, below their target number, so they succeed!*
+
+@@ 15 titulo
+Degrees of Success and Failure
+
+@@ 16 par
+Sometimes knowing whether or not your character succeeded a test isn’t enough. Each successful test or failed test also produces a number that represents how well or how poorly that character succeeded on the task they were attempting.
+
+@@ 17 par
+It is not necessary to calculate degrees on most tests, but certain tests (such as attack and defense rolls) require it, and it can also be useful if the GM wants a measure of roughly how strongly a character succeeded or failed.
+
+@@ 18 par
+A character’s {Degrees of Success (DoS)} on a test is equal to the 10’s digit (the first number) of the result of their d100 roll. A character always achieves at least one degree of success if they pass a test, even if they roll a single digit result.
+
+@@ 19 par
+*Example: A character succeeds on a test with a target number of 47, and they rolled a 32, so they achieved three degrees of success. If the same character were to pass that same test with any roll ranging from 40 to 47, then they would achieve four degrees of success instead.*
+
+@@ 20 par
+A character’s {Degrees of Failure (DoF)} on a test is equal to one plus the tens digit of the difference between the result of their d100 roll and their target number. A character always fails with at least one degree of success if they fail a test.
+
+@@ 21 par
+*Example: A character fails on a test with a target number of 57, and they rolled a 72. So, they failed with two degrees of failure.*
+
+@@ 22 par
+As characters improve their target numbers for common tasks by increasing their skills, then higher and higher degrees of success naturally become possible for them. **A character with a Target Number over 100 adds the 10s digit of their Target Number to their DoS.**

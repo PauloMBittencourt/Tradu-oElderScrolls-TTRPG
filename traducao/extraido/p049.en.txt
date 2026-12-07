@@ -1,0 +1,131 @@
+@@ 1 celula
+**Roll**
+
+@@ 2 celula
+**Result**
+
+@@ 3 celula
+The Warrior
+
+@@ 4 celula
+The Lady
+
+@@ 5 celula
+The Steed
+
+@@ 6 celula
+The Lord
+
+@@ 7 celula
+Reroll, take the Star-Cursed version of the result
+
+@@ 8 celula
+**Roll**
+
+@@ 9 celula
+**Result**
+
+@@ 10 celula
+The Mage
+
+@@ 11 celula
+The Apprentice
+
+@@ 12 celula
+The Atronach
+
+@@ 13 celula
+The Ritual
+
+@@ 14 celula
+Reroll, take the Star-Cursed version of the result
+
+@@ 15 celula
+**Roll**
+
+@@ 16 celula
+**Result**
+
+@@ 17 celula
+The Thief
+
+@@ 18 celula
+The Lover
+
+@@ 19 celula
+The Shadow
+
+@@ 20 celula
+The Tower
+
+@@ 21 celula
+Reroll, take the Star-Cursed version of the result
+
+@@ 22 titulo
+Determine Birthsign
+
+@@ 23 par
+Next you roll for your character’s Birthsign, choosing the charge of the Warrior, Mage, or Thief and then rolling a d5 on the appropriate table. There is a chance during this step that the character will receive the Star-Cursed version of a sign instead, reflecting the threatening presence of the Serpent sign at the time of their birth. Powers granted by Birthsigns can be found in the Powers section later in this Chapter.
+
+@@ 24 par
+**Luck** A player may choose to permanently reduce their character’s Luck score by 5 in order to choose a Birthsign of their choice (10 for the star-cursed version) either before or after rolling on the table. Alternatively, if the player decides to roll on the table and rolls a non-star- cursed sign, they can choose to permanently reduce their character’s Luck score by 5 to take the star-cursed version.
+
+@@ 25 centro
+**Warrior Birthsign Table**
+
+@@ 26 centro
+**Mage Birthsign Table**
+
+@@ 27 centro
+**Thief Birthsign Table**
+
+@@ 28 par
+**Optional Rule - Player Chosen Birthsigns** Some groups may not like the random element introduced by rolling for birthsigns. It is acceptable to simply pick birthsigns without any Luck cost if the whole group agrees to do so.
+
+@@ 29 titulo
+The Warrior
+
+@@ 30 par
+*“The Warrior is the first Guardian Constellation and he protects his charges during their Seasons. The Warrior’s own season is Last Seed when his Strength is needed for the harvest. His Charges are the Lady, the Steed, and the Lord. Those born under the sign of the Warrior are skilled with weapons of all kinds, but prone to short tempers.”*
+
+@@ 31 item
+Those born under the sign of the **Warrior** increase their SP maximum by 1.
+
+@@ 32 item
+**Star-Cursed Warrior:** As above, but also gain 5 Strength and lose 5 Willpower.
+
+@@ 33 titulo
+The Lady
+
+@@ 34 par
+*“The Lady is one of the Warrior’s Charges and her Season is Heartfire. Those born under the sign of the Lady are kind and tolerant.”*
+
+@@ 35 item
+Those born under the sign of the **Lady** gain 5 Personality.
+
+@@ 36 item
+**Star-Cursed Lady:** As above, but also gain 5 Endurance and lose 5 Strength.
+
+@@ 37 titulo
+The Steed
+
+@@ 38 par
+*“The Steed is one of the Warrior’s Charges, and her Season is Mid Year. Those born under the sign of the Steed are impatient and always hurrying from one place to another.”*
+
+@@ 39 item
+Those born under the sign of the **Steed** increase Speed by 2.
+
+@@ 40 item
+**Star-Cursed Steed:** As above, but also gain 5 Agility and lose 5 Willpower or Perception (pick one).
+
+@@ 41 titulo
+The Lord
+
+@@ 42 par
+*“The Lord’s Season is First Seed and he oversees all of Tamriel during the planting. Those born under the sign of the Lord are stronger and healthier than those born under other signs.”*
+
+@@ 43 item
+Those born under the sign of the **Lord** double their natural healing rate.
+
+@@ 44 item
+**Star-Cursed Lord:** As above, but also gain 5 Endurance and the Weakness (fire, 2) trait.

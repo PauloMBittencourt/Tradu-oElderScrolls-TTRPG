@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 2: Character Creation
+
+@@ 2 centro
+*“Ah yes, we’ve been expecting you! You’ll have to be recorded before you’re officially released. There are a few*
+
+@@ 3 centro
+*ways we can do this, and the choice is yours.”*
+
+@@ 4 centro
+*Socucius Ergalla, The Elder Scrolls III: Morrowind*

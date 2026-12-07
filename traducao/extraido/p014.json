@@ -1,0 +1,606 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    56.391998291015625,
+    108.06281280517578,
+    70.38400268554688
+   ]
+  ],
+  "en": "Extended Tests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    69.91300201416016,
+    299.1598815917969,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.52801513671875,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.4642639160156,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.8085632324219,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    301.38616943359375,
+    135.8939971923828
+   ],
+   [
+    34.95830154418945,
+    134.91299438476562,
+    293.6090087890625,
+    148.8939971923828
+   ]
+  ],
+  "en": "Sometimes the GM may rule that a single task may require more than one test to achieve. An extended test is simply a series of one or more tests made by a character where each successful test adds to the character’s total degrees of success. Once their total reaches a threshold decided by the GM, they pass the test. This can be used to simulate tasks like breaking down a door.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    160.91299438476562,
+    298.9390563964844,
+    174.8939971923828
+   ],
+   [
+    36.25630187988281,
+    173.91299438476562,
+    299.12664794921875,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.1268310546875,
+    200.8939971923828
+   ],
+   [
+    36.24530029296875,
+    199.91299438476562,
+    299.5893249511719,
+    213.8939971923828
+   ],
+   [
+    36.543399810791016,
+    212.91299438476562,
+    152.89041137695312,
+    226.8939971923828
+   ]
+  ],
+  "en": "Most extended tests are also performed under some sort of time pressure. With infinite time it is assumed the character could eventually complete the task. However, if the task has a time limit, then “failure” is simply represented by not achieving success in the allotted time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    238.91299438476562,
+    298.83624267578125,
+    252.71800231933594
+   ],
+   [
+    36.13090133666992,
+    251.91299438476562,
+    299.0301208496094,
+    265.7179870605469
+   ],
+   [
+    35.35430145263672,
+    264.9129943847656,
+    299.15667724609375,
+    278.7179870605469
+   ],
+   [
+    36.13090133666992,
+    277.9129943847656,
+    301.77276611328125,
+    291.7179870605469
+   ],
+   [
+    34.61289978027344,
+    290.9129943847656,
+    299.1504821777344,
+    304.7179870605469
+   ],
+   [
+    36.145198822021484,
+    303.9129943847656,
+    299.46649169921875,
+    317.7179870605469
+   ],
+   [
+    36.15729904174805,
+    316.9129943847656,
+    298.9005126953125,
+    330.7179870605469
+   ],
+   [
+    36.1088981628418,
+    329.9129943847656,
+    298.93780517578125,
+    343.7179870605469
+   ],
+   [
+    36.13090133666992,
+    342.9129943847656,
+    299.25946044921875,
+    356.7179870605469
+   ],
+   [
+    36.13090133666992,
+    355.9129943847656,
+    299.1612854003906,
+    369.7179870605469
+   ],
+   [
+    36.145198822021484,
+    368.9129943847656,
+    299.2007141113281,
+    382.7179870605469
+   ],
+   [
+    36.13090133666992,
+    381.9129943847656,
+    79.9218978881836,
+    395.7179870605469
+   ]
+  ],
+  "en": "*Example: An Imperial soldier is attempting to bash down a door to help their comrade on the other side who is beset by foes. The GM rules that this requires an extended test and that each Turn the soldier can make a Strength test to attempt to damage the door. The GM has decided that 10 degrees of success are necessary to overcome the door. On their first Turn the soldier succeeds with 5 degrees. On their second, they fail. On their first Turn of the second round they succeed with 3 degrees. And on their second Turn of the second round, they succeed with 4 degrees and finally smash the door down. Fortunately their ally is still alive, and at the start of the third round the soldier draws their sword and rushes into the room...*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    403.9360046386719,
+    210.5908203125,
+    422.2239990234375
+   ]
+  ],
+  "en": "Characteristic & Skill Tests",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.74039840698242,
+    420.9129943847656,
+    298.92022705078125,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    298.9459228515625,
+    447.8940124511719
+   ],
+   [
+    36.277198791503906,
+    446.9129943847656,
+    298.9183044433594,
+    460.8940124511719
+   ],
+   [
+    36.543399810791016,
+    459.9129943847656,
+    301.44317626953125,
+    473.8940124511719
+   ],
+   [
+    35.507198333740234,
+    472.9129943847656,
+    299.1707763671875,
+    486.8940124511719
+   ],
+   [
+    36.45539855957031,
+    485.9129943847656,
+    299.02471923828125,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    160.84120178222656,
+    512.8939819335938
+   ]
+  ],
+  "en": "Until now, we have simplified the concept of tests. Characters are largely defined by their characteristics, which provide the base target number for almost all tests. Characters also have skills, which can affect different tests in certain circumstances. All tests (regardless of the test’s type) can be divided into two categories based on whether a characteristic or a skill is used to determine the target number.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    56.913002014160156,
+    578.8182373046875,
+    70.89399719238281
+   ],
+   [
+    315.2771911621094,
+    69.91300201416016,
+    578.48291015625,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.2816772460938,
+    96.89399719238281
+   ],
+   [
+    315.0076904296875,
+    95.91300201416016,
+    578.0042724609375,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    578.9097900390625,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    383.2132263183594,
+    135.8939971923828
+   ]
+  ],
+  "en": "{Characteristic Tests} are tests made with a target number based on one of a character’s characteristic scores and modified as appropriate for the difficulty of the test. These tests are used when a character is performing a task that does not require or benefit from specialized training and relies only on their natural abilities.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    147.91299438476562,
+    578.1485595703125,
+    161.8939971923828
+   ],
+   [
+    315.4664001464844,
+    160.91299438476562,
+    580.134033203125,
+    174.8939971923828
+   ],
+   [
+    314.84490966796875,
+    173.91299438476562,
+    578.431640625,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    578.4215698242188,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.9382934570312,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.3627319335938,
+    226.8939971923828
+   ],
+   [
+    315.54339599609375,
+    225.91299438476562,
+    561.7410888671875,
+    239.8939971923828
+   ]
+  ],
+  "en": "{Skill Tests} are tests made with a target number based on one of a character’s characteristic scores and their relevant skill level. Like characteristic tests, skill tests are also modified as appropriate for the difficulty of the test; unlike characteristic tests, skill tests also take into account a character’s skill at whatever task they are attempting. Skill tests are used when a task requires some form of specialized training or skill to perform well.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    251.91299438476562,
+    578.28271484375,
+    265.8940124511719
+   ],
+   [
+    314.5852966308594,
+    264.9129943847656,
+    578.200439453125,
+    278.8940124511719
+   ],
+   [
+    315.4554138183594,
+    277.9129943847656,
+    578.798583984375,
+    291.8940124511719
+   ],
+   [
+    315.4554138183594,
+    290.9129943847656,
+    578.16552734375,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    578.02685546875,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    358.3004150390625,
+    330.8940124511719
+   ],
+   [
+    315.0902099609375,
+    329.9129943847656,
+    578.2724609375,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.9405517578125,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    580.470947265625,
+    369.8940124511719
+   ],
+   [
+    314.9361877441406,
+    368.9129943847656,
+    578.2322998046875,
+    382.8940124511719
+   ],
+   [
+    312.5107116699219,
+    381.9129943847656,
+    578.1937866210938,
+    395.8940124511719
+   ],
+   [
+    314.8327941894531,
+    394.9129943847656,
+    496.2449035644531,
+    408.8940124511719
+   ]
+  ],
+  "en": "Each skill has an associated set of governing characteristics (listed in parenthesis next to the skill, typically) which are the characteristics upon which that skill relies. Typically the player chooses which characteristic to use, but the GM may require that they must use a particular one if they feel the circumstances dictate it. Once the governing characteristic has been determined, add the character’s skill bonus (equal to ten times their skill rank) and any other applicable modifiers to the characteristic score. If a character instead has no training in the skill, they suffer a -20 penalty in addition to any other applicable modifiers. This value is the target number for the skill test.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    420.9129943847656,
+    580.6731567382812,
+    434.7179870605469
+   ],
+   [
+    313.6129150390625,
+    433.9129943847656,
+    578.1329956054688,
+    447.7179870605469
+   ],
+   [
+    315.1011962890625,
+    446.9129943847656,
+    577.9671630859375,
+    460.7179870605469
+   ],
+   [
+    315.1308898925781,
+    459.9129943847656,
+    577.7799072265625,
+    473.7179870605469
+   ],
+   [
+    315.1011962890625,
+    472.9129943847656,
+    578.140380859375,
+    486.7179870605469
+   ],
+   [
+    314.9659118652344,
+    485.9129943847656,
+    577.7706298828125,
+    499.7179870605469
+   ],
+   [
+    313.731689453125,
+    498.9129943847656,
+    578.1375122070312,
+    512.718017578125
+   ],
+   [
+    315.15728759765625,
+    511.9129943847656,
+    485.58026123046875,
+    525.718017578125
+   ]
+  ],
+  "en": "*Example: A thief attempts to leap delicately between two rooftops. The GM rules this requires an Acrobatics test of Challenging difficulty (-10). The thief has the Acrobatics (Str, Ag) skill trained to the Journeyman rank (+20). The player chooses Agility as the base characteristic for the test as it is higher than their Strength and better fits the task at hand. They apply a net +10 modifier to their Agility score of 43. They then roll a 37, which is a success (with 3 degrees) against their target number of 53.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    537.3920288085938,
+    401.2822570800781,
+    551.3839721679688
+   ]
+  ],
+  "en": "Limited Skill Tests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    550.9130249023438,
+    578.2381591796875,
+    564.8939819335938
+   ],
+   [
+    315.54339599609375,
+    563.9130249023438,
+    578.804443359375,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.5799560546875,
+    590.8939819335938
+   ],
+   [
+    315.54339599609375,
+    589.9130249023438,
+    580.4002075195312,
+    603.8939819335938
+   ],
+   [
+    314.9361877441406,
+    602.9130249023438,
+    578.7344970703125,
+    616.8939819335938
+   ],
+   [
+    315.24420166015625,
+    615.9130249023438,
+    578.4271240234375,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    400.38421630859375,
+    642.8939819335938
+   ]
+  ],
+  "en": "In some circumstances the GM may rule that a character’s skill in one area is limited by their lack of skill in another. For example, a character fighting while balancing on a moving surface is limited by their ability to balance themself properly. In these cases the character may not take advantage of any of their ranks in the primary skill that would exceed their ranks in the limiting one.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    654.9130249023438,
+    578.15185546875,
+    668.718017578125
+   ],
+   [
+    315.14520263671875,
+    667.9130249023438,
+    578.0643310546875,
+    681.718017578125
+   ],
+   [
+    315.097900390625,
+    680.9130249023438,
+    578.1329956054688,
+    694.718017578125
+   ],
+   [
+    315.15289306640625,
+    693.9130249023438,
+    580.7621459960938,
+    707.718017578125
+   ],
+   [
+    313.6129150390625,
+    706.9130249023438,
+    577.8533325195312,
+    720.718017578125
+   ],
+   [
+    315.10888671875,
+    719.9130249023438,
+    540.781494140625,
+    733.718017578125
+   ]
+  ],
+  "en": "*Example: A smuggler is dueling with a pirate on the deck of a ship on the high seas. The ship is rocking heavily in the waves, and unfortunately for the smuggler they are not able to balance themselves well enough to fight to their full potential in this environment. Their Combat Style skill, normally rank 3 (+30), is treated as being rank 1 (+10) because that is their Acrobatics skill rank.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ }
+]

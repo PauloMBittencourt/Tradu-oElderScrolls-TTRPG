@@ -1,0 +1,77 @@
+@@ 1 celula
+**Dificuldade**
+
+@@ 2 celula
+**Modificador**
+
+@@ 3 celula
+Sem Esforço
+
+@@ 4 celula
+Simples
+
+@@ 5 celula
+Fácil
+
+@@ 6 celula
+Comum
+
+@@ 7 celula
+Média
+
+@@ 8 celula
+Desafiadora
+
+@@ 9 celula
+Difícil
+
+@@ 10 celula
+Árdua
+
+@@ 11 celula
+Muito Árdua
+
+@@ 12 titulo
+Dificuldade e Modificadores
+
+@@ 13 par
+Nem todo teste é igual! {Modificadores} são ajustes feitos no número-alvo de um teste (não na rolagem) que tornam o teste mais fácil ou mais difícil de passar. {Bônus} são modificadores que aumentam o número-alvo e tornam o sucesso mais provável; {Penalidades} são modificadores que diminuem o número-alvo e tornam o sucesso menos provável. Se um teste estiver sujeito a mais de um modificador, basta somar os valores para saber o modificador final do teste.
+
+@@ 14 par
+A {Dificuldade} de um teste é um modificador aplicado conforme as circunstâncias tornam o teste mais difícil ou mais fácil. Uma das tarefas mais importantes do Mestre é definir a dificuldade dos testes. A tabela de dificuldade abaixo traz os modificadores recomendados para cada nível de dificuldade.
+
+@@ 15 par
+Definida a dificuldade, aplique o modificador ao número-alvo do teste e role contra o número-alvo modificado. Mestres que queiram mais precisão não devem ter medo de definir a dificuldade em passos de +/- 5.
+
+@@ 16 par
+*Exemplo: um personagem tenta arrombar uma porta de madeira numa masmorra. O Mestre decide que a tarefa é relativamente fácil, comparada a arrombar uma porta comum, porque a madeira está velha e podre, e define a dificuldade como Fácil. Ele também diz ao jogador qual Característica ou Perícia usar para o número-alvo (mais sobre isso na seção Testes de Característica e de Perícia). Ao fazer o teste, o jogador aumenta o seu número-alvo normal em 20.*
+
+@@ 17 centro
+**Níveis de Dificuldade**
+
+@@ 18 par
+O Mestre pode impor modificadores além de +/- 40 se a situação pedir. Essa faixa não é um limite: ela só reflete os níveis de dificuldade mais comuns numa campanha típica.
+
+@@ 19 titulo
+Sucessos e Fracassos Críticos
+
+@@ 20 par
+Às vezes um personagem passa ou fracassa num teste de um jeito especialmente espetacular. Esses sucessos dramáticos, ou fracassos desastrosos, são chamados de {Sucessos Críticos} ou {Fracassos Críticos}.
+
+@@ 21 par
+A chance de um personagem rolar um sucesso crítico depende dos seus cinco números da sorte e do azar. Um personagem tem uma quantidade de {Números da Sorte} igual ao seu Bônus de Sorte (conceito explicado em Definindo um Personagem) e uma quantidade de {Números} {do Azar} igual a cinco menos o seu Bônus de Sorte. Esses números são sorteados na criação do personagem.
+
+@@ 22 par
+*Exemplo: um personagem com Bônus de Sorte 3 pode ter 7, 63 e 89 como Números da Sorte, e 16 e 44 como Números do Azar.* Se um personagem rolar um dos seus Números da Sorte, o teste é um sucesso crítico (qualquer que seja o número-alvo). Do outro lado, se rolar um dos seus Números do Azar, o teste é um fracasso crítico (qualquer que seja o número-alvo).
+
+@@ 23 par
+Um sucesso crítico é um sucesso dramático, impressionante. O Mestre deve recompensar os personagens com efeitos adequados à situação sempre que rolarem sucessos críticos. Em testes especialmente difíceis (ou quase impossíveis), porém, um sucesso crítico pode representar apenas que o personagem conseguiu passar “normalmente” contra todas as probabilidades.
+
+@@ 24 par
+Um fracasso crítico é um fracasso desastroso, terrível. O Mestre deve punir os personagens com efeitos adequados à situação sempre que rolarem fracassos críticos. Em testes especialmente fáceis, porém, um fracasso crítico pode representar apenas que o personagem conseguiu fracassar “normalmente”, apesar de todas as vantagens.
+
+@@ 25 par
+Em combate, sucessos e fracassos críticos têm efeitos específicos nas rolagens de ataque e defesa, explicados na seção correspondente.
+
+@@ 26 par
+**Críticos de Personagens do Mestre (PdM)** Criaturas e PdMs não têm Sorte como os Personagens dos Jogadores, mas ainda podem ter sucessos e fracassos críticos. Salvo indicação na ficha, use as regras a seguir: uma rolagem de 1 a 3 é um Sucesso Crítico; uma rolagem de 98 a 100 é um Fracasso Crítico.

@@ -1,0 +1,263 @@
+@@ 1 celula
+**Advance Type**
+
+@@ 2 celula
+**Cost**
+
+@@ 3 celula
+Characteristic Advance (+1 score)
+
+@@ 4 celula
+30 x (Current Bonus) XP*
+
+@@ 5 celula
+Learning a Skill
+
+@@ 6 celula
+Varies by Skill Rank**
+
+@@ 7 celula
+Novice Rank (0)
+
+@@ 8 celula
+100 XP
+
+@@ 9 celula
+Apprentice Rank (1)
+
+@@ 10 celula
+200 XP (300 total)
+
+@@ 11 celula
+Journeyman Rank (2)
+
+@@ 12 celula
+300 XP (600 total)
+
+@@ 13 celula
+Adept Rank (3)
+
+@@ 14 celula
+400 XP (1000 total)
+
+@@ 15 celula
+Expert Rank (4)
+
+@@ 16 celula
+500 XP (1500 total)
+
+@@ 17 celula
+Master Rank (5)
+
+@@ 18 celula
+800 XP (2300 total)
+
+@@ 19 celula
+Gaining a Specialization
+
+@@ 20 celula
+100 XP
+
+@@ 21 celula
+(adds one piece of equipment)
+
+@@ 22 celula
+25 XP
+
+@@ 23 celula
+Learning a Talent
+
+@@ 24 celula
+Varies by Talent Level
+
+@@ 25 celula
+Novice Level
+
+@@ 26 celula
+100 XP
+
+@@ 27 celula
+Apprentice Level
+
+@@ 28 celula
+200 XP
+
+@@ 29 celula
+Journeyman Level
+
+@@ 30 celula
+300 XP
+
+@@ 31 celula
+Adept Level
+
+@@ 32 celula
+400 XP
+
+@@ 33 celula
+Expert Level
+
+@@ 34 celula
+500 XP
+
+@@ 35 celula
+Master Level
+
+@@ 36 celula
+800 XP
+
+@@ 37 celula
+Learning Magic
+
+@@ 38 celula
+Varies by Magic
+
+@@ 39 celula
+**Talent Level**
+
+@@ 40 celula
+**XP Cost**
+
+@@ 41 celula
+**Requirement**
+
+@@ 42 celula
+Novice
+
+@@ 43 celula
+Apprentice
+
+@@ 44 celula
+Journeyman
+
+@@ 45 celula
+Adept
+
+@@ 46 celula
+Expert
+
+@@ 47 celula
+Master
+
+@@ 48 celula
+**Skill Rank**
+
+@@ 49 celula
+**Total XP**
+
+@@ 50 celula
+Apprentice
+
+@@ 51 celula
+Journeyman
+
+@@ 52 celula
+Adept
+
+@@ 53 celula
+Expert
+
+@@ 54 celula
+Master
+
+@@ 55 celula
+**Power Level**
+
+@@ 56 celula
+**Starting XP**
+
+@@ 57 celula
+Low
+
+@@ 58 celula
+Medium
+
+@@ 59 celula
+High
+
+@@ 60 celula
+Legendary
+
+@@ 61 titulo
+Spend XP
+
+@@ 62 par
+At this point it is time to build the bulk of the character. During this step you may spend your XP on any of the advancements or other items listed on the table below and apply the changes to your character sheet.
+
+@@ 63 titulo
+Starting XP
+
+@@ 64 par
+**Campaign Power Level**
+
+@@ 65 par
+Your character’s starting XP is dependent on the {Campaign} {Power Level}: a category chosen by the GM that provides a starting baseline for the power and experience of the characters.
+
+@@ 66 centro
+**Character Creation XP Costs**
+
+@@ 67 par
+Expanding a Combat Style
+
+@@ 68 par
+Learning Conventional Spell
+
+@@ 69 centro
+20 x (Spell Level) XP or
+
+@@ 70 par
+(no tests are required)
+
+@@ 71 centro
+standard drakes cost***
+
+@@ 72 par
+Creating Unconventional Spell
+
+@@ 73 centro
+30 x (Spell Level) XP or
+
+@@ 74 par
+(no tests are required)
+
+@@ 75 centro
+standard drakes cost***
+
+@@ 76 par
+Rituals
+
+@@ 77 centro
+25 XP w/ GM Permission
+
+@@ 78 centro
+* Characters cannot advance Luck.
+
+@@ 79 par
+** Skill ranks must be purchased in order (see “Chapter 3:
+
+@@ 80 centro
+Skills” on page 62)
+
+@@ 81 par
+*** Spells that exceed the character’s Spellcasting Level cannot be purchased without advancing the associated skill. Additionally, GMs might restrict which resource can be used to purchase.
+
+@@ 82 titulo
+Character Advancement Costs
+
+@@ 83 par
+Remember that learning talents, improving skills (including specializations) governed by a favored characteristic, or advancing that characteristic (increasing its score by 1), costs **75%** of the usual XP (round down to the nearest multiple of 5).
+
+@@ 84 centro
+**Talent Costs and Requirements**
+
+@@ 85 centro
+**Characteristic**
+
+@@ 86 titulo
+Skill Level Maximum
+
+@@ 87 par
+Depending on how much XP your character has, they can only purchase a certain amount of Ranks in any skill. These are the appropriate skill rank maximums that a character can have in relation to their total XP:
+
+@@ 88 centro
+**Skill Level Maximums to Total XP**

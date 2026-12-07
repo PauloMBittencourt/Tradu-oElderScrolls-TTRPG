@@ -1,0 +1,86 @@
+@@ 1 titulo
+Traços de Personagem
+
+@@ 2 par
+Na criação de personagem, os jogadores podem pegar certos traços para dar sabor aos personagens. Não é obrigatório pegar traços, mas é recomendado. Os traços são escolhidos de uma lista pronta. Cada traço tem um custo ou bônus em **Pontos de Traço**. Os Traços de Personagem com efeitos positivos (listados aqui como Traços Positivos) custam Pontos de Traço, e os de efeitos negativos (listados aqui como Traços Negativos) dão Pontos de Traço.
+
+@@ 3 par
+Na Criação de Personagem, os personagens dos jogadores começam com 1 Ponto de Traço. Depois, **os jogadores podem comprar até 5 Traços de Personagem**, em qualquer combinação de Traços Negativos e Positivos. Terminada a Criação de Personagem, os Pontos de Traço que sobrarem se perdem. Mas a história dos Traços de Personagem não acaba aí: o Mestre pode decidir que, depois de certos acontecimentos ou de algum crescimento do personagem, ele perde um traço e/ou ganha outro.
+
+@@ 4 titulo
+Traços Positivos
+
+@@ 5 par
+Os personagens podem gastar Pontos de Traço para ganhar um ou mais dos seguintes traços positivos.
+
+@@ 6 titulo
+Atraente
+
+@@ 7 par
+**2 Pontos de Traço** O personagem é atraente. Ganha bônus de +10 em todo teste de Personalidade em que a sua beleza pese muito no resultado.
+
+@@ 8 titulo
+Corajoso
+
+@@ 9 par
+**3 Pontos de Traço** O personagem tem coração de leão e não se assusta fácil. Ganha bônus de +20 nos testes de Vontade para resistir a Medo ou Intimidação.
+
+@@ 10 titulo
+Bom Senso
+
+@@ 11 par
+**3 Pontos de Traço** O personagem tem um bom juízo inato, que o livra dos desastres bobos da vida. Sempre que o personagem estiver prestes a tomar uma decisão objetivamente ruim, o Mestre deve intervir para que ele repense.
+
+@@ 12 titulo
+Senso de Direção
+
+@@ 13 par
+**1 Ponto de Traço** O personagem tem bom senso de direção e sempre acha o norte ao ar livre. Além disso, pode rolar de novo um teste de Navegação fracassado por Descanso Longo.
+
+@@ 14 titulo
+Primeira Impressão
+
+@@ 15 par
+**1 Ponto de Traço** O personagem causa boa impressão e ganha bônus de +10 em todo teste de Personalidade ao conhecer alguém novo.
+
+@@ 16 titulo
+Jeito com Animais
+
+@@ 17 par
+**2 Pontos de Traço** O personagem tem afinidade com animais e ganha bônus de +10 nos testes de Ofício: Trato com Animais, Montaria ou Sobrevivência para treinar ou acalmar um animal.
+
+@@ 18 titulo
+Tolerante à Dor
+
+@@ 19 par
+**3 Pontos de Traço** O personagem tem um limiar alto para a dor e ganha +10 nos Testes de Choque. Além disso, sofre -10 dos efeitos passivos dos ferimentos, no lugar dos -20 normais.
+
+@@ 20 titulo
+Memória Perfeita
+
+@@ 21 par
+**3 Pontos de Traço** O personagem tem memória perfeita: nunca precisa rolar nada para lembrar algo que viu ou ouviu e ganha +1 GS bônus em todo teste de Conhecimento bem-sucedido.
+
+@@ 22 titulo
+Inimigo Predileto
+
+@@ 23 par
+**1 Ponto de Traço (Personagem) / 3 Pontos de Traço (Facção)** O personagem guarda rancor de um personagem ou de uma facção específica. Ganha +10 em todo teste que cause dano direto ao inimigo predileto, inclusive ações de Conjurar Magia, ataques corpo a corpo e à distância e outras formas traiçoeiras de dano.
+
+@@ 24 titulo
+Consciência Situacional
+
+@@ 25 par
+**2 Pontos de Traço** O personagem tem atenção aguçada ao ambiente e pode ignorar modificadores negativos de Percepção por estar distraído, mas não por pouca luz ou por condições do ambiente.
+
+@@ 26 titulo
+Escorregadio
+
+@@ 27 par
+**3 Pontos de Traço** O personagem é especialmente flexível e ganha +10 nos testes de Acrobacia que envolvem flexibilidade, além de poder fazer a Ação Secundária Resistir usando Acrobacia.
+
+@@ 28 titulo
+Percepção de Ameaças
+
+@@ 29 par
+**3 Pontos de Traço** O personagem tem um sexto sentido para o perigo. Sempre que for Surpreendido, pode rolar Iniciativa no lugar, mas sofre -20 em todas as reações não defensivas na primeira Rodada de combate.

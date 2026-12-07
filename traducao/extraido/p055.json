@@ -1,0 +1,766 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    54.00001525878906,
+    179.1197967529297,
+    76.86001586914062
+   ]
+  ],
+  "en": "Character Traits",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    95.91300201416016,
+    299.70947265625,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7450256347656,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7420654296875,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7275085449219,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.8272705078125,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.8916931152344,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    287.9076843261719,
+    187.8939971923828
+   ]
+  ],
+  "en": "During character creation, players may take certain traits to add flavor to their characters. A character is not required to take any traits, but they are recommended. Traits are chosen from a preset list. Each trait has an associated **Trait Point** cost or bonus. Character Traits with positive effects (Listed here as Positive Traits) incur Trait Point costs, while traits with negative effects (Listed here as Negative Traits) provide Trait Point bonuses.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    199.91299438476562,
+    299.77276611328125,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    297.0000305175781,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.7283630371094,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.9095764160156,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7348937988281,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.5140380859375,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.7569274902344,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    142.9947967529297,
+    304.8940124511719
+   ]
+  ],
+  "en": "In Character Creation, player characters start with 1 Trait Point. Then, **players may purchase up to 5 Character Traits** by purchasing any combination of Negative and Positive Traits. After Character Creation is completed, all remaining Trait Points are then lost. However, this is not the end-all be-all for Character Traits; GMs may determine that, given some series of events or some level of character growth, a player character might lose a trait and/or gain another.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    312.9360046386719,
+    125.35041046142578,
+    331.2239990234375
+   ]
+  ],
+  "en": "Positive Traits",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    329.9129943847656,
+    299.78546142578125,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    201.81178283691406,
+    356.8940124511719
+   ]
+  ],
+  "en": "Characters can spend Trait Points in exchange for gaining one or more of the following positive traits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    368.3919982910156,
+    83.18399810791016,
+    382.3840026855469
+   ]
+  ],
+  "en": "Attractive",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    382.1109924316406,
+    96.48790740966797,
+    395.3219909667969
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.5555114746094,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.9568176269531,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    75.86400604248047,
+    434.8940124511719
+   ]
+  ],
+  "en": "**2 Trait Points** The character is attractive. They gain a +10 bonus to any Personality test where their beauty plays a major role in the outcome.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    446.3919982910156,
+    63.228004455566406,
+    460.3840026855469
+   ]
+  ],
+  "en": "Brave",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    460.1109924316406,
+    96.48790740966797,
+    473.3219909667969
+   ],
+   [
+    36.0,
+    472.9129943847656,
+    299.8151550292969,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    296.9881286621094,
+    499.8940124511719
+   ]
+  ],
+  "en": "**3 Trait Points** The character is lionhearted and does not scare easily. They gain a +20 bonus on Willpower tests to resist Fear or Intimidation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    511.3919982910156,
+    111.7800064086914,
+    525.3839721679688
+   ]
+  ],
+  "en": "Common Sense",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    525.1110229492188,
+    96.48790740966797,
+    538.322021484375
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.7799987792969,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    299.4544372558594,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.499755859375,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    213.61476135253906,
+    590.8939819335938
+   ]
+  ],
+  "en": "**3 Trait Points** The character has innately good judgement, allowing them to avoid the simple disasters in life. Any time the character is about to make an objectively bad decision, the GM should intervene to prompt the character to reassess things.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    602.3920288085938,
+    112.656005859375,
+    616.3839721679688
+   ]
+  ],
+  "en": "Direction Sense",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    616.1110229492188,
+    92.5499038696289,
+    629.322021484375
+   ],
+   [
+    36.0,
+    628.9130249023438,
+    299.88543701171875,
+    642.8939819335938
+   ],
+   [
+    36.0,
+    641.9130249023438,
+    299.5094299316406,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    181.6267852783203,
+    668.8939819335938
+   ]
+  ],
+  "en": "**1 Trait Point** The character has a good sense of direction, and can always find north when outdoors. Additionally, the character can reroll one failed Navigate test per Long Rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    680.3920288085938,
+    113.052001953125,
+    694.3839721679688
+   ]
+  ],
+  "en": "First Impression",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    694.1110229492188,
+    92.5499038696289,
+    707.322021484375
+   ],
+   [
+    36.0,
+    706.9130249023438,
+    299.8993835449219,
+    720.8939819335938
+   ],
+   [
+    36.0,
+    719.9130249023438,
+    275.53265380859375,
+    733.8939819335938
+   ]
+  ],
+  "en": "**1 Trait Point** The character makes a good impression and gains a +10 bonus on any Personality test when first meeting someone new.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    56.391998291015625,
+    410.50799560546875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Good With Animals",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    70.11100006103516,
+    375.4878845214844,
+    83.3219985961914
+   ],
+   [
+    315.0,
+    82.91300201416016,
+    578.7289428710938,
+    96.89399719238281
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.6329956054688,
+    109.89399719238281
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    417.1240539550781,
+    122.89399719238281
+   ]
+  ],
+  "en": "**2 Trait Points** The character has an affinity for animals and gains a +10 bonus on any Profession: Animal Handling, Ride, or Survival tests to train or calm an animal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    134.39199829101562,
+    375.7680358886719,
+    148.38400268554688
+   ]
+  ],
+  "en": "Pain Tolerant",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    148.11099243164062,
+    375.4878845214844,
+    161.32200622558594
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.8077392578125,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.7680053710938,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    458.9680480957031,
+    200.8939971923828
+   ]
+  ],
+  "en": "**3 Trait Points** The character has a high threshold for pain and gains a + 10 to Shock Tests. They also suffer -10 from the passive effects of wounds rather than the usual -20.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    212.39199829101562,
+    392.85479736328125,
+    226.38400268554688
+   ]
+  ],
+  "en": "Perfect Memory",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    226.11099243164062,
+    375.4878845214844,
+    239.32200622558594
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    578.8123168945312,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    578.7935791015625,
+    265.8940124511719
+   ],
+   [
+    315.0,
+    264.9129943847656,
+    576.0549926757812,
+    278.8940124511719
+   ]
+  ],
+  "en": "**3 Trait Points** The character is are blessed with flawless memory, and never need any kind of roll to remember anything they have seen or heard, and gain +1 bonus DoS on any successful Lore tests they make.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    290.3919982910156,
+    394.0067443847656,
+    304.3840026855469
+   ]
+  ],
+  "en": "Preferred Enemy",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    304.1109924316406,
+    539.0886840820312,
+    317.3219909667969
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    578.69775390625,
+    330.8940124511719
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    578.7459106445312,
+    343.8940124511719
+   ],
+   [
+    315.0,
+    342.9129943847656,
+    578.7349853515625,
+    356.8940124511719
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    576.0301513671875,
+    369.8940124511719
+   ]
+  ],
+  "en": "**1 Trait Point (Character) / 3 Trait Points (Faction)** The character holds a grudge for a specific character or faction. The character gains a +10 on any tests made that bring direct harm to their preferred enemy, including Cast Magic actions, melee and ranged attacks, and other insidious means of harm.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    381.3919982910156,
+    420.2760314941406,
+    395.3840026855469
+   ]
+  ],
+  "en": "Situational Awareness",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    395.1109924316406,
+    375.4878845214844,
+    408.3219909667969
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.950927734375,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    578.796875,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    546.6799926757812,
+    447.8940124511719
+   ]
+  ],
+  "en": "**2 Trait Points** The character is hyper-aware of their surroundings, and can ignore any negative modifiers to Perception for being distracted, but not for poor lighting or environmental conditions.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    459.3919982910156,
+    354.86279296875,
+    473.3840026855469
+   ]
+  ],
+  "en": "Slippery",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    473.1109924316406,
+    375.4878845214844,
+    486.3219909667969
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.8460693359375,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.7108764648438,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    418.54193115234375,
+    525.8939819335938
+   ]
+  ],
+  "en": "**3 Trait Points** The character is especially flexible and gains a +10 on Acrobatics tests involving flexibility, and can perform the Resist Secondary Action using Acrobatics.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    537.3920288085938,
+    400.7879943847656,
+    551.3839721679688
+   ]
+  ],
+  "en": "Threat Awareness",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    551.1110229492188,
+    375.4878845214844,
+    564.322021484375
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    578.5324096679688,
+    577.8939819335938
+   ],
+   [
+    315.0,
+    576.9130249023438,
+    578.794921875,
+    590.8939819335938
+   ],
+   [
+    315.0,
+    589.9130249023438,
+    576.043212890625,
+    603.8939819335938
+   ]
+  ],
+  "en": "**3 Trait Points** The character has a sixth sense for danger. Any time the character is Surprised, they can choose to roll Initiative instead, but takes a -20 on all non-defensive reactions in the first Round of combat.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ }
+]

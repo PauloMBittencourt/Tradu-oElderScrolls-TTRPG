@@ -1,0 +1,730 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    56.913002014160156,
+    299.7230224609375,
+    70.89399719238281
+   ],
+   [
+    36.0,
+    69.91300201416016,
+    299.87872314453125,
+    83.89399719238281
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    299.837646484375,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    208.7098846435547,
+    109.89399719238281
+   ]
+  ],
+  "en": "Raleth, Ralis, Ravam, Ravyn, Revus, Revyn, Rirns, Romlyn, Saden, Sarthis, Savos, Servos, Sevan, Slitter, Sondas, Talvas, Talvur, Taron, Teldryn, Tolendos, Tythis, Ulves, Ulyn, Valin, Vals, Vanryth, Vendil, Veren, Wyndelius.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    121.91300201416016,
+    299.7457275390625,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7768249511719,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.4967041015625,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.927001953125,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.6048278808594,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    171.00186157226562,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Female Names:** Adosi, Alves, Arvena, Boderi, Bralsa, Davela, Dervera, Dovesi, Dralora, Drarana, Dredena, Falanu, Gadeneri, Glistel, Llathasa, Llensi, Llevana, Malyani, Melisi, Mensa, Mirili, Mivryna, Myvryna, Nardhil, Norasa, Noveni, Ralsa, Relmyna, Satha, Saveri, Tadrose, Tanasa, Tilse, Tivela, Tolisi, Tolvasa, Ulene, Undena, Uravasa, Urnsi.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    212.39199829101562,
+    111.2280044555664,
+    226.38400268554688
+   ]
+  ],
+  "en": "Imperial Names",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    225.91299438476562,
+    299.8959045410156,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.6755676269531,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7748718261719,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.777099609375,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.8052673339844,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.76788330078125,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.73712158203125,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.7683410644531,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    217.89488220214844,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Male Names:** Adonato, Adventus, Aerin, Agrius, Alethius, Aquillius, Aventus, Bassianus, Caius, Calixto, Cicero, Constantius, Corpulus, Crescius, Dexion, Dirge, Ennodius, Falx, Florentius, Gaius, Gallus, Gavros, Gian, Leontius, Lucan, Mallus, Marcurio, Maro, Metilius, Noster, Orthus, Paratus, Pavo, Plautis, Proventus, Quentin, Quintus, Reburrus, Rexus, Rogatus, Salvianus, Samuel, Septimus, Sergius, Severio, Silus, Sorex, Sulla, Tacitus, Taurinus, Telrav, Terek, Titus, Tyranus, Vantus, Varnius, Venarus, Verulus, Xander.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    355.9129943847656,
+    299.640625,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.7305603027344,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.6935119628906,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.69281005859375,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.81640625,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.8343505859375,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.7261657714844,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    299.480224609375,
+    460.8940124511719
+   ],
+   [
+    36.0,
+    459.9129943847656,
+    260.18878173828125,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Female Names:** Aia, Ariela, Arnora, Arriana, Astia, Astinia, Augusta, Aviera, Avresa, Britta, Bronsila, Buntara, Caelia, Caldana, Cargas, Carmana, Casta, Caula, Ciirta, Dumania, Dynari, Erina, Etira, Faustina, Gruiand, Herminia, Isa, Ita, Janonia, Jantus, Jastia, Jastira, Javolia, Julitta, Lenka, Lucina, Lyra, Marana, Mariana, Marlena, Martina, Millona, Narina, Naspia, Perennia, Pista, Praxedes, Rena, Renee, Restita, Romana, Rona, Rosentia, Rusia, Salonia, Schlera, Selena, Sibylla, Silana, Simplicia, Tertia, Una, Viera, Vilena, Vinicia, Ysabel.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    485.3919982910156,
+    102.95999145507812,
+    499.3840026855469
+   ]
+  ],
+  "en": "Khajiit Names",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    498.9129943847656,
+    299.65692138671875,
+    512.8939819335938
+   ],
+   [
+    36.0,
+    511.9129943847656,
+    299.7085876464844,
+    525.8939819335938
+   ],
+   [
+    36.0,
+    524.9130249023438,
+    299.79217529296875,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.8465270996094,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    299.8315124511719,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.6398010253906,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    299.8028869628906,
+    590.8939819335938
+   ],
+   [
+    36.0,
+    589.9130249023438,
+    299.9207763671875,
+    603.8939819335938
+   ],
+   [
+    36.0,
+    602.9130249023438,
+    299.72454833984375,
+    616.8939819335938
+   ],
+   [
+    36.0,
+    615.9130249023438,
+    230.41067504882812,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Male Names:** Baadargo, Dro’Barri, Dro’farahn, Dro’Qanar, Dro’Sakhar, Dro’Shavir, Dro’Tasarr, Dro’Zah, Dro’Zaymar, Dro’zharim, Dro’Zhirr, J’Dato, J’Dhannar, J’Hanir, J’Jarsha, J’Jazha, J’Kara, Jobasha, Jodhur, Jo’Ren-Dar, Joshur, Jo’ThriDar, J’Raksa, J’Rasha, J’Saddha, J’Zamha, J’Zhirr, Ma’Dara, M’Aiq, Ma’Jidarr, Ma’Khar, Ma’Zahn, M’nashi, M’Shan, Qa’Dar, Ra’Karim, Ra’Kothre, Ra’Mhirr, Ra’Sava, Ra’Tesh, Ra’Virr, Ra’Zahr, Ra’Zhid, Ri’Darsha, Ri’Dumiwa, Ri’Shajirr, Ri’Vassa, Ri’Zaadha, S’Bakha, Sholani, S’Radirr, S’Rava, S’Raverr, S’Renji, S’Vandra, S’virr, Thengil, Urjorad, Wadarkhu.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    641.9130249023438,
+    299.8011474609375,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    299.7359313964844,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    299.55780029296875,
+    681.8939819335938
+   ],
+   [
+    36.0,
+    680.9130249023438,
+    299.7601318359375,
+    694.8939819335938
+   ],
+   [
+    36.0,
+    693.9130249023438,
+    299.7061767578125,
+    707.8939819335938
+   ],
+   [
+    36.0,
+    706.9130249023438,
+    299.89794921875,
+    720.8939819335938
+   ],
+   [
+    36.0,
+    719.9130249023438,
+    299.84649658203125,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Female Names:** Abanji, Adanja, Addhiranirr, Adharanji, Affri, Ahdahni, Ahdni, Ahdri, Ahjara, Ahnarra, Ahnassi, Ahndahra, Ahnia, Ahnisa, Ahzini, Aina, Ajira, Anjari, Arabhi, Aravi, Ashidasha, Bahdahna, Bahdrashi, Baissa, Bhusari, Chirranirr, Dahleena, Dahnara, Ekapi, Harassa, Habasi, Idhassi, Inerri, Inorra, Kaasha, Khamuzi, Khazura, Khinjarsi, Kiseena, Kishni, Kisimba, Kisisa, Nisaba, Rabinna, Shaba, Shivani, Shotherra,",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    56.913002014160156,
+    578.7945556640625,
+    70.89399719238281
+   ],
+   [
+    315.0,
+    69.91300201416016,
+    491.9107971191406,
+    83.89399719238281
+   ]
+  ],
+  "en": "Shunari, Tsabhi, Tsajadhi, Tsalani, Tsani, Tsiya, Tsrazami, Ubaasi, Udarra, Unjara, Vanjirra, Zahraji.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    95.39199829101562,
+    376.27197265625,
+    109.38400268554688
+   ]
+  ],
+  "en": "Nord Names",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    108.91300201416016,
+    578.5802001953125,
+    122.89399719238281
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    578.7491455078125,
+    135.8939971923828
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    578.6071166992188,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    578.7949829101562,
+    161.8939971923828
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.926513671875,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.773193359375,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    578.8401489257812,
+    200.8939971923828
+   ],
+   [
+    315.0,
+    199.91299438476562,
+    578.5540771484375,
+    213.8939971923828
+   ],
+   [
+    315.0,
+    212.91299438476562,
+    578.5086059570312,
+    226.8939971923828
+   ],
+   [
+    315.0,
+    225.91299438476562,
+    578.6766357421875,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    421.7220458984375,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Male Names:** Agarmir, Agnar, Algot, Arctus, Beirir, Bittneld, Bjalfi, Burd, Carsten, Eitar, Erich, Esbern, Fafnir, Fjotreid, Geimund, Gromm, Gukimir, Gunder, Gundlar, Hafid, Hamlof, Hans, Havilstein, Heinrich, Henrik, Hil, Hjar, Hlofgar, Holger, Honmund, Horkvir, Hridi, Hrol, Irroke, Iver, Jayred, Jesper, Jofnhild, Jollring, Jorck, Jorundr, Kalthar, Keld, Larthjar, Logvaar, Lorenz, Lorkmir, Lynch, Manheim, Mogens, Msirae, Nels, Newheim, Niels, Olav, Olfand, Ongar, Orgnolf, Ortis, Regner, Reistr, Rolgarel, Roliand, Snar, Sten, Storn, Styrbjorn, Tolgan, Torbal, Torolf, Tove, Ulfgar, Valdemar, Vidkun, Vigge, Wilhelm, Wrath, Yngvar.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    264.9129943847656,
+    578.7041625976562,
+    278.8940124511719
+   ],
+   [
+    315.0,
+    277.9129943847656,
+    578.6983032226562,
+    291.8940124511719
+   ],
+   [
+    315.0,
+    290.9129943847656,
+    578.6784057617188,
+    304.8940124511719
+   ],
+   [
+    315.0,
+    303.9129943847656,
+    578.7277221679688,
+    317.8940124511719
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    578.7779541015625,
+    330.8940124511719
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    578.9773559570312,
+    343.8940124511719
+   ],
+   [
+    315.0,
+    342.9129943847656,
+    578.8757934570312,
+    356.8940124511719
+   ],
+   [
+    315.0,
+    355.9129943847656,
+    379.1289367675781,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Female Names:** Aeta, Aldi, Anja, Aumsi, Barri, Bergljot, Brasteir, Eigma, Eiruki, Ekkhi, Erna, Eydis, Fryfnhild, Fryssa, Greidil, Grerid, Haema, Heddvild, Helga, Hidar, Hjotra, Holmgeira, Horski, Hreirek, Hroa, Hrordis, Hyring, Igna, Ilfhild, Imsin, Ingokning, Jolding, Kar, Kili, Kjolver, Kolfinna, Lisaa, Merta, Mette, Olfeigr, Ondi, Rangela, Ringvild, Risi, Rostlogi, Runa, Siri, Sottilde, Svenja, Thalestris, Thunmund, Ulfrun, Ursine, Val, Vori, Ygfa.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    381.3919982910156,
+    392.19598388671875,
+    395.3840026855469
+   ]
+  ],
+  "en": "Orsimer Names",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    394.9129943847656,
+    578.6058959960938,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.6027221679688,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    578.710205078125,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    578.9054565429688,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    578.813232421875,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    578.8898315429688,
+    473.8940124511719
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    399.4569396972656,
+    486.8940124511719
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.647216796875,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.7566528320312,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    578.8119506835938,
+    525.8939819335938
+   ],
+   [
+    315.0,
+    524.9130249023438,
+    578.9216918945312,
+    538.8939819335938
+   ],
+   [
+    315.0,
+    537.9130249023438,
+    578.841064453125,
+    551.8939819335938
+   ],
+   [
+    315.0,
+    550.9130249023438,
+    578.7240600585938,
+    564.8939819335938
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    525.5379028320312,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Male Names:** Agronak, Bat, Bazur, Brugo, Bogrum, Brag, Brokil, Bugak, Buramog, Burz, Dubok, Dul, Dulfish, Dulphumph, Dumag, Gaturn, Ghola, Ghorub, Gogron, Gorgo, Graklak, Graman, Grommok, Gul, Hanz, Krognak, Kurdan, Kurz, Lum, Lumdum, Luronk, Magra, Magub, Maknok, Mug, Orok, Rugdumph, Shagol, Shagrol, Shobob, Shum, Ulmug, Urbul, Urul, Ushnar, Uzul. **Female Names:** Agrob, Badbog, Bashuk, Bogdub, Bugdurash, Bula, Bulak, Bulfim, Bum, Burub, Burzob, Dura, Durgat, Durz, Gashnakh, Ghob, Glasha, Glob, Gluronk, Gonk, Grat, Grazob, Gulfim, Kharzug, Lagakh, Lambug, Lazgar, Mogak, Morn, Murob, Murzush, Nargol, Orbul, Ragash, Rolfish, Rulfim, Shadbak, Shagar, Shagdub, Sharn, Sharog, Shelur, Sloomalah, Uloth, Ulumpha, Urzoth, Urzul, Ushug, Yazgash.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    589.3920288085938,
+    397.83477783203125,
+    603.3839721679688
+   ]
+  ],
+  "en": "Redguard Names",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    602.9130249023438,
+    578.8493041992188,
+    616.8939819335938
+   ],
+   [
+    315.0,
+    615.9130249023438,
+    578.7879028320312,
+    629.8939819335938
+   ],
+   [
+    315.0,
+    628.9130249023438,
+    578.7774047851562,
+    642.8939819335938
+   ],
+   [
+    315.0,
+    641.9130249023438,
+    517.848876953125,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Male Names:** Ahtar, Alesan, Amren, Ataf, Avidius, Azzada, Azzadal, Baral, Brenuin, Endon, Ennis, Falion, Fihada, Firir, Haldyn, Isran, Jawanan, Kayd, Kematu, Mani, Maramal, Namasur, Nazeem, Nazir, Razelan, Shadr, Talib.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    667.9130249023438,
+    578.8591918945312,
+    681.8939819335938
+   ],
+   [
+    315.0,
+    680.9130249023438,
+    578.833251953125,
+    694.8939819335938
+   ],
+   [
+    315.0,
+    693.9130249023438,
+    578.8821411132812,
+    707.8939819335938
+   ],
+   [
+    315.0,
+    706.9130249023438,
+    438.2308044433594,
+    720.8939819335938
+   ]
+  ],
+  "en": "**Female Names:** Adara, Ahlam, Anwen, Atmah, Braith, Eriana, Faleen, Iman, Jayri, Jonna, Kerah, Lu’ah, Niyya, Ramati, Rayya, Rochelle, Saadia, Saffir, Saliah, Salma, Sayma, Seren, Sudi, Tonilia, Umana, Yisra, Zaria.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

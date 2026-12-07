@@ -1,0 +1,677 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    235.4073028564453,
+    55.84600067138672,
+    375.02728271484375,
+    88.63200378417969
+   ]
+  ],
+  "en": "Introduction",
+  "tam": 26.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    171.56199645996094,
+    95.91300201416016,
+    437.334228515625,
+    109.71800231933594
+   ]
+  ],
+  "en": "*“Go ye now in peace. Let thy fate be written in the Elder Scrolls...”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.20800018310547,
+    129.93264770507812,
+    65.59149169921875,
+    168.8351593017578
+   ],
+   [
+    65.59120178222656,
+    134.91299438476562,
+    299.5218505859375,
+    148.8939971923828
+   ],
+   [
+    65.59120178222656,
+    147.91299438476562,
+    299.807373046875,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    296.8218078613281,
+    174.8939971923828
+   ]
+  ],
+  "en": "Welcome to the Unofficial Elder Scrolls Role-playing Game! Known as the UESRPG for short, this is a fan made role-playing game designed for play in the Elder Scrolls setting.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    186.39199829101562,
+    74.9520034790039,
+    200.38400268554688
+   ]
+  ],
+  "en": "Purpose",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    199.91299438476562,
+    299.9172058105469,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    296.7908630371094,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    296.9822692871094,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.70245361328125,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7139587402344,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.70599365234375,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    146.57089233398438,
+    291.8940124511719
+   ]
+  ],
+  "en": "Rather than attempting to focus on a particular era or region within the greater Elder Scrolls setting, we have chosen to take a “toolbox” approach. This means that instead of using a specific story, location, time, or place as the focus of the game, we have provided a set of tools to allow players and their game master (GM) to work together to create their own adventures in the world of the Elder Scrolls.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    303.9129943847656,
+    299.7337646484375,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.4949951171875,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.6671142578125,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.75689697265625,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.9270324707031,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.7525329589844,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.7359619140625,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.7161560058594,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    297.0068359375,
+    421.8940124511719
+   ]
+  ],
+  "en": "We’ve provided you with rules and content, but it’s up to each group to decide how to use it all. In many other role-playing games, the players are agents of some group or organization with an explicit mission. However, the UESRPG provides no such context, simply existing to give you the tools you need to create the story you want. Admittedly we have had to do some framing: we assume that most campaigns will take place in Tamriel, probably during the third or fourth eras. But there is no reason that you cannot explore other parts of the setting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    433.3919982910156,
+    176.3880157470703,
+    447.3840026855469
+   ]
+  ],
+  "en": "What’s New in Third Edition?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    446.9129943847656,
+    297.0000915527344,
+    460.8940124511719
+   ],
+   [
+    36.0,
+    459.9129943847656,
+    299.7239074707031,
+    473.8940124511719
+   ],
+   [
+    36.0,
+    472.9129943847656,
+    299.5859069824219,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    225.7169647216797,
+    499.8940124511719
+   ]
+  ],
+  "en": "Third edition has been our opportunity to polish and streamline all of the cool, but awkwardly-executed ideas from second edition. You’ll find the game is simpler, more streamlined, better balanced, and generally easier to understand.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    511.3919982910156,
+    152.57762145996094,
+    525.3839721679688
+   ]
+  ],
+  "en": "Lore, Design, and Canon",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    524.9130249023438,
+    299.87054443359375,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.7637939453125,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    297.0000915527344,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.7458801269531,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    299.794677734375,
+    590.8939819335938
+   ],
+   [
+    36.0,
+    589.9130249023438,
+    111.8109130859375,
+    603.8939819335938
+   ]
+  ],
+  "en": "The guiding principle of all our design decisions has always been the spirit of Elder Scrolls lore. Due to the nature of video games as a medium there are a number of holes in our knowledge about the setting. Unfortunately there is no official Elder Scrolls role-playing game and so most of those holes will remain, officially, unfilled.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    615.9130249023438,
+    299.7689514160156,
+    629.8939819335938
+   ],
+   [
+    36.0,
+    628.9130249023438,
+    299.750244140625,
+    642.8939819335938
+   ],
+   [
+    36.0,
+    641.9130249023438,
+    299.7635192871094,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    299.55010986328125,
+    668.8939819335938
+   ],
+   [
+    36.0,
+    667.9130249023438,
+    299.5528564453125,
+    681.8939819335938
+   ],
+   [
+    36.0,
+    680.9130249023438,
+    299.5030212402344,
+    694.8939819335938
+   ],
+   [
+    36.0,
+    693.9130249023438,
+    299.54888916015625,
+    707.8939819335938
+   ],
+   [
+    36.0,
+    706.9130249023438,
+    299.8717041015625,
+    720.8939819335938
+   ],
+   [
+    36.0,
+    719.9130249023438,
+    299.60040283203125,
+    733.8939819335938
+   ]
+  ],
+  "en": "Because of this, and because of the level of detailed knowledge required to create a role-playing game for a specific setting, we have had to build our own interpretation of the Elder Scrolls. Conflicting game mechanics, contradictory lore, and differences in themes and presentation are all obstacles to any unified vision of the setting. We have had to make many tough choices about how we want things to work in “our” Elder Scrolls, and you may disagree with some of our decisions. That’s okay; just understand that everything in the game is the way it is for a specific reason.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    108.91312408447266,
+    409.9553527832031,
+    122.71812438964844
+   ]
+  ],
+  "en": "*The Elder Scrolls: Arena*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    134.91299438476562,
+    578.79150390625,
+    148.8939971923828
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    576.0001220703125,
+    161.8939971923828
+   ],
+   [
+    315.0,
+    160.91299438476562,
+    578.7681274414062,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    578.8414916992188,
+    187.8939971923828
+   ],
+   [
+    315.0,
+    186.91299438476562,
+    530.6298217773438,
+    200.8939971923828
+   ]
+  ],
+  "en": "With that in mind, it is also worth noting that “canon” in this setting is a rather fuzzy concept. We have tried to build an interpretation of the setting that is generally agreeable. Fortunately it should be quite simple for one to expand or alter the game to fit their own vision of the Elder Scrolls universe.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    212.39199829101562,
+    391.00799560546875,
+    226.38400268554688
+   ]
+  ],
+  "en": "Using this Book",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    225.91299438476562,
+    576.0001220703125,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    578.8416137695312,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    578.7469482421875,
+    265.8940124511719
+   ],
+   [
+    315.0,
+    264.9129943847656,
+    383.2660217285156,
+    278.8940124511719
+   ]
+  ],
+  "en": "This book contains all the information needed to create characters, and role-play in the Elder Scrolls setting. It includes all of the mechanics of the game, and is intended for use by players and GMs alike.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0,
+    304.8299865722656,
+    430.3088073730469,
+    317.5400085449219
+   ],
+   [
+    333.0,
+    317.8299865722656,
+    560.1770629882812,
+    330.5400085449219
+   ],
+   [
+    333.0,
+    330.8299865722656,
+    554.2590942382812,
+    343.5400085449219
+   ],
+   [
+    333.0,
+    343.8299865722656,
+    556.0866088867188,
+    356.5400085449219
+   ],
+   [
+    333.0,
+    356.8299865722656,
+    560.5199584960938,
+    369.5400085449219
+   ],
+   [
+    333.0,
+    369.8299865722656,
+    552.7169189453125,
+    382.5400085449219
+   ],
+   [
+    333.0,
+    382.8299865722656,
+    551.0570068359375,
+    395.5400085449219
+   ]
+  ],
+  "en": "**On Roleplaying Games** This rulebook assumes that the reader is familiar with how role-playing games work, including concepts such as: the distinction between players and Game Masters, the difference between PCs and NPCs, and basic dice mechanics. If you are not, we recommend you do some cursory online research before proceeding, or ask your GM to help you.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    420.9129943847656,
+    578.7031860351562,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    578.75732421875,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    578.7827758789062,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    552.376708984375,
+    473.8940124511719
+   ]
+  ],
+  "en": "But the UESRPG is not just one book! Three books make up the core of the game: this book, the {GM Handbook}, and the {Player Handbook}. These books offer optional rules, additional character choices, and advice for both players and GMs.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    485.9129943847656,
+    578.8928833007812,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.725341796875,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    578.6932983398438,
+    525.8939819335938
+   ],
+   [
+    315.0,
+    524.9130249023438,
+    578.753173828125,
+    538.8939819335938
+   ],
+   [
+    315.0,
+    537.9130249023438,
+    578.75537109375,
+    551.8939819335938
+   ],
+   [
+    314.9999084472656,
+    550.9130249023438,
+    578.733642578125,
+    564.8939819335938
+   ],
+   [
+    314.9999084472656,
+    563.9130249023438,
+    370.4942932128906,
+    577.8939819335938
+   ]
+  ],
+  "en": "On top of that we have planned a total of seven supplements to expand upon the core books. These books are entirely content focused, and are packed with rules for monsters, strange magic, and powerful artifacts! These supplements are: {Arcane Arts}, {Planes of Oblivion}, {Tamrielic Artifacts}, {Secrets of the} {Dwemer}, {Inhabitants of Tamriel}, {Heroes of Tamriel}, and {Dark Paths}.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9999084472656,
+    589.9130249023438,
+    578.5629272460938,
+    603.8939819335938
+   ],
+   [
+    314.9999084472656,
+    602.9130249023438,
+    578.8650512695312,
+    616.8939819335938
+   ],
+   [
+    314.9999084472656,
+    615.9130249023438,
+    578.7638549804688,
+    629.8939819335938
+   ],
+   [
+    314.9999084472656,
+    628.9130249023438,
+    578.5555419921875,
+    642.8939819335938
+   ],
+   [
+    314.9999084472656,
+    641.9130249023438,
+    509.103759765625,
+    655.8939819335938
+   ]
+  ],
+  "en": "Finally, because we plan on consistently updating and expanding the game, your feedback is critical in helping to make it the best it can be. Drop by our file/link compendium if you want to find the latest version, have questions, or want to get involved. Thanks for your support, and enjoy the game!",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    495.0148620605469,
+    667.9130249023438,
+    516.4098510742188,
+    681.8939819335938
+   ]
+  ],
+  "en": "Seht",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

@@ -1,0 +1,252 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    57.111000061035156,
+    85.52090454101562,
+    70.3219985961914
+   ],
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.97705078125,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.725830078125,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.40435791015625,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.1903991699219,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.5523681640625,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    299.6234436035156,
+    148.8939971923828
+   ],
+   [
+    36.277198791503906,
+    147.91299438476562,
+    299.5482177734375,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    299.3170166015625,
+    174.8939971923828
+   ],
+   [
+    36.45539855957031,
+    173.91299438476562,
+    142.7143096923828,
+    187.8939971923828
+   ]
+  ],
+  "en": "**Mara’s Gift** This character can speak the word of the divines for an hour in order to remove a single wound and all of its effects (not including lost limbs) **from themselves**. This also restores an amount of HP equal to the amount of damage dealt to cause the wound. The character may choose to burn 2d6 Luck in order to allow this power to also restore lost limbs. The character must remain still for the entire duration while they perform the ritual. This power can only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    200.11099243164062,
+    96.94880676269531,
+    213.32200622558594
+   ],
+   [
+    34.95830154418945,
+    212.91299438476562,
+    301.41131591796875,
+    226.8939971923828
+   ],
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.79193115234375,
+    239.8939971923828
+   ],
+   [
+    35.81740188598633,
+    238.91299438476562,
+    299.2013854980469,
+    252.8939971923828
+   ],
+   [
+    35.58530044555664,
+    251.91299438476562,
+    299.5788879394531,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.1893005371094,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    299.119384765625,
+    291.8940124511719
+   ],
+   [
+    36.277198791503906,
+    290.9129943847656,
+    299.3190002441406,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.245361328125,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.8063659667969,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    158.65110778808594,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Moonshadow** The character possesses a simple form of innate shadow magic. This power may be activated once a day with the use of the Cast Magic action. The character becomes Invisible for 18 seconds (3 rounds). The character may spend a Luck point, or burn one Luck, to extend this duration by one round (this may be done as many times as the character desires). This invisibility is broken if the character makes an attack, after which it reforms at the beginning of the next round as long as there is 1 round of duration left. This power may only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    57.111000061035156,
+    384.23065185546875,
+    70.3219985961914
+   ],
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.5084228515625,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.304443359375,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    578.3973388671875,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    578.1893920898438,
+    122.89399719238281
+   ],
+   [
+    315.189208984375,
+    121.91300201416016,
+    526.9579467773438,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Treasure Seeker** The character has a knack for finding treasure and overcoming the obstacles that protect it. At any time the character can choose to reroll a failed Subterfuge test made to pick a lock or disarm a trap, but only once for a given test. This power may only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.45330810546875,
+    148.11099243164062,
+    352.5451965332031,
+    161.32200622558594
+   ],
+   [
+    314.85040283203125,
+    160.91299438476562,
+    578.3511962890625,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.8385009765625,
+    187.8939971923828
+   ],
+   [
+    314.5072021484375,
+    186.91299438476562,
+    578.2105712890625,
+    200.8939971923828
+   ],
+   [
+    315.0076904296875,
+    199.91299438476562,
+    578.1762084960938,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.37744140625,
+    226.8939971923828
+   ],
+   [
+    315.2221984863281,
+    225.91299438476562,
+    578.0355224609375,
+    239.8939971923828
+   ],
+   [
+    315.189208984375,
+    238.91299438476562,
+    482.4421081542969,
+    252.8939971923828
+   ]
+  ],
+  "en": "**War Cry** Nords are able to call on a very simple form of the Thu’um and harness it to frighten their enemies in battle. As a Primary Action, they put forth a mighty war cry that forces all enemies who hear it to make a Panic (+30) test. If a character passes this test, they are immune to the effects of this power for the remainder of the encounter. This power may only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

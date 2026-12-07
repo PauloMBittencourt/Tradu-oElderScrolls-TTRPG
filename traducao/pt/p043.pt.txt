@@ -1,0 +1,23 @@
+@@ 1 titulo
+Raças Expandidas
+
+@@ 2 par
+Esta seção traz regras para outras raças jogáveis. Algumas servem para qualquer campanha; outras só cabem em certas aventuras. **Ao escolher uma raça desta seção, consulte sempre o Mestre primeiro.** Dependendo de quando e onde a campanha se passa, o Mestre pode proibir algumas ou todas essas raças na criação de personagem. A seção de cada raça traz algumas dicas para ajudar você e o Mestre a decidir se aquele tipo de personagem é adequado.
+
+@@ 3 titulo
+As Proto-Raças
+
+@@ 4 par
+Entre os Aldmer, os Atmoranos, os Nedes, os Chimer e outros, há várias raças que podem ser classificadas como “proto-raças”: ancestrais de um ou mais povos “modernos” de Tamriel. Muito do que sabemos sobre elas vem de mitos e lendas preservados pelos seus descendentes e, por isso, não pode ser levado ao pé da letra. Por outro lado, o cenário de The Elder Scrolls é um lugar estranho, e na maioria das vezes os mitos têm um fundo de verdade. Por isso, decidimos deixar que cada grupo decida qual interpretação combina mais com a sua campanha. A nossa recomendação geral é usar a raça moderna correspondente como modelo para os predecessores (Nórdicos para os Atmoranos, Altmer para os Aldmer etc.), com os ajustes adequados. Grupos que preferem uma visão mais poderosa das raças ancestrais de Tamriel podem acrescentar pontos e traços à vontade, enquanto grupos que buscam um jogo mais pé no chão devem se virar muito bem com as raças do Livro Básico.
+
+@@ 5 titulo
+Ayleids
+
+@@ 6 par
+Os Ayleids descendiam dos Aldmer que emigraram para Cyrodília (vindos das Ilhas do Solstício). Em certa época, controlaram toda a atual Província Imperial de Cyrodília e escravizaram as populações nativas cyrodílicas e nórdicas. Esses escravos eram usados de várias formas: para construir e manter estradas e templos e para drenar campos. Dizem até que alguns Ayleids torturavam escravos por diversão. Durante a Rebelião dos Escravos de 1E 242, o vizinho reino humano de Orlacéu ajudou os parentes escravizados no Império Ayleid, o que contribuiu para a derrubada dos Ayleids pela Rainha Escrava Alessia e pelos seus partidários e para a passagem do poder dos Mer aos Homens em Tamriel.
+
+@@ 7 par
+Parece também que a rebelião de Alessia coincidiu com uma guerra civil no Império Ayleid, que levou muitos senhores ayleids rebeldes a se unirem a ela e a ajudá-la. Embora os Ayleids ainda continuassem presentes em Cyrodília por várias centenas de anos, nunca mais foram uma grande potência militar ou política. Esse evento marcou o início do Período Ayleid Tardio. A sua maior fortaleza, a Torre de Ouro Branco, foi transformada no Palácio Imperial por Alessia e seus descendentes, e assim continua até hoje. Os últimos Ayleids que se opunham a Alessia resistiram numa aldeia perto da atual Bravil, e as forças de Alessia, lideradas por Bravillius Tasus, precisaram de quatro tentativas para derrotá-los.
+
+@@ 8 par
+Em 1E 393, a Ordem Alessiana saqueou o antigo templo ayleid de Malada, na tentativa de erradicar toda presença élfica de Cyrodília.

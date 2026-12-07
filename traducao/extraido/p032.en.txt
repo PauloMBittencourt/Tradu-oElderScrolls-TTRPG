@@ -1,0 +1,53 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Dunmer
+
+@@ 9 par
+The Dunmer (or Dark Elves, as they are also known) are a race of xenophobic Mer native to the province of Morrowind, a land dominated by a wasteland of dust and fire. Like other elves, the Dunmer were originally from the Summerset Isles; however, they are descended from the Chimer, a tribe of Aldmeri exiles who fled Summerset to worship the Daedra, whom they title “Our Stronger, Better Ancestors”. An agile and graceful people, the Dunmer use their natural magical and physical abilities to their advantage in combat. Physically their swordsmanship rivals that of the Redguards of Hammerfell, while their natural affinity for Destruction magic is rivaled only by their distant cousins in the Summerset Isles.
+
+@@ 10 par
+Dunmer society is divided into two distinct areas: the more civilized Great Houses and the nomadic Ashlanders. The Great Houses of Morrowind behave more like nations than states, divided as they are by both culture and politics. The only things which unite the Great Houses are the temple and an almost universal distaste for outlanders.
+
+@@ 11 par
+By contrast to the more civilized and political Great Houses, Ashlander society is more tribal-oriented and nomadic. The Ashlanders split from the society of the Great Houses over the validity of the Temple’s doctrine, a conflict which has divided the two sectors of Dunmer society ever since. Those who have met the Ashlanders describe them as ferocious, chitin-armored savages who are wary of strangers; however, beneath the xenophobic surface of Ashlander society lies a deeply spiritual and disciplined lifestyle, a vital key to the survival of the nomads in the harsh land of Morrowind.
+
+@@ 12 centro
+**Dunmer Characteristic Baseline**
+
+@@ 13 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 14 item
+**Resistance (Fire, 3):** This character reduces all incoming fire damage by 3 and gains a +30 bonus to tests made to resist non-damaging fire effects.
+
+@@ 15 par
+**Powers** (see the Powers section later in the Chapter)
+
+@@ 16 item
+Ancestor Guardian
+
+@@ 17 par
+**Other**
+
+@@ 18 item
+During character creation, Dunmer characters may choose to begin with either the Destruction skill or the Necromancy skill trained to Novice rank for free.

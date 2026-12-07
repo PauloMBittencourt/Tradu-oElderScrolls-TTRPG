@@ -1,0 +1,95 @@
+@@ 1 titulo
+O Mago
+
+@@ 2 par
+*“O Mago é uma Constelação Guardiã cuja Estação é a Mão da Chuva, quando os homens usaram a magicka pela primeira vez. As suas Regidas são o Aprendiz, o Golem e o Ritual. Os nascidos sob o Mago têm mais magicka e talento para todo tipo de conjuração, mas muitas vezes são arrogantes e distraídos.”*
+
+@@ 3 item
+Os nascidos sob o signo do **Mago** ganham o traço Poço de Poder (10).
+
+@@ 4 item
+**Mago Amaldiçoado:** ganha Poço de Poder (25) no lugar, mas perde 5 de Percepção, de Força ou de Personalidade (escolha uma).
+
+@@ 5 titulo
+O Aprendiz
+
+@@ 6 par
+*“A Estação do Aprendiz é o Auge do Sol. Os nascidos sob o signo do aprendiz têm afinidade especial com todo tipo de magia, mas também são mais vulneráveis a ela.”*
+
+@@ 7 item
+Os nascidos sob o signo do **Aprendiz** ganham os traços Poço de Poder (25) e Fraqueza (magia, 2).
+
+@@ 8 item
+**Aprendiz Amaldiçoado:** ganha Poço de Poder (50) e Fraqueza (magia, 3) no lugar.
+
+@@ 9 titulo
+O Atronach
+
+@@ 10 par
+*“O Atronach (muitas vezes chamado de Golem) é uma das Regidas do Mago. A sua estação é o Crepúsculo do Sol. Os nascidos sob este signo são feiticeiros natos, com reservas profundas de magicka, mas não conseguem gerar magicka própria.”*
+
+@@ 11 item
+Os nascidos sob o signo do **Atronach** ganham os traços Poço de Poder (50), Absorção de Feitiço (5) e Magicka Atrofiada.
+
+@@ 12 item
+**Atronach Amaldiçoado:** como acima, mas ganha Poço de Poder (75) no lugar e perde 5 de Agilidade ou de Resistência (escolha uma).
+
+@@ 13 titulo
+O Ritual
+
+@@ 14 par
+*“O Ritual é uma das Regidas do Mago, e a sua Estação é a Estrela da Manhã. Os nascidos sob este signo têm habilidades variadas, conforme os aspectos das luas e dos Divinos.”*
+
+@@ 15 item
+Os nascidos sob o signo do **Ritual** podem ganhar, no começo de cada dia, um dos seguintes poderes: Toque Abençoado, Palavra Abençoada, Dádiva de Mara. Ficam com o poder até o próximo descanso longo, quando podem escolher de novo se quiserem.
+
+@@ 16 item
+**Ritual Amaldiçoado:** ganha todos os poderes de forma permanente, mas perde 5 de Sorte.
+
+@@ 17 titulo
+O Ladrão
+
+@@ 18 par
+*“O Ladrão é a última Constelação Guardiã, e a sua Estação é o mês mais escuro, a Estrela da Tarde. As suas Regidas são a Amante, a Sombra e a Torre. Os nascidos sob o signo do Ladrão em geral não são ladrões, mas se arriscam mais vezes e raramente se machucam. Um dia, porém, a sorte acaba, e eles raramente vivem tanto quanto os nascidos sob outros signos.”*
+
+@@ 19 item
+Os nascidos sob o signo do **Ladrão** rolam um número da sorte extra, que nunca perdem, seja qual for a Sorte.
+
+@@ 20 item
+**Ladrão Amaldiçoado:** como acima, mas a Sorte rolada do personagem passa a ser 50, e ele ganha o poder Sentido de Perigo Akaviri e o traço Sorte se Esgotando. *Não é possível gastar Sorte para escolher este signo. Ele fica disponível como opção para quem tirou o signo do Ladrão na rolagem.*
+
+@@ 21 titulo
+A Amante
+
+@@ 22 par
+*“A Amante é uma das Regidas do Ladrão, e a sua estação é a Aurora do Sol. Os nascidos sob o signo da Amante são graciosos e apaixonados.”*
+
+@@ 23 item
+Os nascidos sob o signo da **Amante** ganham 5 de Agilidade.
+
+@@ 24 item
+**Amante Amaldiçoada:** como acima, mas também ganha 5 de Personalidade e perde 5 de Vontade ou de Força (escolha uma).
+
+@@ 25 titulo
+A Sombra
+
+@@ 26 par
+*“A Estação da Sombra é a Segunda Semente. A Sombra dá aos nascidos sob o seu signo a capacidade de se esconder nas sombras.”*
+
+@@ 27 item
+Os nascidos sob o signo da **Sombra** ganham o poder Sombra da Lua.
+
+@@ 28 item
+**Sombra Amaldiçoada:** como acima, mas também ganha 5 de Percepção e perde 5 de Personalidade ou de Força (escolha uma).
+
+@@ 29 titulo
+A Torre
+
+@@ 30 par
+*“A Torre é uma das Regidas do Ladrão, e a sua Estação é a Geada. Os nascidos sob o signo da Torre têm jeito para achar ouro e abrem fechaduras de todo tipo.”*
+
+@@ 31 item
+Os nascidos sob o signo da **Torre** ganham o poder Caçador de Tesouros e 5 de Percepção.
+
+@@ 32 item
+**Torre Amaldiçoada:** como acima, mas também ganha 5 de Agilidade e perde 5 de Vontade ou de Força (escolha uma).

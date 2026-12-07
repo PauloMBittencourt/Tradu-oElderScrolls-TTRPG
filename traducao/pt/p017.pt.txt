@@ -1,0 +1,185 @@
+@@ 1 celula
+**Raça**
+
+@@ 2 celula
+**Língua**
+
+@@ 3 celula
+**Raça Exótica**
+
+@@ 4 celula
+**Língua**
+
+@@ 5 celula
+Imperial
+
+@@ 6 celula
+Cyrodílico
+
+@@ 7 celula
+Dwemer
+
+@@ 8 celula
+Dwemeris
+
+@@ 9 celula
+Khajiit
+
+@@ 10 celula
+Ta’Agra
+
+@@ 11 celula
+Falmer
+
+@@ 12 celula
+Falmer
+
+@@ 13 celula
+Nórdico
+
+@@ 14 celula
+Nórdico
+
+@@ 15 celula
+Daedra
+
+@@ 16 celula
+Daédrico
+
+@@ 17 celula
+Altmer
+
+@@ 18 celula
+Aldmeri
+
+@@ 19 celula
+Ayleid
+
+@@ 20 celula
+Ayleidoon
+
+@@ 21 celula
+Argoniano
+
+@@ 22 celula
+Jel
+
+@@ 23 celula
+Dragão
+
+@@ 24 celula
+Dovahzul
+
+@@ 25 celula
+Dunmer
+
+@@ 26 celula
+Dunmeri
+
+@@ 27 celula
+Ehlnofey
+
+@@ 28 celula
+Ehlnofex
+
+@@ 29 celula
+Redguard
+
+@@ 30 celula
+Yoku
+
+@@ 31 celula
+Akavir
+
+@@ 32 celula
+Akaviri
+
+@@ 33 celula
+Bosmer
+
+@@ 34 celula
+Bosmeri
+
+@@ 35 celula
+Povo do Alcance
+
+@@ 36 celula
+Língua do Alcance
+
+@@ 37 celula
+Bretão
+
+@@ 38 celula
+Brético
+
+@@ 39 celula
+Orsimer
+
+@@ 40 celula
+Orc
+
+@@ 41 titulo
+Línguas (BIn - 2, no máximo 4)
+
+@@ 42 par
+O atributo Línguas de um personagem é igual ao seu bônus de Inteligência menos dois, no máximo quatro, e indica quantas línguas ele pode saber ao ser criado. Todo personagem começa sabendo Cyrodílico, a língua comum de Tamriel, que não conta entre as línguas deste atributo. Uma língua Exótica conta como 2 línguas. Os jogadores devem consultar o Mestre se escolherem da lista de Línguas Exóticas. O Mestre também pode ampliar a lista para se adequar ao cenário do seu jogo.
+
+@@ 43 centro
+**Línguas**
+
+@@ 44 par
+**Comuns**
+
+@@ 45 par
+**Nota Importante: as Línguas e o Seu Personagem** De todos os Atributos, Línguas é o mais flexível. Pense nesta fórmula e nesta tabela como ponto de partida; se o resultado precisar de ajustes para combinar com a ideia que você tem do personagem, converse com o Mestre.
+
+@@ 46 par
+Ao longo do jogo, os personagens que quiserem aprender línguas podem fazer isso. Converse com o Mestre sobre como.
+
+@@ 47 titulo
+Iniciativa (BAg + BIn + BPe)
+
+@@ 48 par
+A Iniciativa (IN) de um personagem é usada nas rolagens de iniciativa e é igual à soma dos seus bônus de Agilidade, Inteligência e Percepção. Para mais sobre iniciativa, veja Combate (página 97).
+
+@@ 49 titulo
+Categoria de Tamanho (Padrão por definição)
+
+@@ 50 par
+A Categoria de Tamanho de um personagem reflete o seu tamanho físico e os efeitos disso. Todo personagem mais ou menos do tamanho de um humano é de tamanho Padrão, mas alguns são maiores ou menores. Para mais informações, veja Movimento e Tamanho no Capítulo 5.
+
+@@ 51 titulo
+Deslocamento (BFo + [2 x BAg])
+
+@@ 52 par
+O Deslocamento de um personagem, igual à soma do seu bônus de Força com o dobro do seu bônus de Agilidade, é o seu “orçamento” de movimento em cada rodada de combate. Cada metro que ele anda na rodada sai desse total, e, depois de gastar todo o movimento da rodada, o personagem não pode mais se mover voluntariamente. Para mais informações, veja Movimento e Tamanho no Capítulo 5.
+
+@@ 53 titulo
+Capacidade de Carga ([4 x BFo] + [2 x BRe])
+
+@@ 54 par
+A Capacidade de Carga (CC) de um personagem, igual à soma do dobro do seu bônus de Resistência com o quádruplo do seu bônus de Força, mede quanto peso ele consegue carregar, levantar ou empurrar. Para mais informações, veja Itens e Carga no fim deste capítulo.
+
+@@ 55 titulo
+Pontos de Ação
+
+@@ 56 par
+O máximo de Pontos de Ação (PA) de um personagem define quantas vezes ele pode agir numa rodada de combate. Os PA gastos voltam no começo de cada rodada. Um personagem sempre tem no máximo **3 PA**.
+
+@@ 57 titulo
+Pontos de Sorte (BSo)
+
+@@ 58 par
+O máximo de Pontos de Sorte (PS) de um personagem é igual ao seu Bônus de Sorte. Os PS podem ser gastos em vários efeitos únicos e voltam ao máximo no começo de cada sessão de jogo. Para mais informações, veja Sorte mais adiante neste capítulo.
+
+@@ 59 titulo
+Números da Sorte e do Azar
+
+@@ 60 par
+Um personagem tem uma quantidade de Números da Sorte igual ao seu bônus de Sorte e uma quantidade de Números do Azar igual a cinco menos o seu bônus de Sorte. Esses números definem quando ele tem sucesso ou fracasso crítico e são sorteados na criação do personagem. Se o bônus de Sorte de um personagem cair um ou mais pontos, transforme um ou mais dos seus Números da Sorte (o jogador escolhe quais) em Números do Azar, para que o total de números continue o mesmo. Veja Sucessos e Fracassos Críticos.
+
+@@ 61 titulo
+Pontos de Experiência
+
+@@ 62 par
+A quantidade atual de Pontos de Experiência (XP) do personagem, que cresce ao longo da campanha, pode ser gasta em avanços. Veja Avanço do Personagem no fim deste capítulo.

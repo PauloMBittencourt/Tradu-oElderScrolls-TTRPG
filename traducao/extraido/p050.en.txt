@@ -1,0 +1,95 @@
+@@ 1 titulo
+The Mage
+
+@@ 2 par
+*“The Mage is a Guardian Constellation whose Season is Rain’s Hand when magicka was first used by men. His Charges are the Apprentice, the Golem, and the Ritual. Those born under the Mage have more magicka and talent for all kinds of spellcasting, but are often arrogant and absent-minded.”*
+
+@@ 3 item
+Those born under the sign of the **Mage** gain the Power Well (10) trait.
+
+@@ 4 item
+**Star-Cursed Mage:** Gain Power Well (25) instead, but lose 5 Perception, Strength, or Personality (pick one).
+
+@@ 5 titulo
+The Apprentice
+
+@@ 6 par
+*“The Apprentice’s Season is Sun’s Height. Those born under the sign of the apprentice have a special affinity for magick of all kinds, but are more vulnerable to magick as well.”*
+
+@@ 7 item
+Those born under the sign of the **Apprentice** gain the Power Well (25) trait and the Weakness (magic, 2) trait.
+
+@@ 8 item
+**Star-Cursed Apprentice:** Gain Power Well (50) and Weakness (magic, 3) instead.
+
+@@ 9 titulo
+The Atronach
+
+@@ 10 par
+*“The Atronach (often called the Golem) is one of the Mage’s Charges. Its season is Sun’s Dusk. Those born under this sign are natural sorcerers with deep reserves of magicka, but they cannot generate magicka of their own.”*
+
+@@ 11 item
+Those born under the sign of the **Atronach** gain the Power Well (50) trait, the Spell Absorption (5) trait, and the Stunted Magicka trait.
+
+@@ 12 item
+**Star-Cursed Atronach:** As above, but gain Power Well (75) instead and lose 5 Agility or Endurance (pick one).
+
+@@ 13 titulo
+The Ritual
+
+@@ 14 par
+*“The Ritual is one of the Mage’s Charges and its Season is Morning Star. Those born under this sign have a variety of abilities depending on the aspects of the moons and the Divines.”*
+
+@@ 15 item
+Those born under the sign of the **Ritual** may choose to gain one of the following powers at the beginning of each day: Blessed Touch, Blessed Word, Mara’s Gift. They have this power until their next long rest, when they can make another choice if they wish.
+
+@@ 16 item
+**Star-Cursed Ritual:** Instead gain all the powers permanently, but lose 5 luck.
+
+@@ 17 titulo
+The Thief
+
+@@ 18 par
+*“The Thief is the last Guardian Constellation, and her Season is the darkest month of Evening Star. Her Charges are the Lover, the Shadow, and the Tower. Those born under the sign of the Thief are not typically thieves, though they take risks more often and only rarely come to harm. They will run out of luck eventually, however, and rarely live as long as those born under other signs.”*
+
+@@ 19 item
+Those born under the sign of the **Thief** roll an extra lucky number that they never lose regardless of their Luck score.
+
+@@ 20 item
+**Star-Cursed Thief:** As above, but the character replaces their rolled Luck score with 50, gains the Akaviri Danger- Sense power, and the Running Out of Luck trait. *Characters cannot spend Luck to choose this birth-sign. Instead, it is available as a choice for any character who naturally rolled the Thief sign.*
+
+@@ 21 titulo
+The Lover
+
+@@ 22 par
+*“The Lover is one of the Thief’s Charges and her season is Sun’s Dawn. Those born under the sign of the Lover are graceful and passionate.”*
+
+@@ 23 item
+Those born under the sign of the **Lover** gain 5 Agility.
+
+@@ 24 item
+**Star-Cursed Lover:** As above, but also gain 5 Personality and lose 5 Willpower or Strength (choose one).
+
+@@ 25 titulo
+The Shadow
+
+@@ 26 par
+*“The Shadow’s Season is Second Seed. The Shadow grants those born under her sign the ability to hide in shadows.”*
+
+@@ 27 item
+Those born under the sign of the **Shadow** gain the Moonshadow power.
+
+@@ 28 item
+**Star-Cursed Shadow:** As above, but also gain 5 Perception and lose 5 Personality or Strength (pick one).
+
+@@ 29 titulo
+The Tower
+
+@@ 30 par
+*“The Tower is one of the Thief’s Charges and its Season is Frostfall. Those born under the sign of the Tower have a knack for finding gold and can open locks of all kinds.”*
+
+@@ 31 item
+Those born under the sign of the **Tower** gain the Treasure Seeker power and 5 Perception.
+
+@@ 32 item
+**Star-Cursed Tower:** As above, but also gain 5 Agility and lose 5 Willpower or Strength (pick one).

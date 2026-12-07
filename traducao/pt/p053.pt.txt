@@ -1,0 +1,65 @@
+@@ 1 titulo
+Preencha a Ficha
+
+@@ 2 par
+Depois de fechar os atributos e comprar o equipamento, termine de preencher a ficha, anotando o que ainda falta. Não esqueça os aspectos relevantes do estado do personagem, como o que vem do equipamento, da magia e do nível de carga (considerando tudo o que o personagem vai carregar).
+
+@@ 3 titulo
+Dê Corpo ao Personagem
+
+@@ 4 par
+Por mais tempo que gastemos com eles, os números da ficha não são tudo. Boa parte da graça de um RPG é criar um personagem que pareça parte crível do seu mundo, mas muitas vezes é difícil saber por onde começar. Você pode dedicar a isso o tempo que quiser antes do jogo, mas é sempre bom pensar pelo menos um pouco. Estas são algumas perguntas a considerar ao montar qualquer personagem:
+
+@@ 5 titulo
+De Onde Você Vem?
+
+@@ 6 par
+Esta é uma pergunta crucial, ainda mais num mundo complexo e dividido como Nirn. Você nasceu na terra natal da sua raça? Como o personagem vê o lugar onde nasceu? Como foi tratado lá? Preferia ter nascido em outro lugar? Como os outros o veem por causa da sua origem?
+
+@@ 7 titulo
+Como É a Sua Família?
+
+@@ 8 par
+Você é filho único ou tem irmãos? Qual é o seu lugar na família? É o mais velho e herdeiro aparente, ou a ovelha negra deserdada? Os seus pais ainda estão vivos? Se não, como morreram?
+
+@@ 9 titulo
+Qual É a Sua Classe Social?
+
+@@ 10 par
+Quem é da classe alta parece ter todas as vantagens, mas muitas vezes os maiores heróis vêm dos lugares mais humildes. De que parte da sociedade vieram os seus pais? Eles saíram da pobreza? Ainda estão nela? Ou a sua família nobre está falida e à beira da ruína? Como isso influenciou a sua vida e os seus objetivos? Como você vê isso?
+
+@@ 11 titulo
+Por que Você Está Aqui Agora?
+
+@@ 12 par
+O que você fazia antes de chegar ao lugar onde está (ou ao grupo, se for o caso) e por que parou? O que viu na vida de aventureiro?
+
+@@ 13 titulo
+Quão Religioso Você É?
+
+@@ 14 par
+Tamriel é um lugar onde os deuses muitas vezes andam entre os mortais, mas nem todos merecem culto. Quão devoto você é? Teve alguma experiência religiosa importante na vida? Ou acha que os deuses o abandonaram?
+
+@@ 15 titulo
+Quem São Seus Melhores Amigos e Piores Inimigos?
+
+@@ 16 par
+Tirando a possibilidade de os outros PJs entrarem nessas categorias, quem na sua vida você chamaria de melhor amigo ou de pior inimigo? O que aconteceu para que fosse assim? Onde eles estão agora? Você quer revê-los?
+
+@@ 17 titulo
+Quais São Seus Bens Mais Preciosos?
+
+@@ 18 par
+Você tem algum item de valor sentimental? Algo herdado da família, de um amigo ou de um mentor? Pense também em coisas importantes que já perdeu e que faria qualquer coisa para recuperar.
+
+@@ 19 titulo
+A Quem Você É Leal?
+
+@@ 20 par
+Solitários de verdade são raros: Tamriel pode ser um lugar perigoso sem aliados. Há pessoas ou organizações às quais você é leal? O que fizeram para merecer essa lealdade?
+
+@@ 21 par
+*“Sim. Você está em Morrowind. Não sei por que está aqui. Nem por que foi solto da prisão e mandado para cá. Mas a sua autorização vem diretamente do próprio Imperador Uriel Septim VII. E não preciso saber mais que isso. Quando sair deste escritório, você é um homem livre.”*
+
+@@ 22 centro
+*Sellus Gravius, The Elder Scrolls III: Morrowind*

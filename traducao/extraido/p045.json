@@ -1,0 +1,513 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    476.2599182128906,
+    79.49999237060547,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    476.2599182128906,
+    112.95020294189453,
+    488.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    476.2599182128906,
+    141.08509826660156,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    476.2599182128906,
+    172.66009521484375,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    476.2599182128906,
+    204.97500610351562,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    476.2599182128906,
+    235.1501007080078,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    476.2599182128906,
+    265.88006591796875,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    92.78400421142578,
+    84.2239990234375
+   ]
+  ],
+  "en": "Dwemer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.8808898925781,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.84619140625,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.9282531738281,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7953796386719,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.5933532714844,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.7250061035156,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.64404296875,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7678527832031,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.6057434082031,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.6353759765625,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.7469787597656,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.8935241699219,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.8369445800781,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.9718322753906,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    66.06300354003906,
+    278.8940124511719
+   ]
+  ],
+  "en": "The Dwemer, the “people of the deep”, are a fabled “Lost Race” of Mer from Dwemereth, which mostly consisted of modern-day Morrowind, where they are believed to have been the most prolific, though they also had a strong presence in Hammerfell, High Rock, and Skyrim. Meric races use the term “Dwemer”, which translates to “Deep-Elves” or “Deep Folk”. Men commonly refer to them as Dwarves. The early history of the Dwemer is still clouded in mystery. There is no known story of their dissociation from the Aldmer, which must have occurred very early in Tamrielic history, as their society bore few correlations with that of the Altmer besides some similar legal principles. The Dwemer built elaborate underground cities near and beneath mountain ranges, including the Velothi Mountains and Red Mountain, and in the mountains of the isle Stros M’Kai.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    290.9129943847656,
+    299.84197998046875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.6802062988281,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.8852844238281,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.78802490234375,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.9508972167969,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.9818420410156,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    255.77667236328125,
+    382.8940124511719
+   ]
+  ],
+  "en": "Many misconceptions about them have abounded for centuries: scholars long thought that most Dwemer ruins which dotted Tamriel outside Morrowind were mere outposts and that there were few significant Dwemer settlements elsewhere until 1E 420. Their society consisted of free-thinking yet reclusive clans devoted to the secrets of science, engineering, and the arcane until they mysteriously disappeared around 1E 700.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    394.3919982910156,
+    164.46002197265625,
+    408.3840026855469
+   ]
+  ],
+  "en": "Dwemer Player Characters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    407.9129943847656,
+    299.7469787597656,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.93243408203125,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.7586669921875,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    113.95591735839844,
+    460.8940124511719
+   ]
+  ],
+  "en": "Below are the rules for creating Dwemer characters. Assuming you have the permission of your GM, treat the Dwemer just as you would any other race and follow the usual steps for character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    101.29100036621094,
+    461.010009765625,
+    231.71002197265625,
+    473.0199890136719
+   ]
+  ],
+  "en": "**Dwemer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    511.9129943847656,
+    271.1121520996094,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Traits (**simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    525.1110229492188,
+    120.77889251708984,
+    538.322021484375
+   ]
+  ],
+  "en": "**Power Well (5)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    537.9130249023438,
+    299.6241149902344,
+    551.8939819335938
+   ],
+   [
+    54.0,
+    550.9130249023438,
+    299.7117004394531,
+    564.8939819335938
+   ],
+   [
+    54.0,
+    563.9130249023438,
+    299.84503173828125,
+    577.8939819335938
+   ],
+   [
+    54.0,
+    576.9130249023438,
+    95.19500732421875,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Weakness (Frost, 1):** The character increases all incoming frost damage by 1 after mitigation, and suffers a -10 penalty tests made to resist non-damaging frost effects. This trait can stack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    602.9130249023438,
+    256.41693115234375,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Powers** (see the Powers section later in the Chapter)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    615.9130249023438,
+    104.7079086303711,
+    629.8939819335938
+   ]
+  ],
+  "en": "The Calling",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    642.1110229492188,
+    62.87300109863281,
+    655.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    654.9130249023438,
+    299.7272033691406,
+    668.8939819335938
+   ],
+   [
+    54.0,
+    667.9130249023438,
+    186.84591674804688,
+    681.8939819335938
+   ]
+  ],
+  "en": "Dwemer characters suffer a -10 penalty to Survival skill tests made while above ground.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    680.9130249023438,
+    299.71112060546875,
+    694.8939819335938
+   ],
+   [
+    54.0,
+    693.9130249023438,
+    297.1197509765625,
+    707.8939819335938
+   ]
+  ],
+  "en": "During character creation, Dwemer characters may choose to begin with the Logic skill trained to Novice rank for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ }
+]

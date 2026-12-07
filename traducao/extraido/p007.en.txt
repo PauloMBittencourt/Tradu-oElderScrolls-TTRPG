@@ -1,0 +1,95 @@
+@@ 1 titulo
+Chapter 1: Getting Started
+
+@@ 2 titulo
+Core Mechanics
+
+@@ 3 par
+Making Tests Degrees of Success and Failure Difficulty & Modifiers Critical Successes & Failures Types of Tests Characteristic & Skill Tests
+
+@@ 4 titulo
+Defining a Character
+
+@@ 5 par
+Characteristics Attributes Skills Talents Traits Magic
+
+@@ 6 titulo
+Stamina
+
+@@ 7 par
+Stamina Points Spending Stamina
+
+@@ 8 titulo
+Luck
+
+@@ 9 par
+Spending Luck Points Luck Tests Burning Luck
+
+@@ 10 titulo
+Rest & Travel
+
+@@ 11 par
+Rest Travel
+
+@@ 12 titulo
+Items & Encumbrance
+
+@@ 13 titulo
+Character Advancement
+
+@@ 14 titulo
+Chapter 2: Character Creation
+
+@@ 15 titulo
+Optimizing Characters
+
+@@ 16 titulo
+Core Races
+
+@@ 17 par
+Altmer Argonian Bosmer Breton Dunmer Imperial Khajiit Nord Orsimer Redguard
+
+@@ 18 titulo
+Core Racial Variants
+
+@@ 19 par
+Bosmer: Unglamoured Breton or Nord: Reachmen Dunmer: Ashlanders Redguard: Crowns and Forebears
+
+@@ 20 titulo
+Khajiit Furstocks
+
+@@ 21 par
+Alfiq Cathay Ohmes Ohmes-Raht Dagi-Raht Pahmar Senche Tojay
+
+@@ 22 titulo
+Expanded Races
+
+@@ 23 par
+The Proto-Races Ayleids Dwemer Falmer Maormer Sload
+
+@@ 24 titulo
+Generate Characteristics
+
+@@ 25 centro
+Rolling Characteristic Scores
+
+@@ 26 titulo
+Determine Birthsign
+
+@@ 27 par
+The Warrior The Mage The Thief
+
+@@ 28 titulo
+Spend XP
+
+@@ 29 titulo
+Finishing Touches
+
+@@ 30 par
+Calculate Attributes Generate Lucky Numbers Purchase Gear & Equipment Fill Out Your Character Sheet Flesh Out Your Character Bonds
+
+@@ 31 titulo
+Character Traits
+
+@@ 32 par
+Positive Traits Negative Traits

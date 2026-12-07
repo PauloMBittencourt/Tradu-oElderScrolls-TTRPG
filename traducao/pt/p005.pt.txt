@@ -1,0 +1,41 @@
+@@ 1 titulo
+Adendo da Versão 4
+
+@@ 2 par
+Para preservar a intenção e a visão registradas dos designers e colaboradores originais do UESRPG 3e, decidimos manter intacta a introdução de Seht do lançamento original do Livro Básico. O leitor atento vai notar, porém, que algumas coisas mudaram desde que ela foi escrita e que nem todos os suplementos listados ali chegaram a ver a luz do dia.
+
+@@ 3 titulo
+Uma Breve História da 3ª Edição
+
+@@ 4 par
+Nas entranhas da internet, perdido no drive de alguém, um tomo lendário foi desenterrado: a primeira versão do UESRPG 3e. Quando saiu, essa primeira versão não estava à altura, e a equipe da 3e logo começou a atualizar as regras, lançando por fim a 3e v2.
+
+@@ 5 par
+Quando a 3e v2 saiu, as regras de Conjuração (para muitos, uma escola de magia essencial em The Elder Scrolls) ainda não estavam incluídas. Elas ficaram planejadas para um suplemento de expansão futuro. Mesmo com essa lacuna, as regras da v2 foram bem recebidas pela comunidade.
+
+@@ 6 par
+Com o tempo, várias formações da equipe do UESRPG 3e lançaram um grande número de suplementos: {Secrets of the Dwemer}, {Tamrielic Artifacts}, {The Book of Circles}, {The Player’s Handbook}, {The Scroll of Beasts}, {The Scroll of Oblivion}, {The Scroll of People}, {The Scroll of Thu’um}, {The Scroll of Undeath} e {Wonders of the Ayleids}. Esses suplementos expandiram o Livro Básico com regras de Conjuração e Necromancia, regras para raças novas, o conceito de Avanços de Elite, lore e bestiários para o Mestre, e muito mais.
+
+@@ 7 par
+Depois de um tempo, StarryCharlotte assumiu o esforço hercúleo de atualizar o Livro Básico e preencher boa parte do conteúdo que faltava, além de tentar com bravura enxugar e equilibrar o sistema na 3ª versão do Livro Básico. Infelizmente, muitas dessas mudanças dividiram a comunidade, abrindo um racha entre quem preferia a v2 e quem preferia a v3. Muitos novatos se viram perdidos num mar de confusão e dúvida na hora de escolher qual versão do livro básico mestrar ou jogar.
+
+@@ 8 par
+A comunidade conviveu com esse racha por mais um ano, mais ou menos, até que Anon133 lançou The Black Book of Apocrypha. O livro buscava acrescentar material e resolver problemas que Anon133 e os principais colaboradores do Black Book consideravam contrários à visão e ao design originais do UESRPG 3e.
+
+@@ 9 par
+O livro fez muito para aproximar os dois lados da comunidade, mas infelizmente o racha não sarou por completo. Ainda havia quem achasse que o Black Book não resolvia de todo os problemas da v3, ou quem simplesmente preferisse a simplicidade da v2 com os suplementos a ter de usar o Black Book para remendar os seus jogos na v3.
+
+@@ 10 par
+Essa divisão durou mais alguns anos, até que Greybard e a equipe principal da v4 assumiram a tarefa de uma quarta versão, com o objetivo de oferecer uma visão unificada do UESRPG 3e que satisfizesse os dois lados do debate v2/v3. As últimas versões da v4 foram promissoras nesse esforço, mas só o lançamento da versão final deste livro vai dizer se a comunidade se unirá em torno das regras da v4.
+
+@@ 11 titulo
+A Visão da v4
+
+@@ 12 par
+A intenção desta versão do UESRPG 3e é voltar à visão original dos Designers Principais, incorporando os aspectos bem recebidos da v3 e as lições aprendidas em muitos anos de jogo.
+
+@@ 13 par
+Como parte desse esforço, a equipe também decidiu reunir as regras espalhadas pelos 10 suplementos em 3 livros completos, para facilitar a consulta. O {Rules Compendium} reuniria todas as regras dessas fontes relevantes para o jogo a cada momento, para jogadores e Mestres; o {Inhabitants of Tamriel} reuniria os Perfis de PdM dos suplementos; e o {Tamrielic Artifacts} cumpriria o seu propósito original de catálogo das relíquias, artefatos e outros objetos místicos do sistema.
+
+@@ 14 par
+Para alcançar esse objetivo, Eygrima traçou um plano geral, que Greybard e a equipe da v4 executaram em detalhe: usando a v2 e a sua errata como base, eles incorporariam as mudanças do Black Book, dos vários suplementos e as mudanças bem vistas da v3, algumas delas incluídas como regras opcionais nesta versão.

@@ -1,0 +1,266 @@
+@@ 1 celula
+**Perícia**
+
+@@ 2 celula
+**Características Regentes**
+
+@@ 3 celula
+Acrobacia
+
+@@ 4 celula
+Força, Agilidade
+
+@@ 5 celula
+Alquimia
+
+@@ 6 celula
+Inteligência
+
+@@ 7 celula
+Alteração
+
+@@ 8 celula
+Vontade
+
+@@ 9 celula
+Atletismo
+
+@@ 10 celula
+Força, Resistência
+
+@@ 11 celula
+Estilo de Combate [Campo]
+
+@@ 12 celula
+Força, Agilidade
+
+@@ 13 celula
+Comando
+
+@@ 14 celula
+Personalidade
+
+@@ 15 celula
+Comércio
+
+@@ 16 celula
+Inteligência, Personalidade
+
+@@ 17 celula
+Conjuração
+
+@@ 18 celula
+Vontade
+
+@@ 19 celula
+Enganação
+
+@@ 20 celula
+Inteligência, Personalidade
+
+@@ 21 celula
+Destruição
+
+@@ 22 celula
+Vontade
+
+@@ 23 celula
+Encantamento
+
+@@ 24 celula
+Inteligência
+
+@@ 25 celula
+Esquiva
+
+@@ 26 celula
+Agilidade
+
+@@ 27 celula
+Ilusão
+
+@@ 28 celula
+Vontade
+
+@@ 29 celula
+Investigação
+
+@@ 30 celula
+Inteligência, Percepção
+
+@@ 31 celula
+Lógica
+
+@@ 32 celula
+Inteligência, Percepção
+
+@@ 33 celula
+Conhecimento
+
+@@ 34 celula
+Inteligência
+
+@@ 35 celula
+Misticismo
+
+@@ 36 celula
+Vontade
+
+@@ 37 celula
+Navegação
+
+@@ 38 celula
+Inteligência, Percepção
+
+@@ 39 celula
+Necromancia
+
+@@ 40 celula
+Inteligência
+
+@@ 41 celula
+Observação
+
+@@ 42 celula
+Percepção
+
+@@ 43 celula
+Persuasão
+
+@@ 44 celula
+Força, Personalidade
+
+@@ 45 celula
+Ofício [Campo]
+
+@@ 46 celula
+(Varia)
+
+@@ 47 celula
+Restauração
+
+@@ 48 celula
+Vontade
+
+@@ 49 celula
+Montaria
+
+@@ 50 celula
+Agilidade
+
+@@ 51 celula
+Furtividade
+
+@@ 52 celula
+Agilidade, Percepção
+
+@@ 53 celula
+Subterfúgio
+
+@@ 54 celula
+Agilidade, Inteligência
+
+@@ 55 celula
+Sobrevivência
+
+@@ 56 celula
+Inteligência, Percepção
+
+@@ 57 celula
+**Grau de Perícia (Valor) (Bônus)**
+
+@@ 58 celula
+**Equivale a**
+
+@@ 59 celula
+(Destreinado) (-20)
+
+@@ 60 celula
+Nenhum conhecimento.
+
+@@ 61 celula
+Novato (0) (+0)
+
+@@ 62 celula
+Conhecimento rudimentar.
+
+@@ 63 celula
+Aprendiz (1) (+10)
+
+@@ 64 celula
+Proficiência básica.
+
+@@ 65 celula
+Adepto (3) (+30)
+
+@@ 66 celula
+treinamento.
+
+@@ 67 celula
+Perito (4) (+40)
+
+@@ 68 celula
+Capacidade de profissional.
+
+@@ 69 celula
+Mestre (5) (+50)
+
+@@ 70 celula
+Domínio completo.
+
+@@ 71 titulo
+Perícias
+
+@@ 72 par
+As {Perícias} de um personagem são um conjunto de categorias, cada uma com o seu grau, que refletem a capacidade do personagem de realizar certas ações. Os graus refletem a experiência, o treinamento e a capacidade geral do personagem nessas ações. Uma perícia pode ser treinada ou destreinada. Cada perícia treinada tem um {Grau de Perícia}, com valor de 0 a 5, que indica o quanto o personagem domina a perícia. Cada perícia tem uma ou mais {Características Regentes}: as características que representam as diferentes formas de usar uma mesma perícia.
+
+@@ 73 centro
+**Perícias**
+
+@@ 74 centro
+Força, Inteligência,
+
+@@ 75 centro
+**Graus de Perícia**
+
+@@ 76 centro
+Experiência prática e/ou
+
+@@ 77 par
+Oficial (2) (+20)
+
+@@ 78 centro
+algum treinamento profissional.
+
+@@ 79 centro
+Muita experiência ou
+
+@@ 80 par
+Ao fazer um teste de perícia, o personagem soma à característica base um bônus igual a +10 vezes o seu grau na perícia (de +0 em Novato [grau 0] até +50 em Mestre [grau 5]). Em geral o jogador escolhe qual característica usar como base, mas o Mestre pode exigir uma específica se achar que a situação pede. Se o personagem tentar usar uma perícia em que não é treinado, o teste sofre uma penalidade de -20.
+
+@@ 81 titulo
+Especializações
+
+@@ 82 par
+Perícias treinadas também podem ter {Especializações}, que representam áreas de concentração e foco no treinamento e na experiência do personagem com a perícia. Um personagem pode ter tantas especializações quanto o seu grau na perícia. Ao fazer um teste de perícia na área da especialização, o personagem ganha +10 no teste. Um personagem não pode se beneficiar de mais de um bônus de especialização no mesmo teste.
+
+@@ 83 par
+Para mais sobre perícias, veja o Capítulo 3.
+
+@@ 84 titulo
+Talentos
+
+@@ 85 par
+Os {Talentos} de um personagem são as habilidades únicas que ele adquiriu com treinamento ou experiência. Vão de bônus passivos a habilidades ativadas, e podem até mudar como o personagem usa certas perícias. Para mais informações, veja o Capítulo 4: Talentos e Traços.
+
+@@ 86 titulo
+Traços
+
+@@ 87 par
+Os {Traços} de um personagem são regras que refletem fatos naturais sobre ele ou habilidades que possui. Incluem coisas como a capacidade de voar, fraquezas físicas inerentes, traços de personalidade e assim por diante. Para mais informações, veja Traços no Capítulo 4.
+
+@@ 88 titulo
+Magia
+
+@@ 89 par
+A magia de um personagem abrange os feitiços, rituais, poderes e outras habilidades mágicas que ele possui. Para mais informações, veja o Capítulo 6.

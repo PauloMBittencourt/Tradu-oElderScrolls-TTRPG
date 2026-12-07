@@ -1,0 +1,53 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Orsimer
+
+@@ 9 par
+The Orcs, sometimes known as Orsimer, are barbaric tribes found in the north of Tamriel, concentrated in High Rock’s Wrothgarian mountain range and with settlements in High Rock, Skyrim, and Hammerfell. Known for their ugly appearance (including but not limited to green or red skin, prominent tusks, and unusual facial bone structure), propensity for violence, and skill in metalcraft, the Orcs are commonly held to be the least of the races. Although officially accepted as citizens by the Cyrodiilic Empire after the events of the Warp in the West, Tamriel’s populace still holds them in low regard, especially in the northwest. With the few exceptions of those living in cities or camps, most Orcs hail from Orsinium or a Stronghold, where they are raised from birth to defend their clan and family.
+
+@@ 10 par
+Orcs have been bred for centuries to survive harsh conditions and constant assault, and as such have a natural proficiency in hand-to-hand combat. Their sheer physical strength makes them formidable opponents when wearing heavy armor and wielding two-handed weapons, especially when using products of their own design. Most Orcs learn to work metal from a young age, and even those who do not choose the smithing profession have better skill to maintain their equipment. Orcs hailing from wilderness Strongholds are generally more ferocious than their Orsinium cousins, who tend to have more skill as craftsmen.
+
+@@ 11 centro
+**Orsimer Characteristic Baseline**
+
+@@ 12 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 13 item
+**Tough (1):** Increase the character’s Wound Threshold by 1.
+
+@@ 14 item
+**Resilient (3):** Increase the character’s HP maximum by 3.
+
+@@ 15 item
+**Resistance (Magic, 1):** This character reduces all incoming magic damage by 1 and gains a +10 bonus to tests made to resist non-damaging magic effects.
+
+@@ 16 par
+**Other**
+
+@@ 17 item
+During character creation, Orsimer characters may choose to begin with the Profession [Smithing] skill trained to Novice rank for free.
+
+@@ 18 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds, replace the text for the Orsimer’s Tough trait with “Character gains a +10 bonus to Shock Tests”.

@@ -1,0 +1,77 @@
+@@ 1 celula
+**Difficulty**
+
+@@ 2 celula
+**Modifier**
+
+@@ 3 celula
+Effortless
+
+@@ 4 celula
+Simple
+
+@@ 5 celula
+Easy
+
+@@ 6 celula
+Ordinary
+
+@@ 7 celula
+Average
+
+@@ 8 celula
+Challenging
+
+@@ 9 celula
+Difficult
+
+@@ 10 celula
+Hard
+
+@@ 11 celula
+Very Hard
+
+@@ 12 titulo
+Difficulty & Modifiers
+
+@@ 13 par
+Not all tests are created equal! {Modifiers} are adjustments made to a test’s target number (not the roll itself), that make the test easier or harder for a character to pass. {Bonuses} are modifiers that increase the target number and thus make success more likely, while {Penalties} are modifiers that decrease the target number and thus make success less likely. If a test would be subject to more than one modifier, simply add their values together to determine the net modifier for that test.
+
+@@ 14 par
+The {Difficulty} of a test is a modifier applied based on how much more difficult or easy the test becomes due to circumstance. One of the most important jobs of the GM is to determine the difficulty of tests. The test difficulty table below provides guidelines for recommended modifiers given particular levels of difficulty.
+
+@@ 15 par
+Once the difficulty has been decided, apply the modifier to the test’s target number and roll the test against the modified target number. GMs who desire more finesse should not be afraid to assign test difficulty in increments of +/- 5.
+
+@@ 16 par
+*Example: A character attempts to break down a wooden door in a dungeon. The GM decides that this task would be relatively easy compared to breaking down a normal door, as the wood is aged and rotting, and so assigns a difficulty of Easy to this test. They also tell the player which Characteristic or Skill to use to determine the target number (more on this in the Characteristic & Skill Tests section). When making the test, the player would increase their normal target number by 20.*
+
+@@ 17 centro
+**Test Difficulty Levels**
+
+@@ 18 par
+Note that the GM should feel free to impose modifiers on tests beyond +/- 40 if it would be appropriate for the situation. This range is not meant to be limiting, it simply reflects the most common difficulty levels that will likely see use in an average campaign.
+
+@@ 19 titulo
+Critical Successes & Failures
+
+@@ 20 par
+Sometimes a character succeeds or fails a test in particularly spectacular ways. Such dramatic successes, or abysmal failures, are referred to as {Critical Successes} or {Critical Failures}.
+
+@@ 21 par
+A character’s chance of rolling a critical success depends on their five Lucky and Unlucky numbers. A character has a number of {Lucky Numbers} equal to their Luck Bonus (a concept we will explore in Defining a Character), and a number of {Unlucky} {Numbers} equal to five minus their Luck bonus. These numbers are chosen randomly at character creation.
+
+@@ 22 par
+*Example: a character with a Luck bonus of 3 might have 7, 63, and 89 as their Lucky Numbers, and 16 and 44 as their Unlucky Numbers.* If a character rolls one of their Lucky Numbers then the test is considered a critical success (regardless of the target number). On the flip side, if the character rolls one of their Unlucky Numbers then the test is a critical failure (regardless of the target number).
+
+@@ 23 par
+A critical success is a dramatic, stunning success. GMs should reward characters with circumstantially appropriate effects whenever they roll critical successes. Though in the case of particularly difficult (or nigh impossible) tests, a critical success might simply represent the fact that the character managed to succeed “normally” against all odds.
+
+@@ 24 par
+A critical failure is an abysmal, terrible failure. GMs should punish characters with circumstantially appropriate effects whenever they roll critical failures. Though in the case of particularly easy tests, a critical failure might simply represent the fact that the character managed to fail “normally” despite all of their advantages.
+
+@@ 25 par
+In combat, critical successes and failures have specific effects for attack and defense rolls that are further explained in the appropriate section.
+
+@@ 26 par
+**Non-Player Character (NPC) Criticals** Creatures and NPCs do not have Luck like a Player Character does; however, they still have the capacity to critically succeed or fail. Unless specified on the statblock, use the following rules: On a roll of 1-3, the roll is considered a Critical Success. On a roll of 98-100, the roll is considered a Critical Failure.

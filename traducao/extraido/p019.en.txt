@@ -1,0 +1,44 @@
+@@ 1 titulo
+Stamina
+
+@@ 2 par
+Stamina is a unique attribute compared to HP or MP in that it represents the character’s ability to push their physical limits and can be spent for a variety of effects. Stamina is what allows characters to trek for multiple kilometers through difficult terrain, land killing blows, and push themselves to new heights of physical strength and endurance. A character’s Stamina is represented primarily by their {Stamina Points}, which measure how often they can push their limits in this fashion.
+
+@@ 3 titulo
+Stamina Points
+
+@@ 4 par
+A character’s Stamina Point (SP) maximum is equal to their Endurance bonus, though it may be modified in other ways. When a character is below zero SP they have a level of fatigue for each point of Stamina below zero.
+
+@@ 5 par
+**A character may still spend or lose SP even if they have none remaining, but each time they do so they gain a level of fatigue.** This can cause them to eventually exhaust themself and fall unconscious.
+
+@@ 6 titulo
+Regaining SP
+
+@@ 7 par
+A character regains an amount of SP equal to their Endurance bonus after a long rest and regains only 1 SP after a short rest (or removes a level of fatigue).
+
+@@ 8 titulo
+Spending Stamina
+
+@@ 9 par
+A character can choose to spend SP in exchange for a number of effects, though going below 0 SP causes the character to gain a level of fatigue. Characters may spend Stamina for the following effects, but they cannot spend it for more than one effect per character Turn. **A character cannot use both Luck and SP to modify the result of a single test**:
+
+@@ 10 item
+**Physical Exertion (1 SP, spend before test):** Gain a +20 bonus on the next Strength or Endurance based skill or characteristic test (except for Combat Style skill tests).
+
+@@ 11 item
+**Sprint (1 SP, spend before moving):** Modify the character’s Dash action to allow them to move up to twice their speed.
+
+@@ 12 item
+**Power Draw (1 SP):** The character reduces the reload time for the next shot with their current weapon by 1. Reload 0 means the reload is free unless the weapon has a minimum.
+
+@@ 13 item
+**Power Attack (1-3 SP, spend before damage roll):** Increase the damage of a melee or ranged damage roll by twice the stamina points spent to a maximum of 3 for +6 damage.
+
+@@ 14 item
+**Power Block (1 SP, spend after damage roll):** The character doubles the BR of their shield for the purposes of resolving a block. This only modifies the BR of the shield against physical damage, not magical damage types.
+
+@@ 15 item
+**Heroic Action (1 SP):** The character regains a spent AP. This may only be done once per round.

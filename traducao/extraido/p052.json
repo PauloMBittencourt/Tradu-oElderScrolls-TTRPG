@@ -1,0 +1,661 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    381.19000244140625,
+    294.2599182128906,
+    429.9490661621094,
+    306.2698974609375
+   ]
+  ],
+  "en": "**Power Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    442.61041259765625,
+    294.2599182128906,
+    506.7093811035156,
+    306.2698974609375
+   ]
+  ],
+  "en": "**Starting Drakes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    381.19000244140625,
+    309.6841735839844,
+    398.05999755859375,
+    322.3941955566406
+   ]
+  ],
+  "en": "Low",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    381.19000244140625,
+    324.93408203125,
+    414.67999267578125,
+    337.64410400390625
+   ]
+  ],
+  "en": "Medium",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    381.19000244140625,
+    340.1839904785156,
+    401.25,
+    352.8940124511719
+   ]
+  ],
+  "en": "High",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    381.19000244140625,
+    355.43389892578125,
+    421.3589782714844,
+    368.1439208984375
+   ]
+  ],
+  "en": "Legendary",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    446.20550537109375,
+    355.43389892578125,
+    503.114501953125,
+    368.1439208984375
+   ]
+  ],
+  "en": "GM discretion",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    54.00001525878906,
+    183.16940307617188,
+    76.86001586914062
+   ]
+  ],
+  "en": "Finishing Touches",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    95.91300201416016,
+    299.8132019042969,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7234802246094,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    219.8748779296875,
+    135.8939971923828
+   ]
+  ],
+  "en": "You’re almost done! All that’s left is to calculate your attributes, purchase gear, generate lucky numbers, and make any other last minute touches. Then you’ll be ready to go!",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    143.93600463867188,
+    166.77279663085938,
+    162.2239990234375
+   ]
+  ],
+  "en": "Calculate Attributes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    160.91299438476562,
+    299.619384765625,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7227478027344,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    297.0001220703125,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    296.44476318359375,
+    213.8939971923828
+   ]
+  ],
+  "en": "The player should now calculate all their attributes based on the finalized values of their characteristics. Some of these have already been determined. The player should calculate the following attributes and note the values on their character sheet:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    212.91299438476562,
+    257.957763671875,
+    226.8939971923828
+   ]
+  ],
+  "en": "**Health Points (HP):** Endurance / 2 (round up)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    225.91299438476562,
+    233.61489868164062,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Wound Threshold (WT):** EB + SB + WB",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    238.91299438476562,
+    146.10060119628906,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Speed:** SB + [2 x AB]",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    251.91299438476562,
+    218.45689392089844,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Initiative Rating (IR):** AB + IB + PcB",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    264.9129943847656,
+    225.78311157226562,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Carry Rating (CR):** [4 x SB] + [2 x EB]",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    277.9129943847656,
+    205.60928344726562,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Magicka Points (MP):** Intelligence",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    290.9129943847656,
+    163.33670043945312,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Stamina Points (SP):** EB",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    303.9129943847656,
+    149.98251342773438,
+    317.8940124511719
+   ]
+  ],
+  "en": "**Luck Points (LP):** LB",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    316.9129943847656,
+    150.19140625,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Action Points (AP):** 3",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    329.9129943847656,
+    299.7505798339844,
+    343.8940124511719
+   ],
+   [
+    54.0,
+    342.9129943847656,
+    104.42359924316406,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Linguistics:** IB - 2, to a maximum of 4 (See “Languages” on page 17)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    355.9129943847656,
+    204.58587646484375,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Size Category:** Standard by default",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    377.9360046386719,
+    201.1024169921875,
+    396.2239990234375
+   ]
+  ],
+  "en": "Generate Lucky Numbers",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    394.9129943847656,
+    299.7983703613281,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.926513671875,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.6593322753906,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.8465576171875,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    263.8627624511719,
+    460.8940124511719
+   ]
+  ],
+  "en": "Before finishing off the character, it is time to decide which numbers are tied to your fate! Each character has a set of Lucky and Unlucky numbers that, when rolled as a result of a test, cause a critical success or critical failure (respectively). To generate your Lucky and Unlucky numbers, follow these steps:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    56.913002014160156,
+    578.7611694335938,
+    70.89399719238281
+   ],
+   [
+    333.84490966796875,
+    69.91300201416016,
+    578.7244873046875,
+    83.89399719238281
+   ],
+   [
+    333.84490966796875,
+    82.91300201416016,
+    534.53759765625,
+    96.89399719238281
+   ]
+  ],
+  "en": "A character has a number of **Lucky Numbers** equal to their Luck bonus. Roll 1d100 this many times, rerolling any duplicates. These are your Lucky Numbers!",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    95.91300201416016,
+    578.7548828125,
+    109.89399719238281
+   ],
+   [
+    333.84490966796875,
+    108.91300201416016,
+    578.82177734375,
+    122.89399719238281
+   ],
+   [
+    333.84490966796875,
+    121.91300201416016,
+    578.5194702148438,
+    135.8939971923828
+   ],
+   [
+    333.84490966796875,
+    134.91299438476562,
+    527.7066650390625,
+    148.8939971923828
+   ]
+  ],
+  "en": "A character has a number of **Unlucky Numbers** equal to five minus their Luck bonus. Roll 1d100 this many times, rerolling any duplicates (and rerolling any of your Lucky Numbers). These are your Unlucky Numbers!",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    160.91299438476562,
+    578.7199096679688,
+    174.8939971923828
+   ],
+   [
+    315.0,
+    173.91299438476562,
+    476.41180419921875,
+    187.8939971923828
+   ]
+  ],
+  "en": "If a character’s Luck bonus changes later, then convert Lucky into Unlucky numbers as appropriate.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    195.93600463867188,
+    498.782470703125,
+    214.2239990234375
+   ]
+  ],
+  "en": "Purchase Gear & Equipment",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    212.91299438476562,
+    578.7141723632812,
+    226.8939971923828
+   ],
+   [
+    315.0,
+    225.91299438476562,
+    578.8668212890625,
+    239.8939971923828
+   ],
+   [
+    315.0,
+    238.91299438476562,
+    578.78564453125,
+    252.8939971923828
+   ],
+   [
+    315.0,
+    251.91299438476562,
+    503.2958984375,
+    265.8940124511719
+   ]
+  ],
+  "en": "Every adventurer needs equipment! The budget of drakes that your character has available to purchase gear before the start of the campaign is left to your GM, but we have provided some rough recommendations for their use below:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    386.0181884765625,
+    278.1109924316406,
+    504.98211669921875,
+    291.3219909667969
+   ]
+  ],
+  "en": "**Campaign Starting Wealth**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    381.9129943847656,
+    576.0000610351562,
+    395.8940124511719
+   ],
+   [
+    315.0,
+    394.9129943847656,
+    578.5695190429688,
+    408.8940124511719
+   ],
+   [
+    315.0,
+    407.9129943847656,
+    578.7493896484375,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    578.8145751953125,
+    434.8940124511719
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    578.5764770507812,
+    447.8940124511719
+   ],
+   [
+    315.0,
+    446.9129943847656,
+    578.738525390625,
+    460.8940124511719
+   ],
+   [
+    315.0,
+    459.9129943847656,
+    578.7471313476562,
+    473.8940124511719
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    388.6670837402344,
+    486.8940124511719
+   ]
+  ],
+  "en": "These numbers can vary drastically depending on your campaign. Some legendary games will begin in prisons! It is also worth noting that you should run your final gear selection by your GM for their approval; simply having enough money to theoretically buy something does not mean your character could reasonably acquire it. The specifics will come down to where your campaign is set and the tone and power level your GM wants to set.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ }
+]

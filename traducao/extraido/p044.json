@@ -1,0 +1,517 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    398.2599182128906,
+    79.49999237060547,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    398.2599182128906,
+    112.95020294189453,
+    410.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    398.2599182128906,
+    141.08509826660156,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    398.2599182128906,
+    172.66009521484375,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    398.2599182128906,
+    204.97500610351562,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    398.2599182128906,
+    235.1501007080078,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    398.2599182128906,
+    265.88006591796875,
+    410.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    56.913002014160156,
+    299.7876892089844,
+    70.89399719238281
+   ],
+   [
+    36.0,
+    69.91300201416016,
+    297.0000915527344,
+    83.89399719238281
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    299.7633972167969,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.8583068847656,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7469787597656,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.5426025390625,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.8853759765625,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.5295104980469,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    294.20184326171875,
+    174.8939971923828
+   ]
+  ],
+  "en": "Ayleid culture lingered in the city-states that survived as client kingdoms of Alessian Cyrodiil, but most of the Elven population was finally driven into exile (largely to Valenwood) by the intolerance of the Alessian Order, though some Ayleids remained in Cyrodiil, serving as mentors and tutors for the new human nobility. The last kingdom of the Ayleids was last heard of in 1E 482 at the Battle of Glenumbria Moors. Whether the King’s people made it through the next few centuries is unknown, but this was a significant event: the age of the Ayleids had ended.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    186.91299438476562,
+    299.67169189453125,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.75799560546875,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.6916809082031,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.5475158691406,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.7415466308594,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7723388671875,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.70294189453125,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.5460205078125,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    217.00279235839844,
+    304.8940124511719
+   ]
+  ],
+  "en": "Though the most recent reported sightings are over 1000 years old, it is possible that some tribes of Ayleids may continue to live deep within the forests of Cyrodiil even today. These Ayleids, or Wild Elves, are at best a rarity and may not have actually survived into the Third Era. The Ayleid Sage Tjurhane Fyrre talked and wrote extensively of the state of the Ayleid culture in the late First Era and early Second Era. According to Fyrre, the Ayleids of this time lived in a tribal society, with each “tribe” being substantially different from the next.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    316.3919982910156,
+    151.91880798339844,
+    330.3840026855469
+   ]
+  ],
+  "en": "Ayleid Player Characters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    329.9129943847656,
+    299.77008056640625,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.5693359375,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.63787841796875,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    72.81700134277344,
+    382.8940124511719
+   ]
+  ],
+  "en": "Below are the rules for creating Ayleid characters. Assuming you have the permission of your GM, treat the Ayleid just as you would any other race and follow the usual steps for character creation.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    105.6510009765625,
+    383.010009765625,
+    227.3489990234375,
+    395.0199890136719
+   ]
+  ],
+  "en": "**Ayleid Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    433.9129943847656,
+    271.1121520996094,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Traits (**simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    446.9129943847656,
+    299.6269226074219,
+    460.8940124511719
+   ],
+   [
+    54.0,
+    459.9129943847656,
+    299.7070007324219,
+    473.8940124511719
+   ],
+   [
+    54.0,
+    472.9129943847656,
+    239.19488525390625,
+    486.8940124511719
+   ]
+  ],
+  "en": "**Weakness (Magic, 1):** The character increases all incoming Magic damage by 1 point, and suffers a -10 penalty to all tests to resist non-damaging magical effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    485.9129943847656,
+    299.6723937988281,
+    499.8940124511719
+   ],
+   [
+    54.0,
+    498.9129943847656,
+    143.29690551757812,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Power Well (5):** The character increases their maximum Magicka Points by 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    511.9129943847656,
+    299.6972351074219,
+    525.8939819335938
+   ],
+   [
+    54.0,
+    524.9130249023438,
+    299.6202087402344,
+    538.8939819335938
+   ],
+   [
+    54.0,
+    537.9130249023438,
+    299.72784423828125,
+    551.8939819335938
+   ],
+   [
+    54.0,
+    550.9130249023438,
+    299.7619934082031,
+    564.8939819335938
+   ],
+   [
+    54.0,
+    563.9130249023438,
+    299.5932312011719,
+    577.8939819335938
+   ],
+   [
+    54.0,
+    576.9130249023438,
+    216.37974548339844,
+    590.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Empowered by Starlight:** Ayleid characters treat their Willpower Bonus as being 2 higher for the purpose of spell restraint while under direct starlight. The Ayleid can choose to forfeit this bonus as a Free Action for the rest of the night in order to absorb some of the radiating magicka, regaining 15 Magicka Points instantly.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    589.9130249023438,
+    299.5433044433594,
+    603.8939819335938
+   ],
+   [
+    54.0,
+    602.9130249023438,
+    299.7494812011719,
+    616.8939819335938
+   ],
+   [
+    54.0,
+    615.9130249023438,
+    299.6448669433594,
+    629.8939819335938
+   ],
+   [
+    54.0,
+    628.9130249023438,
+    299.9502258300781,
+    642.8939819335938
+   ],
+   [
+    54.0,
+    641.9130249023438,
+    299.7718811035156,
+    655.8939819335938
+   ],
+   [
+    54.0,
+    654.9130249023438,
+    264.581787109375,
+    668.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Flesh Shaper:** When an Ayleid uses any Restoration spell that regenerates a target’s health, they can choose to inflict the specified amount as Magic damage instead. Any spells used in this way count as if they had the Attack attribute instead of the Instant attribute. Additionally, an Ayleid can use the Stabilize spell to Treat wounds.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    681.1110229492188,
+    62.87300109863281,
+    694.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    693.9130249023438,
+    299.5611572265625,
+    707.8939819335938
+   ],
+   [
+    54.0,
+    706.9130249023438,
+    299.7619323730469,
+    720.8939819335938
+   ],
+   [
+    54.0,
+    719.9130249023438,
+    141.5919189453125,
+    733.8939819335938
+   ]
+  ],
+  "en": "During character creation, Ayleid characters can choose to begin with the Restoration or Enchanting skill trained to Novice rank for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ }
+]

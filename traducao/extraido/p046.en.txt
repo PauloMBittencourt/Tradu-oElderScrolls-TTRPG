@@ -1,0 +1,59 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Falmer
+
+@@ 9 par
+The Falmer (or Snow Elves) were once a proud people with an unusually great aptitude for magic. They inhabited Skyrim before the Nords returned from Atmora. They had a civilization which rivaled even the Altmer of the Summerset Isles.
+
+@@ 10 par
+After the Night of Tears in the late Merethic Era, Ysgramor and his Five Hundred Companions launched a campaign to drive the elves from Skyrim. The Falmer’s civilization was obliterated at the Battle of the Moesring after being forced to Solstheim, which ended with the death of their leader, the Snow Prince.
+
+@@ 11 par
+Many Falmer sought sanctuary underground with the Dwemer of Skyrim. The Falmer were eventually forced to become servants of the Dwemer and became blind through uncertain means, but eventually rebelled against their dwarven masters, ultimately coming to a climax in the War of the Crag. After the disappearance of the Dwemer, the Falmer were left to spread freely throughout Blackreach. However, centuries of subterranean slavery, combined with their permanent blindness, had left them crippled, and years of fighting the Dwemer had left the race bloodthirsty and brutal.
+
+@@ 12 par
+A small handful of Falmer managed to avoid becoming slaves to the Dwemer, instead retreating to hidden shrines such as the Chantry of Auri-El. These few remaining Snow Elves (as they prefer to call themselves) look upon their twisted kindred (which they refer to as “the Betrayed”) with pity, which does not affect the falmer’s aggressive dispoition toward them.
+
+@@ 13 titulo
+Falmer Player Characters
+
+@@ 14 par
+Below are the rules for creating Falmer characters. Assuming you have the permission of your GM, treat the Falmer just as you would any other race and follow the usual steps for character creation.
+
+@@ 15 centro
+**Falmer Characteristic Baseline**
+
+@@ 16 par
+**Traits (**simplified: full rules can be found in Chapter 4)
+
+@@ 17 item
+**Weakness (Fire, 2):** The Falmer increases all incoming Fire damage by 2 points and suffers a -20 to resist any non-damaging Fire effects.
+
+@@ 18 item
+**Resistance (Frost, 3):** The Falmer reduces all incoming Frost damage by 3 points and gains a +30 to resist any non-damaging Frost effects.
+
+@@ 19 item
+**Power Well (10):** The Falmer increases their maximum Magicka Points by 10.
+
+@@ 20 item
+**(Racial) Chillhearted Fury:** Frost damage dealt by the Falmer using spells or enchantments is increased by 1.

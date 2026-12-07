@@ -1,0 +1,77 @@
+@@ 1 titulo
+Características
+
+@@ 2 par
+As oito {Características} são valores que definem as capacidades físicas e mentais gerais de cada personagem. Cada característica tem duas informações: o valor da característica e o bônus da característica.
+
+@@ 3 par
+O {Valor} de uma característica é o número que a representa. O mínimo é zero, mas não há limite máximo. Em média, os valores ficam entre 35 e 45. Quanto maior, melhor. O {Bônus} de uma característica é igual ao dígito das dezenas do valor e é usado em cálculos em que o valor inteiro seria grande demais. Abaixo estão todas as características que definem um personagem, as suas abreviações e o que cada uma representa.
+
+@@ 4 centro
+*“Olha só esses músculos!”*
+
+@@ 5 centro
+*- O povo de Cyrodília*
+
+@@ 6 par
+{Força} (For / BFo) mede o vigor físico do personagem e a sua capacidade de usá-lo e de levar o corpo ao limite.
+
+@@ 7 par
+{Resistência} (Res / BRe) mede a saúde física, o fôlego e a robustez do personagem, e a sua resistência a dano.
+
+@@ 8 par
+{Agilidade} (Agi / BAg) mede a velocidade física, os reflexos e a coordenação do personagem, ou seja, a sua capacidade de se mover com rapidez e graça.
+
+@@ 9 par
+{Inteligência} (Int / BIn) mede a capacidade mental do personagem: resolver problemas, raciocinar, lembrar informações e entender os mistérios da magicka.
+
+@@ 10 par
+{Vontade} (Von / BVo) mede o controle mental do personagem, a sua firmeza e a sua capacidade de controlar e moldar a magicka.
+
+@@ 11 par
+{Percepção} (Per / BPe) mede a atenção física do personagem ao que o cerca, além da precisão dos seus “palpites” e da sua intuição.
+
+@@ 12 par
+{Personalidade} (Pre / BPr) mede o carisma natural, a presença, a expressividade e as habilidades sociais do personagem.
+
+@@ 13 par
+{Sorte} (Sor / BSo) mede a boa fortuna do personagem e o quanto os acontecimentos costumam correr a seu favor. Veja Sorte no Capítulo 5.
+
+@@ 14 titulo
+Características Favoritas
+
+@@ 15 par
+Nem toda característica é igual! Alguns personagens se destacam mais em certas áreas do que em outras, além da simples diferença de valor. {Características Favoritas} são aquelas em que o personagem tem talento natural: melhorar essas características, ou as perícias e habilidades ligadas a elas (inclusive especializações), é mais fácil que o normal. Todo PJ tem duas características favoritas. Avançar ou aprender perícias ou talentos regidos por uma característica favorita, ou avançar essa característica, custa 75% do custo normal em XP (arredondado para baixo, para o múltiplo de 5 mais próximo).
+
+@@ 16 titulo
+Atributos
+
+@@ 17 par
+Os {Atributos} de um personagem são valores derivados das suas características que representam medidas mais específicas das suas capacidades. Enquanto as características refletem aptidões gerais, os atributos medem valores específicos, com significados bem precisos, usados em mecânicas próprias do jogo.
+
+@@ 18 titulo
+Pontos de Vida (Resistência / 2)
+
+@@ 19 par
+O máximo de Pontos de Vida (PV) de um personagem é igual à metade do seu valor de Resistência (arredondado para cima) e indica quanto dano ele aguenta antes de morrer. O dano sofrido reduz os PV atuais na mesma quantidade. Para mais informações, veja Saúde Física no Capítulo 5.
+
+@@ 20 titulo
+Limiar de Ferimento (BRe + BFo + BVo)
+
+@@ 21 par
+O Limiar de Ferimento (LF) de um personagem é igual à soma dos seus bônus de Resistência, Força e Vontade e indica quanto dano um ataque precisa causar para ferir o personagem. Para mais informações, veja Saúde Física no Capítulo 5.
+
+@@ 22 par
+**Nota de Regra Opcional: Ferimentos Alternativos** Se você usa as regras de Ferimentos Alternativos de Saúde Física, mais adiante no Capítulo 5, o seu personagem não tem o atributo Limiar de Ferimento.
+
+@@ 23 titulo
+Pontos de Vigor (Bônus de Resistência)
+
+@@ 24 par
+O máximo de Pontos de Vigor (PVg) de um personagem é igual ao seu bônus de Resistência, embora possa ser modificado de outras formas. Quando o personagem fica abaixo de zero PVg, ganha um nível da condição fadiga. Para mais informações, veja Saúde Física no Capítulo 5.
+
+@@ 25 titulo
+Pontos de Magicka (Inteligência)
+
+@@ 26 par
+O máximo de Pontos de Magicka (PM) de um personagem, igual ao seu valor de Inteligência, mede quanta energia mágica (chamada magicka) ele consegue tirar naturalmente das suas reservas. Para mais informações, veja o Capítulo 6: Magia.

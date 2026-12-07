@@ -1,0 +1,84 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    110.24250030517578,
+    59.1541748046875,
+    504.37054443359375,
+    102.0281753540039
+   ]
+  ],
+  "en": "Chapter 1: Getting Started",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    107.99966430664062,
+    121.91300201416016,
+    544.654541015625,
+    135.71800231933594
+   ]
+  ],
+  "en": "*“First thing, pilgrim. You’re new. And you look it. Here’s 200 drakes. Go get yourself a decent weapon. Or armor.*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    71.38729858398438,
+    134.91299438476562,
+    544.6920166015625,
+    148.71800231933594
+   ],
+   [
+    71.69640350341797,
+    147.91299438476562,
+    541.8990478515625,
+    161.71800231933594
+   ],
+   [
+    72.11219787597656,
+    160.91299438476562,
+    541.8780517578125,
+    174.71800231933594
+   ],
+   [
+    71.28389739990234,
+    173.91299438476562,
+    166.85079956054688,
+    187.71800231933594
+   ]
+  ],
+  "en": "*Or a spell. And second thing... you need a cover identity. Around here, ‘freelance adventurer’ is a common profession. Sign on with the Fighters Guild, or Mages Guild, or Imperial cult, or Imperial legion, advance in the ranks, gain skill and experience. Or go out on your own, look for freelance work, or trouble. Then, when you’re ready, come back, and I’ll have orders for you.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    207.647705078125,
+    199.91299438476562,
+    402.8945007324219,
+    213.71800231933594
+   ]
+  ],
+  "en": "*Caius Cosades, The Elder Scrolls III: Morrowind*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

@@ -1,0 +1,65 @@
+@@ 1 par
+Como na maioria dos RPGs, o objetivo do Unofficial Elder Scrolls RPG é oferecer uma estrutura para que mestres e jogadores criem e aproveitem personagens, histórias e aventuras no cenário de The Elder Scrolls. Para isso, é preciso um conjunto flexível de mecânicas básicas, capaz de lidar com muitas situações diferentes com facilidade. Este capítulo apresenta essas mecânicas básicas e os conceitos necessários para entender o resto do jogo.
+
+@@ 2 titulo
+As Duas Regras de Ouro
+
+@@ 3 par
+Este livro tem bastante regra, e é fácil se perder, principalmente para quem não está acostumado com RPGs deste tipo. Em outros casos, certas regras podem não combinar com o jeito que o seu grupo prefere jogar. As duas situações podem atrasar, ou prejudicar de outra forma, a experiência de jogo do grupo.
+
+@@ 4 par
+Para evitar isso, tenha em mente estas duas regras de ouro acima de todas as outras. Primeira: **se uma regra está atrasando demais o jogo, simplesmente pare de usá-la**. Segunda: **se você quer mudar alguma coisa, mude.** Fizemos o possível para oferecer regras que funcionem, mas ninguém sabe melhor do que você o que funciona para o seu grupo.
+
+@@ 5 titulo
+Mecânicas Básicas
+
+@@ 6 par
+O objetivo da maioria das pessoas que jogam RPG é viver situações empolgantes, tensas ou dramáticas em outro mundo ou época, pelos olhos do seu personagem. Inevitavelmente, os jogadores vão querer saber o quão bem os seus personagens realizam certas ações nessas situações. Para isso, eles fazem testes.
+
+@@ 7 titulo
+Fazendo Testes
+
+@@ 8 par
+Um {Teste} é uma rolagem de d100 feita para determinar se um personagem teve sucesso ou fracassou numa ação, e em que grau. Os personagens vão fazer testes em muitas situações, mas é importante lembrar que nem toda ação exige um teste. Não é preciso testar para o personagem dar alguns passos pela sala. Se, por outro lado, o personagem for obrigado a atravessar uma corda bamba sobre um lago de lava derretida para escapar de Dremoras furiosos (ou algo igualmente dramático), você provavelmente vai querer saber se ele consegue atravessar a tempo. Recomenda-se que o Mestre só peça testes quando uma ou mais das condições a seguir forem verdadeiras:
+
+@@ 9 item
+A atividade é incomum para o personagem, e não algo que ele faz rotineiramente.
+
+@@ 10 item
+O personagem não tem o tempo e/ou as ferramentas necessárias para concluir a tarefa.
+
+@@ 11 item
+As circunstâncias e o ambiente impõem pressão.
+
+@@ 12 item
+Fracassar na ação tem consequências importantes.
+
+@@ 13 par
+Você faz um teste rolando um percentual e comparando o resultado com um {Número-Alvo}, chamado de {NA}, que costuma ser um valor entre 1 e 100. **Se a rolagem for menor ou igual ao número-alvo, o personagem tem sucesso. Se a rolagem for maior que o número-alvo, ele fracassa.**
+
+@@ 14 par
+*Exemplo: um personagem tenta uma tarefa muito difícil na qual é relativamente habilidoso. Depois de aplicar os modificadores, ele determina que o número-alvo do teste é 37. Ele rola 32, abaixo do número-alvo, e tem sucesso!*
+
+@@ 15 titulo
+Graus de Sucesso e Fracasso
+
+@@ 16 par
+Às vezes, saber se o personagem passou ou não num teste não basta. Cada teste bem-sucedido ou fracassado também produz um número que representa o quão bem ou o quão mal o personagem se saiu na tarefa.
+
+@@ 17 par
+Não é preciso calcular os graus na maioria dos testes, mas alguns (como as rolagens de ataque e defesa) exigem isso, e o cálculo também é útil quando o Mestre quer medir mais ou menos o tamanho do sucesso ou do fracasso de um personagem.
+
+@@ 18 par
+Os {Graus de Sucesso (GS)} de um personagem num teste são iguais ao dígito das dezenas (o primeiro número) do resultado da rolagem de d100. Um personagem sempre obtém pelo menos um grau de sucesso quando passa num teste, mesmo que role um resultado de um dígito só.
+
+@@ 19 par
+*Exemplo: um personagem tem sucesso num teste com número-alvo 47 e rolou 32, então obteve três graus de sucesso. Se o mesmo personagem passasse nesse mesmo teste com qualquer rolagem de 40 a 47, obteria quatro graus de sucesso.*
+
+@@ 20 par
+Os {Graus de Fracasso (GF)} de um personagem num teste são iguais a um mais o dígito das dezenas da diferença entre o resultado da rolagem de d100 e o número-alvo. Um personagem sempre fracassa com pelo menos um grau de fracasso quando fracassa num teste.
+
+@@ 21 par
+*Exemplo: um personagem fracassa num teste com número-alvo 57; ele rolou 72. Portanto, fracassou com dois graus de fracasso.*
+
+@@ 22 par
+À medida que os personagens melhoram seus números-alvo para tarefas comuns aumentando as perícias, graus de sucesso cada vez maiores se tornam possíveis. **Um personagem com Número-Alvo acima de 100 soma o dígito das dezenas do Número-Alvo aos seus GS.**

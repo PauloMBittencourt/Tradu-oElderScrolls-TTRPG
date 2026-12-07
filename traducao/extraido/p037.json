@@ -1,0 +1,437 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.6500015258789,
+    385.2599182128906,
+    79.40999603271484,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.12020111083984,
+    385.2599182128906,
+    112.8602066040039,
+    397.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.9051055908203,
+    385.2599182128906,
+    140.99510192871094,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    385.2599182128906,
+    172.66009521484375,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    190.03500366210938,
+    385.2599182128906,
+    205.06500244140625,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.7801055908203,
+    385.2599182128906,
+    235.2401123046875,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.9700927734375,
+    385.2599182128906,
+    265.9700622558594,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    99.07040405273438,
+    84.2239990234375
+   ]
+  ],
+  "en": "Redguard",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.5877990722656,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.763671875,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7381286621094,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7521667480469,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.6827087402344,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.76898193359375,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.74322509765625,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    290.54766845703125,
+    187.8939971923828
+   ]
+  ],
+  "en": "The Redguards originated from the continent of Yokuda, far to Tamriel’s west. They are renowned sword masters and forged an empire on Yokuda to rival Tamriel’s own. Following a disaster which destroyed most of their homeland, the emigrated east to Tamriel, where they landed on Hammerfell. In Hammerfell, Redguard society split into two main camps: Forebears, those who had come in the Warrior Wave to purge Hammerfell of inhabitants, and Crowns, the upper-class who had followed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    199.91299438476562,
+    299.52886962890625,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.75579833984375,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.865966796875,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.8238220214844,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.9541015625,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.7568359375,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.86810302734375,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.59393310546875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.7899475097656,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.5456848144531,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.57080078125,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    207.3557891845703,
+    356.8940124511719
+   ]
+  ],
+  "en": "The Redguards maintain a strong tradition of sword-mastery and honor to this day, though the significant Redguard piracy presence suggests interesting definitions of honor. Redguard warriors are at their best when using their famed scimitars, typically singly with a shield (though there are those who fight with two scimitars, known as “dervishes”). They prefer lighter armors and cloth to heavy metal, allowing for freedom and rapidity of movement. Redguards make for strong individual warriors, though only rarely does one find a Redguard who is not part of a society or band. They are known for their strict code of battlefield ethics, preferring to fight honorably even against creatures they see as below them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    98.90619659423828,
+    370.010009765625,
+    234.09420776367188,
+    382.0199890136719
+   ]
+  ],
+  "en": "**Redguard Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    433.9129943847656,
+    270.89227294921875,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    446.9129943847656,
+    299.662109375,
+    460.8940124511719
+   ],
+   [
+    54.84489822387695,
+    459.9129943847656,
+    299.74163818359375,
+    473.8940124511719
+   ],
+   [
+    54.84489822387695,
+    472.9129943847656,
+    299.8773498535156,
+    486.8940124511719
+   ],
+   [
+    54.84489822387695,
+    485.9129943847656,
+    293.8946533203125,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Disease Resistance (75%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 75, the character doesn’t get the disease.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    498.9129943847656,
+    299.7403259277344,
+    512.8939819335938
+   ],
+   [
+    54.84489822387695,
+    511.9129943847656,
+    299.7048645019531,
+    525.8939819335938
+   ],
+   [
+    54.84489822387695,
+    524.9130249023438,
+    215.10386657714844,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    256.41693115234375,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Poison, 3):** This character reduces all incoming poison damage by 3 and gains a +30 bonus to tests made to resist non-damaging poison effects. **Powers** (see the Powers section later in the Chapter)",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    550.9130249023438,
+    125.5188217163086,
+    564.8939819335938
+   ]
+  ],
+  "en": "Adrenaline Rush",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    577.1110229492188,
+    62.87300109863281,
+    590.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    589.9130249023438,
+    299.5427551269531,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    299.792724609375,
+    616.8939819335938
+   ],
+   [
+    54.84489822387695,
+    615.9130249023438,
+    109.89881134033203,
+    629.8939819335938
+   ]
+  ],
+  "en": "During character creation, Redguard characters may choose to begin with a Combat Style [Field] skill trained to Novice rank for free.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

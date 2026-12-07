@@ -1,0 +1,494 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    99.02080535888672,
+    76.86001586914062
+   ]
+  ],
+  "en": "Powers",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    95.91300201416016,
+    299.69384765625,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.38922119140625,
+    122.89399719238281
+   ],
+   [
+    36.277198791503906,
+    121.91300201416016,
+    299.2205505371094,
+    135.8939971923828
+   ],
+   [
+    36.277198791503906,
+    134.91299438476562,
+    299.32623291015625,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    71.64440155029297,
+    161.8939971923828
+   ]
+  ],
+  "en": "{Powers} are magic abilities inherent to certain people that cost no magicka, but whose use is limited. They are typically granted by virtue of a character’s race or the sign under which they were born. Some provide passive effects, while others are activated abilities.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    174.11099243164062,
+    110.28410339355469,
+    187.32200622558594
+   ],
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.3656005859375,
+    200.8939971923828
+   ],
+   [
+    36.45539855957031,
+    199.91299438476562,
+    299.3055419921875,
+    213.8939971923828
+   ],
+   [
+    36.24530029296875,
+    212.91299438476562,
+    301.52764892578125,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    299.18408203125,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    96.32510375976562,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Adrenaline Rush** The character may choose to gain 1 SP at any time. If the character is fatigued when this power is used then remove a level of fatigue instead. This SP persists only for that encounter, and this power may only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    265.1109924316406,
+    132.99911499023438,
+    278.3219909667969
+   ],
+   [
+    34.95830154418945,
+    277.9129943847656,
+    298.671142578125,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Akaviri Danger-Sense** The character may make a Luck test in order to avoid surprise.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    304.1109924316406,
+    120.1841049194336,
+    317.3219909667969
+   ],
+   [
+    35.899898529052734,
+    316.9129943847656,
+    299.2538757324219,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.16839599609375,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.715087890625,
+    356.8940124511719
+   ],
+   [
+    36.45539855957031,
+    355.9129943847656,
+    300.100341796875,
+    369.8940124511719
+   ],
+   [
+    36.0077018737793,
+    368.9129943847656,
+    299.3658447265625,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    301.3771667480469,
+    395.8940124511719
+   ],
+   [
+    36.0901985168457,
+    394.9129943847656,
+    299.08587646484375,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    299.794189453125,
+    421.8940124511719
+   ],
+   [
+    36.45539855957031,
+    420.9129943847656,
+    299.1793518066406,
+    434.8940124511719
+   ],
+   [
+    36.45539855957031,
+    433.9129943847656,
+    142.7143096923828,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Ancestor Guardian** Each Dunmer is capable of invoking a guardian spirit of one of their ancestors and can, through the use of the Cast Magic action, bring that spirit into the Mundus to aid them. The spirit counts as a ghost (see the {Inhabitants of Tamriel} supplement) which, if killed, is sent back to whence it came. The caster and their allies do not suffer fear effects from an ancestor guardian. Otherwise, the spirit persists until 30 minutes pass or until the end of a Combat Encounter that it participates in, whichever comes first. This power may only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.0570678710938,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    579.0101928710938,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.157470703125,
+    109.89399719238281
+   ],
+   [
+    315.0902099609375,
+    108.91300201416016,
+    578.693359375,
+    122.89399719238281
+   ],
+   [
+    315.2771911621094,
+    121.91300201416016,
+    446.0672302246094,
+    135.8939971923828
+   ]
+  ],
+  "en": "The GM should remember for roleplaying purposes that spirits are capable of communicating with mortals, and that Dunmer are likely to know the name of their own ancestral spirit. The GM should also feel free to customize the profile of the spirit beyond that of a generic ghost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    148.11099243164062,
+    378.2510986328125,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    578.9772338867188,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.725830078125,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.0939331054688,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    577.9750366210938,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.1553955078125,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    580.2683715820312,
+    239.8939971923828
+   ],
+   [
+    313.95831298828125,
+    238.91299438476562,
+    578.3284912109375,
+    252.8939971923828
+   ],
+   [
+    315.0076904296875,
+    251.91299438476562,
+    578.0313110351562,
+    265.8940124511719
+   ],
+   [
+    315.189208984375,
+    264.9129943847656,
+    526.9579467773438,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Blessed Touch** This character can speak the word of the divines for an hour in order to remove a single wound and all of its effects (not including lost limbs) **from another character**. This also restores an amount of HP equal to the amount of damage dealt to cause the wound. This character or the target character may choose to burn 2d6 Luck to allow this power to also restore lost limbs. The target character must remain still for the entire duration while the character performs the ritual. This power can only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    291.1109924316406,
+    375.1271057128906,
+    304.3219909667969
+   ],
+   [
+    313.95831298828125,
+    303.9129943847656,
+    578.421630859375,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    578.6671142578125,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.2977905273438,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.7332153320312,
+    356.8940124511719
+   ],
+   [
+    315.0351867675781,
+    355.9129943847656,
+    578.80419921875,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.845947265625,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    469.26617431640625,
+    395.8940124511719
+   ],
+   [
+    313.95831298828125,
+    394.9129943847656,
+    578.560302734375,
+    408.8940124511719
+   ],
+   [
+    315.4664001464844,
+    407.9129943847656,
+    578.0582885742188,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    579.7479858398438,
+    434.8940124511719
+   ],
+   [
+    315.2771911621094,
+    433.9129943847656,
+    578.6087036132812,
+    447.8940124511719
+   ],
+   [
+    315.4664001464844,
+    446.9129943847656,
+    459.6412658691406,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Blessed Word** The character may begin speaking the word of the divines through the use of the Cast Magic action. This has the effect of creating a circle with a radius equal to their Willpower bonus in meters. Characters with the Undead or Undying traits must flee the circle and no characters with those traits may willingly enter it unless they can pass a -40 Willpower test (which may only be attempted once per round). The circle follows the character, but it only remains as long as they continue to speak the words and take the Cast Magic action each Turn. Blessed Word can be sustained for at most 1 minute (10 rounds). This power can only be used once until after the character’s next long rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.2508850097656,
+    473.1109924316406,
+    366.5559387207031,
+    486.3219909667969
+   ],
+   [
+    313.95831298828125,
+    485.9129943847656,
+    578.282958984375,
+    499.8940124511719
+   ],
+   [
+    315.0076904296875,
+    498.9129943847656,
+    578.4929809570312,
+    512.8939819335938
+   ],
+   [
+    315.2771911621094,
+    511.9129943847656,
+    578.4765625,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    578.1796264648438,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.1554565429688,
+    551.8939819335938
+   ],
+   [
+    315.4554138183594,
+    550.9130249023438,
+    577.9559326171875,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.1360473632812,
+    577.8939819335938
+   ],
+   [
+    315.24420166015625,
+    576.9130249023438,
+    578.6502685546875,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.2453002929688,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.061767578125,
+    616.8939819335938
+   ],
+   [
+    315.24420166015625,
+    615.9130249023438,
+    578.3649291992188,
+    629.8939819335938
+   ],
+   [
+    315.4554138183594,
+    628.9130249023438,
+    578.3082885742188,
+    642.8939819335938
+   ],
+   [
+    315.2771911621094,
+    641.9130249023438,
+    431.8332214355469,
+    655.8939819335938
+   ]
+  ],
+  "en": "**The Calling** The Dwemer have developed the capability to form connections with the minds of others, allowing silent and instant communication across great distances. A Dwemer may do this at any time, though they may not attempt to contact someone they have not met. Forming a mental connection requires the character to pass a Willpower test or gain a level of fatigue. Once a connection is formed the two minds may communicate as they see fit. Every minute of communication beyond the first imposes another Willpower test, where failure incurs a level of fatigue. Alternatively, they may form a connection with a number of others equal to their Willpower bonus, but doing so causes them to automatically fail the Willpower tests imposed by normal communication.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ }
+]

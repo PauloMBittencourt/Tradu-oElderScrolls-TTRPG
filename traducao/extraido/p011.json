@@ -1,0 +1,721 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.62879943847656,
+    51.932647705078125,
+    53.69746017456055,
+    90.83515930175781
+   ],
+   [
+    54.24039840698242,
+    56.913002014160156,
+    299.3204345703125,
+    70.89399719238281
+   ],
+   [
+    53.596900939941406,
+    69.91300201416016,
+    299.2633361816406,
+    83.89399719238281
+   ],
+   [
+    36.277198791503906,
+    82.91300201416016,
+    299.5051574707031,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    301.7619934082031,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.1573486328125,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    299.1763610839844,
+    135.8939971923828
+   ],
+   [
+    36.11220169067383,
+    134.91299438476562,
+    299.17718505859375,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    298.4584655761719,
+    161.8939971923828
+   ]
+  ],
+  "en": "As is true for most roleplaying games, the goal of the Unofficial Elder Scrolls RPG is to provide a framework for game masters and players to craft and enjoy characters, stories and adventures in the Elder Scrolls setting. In order to achieve this, a flexible set of core mechanics are needed, something capable of handling a number of different scenarios with ease. This Chapter will introduce you to these core mechanics, as well as the basic concepts necessary to understand the rest of the game.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 1
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    173.39199829101562,
+    142.6297149658203,
+    187.38400268554688
+   ]
+  ],
+  "en": "The Two Golden Rules",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.70367431640625,
+    200.8939971923828
+   ],
+   [
+    36.24530029296875,
+    199.91299438476562,
+    299.292236328125,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    299.4000549316406,
+    226.8939971923828
+   ],
+   [
+    36.0077018737793,
+    225.91299438476562,
+    299.38580322265625,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    296.14007568359375,
+    252.8939971923828
+   ]
+  ],
+  "en": "This book contains quite a few rules, and it’s easy for one to get lost, especially if one isn’t used to role-playing games of this type. In other cases, certain rules might not fit well with the way your group prefers to play. Both of these cases can slow down, or otherwise harm, the gaming experience for a group.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    264.9129943847656,
+    299.45440673828125,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    301.51068115234375,
+    291.8940124511719
+   ],
+   [
+    36.227699279785156,
+    290.9129943847656,
+    301.5582580566406,
+    304.8940124511719
+   ],
+   [
+    36.510398864746094,
+    303.9129943847656,
+    299.6734619140625,
+    317.8940124511719
+   ],
+   [
+    36.543399810791016,
+    316.9129943847656,
+    299.3423767089844,
+    330.8940124511719
+   ],
+   [
+    36.277198791503906,
+    329.9129943847656,
+    117.65409851074219,
+    343.8940124511719
+   ]
+  ],
+  "en": "To combat this, keep in mind these two golden rules above all others. First, **if a certain rule is slowing play down too much, just stop using it**. Second, **if you want to change something, do it.** While we have done our best to provide a ruleset that should be acceptable, nobody knows what works for your group better than you do.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.17250061035156,
+    346.4200134277344,
+    169.82159423828125,
+    369.2799987792969
+   ]
+  ],
+  "en": "Core Mechanics",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    381.9129943847656,
+    299.376708984375,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    300.0455627441406,
+    408.8940124511719
+   ],
+   [
+    36.0077018737793,
+    407.9129943847656,
+    299.247314453125,
+    421.8940124511719
+   ],
+   [
+    36.25630187988281,
+    420.9129943847656,
+    299.5338134765625,
+    434.8940124511719
+   ],
+   [
+    36.45539855957031,
+    433.9129943847656,
+    298.8771057128906,
+    447.8940124511719
+   ]
+  ],
+  "en": "The goal of most people who play role-playing games is to experience exciting, stressful, or dramatic situations in another world or time through the eyes of their character. Invariably, the players will want to know how well their characters perform certain actions in these situations. They do this by making tests.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.354000091552734,
+    455.9360046386719,
+    123.57640838623047,
+    474.2239990234375
+   ]
+  ],
+  "en": "Making Tests",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    472.9129943847656,
+    299.4109802246094,
+    486.8940124511719
+   ],
+   [
+    36.45539855957031,
+    485.9129943847656,
+    299.2215270996094,
+    499.8940124511719
+   ],
+   [
+    36.0077018737793,
+    498.9129943847656,
+    299.95648193359375,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.70635986328125,
+    525.8939819335938
+   ],
+   [
+    36.222198486328125,
+    524.9130249023438,
+    299.3854064941406,
+    538.8939819335938
+   ],
+   [
+    36.26729965209961,
+    537.9130249023438,
+    299.3462829589844,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.3449401855469,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    299.0486755371094,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    299.35009765625,
+    590.8939819335938
+   ],
+   [
+    35.94169998168945,
+    589.9130249023438,
+    299.2366027832031,
+    603.8939819335938
+   ],
+   [
+    36.45539855957031,
+    602.9130249023438,
+    299.1373596191406,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    259.27679443359375,
+    629.8939819335938
+   ]
+  ],
+  "en": "A {Test} is a d100 roll made to determine whether or not a character has succeeded or failed at a certain action, and to what degree. Characters will be called to make tests in a variety of scenarios, but it’s important to remember that tests are not required for every action. There’s no need to make a test to have your character take a few steps across a room. If, on the other hand, you find your character forced to walk across a tightrope suspended above a lake of molten lava in order to escape angry Dremora (or something equally dramatic), then you will probably want to know if your character manages to cross in time. It is recommended that the GM only require tests if one or more of the following conditions hold true:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    298.2569274902344,
+    655.8939819335938
+   ],
+   [
+    55.0890998840332,
+    654.9130249023438,
+    152.21798706054688,
+    668.8939819335938
+   ]
+  ],
+  "en": "The activity is unusual for the character, and not something they attempt routinely.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    667.9130249023438,
+    298.2064514160156,
+    681.8939819335938
+   ],
+   [
+    55.30030059814453,
+    680.9130249023438,
+    132.41030883789062,
+    694.8939819335938
+   ]
+  ],
+  "en": "The character is lacking the time and/or tools necessary to complete the task.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    267.9808654785156,
+    707.8939819335938
+   ]
+  ],
+  "en": "The circumstances and environment impose stress.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    706.9130249023438,
+    295.8680419921875,
+    720.8939819335938
+   ]
+  ],
+  "en": "There are meaningful consequences for failing the action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1452941894531,
+    56.913002014160156,
+    578.5330810546875,
+    70.89399719238281
+   ],
+   [
+    315.24420166015625,
+    69.91300201416016,
+    578.2855224609375,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.5279541015625,
+    96.89399719238281
+   ],
+   [
+    315.4993896484375,
+    96.11100006103516,
+    577.91455078125,
+    109.3219985961914
+   ],
+   [
+    315.3761901855469,
+    109.11100006103516,
+    526.1109008789062,
+    122.3219985961914
+   ]
+  ],
+  "en": "You make tests by making a percentile roll and comparing the result to a {Target Number}, often referred to as {TN}, and typically a value between 1 and 100. **If the roll is less than or equal to the target number, the character succeeds. If the roll is higher than the target number, they fail.**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    134.91299438476562,
+    578.033203125,
+    148.71800231933594
+   ],
+   [
+    315.1308898925781,
+    147.91299438476562,
+    578.1177368164062,
+    161.71800231933594
+   ],
+   [
+    315.0132141113281,
+    160.91299438476562,
+    577.944580078125,
+    174.71800231933594
+   ],
+   [
+    315.10888671875,
+    173.91299438476562,
+    525.2616577148438,
+    187.71800231933594
+   ]
+  ],
+  "en": "*Example: A character is attempting a very difficult task at which they are relatively skilled. After accounting for modifiers, they determine that their target number for the test is 37. They manage to roll a 32, below their target number, so they succeed!*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    195.93600463867188,
+    516.712890625,
+    214.2239990234375
+   ]
+  ],
+  "en": "Degrees of Success and Failure",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    212.91299438476562,
+    578.198486328125,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    577.88916015625,
+    239.8939971923828
+   ],
+   [
+    315.4664001464844,
+    238.91299438476562,
+    578.7976684570312,
+    252.8939971923828
+   ],
+   [
+    315.54339599609375,
+    251.91299438476562,
+    502.5741882324219,
+    265.8940124511719
+   ]
+  ],
+  "en": "Sometimes knowing whether or not your character succeeded a test isn’t enough. Each successful test or failed test also produces a number that represents how well or how poorly that character succeeded on the task they were attempting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    277.9129943847656,
+    578.3619384765625,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    578.3152465820312,
+    304.8940124511719
+   ],
+   [
+    315.2771911621094,
+    303.9129943847656,
+    578.7822265625,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    446.432373046875,
+    330.8940124511719
+   ]
+  ],
+  "en": "It is not necessary to calculate degrees on most tests, but certain tests (such as attack and defense rolls) require it, and it can also be useful if the GM wants a measure of roughly how strongly a character succeeded or failed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    342.9129943847656,
+    578.2415771484375,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    580.4158935546875,
+    369.8940124511719
+   ],
+   [
+    314.5072021484375,
+    368.9129943847656,
+    578.8704833984375,
+    382.8940124511719
+   ],
+   [
+    315.25628662109375,
+    381.9129943847656,
+    513.5511474609375,
+    395.8940124511719
+   ]
+  ],
+  "en": "A character’s {Degrees of Success (DoS)} on a test is equal to the 10’s digit (the first number) of the result of their d100 roll. A character always achieves at least one degree of success if they pass a test, even if they roll a single digit result.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    407.9129943847656,
+    581.2026977539062,
+    421.7179870605469
+   ],
+   [
+    315.1122131347656,
+    420.9129943847656,
+    578.0466918945312,
+    434.7179870605469
+   ],
+   [
+    315.15289306640625,
+    433.9129943847656,
+    577.7880859375,
+    447.7179870605469
+   ],
+   [
+    314.0914001464844,
+    446.9129943847656,
+    572.4132690429688,
+    460.7179870605469
+   ]
+  ],
+  "en": "*Example: A character succeeds on a test with a target number of 47, and they rolled a 32, so they achieved three degrees of success. If the same character were to pass that same test with any roll ranging from 40 to 47, then they would achieve four degrees of success instead.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    472.9129943847656,
+    578.2344970703125,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    578.73291015625,
+    499.8940124511719
+   ],
+   [
+    315.24420166015625,
+    498.9129943847656,
+    578.1625366210938,
+    512.8939819335938
+   ],
+   [
+    315.0076904296875,
+    511.9129943847656,
+    530.4966430664062,
+    525.8939819335938
+   ]
+  ],
+  "en": "A character’s {Degrees of Failure (DoF)} on a test is equal to one plus the tens digit of the difference between the result of their d100 roll and their target number. A character always fails with at least one degree of success if they fail a test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    537.9130249023438,
+    580.9890747070312,
+    551.718017578125
+   ],
+   [
+    315.1122131347656,
+    550.9130249023438,
+    569.19775390625,
+    564.718017578125
+   ]
+  ],
+  "en": "*Example: A character fails on a test with a target number of 57, and they rolled a 72. So, they failed with two degrees of failure.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    576.9130249023438,
+    578.1773681640625,
+    590.8939819335938
+   ],
+   [
+    315.2771911621094,
+    589.9130249023438,
+    578.3782348632812,
+    603.8939819335938
+   ],
+   [
+    315.54339599609375,
+    602.9130249023438,
+    578.2277221679688,
+    616.8939819335938
+   ],
+   [
+    315.4993896484375,
+    616.1110229492188,
+    578.0418090820312,
+    629.322021484375
+   ],
+   [
+    315.0758972167969,
+    629.1110229492188,
+    413.63482666015625,
+    642.322021484375
+   ]
+  ],
+  "en": "As characters improve their target numbers for common tasks by increasing their skills, then higher and higher degrees of success naturally become possible for them. **A character with a Target Number over 100 adds the 10s digit of their Target Number to their DoS.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

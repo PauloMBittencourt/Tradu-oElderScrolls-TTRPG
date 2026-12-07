@@ -1,0 +1,586 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    56.913002014160156,
+    299.7777099609375,
+    70.89399719238281
+   ],
+   [
+    36.45539855957031,
+    69.91300201416016,
+    299.50836181640625,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.7583923339844,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    156.82510375976562,
+    109.89399719238281
+   ]
+  ],
+  "en": "Combat oriented characters should think about how their character fights. This means considering both how they plan to engage and defeat their enemies in combat, as well as how they plan to survive combat.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    121.91300201416016,
+    299.89117431640625,
+    135.8939971923828
+   ],
+   [
+    36.543399810791016,
+    134.91299438476562,
+    299.3145446777344,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.4547119140625,
+    161.8939971923828
+   ],
+   [
+    36.18920135498047,
+    160.91299438476562,
+    299.1540222167969,
+    174.8939971923828
+   ],
+   [
+    36.0077018737793,
+    173.91299438476562,
+    299.3812255859375,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.2608337402344,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    106.58921813964844,
+    213.8939971923828
+   ]
+  ],
+  "en": "Don’t be a “one-trick pony”! Characters who focus on a singular style of engagement should consider having back-up options available for when they find themselves in an unexpected situation. For example, a barbarian who prefers to fight in melee with an axe might choose to also carry axes with the Thrown quality so that they can attack at range when getting in close is not an option.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    225.91299438476562,
+    299.324951171875,
+    239.8939971923828
+   ],
+   [
+    36.277198791503906,
+    238.91299438476562,
+    301.4396057128906,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.7139892578125,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    299.1306457519531,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    299.6227111816406,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    299.24969482421875,
+    304.8940124511719
+   ],
+   [
+    36.299198150634766,
+    303.9129943847656,
+    294.1468505859375,
+    317.8940124511719
+   ]
+  ],
+  "en": "Characters that aren’t naturally tough will need another way to mitigate damage, either through magical means, the use of armor, or evasion. When it comes to winning the fight, it’s important to consider how your character will position themselves relative to the rest of the party: having a “front line” can be very useful if certain characters intend to engage at range, though these front-liners will often find themselves fighting outnumbered.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    329.9129943847656,
+    299.3550720214844,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.78521728515625,
+    356.8940124511719
+   ],
+   [
+    36.26729965209961,
+    355.9129943847656,
+    299.1551513671875,
+    369.8940124511719
+   ],
+   [
+    36.45539855957031,
+    368.9129943847656,
+    297.0201110839844,
+    382.8940124511719
+   ]
+  ],
+  "en": "There are also a wide variety of non-combat oriented characters that one might wish to create. There are too many to cover here, but in general it is still important to consider how these characters will handle themselves if the party gets into a fight.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    394.3919982910156,
+    112.88321685791016,
+    408.3840026855469
+   ]
+  ],
+  "en": "Skill and Talents",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    407.9129943847656,
+    299.578125,
+    421.8940124511719
+   ],
+   [
+    36.25630187988281,
+    420.9129943847656,
+    299.3421630859375,
+    434.8940124511719
+   ],
+   [
+    36.45539855957031,
+    433.9129943847656,
+    299.541259765625,
+    447.8940124511719
+   ],
+   [
+    36.416900634765625,
+    446.9129943847656,
+    299.5992126464844,
+    460.8940124511719
+   ],
+   [
+    36.45539855957031,
+    459.9129943847656,
+    114.41131591796875,
+    473.8940124511719
+   ]
+  ],
+  "en": "The UESRPG 3e has a large number of skills and talents that players can choose from when creating their characters, which can lead to some difficult choices. Fortunately there are a few general guidelines that players can follow when navigating character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    485.9129943847656,
+    299.22412109375,
+    499.8940124511719
+   ],
+   [
+    35.94169998168945,
+    498.9129943847656,
+    299.797607421875,
+    512.8939819335938
+   ],
+   [
+    36.543399810791016,
+    511.9129943847656,
+    301.43621826171875,
+    525.8939819335938
+   ],
+   [
+    36.0077018737793,
+    524.9130249023438,
+    301.49981689453125,
+    538.8939819335938
+   ],
+   [
+    35.925201416015625,
+    537.9130249023438,
+    299.37359619140625,
+    551.8939819335938
+   ],
+   [
+    33.000301361083984,
+    550.9130249023438,
+    299.15625,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    152.10829162597656,
+    577.8939819335938
+   ]
+  ],
+  "en": "When it comes to skills, it’s important to decide how specialized your character needs to be. Mages dedicated to one particular school of magic, or warriors devoted to a specific way of combat, would both benefit from having a high rank in the relevant skill. Rogue type characters, on the other hand, can adopt a more “jack of all trades” approach as they need to be able to navigate a wide variety of situations.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    589.9130249023438,
+    299.45428466796875,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    301.39044189453125,
+    616.8939819335938
+   ],
+   [
+    36.145198822021484,
+    615.9130249023438,
+    300.276123046875,
+    629.8939819335938
+   ],
+   [
+    35.81740188598633,
+    628.9130249023438,
+    299.71075439453125,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    127.4551010131836,
+    655.8939819335938
+   ]
+  ],
+  "en": "There are also a number of non-combat skills that every character should consider learning, even if only at a very low level. Skills like Observe, Survival, Lore, Ride, Navigate, Profession: Medicine and Athletics are extremely useful for all types of traveling adventurers.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    667.9130249023438,
+    299.6739807128906,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    301.3749694824219,
+    694.8939819335938
+   ],
+   [
+    36.145198822021484,
+    693.9130249023438,
+    299.149169921875,
+    707.8939819335938
+   ],
+   [
+    36.45539855957031,
+    706.9130249023438,
+    299.3186950683594,
+    720.8939819335938
+   ],
+   [
+    35.58530044555664,
+    719.9130249023438,
+    290.64990234375,
+    733.8939819335938
+   ]
+  ],
+  "en": "Talents are a little more difficult to choose: there are a variety of talents that have powerful effects, but it’s easy to go overboard. Some talents unlock the ability to do things other characters cannot, while others function to augment a particular skill (such as by providing rerolls or replacing degrees of success).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    316.9129943847656,
+    578.9667358398438,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.8401489257812,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    578.0137939453125,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.7860107421875,
+    369.8940124511719
+   ],
+   [
+    315.24530029296875,
+    368.9129943847656,
+    385.1272277832031,
+    382.8940124511719
+   ]
+  ],
+  "en": "The critical decision is which of these abilities are necessary to the character, and which are just nice to have. The former are worth investing in early, while it is often better to replace the latter with additional skill ranks that will prove critical at lower XP values.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    394.3919982910156,
+    401.1100158691406,
+    408.3840026855469
+   ]
+  ],
+  "en": "Surviving Combat",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    407.9129943847656,
+    578.04833984375,
+    421.8940124511719
+   ],
+   [
+    315.24420166015625,
+    420.9129943847656,
+    578.27099609375,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.7440795898438,
+    447.8940124511719
+   ],
+   [
+    314.8327941894531,
+    446.9129943847656,
+    578.4139404296875,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    579.4356079101562,
+    473.8940124511719
+   ],
+   [
+    315.0351867675781,
+    472.9129943847656,
+    578.801513671875,
+    486.8940124511719
+   ],
+   [
+    315.54339599609375,
+    485.9129943847656,
+    580.4332885742188,
+    499.8940124511719
+   ],
+   [
+    315.2673034667969,
+    498.9129943847656,
+    578.7967529296875,
+    512.8939819335938
+   ],
+   [
+    315.25628662109375,
+    511.9129943847656,
+    578.5464477539062,
+    525.8939819335938
+   ],
+   [
+    315.4554138183594,
+    524.9130249023438,
+    578.4984741210938,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    555.613037109375,
+    551.8939819335938
+   ]
+  ],
+  "en": "Even characters who shine off the battlefield can expect to find themselves in combat at least once during a campaign. It is important for every character to have a plan when things get violent. Perhaps the most important thing to remember when approaching combat is to not bite off more than you can chew: fighting outnumbered is a very dangerous prospect, even for skilled warriors. There are ways to prepare for this situation, however: clever use of flanking and long Reach weapons, or proficiency in the Evade skill can allow a character to survive in combat against many enemies, while heavy armor and healing magic can allow characters to last longer under pressure.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    563.9130249023438,
+    578.9923706054688,
+    577.8939819335938
+   ],
+   [
+    314.89990234375,
+    576.9130249023438,
+    578.3753662109375,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.1774291992188,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.2492065429688,
+    616.8939819335938
+   ],
+   [
+    315.54339599609375,
+    615.9130249023438,
+    580.555419921875,
+    629.8939819335938
+   ],
+   [
+    314.89990234375,
+    628.9130249023438,
+    442.59893798828125,
+    642.8939819335938
+   ]
+  ],
+  "en": "Additionally, all characters stand to benefit from raising their Endurance score where possible regardless of their approach to combat or their character archetype. Given that Endurance directly relates to HP and Wound Threshold, a high endurance score increases a character’s general survivability. In other words, Endurance is not a dump stat!",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    654.9130249023438,
+    578.6555786132812,
+    668.8939819335938
+   ],
+   [
+    315.2673034667969,
+    667.9130249023438,
+    578.8030395507812,
+    681.8939819335938
+   ],
+   [
+    315.2771911621094,
+    680.9130249023438,
+    580.4682006835938,
+    694.8939819335938
+   ],
+   [
+    315.1122131347656,
+    693.9130249023438,
+    578.1514282226562,
+    707.8939819335938
+   ],
+   [
+    315.2673034667969,
+    706.9130249023438,
+    577.9448852539062,
+    720.8939819335938
+   ],
+   [
+    315.24420166015625,
+    719.9130249023438,
+    577.6411743164062,
+    733.8939819335938
+   ]
+  ],
+  "en": "Characters who have neither the ability to effectively fight in heavy armor, or the speed to dance around their foes, will benefit most from simply not getting caught in a direct engagement. Characters wielding ranged weapons or using ranged magic can have a profound impact on the fight from a safe distance, where there is a much lower risk of having an axe buried in one’s skull.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ }
+]

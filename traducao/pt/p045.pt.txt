@@ -1,0 +1,62 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Dwemer
+
+@@ 9 par
+Os Dwemer, o “povo das profundezas”, são uma lendária “Raça Perdida” de Mer de Dwemereth, que abrangia sobretudo a atual Ventálva, onde se acredita que tenham sido mais numerosos, embora também tivessem forte presença em Malhocaído, Alta Rocha e Orlacéu. As raças mer usam o termo “Dwemer”, que significa “Elfos das Profundezas” ou “Povo das Profundezas”. Os homens costumam chamá-los de Anões. A história antiga dos Dwemer ainda está envolta em mistério. Não se conhece nenhum relato da sua separação dos Aldmer, que deve ter acontecido muito cedo na história de Tamriel, já que a sua sociedade tinha pouca relação com a dos Altmer além de alguns princípios legais parecidos. Os Dwemer construíram elaboradas cidades subterrâneas perto e debaixo de cordilheiras, como as Montanhas Velothi e a Montanha Vermelha, e nas montanhas da ilha de Stros M’Kai.
+
+@@ 10 par
+Muitos equívocos sobre eles correram por séculos: os estudiosos acharam por muito tempo que a maioria das ruínas dwemer espalhadas por Tamriel fora de Ventálva eram meros postos avançados e que havia poucos povoados dwemer importantes em outros lugares até 1E 420. A sua sociedade era formada por clãs livres-pensadores, porém reclusos, devotados aos segredos da ciência, da engenharia e do arcano, até desaparecerem misteriosamente por volta de 1E 700.
+
+@@ 11 titulo
+Personagens Dwemer
+
+@@ 12 par
+Abaixo estão as regras para criar personagens dwemer. Com a permissão do Mestre, trate o Dwemer como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 13 centro
+**Atributos Básicos dos Dwemer**
+
+@@ 14 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 15 item
+**Poço de Poder (5)**
+
+@@ 16 item
+**Fraqueza (Gelo, 1):** o personagem aumenta em 1 todo dano de gelo recebido, depois da mitigação, e sofre penalidade de -10 nos testes para resistir a efeitos de gelo que não causam dano. Este traço é cumulativo.
+
+@@ 17 par
+**Poderes** (veja a seção de Poderes, mais adiante neste capítulo)
+
+@@ 18 item
+O Chamado
+
+@@ 19 par
+**Outros**
+
+@@ 20 item
+Os personagens dwemer sofrem penalidade de -10 nos testes de Sobrevivência feitos na superfície.
+
+@@ 21 item
+Na criação de personagem, os Dwemer podem começar com a perícia Lógica treinada no grau Novato, de graça.

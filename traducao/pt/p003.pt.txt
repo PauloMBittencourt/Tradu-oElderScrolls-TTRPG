@@ -1,0 +1,66 @@
+@@ 1 titulo
+Créditos
+
+@@ 2 centro
+Este livro é a **{Versão 4}** do **{Livro Básico} {do UESRPG 3e}**.
+
+@@ 3 centro
+A versão mais recente do jogo sempre pode ser encontrada on-line no nosso compêndio de arquivos/links.
+
+@@ 4 centro
+Fale conosco pelo e-mail seht.uesrpg@gmail.com
+
+@@ 5 par
+**Coordenadores**
+
+@@ 6 centro
+**Designers**
+
+@@ 7 centro
+**Colaboradores**
+
+@@ 43 titulo
+Propriedade Intelectual
+
+@@ 44 par
+Os autores deste livro não reivindicam a propriedade de nenhuma das propriedades intelectuais aqui presentes. Esta é uma obra de fã, puramente não oficial e sem fins lucrativos, e a sua distribuição comercial para quem quer que seja, sob qualquer circunstância, é estritamente proibida.
+
+@@ 45 titulo
+Arte
+
+@@ 46 par
+Os autores deste livro não reivindicam a propriedade de nenhuma das imagens desta obra ou das obras ligadas a ela. Toda a arte é usada sem permissão. Todo o crédito vai para os respectivos donos:
+   *1Rich1*
+
+@@ 100 centro
+**Agradecimentos**
+
+@@ 104 centro
+Nossos muitos testadores
+
+@@ 113 centro
+Sheogorath (vulgo
+
+@@ 115 centro
+Gato do Skooma)
+
+@@ 116 centro
+Você, pelo seu apoio!
+
+@@ 118 titulo
+The Elder Scrolls®
+
+@@ 119 par
+Copyright © 1993-2016 Bethesda Softworks LLC, uma empresa ZeniMax Media. The Elder Scrolls, Bethesda Softworks, ZeniMax e os respectivos logotipos são marcas registradas da ZeniMax Media Inc. Todos os direitos reservados.
+
+@@ 120 titulo
+Outros Jogos
+
+@@ 121 par
+Este jogo se inspira em vários outros RPGs, em especial Dark Heresy (Fantasy Flight Games), Eclipse Phase (Posthuman Studios) e RuneQuest Sixth Edition (The Design Mechanism). Os autores deste livro não reivindicam a propriedade de nenhum desses jogos nem de nenhuma das mecânicas tiradas ou inspiradas deles. Todo o crédito vai para os respectivos donos.
+
+@@ 122 titulo
+Este Livro
+
+@@ 123 par
+Os elementos desta obra que não são propriedade intelectual dos grupos e pessoas citados acima, ou de grupos e pessoas não citados, estão licenciados sob a Licença Creative Commons Atribuição-NãoComercial-CompartilhaIgual 3.0 Não Adaptada.

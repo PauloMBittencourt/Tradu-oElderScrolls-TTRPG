@@ -1,0 +1,83 @@
+@@ 1 titulo
+Comum
+
+@@ 2 par
+**2 Pontos de Traço** O personagem tem uma aparência excepcionalmente comum, o que, para o bem ou para o mal, o torna mais difícil de lembrar e reconhecer. Sempre que tenta se misturar a uma multidão (seja o povo em geral, seja vestido como um grupo do qual tenta parecer membro só pela aparência), ganha +10 em todos os testes de Subterfúgio e Furtividade para se misturar. Além disso, quando fizer sentido e a critério do Mestre, qualquer personagem ou PdM que tente lembrar ou descrever o personagem terá dificuldade, descrevendo-o errado ou simplesmente sem conseguir lembrar dele (para o bem ou para o mal).
+
+@@ 3 titulo
+Traços Negativos
+
+@@ 4 par
+Os personagens podem ganhar os Pontos de Traço listados em troca de assumir um ou mais dos seguintes traços negativos.
+
+@@ 5 titulo
+Vício (X)
+
+@@ 6 par
+**+2 Pontos de Traço** O personagem é viciado em alguma substância, como álcool, açúcar lunar, skooma ou drogas ainda mais estranhas e exóticas, como o orvalho-de-fell. Se não puder consumir a droga com regularidade (drogas mais acessíveis exigem acesso mais frequente), sofre penalidade de -10 em todos os testes, que piora em -10 a cada dia que passa, até no máximo -30, até que consiga a sua dose.
+
+@@ 7 titulo
+Aversão (X, Y)
+
+@@ 8 par
+**+1 Ponto de Traço por Y** O personagem tem medo ou aversão a algo (X). Isso pode representar uma fobia, uma esquiva compulsiva ou um forte desgosto por certa coisa. Quando exposto à sua aversão, sofre -10 por Y em todos os testes.
+
+@@ 9 titulo
+Reflexos Ruins
+
+@@ 10 par
+**+2 Pontos de Traço** O personagem costuma reagir devagar. Ao rolar Iniciativa, rola duas vezes e fica com o menor resultado.
+
+@@ 11 titulo
+Paralisia em Combate
+
+@@ 12 par
+**+3 Pontos de Traço** O personagem costuma travar em situações perigosas e precisa fazer um teste de Vontade sempre que um combate começa. Se fracassar, não pode fazer ações nem reações na primeira Rodada.
+
+@@ 13 titulo
+Sentido Embotado (X)
+
+@@ 14 par
+**+1 Ponto de Traço** O personagem sofre penalidade de -10 nos testes de Percepção ligados ao sentido escolhido.
+
+@@ 15 titulo
+Voz Perturbadora
+
+@@ 16 par
+**+1 Ponto de Traço** O personagem tem uma voz intimidante e perturbadora. Ganha bônus de +10 nos testes de Persuasão para intimidar, mas sofre -10 em todos os outros testes de Personalidade que envolvem falar.
+
+@@ 17 titulo
+Analfabeto
+
+@@ 18 par
+**+3 Pontos de Traço** O personagem não sabe ler nem escrever.
+
+@@ 19 titulo
+Incompetente (X, Y)
+
+@@ 20 par
+**+1 Ponto de Traço por X** O personagem é especialmente ruim em algo. Escolha uma perícia que o personagem tenha e algo ligado a ela em que ele seria considerado incompetente, como se escolhesse uma especialização. Precisa ser algo geral o bastante para que ele possa ser obrigado a rolar em algum momento, numa perícia treinada pelo menos em +0, como Natação para Atletismo (o Mestre decide o que vale). Sempre que o personagem for obrigado a rolar a perícia escolhida numa situação afetada pela Incompetência, sofre penalidade de -10 por X nessa rolagem.
+
+@@ 21 titulo
+Pouca Tolerância à Dor
+
+@@ 22 par
+**+3 Pontos de Traço** O personagem tem um limiar baixo para a dor e sofre penalidade de -10 para resistir ao Teste de Choque causado por Ferimentos e em qualquer teste de Vontade para resistir aos efeitos da dor. Além disso, a penalidade passiva de Ferimento sobe para -30, no lugar de -20.
+
+@@ 23 titulo
+Ingênuo
+
+@@ 24 par
+**+2 Pontos de Traço** O personagem não tem experiência em certos meios. Sempre que achar adequado, o Mestre pode pedir um teste de Inteligência para que o personagem não entenda mal certa situação social.
+
+@@ 25 titulo
+Desatento
+
+@@ 26 par
+**+2 Pontos de Traço** O personagem muitas vezes não percebe o perigo. Sofre -20 nos testes de Percepção que determinam se ele é surpreendido por um inimigo.
+
+@@ 27 titulo
+Estigma Social (X)
+
+@@ 28 par
+**+1 Ponto de Traço** O personagem sofre um estigma (escolhido ao ganhar o traço) em certas situações sociais e sofre penalidade de -10 nos testes sociais nessas situações. O personagem pode ter este traço várias vezes, com estigmas diferentes.

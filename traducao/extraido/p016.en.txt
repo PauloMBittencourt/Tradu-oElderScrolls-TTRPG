@@ -1,0 +1,77 @@
+@@ 1 titulo
+Characteristics
+
+@@ 2 par
+The eight {Characteristics} are values that define the broad physical and mental capabilities of each character. Characteristics have two pieces of information associated with them: the characteristic score, and the characteristic bonus.
+
+@@ 3 par
+A Characteristic’s {Score} is a numerical value representing that specific Characteristic. It has a minimum of zero, but there is no upper limit on its value. The scores tend to hover in the 35-45 range on average. Higher values are better. A given characteristic’s {Bonus} is a value equal to the tens digit of the associated characteristic score and is used for certain calculations where the full score is too large. Below is a list of all the characteristics that define a character, how they are abbreviated, and what they each represent.
+
+@@ 4 centro
+*“Look at the muscles on you!”*
+
+@@ 5 centro
+*- The Cyrodilic Populace*
+
+@@ 6 par
+{Strength} (Str / SB) measures a character’s physical prowess and their ability to employ that prowess and push themselves to their physical limits.
+
+@@ 7 par
+{Endurance} (End / EB) measures a character’s physical health, stamina and toughness, and their resistance to damage.
+
+@@ 8 par
+{Agility} (Ag / AB) measures a character’s physical speed, reflexes, and coordination, reflecting their overall ability to move quickly and gracefully.
+
+@@ 9 par
+{Intelligence} (Int / IB) measures a character’s mental prowess, problem solving, reasoning, ability to recall information, and understanding of the mysteries of magicka.
+
+@@ 10 par
+{Willpower} (Wp / WB) measures a character’s mental control, resilience, and their ability to control and shape magicka.
+
+@@ 11 par
+{Perception} (Prc / PcB) measures a character’s physical awareness, as well as the accuracy of their “gut instincts” and intuition.
+
+@@ 12 par
+{Personality} (Prs / PsB) measures a character’s natural charisma, presence, expressiveness, and social abilities.
+
+@@ 13 par
+{Luck} (Lck / LB) measures a character’s good fortune and how often events tend to go their way. See Luck in Chapter 5.
+
+@@ 14 titulo
+Favored Characteristics
+
+@@ 15 par
+Not all characteristics are created equal! Some characters excel in certain areas over others, beyond a simple difference in raw characteristic score. {Favored Characteristics} are those characteristics a character is naturally gifted in; improving those characteristics, or skills and abilities associated with them (including specializations), is easier than usual. Each PC has two favored characteristics. Advancing or learning skills or talents governed by a favored characteristic, or advancing that characteristic, costs 75% of the usual XP cost (round down to the nearest multiple of 5).
+
+@@ 16 titulo
+Attributes
+
+@@ 17 par
+A character’s {Attributes} are statistics derived from a character’s characteristics that represent more specific measurements of a character’s capabilities. While characteristics reflect general aptitude in a certain area, attributes measure specific values with very precise meanings used for particular game mechanics.
+
+@@ 18 titulo
+Health Points (Endurance / 2)
+
+@@ 19 par
+A character’s Health Points (HP) maximum is equal to half their Endurance score (round up) and reflects how much damage they can withstand before they die. Damage that characters take reduce their current HP by the equivalent amount. For information, see Physical Health in Chapter 5.
+
+@@ 20 titulo
+Wound Threshold (EB + SB + WB)
+
+@@ 21 par
+A character’s Wound Threshold (WT) is equal to the sum of their Endurance, Strength, and Willpower bonuses and reflects the amount of damage an attack must deal to wound the character. For information, see Physical Health in Chapter 5.
+
+@@ 22 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in Chapter 5, then your character will not have a Wound Threshold Attribute.
+
+@@ 23 titulo
+Stamina Points (Endurance Bonus)
+
+@@ 24 par
+A character’s Stamina Point (SP) maximum is equal to their Endurance bonus, though it may be modified in other ways. When characters fall below zero SP they gain a level of the fatigue condition. For information, see Physical Health in Chapter 5.
+
+@@ 25 titulo
+Magicka Points (Intelligence)
+
+@@ 26 par
+A character’s Magicka Points (MP) maximum, which is equal to their Intelligence score, is a measure of how much magical energy (known as magicka) the character is naturally able to draw upon from their reserves. For information, see Chapter 6: Magic.

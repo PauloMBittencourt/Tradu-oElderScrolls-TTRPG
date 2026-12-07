@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    87.5927963256836,
+    71.8009033203125,
+    527.0018920898438,
+    114.6749038696289
+   ]
+  ],
+  "en": "Chapter 2: Character Creation",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    107.99517822265625,
+    134.91299438476562,
+    541.4630126953125,
+    148.71800231933594
+   ]
+  ],
+  "en": "*“Ah yes, we’ve been expecting you! You’ll have to be recorded before you’re officially released. There are a few*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    72.05390167236328,
+    147.91299438476562,
+    251.25714111328125,
+    161.71800231933594
+   ]
+  ],
+  "en": "*ways we can do this, and the choice is yours.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    203.55650329589844,
+    173.91299438476562,
+    407.33929443359375,
+    187.71800231933594
+   ]
+  ],
+  "en": "*Socucius Ergalla, The Elder Scrolls III: Morrowind*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

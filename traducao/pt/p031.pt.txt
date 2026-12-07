@@ -1,0 +1,50 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Bretão
+
+@@ 9 par
+Os Bretões são uma raça de homens nativa da província de Alta Rocha, no noroeste. Em geral, os Bretões têm cabelos escuros, são altos e dotados de uma inteligência e uma força de vontade raras entre as raças humanas de Tamriel. Apesar da altura, costumam ter o corpo mais franzino, menos musculoso que o dos Redguards ou dos Nórdicos. Os Bretões descendem de linhagens aldmeri e nédicas, o que lhes dá uma combinação única: o talento aldmeri inato para a magia é reforçado e, graças à herança nédica, a vulnerabilidade à magia é suprimida.
+
+@@ 10 par
+Culturalmente, os Bretões têm grande amor pela arte e pela filosofia, além de uma ligação inata com a magia; por isso, muitos seguem a vida acadêmica e se tornam grandes magos e feiticeiros. Os Bretões também tendem à cavalaria, movidos pela “obsessão da demanda” por boas ações que permeia a sociedade bretã.
+
+@@ 11 par
+Vale citar também o Povo do Alcance (Reachmen), um grupo dissidente de Bretões que habita o Alcance, a oeste, entre Alta Rocha e Orlacéu. Opostos com violência aos reinos bretões e às brigas internas de Alta Rocha, formaram uma sociedade tribal baseada na magia rústica aprendida com os Orcs e com as bruxas-corvo (Hagravens). Muito mais ferozes que os primos cultos, vivem uma vida bem mais primitiva, trocando as lâminas de aço de Alta Rocha por pedra e osso, e os castelos e torres por cavernas naturais.
+
+@@ 12 centro
+**Atributos Básicos dos Bretões**
+
+@@ 13 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 14 item
+**Resistência (Magia, 2):** o personagem reduz em 2 todo dano mágico recebido e ganha bônus de +20 nos testes para resistir a efeitos mágicos que não causam dano.
+
+@@ 15 item
+**Poço de Poder (10):** personagens com este traço têm mais magicka que o normal. Aumente o PM máximo em 10. Este traço é cumulativo.
+
+@@ 16 par
+**Outros**
+
+@@ 17 item
+Na criação de personagem, os Bretões podem escolher **uma** das perícias de magia tradicionais (Alquimia, Alteração, Conjuração, Destruição, Encantamento, Ilusão, Misticismo, Necromancia ou Restauração) para começar treinada no grau Novato, de graça.

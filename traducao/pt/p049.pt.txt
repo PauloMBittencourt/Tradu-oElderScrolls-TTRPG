@@ -1,0 +1,131 @@
+@@ 1 celula
+**1d5**
+
+@@ 2 celula
+**Resultado**
+
+@@ 3 celula
+O Guerreiro
+
+@@ 4 celula
+A Dama
+
+@@ 5 celula
+O Corcel
+
+@@ 6 celula
+O Lorde
+
+@@ 7 celula
+Role de novo e use a versão Amaldiçoada do resultado
+
+@@ 8 celula
+**1d5**
+
+@@ 9 celula
+**Resultado**
+
+@@ 10 celula
+O Mago
+
+@@ 11 celula
+O Aprendiz
+
+@@ 12 celula
+O Atronach
+
+@@ 13 celula
+O Ritual
+
+@@ 14 celula
+Role de novo e use a versão Amaldiçoada do resultado
+
+@@ 15 celula
+**1d5**
+
+@@ 16 celula
+**Resultado**
+
+@@ 17 celula
+O Ladrão
+
+@@ 18 celula
+A Amante
+
+@@ 19 celula
+A Sombra
+
+@@ 20 celula
+A Torre
+
+@@ 21 celula
+Role de novo e use a versão Amaldiçoada do resultado
+
+@@ 22 titulo
+Determinar o Signo
+
+@@ 23 par
+Em seguida, você rola o Signo do personagem, escolhendo a constelação regente do Guerreiro, do Mago ou do Ladrão e rolando 1d5 na tabela correspondente. Neste passo, há uma chance de o personagem receber a versão Amaldiçoada pelas Estrelas de um signo, refletindo a presença ameaçadora da Serpente no momento do seu nascimento. Os poderes dados pelos Signos estão na seção de Poderes, mais adiante neste capítulo.
+
+@@ 24 par
+**Sorte** O jogador pode reduzir permanentemente a Sorte do personagem em 5 para escolher o Signo que quiser (10 para a versão amaldiçoada), antes ou depois de rolar na tabela. Ou, se decidir rolar e tirar um signo comum, pode reduzir permanentemente a Sorte em 5 para ficar com a versão amaldiçoada.
+
+@@ 25 centro
+**Tabela de Signos do Guerreiro**
+
+@@ 26 centro
+**Tabela de Signos do Mago**
+
+@@ 27 centro
+**Tabela de Signos do Ladrão**
+
+@@ 28 par
+**Regra Opcional: Signo à Escolha do Jogador** Alguns grupos podem não gostar do elemento aleatório de rolar o signo. Se o grupo todo concordar, basta escolher o signo, sem custo de Sorte.
+
+@@ 29 titulo
+O Guerreiro
+
+@@ 30 par
+*“O Guerreiro é a primeira Constelação Guardiã e protege as suas regidas nas Estações delas. A estação do próprio Guerreiro é a Última Semente, quando a sua Força é necessária para a colheita. As suas Regidas são a Dama, o Corcel e o Lorde. Os nascidos sob o signo do Guerreiro são hábeis com todo tipo de arma, mas têm o pavio curto.”*
+
+@@ 31 item
+Os nascidos sob o signo do **Guerreiro** aumentam em 1 o máximo de PVg.
+
+@@ 32 item
+**Guerreiro Amaldiçoado:** como acima, mas também ganha 5 de Força e perde 5 de Vontade.
+
+@@ 33 titulo
+A Dama
+
+@@ 34 par
+*“A Dama é uma das Regidas do Guerreiro, e a sua Estação é o Fogo do Coração. Os nascidos sob o signo da Dama são bondosos e tolerantes.”*
+
+@@ 35 item
+Os nascidos sob o signo da **Dama** ganham 5 de Personalidade.
+
+@@ 36 item
+**Dama Amaldiçoada:** como acima, mas também ganha 5 de Resistência e perde 5 de Força.
+
+@@ 37 titulo
+O Corcel
+
+@@ 38 par
+*“O Corcel é uma das Regidas do Guerreiro, e a sua Estação é o Meio do Ano. Os nascidos sob o signo do Corcel são impacientes e vivem correndo de um lugar para outro.”*
+
+@@ 39 item
+Os nascidos sob o signo do **Corcel** aumentam o Deslocamento em 2.
+
+@@ 40 item
+**Corcel Amaldiçoado:** como acima, mas também ganha 5 de Agilidade e perde 5 de Vontade ou de Percepção (escolha uma).
+
+@@ 41 titulo
+O Lorde
+
+@@ 42 par
+*“A Estação do Lorde é a Primeira Semente, e ele vela por toda Tamriel durante o plantio. Os nascidos sob o signo do Lorde são mais fortes e saudáveis que os nascidos sob outros signos.”*
+
+@@ 43 item
+Os nascidos sob o signo do **Lorde** dobram a taxa de cura natural.
+
+@@ 44 item
+**Lorde Amaldiçoado:** como acima, mas também ganha 5 de Resistência e o traço Fraqueza (fogo, 2).

@@ -1,0 +1,86 @@
+@@ 1 titulo
+Character Traits
+
+@@ 2 par
+During character creation, players may take certain traits to add flavor to their characters. A character is not required to take any traits, but they are recommended. Traits are chosen from a preset list. Each trait has an associated **Trait Point** cost or bonus. Character Traits with positive effects (Listed here as Positive Traits) incur Trait Point costs, while traits with negative effects (Listed here as Negative Traits) provide Trait Point bonuses.
+
+@@ 3 par
+In Character Creation, player characters start with 1 Trait Point. Then, **players may purchase up to 5 Character Traits** by purchasing any combination of Negative and Positive Traits. After Character Creation is completed, all remaining Trait Points are then lost. However, this is not the end-all be-all for Character Traits; GMs may determine that, given some series of events or some level of character growth, a player character might lose a trait and/or gain another.
+
+@@ 4 titulo
+Positive Traits
+
+@@ 5 par
+Characters can spend Trait Points in exchange for gaining one or more of the following positive traits.
+
+@@ 6 titulo
+Attractive
+
+@@ 7 par
+**2 Trait Points** The character is attractive. They gain a +10 bonus to any Personality test where their beauty plays a major role in the outcome.
+
+@@ 8 titulo
+Brave
+
+@@ 9 par
+**3 Trait Points** The character is lionhearted and does not scare easily. They gain a +20 bonus on Willpower tests to resist Fear or Intimidation.
+
+@@ 10 titulo
+Common Sense
+
+@@ 11 par
+**3 Trait Points** The character has innately good judgement, allowing them to avoid the simple disasters in life. Any time the character is about to make an objectively bad decision, the GM should intervene to prompt the character to reassess things.
+
+@@ 12 titulo
+Direction Sense
+
+@@ 13 par
+**1 Trait Point** The character has a good sense of direction, and can always find north when outdoors. Additionally, the character can reroll one failed Navigate test per Long Rest.
+
+@@ 14 titulo
+First Impression
+
+@@ 15 par
+**1 Trait Point** The character makes a good impression and gains a +10 bonus on any Personality test when first meeting someone new.
+
+@@ 16 titulo
+Good With Animals
+
+@@ 17 par
+**2 Trait Points** The character has an affinity for animals and gains a +10 bonus on any Profession: Animal Handling, Ride, or Survival tests to train or calm an animal.
+
+@@ 18 titulo
+Pain Tolerant
+
+@@ 19 par
+**3 Trait Points** The character has a high threshold for pain and gains a + 10 to Shock Tests. They also suffer -10 from the passive effects of wounds rather than the usual -20.
+
+@@ 20 titulo
+Perfect Memory
+
+@@ 21 par
+**3 Trait Points** The character is are blessed with flawless memory, and never need any kind of roll to remember anything they have seen or heard, and gain +1 bonus DoS on any successful Lore tests they make.
+
+@@ 22 titulo
+Preferred Enemy
+
+@@ 23 par
+**1 Trait Point (Character) / 3 Trait Points (Faction)** The character holds a grudge for a specific character or faction. The character gains a +10 on any tests made that bring direct harm to their preferred enemy, including Cast Magic actions, melee and ranged attacks, and other insidious means of harm.
+
+@@ 24 titulo
+Situational Awareness
+
+@@ 25 par
+**2 Trait Points** The character is hyper-aware of their surroundings, and can ignore any negative modifiers to Perception for being distracted, but not for poor lighting or environmental conditions.
+
+@@ 26 titulo
+Slippery
+
+@@ 27 par
+**3 Trait Points** The character is especially flexible and gains a +10 on Acrobatics tests involving flexibility, and can perform the Resist Secondary Action using Acrobatics.
+
+@@ 28 titulo
+Threat Awareness
+
+@@ 29 par
+**3 Trait Points** The character has a sixth sense for danger. Any time the character is Surprised, they can choose to roll Initiative instead, but takes a -20 on all non-defensive reactions in the first Round of combat.

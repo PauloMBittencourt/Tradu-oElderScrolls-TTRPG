@@ -1,0 +1,461 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    463.2599182128906,
+    79.49999237060547,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    463.2599182128906,
+    112.95020294189453,
+    475.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    463.2599182128906,
+    141.08509826660156,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    463.2599182128906,
+    172.66009521484375,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    463.2599182128906,
+    204.97500610351562,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    463.2599182128906,
+    235.1501007080078,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    463.2599182128906,
+    265.88006591796875,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    80.44640350341797,
+    84.2239990234375
+   ]
+  ],
+  "en": "Breton",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.991943359375,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    296.995849609375,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7130126953125,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7172546386719,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7365417480469,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.6272888183594,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.8239440917969,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.8086853027344,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.8954162597656,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    171.01290893554688,
+    213.8939971923828
+   ]
+  ],
+  "en": "The Bretons are a race of men native to the north western province of High Rock. Bretons as a whole are generally dark- haired, tall and gifted with a rare amount of intelligence and willpower compared to the other races of men across Tamriel. Despite their height, Bretons tend to have a slighter build, being less muscular than Redguards or Nords. Bretons are descended from both Aldmeri and Nedic bloodlines, giving them a unique combination of abilities that both enhances their innate Aldmeri talent for magic and suppresses their vulnerability to magic, thanks to their Nedic heritage.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    225.91299438476562,
+    299.7454833984375,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.5582275390625,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.756591796875,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.6048278808594,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.7533264160156,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    98.159912109375,
+    304.8940124511719
+   ]
+  ],
+  "en": "Culturally, Bretons possess a great love of art and philosophy, as well as an innate connection with magic; this leads many to scholarly pursuits, becoming great wizards and sorcerers. Bretons are also prone to engaging in knightly pursuits, driven on by a “quest-obsession” to do good deeds prevalent throught Breton society.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    316.9129943847656,
+    299.88751220703125,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.75030517578125,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.5782775878906,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.9590148925781,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    297.071533203125,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.76788330078125,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.73455810546875,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.8349304199219,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    211.3047637939453,
+    434.8940124511719
+   ]
+  ],
+  "en": "Also worthy of mention are the Reachmen, a splinter group of Bretons inhabiting the western reach that joins High Rock and Skyrim. Violently opposed to the Breton kingdoms and infighting of High Rock, the Reachmen have formed a tribal society based on hedge magic learned from Orcs and bird- witches known as Hagravens. Though far more ferocious than their cultured cousins, the Reachmen live far more primitive lives, trading the steel blades of High Rock for stone and bone, the castles and towers for natural caverns.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    104.7760009765625,
+    448.010009765625,
+    228.22402954101562,
+    460.0199890136719
+   ]
+  ],
+  "en": "**Breton Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    511.9129943847656,
+    271.0023498535156,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    524.9130249023438,
+    299.8263244628906,
+    538.8939819335938
+   ],
+   [
+    54.84489822387695,
+    537.9130249023438,
+    299.7036437988281,
+    551.8939819335938
+   ],
+   [
+    54.84489822387695,
+    550.9130249023438,
+    219.07489013671875,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Magic, 2):** This character reduces all incoming magic damage by 2 and gains a +20 bonus to tests made to resist non-damaging magical effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    563.9130249023438,
+    299.7276306152344,
+    577.8939819335938
+   ],
+   [
+    54.84489822387695,
+    576.9130249023438,
+    299.5885925292969,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    116.46691131591797,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Power Well (10):** Characters with this trait have more magicka than usual. Increase their MP max by 10. This trait can stack.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    616.1110229492188,
+    62.87300109863281,
+    629.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    628.9130249023438,
+    299.7043151855469,
+    642.8939819335938
+   ],
+   [
+    54.84489822387695,
+    641.9130249023438,
+    299.70111083984375,
+    655.8939819335938
+   ],
+   [
+    54.84489822387695,
+    654.9130249023438,
+    299.7457580566406,
+    668.8939819335938
+   ],
+   [
+    54.84489822387695,
+    667.9130249023438,
+    299.798583984375,
+    681.8939819335938
+   ],
+   [
+    54.84489822387695,
+    680.9130249023438,
+    109.89881134033203,
+    694.8939819335938
+   ]
+  ],
+  "en": "During character creation, Breton characters may pick **one** of the traditional magic skills (Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Mysticism, Necromancy, or Restoration) to begin trained at Novice rank for free.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

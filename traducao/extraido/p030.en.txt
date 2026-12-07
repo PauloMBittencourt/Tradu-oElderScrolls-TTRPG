@@ -1,0 +1,47 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Bosmer
+
+@@ 9 par
+The Bosmer (or Wood Elves, as they are also known) are a race of forest-dwelling Mer native to the province of Valenwood. In their own tongue, the Bosmer refer to themselves as the Boiche, or “Tree-Sap People”, a reference to their pact with the Aedra Y’ffre. Like other elves, the Bosmer were originally from the Summerset Isles; however, the Wood Elves scorned strict and formal lifestyle of their Aldmeri ancestors, choosing to travel to mainland Tamriel and live more carefree and simple lives. Chronologically, the First Era is officially marked as starting when the Bosmer united under the rule of the King Eplear, the first of the Camoran Dynasty. Bosmer are known across Tamriel as competent and deadly bow users; some rumors even claim that the Wood Elves were the first to have invented and used the bow as a weapon.
+
+@@ 10 par
+Despite the high status granted to Auri-El by most of the Merish pantheons, the Bosmer hold Y’ffre in the highest regard. As the first of the Aedra to help stabilize Nirn by becoming an earthbone, Y’ffre helped the Wood Elves maintain their shape during the Dawn Era. The grateful Bosmer accepted his patronage, making an oath known as the Green Pact and vowing to never eat nor harm any vegetation that grew within Valenwood (though other plants outside the province have no such protection). Because of their oath, those Bosmer native to Valenwood (and even some who leave) are carnivorous, even engaging in cannibalism on occasion.
+
+@@ 11 centro
+**Bosmer Characteristic Baseline**
+
+@@ 12 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 13 item
+**Disease Resistance (50%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 50, the character doesn’t get the disease.
+
+@@ 14 item
+**Resistance (Poison, 1):** This character reduces all incoming poison damage by 1 and gains a +10 bonus to tests made to resist non-damaging poison effects.
+
+@@ 15 item
+**(Racial) Natural Archers:** Bosmer add shortbows to any combat style they use, and this does not count towards that combat style’s five trained equipment types.
+
+@@ 16 item
+**(Racial) Beast Tongue:** Bosmer can speak to, and understand the speech of, animals. How exactly this functions is left to the GM’s discretion, though it is recommended the GM call for a Perception test when the Bosmer encounters the speech of an unfamiliar animal to determine if they can understand it and communicate back. Additionally, the character receives a +20 bonus to any Profession [Animal Training] skill tests they make.

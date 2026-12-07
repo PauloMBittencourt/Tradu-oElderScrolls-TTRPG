@@ -1,0 +1,487 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    450.2599182128906,
+    79.49999237060547,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    450.2599182128906,
+    112.95020294189453,
+    462.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    450.2599182128906,
+    141.08509826660156,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    450.2599182128906,
+    172.66009521484375,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    450.2599182128906,
+    204.97500610351562,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    450.2599182128906,
+    235.1501007080078,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    450.2599182128906,
+    265.88006591796875,
+    462.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    87.10400390625,
+    84.2239990234375
+   ]
+  ],
+  "en": "Bosmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.6002502441406,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.8814392089844,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.7060546875,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7513732910156,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.9126281738281,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.6493835449219,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.9259033203125,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7415466308594,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.6443176269531,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.8438720703125,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.822265625,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.7601623535156,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.6409912109375,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    126.25391387939453,
+    265.8940124511719
+   ]
+  ],
+  "en": "The Bosmer (or Wood Elves, as they are also known) are a race of forest-dwelling Mer native to the province of Valenwood. In their own tongue, the Bosmer refer to themselves as the Boiche, or “Tree-Sap People”, a reference to their pact with the Aedra Y’ffre. Like other elves, the Bosmer were originally from the Summerset Isles; however, the Wood Elves scorned strict and formal lifestyle of their Aldmeri ancestors, choosing to travel to mainland Tamriel and live more carefree and simple lives. Chronologically, the First Era is officially marked as starting when the Bosmer united under the rule of the King Eplear, the first of the Camoran Dynasty. Bosmer are known across Tamriel as competent and deadly bow users; some rumors even claim that the Wood Elves were the first to have invented and used the bow as a weapon.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    277.9129943847656,
+    299.8360595703125,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.535888671875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.7430114746094,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.86541748046875,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.7403869628906,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.8990478515625,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.723876953125,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.7579345703125,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.92333984375,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.8620300292969,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    194.37796020507812,
+    421.8940124511719
+   ]
+  ],
+  "en": "Despite the high status granted to Auri-El by most of the Merish pantheons, the Bosmer hold Y’ffre in the highest regard. As the first of the Aedra to help stabilize Nirn by becoming an earthbone, Y’ffre helped the Wood Elves maintain their shape during the Dawn Era. The grateful Bosmer accepted his patronage, making an oath known as the Green Pact and vowing to never eat nor harm any vegetation that grew within Valenwood (though other plants outside the province have no such protection). Because of their oath, those Bosmer native to Valenwood (and even some who leave) are carnivorous, even engaging in cannibalism on occasion.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    103.16110229492188,
+    435.010009765625,
+    229.839111328125,
+    447.0199890136719
+   ]
+  ],
+  "en": "**Bosmer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    485.9129943847656,
+    271.0023498535156,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    498.9129943847656,
+    299.662109375,
+    512.8939819335938
+   ],
+   [
+    54.84489822387695,
+    511.9129943847656,
+    299.74163818359375,
+    525.8939819335938
+   ],
+   [
+    54.84489822387695,
+    524.9130249023438,
+    299.8773498535156,
+    538.8939819335938
+   ],
+   [
+    54.84489822387695,
+    537.9130249023438,
+    293.8946533203125,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Disease Resistance (50%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 50, the character doesn’t get the disease.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    550.9130249023438,
+    299.7403259277344,
+    564.8939819335938
+   ],
+   [
+    54.84489822387695,
+    563.9130249023438,
+    299.7048645019531,
+    577.8939819335938
+   ],
+   [
+    54.84489822387695,
+    576.9130249023438,
+    215.10386657714844,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Poison, 1):** This character reduces all incoming poison damage by 1 and gains a +10 bonus to tests made to resist non-damaging poison effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    589.9130249023438,
+    299.7560119628906,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    299.8765563964844,
+    616.8939819335938
+   ],
+   [
+    54.84489822387695,
+    615.9130249023438,
+    239.33575439453125,
+    629.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Natural Archers:** Bosmer add shortbows to any combat style they use, and this does not count towards that combat style’s five trained equipment types.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    628.9130249023438,
+    297.0000915527344,
+    642.8939819335938
+   ],
+   [
+    54.84489822387695,
+    641.9130249023438,
+    299.7937316894531,
+    655.8939819335938
+   ],
+   [
+    54.84489822387695,
+    654.9130249023438,
+    299.72198486328125,
+    668.8939819335938
+   ],
+   [
+    54.84489822387695,
+    667.9130249023438,
+    299.6899719238281,
+    681.8939819335938
+   ],
+   [
+    54.84489822387695,
+    680.9130249023438,
+    299.77313232421875,
+    694.8939819335938
+   ],
+   [
+    54.84489822387695,
+    693.9130249023438,
+    299.6601867675781,
+    707.8939819335938
+   ],
+   [
+    54.84489822387695,
+    706.9130249023438,
+    299.7477722167969,
+    720.8939819335938
+   ],
+   [
+    54.84489822387695,
+    719.9130249023438,
+    184.45790100097656,
+    733.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Beast Tongue:** Bosmer can speak to, and understand the speech of, animals. How exactly this functions is left to the GM’s discretion, though it is recommended the GM call for a Perception test when the Bosmer encounters the speech of an unfamiliar animal to determine if they can understand it and communicate back. Additionally, the character receives a +20 bonus to any Profession [Animal Training] skill tests they make.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

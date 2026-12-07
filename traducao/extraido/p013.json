@@ -1,0 +1,498 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.973201751708984,
+    52.93600082397461,
+    124.62760925292969,
+    71.51200103759766
+   ]
+  ],
+  "en": "Types of Tests",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.145301818847656,
+    69.91300201416016,
+    299.78570556640625,
+    83.89399719238281
+   ],
+   [
+    36.543399810791016,
+    82.91300201416016,
+    299.6205749511719,
+    96.89399719238281
+   ],
+   [
+    36.45539855957031,
+    95.91300201416016,
+    298.6843566894531,
+    109.89399719238281
+   ]
+  ],
+  "en": "You won’t always be testing your character in the same way every session. There are four different types of tests that a character can be called to make, each reflecting a different circumstance.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    121.39199829101562,
+    106.6300048828125,
+    135.38400268554688
+   ]
+  ],
+  "en": "Standard Tests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    134.91299438476562,
+    301.446533203125,
+    148.8939971923828
+   ],
+   [
+    34.95830154418945,
+    147.91299438476562,
+    299.2457275390625,
+    161.8939971923828
+   ],
+   [
+    36.25630187988281,
+    160.91299438476562,
+    299.5355529785156,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.3947448730469,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.93963623046875,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    300.0082702636719,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.297607421875,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    227.6210479736328,
+    239.8939971923828
+   ]
+  ],
+  "en": "Tests without any opposition are known as {Standard Tests}. They measure how well a character performs an action in a particular situation. Standard tests are handled as described on the previous page: a result less than or equal to the modified target number is a success, and a result above the target number is a failure. The GM can call for the character to calculate their degrees of success on the roll if it is required by the test, or if they just want to have that additional metric.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    252.11099243164062,
+    82.86880493164062,
+    265.3219909667969
+   ],
+   [
+    35.410400390625,
+    264.9129943847656,
+    299.1180419921875,
+    278.8940124511719
+   ],
+   [
+    36.45539855957031,
+    277.9129943847656,
+    299.44775390625,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    298.9138488769531,
+    304.8940124511719
+   ],
+   [
+    36.25630187988281,
+    303.9129943847656,
+    301.5219421386719,
+    317.8940124511719
+   ],
+   [
+    34.95830154418945,
+    316.9129943847656,
+    299.32122802734375,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.65191650390625,
+    343.8940124511719
+   ],
+   [
+    36.277198791503906,
+    342.9129943847656,
+    217.136962890625,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Teamwork** Two or more characters can work together on a single task. The character leading the effort is the one who makes the actual test, and as long as having someone to assist them would be productive then they may reroll the test once if they fail initially. The helper(s) do not need to be trained in the skill being used as long as the GM decides that they can follow directions or make themselves useful in some other way.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    369.1109924316406,
+    85.74420928955078,
+    382.3219909667969
+   ],
+   [
+    36.145198822021484,
+    381.9129943847656,
+    299.872314453125,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.3722839355469,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.24261474609375,
+    421.8940124511719
+   ],
+   [
+    36.26729965209961,
+    420.9129943847656,
+    299.1870422363281,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    299.6788024902344,
+    447.8940124511719
+   ],
+   [
+    36.24530029296875,
+    446.9129943847656,
+    301.42144775390625,
+    460.8940124511719
+   ],
+   [
+    36.0901985168457,
+    459.9129943847656,
+    299.2618713378906,
+    473.8940124511719
+   ],
+   [
+    36.24530029296875,
+    472.9129943847656,
+    299.2448425292969,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    196.26998901367188,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Group Test** Sometimes the GM may call for multiple characters to attempt to accomplish a task where each member of the group is expected to perform. In these cases the characters who are more skilled can help cover for their comrades. To make a group test, everyone in the group rolls the same test with the same modifiers. If at least half of the group succeeds, then the whole group does. Otherwise the group fails. This can be used to represent things like a group of characters attempting to navigate dangerous terrain or avoid detection by enemies.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    511.3919982910156,
+    96.3340072631836,
+    525.3839721679688
+   ]
+  ],
+  "en": "Simple Tests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    524.9130249023438,
+    299.38507080078125,
+    538.8939819335938
+   ],
+   [
+    36.299198150634766,
+    537.9130249023438,
+    299.5035400390625,
+    551.8939819335938
+   ],
+   [
+    36.26729965209961,
+    550.9130249023438,
+    300.1888732910156,
+    564.8939819335938
+   ],
+   [
+    36.277198791503906,
+    563.9130249023438,
+    299.7740478515625,
+    577.8939819335938
+   ],
+   [
+    36.222198486328125,
+    576.9130249023438,
+    299.8434753417969,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    298.9880676269531,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    201.93609619140625,
+    616.8939819335938
+   ]
+  ],
+  "en": "In many circumstances there is no chance that a character will fail a particular action, but the GM wants a simple gauge of how well the character performs. In this case, a {Simple Test} may be employed. This is handled just like a standard test, but rather than determining success or failure, the result of the test determines whether the character succeeds strongly (passes the test) or succeeds weakly (fails the test).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    628.3920288085938,
+    107.95011138916016,
+    642.3839721679688
+   ]
+  ],
+  "en": "Opposed Tests",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    641.9130249023438,
+    299.7527160644531,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    299.3494873046875,
+    668.8939819335938
+   ],
+   [
+    36.45539855957031,
+    667.9130249023438,
+    299.44427490234375,
+    681.8939819335938
+   ],
+   [
+    36.277198791503906,
+    680.9130249023438,
+    299.9862060546875,
+    694.8939819335938
+   ],
+   [
+    36.222198486328125,
+    693.9130249023438,
+    299.2335205078125,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    301.6187744140625,
+    720.8939819335938
+   ],
+   [
+    36.24420166015625,
+    719.9130249023438,
+    301.4698791503906,
+    733.8939819335938
+   ]
+  ],
+  "en": "Whenever a character’s action is directly opposed by that of another character, the GM can call for an {Opposed Test}. Both characters make a test against each other, with the result determining the winner. To make an opposed test, each character rolls a standard test as appropriate to the situation. If only one of the characters succeeds, that character wins. If both succeed, then the characters have tied. If both fail, then nobody wins.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    56.913002014160156,
+    578.31689453125,
+    70.89399719238281
+   ],
+   [
+    315.24420166015625,
+    69.91300201416016,
+    578.4283447265625,
+    83.89399719238281
+   ],
+   [
+    315.54339599609375,
+    82.91300201416016,
+    498.6241760253906,
+    96.89399719238281
+   ]
+  ],
+  "en": "Note that both characters do not have to actually roll the same test: characters making different tests for different actions can still be acting in opposition to one another.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    108.91300201416016,
+    578.1884155273438,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.100830078125,
+    135.8939971923828
+   ],
+   [
+    315.4554138183594,
+    134.91299438476562,
+    578.5994262695312,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    578.1928100585938,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    578.33154296875,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.1774291992188,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    528.909423828125,
+    200.8939971923828
+   ]
+  ],
+  "en": "Opposed tests that result in a tie (both characters succeed) are typically broken by comparing degrees of success, with the character who has the greater success being the winner. Further ties can be broken by having the characters reroll. Sometimes the GM may rule that the test has simply resulted in a tie and the two characters remain locked against each other until one of them gives up or another opposed test is made.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    212.91299438476562,
+    578.8287353515625,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.3665161132812,
+    239.8939971923828
+   ],
+   [
+    315.4664001464844,
+    238.91299438476562,
+    578.4155883789062,
+    252.8939971923828
+   ],
+   [
+    315.4554138183594,
+    251.91299438476562,
+    461.226318359375,
+    265.8940124511719
+   ]
+  ],
+  "en": "If a character rolls a critical success during an opposed test, they automatically win the contest regardless of their opponent’s degrees of success (unless both rolled a critical success, in which case the tie is broken by a roll off).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ }
+]

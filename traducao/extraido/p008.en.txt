@@ -1,0 +1,104 @@
+@@ 1 par
+Severe Negative Traits Character Names
+
+@@ 2 titulo
+Powers
+
+@@ 3 titulo
+Chapter 3: Skills
+
+@@ 4 titulo
+Skills Descriptions
+
+@@ 5 par
+Standard Skills  Spellcasting Skills Combat Styles
+
+@@ 6 titulo
+Chapter 4: Talents & Traits
+
+@@ 7 titulo
+Core Talents
+
+@@ 8 par
+Awareness Combat Crafting General Intellectual Mobility Resilience Social Spellcasting Weapon Expertise
+
+@@ 9 titulo
+Racial Talents
+
+@@ 10 par
+Altmer Argonian Bosmer Breton Dunmer Imperial Khajiit Nord Orsimer Redguard
+
+@@ 11 titulo
+Expanded Racial Talents
+
+@@ 12 par
+Ayleid Falmer Maormer Sload
+
+@@ 13 titulo
+Traits
+
+@@ 14 titulo
+Chapter 5: Advanced Mechanics
+
+@@ 15 titulo
+Combat
+
+@@ 16 par
+Combat Overview Primary Actions Secondary Actions Reactions Free Actions Special Actions Attacking & Defending
+
+@@ 17 par
+Unusual Combat Scenarios Melee Combat Ranged Combat Combat Example
+
+@@ 18 titulo
+Physical Health
+
+@@ 19 par
+Damage & Hit Locations Wounds Healing Conditions
+
+@@ 20 titulo
+Fear
+
+@@ 21 titulo
+Movement & Size
+
+@@ 22 par
+Movement Size
+
+@@ 23 titulo
+Diseases
+
+@@ 24 par
+Contracting a Disease Common Diseases Magical Diseases Curses
+
+@@ 25 titulo
+Chapter 6: Magic
+
+@@ 26 titulo
+Spellcasting
+
+@@ 27 centro
+Casting Spells
+
+@@ 28 titulo
+Conventional Spells
+
+@@ 29 par
+Spell Attributes Alteration Conjuration Destruction Illusion Mysticism Necromancy Restoration
+
+@@ 30 titulo
+Unconventional Spells
+
+@@ 31 centro
+Creating a Spell
+
+@@ 32 titulo
+Rituals
+
+@@ 33 par
+Ritual Spellcasting Rite of Conjuring Rite of the Creation of Flesh Rite of Focus Rite of Morpholithic Inscription Rite of Motion Rite of Princely Summoning Rite of Sight Rite of Textual Inscription Rite of Undeath Rite of Necromantic Transcendence Rite of Soul Sight Rite of Mortal Transference Soulsnare
+
+@@ 34 titulo
+Alchemy
+
+@@ 35 par
+Alchemical Ingredients Creating Potions

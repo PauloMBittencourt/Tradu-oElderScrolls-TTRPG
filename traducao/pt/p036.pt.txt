@@ -1,0 +1,53 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Orsimer
+
+@@ 9 par
+Os Orcs, às vezes chamados de Orsimer, são tribos bárbaras do norte de Tamriel, concentradas nas Montanhas Wrothgarianas, em Alta Rocha, com povoados em Alta Rocha, Orlacéu e Malhocaído. Conhecidos pela aparência feia (pele verde ou vermelha, presas proeminentes e ossos do rosto incomuns, entre outras coisas), pela propensão à violência e pela habilidade com metais, os Orcs costumam ser vistos como a menor das raças. Embora aceitos oficialmente como cidadãos pelo Império Cyrodílico depois da Distorção no Oeste, ainda são malvistos pela população de Tamriel, sobretudo no noroeste. Tirando os poucos que vivem em cidades ou acampamentos, a maioria dos Orcs vem de Orsinium ou de uma Fortaleza, onde é criada desde o nascimento para defender o clã e a família.
+
+@@ 10 par
+Os Orcs foram forjados por séculos para sobreviver a condições duras e ataques constantes e, por isso, têm uma aptidão natural para o combate corpo a corpo. A pura força física faz deles adversários temíveis de armadura pesada e com armas de duas mãos, sobretudo as que eles mesmos fazem. A maioria dos Orcs aprende a trabalhar o metal desde cedo, e até quem não segue o ofício de ferreiro sabe cuidar melhor do próprio equipamento. Os Orcs das Fortalezas do ermo costumam ser mais ferozes que os primos de Orsinium, que tendem a ser artesãos mais habilidosos.
+
+@@ 11 centro
+**Atributos Básicos dos Orsimer**
+
+@@ 12 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 13 item
+**Robusto (1):** aumente em 1 o Limiar de Ferimento do personagem.
+
+@@ 14 item
+**Resiliente (3):** aumente em 3 o máximo de PV do personagem.
+
+@@ 15 item
+**Resistência (Magia, 1):** o personagem reduz em 1 todo dano mágico recebido e ganha bônus de +10 nos testes para resistir a efeitos mágicos que não causam dano.
+
+@@ 16 par
+**Outros**
+
+@@ 17 item
+Na criação de personagem, os Orsimer podem começar com a perícia Ofício [Ferraria] treinada no grau Novato, de graça.
+
+@@ 18 par
+**Nota de Regra Opcional: Ferimentos Alternativos** Se você usa as regras de Ferimentos Alternativos, troque o texto do traço Robusto dos Orsimer por “O personagem ganha bônus de +10 nos Testes de Choque”.

@@ -1,0 +1,60 @@
+# Tradução do UESRPG 3e (v4) para português
+
+Projeto à parte do livro: traduzir o PDF `fontes/pdf/UESRPG 3e v4 - Rules Compendium.pdf` (255 págs., fora do git) mantendo o visual (fundo, artes, tabelas, títulos).
+
+## Pastas
+
+- `pt/`: **a tradução**, um `pNNN.pt.txt` por página. É aqui que se edita.
+- `extraido/`: o que o extrator gera a partir do PDF (`pNNN.en.txt` com o inglês, `pNNN.json` com a geometria). Não editar.
+- `scripts/`: `extrair.py`, `aplicar.py` e a fonte EB Garamond.
+- `glossario.md`: os termos de regra.
+- Saída (fora do git): `dist/traducao/UESRPG-PT.pdf`, o livro inteiro, e `dist/traducao/conferir/pNNN.png`.
+
+## Fluxo (3 passos)
+
+1. **Extrair:** `python traducao/scripts/extrair.py 24 61` gera `extraido/pNNN.en.txt` e `pNNN.json`. O `.en.txt` tem uma unidade por cabeçalho `@@ id tipo`.
+2. **Traduzir:** escrever `pt/pNNN.pt.txt` com **os mesmos cabeçalhos** `@@ id tipo` e o texto em português.
+   - Marcação: `**negrito**`, `*itálico*`, `{termo em vermelho}`; manter a do original.
+   - Termos de regra: sempre os do `glossario.md`. Termo novo entra no glossário.
+   - Título igual ao original (nome de raça, de lugar) fica com a fonte original da página.
+   - Célula de tabela é estreita: preferir forma curta (ex.: "Pen. em Testes").
+3. **Aplicar:** `python traducao/scripts/aplicar.py 24 61` monta **o livro inteiro** em `dist/traducao/UESRPG-PT.pdf` (páginas sem tradução saem em inglês) e gera o PNG das páginas 24 a 61 em `dist/traducao/conferir/`. Sem números, gera o PNG de todas as traduzidas. Avisa a unidade que encolheu (<90%) ou não coube: conferir no PNG. Leva cerca de 1 minuto.
+
+Rodar o extrator de novo é seguro enquanto ele não mudar: os ids saem iguais. Se o extrator mudar, comparar os `.en.txt` antes e depois.
+
+Dependência: `pip install pymupdf`.
+
+## Tipos de unidade
+
+- `par`: parágrafo (linhas reagrupadas). `item`: item de lista; itens seguidos viram uma lista só no PDF.
+- `titulo`: título (fonte Jubilee do original; no PDF vira EB Garamond negrito vermelho).
+- `centro`: linha única centrada (legenda de tabela, citação, fragmento de célula de várias linhas).
+- `celula`: célula de tabela. Alinhamento por coluna (3+ células com o mesmo x = à esquerda); largura limitada pelas vizinhas.
+- Linhas só de números ficam intactas (valores de tabela).
+- Capitular: a letra grande fica no lugar; as palavras que cabem ao lado dela são encaixadas por busca binária.
+- Unidade que não aparece no `.pt.txt` fica intacta, com a fonte original (ex.: nomes nos Créditos).
+- Quebra de linha dentro de uma unidade vira `<br>` (ex.: nome que fica sozinho embaixo do parágrafo).
+- Texto branco no original (capa, cabeçalho de tabela em faixa escura) continua branco.
+- Asterisco literal (notas "*", "**", "***"): escrever `\*` no `.pt.txt`, senão vira itálico/negrito.
+- Página só de nomes (págs. 58 e 59): gerada por script, trocando só os rótulos.
+
+## Como o extrator reconhece as coisas
+
+- Tabela: faixa de cabeçalho preenchida (altura < 20pt) ou área com 3+ filetes horizontais; também linha com spans muito espaçados.
+- Parágrafo novo: espaço vertical > 3pt, marcador `•`, ou início da linha a mais de 30pt do da anterior (coluna de tabela sem filetes).
+
+## Armadilhas já resolvidas (não repetir)
+
+- O PDF só embute as letras usadas em inglês (sem á, ã, ç...): a fonte original (Adobe Garamond Pro) não serve. Usa **EB Garamond** (OFL) em `scripts/fontes/`.
+- `insert_htmlbox`: não usar o seletor CSS `*` (quebra o cálculo de tamanho); `float` não funciona.
+- Retângulo de altura zero (filete) não entra em união nem intersecção no PyMuPDF: somar `(0, -0.5, 0, 0.5)`.
+- `areas[i] |= f` dentro de `for a in areas` não altera a lista.
+- Grifo de link: removido numa 2ª passada de redação (`LINE_ART_REMOVE_IF_TOUCHED`) só sobre os grifos, para não apagar filetes e fundos de tabela.
+- `&nbsp;` não funciona no `.pt.txt` (o `&` é escapado): usar o caractere de espaço fixo (U+00A0).
+- Salvar com `subset_fonts()` + `garbage=4, deflate=True` (sem isso, 30 MB por página).
+
+## Estado
+
+- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23) e Capítulo 2 (págs. 24 a 61).
+- Sumário (págs. 7 a 9): por último, quando os títulos dos capítulos estiverem fechados.
+- Próximo: Capítulo 3, Perícias (a partir da pág. 62).

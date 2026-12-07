@@ -1,0 +1,56 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 par
+A cultura ayleid sobreviveu nas cidades-estado que resistiram como reinos clientes da Cyrodília alessiana, mas a maior parte da população élfica acabou expulsa para o exílio (sobretudo para Valenverde) pela intolerância da Ordem Alessiana, embora alguns Ayleids tenham ficado em Cyrodília como mentores e preceptores da nova nobreza humana. A última notícia do último reino ayleid é de 1E 482, na Batalha das Charnecas de Glenumbria. Não se sabe se o povo do Rei atravessou os séculos seguintes, mas foi um evento marcante: a era dos Ayleids tinha acabado.
+
+@@ 9 par
+Embora os últimos avistamentos relatados tenham mais de 1000 anos, é possível que algumas tribos de Ayleids ainda vivam nas profundezas das florestas de Cyrodília. Esses Ayleids, ou Elfos Selvagens, são no máximo uma raridade e podem nem ter sobrevivido até a Terceira Era. O sábio ayleid Tjurhane Fyrre falou e escreveu extensamente sobre o estado da cultura ayleid no fim da Primeira Era e no começo da Segunda. Segundo Fyrre, os Ayleids dessa época viviam numa sociedade tribal, e cada “tribo” era bem diferente da outra.
+
+@@ 10 titulo
+Personagens Ayleids
+
+@@ 11 par
+Abaixo estão as regras para criar personagens ayleids. Com a permissão do Mestre, trate o Ayleid como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 12 centro
+**Atributos Básicos dos Ayleids**
+
+@@ 13 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 14 item
+**Fraqueza (Magia, 1):** o personagem aumenta em 1 ponto todo dano Mágico recebido e sofre penalidade de -10 em todos os testes para resistir a efeitos mágicos que não causam dano.
+
+@@ 15 item
+**Poço de Poder (5):** o personagem aumenta em 5 o máximo de Pontos de Magicka.
+
+@@ 16 item
+**(Racial) Fortalecido pela Luz das Estrelas:** sob a luz direta das estrelas, os personagens ayleids tratam o Bônus de Vontade como 2 pontos maior para a contenção de feitiços. Como Ação Livre, o Ayleid pode abrir mão desse bônus pelo resto da noite para absorver parte da magicka que irradia, recuperando 15 Pontos de Magicka na hora.
+
+@@ 17 item
+**(Racial) Moldador de Carne:** quando o Ayleid usa um feitiço de Restauração que regenera a vida do alvo, pode causar essa quantidade como dano Mágico. Os feitiços usados assim contam como se tivessem o atributo Ataque no lugar do atributo Instantâneo. Além disso, o Ayleid pode usar o feitiço Estabilizar para Tratar ferimentos.
+
+@@ 18 par
+**Outros**
+
+@@ 19 item
+Na criação de personagem, os Ayleids podem começar com a perícia Restauração ou Encantamento treinada no grau Novato, de graça.

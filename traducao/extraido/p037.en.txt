@@ -1,0 +1,50 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Redguard
+
+@@ 9 par
+The Redguards originated from the continent of Yokuda, far to Tamriel’s west. They are renowned sword masters and forged an empire on Yokuda to rival Tamriel’s own. Following a disaster which destroyed most of their homeland, the emigrated east to Tamriel, where they landed on Hammerfell. In Hammerfell, Redguard society split into two main camps: Forebears, those who had come in the Warrior Wave to purge Hammerfell of inhabitants, and Crowns, the upper-class who had followed.
+
+@@ 10 par
+The Redguards maintain a strong tradition of sword-mastery and honor to this day, though the significant Redguard piracy presence suggests interesting definitions of honor. Redguard warriors are at their best when using their famed scimitars, typically singly with a shield (though there are those who fight with two scimitars, known as “dervishes”). They prefer lighter armors and cloth to heavy metal, allowing for freedom and rapidity of movement. Redguards make for strong individual warriors, though only rarely does one find a Redguard who is not part of a society or band. They are known for their strict code of battlefield ethics, preferring to fight honorably even against creatures they see as below them.
+
+@@ 11 centro
+**Redguard Characteristic Baseline**
+
+@@ 12 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 13 item
+**Disease Resistance (75%):** Characters with this trait have a chance to resist diseases. Whenever the character would be infected by a common disease, roll a d100. If the roll is less than or equal to 75, the character doesn’t get the disease.
+
+@@ 14 item
+**Resistance (Poison, 3):** This character reduces all incoming poison damage by 3 and gains a +30 bonus to tests made to resist non-damaging poison effects. **Powers** (see the Powers section later in the Chapter)
+
+@@ 15 item
+Adrenaline Rush
+
+@@ 16 par
+**Other**
+
+@@ 17 item
+During character creation, Redguard characters may choose to begin with a Combat Style [Field] skill trained to Novice rank for free.

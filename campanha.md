@@ -53,7 +53,7 @@ Depois da guerra, Olarfknir e Ulfric decidiram juntos que **Ulfric** seria o Alt
 
 Então vieram os acontecimentos de Solstheim, e Olarfknir foi **sozinho** enfrentar Miraak, deixando o grupo como conselheiros de Ulfric (foi um pedido do próprio Olarfknir). Só o Argoniano recusou: preferiu se focar na reestruturação da Irmandade Sombria. [A]
 
-Em Solstheim, Olarfknir leu uns **5 a 7 Livros Negros** e voltou com um conhecimento do mundo absurdo: deixou de ser o Bárbaro frenético de antes e se tornou um homem intelectual e sábio. Ficou **meses** fora. [A]
+Em Solstheim, Olarfknir leu alguns dos **Livros Negros** e voltou com um conhecimento do mundo absurdo: deixou de ser o Bárbaro frenético de antes e se tornou um homem intelectual e sábio. Ficou **meses** fora. [A]
 
 ### 6. Os Anos Perdidos e a Revolta das Orelhas Pontudas
 
@@ -70,7 +70,6 @@ Quando voltou, Olarfknir viu o caos que Ulfric tinha feito. Pediu o poder a Ulfr
 Na sua primeira proclamação, declarou **Marcha Branca** a nova capital, pela sua posição central e simbólica: "o coração entre o gelo e o fogo". Prometeu encerrar a perseguição aos Mer e fez propaganda para acalmar as revoltas. Elfos dissidentes tomaram terras isoladas: os **Refúgios Silenciosos**, em ruínas dwemer ou florestas. [A]
 
 Olarfknir carrega desde então:
-- um **pacto daédrico**, do qual quer se livrar. Qual Daedra: [aberto]. [A]
 - **a voz de Alduin no seu âmago.** Gancho de aventura. [A] [aberto]: o autor vai pensar no que isso é. Não explicar, não resolver.
 
 ### 8. Reinos Divididos (um ano depois)

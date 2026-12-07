@@ -1,0 +1,65 @@
+@@ 1 titulo
+Fill Out Your Character Sheet
+
+@@ 2 par
+Once you have finalized your attributes and purchased your gear, you should finish filling out your character sheet, noting any aspects that still need to be finished. Do not forget to fill out relevant aspects of the character state, including things gained from equipment, magic, encumbrance level (taking into account everything the character will be on carrying), and so forth.
+
+@@ 3 titulo
+Flesh Out Your Character
+
+@@ 4 par
+Despite how much time we spend on them, the numbers on a character sheet aren’t everything. Much of the fun of role-playing is creating a character who feels like a believable part of their world, but it can often be difficult to decide where to start. You can spend as much or as little time on this before your game as you like, but it’s always good to put at least some thought into it. The following are a number of questions to consider when building any character:
+
+@@ 5 titulo
+Where Are You From?
+
+@@ 6 par
+This is a critical question, especially in a complex and divided world like Nirn. Were you born in your racial homeland? How does your character view their birthplace? How were they treated there? Would they rather have been born somewhere else? How do other people view them in light of where they are from?
+
+@@ 7 titulo
+What Is Your Family Like?
+
+@@ 8 par
+Are you an only child, or do you have brothers and sisters? What’s your place in the family? Are you the eldest and the heir apparent, or the disowned wild child? Are your parents still alive? If not, how did they die?
+
+@@ 9 titulo
+What Is Your Social Class?
+
+@@ 10 par
+Those in the upper classes seem to have all the advantages, but often the greatest heroes come from the lowest of places. What part of society did your parents come from? Did they pull themselves out of poverty? Are they still there? Or is your noble family destitute and on the verge of ruin? How has this influenced your life and your goals? How do you view it?
+
+@@ 11 titulo
+Why Are You Here Now?
+
+@@ 12 par
+What did you do before you came to be in the place you are now (or with the party if that’s the case) and why did you stop? What did you see in an adventuring life?
+
+@@ 13 titulo
+How Religious Are You?
+
+@@ 14 par
+Tamriel is a place where gods often walk amongst mortals, but not all of them are worthy of worship. How devout are you? Have you had an important religious experience in your life? Or do you believe the gods have abandoned you?
+
+@@ 15 titulo
+Who Are Your Best Friends and Worst Enemies?
+
+@@ 16 par
+Ignoring the possibility that the other PCs fall into these categories, who in your life would you call a best friend or worst enemy? What happened to make things that way? Where are they now? Do you want to see them again?
+
+@@ 17 titulo
+What Are Your Prized Possessions?
+
+@@ 18 par
+Do you have any Items of sentimental value? Something passed down by your family, a friend, or a mentor? You should also think about important things you’ve already lost that you would do anything to get back.
+
+@@ 19 titulo
+Who Are You Loyal To?
+
+@@ 20 par
+Real loners are rare: Tamriel can be a dangerous place without allies. Are there people or organizations that you are loyal to? What did they do to earn your loyalty?
+
+@@ 21 par
+*“Yes. You’re in Morrowind. I don’t know why you’re here. Or why you were released from prison and shipped here. But your authorization comes directly from Emperor Uriel Septim VII himself. And I don’t need to know any more than that. When you leave this office, you are a free man.”*
+
+@@ 22 centro
+*Sellus Gravius, The Elder Scrolls III: Morrowind*

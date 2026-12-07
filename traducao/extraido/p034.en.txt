@@ -1,0 +1,50 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Khajiit
+
+@@ 9 par
+Khajiit are a race of feline humanoids native to the province of Elsweyr in southern Tamriel. In their native tongue of Ta’agra, the word Khajiit means “desert walkers”, a fitting epithet for the nomadic race. Unlike the other races of Tamriel, there are a variety of different “breeds” of Khajiit, ranging from bipedal to quadrupedal, the size of tigers to the size of house cats, and many in between. Some are even unable to speak, while others are hard to distinguish from elves. All of these things and more are determined by the moons, cementing their place at the center of Khajiit society. Aside from determining a given Khajiit’s form and abilities, the moons also form the basis of the Khajiit’s governmental system.
+
+@@ 10 par
+Most Khajiit value agility and cunning above brute force, as these traits are valuable assets for survival in the harsh deserts and tropical jungles the Khajiit call home. Their natural acrobatic ability, intelligence and unmatched agility make the Khajiit excellent guerrilla fighters, adventurers and thieves.
+
+@@ 11 par
+Each Khajiit breed counts as its own unique race, but only the Suthay-Raht are presented here. Additional furstocks can be found later in this chapter.
+
+@@ 12 titulo
+Suthay-Raht
+
+@@ 13 par
+Similar in height and build to the races of men, the Suthay-raht are one of the most common breeds of Khajiit. Their coloring ranges from dark brown and orange to light yellow, both with and without stripes and spots. Suthay-raht are often referred to as “Ja’Khajiit” (meaning “kitten”) by those of other races; this appellation often strikes the Khajiit as odd, said title being one of their names for Mehrunes Dagon.
+
+@@ 14 centro
+**Suthay-Raht Characteristic Baseline**
+
+@@ 15 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 16 item
+**Dark Sight:** A character with this trait can see normally even in areas with total darkness and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 17 item
+**Natural Weapons (Claws; 1d4; Slashing)**

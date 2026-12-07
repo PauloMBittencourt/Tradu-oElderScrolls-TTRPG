@@ -1,0 +1,53 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 titulo
+Dunmer
+
+@@ 9 par
+Os Dunmer (ou Elfos Negros, como também são conhecidos) são uma raça de Mer xenófobos nativa da província de Ventálva, uma terra dominada por um ermo de cinza e fogo. Como os outros elfos, os Dunmer vieram das Ilhas do Solstício; mas descendem dos Chimer, uma tribo de exilados aldmeri que fugiu do Solstício para cultuar os Daedra, a quem chamam “Nossos Ancestrais Mais Fortes e Melhores”. Povo ágil e gracioso, os Dunmer usam as suas aptidões naturais, mágicas e físicas, a seu favor no combate. Na esgrima, rivalizam com os Redguards de Malhocaído, e a sua afinidade natural com a magia de Destruição só encontra rival nos primos distantes das Ilhas do Solstício.
+
+@@ 10 par
+A sociedade dunmer se divide em duas partes distintas: as Grandes Casas, mais civilizadas, e os Ashlanders, nômades. As Grandes Casas de Ventálva se comportam mais como nações que como estados, divididas que são pela cultura e pela política. As únicas coisas que unem as Grandes Casas são o Templo e uma aversão quase universal aos estrangeiros.
+
+@@ 11 par
+Ao contrário das Grandes Casas, civilizadas e políticas, a sociedade ashlander é tribal e nômade. Os Ashlanders romperam com a sociedade das Grandes Casas por discordarem da validade da doutrina do Templo, um conflito que divide os dois lados da sociedade dunmer desde então. Quem já conheceu os Ashlanders os descreve como selvagens ferozes de armadura de quitina, desconfiados de estranhos; mas, sob a superfície xenófoba, há um modo de vida profundamente espiritual e disciplinado, essencial para a sobrevivência dos nômades na terra dura de Ventálva.
+
+@@ 12 centro
+**Atributos Básicos dos Dunmer**
+
+@@ 13 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 14 item
+**Resistência (Fogo, 3):** o personagem reduz em 3 todo dano de fogo recebido e ganha bônus de +30 nos testes para resistir a efeitos de fogo que não causam dano.
+
+@@ 15 par
+**Poderes** (veja a seção de Poderes, mais adiante neste capítulo)
+
+@@ 16 item
+Guardião Ancestral
+
+@@ 17 par
+**Outros**
+
+@@ 18 item
+Na criação de personagem, os Dunmer podem começar com a perícia Destruição ou com a perícia Necromancia treinada no grau Novato, de graça.

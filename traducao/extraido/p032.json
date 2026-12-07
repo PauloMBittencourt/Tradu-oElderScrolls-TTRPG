@@ -1,0 +1,471 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    502.2599182128906,
+    79.49999237060547,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    502.2599182128906,
+    112.95020294189453,
+    514.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    502.2599182128906,
+    141.08509826660156,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    502.2599182128906,
+    172.66009521484375,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    502.2599182128906,
+    204.97500610351562,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    502.2599182128906,
+    235.1501007080078,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    502.2599182128906,
+    265.88006591796875,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    90.56000518798828,
+    84.2239990234375
+   ]
+  ],
+  "en": "Dunmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7710876464844,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.7044982910156,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.5704650878906,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.75177001953125,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7799987792969,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.7249450683594,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.6390380859375,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7725830078125,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.4961853027344,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.7878723144531,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.8825988769531,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    134.05291748046875,
+    239.8939971923828
+   ]
+  ],
+  "en": "The Dunmer (or Dark Elves, as they are also known) are a race of xenophobic Mer native to the province of Morrowind, a land dominated by a wasteland of dust and fire. Like other elves, the Dunmer were originally from the Summerset Isles; however, they are descended from the Chimer, a tribe of Aldmeri exiles who fled Summerset to worship the Daedra, whom they title “Our Stronger, Better Ancestors”. An agile and graceful people, the Dunmer use their natural magical and physical abilities to their advantage in combat. Physically their swordsmanship rivals that of the Redguards of Hammerfell, while their natural affinity for Destruction magic is rivaled only by their distant cousins in the Summerset Isles.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    251.91299438476562,
+    299.8872375488281,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.5943298339844,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.75933837890625,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.69970703125,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.9114685058594,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    175.1169891357422,
+    330.8940124511719
+   ]
+  ],
+  "en": "Dunmer society is divided into two distinct areas: the more civilized Great Houses and the nomadic Ashlanders. The Great Houses of Morrowind behave more like nations than states, divided as they are by both culture and politics. The only things which unite the Great Houses are the temple and an almost universal distaste for outlanders.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    342.9129943847656,
+    299.5262145996094,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    299.78839111328125,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    299.7579650878906,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.7765808105469,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.715087890625,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.91448974609375,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    297.0000915527344,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.7799377441406,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    299.9066162109375,
+    460.8940124511719
+   ],
+   [
+    36.0,
+    459.9129943847656,
+    173.57586669921875,
+    473.8940124511719
+   ]
+  ],
+  "en": "By contrast to the more civilized and political Great Houses, Ashlander society is more tribal-oriented and nomadic. The Ashlanders split from the society of the Great Houses over the validity of the Temple’s doctrine, a conflict which has divided the two sectors of Dunmer society ever since. Those who have met the Ashlanders describe them as ferocious, chitin-armored savages who are wary of strangers; however, beneath the xenophobic surface of Ashlander society lies a deeply spiritual and disciplined lifestyle, a vital key to the survival of the nomads in the harsh land of Morrowind.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    101.36100006103516,
+    487.010009765625,
+    231.63900756835938,
+    499.0199890136719
+   ]
+  ],
+  "en": "**Dunmer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    550.9130249023438,
+    270.89227294921875,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    563.9130249023438,
+    299.675537109375,
+    577.8939819335938
+   ],
+   [
+    54.84489822387695,
+    576.9130249023438,
+    299.58856201171875,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    188.84469604492188,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Fire, 3):** This character reduces all incoming fire damage by 3 and gains a +30 bonus to tests made to resist non-damaging fire effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    615.9130249023438,
+    256.41693115234375,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Powers** (see the Powers section later in the Chapter)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    628.9130249023438,
+    135.20980834960938,
+    642.8939819335938
+   ]
+  ],
+  "en": "Ancestor Guardian",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    655.1110229492188,
+    62.87300109863281,
+    668.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    667.9130249023438,
+    299.8680419921875,
+    681.8939819335938
+   ],
+   [
+    54.84489822387695,
+    680.9130249023438,
+    299.6598205566406,
+    694.8939819335938
+   ],
+   [
+    54.84489822387695,
+    693.9130249023438,
+    206.5546875,
+    707.8939819335938
+   ]
+  ],
+  "en": "During character creation, Dunmer characters may choose to begin with either the Destruction skill or the Necromancy skill trained to Novice rank for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

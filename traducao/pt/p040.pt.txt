@@ -1,0 +1,143 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+**For**
+
+@@ 9 celula
+**Res**
+
+@@ 10 celula
+**Agi**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Von**
+
+@@ 13 celula
+**Per**
+
+@@ 14 celula
+**Pre**
+
+@@ 15 celula
+**For**
+
+@@ 16 celula
+**Res**
+
+@@ 17 celula
+**Agi**
+
+@@ 18 celula
+**Int**
+
+@@ 19 celula
+**Von**
+
+@@ 20 celula
+**Per**
+
+@@ 21 celula
+**Pre**
+
+@@ 22 titulo
+Linhagens Khajiit
+
+@@ 23 par
+Cada Khajiit está sutilmente ligado à Treliça Lunar, uma força misteriosa chamada Ja-Kha’jay na língua nativa. A Treliça Lunar determina a forma que o Khajiit assume na vida, conforme as fases de Masser e Secunda no momento do seu nascimento; os recém-nascidos khajiit são incrivelmente parecidos entre si, mas a forma futura fica clara em questão de semanas. Em parte, isso se deve ao fato de que, embora nasçam menores que os filhos dos homens ou dos mer, os Khajiit amadurecem bem mais rápido.
+
+@@ 24 par
+As regras para jogar com personagens Suthay-Raht estão na seção Raças Principais, na página 34. Abaixo estão as regras para criar personagens khajiit dos outros tipos principais. Algumas variações redundantes ficaram de fora, assim como alguns tipos que não conseguiriam se comunicar com os outros ou sobre os quais nada sabemos. Com a permissão do Mestre, trate esses Khajiit como qualquer outra raça e siga os passos normais da criação de personagem.
+
+@@ 25 titulo
+Alfiq
+
+@@ 26 par
+Forma quadrúpede de Khajiit, o Alfiq lembra, em muitos aspectos, um gato doméstico comum. Apesar do tamanho diminuto, mantém a inteligência aguçada dos Khajiit e entende a fala dos outros, embora não consiga responder.
+
+@@ 27 centro
+**Atributos Básicos dos Alfiq**
+
+@@ 28 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 29 item
+**Visão no Escuro:** o Alfiq enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 30 item
+**Quadrúpede:** o Alfiq se move até o dobro do Deslocamento quando usa a ação Disparada e até o triplo quando usa a habilidade de vigor Corrida.
+
+@@ 31 item
+**Telepatia (3):** como Ação Livre, o Alfiq transmite uma frase complexa por rodada a todos os personagens a até BVo x 100m.
+
+@@ 32 par
+**Outros**
+
+@@ 33 item
+Na criação de personagem, o Alfiq pode aprender o talento Queda Felina de graça.
+
+@@ 34 item
+O Alfiq pode comprar o talento Lançador de Pensamentos sem cumprir os pré-requisitos de talento ou característica.
+
+@@ 35 item
+O Alfiq é um personagem de tamanho Minúsculo. Tentativas de acertá-lo sofrem penalidade de -20. Mas a Capacidade de Carga e o total de PV do personagem caem à metade.
+
+@@ 36 item
+O Alfiq não fala normalmente e precisa se comunicar por telepatia. Além disso, não tem polegares opositores e sofre penalidades em tarefas que exigem coordenação motora fina ou firmeza na pegada, como usar uma arma. Isso fica a critério do Mestre.
+
+@@ 37 titulo
+Cathay
+
+@@ 38 par
+Os Cathay lembram os Suthay-Raht na aparência e no andar bípede, mas são maiores e mais fortes, e as raças não khajiit muitas vezes os descrevem como “homens-jaguar”.
+
+@@ 39 centro
+**Atributos Básicos dos Cathay**
+
+@@ 40 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 41 item
+**Visão no Escuro:** o Cathay enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 42 item
+**Armas Naturais (Garras; 1d6 Cortante)**
+
+@@ 43 titulo
+Ohmes
+
+@@ 44 par
+Parecidos em muitos aspectos com os Bosmer, embora em geral menores. Para não serem confundidos com Bosmer, muitos Ohmes tatuam o rosto para lhe dar um aspecto felino. O Ohmes é a forma mais vista fora da província de Alhure e aproveita a preferência das outras raças pela sua aparência para servir em cargos de embaixada e comércio.
+
+@@ 45 centro
+**Atributos Básicos dos Ohmes**
+
+@@ 46 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 47 item
+**Visão no Escuro:** o Ohmes enxerga normalmente mesmo na escuridão total e nunca sofre penalidades por agir em áreas com pouca ou nenhuma luz.
+
+@@ 48 item
+**Armas Naturais (Garras; 1d4 Cortante)**

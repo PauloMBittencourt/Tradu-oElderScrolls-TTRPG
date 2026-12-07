@@ -1,0 +1,509 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    541.2598876953125,
+    79.49999237060547,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    541.2598876953125,
+    112.95020294189453,
+    553.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    541.2598876953125,
+    141.08509826660156,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    541.2598876953125,
+    172.66009521484375,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    541.2598876953125,
+    204.97500610351562,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    541.2598876953125,
+    235.1501007080078,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    541.2598876953125,
+    265.88006591796875,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    81.26399993896484,
+    84.2239990234375
+   ]
+  ],
+  "en": "Falmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.8716125488281,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.7249755859375,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.82354736328125,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    264.0156555175781,
+    135.8939971923828
+   ]
+  ],
+  "en": "The Falmer (or Snow Elves) were once a proud people with an unusually great aptitude for magic. They inhabited Skyrim before the Nords returned from Atmora. They had a civilization which rivaled even the Altmer of the Summerset Isles.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    147.91299438476562,
+    299.88848876953125,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.7789001464844,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.7432861328125,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.7490234375,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    292.82464599609375,
+    213.8939971923828
+   ]
+  ],
+  "en": "After the Night of Tears in the late Merethic Era, Ysgramor and his Five Hundred Companions launched a campaign to drive the elves from Skyrim. The Falmer’s civilization was obliterated at the Battle of the Moesring after being forced to Solstheim, which ended with the death of their leader, the Snow Prince.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    225.91299438476562,
+    299.8815002441406,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.73040771484375,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.7546081542969,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.8360900878906,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    297.0000915527344,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.75799560546875,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.6016540527344,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.8361511230469,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    299.7579650878906,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    156.85479736328125,
+    356.8940124511719
+   ]
+  ],
+  "en": "Many Falmer sought sanctuary underground with the Dwemer of Skyrim. The Falmer were eventually forced to become servants of the Dwemer and became blind through uncertain means, but eventually rebelled against their dwarven masters, ultimately coming to a climax in the War of the Crag. After the disappearance of the Dwemer, the Falmer were left to spread freely throughout Blackreach. However, centuries of subterranean slavery, combined with their permanent blindness, had left them crippled, and years of fighting the Dwemer had left the race bloodthirsty and brutal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    368.9129943847656,
+    299.7799987792969,
+    382.8940124511719
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.9384765625,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.7128601074219,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.7566223144531,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.52313232421875,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    233.5797119140625,
+    447.8940124511719
+   ]
+  ],
+  "en": "A small handful of Falmer managed to avoid becoming slaves to the Dwemer, instead retreating to hidden shrines such as the Chantry of Auri-El. These few remaining Snow Elves (as they prefer to call themselves) look upon their twisted kindred (which they refer to as “the Betrayed”) with pity, which does not affect the falmer’s aggressive dispoition toward them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    459.3919982910156,
+    155.98562622070312,
+    473.3840026855469
+   ]
+  ],
+  "en": "Falmer Player Characters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    472.9129943847656,
+    299.6337585449219,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    299.794921875,
+    499.8940124511719
+   ],
+   [
+    36.0,
+    498.9129943847656,
+    299.7586669921875,
+    512.8939819335938
+   ],
+   [
+    36.0,
+    511.9129943847656,
+    113.95591735839844,
+    525.8939819335938
+   ]
+  ],
+  "en": "Below are the rules for creating Falmer characters. Assuming you have the permission of your GM, treat the Falmer just as you would any other race and follow the usual steps for character creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    104.5510025024414,
+    526.010009765625,
+    228.44900512695312,
+    538.02001953125
+   ]
+  ],
+  "en": "**Falmer Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    576.9130249023438,
+    271.1121520996094,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Traits (**simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    589.9130249023438,
+    299.8630676269531,
+    603.8939819335938
+   ],
+   [
+    54.0,
+    602.9130249023438,
+    299.9289855957031,
+    616.8939819335938
+   ],
+   [
+    54.0,
+    615.9130249023438,
+    166.67189025878906,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Weakness (Fire, 2):** The Falmer increases all incoming Fire damage by 2 points and suffers a -20 to resist any non-damaging Fire effects.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    628.9130249023438,
+    299.66387939453125,
+    642.8939819335938
+   ],
+   [
+    54.0,
+    641.9130249023438,
+    299.8110656738281,
+    655.8939819335938
+   ],
+   [
+    54.0,
+    654.9130249023438,
+    171.78688049316406,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Frost, 3):** The Falmer reduces all incoming Frost damage by 3 points and gains a +30 to resist any non-damaging Frost effects.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    667.9130249023438,
+    299.7599182128906,
+    681.8939819335938
+   ],
+   [
+    54.0,
+    680.9130249023438,
+    148.79690551757812,
+    694.8939819335938
+   ]
+  ],
+  "en": "**Power Well (10):** The Falmer increases their maximum Magicka Points by 10.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    693.9130249023438,
+    299.8431701660156,
+    707.8939819335938
+   ],
+   [
+    54.0,
+    706.9130249023438,
+    282.6206359863281,
+    720.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Chillhearted Fury:** Frost damage dealt by the Falmer using spells or enchantments is increased by 1.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

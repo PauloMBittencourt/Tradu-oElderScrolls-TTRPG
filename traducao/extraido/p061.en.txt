@@ -1,0 +1,11 @@
+@@ 1 par
+**Mara’s Gift** This character can speak the word of the divines for an hour in order to remove a single wound and all of its effects (not including lost limbs) **from themselves**. This also restores an amount of HP equal to the amount of damage dealt to cause the wound. The character may choose to burn 2d6 Luck in order to allow this power to also restore lost limbs. The character must remain still for the entire duration while they perform the ritual. This power can only be used once until after the character’s next long rest.
+
+@@ 2 par
+**Moonshadow** The character possesses a simple form of innate shadow magic. This power may be activated once a day with the use of the Cast Magic action. The character becomes Invisible for 18 seconds (3 rounds). The character may spend a Luck point, or burn one Luck, to extend this duration by one round (this may be done as many times as the character desires). This invisibility is broken if the character makes an attack, after which it reforms at the beginning of the next round as long as there is 1 round of duration left. This power may only be used once until after the character’s next long rest.
+
+@@ 3 par
+**Treasure Seeker** The character has a knack for finding treasure and overcoming the obstacles that protect it. At any time the character can choose to reroll a failed Subterfuge test made to pick a lock or disarm a trap, but only once for a given test. This power may only be used once until after the character’s next long rest.
+
+@@ 4 par
+**War Cry** Nords are able to call on a very simple form of the Thu’um and harness it to frighten their enemies in battle. As a Primary Action, they put forth a mighty war cry that forces all enemies who hear it to make a Panic (+30) test. If a character passes this test, they are immune to the effects of this power for the remainder of the encounter. This power may only be used once until after the character’s next long rest.

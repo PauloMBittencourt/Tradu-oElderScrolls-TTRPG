@@ -1,0 +1,167 @@
+@@ 1 celula
+**Tipo de Avanço**
+
+@@ 2 celula
+**Custo**
+
+@@ 3 celula
+Avanço de Característica (+1 no valor)
+
+@@ 4 celula
+30 x (Bônus Atual) XP*
+
+@@ 5 celula
+Aprender uma Perícia
+
+@@ 6 celula
+Varia com o Grau**
+
+@@ 7 celula
+Grau Novato (0)
+
+@@ 8 celula
+100 XP
+
+@@ 9 celula
+Grau Aprendiz (1)
+
+@@ 10 celula
+200 XP (300 no total)
+
+@@ 11 celula
+Grau Oficial (2)
+
+@@ 12 celula
+300 XP (600 no total)
+
+@@ 13 celula
+Grau Adepto (3)
+
+@@ 14 celula
+400 XP (1000 no total)
+
+@@ 15 celula
+Grau Perito (4)
+
+@@ 16 celula
+500 XP (1500 no total)
+
+@@ 17 celula
+Grau Mestre (5)
+
+@@ 18 celula
+800 XP (2300 no total)
+
+@@ 19 celula
+Ganhar uma Especialização
+
+@@ 20 celula
+100 XP
+
+@@ 21 celula
+(soma um equipamento)
+
+@@ 22 celula
+25 XP
+
+@@ 23 celula
+Aprender um Talento
+
+@@ 24 celula
+Varia com o Nível do Talento
+
+@@ 25 celula
+Nível Novato
+
+@@ 26 celula
+100 XP
+
+@@ 27 celula
+Nível Aprendiz
+
+@@ 28 celula
+200 XP
+
+@@ 29 celula
+Nível Oficial
+
+@@ 30 celula
+300 XP
+
+@@ 31 celula
+Nível Adepto
+
+@@ 32 celula
+400 XP
+
+@@ 33 celula
+Nível Perito
+
+@@ 34 celula
+500 XP
+
+@@ 35 celula
+Nível Mestre
+
+@@ 36 celula
+800 XP
+
+@@ 37 celula
+Aprender Magia
+
+@@ 38 celula
+Varia com a Magia
+
+@@ 39 celula
+Aprender Feitiço Convencional
+
+@@ 40 celula
+com livros ou um professor.
+
+@@ 41 celula
+Criar Feitiço Não Convencional
+
+@@ 42 celula
+Criado no tempo livre.
+
+@@ 43 celula
+Ritual
+
+@@ 44 celula
+25 XP com permissão do Mestre
+
+@@ 45 titulo
+Avanço do Personagem
+
+@@ 46 par
+A principal forma de um personagem evoluir no UESRPG é acumular e gastar os {Pontos de Experiência} (XP) que o Mestre concede. Os personagens podem gastar XP para comprar avanços de característica, treinar perícias novas, subir graus de perícia, ganhar especializações, aprender magia nova e comprar talentos. Lembre que **aprender talentos e subir perícias regidas por uma característica favorita, ou avançar essa característica (aumentar o valor em 1), custa 75% do custo normal em XP (arredondado para baixo, para o múltiplo de 5 mais próximo).**
+
+@@ 47 par
+**Regra Opcional: Tempo de Treinamento** Se o Mestre não gostar da ideia de os personagens ganharem perícias e talentos “na hora” durante o tempo livre, pode impor um tempo de treinamento. Recomendamos 1 semana para cada 100 XP gastos, mas isso é só uma referência.
+
+@@ 48 par
+Esta tabela é diferente da tabela de Criação de Personagem do fim do Capítulo 2. Depois da criação, os personagens ficam mais limitados no que podem comprar com XP; por exemplo, feitiços não podem ser comprados com XP depois da criação do personagem.
+
+@@ 49 centro
+**Custos de Avanço em XP**
+
+@@ 50 par
+Ampliar um Estilo de Combate
+
+@@ 51 centro
+Aprendido no tempo livre
+
+@@ 52 centro
+Aprendido no tempo livre
+
+@@ 53 par
+Aprender uma Língua
+
+@@ 54 centro
+com livros ou um professor.
+
+@@ 55 centro
+* Os personagens não podem avançar a Sorte.
+
+@@ 56 par
+** Os graus de perícia precisam ser comprados em ordem (veja o Capítulo 3: Perícias)

@@ -1,0 +1,71 @@
+@@ 1 par
+O personagem do Povo do Alcance segue o perfil básico de qualquer personagem bretão ou nórdico, representando o sangue misto do seu povo, mas troca os Traços Raciais, os Poderes e os benefícios listados em “Outros” pelos traços abaixo:
+
+@@ 2 item
+**(Racial) Fúria dos Deuses Antigos:** os bruxos do Alcance são abençoados pelos Deuses Antigos com uma fúria justa contra todo e qualquer invasor, e não descansam até que o último deles esteja morto aos seus pés. Todo teste de interação social, exceto Intimidação, com quem não simpatiza com o Povo do Alcance sofre penalidade de -10, porque a sua língua e a sua cultura são difíceis de interpretar para quem é de fora. Em compensação, ganham bônus de +10 em todos os testes de Estilo de Combate feitos enquanto estão Frenéticos ou usando a ação Ataque Total, porque lutam com o fervor dos próprios Deuses Antigos.
+
+@@ 3 item
+**(Racial) Acostumado ao Profano:** os homens e mulheres do Alcance crescem em sociedades tribais, cercados de práticas profanas e ritos sombrios, o que endureceu a sua vontade contra os horrores mesquinhos do mundo. Ganham bônus de +30 para resistir a Testes de Pânico e de +20 para resistir a Testes de Horror.
+
+@@ 4 par
+**Outros Benefícios**
+
+@@ 5 item
+Na criação de personagem, o personagem do Povo do Alcance pode começar com a perícia Sobrevivência ou com uma das magias rústicas tradicionais (Alteração, Destruição ou Misticismo) treinada no grau Novato, de graça.
+
+@@ 6 item
+O Povo do Alcance não conta como a raça de origem para os Avanços de Elite (por exemplo, o avanço Língua dos Nórdicos), mas ainda pode pegar os Talentos Raciais da raça de origem, que estão mais adiante neste livro.
+
+@@ 7 titulo
+Dunmer: Ashlanders
+
+@@ 8 par
+Os Ashlanders de Ventálva se isolam da maior parte da sociedade dunmer “moderna” e viraram nômades que percorrem os ermos. Desconfiam muito de estrangeiros e são tradicionalistas no modo de vida.
+
+@@ 9 par
+Quando o Tribunal subiu ao poder, logo depois da Batalha da Montanha Vermelha, esses Dunmer se recusaram a aceitá-lo, por acreditarem que ele traiu e matou Lorde Nerevar na Batalha da Montanha Vermelha. Seguem os costumes antigos do culto aos ancestrais e cultuam os Daedra, em especial Boethiah, Azura e Mephala.
+
+@@ 10 par
+Aos poucos, as Grandes Casas empurraram os Ashlanders para as partes mais perigosas e inóspitas de Ventálva. Isso, o modo de vida nômade e a cultura de clãs os tornaram mais resistentes e adaptáveis no ermo quente das encostas da Montanha Vermelha.
+
+@@ 11 par
+O Ashlander segue o perfil básico de um personagem dunmer, mas ganha os seguintes Traços e bônus, que representam a sua vida mais dura:
+
+@@ 12 item
+**(Racial) Vida no Ermo:** os Ashlanders estão adaptados à vida nos campos vulcânicos e desertos em volta da Montanha Vermelha e, por isso, ganham bônus de +10 em todos os testes de Sobrevivência em climas quentes e contam o traço Resistência (Fogo) como um ponto maior nesses ambientes.
+
+@@ 13 item
+**(Racial) Orgulho e Preconceito:** todo teste social, exceto Intimidação, feito por ou com um Ashlander sofre penalidade de -10, a menos que o outro personagem conheça os costumes e tradições ashlanders. Além disso, os personagens ashlanders devem lembrar que, na sua sociedade, a maioria das ofensas se resolve em duelos ritualizados, muitas vezes até o primeiro sangue, mas às vezes até a morte, se o insulto for grave o bastante.
+
+@@ 14 par
+**Outros Benefícios**
+
+@@ 15 item
+Na criação de personagem, os Ashlanders podem começar com a perícia Sobrevivência treinada no grau Novato, de graça, no lugar de Destruição.
+
+@@ 16 titulo
+Redguard: Coroas e Antepassados
+
+@@ 17 par
+Embora a sociedade redguard seja uma raça só, sem grande variação física, uma divisão cultural entre os Coroas e os Antepassados racha o povo ao meio.
+
+@@ 18 par
+O povo dos Coroas, a antiga nobreza de Yokuda, é mais aristocrático e se dedica ao comércio e às boas relações, enquanto os Antepassados, também conhecidos como Onda Guerreira ou Ra’Gada, eram o povo comum de Yokuda que invadiu Malhocaído e a tomou pela espada. Na maioria das mesas, a diferença não importa, porque a maior parte das pessoas não se envolve na política entre as duas facções; mas, nas mesas em que ela importa, você pode escolher uma das mudanças de perfil abaixo e aplicá-la ao perfil básico do Redguard.
+
+@@ 19 titulo
+Coroas
+
+@@ 20 item
+O personagem ganha +1 em Personalidade e -2 em Resistência.
+
+@@ 21 item
+O personagem troca Estilo de Combate por Comércio ou Persuasão como perícia inicial gratuita.
+
+@@ 22 titulo
+Antepassados
+
+@@ 23 item
+O personagem ganha +1 em Vontade e -2 em Personalidade.
+
+@@ 24 item
+O personagem escolhe uma arma extra para o seu Estilo de Combate na criação de personagem, mas ela precisa ser uma Espada ou uma variante de Espada, como um Sabre ou uma Adaga.

@@ -1,0 +1,56 @@
+@@ 1 titulo
+Sorte
+
+@@ 2 par
+A Sorte é diferente das outras características porque representa algo mais abstrato que a força física ou a firmeza mental de um personagem. A Sorte reflete a tendência de os acontecimentos correrem a favor do personagem. Pode parecer apenas coincidência ou boa fortuna, mas o destino e o fado também têm o seu papel.
+
+@@ 3 par
+Como a Sorte não rege nenhuma perícia, ela é testada com menos frequência que as outras características. A Sorte é usada de várias formas: define a chance de sucesso ou fracasso crítico do personagem (como explicado antes neste capítulo), os Pontos de Sorte podem ser gastos em certos benefícios, o personagem pode fazer testes de Sorte em certas situações e pode queimar Sorte de forma permanente em troca de efeitos poderosos. **Os personagens nunca podem avançar a Sorte.**
+
+@@ 4 titulo
+Gastando Pontos de Sorte
+
+@@ 5 par
+A cada sessão, o personagem recebe uma quantidade de {Pontos de Sorte} (PS, veja Definindo um Personagem neste capítulo). **O máximo de PS de um personagem é igual ao seu bônus de Sorte, e ele começa cada sessão com essa quantidade disponível.** Os personagens podem gastar esses pontos para influenciar o próprio destino:
+
+@@ 6 item
+O personagem pode gastar um Ponto de Sorte sempre que fracassar num teste. Se fizer isso, pode **rolar de novo o teste fracassado** na hora. Só pode ser feito uma vez por teste e não serve para rolar de novo Fracassos Críticos.
+
+@@ 7 item
+O personagem pode gastar um Ponto de Sorte para **somar um grau de sucesso** a um teste bem-sucedido (inclusive um que tenha passado graças a Pontos de Sorte). Pode ser feito várias vezes no mesmo teste. Depois de gastar todos os PS da sessão, o personagem pode recorrer a queimar Sorte (veja abaixo).
+
+@@ 8 item
+O personagem pode gastar um Ponto de Sorte para **mudar a narrativa** de alguma forma, como “lembrar”, depois do fato, de ter comprado algo útil para o grupo.
+
+@@ 9 titulo
+Testes de Sorte
+
+@@ 10 par
+Em certas situações, o Mestre pode pedir um teste de Sorte quando precisar saber se algum acontecimento aleatório corre a favor do personagem. Por exemplo, se um personagem bate de porta em porta durante a noite procurando quem o ajude, o Mestre pode pedir uma rolagem de Sorte para saber se tem alguém acordado para ouvi-lo. Esses testes funcionam como qualquer outro teste de característica.
+
+@@ 11 par
+**Regra Opcional: Pontos de Sorte por Objetivos** Alguns grupos podem achar que renovar os Pontos de Sorte a cada sessão é frequente demais ou sem graça. Para eles, recomendamos uma regra opcional: os personagens começam com 1 PS depois da criação e só ganham PS conquistando-os em momentos do personagem e do grupo. Isso inclui seguir os Laços, os defeitos e os traços de personalidade do personagem; bom planejamento; interações positivas com divindades; cumprir objetivos do personagem ou do grupo; e outros momentos ou interações que o Mestre considere adequados. Mestres novos no sistema ou no grupo devem dar PS com frequência até entenderem bem como o sistema e os jogadores os usam. Esta regra dá mais peso aos momentos dos personagens e pode fazer os PS parecerem um recurso mais significativo, e não uma renovação constante.
+
+@@ 12 titulo
+Queimando Sorte
+
+@@ 13 par
+Os personagens dos jogadores são os heróis da história, e a sorte favorece os heróis! Os personagens podem reduzir permanentemente o seu valor de Sorte em um ou mais pontos para ganhar vários efeitos. Isso se chama {Queimar Sorte}.
+
+@@ 14 par
+A Sorte queimada nunca se regenera naturalmente. Um personagem pode queimar qualquer quantidade de Sorte a qualquer momento.
+
+@@ 15 par
+Os personagens podem queimar Sorte para os efeitos a seguir. Se não tiverem a quantidade exigida, basta queimar toda a Sorte que resta:
+
+@@ 16 item
+**Queimar 1 de Sorte:** soma um grau de sucesso a um teste bem-sucedido. Pode ser feito várias vezes no mesmo teste.
+
+@@ 17 item
+**Queimar 3 de Sorte:** rola de novo um teste fracassado. Só pode ser feito uma vez por teste. Não serve para rolar de novo Fracassos Críticos.
+
+@@ 18 item
+**Queimar 5 de Sorte:** anula os efeitos de um fracasso crítico. Precisa ser feito logo depois da rolagem do teste.
+
+@@ 19 item
+**Queimar 10 de Sorte:** ignora os efeitos de um ferimento (o personagem ainda sofre o dano). Como alternativa, com a permissão do Mestre, permite que o personagem sobreviva à morte a um alto custo (ele sai de cena até o fim do encontro). Alguns Mestres podem não querer que os jogadores tenham esse poder de prolongar a vida de um personagem, conforme o tom da campanha.

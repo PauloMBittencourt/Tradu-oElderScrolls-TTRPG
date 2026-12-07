@@ -1,0 +1,41 @@
+@@ 1 titulo
+Version 4 Addendum
+
+@@ 2 par
+To preserve the recorded intent and vision of the original designers and contributors of UESRPG 3e, we have decided to leave Seht’s introduction from the Core Rulebook’s original release intact. The observant reader may notice, however, that a few things have changed since that introduction was penned and not every supplement listed there has seen the light of day.
+
+@@ 3 titulo
+An Abridged History of 3rd Edition
+
+@@ 4 par
+In the bowels of the internet, floating in someone’s cloud drive, a fabled tome was unearthed: the first version of UESRPG 3e. At the time of its release, this first version wasn’t quite up to snuff, so the 3e development team got to work on updating the rules shortly thereafter, eventually releasing 3e v2.
+
+@@ 5 par
+Upon 3e v2’s release, the rules for Conjuration - considered by many to be a core school of magic in the Elder Scrolls - were still not included. They were instead planned for release in the future in an expansion supplement. Despite this missing piece, the v2 ruleset was well received by the community.
+
+@@ 6 par
+Then, over time, various iterations of the UESRPG 3e team released a great number of supplements: {Secrets of the} {Dwemer}, {Tamrielic Artifacts}, {The Book of Circles}, {The} {Player’s Handbook}, {The Scroll of Beasts},{The Scroll of} {Oblivion}, {The Scroll of People}, {The Scroll of Thu’um}, {The Scroll of Undeath}, and {Wonders of the Ayleids.} These supplements expanded on what The Core Rulebook provided, releasing rules for Conjuration and Necromancy, granting rules for additional races, introducing the concept of Elite Advances, giving GMs lore and bestaries, and much more.
+
+@@ 7 par
+After a time, StarryCharlotte undertook the herculean effort of updating the Core Rulebook and filling in much of the missed content. They also made valiant attempts at streamlining and balancing the system in the 3rd version of the Core Rulebook. Unfortunately, many of these changes were divisive among the community, creating a rift between those who preferred v2 and those who preferred v3. Many a whiteposter found themselves lost in a sea of confusion and doubt when trying to select which version of the core rulebook that they should run or play.
+
+@@ 8 par
+The community existed with this rift for another year or so, at which point Anon133 released The Black Book of Apocrypha. This book aimed to add additional material and resolve some issues that Anon133 and the Black Book’s core contributors found to be antithetical to the original UESRPG 3e vision and design.
+
+@@ 9 par
+This book did much to bridge the gap between the community’s two camps, but unfortunately the rift was not healed completely. There were still those who either found that the Black Book did not resolve the issues with v3 in their entirety or simply preferred the simplicity of using v2 alongside the supplements instead of having to use The Black Book to patch their v3 games.
+
+@@ 10 par
+This division existed for another few years, at which point Greybard and the core v4 team members uptook the task of a fourth version with the goal of providing a unified vision of UESRPG 3e that would satisfy both sides of the v2/v3 debate. Later versions of v4 were promising in this effort, but the question of a community unification in the v4 ruleset can only be answered by releasing the final version of this book.
+
+@@ 11 titulo
+The v4 Vision
+
+@@ 12 par
+The intent behind this version of UESRPG 3e is to return to the original vision of the Core Designers while incorporating the well received aspects of v3 and lessons learned throughout the many years of play.
+
+@@ 13 par
+As part of this effort, the team also decided to consolidate the rules spread out among the 10 supplements into 3 comprehensive books for ease of reference. The {Rules Compendium} would contain all rules relevant from these sources for the moment- to-moment gameplay for players and GMs, {Inhabitants of} {Tamriel} would consolidate the NPC Profiles from the supplements, and {Tamrielic Artifacts} would serve its original purpose as the consolidated catalog for the system’s relics, artifacts, and other mystical objects.
+
+@@ 14 par
+To accomplish this goal, a high-level plan was laid out by Eygrima and executed in detail by Greybard and the v4 team: Using v2 and its errata as the foundation, they would incorporate changes from the black book, the various supplements, and the favorably viewed changes from v3 - some of which were included as optional rules in this version.

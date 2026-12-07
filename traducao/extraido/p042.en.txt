@@ -1,0 +1,110 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+**Str**
+
+@@ 9 celula
+**End**
+
+@@ 10 celula
+**Ag**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Wp**
+
+@@ 13 celula
+**Prc**
+
+@@ 14 celula
+**Prs**
+
+@@ 15 titulo
+Senche
+
+@@ 16 par
+The Senche are the size of horses, and often used as steeds by smaller breeds. It is unknown exactly how they communicate, but most believe it is by means of a more primal form of Ta’agra.
+
+@@ 17 centro
+**Senche Characteristic Baseline**
+
+@@ 18 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 19 item
+**Dark Sight:** The Senche can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 20 item
+**Quadruped:** The Senche moves up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.
+
+@@ 21 item
+**Natural Weapons (Claws; 1d10 Slashing)**
+
+@@ 22 item
+**Natural Weapons (Fangs; 1d8 Splitting)**: Attacks made using this natural weapon do not require a free hand.
+
+@@ 23 item
+**Vicious (SB + 1):** The Senche treats their Strength Bonus as 1 point higher for resolving damage.
+
+@@ 24 item
+**Strong Jaws:** An attack made by this character’s Fangs that deals damage automatically starts a Grapple. The test to contest this Grapple is made against the original test made by the attacker. If the target Counter Attacks a Bite attack, the Counter Attack ignores the creature’s AR and Natural Toughness trait.
+
+@@ 25 par
+**Other**
+
+@@ 26 item
+During character creation, the Senche may learn the Catfall talent for free.
+
+@@ 27 item
+Looted armor must be modified by a smith before the Senche can equip it.
+
+@@ 28 item
+The Senche does not have opposable thumbs, and will suffer penalties to any tasks requiring fine motor skills or grip, such as using a weapon. This is left to GM arbitration.
+
+@@ 29 item
+Senche are Large sized creatures. Attempts to hit the character with ranged attacks gain a +10 bonus.
+
+@@ 30 titulo
+Tojay
+
+@@ 31 par
+Tojay live in the marshes and jungle regions of southern Elsweyr.
+
+@@ 32 centro
+**Tojay Characteristic Baseline**
+
+@@ 33 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 34 item
+**Dark Sight:** The Tojay can see normally even in areas with total darkness, and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 35 item
+**Natural Weapons (Fangs; 1d4 Splitting)**: Attacks made using this natural weapon do not require a free hand.
+
+@@ 36 item
+**Disease Resistance (50%):** Whenever the Tojay would be infected by a common disease, roll a d100. On a roll of 50 or less, the character resists the disease.
+
+@@ 37 item
+**Resistance (Poison, 2):** The Tojay reduces all incoming Poison damage by 2 points, and gains a +20 to resist any non-damaging Poison effects.

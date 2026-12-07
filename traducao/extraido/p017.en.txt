@@ -1,0 +1,185 @@
+@@ 1 celula
+**Race**
+
+@@ 2 celula
+**Language**
+
+@@ 3 celula
+**Exotic Race**
+
+@@ 4 celula
+**Language**
+
+@@ 5 celula
+Imperial
+
+@@ 6 celula
+Cyrodilic
+
+@@ 7 celula
+Dwemer
+
+@@ 8 celula
+Dwemeris
+
+@@ 9 celula
+Khajiit
+
+@@ 10 celula
+Ta’Agra
+
+@@ 11 celula
+Falmer
+
+@@ 12 celula
+Falmer
+
+@@ 13 celula
+Nord
+
+@@ 14 celula
+Nordic
+
+@@ 15 celula
+Daedra
+
+@@ 16 celula
+Daedric
+
+@@ 17 celula
+Altmer
+
+@@ 18 celula
+Aldmeri
+
+@@ 19 celula
+Ayleid
+
+@@ 20 celula
+Ayleidoon
+
+@@ 21 celula
+Argonian
+
+@@ 22 celula
+Jel
+
+@@ 23 celula
+Dragon
+
+@@ 24 celula
+Dovahzul
+
+@@ 25 celula
+Dunmer
+
+@@ 26 celula
+Dunmeri
+
+@@ 27 celula
+Ehlnofey
+
+@@ 28 celula
+Ehlnofex
+
+@@ 29 celula
+Redguard
+
+@@ 30 celula
+Yoku
+
+@@ 31 celula
+Akavir
+
+@@ 32 celula
+Akaviri
+
+@@ 33 celula
+Bosmer
+
+@@ 34 celula
+Bosmeri
+
+@@ 35 celula
+Reachfolk
+
+@@ 36 celula
+Reach-tongue
+
+@@ 37 celula
+Breton
+
+@@ 38 celula
+Bretic
+
+@@ 39 celula
+Orsimer
+
+@@ 40 celula
+Orcish
+
+@@ 41 titulo
+Linguistics (IB - 2, to a maximum of 4 )
+
+@@ 42 par
+A character’s Linguistics is equal to their Intelligence bonus minus two to a maximum of four and reflects the maximum number languages that they can start with at character creation. Every character starts with Cyrodilic, which is the common tongue around Tamriel and doesn’t count as one of the languages known from this attribute. One Exotic language counts as 2 languages known. Players should check in with their GM if they choose from the list of Exotic Languages. Additionally, GMs may expand this list of languages to fit setting of their game.
+
+@@ 43 centro
+**Languages**
+
+@@ 44 par
+**Common**
+
+@@ 45 par
+**Important Note: Languages and Your Character** Of all of the Attributes, Linguistics is the most malleable. Think about this formula and chart as a starting point; if what you end up with needs some tweaking to fit the idea you have for your character, consider discussing your ideas with your GM.
+
+@@ 46 par
+Throughout the course of the game, Characters that wish to pursue learning languages can do so. Please discuss with your GM on ways to do this.
+
+@@ 47 titulo
+Initiative Rating (AB + IB + PcB)
+
+@@ 48 par
+A character’s Initiative Rating (IR) is used when making initiative rolls and is equal to the sum of their Agility, Intelligence, and Perception bonuses. For information on initiative, see Combat (page 97).
+
+@@ 49 titulo
+Size Category (Standard by default)
+
+@@ 50 par
+A character’s Size Category reflects their physical size and the effects thereof. All roughly human sized characters are Standard size, but some characters can be larger or smaller. For information see Movement & Size in Chapter 5.
+
+@@ 51 titulo
+Speed (SB + [2 x AB])
+
+@@ 52 par
+A character’s Speed, equal to the sum of their Strength bonus and twice their Agility bonus, is a character’s movement ‘budget” for each combat round. Every meter that they move during a given round comes out of this total, and once a character has used all of their movement for the round they cannot voluntarily move any further. For information, see Movement & Size in Chapter 5.
+
+@@ 53 titulo
+Carry Rating ([4 x SB] + [2 x EB])
+
+@@ 54 par
+A character’s Carry Rating (CR), equal to the sum of twice their Endurance bonus and quadruple their Strength bonus, provides a measure how much weight they can carry, lift, or push. For information, see Items & Encumbrance at the end of this chapter.
+
+@@ 55 titulo
+Action Points
+
+@@ 56 par
+A character’s Action Points (AP) maximum determines how often a character can act in a combat round. Spent AP regenerates at the start of each new round. A character always has a maximum of **3 AP**.
+
+@@ 57 titulo
+Luck Points (LB)
+
+@@ 58 par
+A character’s Luck Point (LP) maximum is equal to their Luck Bonus. LP can be spent for a number of unique effects, and return to full at the start of each game session . For more information, see Luck later in this chapter.
+
+@@ 59 titulo
+Lucky/Unlucky Numbers
+
+@@ 60 par
+A character has a number of Lucky Numbers equal to their Luck bonus, and a number of Unlucky numbers equal to five minus their Luck bonus. These numbers determine when they critically succeed or critically fail, and are determined at character creation. If a character’s Luck bonus drops by one or more, then change one or more of their existing Lucky numbers (player’s choice as to which ones) into Unlucky numbers so that their total number of Lucky/Unlucky numbers remains the same. See Critical Successes & Failures for details.
+
+@@ 61 titulo
+Experience Points
+
+@@ 62 par
+The character’s current amount of Experience Points (XP), which increase throughout a campaign, can be spent on advancements. See Character Advancement at the end of this chapter.

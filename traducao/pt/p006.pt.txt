@@ -1,0 +1,26 @@
+@@ 1 titulo
+Mudanças e Novidades para Ficar de Olho
+
+@@ 2 par
+Quem vem da 2ª versão da 3e vai encontrar quase todas as regras a que está acostumado, com algumas novidades importantes: suporte opcional a algumas regras simplificadas da v3, além de recursos e mudanças que interessam a quem vem de qualquer uma das versões, listados mais adiante.
+
+@@ 3 par
+Quem vem da 3ª versão da 3e deve prestar atenção a quatro grandes mudanças: ferimentos, penalidades de conjurar de armadura, renovação de PA em combate e encantamento.
+
+@@ 4 par
+Quanto aos ferimentos, o Limiar de Ferimento voltou como nas versões originais da 3e, e a visão de ferimentos da v3 é suportada pela regra opcional Ferimentos Alternativos. As penalidades de conjurar de armadura foram removidas por completo e, com elas, os mantos reforçados, que existiam para os magos que queriam evitar essas penalidades. Nenhuma regra opcional foi criada para manter esse recurso, porque ele contraria o design do sistema e a sua visão da ficção de The Elder Scrolls.
+
+@@ 5 par
+Na v3, os personagens recuperavam PA no começo do próprio turno; na v2, no começo da rodada. Para manter a intenção original dos designers do sistema, a renovação de PA foi
+
+@@ 6 par
+restaurada para as regras da v2, com a renovação de PA da v3 incluída como regra opcional alternativa.
+
+@@ 7 par
+As regras de encantamento da v3 fizeram uma ótima tentativa de corrigir a escala de poder problemática das regras da v2, mas tinham os seus próprios problemas, que apareceram quando chegaram à comunidade. A solução da equipe da v4 foi restaurar as regras da v2, com a ideia de que jogadores e Mestres trabalhem juntos para criar encantamentos razoáveis para a sua mesa.
+
+@@ 8 par
+Quem vem de qualquer versão deve olhar as mudanças em Sangramento, as regras novas de doenças de praga, vampirismo e licantropia e o novo Avanço de Elite Magia das Sombras. A equipe da v4 também mudou pontos importantes da conjuração: o custo e os atributos dos feitiços e quando eles podem ser conjurados. Magos veteranos do sistema devem reler o Capítulo 6 inteiro e as ações de conjurar magia do Capítulo 5.
+
+@@ 9 par
+Além dessas grandes mudanças, há muitos outros pequenos ajustes de equilíbrio e esclarecimentos de regras, numerosos demais para listar aqui.

@@ -1,0 +1,50 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 titulo
+Breton
+
+@@ 9 par
+The Bretons are a race of men native to the north western province of High Rock. Bretons as a whole are generally dark- haired, tall and gifted with a rare amount of intelligence and willpower compared to the other races of men across Tamriel. Despite their height, Bretons tend to have a slighter build, being less muscular than Redguards or Nords. Bretons are descended from both Aldmeri and Nedic bloodlines, giving them a unique combination of abilities that both enhances their innate Aldmeri talent for magic and suppresses their vulnerability to magic, thanks to their Nedic heritage.
+
+@@ 10 par
+Culturally, Bretons possess a great love of art and philosophy, as well as an innate connection with magic; this leads many to scholarly pursuits, becoming great wizards and sorcerers. Bretons are also prone to engaging in knightly pursuits, driven on by a “quest-obsession” to do good deeds prevalent throught Breton society.
+
+@@ 11 par
+Also worthy of mention are the Reachmen, a splinter group of Bretons inhabiting the western reach that joins High Rock and Skyrim. Violently opposed to the Breton kingdoms and infighting of High Rock, the Reachmen have formed a tribal society based on hedge magic learned from Orcs and bird- witches known as Hagravens. Though far more ferocious than their cultured cousins, the Reachmen live far more primitive lives, trading the steel blades of High Rock for stone and bone, the castles and towers for natural caverns.
+
+@@ 12 centro
+**Breton Characteristic Baseline**
+
+@@ 13 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 14 item
+**Resistance (Magic, 2):** This character reduces all incoming magic damage by 2 and gains a +20 bonus to tests made to resist non-damaging magical effects.
+
+@@ 15 item
+**Power Well (10):** Characters with this trait have more magicka than usual. Increase their MP max by 10. This trait can stack.
+
+@@ 16 par
+**Other**
+
+@@ 17 item
+During character creation, Breton characters may pick **one** of the traditional magic skills (Alchemy, Alteration, Conjuration, Destruction, Enchanting, Illusion, Mysticism, Necromancy, or Restoration) to begin trained at Novice rank for free.

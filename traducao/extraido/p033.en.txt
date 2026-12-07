@@ -1,0 +1,77 @@
+@@ 1 celula
+**Str**
+
+@@ 2 celula
+**End**
+
+@@ 3 celula
+**Ag**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+**Str**
+
+@@ 9 celula
+**End**
+
+@@ 10 celula
+**Ag**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Wp**
+
+@@ 13 celula
+**Prc**
+
+@@ 14 celula
+**Prs**
+
+@@ 15 titulo
+Imperial
+
+@@ 16 par
+Imperials (also known as Cyrods) are a race of men descended from Nedics who settled in the province of Cyrodiil, most notably Nibenese and Colovians. From the time of the Merethic Era the Imperials were held in slavery by the Ayleids (also known as the Heartland High Elves) until a Nedic woman by the name of Alessia organized a successful slave revolt with the help of her champion Pelinal Whitestrake and demigod Morihaus.
+
+@@ 17 par
+Following the revolt, the Cyrods set up three different empires under three different factions: Alessia and her followers, the Reman Dynasty and the Septim Dynasty. Though the empires had internal differences, more stark differences arose between the more mercantile Nibenese and the rougher Colovians. Where the Nibenese Imperials were skilled at trading the creation of wealth, the Colovian Imperials were influenced by their northern Nordic neighbors, turning to more physical pursuits such as farming and war. In fact, such differences kept the Imperials from becoming a unified people until the arrival of Reman Cyrodiil in the First Era and Zero Cuhlecain at the end of the Second Era.
+
+@@ 18 par
+Due to the central position of Cyrodiil in Tamriel, Cyrods have learned to become shrewd traders and diplomats.
+
+@@ 19 par
+The more Nordic Imperials, Colovians, are rougher and more physical than their Nibenese counterparts. The Nibenese are more cosmopolitan than their Colovian bretheren and have excelled in trade and other such pursuits.
+
+@@ 20 centro
+**Colovian Characteristic Baseline**
+
+@@ 21 centro
+**Nibenese Characteristic Baseline**
+
+@@ 22 par
+**Traits** (simplified: full rules can be found in Chapter 4)
+
+@@ 23 item
+**(Racial) Star of the West:** Imperials increase their Stamina Point maximum by 1.
+
+@@ 24 item
+**(Racial) Voice of the Emperor:** Imperials speak with a small bit of the power and majesty of the Emperors. They may choose to use Willpower in place of the base characteristic for a Persuade, Command, or Deceive skill test.
+
+@@ 25 par
+**Other**
+
+@@ 26 item
+During character creation, Nibenese characters may pick **one** of either the Commerce, Persuade, or Deceive skills to begin trained at Novice rank for free.

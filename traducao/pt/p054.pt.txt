@@ -1,0 +1,80 @@
+@@ 1 titulo
+Laços
+
+@@ 2 par
+Laços são frases curtas que descrevem algo único na personalidade do personagem. Não precisam ser algo que faça de você uma “pessoa ruim”, mas algo que pode complicar a vida do personagem. Seja uma vingança, uma compulsão, uma dívida grande, uma lealdade inconveniente ou um amor proibido, os Laços devem ter tema e combinar com o personagem, para dar profundidade e, mais importante, ganchos de história interessantes e orgânicos.
+
+@@ 3 par
+Exemplos de Laços:
+
+@@ 4 item
+Sofri uma grande perda, que preencho juntando bens materiais, custe o que custar.
+
+@@ 5 item
+Ao menor insulto à minha honra, tenho dificuldade de conter a raiva.
+
+@@ 6 item
+Tenho um amante proibido, por quem sinto coisas complicadas.
+
+@@ 7 item
+Fiz um voto de pacifismo e evito a violência sempre que posso.
+
+@@ 8 item
+Devo uma grande quantia a uma organização criminosa.
+
+@@ 9 item
+Sou procurado por um crime que não cometi e busco limpar o meu nome.
+
+@@ 10 item
+Guardo um grande rancor de alguém que me fez mal no passado.
+
+@@ 11 item
+Sou orgulhoso e faria qualquer coisa para proteger a minha imagem.
+
+@@ 12 titulo
+Ganhando Laços
+
+@@ 13 par
+Na criação de personagem, recomendamos que os personagens peguem um ou dois Laços. Ao longo do jogo, o Mestre pode pedir que você apague Laços que se resolveram ou que acrescente Laços novos que surgirem durante a campanha.
+
+@@ 14 par
+*Exemplo:*
+
+@@ 15 par
+*Mestre: Você vê o símbolo da Cabala do Coração Negro no cadáver. É inconfundível. Como você reage?*
+
+@@ 16 par
+*Erriana: Ponho a mão no coração e digo: “É uma questão de honra. Não vou deixar nenhum membro da Cabala do Coração Negro vivo.”*
+
+@@ 17 par
+*Mestre: Certo. Anote um Laço novo: Vingança contra a Cabala do Coração Negro.*
+
+@@ 18 titulo
+Explorando Laços
+
+@@ 19 par
+Se o personagem estiver numa situação em que os seus Laços vão atrapalhar, prejudicar ou piorar as coisas, qualquer um, inclusive você, pode Explorar o seu Laço, descrevendo como ele pesa ali e oferecendo uma complicação. Nesse caso, você tem duas opções:
+
+@@ 20 item
+Aceitar a complicação e ganhar +1 Ponto de Sorte
+
+@@ 21 item
+Gastar um Ponto de Sorte para evitar a complicação
+
+@@ 22 par
+*Exemplo:*
+
+@@ 23 par
+*Mestre: Um velho cyrodílico aperta a sua mão, diz que aventureiros andam raros e se oferece para ajudar. “Meu nome é Celvus, aliás. Sou o chefe desta aldeia”, diz em tom amigável. Role Observação para mim.*
+
+@@ 24 par
+*Erriana: Passei.*
+
+@@ 25 par
+*Mestre: Enquanto aperta a mão dele, você nota uma tatuagem. A marca da Cabala do Coração Negro.*
+
+@@ 26 par
+*Erriana: Eu jurei vingança. Com a mão esquerda atrás das costas, saco uma adaga e tento estripá-lo.*
+
+@@ 27 par
+*Mestre: Você ganha um Ponto de Sorte bônus nesta sessão. Role o ataque, com +20 pela surpresa.*

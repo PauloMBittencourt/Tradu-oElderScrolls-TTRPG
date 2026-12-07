@@ -10,6 +10,7 @@ O autor é desenvolvedor Backend e fã de The Elder Scrolls (mais de 3.000 horas
 - `livro/estilo.css`: CSS em uso (aba Style do Homebrewery).
 - `dist/`: gerado por `python ferramentas/montar.py`. `dist/livro.txt` vai na aba Brew, `dist/estilo.css` na aba Style. Nunca editar à mão.
 - `fontes/pdf/`: livros de referência. `fontes/texto/`: o mesmo em texto (`pdftotext -layout -enc UTF-8`), para busca com grep; a Costa da Espada é só imagem (sem texto). `fontes/` fica fora do git: ao trocar de máquina, levar a pasta junto ou extrair de novo. `fontes/ref/`: páginas renderizadas dos livros de referência, como modelo visual (fr = Forgotten Realms, fr4 = FR Campaign Guide, lo = Lost Omens, sc = Costa da Espada).
+- `traducao/`: projeto à parte, a tradução do PDF do UESRPG 3e para português (`pt/` é o texto, saída em `dist/traducao/UESRPG-PT.pdf`). Ler `traducao/LEIAME.md` antes de mexer.
 - `arquivo/`: histórico congelado. `versoes/` (Homebrewry MD original, V1 a V1.9, CSS original e refatorado), `rascunhos/` (textos da Introdução e do material de Povo e Magicka), `contexto-antigo/` (instruções e contextos anteriores e o log do Antigravity). Só leitura.
 
 ## 1. Comportamento e escrita

@@ -1,0 +1,594 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    476.2599182128906,
+    79.49999237060547,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    476.2599182128906,
+    112.95020294189453,
+    488.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    476.2599182128906,
+    141.08509826660156,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    476.2599182128906,
+    172.66009521484375,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    476.2599182128906,
+    204.97500610351562,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    476.2599182128906,
+    235.1501007080078,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    476.2599182128906,
+    265.88006591796875,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    528.2598876953125,
+    79.49999237060547,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    528.2598876953125,
+    112.95020294189453,
+    540.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    528.2598876953125,
+    141.08509826660156,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    528.2598876953125,
+    172.66009521484375,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    528.2598876953125,
+    204.97500610351562,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    528.2598876953125,
+    235.1501007080078,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    528.2598876953125,
+    265.88006591796875,
+    540.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    89.26399993896484,
+    84.2239990234375
+   ]
+  ],
+  "en": "Imperial",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7909240722656,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    297.0001220703125,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.6942443847656,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.4822082519531,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.77008056640625,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.8127746582031,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    285.1907043457031,
+    174.8939971923828
+   ]
+  ],
+  "en": "Imperials (also known as Cyrods) are a race of men descended from Nedics who settled in the province of Cyrodiil, most notably Nibenese and Colovians. From the time of the Merethic Era the Imperials were held in slavery by the Ayleids (also known as the Heartland High Elves) until a Nedic woman by the name of Alessia organized a successful slave revolt with the help of her champion Pelinal Whitestrake and demigod Morihaus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    186.91299438476562,
+    299.7794494628906,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.7599182128906,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.9293212890625,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    299.69976806640625,
+    239.8939971923828
+   ],
+   [
+    36.0,
+    238.91299438476562,
+    299.7458801269531,
+    252.8939971923828
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.8003234863281,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.8448181152344,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.94873046875,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.9222412109375,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    299.8614196777344,
+    317.8940124511719
+   ],
+   [
+    36.0,
+    316.9129943847656,
+    299.7261047363281,
+    330.8940124511719
+   ],
+   [
+    36.0,
+    329.9129943847656,
+    86.67700958251953,
+    343.8940124511719
+   ]
+  ],
+  "en": "Following the revolt, the Cyrods set up three different empires under three different factions: Alessia and her followers, the Reman Dynasty and the Septim Dynasty. Though the empires had internal differences, more stark differences arose between the more mercantile Nibenese and the rougher Colovians. Where the Nibenese Imperials were skilled at trading the creation of wealth, the Colovian Imperials were influenced by their northern Nordic neighbors, turning to more physical pursuits such as farming and war. In fact, such differences kept the Imperials from becoming a unified people until the arrival of Reman Cyrodiil in the First Era and Zero Cuhlecain at the end of the Second Era.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    355.9129943847656,
+    299.69256591796875,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    246.75885009765625,
+    382.8940124511719
+   ]
+  ],
+  "en": "Due to the central position of Cyrodiil in Tamriel, Cyrods have learned to become shrewd traders and diplomats.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    394.9129943847656,
+    299.7799377441406,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.7903137207031,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.7172546386719,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    209.66795349121094,
+    447.8940124511719
+   ]
+  ],
+  "en": "The more Nordic Imperials, Colovians, are rougher and more physical than their Nibenese counterparts. The Nibenese are more cosmopolitan than their Colovian bretheren and have excelled in trade and other such pursuits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    100.13610076904297,
+    461.010009765625,
+    232.86410522460938,
+    473.0199890136719
+   ]
+  ],
+  "en": "**Colovian Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    100.1709976196289,
+    513.010009765625,
+    232.82901000976562,
+    525.02001953125
+   ]
+  ],
+  "en": "**Nibenese Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    563.9130249023438,
+    270.89227294921875,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    576.9130249023438,
+    299.72100830078125,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    147.99180603027344,
+    603.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Star of the West:** Imperials increase their Stamina Point maximum by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    602.9130249023438,
+    299.7895812988281,
+    616.8939819335938
+   ],
+   [
+    54.84489822387695,
+    615.9130249023438,
+    299.73785400390625,
+    629.8939819335938
+   ],
+   [
+    54.84489822387695,
+    628.9130249023438,
+    297.0000915527344,
+    642.8939819335938
+   ],
+   [
+    54.84489822387695,
+    641.9130249023438,
+    287.53564453125,
+    655.8939819335938
+   ]
+  ],
+  "en": "**(Racial) Voice of the Emperor:** Imperials speak with a small bit of the power and majesty of the Emperors. They may choose to use Willpower in place of the base characteristic for a Persuade, Command, or Deceive skill test.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    668.1110229492188,
+    62.87300109863281,
+    681.322021484375
+   ]
+  ],
+  "en": "**Other**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    680.9130249023438,
+    299.77972412109375,
+    694.8939819335938
+   ],
+   [
+    54.84489822387695,
+    693.9130249023438,
+    299.8811340332031,
+    707.8939819335938
+   ],
+   [
+    54.84489822387695,
+    706.9130249023438,
+    223.37368774414062,
+    720.8939819335938
+   ]
+  ],
+  "en": "During character creation, Nibenese characters may pick **one** of either the Commerce, Persuade, or Deceive skills to begin trained at Novice rank for free.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

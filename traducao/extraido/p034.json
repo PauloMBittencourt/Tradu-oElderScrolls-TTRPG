@@ -1,0 +1,431 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.73999786376953,
+    515.2598876953125,
+    79.49999237060547,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.21019744873047,
+    515.2598876953125,
+    112.95020294189453,
+    527.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.99510192871094,
+    515.2598876953125,
+    141.08509826660156,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.34010314941406,
+    515.2598876953125,
+    172.66009521484375,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.94500732421875,
+    515.2598876953125,
+    204.97500610351562,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.69009399414062,
+    515.2598876953125,
+    235.1501007080078,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.88009643554688,
+    515.2598876953125,
+    265.88006591796875,
+    527.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    78.56000518798828,
+    84.2239990234375
+   ]
+  ],
+  "en": "Khajiit",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.7023620605469,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.75799560546875,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.6409912109375,
+    122.89399719238281
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    299.7381591796875,
+    135.8939971923828
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    299.7854919433594,
+    148.8939971923828
+   ],
+   [
+    36.0,
+    147.91299438476562,
+    299.5824890136719,
+    161.8939971923828
+   ],
+   [
+    36.0,
+    160.91299438476562,
+    299.9082336425781,
+    174.8939971923828
+   ],
+   [
+    36.0,
+    173.91299438476562,
+    299.744873046875,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    299.6562194824219,
+    200.8939971923828
+   ],
+   [
+    36.0,
+    199.91299438476562,
+    299.8957824707031,
+    213.8939971923828
+   ],
+   [
+    36.0,
+    212.91299438476562,
+    299.5054931640625,
+    226.8939971923828
+   ],
+   [
+    36.0,
+    225.91299438476562,
+    180.9898681640625,
+    239.8939971923828
+   ]
+  ],
+  "en": "Khajiit are a race of feline humanoids native to the province of Elsweyr in southern Tamriel. In their native tongue of Ta’agra, the word Khajiit means “desert walkers”, a fitting epithet for the nomadic race. Unlike the other races of Tamriel, there are a variety of different “breeds” of Khajiit, ranging from bipedal to quadrupedal, the size of tigers to the size of house cats, and many in between. Some are even unable to speak, while others are hard to distinguish from elves. All of these things and more are determined by the moons, cementing their place at the center of Khajiit society. Aside from determining a given Khajiit’s form and abilities, the moons also form the basis of the Khajiit’s governmental system.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    251.91299438476562,
+    299.7788391113281,
+    265.8940124511719
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    299.6927795410156,
+    278.8940124511719
+   ],
+   [
+    36.0,
+    277.9129943847656,
+    299.6972961425781,
+    291.8940124511719
+   ],
+   [
+    36.0,
+    290.9129943847656,
+    299.7748107910156,
+    304.8940124511719
+   ],
+   [
+    36.0,
+    303.9129943847656,
+    251.6846466064453,
+    317.8940124511719
+   ]
+  ],
+  "en": "Most Khajiit value agility and cunning above brute force, as these traits are valuable assets for survival in the harsh deserts and tropical jungles the Khajiit call home. Their natural acrobatic ability, intelligence and unmatched agility make the Khajiit excellent guerrilla fighters, adventurers and thieves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    329.9129943847656,
+    299.79095458984375,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    299.6792907714844,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    148.67080688476562,
+    369.8940124511719
+   ]
+  ],
+  "en": "Each Khajiit breed counts as its own unique race, but only the Suthay-Raht are presented here. Additional furstocks can be found later in this chapter.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    381.3919982910156,
+    96.7427978515625,
+    395.3840026855469
+   ]
+  ],
+  "en": "Suthay-Raht",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    394.9129943847656,
+    299.8831481933594,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.7359619140625,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.7899169921875,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    299.4679260253906,
+    447.8940124511719
+   ],
+   [
+    36.0,
+    446.9129943847656,
+    299.7128601074219,
+    460.8940124511719
+   ],
+   [
+    36.0,
+    459.9129943847656,
+    299.9958801269531,
+    473.8940124511719
+   ],
+   [
+    36.0,
+    472.9129943847656,
+    194.46377563476562,
+    486.8940124511719
+   ]
+  ],
+  "en": "Similar in height and build to the races of men, the Suthay-raht are one of the most common breeds of Khajiit. Their coloring ranges from dark brown and orange to light yellow, both with and without stripes and spots. Suthay-raht are often referred to as “Ja’Khajiit” (meaning “kitten”) by those of other races; this appellation often strikes the Khajiit as odd, said title being one of their names for Mehrunes Dagon.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    93.09609985351562,
+    500.010009765625,
+    239.90411376953125,
+    512.02001953125
+   ]
+  ],
+  "en": "**Suthay-Raht Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    563.9130249023438,
+    270.89227294921875,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    576.9130249023438,
+    299.7968444824219,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    299.78515625,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    235.78274536132812,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Dark Sight:** A character with this trait can see normally even in areas with total darkness and never takes penalties for acting in areas with dim or no lighting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    616.1110229492188,
+    235.220703125,
+    629.322021484375
+   ]
+  ],
+  "en": "**Natural Weapons (Claws; 1d4; Slashing)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

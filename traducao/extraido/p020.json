@@ -1,0 +1,690 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    74.53070068359375,
+    76.86001586914062
+   ]
+  ],
+  "en": "Luck",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    95.91300201416016,
+    299.8963623046875,
+    109.89399719238281
+   ],
+   [
+    36.222198486328125,
+    108.91300201416016,
+    299.4510192871094,
+    122.89399719238281
+   ],
+   [
+    36.543399810791016,
+    121.91300201416016,
+    299.5514831542969,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    299.2588195800781,
+    148.8939971923828
+   ],
+   [
+    36.222198486328125,
+    147.91299438476562,
+    299.805908203125,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    182.940185546875,
+    174.8939971923828
+   ]
+  ],
+  "en": "Luck is unique amongst the other characteristics in that it represents something more abstract than a character’s physical strength or mental resilience. Luck reflects the tendency of events to work out in a character’s favor. This can seem to represent nothing more than coincidence or good fortune, but destiny and fate play a role as well.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    186.91299438476562,
+    299.33001708984375,
+    200.8939971923828
+   ],
+   [
+    36.18920135498047,
+    199.91299438476562,
+    301.5062561035156,
+    213.8939971923828
+   ],
+   [
+    35.84489822387695,
+    212.91299438476562,
+    299.1396789550781,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    301.5003662109375,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    299.5775451660156,
+    252.8939971923828
+   ],
+   [
+    35.84489822387695,
+    251.91299438476562,
+    299.5556335449219,
+    265.8940124511719
+   ],
+   [
+    36.25630187988281,
+    264.9129943847656,
+    301.50067138671875,
+    278.8940124511719
+   ],
+   [
+    36.15620040893555,
+    278.1109924316406,
+    237.15699768066406,
+    291.3219909667969
+   ]
+  ],
+  "en": "Because Luck governs no skills, a character will not be called upon to test it as often as they might for another characteristic. Luck is used in several ways: it determines a character’s chance of critical success or failure (as detailed earlier in this chapter), they can spend Luck points for certain benefits, they can attempt Luck tests in certain circumstances, and they can burn Luck permanently in exchange for a number of powerful effects. **Characters cannot advance Luck at any time.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    299.9360046386719,
+    174.666015625,
+    318.2239990234375
+   ]
+  ],
+  "en": "Spending Luck Points",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    316.9129943847656,
+    301.518798828125,
+    330.8940124511719
+   ],
+   [
+    35.58530044555664,
+    329.9129943847656,
+    298.85931396484375,
+    343.8940124511719
+   ],
+   [
+    36.0098991394043,
+    343.1109924316406,
+    298.9765625,
+    356.3219909667969
+   ],
+   [
+    36.37620162963867,
+    355.9129943847656,
+    301.6925048828125,
+    369.8940124511719
+   ],
+   [
+    36.11220169067383,
+    368.9129943847656,
+    299.4126892089844,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    123.16511535644531,
+    395.8940124511719
+   ]
+  ],
+  "en": "Each session a character is afforded a number of {Luck points}, (or LP, see Defining a Character in this chapter). **A character’s LP max is equal to their Luck bonus, and they begin each new game session with this many LP available to them.** Characters may spend these luck points in order to influence their character’s fate:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    407.9129943847656,
+    299.4617004394531,
+    421.8940124511719
+   ],
+   [
+    55.0890998840332,
+    420.9129943847656,
+    299.09417724609375,
+    434.8940124511719
+   ],
+   [
+    55.167198181152344,
+    433.9129943847656,
+    299.30621337890625,
+    447.8940124511719
+   ],
+   [
+    55.0890998840332,
+    446.9129943847656,
+    266.4617614746094,
+    460.8940124511719
+   ]
+  ],
+  "en": "Characters may spend a Luck point whenever they fail a test. If they do so, the character may immediately **reroll that failed test.** This may only be done once for a given test, and cannot be used to reroll Critical Failures.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    459.9129943847656,
+    299.27099609375,
+    473.8940124511719
+   ],
+   [
+    55.45429992675781,
+    472.9129943847656,
+    299.6279296875,
+    486.8940124511719
+   ],
+   [
+    55.388301849365234,
+    485.9129943847656,
+    299.28143310546875,
+    499.8940124511719
+   ],
+   [
+    55.26179885864258,
+    498.9129943847656,
+    299.24176025390625,
+    512.8939819335938
+   ],
+   [
+    55.26179885864258,
+    511.9129943847656,
+    298.66973876953125,
+    525.8939819335938
+   ]
+  ],
+  "en": "Characters may spend a Luck point to **add a degree of success** to a successful test (including one passed using spent Luck points). This can be done multiple times for a given test. Once a character has used all of their LP for a given session, they can resort to burning luck (see below).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    298.9071044921875,
+    538.8939819335938
+   ],
+   [
+    55.221099853515625,
+    537.9130249023438,
+    302.7469177246094,
+    551.8939819335938
+   ],
+   [
+    55.0890998840332,
+    550.9130249023438,
+    298.6270446777344,
+    564.8939819335938
+   ]
+  ],
+  "en": "Characters may spend a Luck point in order to **modify the narrative** in some way, such as retroactively “remembering” to purchase something that would be helpful for the party.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    572.9359741210938,
+    103.2583999633789,
+    591.2239990234375
+   ]
+  ],
+  "en": "Luck Tests",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    589.9130249023438,
+    298.95269775390625,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.83935546875,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.17828369140625,
+    629.8939819335938
+   ],
+   [
+    36.299198150634766,
+    628.9130249023438,
+    299.6143493652344,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.3026123046875,
+    655.8939819335938
+   ],
+   [
+    36.26729965209961,
+    654.9130249023438,
+    299.22930908203125,
+    668.8939819335938
+   ],
+   [
+    36.26729965209961,
+    667.9130249023438,
+    299.6292724609375,
+    681.8939819335938
+   ],
+   [
+    36.24530029296875,
+    680.9130249023438,
+    172.66726684570312,
+    694.8939819335938
+   ]
+  ],
+  "en": "In certain situations the GM can call upon the character to make a Luck test in scenarios when they need to determine whether or not some random event happens to work in the character’s favor. For example, if a character is knocking on doors during the night trying to find someone to help them, the GM could have the character make a Luck roll to determine if someone happens to be at awake to hear them. These tests function just like any other characteristic test.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0649108886719,
+    84.01000213623047,
+    556.2216186523438,
+    96.0199966430664
+   ],
+   [
+    333.1859130859375,
+    96.83000183105469,
+    535.5439453125,
+    109.54000091552734
+   ],
+   [
+    333.5708923339844,
+    109.83000183105469,
+    553.7678833007812,
+    122.54000091552734
+   ],
+   [
+    333.44439697265625,
+    122.83000183105469,
+    552.391357421875,
+    135.5399932861328
+   ],
+   [
+    333.13970947265625,
+    135.8300018310547,
+    545.206787109375,
+    148.5399932861328
+   ],
+   [
+    333.5015869140625,
+    148.8300018310547,
+    538.8196411132812,
+    161.5399932861328
+   ],
+   [
+    332.26849365234375,
+    161.8300018310547,
+    562.0064086914062,
+    174.5399932861328
+   ],
+   [
+    333.5015869140625,
+    174.8300018310547,
+    559.95068359375,
+    187.5399932861328
+   ],
+   [
+    333.13970947265625,
+    187.8300018310547,
+    555.6368408203125,
+    200.5399932861328
+   ],
+   [
+    333.3057861328125,
+    200.8300018310547,
+    539.9923095703125,
+    213.5399932861328
+   ],
+   [
+    333.0054931640625,
+    213.8300018310547,
+    540.6324462890625,
+    226.5399932861328
+   ],
+   [
+    333.4059143066406,
+    226.8300018310547,
+    553.9329223632812,
+    239.5399932861328
+   ],
+   [
+    333.2760925292969,
+    239.8300018310547,
+    540.6031494140625,
+    252.5399932861328
+   ],
+   [
+    333.13970947265625,
+    252.8300018310547,
+    552.1497802734375,
+    265.5400085449219
+   ],
+   [
+    333.39599609375,
+    265.8299865722656,
+    548.9039306640625,
+    278.5400085449219
+   ],
+   [
+    333.25628662109375,
+    278.8299865722656,
+    381.5462646484375,
+    291.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule: Goal-Oriented Luck Points Refreshing** Some groups may find refreshing Luck Points at the start of each session to be too frequent or stale. For these groups, we recommend an optional rule: characters start with 1 LP after character creation and only gain LP by earning them through character and party moments. These might include adhering to a character’s Bonds, flaws, and personality traits; good planning; positive interactions with deities; achieving character or party goals; and other moments or interactions the GM deems appropriate. GMs new to the system or their group should reward players with LP often until they have a good idea of how the system and players use them. This rule adds more weight to character moments and can help make LP feel like a more meaningful resource, rather than a constant refreshment.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    312.9360046386719,
+    400.8984069824219,
+    331.2239990234375
+   ]
+  ],
+  "en": "Burning Luck",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    329.9129943847656,
+    578.2266235351562,
+    343.8940124511719
+   ],
+   [
+    315.2991943359375,
+    342.9129943847656,
+    578.3187866210938,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.828857421875,
+    369.8940124511719
+   ],
+   [
+    315.24420166015625,
+    368.9129943847656,
+    578.166259765625,
+    382.8940124511719
+   ],
+   [
+    314.9031982421875,
+    381.9129943847656,
+    385.8193054199219,
+    395.8940124511719
+   ]
+  ],
+  "en": "The player characters are the heroes of the story, and fortune favors heroes! Characters may choose to permanently reduce their Luck characteristic score by one or more points in order to benefit from a number of different effects. This is known as {Burning Luck}.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.84490966796875,
+    407.9129943847656,
+    578.439697265625,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    524.6512451171875,
+    434.8940124511719
+   ]
+  ],
+  "en": "Luck that a character burns never regenerates naturally. A character may burn any amount of Luck at any time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    446.9129943847656,
+    578.2213745117188,
+    460.8940124511719
+   ],
+   [
+    315.24420166015625,
+    459.9129943847656,
+    576.3941650390625,
+    473.8940124511719
+   ]
+  ],
+  "en": "Characters may burn Luck for the following effects. If they do not have the required amount, simply burn all remaining Luck:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    485.9129943847656,
+    580.4532470703125,
+    499.8940124511719
+   ],
+   [
+    332.8031921386719,
+    498.9129943847656,
+    536.4220581054688,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Burn 1 Luck:** Add a degree of success to a successful test. This can be done multiple times for a given test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    578.1874389648438,
+    525.8939819335938
+   ],
+   [
+    334.3113098144531,
+    524.9130249023438,
+    578.6157836914062,
+    538.8939819335938
+   ],
+   [
+    333.7701110839844,
+    537.9130249023438,
+    368.9811096191406,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Burn 3 Luck:** Reroll a failed test. This may only be done once for a given test. This cannot be used to reroll Critical Failures.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    550.9130249023438,
+    578.1947631835938,
+    564.8939819335938
+   ],
+   [
+    334.1221008300781,
+    563.9130249023438,
+    541.4358520507812,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Burn 5 Luck:** Negate the effects of a critical failure. This must be done immediately after the test is rolled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    576.9130249023438,
+    578.427978515625,
+    590.8939819335938
+   ],
+   [
+    334.089111328125,
+    589.9130249023438,
+    578.8785400390625,
+    603.8939819335938
+   ],
+   [
+    334.1011962890625,
+    602.9130249023438,
+    578.1444702148438,
+    616.8939819335938
+   ],
+   [
+    334.3113098144531,
+    615.9130249023438,
+    578.1583251953125,
+    629.8939819335938
+   ],
+   [
+    334.3113098144531,
+    628.9130249023438,
+    578.7094116210938,
+    642.8939819335938
+   ],
+   [
+    334.1011962890625,
+    641.9130249023438,
+    578.85009765625,
+    655.8939819335938
+   ],
+   [
+    334.089111328125,
+    654.9130249023438,
+    534.751220703125,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Burn 10 Luck:** Ignore the effects of a wound (though they still take the damage). Alternatively, and with GM permission, this can be used to allow a character to survive death at great cost (they are removed from play until the end of the encounter instead). Some GMs may not want players to have the ability to extend the life of a character this way, depending on the tone of a campaign.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ }
+]

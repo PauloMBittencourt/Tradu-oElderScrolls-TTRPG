@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 2: Criação de Personagem
+
+@@ 2 centro
+*“Ah, sim, estávamos à sua espera! Você precisa ser registrado antes de ser oficialmente libertado. Há algumas*
+
+@@ 3 centro
+*maneiras de fazermos isso, e a escolha é sua.”*
+
+@@ 4 centro
+*Socucius Ergalla, The Elder Scrolls III: Morrowind*

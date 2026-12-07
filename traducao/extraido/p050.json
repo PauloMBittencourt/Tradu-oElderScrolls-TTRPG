@@ -1,0 +1,778 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    103.47999572753906,
+    84.2239990234375
+   ]
+  ],
+  "en": "The Mage",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    299.72943115234375,
+    96.71800231933594
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    299.6104431152344,
+    109.71800231933594
+   ],
+   [
+    36.0,
+    108.91300201416016,
+    299.70355224609375,
+    122.71800231933594
+   ],
+   [
+    36.0,
+    121.91300201416016,
+    300.01531982421875,
+    135.71800231933594
+   ],
+   [
+    36.0,
+    134.91299438476562,
+    180.548828125,
+    148.71800231933594
+   ]
+  ],
+  "en": "*“The Mage is a Guardian Constellation whose Season is Rain’s Hand when magicka was first used by men. His Charges are the Apprentice, the Golem, and the Ritual. Those born under the Mage have more magicka and talent for all kinds of spellcasting, but are often arrogant and absent-minded.”*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    160.91299438476562,
+    299.7682800292969,
+    174.8939971923828
+   ],
+   [
+    54.84489822387695,
+    173.91299438476562,
+    118.30390167236328,
+    187.8939971923828
+   ]
+  ],
+  "en": "Those born under the sign of the **Mage** gain the Power Well (10) trait.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    186.91299438476562,
+    299.7245788574219,
+    200.8939971923828
+   ],
+   [
+    54.84489822387695,
+    199.91299438476562,
+    262.1827392578125,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Star-Cursed Mage:** Gain Power Well (25) instead, but lose 5 Perception, Strength, or Personality (pick one).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    225.39199829101562,
+    109.88400268554688,
+    239.38400268554688
+   ]
+  ],
+  "en": "The Apprentice",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    238.91299438476562,
+    299.703369140625,
+    252.71800231933594
+   ],
+   [
+    36.0,
+    251.91299438476562,
+    299.6291809082031,
+    265.7179870605469
+   ],
+   [
+    36.0,
+    264.9129943847656,
+    193.85879516601562,
+    278.7179870605469
+   ]
+  ],
+  "en": "*“The Apprentice’s Season is Sun’s Height. Those born under the sign of the apprentice have a special affinity for magick of all kinds, but are more vulnerable to magick as well.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    290.9129943847656,
+    299.7578430175781,
+    304.8940124511719
+   ],
+   [
+    54.84489822387695,
+    303.9129943847656,
+    291.541748046875,
+    317.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Apprentice** gain the Power Well (25) trait and the Weakness (magic, 2) trait.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    316.9129943847656,
+    299.67938232421875,
+    330.8940124511719
+   ],
+   [
+    54.84489822387695,
+    329.9129943847656,
+    177.3408966064453,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Star-Cursed Apprentice:** Gain Power Well (50) and Weakness (magic, 3) instead.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    355.3919982910156,
+    104.31600189208984,
+    369.3840026855469
+   ]
+  ],
+  "en": "The Atronach",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    368.9129943847656,
+    299.8196105957031,
+    382.7179870605469
+   ],
+   [
+    36.0,
+    381.9129943847656,
+    299.830322265625,
+    395.7179870605469
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.7881774902344,
+    408.7179870605469
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    128.04690551757812,
+    421.7179870605469
+   ]
+  ],
+  "en": "*“The Atronach (often called the Golem) is one of the Mage’s Charges. Its season is Sun’s Dusk. Those born under this sign are natural sorcerers with deep reserves of magicka, but they cannot generate magicka of their own.”*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    433.9129943847656,
+    299.7635192871094,
+    447.8940124511719
+   ],
+   [
+    54.84489822387695,
+    446.9129943847656,
+    299.9783630371094,
+    460.8940124511719
+   ],
+   [
+    54.84489822387695,
+    459.9129943847656,
+    152.97589111328125,
+    473.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Atronach** gain the Power Well (50) trait, the Spell Absorption (5) trait, and the Stunted Magicka trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    472.9129943847656,
+    299.7621154785156,
+    486.8940124511719
+   ],
+   [
+    54.84489822387695,
+    485.9129943847656,
+    291.5406188964844,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Star-Cursed Atronach:** As above, but gain Power Well (75) instead and lose 5 Agility or Endurance (pick one).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    511.3919982910156,
+    85.5840072631836,
+    525.3839721679688
+   ]
+  ],
+  "en": "The Ritual",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    524.9130249023438,
+    299.8175964355469,
+    538.718017578125
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    299.7859191894531,
+    551.718017578125
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    216.81585693359375,
+    564.718017578125
+   ]
+  ],
+  "en": "*“The Ritual is one of the Mage’s Charges and its Season is Morning Star. Those born under this sign have a variety of abilities depending on the aspects of the moons and the Divines.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    576.9130249023438,
+    299.7047424316406,
+    590.8939819335938
+   ],
+   [
+    54.84489822387695,
+    589.9130249023438,
+    299.7906188964844,
+    603.8939819335938
+   ],
+   [
+    54.84489822387695,
+    602.9130249023438,
+    299.7498779296875,
+    616.8939819335938
+   ],
+   [
+    54.84489822387695,
+    615.9130249023438,
+    299.7257080078125,
+    629.8939819335938
+   ],
+   [
+    54.84489822387695,
+    628.9130249023438,
+    171.74188232421875,
+    642.8939819335938
+   ]
+  ],
+  "en": "Those born under the sign of the **Ritual** may choose to gain one of the following powers at the beginning of each day: Blessed Touch, Blessed Word, Mara’s Gift. They have this power until their next long rest, when they can make another choice if they wish.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    641.9130249023438,
+    297.00006103515625,
+    655.8939819335938
+   ],
+   [
+    54.84489822387695,
+    654.9130249023438,
+    151.25991821289062,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Star-Cursed Ritual:** Instead gain all the powers permanently, but lose 5 luck.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    65.93599700927734,
+    378.5920104980469,
+    84.2239990234375
+   ]
+  ],
+  "en": "The Thief",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    82.91300201416016,
+    578.6676635742188,
+    96.71800231933594
+   ],
+   [
+    315.0,
+    95.91300201416016,
+    578.69287109375,
+    109.71800231933594
+   ],
+   [
+    315.0,
+    108.91300201416016,
+    578.7652587890625,
+    122.71800231933594
+   ],
+   [
+    315.0,
+    121.91300201416016,
+    578.9431762695312,
+    135.71800231933594
+   ],
+   [
+    315.0,
+    134.91299438476562,
+    578.8370361328125,
+    148.71800231933594
+   ],
+   [
+    315.0,
+    147.91299438476562,
+    534.9075317382812,
+    161.71800231933594
+   ]
+  ],
+  "en": "*“The Thief is the last Guardian Constellation, and her Season is the darkest month of Evening Star. Her Charges are the Lover, the Shadow, and the Tower. Those born under the sign of the Thief are not typically thieves, though they take risks more often and only rarely come to harm. They will run out of luck eventually, however, and rarely live as long as those born under other signs.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    173.91299438476562,
+    578.7587890625,
+    187.8939971923828
+   ],
+   [
+    333.84490966796875,
+    186.91299438476562,
+    575.8617553710938,
+    200.8939971923828
+   ]
+  ],
+  "en": "Those born under the sign of the **Thief** roll an extra lucky number that they never lose regardless of their Luck score.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    199.91299438476562,
+    578.6865844726562,
+    213.8939971923828
+   ],
+   [
+    333.84490966796875,
+    212.91299438476562,
+    576.0745239257812,
+    226.8939971923828
+   ],
+   [
+    333.84490966796875,
+    225.91299438476562,
+    578.71142578125,
+    239.8939971923828
+   ],
+   [
+    333.84490966796875,
+    238.91299438476562,
+    578.8920288085938,
+    252.71800231933594
+   ],
+   [
+    333.84490966796875,
+    251.91299438476562,
+    578.629150390625,
+    265.7179870605469
+   ],
+   [
+    333.84490966796875,
+    264.9129943847656,
+    390.5829162597656,
+    278.7179870605469
+   ]
+  ],
+  "en": "**Star-Cursed Thief:** As above, but the character replaces their rolled Luck score with 50, gains the Akaviri Danger- Sense power, and the Running Out of Luck trait. *Characters cannot spend Luck to choose this birth-sign. Instead, it is available as a choice for any character who naturally rolled the Thief sign.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    290.3919982910156,
+    363.57598876953125,
+    304.3840026855469
+   ]
+  ],
+  "en": "The Lover",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    303.9129943847656,
+    578.9087524414062,
+    317.7179870605469
+   ],
+   [
+    315.0,
+    316.9129943847656,
+    578.7437133789062,
+    330.7179870605469
+   ],
+   [
+    315.0,
+    329.9129943847656,
+    362.1558837890625,
+    343.7179870605469
+   ]
+  ],
+  "en": "*“The Lover is one of the Thief’s Charges and her season is Sun’s Dawn. Those born under the sign of the Lover are graceful and passionate.”*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    355.9129943847656,
+    562.8947143554688,
+    369.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Lover** gain 5 Agility.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    368.9129943847656,
+    578.7625732421875,
+    382.8940124511719
+   ],
+   [
+    333.84490966796875,
+    381.9129943847656,
+    533.9669799804688,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Star-Cursed Lover:** As above, but also gain 5 Personality and lose 5 Willpower or Strength (choose one).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    407.3919982910156,
+    374.8439636230469,
+    421.3840026855469
+   ]
+  ],
+  "en": "The Shadow",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    420.9129943847656,
+    578.9036865234375,
+    434.7179870605469
+   ],
+   [
+    315.0,
+    433.9129943847656,
+    521.8406982421875,
+    447.7179870605469
+   ]
+  ],
+  "en": "*“The Shadow’s Season is Second Seed. The Shadow grants those born under her sign the ability to hide in shadows.”*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    459.9129943847656,
+    578.731201171875,
+    473.8940124511719
+   ],
+   [
+    333.84490966796875,
+    472.9129943847656,
+    422.6468811035156,
+    486.8940124511719
+   ]
+  ],
+  "en": "Those born under the sign of the **Shadow** gain the Moonshadow power.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    485.9129943847656,
+    578.81982421875,
+    499.8940124511719
+   ],
+   [
+    333.84490966796875,
+    498.9129943847656,
+    525.1779174804688,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Star-Cursed Shadow:** As above, but also gain 5 Perception and lose 5 Personality or Strength (pick one).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    524.3920288085938,
+    365.2919616699219,
+    538.3839721679688
+   ]
+  ],
+  "en": "The Tower",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    537.9130249023438,
+    578.805908203125,
+    551.718017578125
+   ],
+   [
+    315.0,
+    550.9130249023438,
+    578.7991333007812,
+    564.718017578125
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    463.92669677734375,
+    577.718017578125
+   ]
+  ],
+  "en": "*“The Tower is one of the Thief’s Charges and its Season is Frostfall. Those born under the sign of the Tower have a knack for finding gold and can open locks of all kinds.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    589.9130249023438,
+    578.739990234375,
+    603.8939819335938
+   ],
+   [
+    333.84490966796875,
+    602.9130249023438,
+    467.2187805175781,
+    616.8939819335938
+   ]
+  ],
+  "en": "Those born under the sign of the **Tower** gain the Treasure Seeker power and 5 Perception.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    324.0,
+    615.9130249023438,
+    578.712646484375,
+    629.8939819335938
+   ],
+   [
+    333.84490966796875,
+    628.9130249023438,
+    504.8388671875,
+    642.8939819335938
+   ]
+  ],
+  "en": "**Star-Cursed Tower:** As above, but also gain 5 Agility and lose 5 Willpower or Strength (pick one).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

@@ -1,0 +1,38 @@
+@@ 1 titulo
+Tipos de Teste
+
+@@ 2 par
+Nem sempre você vai testar o seu personagem do mesmo jeito em toda sessão. Há quatro tipos de teste que um personagem pode precisar fazer, cada um para uma circunstância diferente.
+
+@@ 3 titulo
+Testes Padrão
+
+@@ 4 par
+Testes sem oposição são chamados de {Testes Padrão}. Eles medem o quão bem um personagem realiza uma ação numa situação específica. Testes padrão funcionam como descrito na página anterior: um resultado menor ou igual ao número-alvo modificado é um sucesso, e um resultado acima é um fracasso. O Mestre pode pedir que o personagem calcule os graus de sucesso da rolagem se o teste exigir, ou se quiser apenas essa medida a mais.
+
+@@ 5 par
+**Trabalho em Equipe** Dois ou mais personagens podem trabalhar juntos numa mesma tarefa. Quem lidera o esforço faz o teste e, desde que a ajuda seja útil, pode rolar o teste de novo uma vez se fracassar na primeira tentativa. Quem ajuda não precisa ser treinado na perícia, desde que o Mestre decida que consegue seguir instruções ou se tornar útil de outra forma.
+
+@@ 6 par
+**Teste em Grupo** Às vezes o Mestre pede que vários personagens tentem realizar uma tarefa em que se espera que cada membro do grupo participe. Nesses casos, os mais habilidosos podem cobrir os companheiros. Para fazer um teste em grupo, todos rolam o mesmo teste com os mesmos modificadores. Se pelo menos metade do grupo tiver sucesso, o grupo todo tem. Caso contrário, o grupo fracassa. Isso serve para representar, por exemplo, um grupo atravessando terreno perigoso ou tentando passar despercebido pelos inimigos.
+
+@@ 7 titulo
+Testes Simples
+
+@@ 8 par
+Em muitas situações não há chance de o personagem fracassar numa ação, mas o Mestre quer uma medida simples de como ele se sai. Nesse caso, usa-se um {Teste Simples}. Ele funciona como um teste padrão, mas, em vez de definir sucesso ou fracasso, o resultado define se o personagem se sai muito bem (passa no teste) ou se sai mal (fracassa no teste).
+
+@@ 9 titulo
+Testes Resistidos
+
+@@ 10 par
+Sempre que a ação de um personagem é diretamente contrária à de outro, o Mestre pode pedir um {Teste Resistido}. Os dois personagens fazem um teste um contra o outro, e o resultado define o vencedor. Para fazer um teste resistido, cada personagem rola um teste padrão adequado à situação. Se só um tiver sucesso, ele vence. Se os dois tiverem sucesso, empatam. Se os dois fracassarem, ninguém vence.
+
+@@ 11 par
+Os dois personagens não precisam rolar o mesmo teste: personagens que fazem testes diferentes para ações diferentes ainda podem estar agindo um contra o outro.
+
+@@ 12 par
+Um teste resistido que termina empatado (os dois têm sucesso) costuma ser desempatado comparando os graus de sucesso: vence quem tiver o sucesso maior. Novos empates podem ser resolvidos rolando de novo. Às vezes o Mestre pode decidir que o teste simplesmente empatou e que os dois continuam travados um contra o outro até um desistir ou até um novo teste resistido.
+
+@@ 13 par
+Se um personagem rolar um sucesso crítico num teste resistido, vence automaticamente, quaisquer que sejam os graus de sucesso do oponente (a não ser que os dois rolem sucesso crítico; nesse caso, o empate se resolve numa rolagem de desempate).

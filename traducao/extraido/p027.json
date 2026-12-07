@@ -1,0 +1,102 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.17250061035156,
+    54.00001525878906,
+    129.1157989501953,
+    76.86001586914062
+   ]
+  ],
+  "en": "Core Races",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    95.91300201416016,
+    578.2869873046875,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    578.774658203125,
+    122.89399719238281
+   ],
+   [
+    36.277198791503906,
+    121.91300201416016,
+    577.9541015625,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    578.0812377929688,
+    148.8939971923828
+   ],
+   [
+    36.299198150634766,
+    147.91299438476562,
+    244.27293395996094,
+    161.8939971923828
+   ]
+  ],
+  "en": "The races provided in this section encompass the core races portrayed in the Elder Scrolls games. Additional races can be found in “Expanded Races” on page 43. Each race comes with their own characteristic baseline used to generate characteristics for members of that race, and many races have bonus powers, starting skills, or traits. You should ask your GM which races are allowed in the campaign before you pick one. Some races have unique racial traits that are defined in their sections. Racial powers can be found in the Powers section later in this Chapter.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    173.91299438476562,
+    578.1089477539062,
+    187.71800231933594
+   ],
+   [
+    36.13090133666992,
+    186.91299438476562,
+    578.156005859375,
+    200.71800231933594
+   ],
+   [
+    36.145198822021484,
+    199.91299438476562,
+    391.5068054199219,
+    213.71800231933594
+   ]
+  ],
+  "en": "*“One might further wonder whether the proper classification of these same “races,” to use the imprecise but useful term, should be made from the assumption of a common heritage and the differences between them have arisen from magickal experimentation, the manipulations of the so-called “Earth Bones,” or from gradual changes from one generation to the next.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    301.0332946777344,
+    212.91299438476562,
+    575.2258911132812,
+    226.71800231933594
+   ]
+  ],
+  "en": "*- Imperial University Council of Healers, Notes on Racial Phylogeny*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

@@ -1,0 +1,487 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.80120086669922,
+    463.2599182128906,
+    79.56119537353516,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Str**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    96.01460266113281,
+    463.2599182128906,
+    112.75460815429688,
+    475.2698974609375
+   ]
+  ],
+  "en": "**End**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    129.61709594726562,
+    463.2599182128906,
+    140.70709228515625,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Ag**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    160.21890258789062,
+    463.2599182128906,
+    172.5388946533203,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Int**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    189.53469848632812,
+    463.2599182128906,
+    204.564697265625,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Wp**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    221.4364013671875,
+    463.2599182128906,
+    234.8964080810547,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Prc**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    252.63540649414062,
+    463.2599182128906,
+    265.6353759765625,
+    475.2698974609375
+   ]
+  ],
+  "en": "**Prs**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.9651985168457,
+    65.93599700927734,
+    69.86919403076172,
+    84.2239990234375
+   ]
+  ],
+  "en": "Nord",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.38372802734375,
+    96.89399719238281
+   ],
+   [
+    36.277198791503906,
+    95.91300201416016,
+    299.2595520019531,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    301.521240234375,
+    122.89399719238281
+   ],
+   [
+    36.24530029296875,
+    121.91300201416016,
+    299.4578857421875,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    298.9744873046875,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    301.41241455078125,
+    161.8939971923828
+   ],
+   [
+    35.850399017333984,
+    160.91299438476562,
+    299.1903991699219,
+    174.8939971923828
+   ],
+   [
+    35.850399017333984,
+    173.91299438476562,
+    299.78656005859375,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.08978271484375,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.43621826171875,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    233.93617248535156,
+    226.8939971923828
+   ]
+  ],
+  "en": "The Nords are a race of tall, fair haired men hailing from Skyrim but found all along the coasts of Tamriel. Originating from the continent of Atmora, the Nords are a fierce and proud people, known for their natural aptitude as both warriors and seafarers. Possessing great physical strength and endurance, Nords also enjoy impressive resistance to magical frost and lightning. Natural conquerors, the warlike and enterprising spirit of the Nords has greatly influenced the history of Tamriel since their arrival from Atmora in the late Merethic Era, with their armies driving the Snow Elves into ruin and providing the strength and impetus to forge the first empires of man.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    238.91299438476562,
+    301.68402099609375,
+    252.8939971923828
+   ],
+   [
+    36.299198150634766,
+    251.91299438476562,
+    299.368896484375,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.42755126953125,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    299.3411560058594,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    298.9694519042969,
+    304.8940124511719
+   ],
+   [
+    34.95830154418945,
+    303.9129943847656,
+    74.12930297851562,
+    317.8940124511719
+   ]
+  ],
+  "en": "The Nords consider themselves the sons and daughters of Kyne, formed when the great Northern Winds broke upon the ground at the Throat of the World. As such, they consider their breath their very essence and some are able to channel their strength and power into their voices in magical shouts known as the Thu’um.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    329.9129943847656,
+    299.823974609375,
+    343.8940124511719
+   ],
+   [
+    36.277198791503906,
+    342.9129943847656,
+    299.4766540527344,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.5208435058594,
+    369.8940124511719
+   ],
+   [
+    36.299198150634766,
+    368.9129943847656,
+    299.3675231933594,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.5610656738281,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.19476318359375,
+    408.8940124511719
+   ],
+   [
+    36.145198822021484,
+    407.9129943847656,
+    301.3411560058594,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    143.06520080566406,
+    434.8940124511719
+   ]
+  ],
+  "en": "Honor and heroism are important virtues to a Nord, for they believe that an honorable life or a valiant death will grant them access to Sovngarde, Shor’s Hall. This belief makes Nords all but fearless in battle, making war with an energy and enthusiasm that terrifies their enemies. This leads many down the path of the warrior; consequently, most Nords encountered outside Skyrim pursue some martial enterprise, be it sellsword, brigand, or wandering adventurer.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    107.83910369873047,
+    448.010009765625,
+    224.61712646484375,
+    460.0199890136719
+   ]
+  ],
+  "en": "**Nord Characteristic Baseline**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    511.9129943847656,
+    270.5820617675781,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Traits** (simplified: full rules can be found in Chapter 4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    298.4767150878906,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Tough (1):** Increase the character’s Wound Threshold by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    299.3936462402344,
+    551.8939819335938
+   ],
+   [
+    55.144100189208984,
+    550.9130249023438,
+    299.1790466308594,
+    564.8939819335938
+   ],
+   [
+    55.067100524902344,
+    563.9130249023438,
+    216.1389617919922,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Frost, 2):** This character reduces all incoming frost damage by 2 and gains a +20 bonus to tests made to resist non-damaging frost/cold effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    576.9130249023438,
+    299.63934326171875,
+    590.8939819335938
+   ],
+   [
+    55.388301849365234,
+    589.9130249023438,
+    298.9966735839844,
+    603.8939819335938
+   ],
+   [
+    55.0890998840332,
+    602.9130249023438,
+    211.19007873535156,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Resistance (Shock, 1):** This character reduces all incoming shock damage by 1 and gains a +10 bonus to tests made to resist non-damaging shock effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    628.9130249023438,
+    256.4851379394531,
+    642.8939819335938
+   ]
+  ],
+  "en": "**Powers** (see the Powers section later in the Chapter)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    90.52999114990234,
+    655.8939819335938
+   ]
+  ],
+  "en": "War Cry",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    669.010009765625,
+    215.2327880859375,
+    681.02001953125
+   ],
+   [
+    53.97249984741211,
+    681.8300170898438,
+    278.8805236816406,
+    694.5399780273438
+   ],
+   [
+    54.276100158691406,
+    694.8300170898438,
+    265.7651672363281,
+    707.5399780273438
+   ],
+   [
+    52.75920104980469,
+    707.8300170898438,
+    157.32821655273438,
+    720.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds, replace the text for the Nord’s Tough trait with “Character gains a +10 bonus to Shock Tests”.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ }
+]

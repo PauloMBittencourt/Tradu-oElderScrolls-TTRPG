@@ -1,0 +1,119 @@
+@@ 1 centro
+Creating Poisons
+
+@@ 2 titulo
+Magical Mishaps
+
+@@ 3 par
+Spell Backfire Tables Alchemical Backfires
+
+@@ 4 titulo
+Enchanting
+
+@@ 5 par
+Souls & Soul Gems Cast Enchantments Strike Enchantments Constant Enchantments Spell Scrolls
+
+@@ 6 titulo
+Chapter 7: Economics & Equipment
+
+@@ 7 titulo
+Pricing & Acquisition
+
+@@ 8 titulo
+Weapons
+
+@@ 9 par
+Weapon Qualities Ranged & Melee Weapons
+
+@@ 10 titulo
+Armor
+
+@@ 11 par
+Armor Qualities Weight Classes Worn Armor Shields
+
+@@ 12 titulo
+Goods & Services
+
+@@ 13 titulo
+Arcane Items
+
+@@ 14 centro
+Common Potions
+
+@@ 15 titulo
+Crafting
+
+@@ 16 par
+Runed Weapons & Armor Repairing Weapons & Armor Daedric Weapons & Armor
+
+@@ 17 titulo
+Chapter 8: Elite Advances
+
+@@ 18 titulo
+White-Gold Artificer
+
+@@ 19 par
+Talents Ayleid Equipment Imbuing Equipment Ayleid Rituals
+
+@@ 20 titulo
+Lichdom
+
+@@ 21 par
+The Rite of Unlife Lich Traits Special Abilities
+
+@@ 22 titulo
+Pain Sorcerer
+
+@@ 23 par
+Ayleid Flesh Magic Corruption Effects Pain Sorcery Talents Pain Rituals
+
+@@ 24 titulo
+Sword-Singer
+
+@@ 25 par
+Shehai Shen She Ru Aberrant Swordsmanship Techniques
+
+@@ 26 titulo
+Storm Voice
+
+@@ 27 titulo
+Warden
+
+@@ 28 titulo
+Child of the Night
+
+@@ 29 par
+Child of the Night Talents Vampiric Secrets
+
+@@ 30 titulo
+Vampire Lord
+
+@@ 31 par
+Mantle of the Lord Vampire Lord Talents
+
+@@ 32 titulo
+Beast Within
+
+@@ 33 centro
+Talents
+
+@@ 34 titulo
+Shadow Magic
+
+@@ 35 par
+Talents Minor Disharmonies Major Disharmonies
+
+@@ 36 titulo
+Appendix
+
+@@ 37 titulo
+Spell Making Reference
+
+@@ 38 par
+Spell Attributes Spell Forms Spell Effects
+
+@@ 39 titulo
+Physical Damage Dice Steps
+
+@@ 40 titulo
+Supplemental Resources

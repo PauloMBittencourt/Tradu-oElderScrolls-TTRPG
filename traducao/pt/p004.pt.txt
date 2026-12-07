@@ -1,0 +1,53 @@
+@@ 1 titulo
+Introdução
+
+@@ 2 centro
+*“Ide agora em paz. Que o teu destino seja escrito nos Pergaminhos Antigos...”*
+
+@@ 3 par
+Bem-vindo ao Unofficial Elder Scrolls Role-playing Game! Conhecido pela sigla UESRPG, este é um RPG feito por fãs para ser jogado no cenário de The Elder Scrolls.
+
+@@ 4 titulo
+Propósito
+
+@@ 5 par
+Em vez de focar numa era ou região específica do cenário de The Elder Scrolls, escolhemos a abordagem de “caixa de ferramentas”. Ou seja, em vez de centrar o jogo numa história, local ou época, oferecemos um conjunto de ferramentas para que os jogadores e o Mestre criem juntos as suas próprias aventuras no mundo de The Elder Scrolls.
+
+@@ 6 par
+Nós damos as regras e o conteúdo; cabe a cada grupo decidir como usar tudo isso. Em muitos outros RPGs, os jogadores são agentes de algum grupo ou organização com uma missão explícita. O UESRPG não traz esse tipo de contexto: ele existe só para dar as ferramentas de que você precisa para criar a história que quiser. É verdade que tivemos de fazer algum recorte: supomos que a maioria das campanhas se passe em Tamriel, provavelmente na Terceira ou na Quarta Era. Mas nada impede que você explore outras partes do cenário.
+
+@@ 7 titulo
+O que Há de Novo na Terceira Edição?
+
+@@ 8 par
+A terceira edição foi a nossa chance de polir e enxugar todas as ideias boas, mas mal executadas, da segunda edição. O jogo está mais simples, mais enxuto, mais equilibrado e, de modo geral, mais fácil de entender.
+
+@@ 9 titulo
+Lore, Design e Cânone
+
+@@ 10 par
+O princípio que guiou todas as nossas decisões de design sempre foi o espírito da lore de The Elder Scrolls. Pela própria natureza dos videogames, há vários buracos no que sabemos do cenário. Infelizmente não existe um RPG oficial de The Elder Scrolls, e a maioria desses buracos vai continuar, oficialmente, sem resposta.
+
+@@ 11 par
+Por isso, e pelo nível de conhecimento detalhado que um RPG de cenário específico exige, tivemos de construir a nossa própria interpretação de The Elder Scrolls. Mecânicas de jogo conflitantes, lore contraditória e diferenças de tema e apresentação são obstáculos a qualquer visão unificada do cenário. Tivemos de fazer muitas escolhas difíceis sobre como queremos que as coisas funcionem no “nosso” Elder Scrolls, e você pode discordar de algumas delas. Tudo bem; só entenda que tudo no jogo é como é por um motivo específico.
+
+@@ 13 par
+Dito isso, vale lembrar que “cânone”, neste cenário, é um conceito bem nebuloso. Tentamos construir uma interpretação do cenário que agrade à maioria. Felizmente, deve ser bem simples expandir ou alterar o jogo para que ele se encaixe na sua visão do universo de The Elder Scrolls.
+
+@@ 14 titulo
+Como Usar Este Livro
+
+@@ 15 par
+Este livro traz todas as informações necessárias para criar personagens e jogar no cenário de The Elder Scrolls. Ele inclui todas as mecânicas do jogo e serve tanto para os jogadores quanto para o Mestre.
+
+@@ 16 par
+**Sobre RPGs** Este livro de regras supõe que o leitor já sabe como um RPG funciona, incluindo conceitos como a diferença entre jogadores e Mestre, a diferença entre PJs e PdMs e o básico das mecânicas de dados. Se não for o seu caso, recomendamos uma pesquisa rápida na internet antes de seguir, ou peça ajuda ao seu Mestre.
+
+@@ 17 par
+Mas o UESRPG não é um livro só! Três livros formam o núcleo do jogo: este, o {GM Handbook} e o {Player Handbook}. Eles trazem regras opcionais, mais opções de personagem e conselhos para jogadores e Mestres.
+
+@@ 18 par
+Além disso, planejamos ao todo sete suplementos para expandir os livros básicos. São livros inteiramente de conteúdo, cheios de regras de monstros, magias estranhas e artefatos poderosos! Os suplementos são: {Arcane Arts}, {Planes of Oblivion}, {Tamrielic Artifacts}, {Secrets of the Dwemer}, {Inhabitants of Tamriel}, {Heroes of Tamriel} e {Dark Paths}.
+
+@@ 19 par
+Por fim, como pretendemos atualizar e expandir o jogo constantemente, a sua opinião é fundamental para torná-lo o melhor possível. Passe no nosso compêndio de arquivos/links se quiser a versão mais recente, tiver dúvidas ou quiser participar. Obrigado pelo apoio, e bom jogo!

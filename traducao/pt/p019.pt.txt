@@ -1,0 +1,44 @@
+@@ 1 titulo
+Vigor
+
+@@ 2 par
+O Vigor é um atributo diferente dos PV e dos PM: ele representa a capacidade do personagem de levar o corpo ao limite e pode ser gasto em vários efeitos. É o Vigor que permite aos personagens atravessar quilômetros de terreno difícil, desferir golpes mortais e alcançar novos patamares de força e resistência física. O Vigor de um personagem é representado principalmente pelos seus {Pontos de Vigor}, que medem quantas vezes ele consegue forçar os próprios limites desse jeito.
+
+@@ 3 titulo
+Pontos de Vigor
+
+@@ 4 par
+O máximo de Pontos de Vigor (PVg) de um personagem é igual ao seu bônus de Resistência, embora possa ser modificado de outras formas. Quando está abaixo de zero PVg, o personagem tem um nível de fadiga para cada ponto de Vigor abaixo de zero.
+
+@@ 5 par
+**Um personagem ainda pode gastar ou perder PVg mesmo sem ter nenhum, mas ganha um nível de fadiga cada vez que faz isso.** Com o tempo, isso pode levá-lo à exaustão e à inconsciência.
+
+@@ 6 titulo
+Recuperando PVg
+
+@@ 7 par
+Um personagem recupera PVg igual ao seu bônus de Resistência depois de um descanso longo, e apenas 1 PVg depois de um descanso curto (ou remove um nível de fadiga).
+
+@@ 8 titulo
+Gastando Vigor
+
+@@ 9 par
+Um personagem pode gastar PVg em troca de vários efeitos, mas ficar abaixo de 0 PVg lhe dá um nível de fadiga. Os personagens podem gastar Vigor nos efeitos a seguir, mas não em mais de um efeito por Turno do personagem. **Um personagem não pode usar Sorte e PVg para modificar o resultado de um mesmo teste**:
+
+@@ 10 item
+**Esforço Físico (1 PVg, gasto antes do teste):** ganha +20 no próximo teste de perícia ou característica baseado em Força ou Resistência (exceto testes da perícia Estilo de Combate).
+
+@@ 11 item
+**Corrida (1 PVg, gasto antes de se mover):** modifica a ação Disparada do personagem para que ele possa se mover até o dobro do seu deslocamento.
+
+@@ 12 item
+**Puxada Forte (1 PVg):** o personagem reduz em 1 o tempo de recarga do próximo disparo da arma que está usando. Recarga 0 significa que a recarga é livre, a não ser que a arma tenha um mínimo.
+
+@@ 13 item
+**Ataque Poderoso (1-3 PVg, gasto antes da rolagem de dano):** aumenta o dano de uma rolagem de dano corpo a corpo ou à distância em duas vezes os pontos de vigor gastos, até no máximo 3, para +6 de dano.
+
+@@ 14 item
+**Bloqueio Poderoso (1 PVg, gasto depois da rolagem de dano):** o personagem dobra o BR do seu escudo para resolver um bloqueio. Isso só altera o BR do escudo contra dano físico, não contra tipos de dano mágico.
+
+@@ 15 item
+**Ação Heroica (1 PVg):** o personagem recupera um PA gasto. Só pode ser feito uma vez por rodada.

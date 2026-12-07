@@ -1,0 +1,56 @@
+@@ 1 titulo
+Gerar Características
+
+@@ 2 par
+Neste passo você escolhe as características favoritas do personagem e depois rola os valores de característica, usando os Atributos Básicos da raça escolhida.
+
+@@ 3 titulo
+Escolher as Características Favoritas
+
+@@ 4 par
+Nem todas as características são iguais! Alguns personagens se destacam mais em certas áreas que em outras, além da simples diferença no valor bruto. Características Favoritas são aquelas em que o personagem tem dom natural; melhorá-las, ou melhorar as perícias e habilidades ligadas a elas, é mais fácil que o normal. Cada jogador escolhe duas características favoritas para o personagem (precisam ser diferentes) antes de gerar os valores de característica. **Aprender e subir perícias (inclusive especializações) ou talentos regidos por uma característica favorita, ou avançar essa característica, custa 75% do custo normal em XP (arredondado para baixo, para o múltiplo de 5 mais próximo).**
+
+@@ 5 titulo
+Rolar os Valores de Característica
+
+@@ 6 par
+Depois de escolher as duas características favoritas e com os Atributos Básicos da raça em mãos, você gera as características:
+
+@@ 7 item
+Role 2d10 sete vezes e atribua cada rolagem a uma das Características (menos a Sorte). Some cada rolagem ao valor da Característica correspondente nos Atributos Básicos.
+
+@@ 8 item
+Role 2d10, some 30 e use o valor de dois dígitos resultante como Sorte. **A Sorte não pode passar de 50 e não pode ser avançada.**
+
+@@ 9 item
+Se o Mestre permitir, você pode rolar de novo até três das rolagens de 2d10 (menos a da Sorte) depois de fazer todas e antes de atribuir os resultados. Os novos valores são definitivos.
+
+@@ 10 par
+**Regra Opcional: Compra de Pontos** Em vez de rolar as características, com a permissão do Mestre os jogadores podem distribuir 80 pontos entre os valores de característica (menos a Sorte, que é rolada pela regra padrão). Nenhuma característica pode receber mais de 20 pontos.
+
+@@ 11 par
+Por comodidade, todas as características são repetidas aqui. Para mais informações, veja “Definindo um Personagem”, na página 15. Além disso, deste ponto em diante, o jogador pode reduzir permanentemente a Sorte inicial do personagem em troca de certos benefícios, que serão explicados quando aparecerem.
+
+@@ 12 par
+{Força} (For / BFo) mede o vigor físico do personagem e a capacidade de usá-lo e de levar o corpo aos limites.
+
+@@ 13 par
+{Resistência} (Res / BRe) mede a saúde física, o fôlego e a robustez do personagem, além da resistência ao dano.
+
+@@ 14 par
+{Agilidade} (Agi / BAg) mede a velocidade física, os reflexos e a coordenação do personagem, ou seja, a capacidade geral de se mover rápido e com graça.
+
+@@ 15 par
+{Inteligência} (Int / BIn) mede a capacidade mental do personagem, a solução de problemas, o raciocínio, a memória e a compreensão dos mistérios da magicka.
+
+@@ 16 par
+{Vontade} (Von / BVo) mede o controle mental do personagem, a firmeza e a capacidade de controlar e moldar a magicka.
+
+@@ 17 par
+{Percepção} (Per / BPe) mede a atenção física do personagem ao ambiente, além da precisão dos seus “palpites” e da sua intuição.
+
+@@ 18 par
+{Personalidade} (Pre / BPr) mede o carisma natural, a presença, a expressividade e as habilidades sociais do personagem.
+
+@@ 19 par
+{Sorte} (Sor / BSo) mede a boa fortuna do personagem e o quanto os acontecimentos costumam correr a seu favor. Veja “Sorte” no Capítulo 1.

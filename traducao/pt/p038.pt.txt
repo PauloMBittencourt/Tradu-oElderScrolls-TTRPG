@@ -1,0 +1,90 @@
+@@ 1 titulo
+Variantes das Raças Principais
+
+@@ 2 par
+Alguns membros excepcionais de certas raças fogem da norma por circunstâncias extraordinárias, que podem ser culturais, sociais ou ligadas ao lugar de origem.
+
+@@ 3 par
+Abaixo estão várias Variantes Raciais que podem entrar na campanha com a permissão do Mestre. Mas é essencial pensar bem nelas, porque a maioria exige que o Mestre preste atenção redobrada às mudanças culturais ligadas a essas variantes.
+
+@@ 4 titulo
+Bosmer: Sem Encanto
+
+@@ 5 par
+Antes do Pacto Verde, os Bosmer mudavam sem parar entre inúmeras formas bestiais, incapazes de controlar ou manter uma forma só. Com a ajuda de Y’ffre, por fim ganharam a capacidade de adotar uma forma estável e se tornaram os Bosmer de hoje. Mas a sua natureza selvagem original continua lá, escondida, porém sempre presente.
+
+@@ 6 par
+A maioria dos Bosmer não mostra nenhum traço visível desse estado primitivo, com a forma verdadeira encoberta pela magia selvagem do Encanto. Esse Encanto, porém, é imprevisível. Alguns Bosmer não têm essa magia protetora, e não se sabe se essa falta é castigo divino de Y’ffre ou simples azar.
+
+@@ 7 par
+Esses Bosmer se manifestam em várias formas (meio mer, meio fera, sátiros, barretes-vermelhos, duendes e outras criaturas do folclore), todas marcadas por olhos inteiramente negros. Na sociedade bosmer, são vistos com desconfiança e cautela. Raramente são encontrados fora das fronteiras de Valenverde, e os que se aventuram fora logo percebem que o mundo os teme tanto quanto o próprio povo.
+
+@@ 8 par
+O Bosmer Sem Encanto segue o perfil básico dos Bosmer comuns, mas ganha regras extras que retratam a sua condição única de metamorfo à margem:
+
+@@ 9 item
+**(Racial) Um com o Selvagem:** mais ligados ao mundo que os irmãos, os Sem Encanto sobrevivem no ermo sem dificuldade. Ganham bônus de +10 em todos os testes de Sobrevivência e de +20 nos testes de Sobrevivência ligados aos traços escolhidos no traço racial Forma Selvagem.
+
+@@ 10 item
+**(Racial) A Fera Interior:** os Sem Encanto estão à beira da Caçada Selvagem, e quem está perto deles vê e sente isso. Por causa dessa aura sinistra, sofrem penalidade de -10 em todos os testes de perícias sociais e de -20 nos testes de perícias sociais com outros Bosmer.
+
+@@ 11 item
+**(Racial) Forma Selvagem:** na criação de personagem, o Sem Encanto escolhe um traço ligado à sua forma selvagem:
+
+@@ 12 item
+Anfíbio
+
+@@ 13 item
+Escalador (BAg x 2)
+
+@@ 14 item
+Rastejante
+
+@@ 15 item
+Visão no Escuro
+
+@@ 16 item
+Robustez Natural (1)
+
+@@ 17 item
+Armas Naturais (Chifres ou Garras, 1d6 Cortante ou Esmagamento, 1m)
+
+@@ 18 item
+Armas Naturais (Presas, 1d4 Cortante, 1m) e Mandíbulas Fortes.
+
+@@ 19 item
+Quadrúpede
+
+@@ 20 item
+Regeneração (1)
+
+@@ 21 item
+Nadador
+Mas a forma alterada também é uma maldição. Ele precisa escolher também uma fraqueza:
+
+@@ 22 item
+Marcado pela Prata (2)
+
+@@ 23 item
+Marcado pelo Sol (2)
+
+@@ 24 item
+Fraqueza (Fogo, 2)
+
+@@ 25 item
+Ossos Fracos (1)
+
+@@ 26 titulo
+Bretão ou Nórdico: Povo do Alcance
+
+@@ 27 par
+Antes de os Nórdicos conquistarem o Alcance, ele era o lar de um povo tribal conhecido como Povo do Alcance, homens e mulheres de sangue bretão e nórdico. Tanto Nórdicos quanto Bretões veem o Povo do Alcance como vira-latas e selvagens sanguinários.
+
+@@ 28 par
+O culto ao que chamam de “Deuses Antigos”, os rituais blasfemos, o uso de magias sombrias e a natureza xenófoba fazem deles temidos por quem se opõe a eles. O seu ritual mais infame é o rito da vingança, em que o coração de alguém do Alcance é trocado por uma semente de espinheiro e imbuído de um espírito vingativo, para que, como vingador morto-vivo, ele castigue terrivelmente quem roubou as terras dos seus ancestrais.
+
+@@ 29 par
+Eles reverenciam e glorificam as bruxas-corvo como líderes culturais, uma prática que a maior parte de Tamriel considera abominável, ou simplesmente errada. Por isso, a maioria vê o Povo do Alcance como selvagens, cheios de loucos e adoradores de Daedra.
+
+@@ 30 par
+O Povo do Alcance luta sem trégua contra os Nórdicos que o governam, atacando os seus povoados quando pode e saqueando só para semear o caos. Usando a terra a seu favor, e até os próprios espíritos, luta para retomar o Alcance. Movidos pela vingança da conquista das suas terras, usam todos os meios necessários para expulsar quem diz que o Alcance lhe pertence.

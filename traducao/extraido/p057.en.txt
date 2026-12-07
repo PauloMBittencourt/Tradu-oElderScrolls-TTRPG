@@ -1,0 +1,56 @@
+@@ 1 titulo
+Timid
+
+@@ 2 par
+**+3 Trait Points** The character is timid and scares easily. They suffer a -10 penalty on Willpower based tests to resist Panic tests or intimidation, and a -20 penalty on Horror tests.
+
+@@ 3 titulo
+Ugly
+
+@@ 4 par
+**+2 Trait Points** The character is ugly and suffers a -10 penalty to any Personality based tests where their appearance plays a major role in the outcome.
+
+@@ 5 titulo
+Weak Immune System (X)
+
+@@ 6 par
+**+1 Trait Point per X** The character suffers a -10 * X penalty to Endurance tests made to resist contracting diseases when exposed. If the character has the Disease Resistance trait, first subtract this value from the percentage on that trait. Any overflow is applied to the penalty. For example, if a character has Disease Resistance (25%) and they take this trait at a 3 X value, then they suffer a -5 penalty to their Endurance tests for resisting diseases.
+
+@@ 7 titulo
+Severe Negative Traits
+
+@@ 8 par
+These negative traits follow the same rules as above, but the effects from picking one of these aren’t necessarily limited to just the gaining of Trait Points, so be sure to read each entry carefully.
+
+@@ 9 par
+**Choosing any of these traits should only be done after careful deliberation (from both player and GM), as they can greatly affect the tone and amount of work required by the GM by being implemented.**
+
+@@ 10 titulo
+Amnesia
+
+@@ 11 par
+**+5 Trait Points** The character has a gap in their memory, they cannot remember anything that happened during that time period. This is something that should be worked out with the GM, and should come back to haunt the character.
+
+@@ 12 titulo
+Blind
+
+@@ 13 par
+**+4 Trait Points** Character has the Blinded condition while they have this trait. However, luck favors those who suffer, granting them a free reroll on any one test not related to their lacking sight once per session.
+
+@@ 14 titulo
+Deaf
+
+@@ 15 par
+**+4 Trait Points** Character has the deafened condition while they have this trait. However, luck favors those who suffer, granting them a free reroll on any one test not related to their missing hearing once per session.
+
+@@ 16 titulo
+Lingering Injury
+
+@@ 17 par
+**+4 Trait Points** The character has an old injury that comes back to bug them at the worst times. The GM and the player should work out the specifics of the injury, and how it affects the character. However, living with a painful injury has made the character tough, granting 1 Stamina Point to the character as powering through exhaustion and pain is everyday life for the character.
+
+@@ 18 titulo
+Star Cursed
+
+@@ 19 par
+**+5 Trait Points** The character was born beneath an unlucky star and is considered to be ill-fated. Add 2 unlucky numbers to the character. Additionally, things simply tend to go horribly wrong in their presence.

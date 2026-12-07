@@ -1,0 +1,77 @@
+@@ 1 celula
+**For**
+
+@@ 2 celula
+**Res**
+
+@@ 3 celula
+**Agi**
+
+@@ 4 celula
+**Int**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+**For**
+
+@@ 9 celula
+**Res**
+
+@@ 10 celula
+**Agi**
+
+@@ 11 celula
+**Int**
+
+@@ 12 celula
+**Von**
+
+@@ 13 celula
+**Per**
+
+@@ 14 celula
+**Pre**
+
+@@ 15 titulo
+Imperial
+
+@@ 16 par
+Os Imperiais (também chamados de Cyrods) são uma raça de homens descendentes dos nédicos que se fixaram na província de Cyrodília, com destaque para os Nibenenses e os Colovianos. Desde a Era Merética, os Imperiais foram escravos dos Ayleids (também chamados de Altos Elfos do Coração), até que uma mulher nédica chamada Alessia organizou uma revolta de escravos vitoriosa, com a ajuda do seu campeão, Pelinal Whitestrake, e do semideus Morihaus.
+
+@@ 17 par
+Depois da revolta, os Cyrods ergueram três impérios sob três grupos diferentes: Alessia e os seus seguidores, a Dinastia Reman e a Dinastia Septim. Embora os impérios tivessem diferenças internas, diferenças maiores surgiram entre os Nibenenses, mais mercantis, e os Colovianos, mais rústicos. Enquanto os Nibenenses eram hábeis no comércio e na geração de riqueza, os Colovianos foram influenciados pelos vizinhos nórdicos do norte e se voltaram para atividades físicas, como a lavoura e a guerra. Essas diferenças, aliás, impediram os Imperiais de se tornarem um povo unido até a chegada de Reman Cyrodiil, na Primeira Era, e de Zero Cuhlecain, no fim da Segunda Era.
+
+@@ 18 par
+Pela posição central de Cyrodília em Tamriel, os Cyrods aprenderam a ser negociantes e diplomatas astutos.
+
+@@ 19 par
+Os Imperiais mais nórdicos, os Colovianos, são mais rústicos e físicos que os Nibenenses. Os Nibenenses são mais cosmopolitas que os irmãos colovianos e se destacam no comércio e em atividades parecidas.
+
+@@ 20 centro
+**Atributos Básicos dos Colovianos**
+
+@@ 21 centro
+**Atributos Básicos dos Nibenenses**
+
+@@ 22 par
+**Traços** (simplificados: as regras completas estão no Capítulo 4)
+
+@@ 23 item
+**(Racial) Estrela do Oeste:** os Imperiais aumentam em 1 o máximo de Pontos de Vigor.
+
+@@ 24 item
+**(Racial) Voz do Imperador:** os Imperiais falam com um pouco do poder e da majestade dos Imperadores. Podem usar a Vontade no lugar da característica-base num teste de Persuasão, Comando ou Enganação.
+
+@@ 25 par
+**Outros**
+
+@@ 26 item
+Na criação de personagem, os Nibenenses podem escolher **uma** entre as perícias Comércio, Persuasão ou Enganação para começar treinada no grau Novato, de graça.

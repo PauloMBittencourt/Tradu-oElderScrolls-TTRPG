@@ -1,0 +1,92 @@
+@@ 1 celula
+**Nível de Poder**
+
+@@ 2 celula
+**Drakes Iniciais**
+
+@@ 3 celula
+Baixo
+
+@@ 4 celula
+Médio
+
+@@ 5 celula
+Alto
+
+@@ 6 celula
+Lendário
+
+@@ 7 celula
+A critério do Mestre
+
+@@ 8 titulo
+Toques Finais
+
+@@ 9 par
+Está quase pronto! Só falta calcular os atributos, comprar o equipamento, gerar os números da sorte e dar os últimos retoques. Aí é só começar!
+
+@@ 10 titulo
+Calcular os Atributos
+
+@@ 11 par
+Agora o jogador calcula todos os atributos com base nos valores finais das características. Alguns já foram definidos. O jogador deve calcular os seguintes atributos e anotar os valores na ficha:
+
+@@ 12 item
+**Pontos de Vida (PV):** Resistência / 2 (arredondado para cima)
+
+@@ 13 item
+**Limiar de Ferimento (LF):** BRe + BFo + BVo
+
+@@ 14 item
+**Deslocamento:** BFo + [2 x BAg]
+
+@@ 15 item
+**Iniciativa (IN):** BAg + BIn + BPe
+
+@@ 16 item
+**Capacidade de Carga (CC):** [4 x BFo] + [2 x BRe]
+
+@@ 17 item
+**Pontos de Magicka (PM):** Inteligência
+
+@@ 18 item
+**Pontos de Vigor (PVg):** BRe
+
+@@ 19 item
+**Pontos de Sorte (PS):** BSo
+
+@@ 20 item
+**Pontos de Ação (PA):** 3
+
+@@ 21 item
+**Línguas:** BIn - 2, até no máximo 4 (veja “Línguas”, na página 17)
+
+@@ 22 item
+**Categoria de Tamanho:** Padrão, por definição
+
+@@ 23 titulo
+Gerar os Números da Sorte
+
+@@ 24 par
+Antes de fechar o personagem, é hora de decidir quais números estão ligados ao seu destino! Cada personagem tem um conjunto de números da Sorte e do Azar que, quando saem como resultado de um teste, causam um sucesso crítico ou um fracasso crítico (respectivamente). Para gerar os seus números da Sorte e do Azar, siga estes passos:
+
+@@ 25 item
+O personagem tem uma quantidade de **Números da Sorte** igual ao seu bônus de Sorte. Role 1d100 essa quantidade de vezes, rolando de novo os repetidos. Esses são os seus Números da Sorte!
+
+@@ 26 item
+O personagem tem uma quantidade de **Números do Azar** igual a cinco menos o seu bônus de Sorte. Role 1d100 essa quantidade de vezes, rolando de novo os repetidos (e os que forem Números da Sorte). Esses são os seus Números do Azar!
+
+@@ 27 par
+Se o bônus de Sorte do personagem mudar depois, converta Números da Sorte em Números do Azar, ou o contrário, conforme o caso.
+
+@@ 28 titulo
+Comprar Equipamento
+
+@@ 29 par
+Todo aventureiro precisa de equipamento! A verba em drakes que o personagem tem para comprar equipamento antes do início da campanha fica a critério do Mestre, mas damos abaixo algumas recomendações gerais:
+
+@@ 30 centro
+**Riqueza Inicial da Campanha**
+
+@@ 31 par
+Esses números podem variar muito conforme a campanha. Algumas mesas lendárias começam na prisão! Vale lembrar também que a escolha final de equipamento deve passar pela aprovação do Mestre: ter dinheiro suficiente para comprar algo em teoria não significa que o personagem conseguiria obtê-lo de forma razoável. Os detalhes dependem de onde a campanha se passa e do tom e do nível de poder que o Mestre quer dar.

@@ -1,0 +1,56 @@
+@@ 1 titulo
+Generate Characteristics
+
+@@ 2 par
+During this step you will choose your character’s favored characteristics and then roll for your characteristic scores, using the characteristic baseline appropriate to your choice of race.
+
+@@ 3 titulo
+Choose Favored Characteristics
+
+@@ 4 par
+Not all characteristics are created equal! Some characters excel in certain areas over others, beyond a simple difference in raw characteristic score. Favored Characteristics are those characteristics a character is naturally gifted in; improving those characteristics, or skills and abilities associated with them, is easier than usual. Each player can choose their character’s two favored characteristics (they must be different characteristics). before they generate their characteristic scores. **Learning and ranking skills (including specializations) or talents governed by a favored characteristic, or advancing that characteristic, costs 75% of the usual XP cost (round down to the nearest multiple of 5).**
+
+@@ 5 titulo
+Rolling Characteristic Scores
+
+@@ 6 par
+Once you have chosen your two favored characteristics and have a characteristic baseline from your race, you can generate characteristics:
+
+@@ 7 item
+Roll 2d10 seven times, and assign each roll to one of your Characteristics (excluding Luck). Add each roll to the assigned Characteristic score listed in your Characteristic baseline.
+
+@@ 8 item
+Roll 2d10, add 30 to the result, and assign the resulting two digit value to your Luck score. **Luck cannot exceed 50 and cannot be advanced.**
+
+@@ 9 item
+If the GM allows it, you may reroll up to three of the sets of 2d10 from amongst the pool of rolls (but not the one for Luck) after all rolls are completed but before you assign the results. The new values are final.
+
+@@ 10 par
+**Optional Rule - Point Buy Characteristics** Instead of rolling for characteristics, with GM permission players can instead choose to distribute 80 points amongst their various characteristic scores (not including luck, which is rolled using the standard rule). No more than 20 points may go to one characteristic.
+
+@@ 11 par
+For convenience, all of the characteristics are reprinted here. For more information see “Defining a Character” on page 15. Additionally, from this point onward throughout the process a player may choose to permanently reduce their character’s starting Luck score for certain benefits. These will be explained when they come up.
+
+@@ 12 par
+{Strength} (Str / SB) measures a character’s physical prowess and their ability to employ that prowess and push themselves to their physical limits.
+
+@@ 13 par
+{Endurance} (End / EB) measures a character’s physical health, stamina and toughness, and their resistance to damage.
+
+@@ 14 par
+{Agility} (Ag / AB) measures a character’s physical speed, reflexes, and coordination, reflecting their overall ability to move quickly and gracefully.
+
+@@ 15 par
+{Intelligence} (Int / IB) measures a character’s mental prowess, problem solving, reasoning, ability to recall information, and understanding of the mysteries of magicka.
+
+@@ 16 par
+{Willpower} (Wp / WB) measures a character’s mental control, resilience, and their ability to control and shape magicka.
+
+@@ 17 par
+{Perception} (Prc / PcB) measures a character’s physical awareness, as well as the accuracy of their “gut instincts” and intuition.
+
+@@ 18 par
+{Personality} (Prs / PsB) measures a character’s natural charisma, presence, expressiveness, and social abilities.
+
+@@ 19 par
+{Luck} (Lck / LkB) measures a character’s good fortune and how often events tend to go their way. See “Luck” in Chapter 1.
