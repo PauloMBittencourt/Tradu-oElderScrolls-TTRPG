@@ -1,0 +1,688 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.220001220703125,
+    56.391998291015625,
+    85.83600616455078,
+    70.38400268554688
+   ]
+  ],
+  "en": "Firing Line",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.61289978027344,
+    69.91300201416016,
+    244.87564086914062,
+    83.71800231933594
+   ],
+   [
+    35.1088981628418,
+    83.11100006103516,
+    105.29879760742188,
+    96.3219985961914
+   ],
+   [
+    34.507198333740234,
+    95.91300201416016,
+    298.71160888671875,
+    109.89399719238281
+   ],
+   [
+    34.507198333740234,
+    108.91300201416016,
+    298.1772155761719,
+    122.89399719238281
+   ],
+   [
+    35.24420166015625,
+    121.91300201416016,
+    246.51893615722656,
+    135.8939971923828
+   ],
+   [
+    34.507198333740234,
+    134.91299438476562,
+    298.18865966796875,
+    148.8939971923828
+   ],
+   [
+    35.145198822021484,
+    147.91299438476562,
+    300.54107666015625,
+    161.8939971923828
+   ],
+   [
+    35.24420166015625,
+    160.91299438476562,
+    298.3224792480469,
+    174.8939971923828
+   ],
+   [
+    35.24420166015625,
+    173.91299438476562,
+    227.1699676513672,
+    187.8939971923828
+   ]
+  ],
+  "en": "*The character is adept at firing from a fixed position.* **Expert (Agility)** Any ranged attack the character makes with a Crossbow or Arbalest adds the Splitting Quality with a value equal to twice the number of Aim Actions made before the shot. Additionally, if they have a tower shield, it can be set up as a Secondary Action and used as cover. While behind the shield, the character can take a single Aim action as a Free Action if they do not move or reload during that Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.220001220703125,
+    199.39199829101562,
+    143.0268096923828,
+    213.38400268554688
+   ]
+  ],
+  "en": "From Oblivion's Heart",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.61289978027344,
+    212.91299438476562,
+    299.0305480957031,
+    226.71800231933594
+   ],
+   [
+    34.98680114746094,
+    225.91299438476562,
+    205.3306121826172,
+    239.71800231933594
+   ],
+   [
+    35.1088981628418,
+    239.11099243164062,
+    113.26280212402344,
+    252.32200622558594
+   ],
+   [
+    34.93619918823242,
+    251.91299438476562,
+    298.2981872558594,
+    265.8940124511719
+   ],
+   [
+    35.0077018737793,
+    264.9129943847656,
+    298.5089416503906,
+    278.8940124511719
+   ],
+   [
+    35.24420166015625,
+    277.9129943847656,
+    298.8052978515625,
+    291.8940124511719
+   ],
+   [
+    35.0077018737793,
+    290.9129943847656,
+    298.6964416503906,
+    304.8940124511719
+   ],
+   [
+    35.0077018737793,
+    303.9129943847656,
+    298.0498352050781,
+    317.8940124511719
+   ],
+   [
+    35.24420166015625,
+    316.9129943847656,
+    298.28277587890625,
+    330.8940124511719
+   ],
+   [
+    35.466400146484375,
+    329.9129943847656,
+    164.5293731689453,
+    343.8940124511719
+   ]
+  ],
+  "en": "*To the last I grapple with thee; from Oblivion's heart I stab at thee; for hate's sake I spit my last breath at thee.* **Expert (Strength)** If an attack made by the character wielding a trident inflicts a wound, the enemy gains the Bleeding(1) condition regardless of the result of shock test. Additionally, any Trident the character wields gains the Thrown (5/10/20) quality. If a thrown attack with this weapon hits the target, the attack counts as if the trident had the Entangling quality, except it can be blocked and inflicts damage as normal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.3046989440918,
+    355.3919982910156,
+    85.87151336669922,
+    369.3840026855469
+   ]
+  ],
+  "en": "Halberdier",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.61289978027344,
+    368.9129943847656,
+    297.99786376953125,
+    382.7179870605469
+   ],
+   [
+    35.097900390625,
+    381.9129943847656,
+    228.69793701171875,
+    395.7179870605469
+   ],
+   [
+    35.1088981628418,
+    395.1109924316406,
+    113.26280212402344,
+    408.3219909667969
+   ],
+   [
+    33.95830154418945,
+    407.9129943847656,
+    298.61212158203125,
+    421.8940124511719
+   ],
+   [
+    35.466400146484375,
+    420.9129943847656,
+    298.23663330078125,
+    434.8940124511719
+   ],
+   [
+    35.222198486328125,
+    433.9129943847656,
+    298.3601989746094,
+    447.8940124511719
+   ],
+   [
+    34.507198333740234,
+    446.9129943847656,
+    298.73590087890625,
+    460.8940124511719
+   ],
+   [
+    35.45539855957031,
+    459.9129943847656,
+    298.51812744140625,
+    473.8940124511719
+   ],
+   [
+    35.466400146484375,
+    472.9129943847656,
+    196.3611602783203,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character becomes more effective with their halberds and can use them to knock opponents off of their mounts.* **Expert (Strength)** The character can choose to replace their halberd’s Splitting quality with the Crushing quality. Halberds the character wields range becomes 3m. Additionally, after successfully resolving an Attack with a halberd against a mounted target, the character can spend 1 SP to force them to make and succeed a Ride test or fall off their mount, landing prone.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.3046989440918,
+    498.3919982910156,
+    100.22470092773438,
+    512.3839721679688
+   ]
+  ],
+  "en": "Hammerblow",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.61289978027344,
+    511.9129943847656,
+    297.66546630859375,
+    525.718017578125
+   ],
+   [
+    35.1088981628418,
+    525.1110229492188,
+    113.26280212402344,
+    538.322021484375
+   ],
+   [
+    33.99020004272461,
+    537.9130249023438,
+    298.9057312011719,
+    551.8939819335938
+   ],
+   [
+    35.45539855957031,
+    550.9130249023438,
+    300.543212890625,
+    564.8939819335938
+   ],
+   [
+    35.24420166015625,
+    563.9130249023438,
+    298.1540222167969,
+    577.8939819335938
+   ],
+   [
+    35.24420166015625,
+    576.9130249023438,
+    298.03375244140625,
+    590.8939819335938
+   ],
+   [
+    35.24420166015625,
+    589.9130249023438,
+    298.4508361816406,
+    603.8939819335938
+   ],
+   [
+    35.466400146484375,
+    602.9130249023438,
+    298.3850402832031,
+    616.8939819335938
+   ],
+   [
+    35.222198486328125,
+    615.9130249023438,
+    169.06906127929688,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The character can use their hammer to rattle the most armored foes.* **Expert (Strength)** When the character lands a hit with a warhammer or maul they can cause their target to lose one Stamina Point. Alternatively, if the attack was an All Out Attack, they can instead force the target to make an Endurance (+0) test which, on failure, causes the target to gain the Dazed condition. The target may attempt one Endurance (+10) test as a Free Action on their Turn each round to remove the condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.3046875,
+    56.391998291015625,
+    346.0806884765625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Kensai",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.6129150390625,
+    69.91300201416016,
+    560.47265625,
+    83.71800231933594
+   ],
+   [
+    314.1011962890625,
+    82.91300201416016,
+    540.048828125,
+    96.71800231933594
+   ],
+   [
+    314.10888671875,
+    96.11100006103516,
+    392.2627868652344,
+    109.3219985961914
+   ],
+   [
+    313.9031982421875,
+    108.91300201416016,
+    577.70166015625,
+    122.89399719238281
+   ],
+   [
+    314.24420166015625,
+    121.91300201416016,
+    577.1982421875,
+    135.8939971923828
+   ],
+   [
+    314.4554138183594,
+    134.91299438476562,
+    577.6405639648438,
+    148.8939971923828
+   ],
+   [
+    314.4664001464844,
+    147.91299438476562,
+    577.4655151367188,
+    161.8939971923828
+   ],
+   [
+    313.9142150878906,
+    160.91299438476562,
+    359.168212890625,
+    174.8939971923828
+   ]
+  ],
+  "en": "*The character has become a master of shock and awe, stopping charges dead in their tracks and breaking enemy morale.* **Expert (Strength)** Dai-katanas wielded by the character gain the Impaling Quality to represent their focus as an anti-charge weapon. Should the character deal a wound with an attack of opportunity against a closing enemy, all enemies who witness this must roll a +10 Panic Test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.3046875,
+    186.39199829101562,
+    375.551513671875,
+    200.38400268554688
+   ]
+  ],
+  "en": "Knife Fighter",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.6129150390625,
+    199.91299438476562,
+    576.5193481445312,
+    213.71800231933594
+   ],
+   [
+    314.1308898925781,
+    212.91299438476562,
+    419.4987487792969,
+    226.71800231933594
+   ],
+   [
+    314.10888671875,
+    226.11099243164062,
+    384.298828125,
+    239.32200622558594
+   ],
+   [
+    312.95831298828125,
+    238.91299438476562,
+    577.6707763671875,
+    252.8939971923828
+   ],
+   [
+    314.25628662109375,
+    251.91299438476562,
+    577.3973999023438,
+    265.8940124511719
+   ],
+   [
+    314.0076904296875,
+    264.9129943847656,
+    577.0375366210938,
+    278.8940124511719
+   ],
+   [
+    314.24420166015625,
+    277.9129943847656,
+    577.0355224609375,
+    291.8940124511719
+   ],
+   [
+    314.25628662109375,
+    290.9129943847656,
+    579.48828125,
+    304.8940124511719
+   ],
+   [
+    314.4664001464844,
+    303.9129943847656,
+    577.8351440429688,
+    317.8940124511719
+   ],
+   [
+    313.5072021484375,
+    316.9129943847656,
+    577.1907958984375,
+    330.8940124511719
+   ],
+   [
+    312.931884765625,
+    329.9129943847656,
+    418.65185546875,
+    343.8940124511719
+   ]
+  ],
+  "en": "*The character’s motions are so quick that their foes often don’t register the knife until it’s too late.* **Expert (Agility)** The character can draw shortswords for free at *any time* without provoking attacks of opportunity and does not provoke them when throwing daggers. The character can also choose to use their Agility bonus in place of their Strength bonus for the purpose of the Slashing quality when wielding daggers, tantos, or shortswords. When the character uses the Penetrate Armor Advantage using a tanto, dagger, or shortsword, they can add 1d4 to their damage roll.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.14739990234375,
+    355.3919982910156,
+    392.6393737792969,
+    369.3840026855469
+   ]
+  ],
+  "en": "Monster Hunter",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.6129150390625,
+    368.9129943847656,
+    577.2349853515625,
+    382.7179870605469
+   ],
+   [
+    314.15728759765625,
+    381.9129943847656,
+    544.8667602539062,
+    395.7179870605469
+   ],
+   [
+    314.10888671875,
+    395.1109924316406,
+    428.0238342285156,
+    408.3219909667969
+   ],
+   [
+    313.9142150878906,
+    407.9129943847656,
+    577.2840576171875,
+    421.8940124511719
+   ],
+   [
+    314.4169006347656,
+    420.9129943847656,
+    577.2942504882812,
+    434.8940124511719
+   ],
+   [
+    314.4554138183594,
+    433.9129943847656,
+    577.5478515625,
+    447.8940124511719
+   ],
+   [
+    314.24420166015625,
+    446.9129943847656,
+    577.1632080078125,
+    460.8940124511719
+   ],
+   [
+    314.24420166015625,
+    459.9129943847656,
+    459.56304931640625,
+    473.8940124511719
+   ]
+  ],
+  "en": "*The character can use their pike more effectively and are able to defend themselves more efficiently against larger creatures.* **Expert (Strength, Agility)** Pikes wielded by this character loses the Unwieldy quality and gains the Splitting quality. Additionally, the Pikeman treats creatures of size Large or above as one size category larger for the purpose of Size To-Hit effects while wielding a pike, and treat their WT as being one lower.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    332.15618896484375,
+    486.1109924316406,
+    509.4408264160156,
+    499.3219909667969
+   ],
+   [
+    331.9361877441406,
+    498.9129943847656,
+    557.3009643554688,
+    512.8939819335938
+   ],
+   [
+    332.4664001464844,
+    511.9129943847656,
+    544.479248046875,
+    525.8939819335938
+   ],
+   [
+    331.25970458984375,
+    524.9130249023438,
+    535.801513671875,
+    538.8939819335938
+   ],
+   [
+    330.95831298828125,
+    537.9130249023438,
+    503.15130615234375,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If your group is using the alternate rules for Wounds defined in the Physical Health section in Chapter 5, simply disregard the interaction with Wound Threshold in the Monster Hunter talent.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.3046875,
+    563.3920288085938,
+    367.92071533203125,
+    577.3839721679688
+   ]
+  ],
+  "en": "Point Blank",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.6129150390625,
+    576.9130249023438,
+    573.3084106445312,
+    590.718017578125
+   ],
+   [
+    314.10888671875,
+    590.1110229492188,
+    384.298828125,
+    603.322021484375
+   ],
+   [
+    312.9902038574219,
+    602.9130249023438,
+    577.1767578125,
+    616.8939819335938
+   ],
+   [
+    314.4664001464844,
+    615.9130249023438,
+    577.1901245117188,
+    629.8939819335938
+   ],
+   [
+    314.2221984863281,
+    628.9130249023438,
+    577.5726928710938,
+    642.8939819335938
+   ],
+   [
+    314.4664001464844,
+    641.9130249023438,
+    579.4771118164062,
+    655.8939819335938
+   ],
+   [
+    313.5072021484375,
+    654.9130249023438,
+    577.607666015625,
+    668.8939819335938
+   ],
+   [
+    314.2771911621094,
+    667.9130249023438,
+    577.2444458007812,
+    681.8939819335938
+   ],
+   [
+    314.2771911621094,
+    680.9130249023438,
+    367.3521728515625,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character is able to fight well at close range with a short bow.* **Expert (Agility)** When using a shortbow, the character never provokes attacks of opportunity when using it to make attacks within melee range of an enemy and can use the weapon to attempt to parry attacks. Shortbows the character wields gain Exploit Weakness. Additionally, the character can gain an advantage by normal means when using a shortbow against a target within the target’s melee range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

@@ -1,0 +1,92 @@
+@@ 1 celula
+**Talent Level**
+
+@@ 2 celula
+**XP Cost**
+
+@@ 3 celula
+**Requirement**
+
+@@ 4 celula
+Novice
+
+@@ 5 celula
+Apprentice
+
+@@ 6 celula
+Journeyman
+
+@@ 7 celula
+Adept
+
+@@ 8 celula
+Expert
+
+@@ 9 celula
+Master
+
+@@ 10 par
+Skills are not the only way a character’s abilities can be measured. Talents and traits are important parts of any Character. Talents are the various unique abilities the character has come to possess through training or experience. They include everything from passive bonuses to activated abilities and can even modify how the character uses certain skills. Traits are rules that reflect various natural facts about the character or certain abilities they possess, such as the ability to fly or see in the dark.
+
+@@ 11 par
+Most talents have a {Governing Characteristic} on which they are based. Talents governed by one of a character’s favored characteristics cost less. Some talents have more than one governing characteristic, in which case only one of them needs to be favored to reduce the cost (there is no bonus for having more than one of them favored). Some have none, in which case the character does not need to meet any characteristic requirements and simply pays the base cost.
+
+@@ 12 par
+The following sections divide talents into categories and offer descriptions and prerequisites for each.
+
+@@ 13 titulo
+Talent Levels
+
+@@ 14 par
+Each talent has an associated {Talent Level}. Talents of higher levels have more powerful effects, as they represent more powerful abilities that are more difficult to acquire. The level of the talent determines the XP cost of that talent. The level also determines a talent’s characteristic requirements. A character must meet the base characteristic score requirement (unmodified by external effects) of at least one of the talent’s governing characteristics before they can purchase it. Some talents have additional requirements, which will be listed with those talents.
+
+@@ 15 par
+If a talent has no listed governing characteristic, then there is no need to meet any characteristic requirements and the talent’s cost is always reduced as if it was governed by the character’s favored characteristic.
+
+@@ 16 centro
+**Talent Costs and Requirements**
+
+@@ 17 centro
+**Characteristic**
+
+@@ 18 titulo
+Learning Talents
+
+@@ 19 par
+The XP cost to learn a talent is based on that talent’s level. Characters must fulfill all requirements for a talent in order to learn it. **Learning talents governed by a favored characteristic costs 75% of the regular XP cost (round down to the nearest multiple of 5).**
+
+@@ 20 titulo
+Core Talents
+
+@@ 21 par
+Core Talents form the backbone of your character’s abilities and strengths in the world of Tamriel. Within this segment, you’ll encounter an array of diverse talents that define your character’s prowess across various aspects of the game. These talents serve as the building blocks for your character’s combat ability, magical aptitude, interactions with the world, and much more.
+
+@@ 22 titulo
+Awareness
+
+@@ 23 par
+Awareness talents focus on enhancing a character’s ability to perceive their environment and glean information about others.
+
+@@ 24 titulo
+Combat Senses
+
+@@ 25 par
+*The character has keen combat instincts.* **Novice (Perception)** The character can choose to calculate their Initiative Rating by taking twice their Perception Bonus and adding two instead of the usual formula.
+
+@@ 26 titulo
+Honed Senses
+
+@@ 27 par
+*The character has honed their physical senses beyond the capabilities of the average person through training or experience.* **Apprentice (Perception)** The character has honed their senses so that they can partially compensate for the loss of one with the others. Halves all penalties imposed on any tests by the loss or impairment of one sense (bad lighting, blindness, deafness, and so on) as long as they have the others to fall back on.
+
+@@ 28 titulo
+One with All
+
+@@ 29 par
+*The character has honed their senses to the peak of their capabilities.* **Expert (Perception) Requires/Replaces Honed Senses** The character has honed their senses so that they can entirely compensate for the loss of one with the others. Negates all penalties imposed on any tests by the loss or impairment of one sense (bad lighting, blindness, deafness, and so on) as long as they have the others to fall back on.
+
+@@ 30 titulo
+Observant
+
+@@ 31 par
+*The character can spot threats coming at a distance.* **Expert (Perception)** The character can treat their Evade skill as also being governed by Perception.

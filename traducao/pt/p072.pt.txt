@@ -1,0 +1,92 @@
+@@ 1 celula
+**Nível**
+
+@@ 2 celula
+**Custo em XP**
+
+@@ 3 celula
+**Exigida**
+
+@@ 4 celula
+Novato
+
+@@ 5 celula
+Aprendiz
+
+@@ 6 celula
+Oficial
+
+@@ 7 celula
+Adepto
+
+@@ 8 celula
+Perito
+
+@@ 9 celula
+Mestre
+
+@@ 10 par
+Perícias não são a única medida das capacidades de um personagem. Talentos e traços também são partes importantes de qualquer personagem. Talentos são habilidades únicas adquiridas por treinamento ou experiência. Incluem de bônus passivos a habilidades ativadas e podem até mudar o uso de certas perícias. Traços são regras que refletem aspectos naturais ou capacidades do personagem, como voar ou enxergar no escuro.
+
+@@ 11 par
+A maioria dos talentos se baseia numa {Característica Regente}. Talentos regidos por uma característica favorita do personagem custam menos. Alguns têm mais de uma característica regente; basta que uma seja favorita para reduzir o custo (ter mais de uma não concede benefício adicional). Outros não têm nenhuma: nesse caso, não há exigência de característica, e o personagem paga apenas o custo básico.
+
+@@ 12 par
+As seções a seguir dividem os talentos em categorias e apresentam suas descrições e pré-requisitos.
+
+@@ 13 titulo
+Níveis de Talento
+
+@@ 14 par
+Cada talento tem um {Nível de Talento}. Níveis maiores trazem efeitos mais poderosos, pois representam capacidades mais difíceis de adquirir. O nível determina o custo em XP e as exigências de característica. Para comprar o talento, o valor básico de pelo menos uma das características regentes (sem modificadores de efeitos externos) deve atender ao mínimo exigido. Alguns talentos têm exigências adicionais, indicadas na descrição.
+
+@@ 15 par
+Se nenhuma característica regente estiver indicada, não há exigência de característica, e o custo sempre é reduzido como se o talento fosse regido por uma característica favorita.
+
+@@ 16 centro
+**Custos e Exigências de Talentos**
+
+@@ 17 centro
+**Característica**
+
+@@ 18 titulo
+Aprender Talentos
+
+@@ 19 par
+O custo em XP depende do nível do talento. O personagem precisa cumprir todos os requisitos para aprendê-lo. **Talentos regidos por uma característica favorita custam 75% dos XP normais (arredonde para baixo até o múltiplo de 5 mais próximo).**
+
+@@ 20 titulo
+Talentos Básicos
+
+@@ 21 par
+Os Talentos Básicos sustentam as capacidades e os pontos fortes do seu personagem em Tamriel. Esta seção reúne talentos diversos que definem sua competência nos vários aspectos do jogo: combate, aptidão mágica, interação com o mundo e muito mais.
+
+@@ 22 titulo
+Atenção
+
+@@ 23 par
+Talentos de atenção aprimoram a capacidade de perceber o ambiente e obter informações sobre os outros.
+
+@@ 24 titulo
+Instintos de Combate
+
+@@ 25 par
+*O personagem tem instintos de combate aguçados.* **Novato (Percepção)** Pode calcular sua Iniciativa como duas vezes seu bônus de Percepção mais dois, em vez da fórmula normal.
+
+@@ 26 titulo
+Sentidos Aguçados
+
+@@ 27 par
+*O personagem aprimorou os sentidos além do comum por treino ou experiência.* **Aprendiz (Percepção)** Os outros sentidos compensam parcialmente a perda de um deles. Reduz à metade as penalidades em testes por perda ou limitação de um sentido (iluminação ruim, cegueira, surdez etc.), desde que possa recorrer aos demais.
+
+@@ 28 titulo
+Uno com Tudo
+
+@@ 29 par
+*Os sentidos do personagem chegaram ao auge.* **Perito (Percepção) Exige/Substitui Sentidos Aguçados** Os demais sentidos compensam inteiramente a perda de um deles. Anula as penalidades em testes por perda ou limitação de um sentido (iluminação ruim, cegueira, surdez etc.), desde que possa recorrer aos demais.
+
+@@ 30 titulo
+Observador
+
+@@ 31 par
+*O personagem percebe ameaças de longe.* **Perito (Percepção)** Pode tratar Esquiva como uma perícia também regida por Percepção.

@@ -301,3 +301,59 @@ Regras:
 | Dagger / Shortsword / Throwing Dagger / Unarmed Combat | Adaga / Espada Curta / Adaga de Arremesso / Combate Desarmado |
 | Spear / Javelin / Tower Shield / Lance / Shield / Longsword / Mace / Short Bow | Lança / Azagaia / Escudo de Corpo / Lança de Cavalaria / Escudo / Espada Longa / Maça / Arco Curto |
 | Cloak and Dagger / Imperial Legionnaire / Knight / Argonian Guerrilla Fighter | Capa e Adaga / Legionário Imperial / Cavaleiro / Guerrilheiro Argoniano |
+
+## Talentos e Traços (Cap. 4)
+
+| Original | Português |
+|---|---|
+| Talent Level / Core Talents / Awareness | Nível de Talento / Talentos Básicos / Atenção |
+| Combat Senses / Honed Senses / One with All / Observant | Instintos de Combate / Sentidos Aguçados / Uno com Tudo / Observador |
+| Hyper Awareness / Invisible / Keen Intuition / Light Sleeper / Danger Sense | Atenção Extrema / Invisível / Intuição Aguçada / Sono Leve / Sentido de Perigo |
+| Arms Master / Berserker / Controlled Anger / Rage-fueled Frenzy / 'Tis But a Scratch | Mestre de Armas / Berserker / Ira Controlada / Frenesi de Fúria / Só um Arranhão |
+| Brawler / Gladiator / God of War / Crackshot | Brigão / Gladiador / Deus da Guerra / Atirador Exímio |
+| Crippling Strikes / Killing Blow / Dauntless Bulwark / Defender | Golpes Debilitantes / Golpe Mortal / Baluarte Destemido / Defensor |
+| Duelist / Exploit Advantage / Champion / Dual Fighter | Duelista / Explorar Vantagem / Campeão / Combatente de Duas Armas |
+| Eye of Vengeance / Fearsome / Follow-up Strike / Lightning Reflexes | Olho da Vingança / Temível / Golpe de Seguimento / Reflexos Relâmpago |
+| Press Advantage / Overextend Opponent / Precision Strike | Pressionar Vantagem / Desequilibrar Oponente / Golpe Preciso |
+| Mighty Cleave / Perfect Hit / Precise / Quick Draw / Skirmisher | Trespassar Poderoso / Acerto Perfeito / Preciso / Saque Rápido / Escaramuçador |
+| Slash and Stash / Sneak Attack / Assassinate / Shadow Strike / Cutthroat / Thunder Charge | Cortar e Surrupiar / Ataque Furtivo / Assassinar / Golpe das Sombras / Degolador / Investida Trovejante |
+| Exploit Weakness / Small / Reload (weapon qualities) | Explorar Fraqueza / Pequena / Recarga |
+| Tricky Fighter / Rapid Reload / Back to Back / Unarmed Prowess / Unarmed Defender | Combatente Ardiloso / Recarga Rápida / Costas com Costas / Proeza Desarmada / Defensor Desarmado |
+| Unrelenting / Unstoppable Might / Wrestler | Implacável / Força Irrefreável / Lutador de Agarrão |
+| Crafting / Alchemist (School) / Manifold Enchanter / Procedural Enchanting / Master Alchemist | Fabricação / Alquimista (Escola) / Encantador Múltiplo / Encantamento Metódico / Mestre Alquimista |
+| Nothing Ventured, Nothing Gained / Trial and Error / Salvage Energy | Quem Não Arrisca Não Petisca / Tentativa e Erro / Recuperar Energia |
+| General / Expert (Specialization) / Grandmaster (Skill) / Untouchable | Gerais / Perito (Especialização) / Grão-Mestre (Perícia) / Intocável |
+| Binding Strength / backfire | Força do Vínculo / efeito adverso |
+| Intellectual / Attention to Detail / Businessman / Blending / Interrogator / Prediction / Scholar / Tactician | Intelectuais / Atenção aos Detalhes / Negociante / Misturar-se / Interrogador / Previsão / Erudito / Estrategista |
+| Mobility / Armored Agility / Assassin Strike / Ghost / Hard Target / Leap Up / Step Aside / Swashbuckler / Unnaturally Agile | Mobilidade / Agilidade de Armadura / Golpe do Assassino / Fantasma / Alvo Difícil / Salto de Pé / Passo ao Lado / Espadachim Audaz / Agilidade Sobrenatural |
+| Resilience / Die-Hard / Unstoppable / Enduring / Iron Jaw / Iron Will | Resiliência / Duro de Matar / Irrefreável / Incansável / Mandíbula de Ferro / Vontade de Ferro |
+| Meditation / Rapid Recovery / Stubborn / Fearless / Wall of Steel | Meditação / Recuperação Rápida / Obstinado / Sem Medo / Muralha de Aço |
+| Social / Big Words / Charlatan / Into the Fire / Inspire Heroism / Questioning | Sociais / Palavras Difíceis / Charlatão / Rumo ao Fogo / Inspirar Heroísmo / Sondagem |
+| Spellcasting / Bend Reality / Bladecaller / Weapon Echo / Creative / Cryomancer / Control / Depth of Understanding | Conjuração de Feitiços / Dobrar a Realidade / Invocador de Lâminas / Eco de Arma / Criativo / Criomante / Controle / Compreensão Profunda |
+| Electromancer / Living Armory / Magicka Cycling / Master of Magicka / Flow of Magicka / Healer | Eletromante / Arsenal Vivo / Reciclar Magicka / Mestre de Magicka / Fluxo de Magicka / Curandeiro |
+| Mage Guard / Arcane Defender / Methodical / Overcharge / Pyromancer / Spell Sword / Thought Caster | Guarda Mágica / Defensor Arcano / Metódico / Sobrecarga / Piromante / Espada Mágica / Lançador de Pensamentos |
+| Strong Willed / Seasoned Conjurer / Unfettered Conjuration / Taskmaster / Master of the Hordes | Vontade Firme / Conjurador Experiente / Conjuração Livre / Feitor / Mestre das Hordas |
+| Trickster / Void Channeler / The Mending Tides of Oblivion | Trapaceiro / Canalizador do Vazio / As Marés Restauradoras de Oblivion |
+| spell restraint / overload / Reinforce / Upkeep / Mindlock | contenção de feitiços / sobrecarregar / Reforçar / Manutenção / Elo Mental |
+| Conjure Weapon / Conjure Armour / Bound Weapon | Conjurar Arma / Conjurar Armadura / Arma Vinculada |
+| Weapon Expertise / Bearded Warrior / Beast of Steel / Momentum | Domínio de Armas / Guerreiro Barbado / Fera de Aço / Ímpeto |
+| Battle Axe / War Axe / Flail / Great Flail / Concussive | Machado de Batalha / Machado de Guerra / Mangual / Mangual Grande / Concussiva |
+| Blademaster / Bruiser / Cleaver of Men / Daisho / Death by a Thousand Cuts / Dart Thrower / Executioner | Mestre da Lâmina / Espancador / Ceifador de Homens / Daisho / Morte por Mil Cortes / Arremessador de Dardos / Carrasco |
+| Firing Line / From Oblivion's Heart / Halberdier / Hammerblow / Kensai / Knife Fighter / Monster Hunter / Point Blank | Linha de Tiro / Do Coração de Oblivion / Alabardeiro / Golpe de Martelo / Kensai / Combatente de Facas / Caçador de Monstros / À Queima-Roupa |
+| Pugilist / Red Legion Throw / Rip and Tear / Riposte / Simple, Yet Effective / Slinger's Wail / Staff Mastery / Viper's Eye / The Whirling School | Pugilista / Arremesso da Legião Vermelha / Rasgar e Dilacerar / Riposta / Simples, mas Eficaz / Lamento da Funda / Domínio do Bordão / Olho da Víbora / A Escola Giratória |
+| Greatsword / Great Axe / Hand Axe / Crossbow / Arbalest / Trident / Halberd / Warhammer / Maul / Pike / Longbow / Broadsword / Sling / Quarterstaff / Hook Sword / Bola | Montante / Machado Grande / Machadinha / Besta / Arbalesta / Tridente / Alabarda / Martelo de Guerra / Malho / Pique / Arco Longo / Espada Larga / Funda / Bordão / Espada-Gancho / Boleadeira |
+| Impaling / Entangling / Unwieldy / Dueling / Hooked / Hand to Hand (weapon qualities) | Empaladora / Enredante / Desajeitada / Duelo / Gancho / Corpo a Corpo |
+| Penetrate Armor / Speared | Penetrar Armadura / Transpassado |
+| Racial Talents / Expanded Racial Talents | Talentos Raciais / Talentos Raciais Expandidos |
+| Blood of Aldmeris / Highborn / Child of the Sap / Histskin | Sangue de Aldmeris / Alta Linhagem / Filho da Seiva / Pele de Hist |
+| Nature's Blessing / Lord of the Hunt / Lionheart / Dragonskin | Bênção da Natureza / Senhor da Caça / Coração de Leão / Pele de Dragão |
+| Ancestor's Protection / Ancestor's Wrath / Red Diamond / Imperial Luck | Proteção Ancestral / Ira Ancestral / Diamante Vermelho / Sorte Imperial |
+| Eye of Night / Eye of Fear / Sons of Skyrim / Woad / Wrothgarian | Olho da Noite / Olho do Medo / Filhos de Orlacéu / Pintura de Guerra / Wrothgariano |
+| Star of the West / Fire Cloak / Frost Cloak | Estrela do Oeste / Manto de Fogo / Manto de Gelo |
+| Malacath's Fury / High Men / Adrenaline Burst / Birds of Prey / Lords of the Niben | Fúria de Malacath / Homens Superiores / Explosão de Adrenalina / Aves de Rapina / Senhores do Niben |
+| Born of Ice / Legacy of the Snow Prince / Shimmerskin / Serpent-Sorcerer / Baleful Bloating / Meticulous Planning | Nascido do Gelo / Legado do Príncipe da Neve / Pele Cintilante / Feiticeiro das Serpentes / Inchaço Funesto / Planejamento Meticuloso |
+| Bestial / Bound / Dawn-Cursed / Deaf / Diseased / Flyer | Bestial / Vinculado / Amaldiçoado pela Aurora / Surdo / Doente / Voador |
+| Frightening / From Beyond / Incorporeal / Resist Normal Weapons / Running Out of Luck / Savage | Assustador / Do Além / Incorpóreo / Resistir a Armas Comuns / Sorte se Esgotando / Selvagem |
+| Skeletal / Summoned / Thick Skull / Telekinesis / Terrifying / Undead / Undying / Unnatural Senses | Esquelético / Invocado / Crânio Espesso / Telecinese / Aterrorizante / Morto-Vivo / Imorredouro / Sentidos Sobrenaturais |
+| Proven / Primitive / Magic (weapon qualities) | Confiável / Primitiva / Mágica |
+| Reflect / Chameleon Skin / Empowered by Starlight | Refletir / Pele de Camaleão / Fortalecido pela Luz das Estrelas |

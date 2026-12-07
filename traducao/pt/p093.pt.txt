@@ -1,0 +1,35 @@
+@@ 1 par
+**Incorpóreo** É um espírito de visibilidade tênue, capaz de atravessar objetos. Ganha Voador (Deslocamento) e pode usá-lo para atravessar objetos sólidos livremente. Pode ser alvo de ataques, mas só sofre dano mágico ou de ataques com a qualidade Mágica.
+
+@@ 2 par
+Normalmente não afeta o mundo físico, mas pode usar magia e atacar seres não incorpóreos. Seus ataques ignoram toda a AR de armaduras sem a qualidade Mágica e não podem ser bloqueados por escudos sem ela.
+
+@@ 3 par
+**Robustez Natural (X)** Reduz em X o dano recebido de todos os tipos. Funciona como AR para reduzir dano, mas não conta como armadura.
+
+@@ 4 par
+**Armas Naturais (Tipo, Dano, Alcance)** Tem armas naturais únicas, cujo perfil completo é definido por Tipo, Dano e Alcance. Substituem o perfil padrão de armas naturais e não podem ser desarmadas. Os perfis padrão estão em Combate Desarmado, página 104. Armas Naturais não podem ser encantadas.
+
+@@ 5 par
+**Poço de Poder (X)** Tem mais magicka que o normal: sua reserva aumenta em X. Se receber este traço duas vezes, some os valores de X.
+
+@@ 6 par
+**Quadrúpede** Move-se até duas vezes seu Deslocamento com Disparada e três vezes com a habilidade de Vigor Corrida.
+
+@@ 7 par
+**Regeneração (X)** Cura-se muito depressa. Pode testar Resistência no início de cada rodada para recuperar X PV. Não conta como cura mágica, salvo se concedida por uma fonte mágica.
+
+@@ 8 par
+**Resistência (\*, X)** Reduz em X o dano do tipo \* após outras mitigações e ganha +10 por X em testes para resistir a efeitos sem dano desse tipo.
+
+@@ 9 par
+Se, em vez de fazer um teste ligado a \*, uma rolagem desse tipo for feita contra uma de suas Características, aumente essa característica em 10 vezes X ao resolver a rolagem.
+
+@@ 10 par
+**Resistir a Armas Comuns (X)** Resiste a armas mundanas. Se sofrer dano de arma ou ataque sem a qualidade Mágica, reduza-o em X após outras mitigações.
+
+@@ 11 par
+**Sorte se Esgotando** Sempre que queimar Sorte, queime o dobro. Se não tiver Sorte suficiente, queime todo o restante.
+
+@@ 12 par
+**Selvagem** Trata suas armas, inclusive Armas Naturais, como se tivessem a qualidade Confiável. Se a arma tiver Primitiva, trate-a como se não tivesse nenhuma das duas.

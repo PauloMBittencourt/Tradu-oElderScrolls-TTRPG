@@ -1,0 +1,536 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    394.3919982910156,
+    201.8188018798828,
+    408.3840026855469
+   ]
+  ],
+  "en": "Nothing Ventured, Nothing Gained",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    407.9129943847656,
+    298.82958984375,
+    421.7179870605469
+   ],
+   [
+    35.55120086669922,
+    421.1109924316406,
+    125.09120178222656,
+    434.3219909667969
+   ],
+   [
+    34.95830154418945,
+    433.9129943847656,
+    299.26617431640625,
+    447.8940124511719
+   ],
+   [
+    36.0077018737793,
+    446.9129943847656,
+    299.0993347167969,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    299.6239318847656,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    299.4093017578125,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    299.3108215332031,
+    499.8940124511719
+   ],
+   [
+    36.24530029296875,
+    498.9129943847656,
+    266.40814208984375,
+    512.8939819335938
+   ]
+  ],
+  "en": "*The character knows when to bend the rules in order to get results.* **Adept (Intelligence)** The character can choose to disregard normal safety procedures when creating a potion. When doing so, they gain a +20 bonus on their Alchemy skill test, but the potion backfires if they roll doubles. If the test fails it automatically backfires (roll a d4 on the appropriate backfire table and add the highest included spell level). Ignore Master Alchemist when using this effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    524.3920288085938,
+    103.23250579833984,
+    538.3839721679688
+   ]
+  ],
+  "en": "Trial and Error",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    537.9130249023438,
+    238.322998046875,
+    551.718017578125
+   ],
+   [
+    35.81520080566406,
+    551.1110229492188,
+    153.58010864257812,
+    564.322021484375
+   ],
+   [
+    34.95830154418945,
+    563.9130249023438,
+    299.1329650878906,
+    577.8939819335938
+   ],
+   [
+    36.277198791503906,
+    576.9130249023438,
+    299.210205078125,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    261.9531555175781,
+    603.8939819335938
+   ]
+  ],
+  "en": "*The character learns from every mistake they make.* **Journeyman (Intelligence)** The character gains a cumulative +10 modifier on Alchemy tests made to brew a potion or poison if their last Alchemy test was a failed attempt to create the same potion (max +30).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    615.3920288085938,
+    108.26321411132812,
+    629.3839721679688
+   ]
+  ],
+  "en": "Salvage Energy",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    628.9130249023438,
+    298.8670349121094,
+    642.718017578125
+   ],
+   [
+    36.11220169067383,
+    641.9130249023438,
+    194.8058624267578,
+    655.718017578125
+   ],
+   [
+    36.1088981628418,
+    655.1110229492188,
+    128.6068115234375,
+    668.322021484375
+   ],
+   [
+    34.99020004272461,
+    667.9130249023438,
+    299.44427490234375,
+    681.8939819335938
+   ],
+   [
+    36.277198791503906,
+    680.9130249023438,
+    299.2202453613281,
+    694.8939819335938
+   ],
+   [
+    36.543399810791016,
+    693.9130249023438,
+    299.1793518066406,
+    707.8939819335938
+   ],
+   [
+    36.543399810791016,
+    706.9130249023438,
+    299.5807800292969,
+    720.8939819335938
+   ],
+   [
+    36.25630187988281,
+    719.9130249023438,
+    286.68994140625,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The character carefully untangles the magicka woven into a failed enchantment, recovering the lost energy.* **Expert (Intelligence)** When the character fails an Enchant test to create an enchantment they can make another Enchant test at a -40 penalty. On success, the soul gem is not destroyed and maintains all of its soul energy. Alternatively, they may attempt the test at a -20 penalty. On a success the gem survives, but with no energy.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.13800048828125,
+    52.93600082397461,
+    365.97003173828125,
+    71.51200103759766
+   ]
+  ],
+  "en": "General",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    69.91300201416016,
+    578.8681030273438,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    449.8732604980469,
+    96.89399719238281
+   ]
+  ],
+  "en": "General talents are those talents that are widely applicable or do not fit in any other category.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    108.39199829101562,
+    426.9016418457031,
+    122.38400268554688
+   ]
+  ],
+  "en": "Expert (Specialization)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    121.91300201416016,
+    539.374755859375,
+    135.71800231933594
+   ],
+   [
+    315.10888671875,
+    135.11099243164062,
+    507.6957092285156,
+    148.32200622558594
+   ],
+   [
+    315.0242004394531,
+    148.11099243164062,
+    479.8042297363281,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    578.3219604492188,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.6587524414062,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.4417114257812,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.7042236328125,
+    213.8939971923828
+   ],
+   [
+    315.54339599609375,
+    212.91299438476562,
+    378.4634094238281,
+    226.8939971923828
+   ]
+  ],
+  "en": "*The character is an expert in their area of specialization.* **Expert ([Skill’s Governing Characteristics]) Requires the skill to be at adept rank** The character chooses one of their existing specializations when they purchase this talent. The character may reroll failed skill tests made with that specialization (but only once for a given test). This talent can be purchased multiple times for different specializations.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    238.39199829101562,
+    411.6352844238281,
+    252.38400268554688
+   ]
+  ],
+  "en": "Grandmaster (Skill)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    251.91299438476562,
+    511.9395751953125,
+    265.7179870605469
+   ],
+   [
+    315.10888671875,
+    265.1109924316406,
+    508.80670166015625,
+    278.3219909667969
+   ],
+   [
+    315.0242004394531,
+    278.1109924316406,
+    506.4571533203125,
+    291.3219909667969
+   ],
+   [
+    313.95831298828125,
+    290.9129943847656,
+    578.7164916992188,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.9424438476562,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    578.190673828125,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.243408203125,
+    343.8940124511719
+   ],
+   [
+    315.2771911621094,
+    342.9129943847656,
+    578.68115234375,
+    356.8940124511719
+   ],
+   [
+    315.2771911621094,
+    355.9129943847656,
+    578.1883544921875,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.865966796875,
+    382.8940124511719
+   ],
+   [
+    315.25628662109375,
+    381.9129943847656,
+    476.316162109375,
+    395.8940124511719
+   ]
+  ],
+  "en": "*The character is the absolute best at what they do.* **Master ([Skill’s Governing Characteristics]) Requires the chosen skill be at master rank** The character may reroll failed skill tests for the chosen skill (but only once for a given test). This talent does not stack with other talents that would allow rerolls. Grandmaster can be purchased multiple times for different skills. If this talent is taken with a magical skill, then it increases the bonus to effective skill rank by +1, which allows for the casting of Grandmaster spells, the enchantment of Master spell effects, or the creation of level 6 potion/poison effects without penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1639099121094,
+    407.3919982910156,
+    375.7279052734375,
+    421.3840026855469
+   ]
+  ],
+  "en": "Untouchable",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    420.9129943847656,
+    578.0250854492188,
+    434.7179870605469
+   ],
+   [
+    315.15728759765625,
+    433.9129943847656,
+    535.3529663085938,
+    447.7179870605469
+   ],
+   [
+    315.10888671875,
+    447.1109924316406,
+    374.2228698730469,
+    460.3219909667969
+   ],
+   [
+    313.95831298828125,
+    459.9129943847656,
+    578.3942260742188,
+    473.8940124511719
+   ],
+   [
+    314.6083984375,
+    472.9129943847656,
+    578.6129760742188,
+    486.8940124511719
+   ],
+   [
+    315.2771911621094,
+    485.9129943847656,
+    578.85888671875,
+    499.8940124511719
+   ],
+   [
+    315.4664001464844,
+    498.9129943847656,
+    578.812255859375,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    470.9042053222656,
+    525.8939819335938
+   ]
+  ],
+  "en": "*The character is extremely lucky and always seems to escape the most difficult situations unscathed. But how long can it last?* **Master (Any)** The character can choose to replace their Wound Threshold with 3 times their Luck Bonus. Additionally, if the character is hit by an attack, they may spend any amount of available LP after damage is rolled to increase their WT by the amount spent for the purposes of resolving that attack.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.15618896484375,
+    538.1110229492188,
+    510.4408264160156,
+    551.322021484375
+   ],
+   [
+    332.9361877441406,
+    550.9130249023438,
+    558.3009643554688,
+    564.8939819335938
+   ],
+   [
+    333.4664001464844,
+    563.9130249023438,
+    556.479248046875,
+    577.8939819335938
+   ],
+   [
+    333.2221984863281,
+    576.9130249023438,
+    556.4651489257812,
+    590.8939819335938
+   ],
+   [
+    333.2991943359375,
+    589.9130249023438,
+    543.7733154296875,
+    603.8939819335938
+   ],
+   [
+    332.84490966796875,
+    602.9130249023438,
+    553.7888793945312,
+    616.8939819335938
+   ],
+   [
+    333.4664001464844,
+    615.9130249023438,
+    522.4112548828125,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If your group is using the alternate rules for Wounds defined in the Physical Health section in Chapter 5, replace the rules of the Untouchable Talent with the following: “The character can choose to expend a Luck Point to reroll a failed Shock Test. This can be done multiple times for a single Shock Test.”",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

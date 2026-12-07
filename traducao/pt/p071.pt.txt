@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 4: Talentos e Traços
+
+@@ 2 centro
+*“Como uma nevasca súbita e violenta, que cega viajantes e ameaça arrancar os alicerces*
+
+@@ 3 par
+*do salão mais robusto, o Príncipe da Neve irrompeu entre nossas fileiras. O gelo e a neve começaram a rodopiar em torno do Elfo, como se convocados a obedecê-lo. O giro daquela lança reluzente assobiava um réquiem a quem ousasse barrar seu caminho, e nossos guerreiros mais poderosos caíram diante dele naquele dia.”*
+
+@@ 4 centro
+*“A Queda do Príncipe da Neve”*

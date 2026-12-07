@@ -1,0 +1,50 @@
+@@ 1 titulo
+Linha de Tiro
+
+@@ 2 par
+*O personagem dispara bem de uma posição fixa.* **Perito (Agilidade)** Ataques com besta ou arbalesta ganham Fendente com valor igual ao dobro das ações Mirar feitas antes do disparo. Pode posicionar um escudo de corpo como Ação Secundária e usá-lo como cobertura. Atrás dele, pode Mirar uma vez como Ação Livre se não se mover nem recarregar naquele Turno.
+
+@@ 3 titulo
+Do Coração de Oblivion
+
+@@ 4 par
+*Até o fim luto contigo; do coração de Oblivion te apunhalo; por ódio cuspo em ti meu último suspiro.* **Perito (Força)** Se um ataque de tridente causar um ferimento, o inimigo ganha Sangrando (1), seja qual for o teste de Choque. Seus tridentes ganham Arremesso (5/10/20). Se um arremesso acertar, conta como se o tridente tivesse Enredante, mas pode ser bloqueado e causa dano normalmente.
+
+@@ 5 titulo
+Alabardeiro
+
+@@ 6 par
+*O personagem usa melhor as alabardas e derruba cavaleiros das montarias.* **Perito (Força)** Pode trocar Fendente por Esmagamento nas suas alabardas, cujo alcance passa a 3 m. Depois de resolver com sucesso um ataque de alabarda contra um alvo montado, pode gastar 1 PVg para exigir um teste de Montaria. Se o alvo fracassar, cai da montaria e fica Caído.
+
+@@ 7 titulo
+Golpe de Martelo
+
+@@ 8 par
+*O personagem abala até os inimigos mais bem protegidos com seu martelo.* **Perito (Força)** Ao acertar com martelo de guerra ou malho, pode fazer o alvo perder 1 Ponto de Vigor. Se for um Ataque Total, pode exigir, em vez disso, um teste de Resistência (+0): o fracasso deixa o alvo Zonzo. O alvo pode testar Resistência (+10) como Ação Livre uma vez por rodada no seu Turno para remover a condição.
+
+@@ 9 titulo
+Kensai
+
+@@ 10 par
+*O personagem detém investidas e quebra o moral com choque e pavor.* **Perito (Força)** Suas dai-katanas ganham Empaladora, refletindo seu uso contra investidas. Se causar um ferimento num ataque de oportunidade contra um inimigo que se aproxima, todos os inimigos que presenciarem isso fazem um teste de Pânico +10.
+
+@@ 11 titulo
+Combatente de Facas
+
+@@ 12 par
+*Os movimentos são tão rápidos que o inimigo só nota a faca tarde demais.* **Perito (Agilidade)** Pode sacar espadas curtas de graça a *qualquer momento*, sem provocar ataques de oportunidade, e arremessar adagas sem provocá-los. Pode usar o bônus de Agilidade no lugar do de Força para Cortante com adagas, tantos e espadas curtas. Ao usar Penetrar Armadura com uma dessas armas, soma 1d4 à rolagem de dano.
+
+@@ 13 titulo
+Caçador de Monstros
+
+@@ 14 par
+*O personagem usa melhor o pique e se defende de criaturas maiores.* **Perito (Força, Agilidade)** Seus piques perdem Desajeitada e ganham Fendente. Ao usá-los, trata criaturas Grandes ou maiores como uma categoria de tamanho acima para os efeitos do tamanho na chance de acerto e trata seu LF como um ponto menor.
+
+@@ 15 par
+**Regra Opcional: Ferimentos Alternativos** Se o grupo usa as regras alternativas de Ferimentos em Saúde Física, no Capítulo 5, ignore a interação de Caçador de Monstros com o Limiar de Ferimento.
+
+@@ 16 titulo
+À Queima-Roupa
+
+@@ 17 par
+*O personagem luta bem de perto com um arco curto.* **Perito (Agilidade)** Atacar com arco curto no alcance corpo a corpo de um inimigo não provoca ataques de oportunidade. Pode tentar aparar ataques com ele, e seus arcos curtos ganham Explorar Fraqueza. Também pode obter vantagens pelos meios normais ao usar arco curto contra um alvo dentro do alcance corpo a corpo desse alvo.

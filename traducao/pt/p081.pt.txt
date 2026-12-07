@@ -1,0 +1,71 @@
+@@ 1 titulo
+Meditação
+
+@@ 2 par
+*O personagem recupera suas forças em pouco tempo.* **Adepto (Vontade)** Ao passar um descanso curto em meditação ininterrupta, dobra a regeneração normal de Pontos de Magicka e Vigor.
+
+@@ 3 titulo
+Recuperação Rápida
+
+@@ 4 par
+*O personagem já sofreu muitos ferimentos e se cura mais rápido.* **Oficial (Resistência)** Dobra sua cura natural e recupera 1d4 PV num descanso curto.
+
+@@ 5 titulo
+Obstinado
+
+@@ 6 par
+*O personagem está acostumado aos horrores mundanos.* **Oficial (Vontade)** Pode rolar de novo testes de Pânico fracassados, uma vez por teste.
+
+@@ 7 titulo
+Sem Medo
+
+@@ 8 par
+*O personagem enfrenta até os horrores mais antinaturais.* **Perito (Vontade), Exige Obstinado** Pode rolar de novo testes de Horror fracassados, uma vez por teste.
+
+@@ 9 titulo
+Muralha de Aço
+
+@@ 10 par
+*O personagem e sua armadura são um só e lutam onde outros logo se cansariam.* **Mestre (Resistência)** Aumenta em +1 a AR e o BR de armaduras e escudos equipados. Também ignora a penalidade de Deslocamento das armaduras que veste.
+
+@@ 11 titulo
+Sociais
+
+@@ 12 par
+Talentos sociais aprimoram a capacidade de lidar com os outros, liderá-los, enganá-los ou influenciar suas opiniões.
+
+@@ 13 titulo
+Palavras Difíceis
+
+@@ 14 par
+*O personagem enche a conversa de termos técnicos para confundir os outros.* **Oficial (Inteligência)** Pode usar Conhecimento no lugar de Enganação quando apropriado, a critério do Mestre.
+
+@@ 15 titulo
+Charlatão
+
+@@ 16 par
+*O personagem é um golpista experiente, capaz de lucrar no mercado com suas habilidades.* **Oficial (Personalidade)** Pode usar Enganação no lugar de Comércio.
+
+@@ 17 titulo
+Rumo ao Fogo
+
+@@ 18 par
+*O personagem inspira os outros a lutar mesmo diante do medo.* **Oficial (Personalidade)** Enquanto liderar o grupo, ele e os aliados rolam duas vezes na tabela apropriada ao fracassar num teste de Medo e usam o menor resultado.
+
+@@ 19 titulo
+Inspirar Heroísmo
+
+@@ 20 par
+*O personagem inspira atos heroicos nos companheiros de batalha.* **Aprendiz (Personalidade)** Uma vez por rodada, como Ação Livre, pode testar Comando para inspirar um aliado que o perceba. O aliado ganha +10 no próximo teste de combate.
+
+@@ 21 par
+*“Um sinal certo de tolice é julgar impossível tudo o que está além da própria experiência.”*
+
+@@ 22 centro
+*— Farngar Secret-Fire*
+
+@@ 23 titulo
+Sondagem
+
+@@ 24 par
+*O personagem sabe obter informações dos outros.* **Oficial (Inteligência)** Ao passar num teste de Persuasão para extrair informações numa conversa, pode usar os graus de sucesso rolados ou um número igual ao seu grau em Persuasão.

@@ -1,0 +1,53 @@
+@@ 1 titulo
+Traits
+
+@@ 2 par
+Traits are rules that reflect various natural facts about the character or certain abilities they possess. They include things such as the ability to fly, inherent physical weaknesses, personality traits, and so forth. They are typically the result of birth, upbringing, or racial circumstance but may be gained through other means later in life, though rarely by choice or without the use of magic.
+
+@@ 3 par
+Traits do not stack unless otherwise specified. If traits with an X value are applied to a target with an already existing instance of that trait, apply the highest value of X unless otherwise specified.
+
+@@ 4 par
+**Amphibious** The character can breathe water and ignores the skill cap placed on their combat rolls by their Athletics skill when fighting in water.
+
+@@ 5 par
+**Bestial** The character has no need to make Survival skill tests in their natural habitat, but they must test Willpower to avoid fleeing combat if the GM feels that it’s appropriate (for example, if the creature would feel intimidated by its foe).
+
+@@ 6 par
+**Blind** The character has the blinded condition while they have this trait. See the Conditions section in Chapter 5 for rules on this condition.
+
+@@ 7 par
+**Bound** This creature is bound by the will of their master. They must obey the commands of their master, except they will always prioritize defending themselves. Additionally, if the bound creature's master or their master's allies intentionally take hostile or harmful action against them for any reason, they immediately turn hostile and lose the bound trait. Items with this trait use their creator’s Willpower score when forced to roll any relevant test (except Combat Style). These items are practically weightless, counting as having an effective ENC rating of 0.
+
+@@ 8 par
+**Climber (X)** The character can climb walls and ceilings as if open ground. Their Climb Speed is now set to Xm.
+
+@@ 9 par
+**Crawler** Rather than walking, a character with this trait crawls. They halve their normal Speed (round up) and take no penalties for moving through difficult terrain.
+
+@@ 10 par
+**Dark Sight** A character with this trait can see normally even in areas with total darkness and never takes penalties for acting in areas with dim or no lighting.
+
+@@ 11 par
+**Dawn-Cursed (X)** Characters with this trait are fatally sensitive to sunlight. While in direct sunlight, the character suffers X damage per round which ignores all damage mitigation. If the character covers themselves completely with clothing and a hood with sufficient coverage, this damage is reduced to X per hour in the sunlight. If the vampire is under full cover which would block out all sunlight, like a fully covered wagon or inside a building, they take no damage.
+
+@@ 12 par
+**Deaf** The character has the deafened condition while they have this trait. See the Conditions section in Chapter 5 for rules on this condition.
+
+@@ 13 par
+**Disease Resistance (X%)** Whenever a character with this trait would be infected by a common disease, roll a d100. If the roll is less than or equal to X, the character doesn’t get the disease.
+
+@@ 14 par
+**Diseased (+/- X)** If a character with this trait deals at least 1 point of damage (after mitigation) with their natural weapons to a target without the Diseased trait, then the affected target must test Endurance +/- X or contract a common disease.
+
+@@ 15 par
+**Flyer (X)** The character can fly. They have a Speed equal to X when flying.
+
+@@ 16 par
+**Frightening (X)** Those who encounter this character must immediately make a Panic (X) test.
+
+@@ 17 par
+**From Beyond** The character is immune to the effects of disease, fear, toxins, and any mind-affecting magic (i.e. illusions).
+
+@@ 18 par
+**Immunity (*)** The character is immune to any effects of the type specified in parenthesis. The character may have multiple instances of this trait for different effects *.

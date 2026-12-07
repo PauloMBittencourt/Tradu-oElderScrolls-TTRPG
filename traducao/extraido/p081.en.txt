@@ -1,0 +1,71 @@
+@@ 1 titulo
+Meditation
+
+@@ 2 par
+*The character is able to quickly recover their strength in a short time.* **Adept (Willpower)** By spending a short rest in uninterrupted meditation, the character doubles their normal Magicka and Stamina point regeneration.
+
+@@ 3 titulo
+Rapid Recovery
+
+@@ 4 par
+*The character has seen their share of wounds and heals more quickly.* **Journeyman (Endurance)** The character doubles their natural healing rate and heals 1d4 HP on a short rest.
+
+@@ 5 titulo
+Stubborn
+
+@@ 6 par
+*The character is used to the sight of mundane horrors.* **Journeyman (Willpower)** The character may reroll failed Panic tests once per test.
+
+@@ 7 titulo
+Fearless
+
+@@ 8 par
+*The character is able to withstand even the most unnatural horrors.* **Expert (Willpower), Requires Stubborn** The character may reroll failed Horror tests once per test.
+
+@@ 9 titulo
+Wall of Steel
+
+@@ 10 par
+*The character and their armor are one, and they are able to fight in conditions that would easily tire others.* **Master (Endurance)** The Character increases the AR and BR of any armor and shields worn by +1. Additionally, the character ignores the speed penalty from any armor worn.
+
+@@ 11 titulo
+Social
+
+@@ 12 par
+Social talents improve a character’s abilities to conduct themselves amongst others, to lead them, to deceive them, or to sway their opinions.
+
+@@ 13 titulo
+Big Words
+
+@@ 14 par
+*The character can flood a conversation with technical jargon to befuddle others.* **Journeyman (Intelligence)** The character can use the Lore skill in place of the Deceive skill in appropriate situations (GM discretion).
+
+@@ 15 titulo
+Charlatan
+
+@@ 16 par
+*The character is an experienced con-man who can make a pretty penny on the market with their skills.* **Journeyman (Personality)** The character can use the Deceive skill in place of the Commerce skill.
+
+@@ 17 titulo
+Into the Fire
+
+@@ 18 par
+*The character inspires those around them to fight on even in the face of fear.* **Journeyman (Personality)** As long as this character is leading the group then they and their allies roll twice on the appropriate table on a failed Fear test and use the lower result.
+
+@@ 19 titulo
+Inspire Heroism
+
+@@ 20 par
+*The character can inspire their comrades to acts of heroism in battle.* **Apprentice (Personality)** Once per round as a Free Action, the character can make a command test to inspire an ally who can perceive them. When inspired, the ally gains +10 to their next combat test.
+
+@@ 21 par
+*"One sure mark of a fool is to dismiss anything that falls outside his experience as being impossible."*
+
+@@ 22 centro
+*- Farngar Secret-Fire*
+
+@@ 23 titulo
+Questioning
+
+@@ 24 par
+*The character is skilled at drawing information out of others.* **Journeyman (Intelligence)** When the character passes a Persuade skill test made to try to elicit information from a character through conversation they can choose to take the number of degrees of success that they rolled or take a number equal to their Persuade skill rank instead.

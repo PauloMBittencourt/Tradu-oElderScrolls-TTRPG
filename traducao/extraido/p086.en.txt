@@ -1,0 +1,50 @@
+@@ 1 titulo
+Firing Line
+
+@@ 2 par
+*The character is adept at firing from a fixed position.* **Expert (Agility)** Any ranged attack the character makes with a Crossbow or Arbalest adds the Splitting Quality with a value equal to twice the number of Aim Actions made before the shot. Additionally, if they have a tower shield, it can be set up as a Secondary Action and used as cover. While behind the shield, the character can take a single Aim action as a Free Action if they do not move or reload during that Turn.
+
+@@ 3 titulo
+From Oblivion's Heart
+
+@@ 4 par
+*To the last I grapple with thee; from Oblivion's heart I stab at thee; for hate's sake I spit my last breath at thee.* **Expert (Strength)** If an attack made by the character wielding a trident inflicts a wound, the enemy gains the Bleeding(1) condition regardless of the result of shock test. Additionally, any Trident the character wields gains the Thrown (5/10/20) quality. If a thrown attack with this weapon hits the target, the attack counts as if the trident had the Entangling quality, except it can be blocked and inflicts damage as normal.
+
+@@ 5 titulo
+Halberdier
+
+@@ 6 par
+*The character becomes more effective with their halberds and can use them to knock opponents off of their mounts.* **Expert (Strength)** The character can choose to replace their halberd’s Splitting quality with the Crushing quality. Halberds the character wields range becomes 3m. Additionally, after successfully resolving an Attack with a halberd against a mounted target, the character can spend 1 SP to force them to make and succeed a Ride test or fall off their mount, landing prone.
+
+@@ 7 titulo
+Hammerblow
+
+@@ 8 par
+*The character can use their hammer to rattle the most armored foes.* **Expert (Strength)** When the character lands a hit with a warhammer or maul they can cause their target to lose one Stamina Point. Alternatively, if the attack was an All Out Attack, they can instead force the target to make an Endurance (+0) test which, on failure, causes the target to gain the Dazed condition. The target may attempt one Endurance (+10) test as a Free Action on their Turn each round to remove the condition.
+
+@@ 9 titulo
+Kensai
+
+@@ 10 par
+*The character has become a master of shock and awe, stopping charges dead in their tracks and breaking enemy morale.* **Expert (Strength)** Dai-katanas wielded by the character gain the Impaling Quality to represent their focus as an anti-charge weapon. Should the character deal a wound with an attack of opportunity against a closing enemy, all enemies who witness this must roll a +10 Panic Test.
+
+@@ 11 titulo
+Knife Fighter
+
+@@ 12 par
+*The character’s motions are so quick that their foes often don’t register the knife until it’s too late.* **Expert (Agility)** The character can draw shortswords for free at *any time* without provoking attacks of opportunity and does not provoke them when throwing daggers. The character can also choose to use their Agility bonus in place of their Strength bonus for the purpose of the Slashing quality when wielding daggers, tantos, or shortswords. When the character uses the Penetrate Armor Advantage using a tanto, dagger, or shortsword, they can add 1d4 to their damage roll.
+
+@@ 13 titulo
+Monster Hunter
+
+@@ 14 par
+*The character can use their pike more effectively and are able to defend themselves more efficiently against larger creatures.* **Expert (Strength, Agility)** Pikes wielded by this character loses the Unwieldy quality and gains the Splitting quality. Additionally, the Pikeman treats creatures of size Large or above as one size category larger for the purpose of Size To-Hit effects while wielding a pike, and treat their WT as being one lower.
+
+@@ 15 par
+**Optional Rule Note: Alternate Wounds** If your group is using the alternate rules for Wounds defined in the Physical Health section in Chapter 5, simply disregard the interaction with Wound Threshold in the Monster Hunter talent.
+
+@@ 16 titulo
+Point Blank
+
+@@ 17 par
+*The character is able to fight well at close range with a short bow.* **Expert (Agility)** When using a shortbow, the character never provokes attacks of opportunity when using it to make attacks within melee range of an enemy and can use the weapon to attempt to parry attacks. Shortbows the character wields gain Exploit Weakness. Additionally, the character can gain an advantage by normal means when using a shortbow against a target within the target’s melee range.

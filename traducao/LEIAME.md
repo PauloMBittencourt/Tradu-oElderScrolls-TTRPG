@@ -12,13 +12,13 @@ Tradução do PDF `fontes/pdf/UESRPG 3e v4 - Rules Compendium.pdf` (255 págs., 
 
 ## Fluxo (3 passos)
 
-1. **Extrair:** `python traducao/scripts/extrair.py 62 70` gera `extraido/pNNN.en.txt` e `pNNN.json`. O `.en.txt` tem uma unidade por cabeçalho `@@ id tipo`. Trocar o intervalo pelo trecho a traduzir.
+1. **Extrair:** `python traducao/scripts/extrair.py 71 95` gera `extraido/pNNN.en.txt` e `pNNN.json`. O `.en.txt` tem uma unidade por cabeçalho `@@ id tipo`. Trocar o intervalo pelo trecho a traduzir.
 2. **Traduzir:** escrever `pt/pNNN.pt.txt` com **os mesmos cabeçalhos** `@@ id tipo` e o texto em português.
    - Marcação: `**negrito**`, `*itálico*`, `{termo em vermelho}`; manter a do original.
    - Termos de regra: sempre os do `glossario.md`. Termo novo entra no glossário.
    - Título igual ao original (nome de raça, de lugar) fica com a fonte original da página.
    - Célula de tabela é estreita: preferir forma curta (ex.: "Pen. em Testes").
-3. **Aplicar:** `python traducao/scripts/aplicar.py 62 70` monta **o livro inteiro** em `dist/traducao/UESRPG-PT.pdf` (páginas sem tradução saem em inglês) e gera o PNG das páginas 62 a 70 em `dist/traducao/conferir/`. Sem números, gera o PNG de todas as traduzidas. Avisa a unidade que encolheu (<90%) ou não coube: conferir no PNG. A geração pode levar alguns minutos.
+3. **Aplicar:** `python traducao/scripts/aplicar.py 71 95` monta **o livro inteiro** em `dist/traducao/UESRPG-PT.pdf` (páginas sem tradução saem em inglês) e gera o PNG das páginas 71 a 95 em `dist/traducao/conferir/`. Sem números, gera o PNG de todas as traduzidas. Avisa a unidade que encolheu (<90%) ou não coube: conferir no PNG. A geração pode levar alguns minutos.
 
 Rodar o extrator de novo é seguro enquanto ele não mudar: os ids saem iguais. Se o extrator mudar, comparar os `.en.txt` antes e depois.
 
@@ -53,10 +53,12 @@ Dependência: `pip install pymupdf`.
 - Grifo de link: removido numa 2ª passada de redação (`LINE_ART_REMOVE_IF_TOUCHED`) só sobre os grifos, para não apagar filetes e fundos de tabela.
 - `&nbsp;` não funciona no `.pt.txt` (o `&` é escapado): usar o caractere de espaço fixo (U+00A0).
 - Salvar com `subset_fonts()` + `garbage=4, deflate=True` (sem isso, 30 MB por página).
+- As caixas de títulos consecutivos podem se sobrepor. Ao apagar o inglês, recortar a área de remoção para preservar títulos que permanecem no original, como os nomes de raça nas págs. 88 a 91.
 
 ## Estado
 
-- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23), Capítulo 2 (págs. 24 a 61) e Capítulo 3, Perícias (págs. 62 a 70). Total: 66 de 255 páginas.
+- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23), Capítulo 2 (págs. 24 a 61), Capítulo 3, Perícias (págs. 62 a 70), e Capítulo 4, Talentos e Traços (págs. 71 a 95). Total: 91 de 255 páginas.
 - PNGs das páginas 62 a 70 conferidos visualmente. A tabela da p63 foi corrigida; sua célula de Estilo de Combate usa 81% do tamanho original e continua legível.
+- PNGs das páginas 71 a 95 conferidos visualmente, sem avisos de texto encolhido ou que não coube. Tabela da p72 ajustada e títulos preservados nas págs. 88 a 91.
 - Sumário (págs. 7 a 9): por último, quando os títulos dos capítulos estiverem fechados.
-- Próximo: Capítulo 4, Talentos e Traços (a partir da pág. 71).
+- Próximo: Capítulo 5, Mecânicas Avançadas (a partir da pág. 96).

@@ -1,0 +1,62 @@
+@@ 1 titulo
+Puxada Forte
+
+@@ 2 par
+*O personagem dispara com força e precisão para derrubar alvos e, na necessidade, faz do próprio arco uma arma.* **Perito (Força, Agilidade)** Antes de atacar com arco longo, pode gastar 1 Ponto de Vigor. Se acertar e causar dano após a mitigação, o alvo testa Força ou fica Caído. Pode usar o arco longo em corpo a corpo como um bordão de madeira Desajeitado. Seus arcos longos também ganham Explorar Fraqueza.
+
+@@ 3 titulo
+Pugilista
+
+@@ 4 par
+*O personagem domina as artes marciais desarmadas e desfere golpes devastadores.* **Perito (Força)** Aumenta em um passo o dado de dano das Armas Naturais e em 1 o valor de Cortante ou Esmagamento das armas Corpo a Corpo. Ignora a penalidade de -10 dessa qualidade para ações que exijam uma mão aberta.
+
+@@ 5 titulo
+Arremesso da Legião Vermelha
+
+@@ 6 par
+*O personagem domina a azagaia e sabe o valor de um arremesso certeiro.* **Perito (Força, Agilidade)** Se sua azagaia causar dano após a mitigação, o local atingido (membro ou corpo) fica Transpassado. Conta como aleijado até a remoção: uma Ação Livre que causa Sangrando (1), ou uma Ação Secundária com teste de Força que, se bem-sucedido, remove a arma sem causar mais dano.
+
+@@ 7 par
+Se a azagaia for bloqueada, o escudo fica Transpassado. Seu portador precisa gastar 1 Ponto de Vigor para sequer tentar bloquear com o peso adicional. Remover a azagaia exige um teste de Força como Ação Secundária.
+
+@@ 8 titulo
+Rasgar e Dilacerar
+
+@@ 9 par
+*Longas horas de treino com armas de gancho permitem encontrar falhas nas armaduras.* **Perito (Força, Agilidade)** Suas espadas-gancho trocam Cortante (1) por Cortante. As penalidades da qualidade Gancho aumentam para -20 enquanto empunha a arma.
+
+@@ 10 titulo
+Riposta
+
+@@ 11 par
+*Os reflexos do personagem são afiados como sua lâmina.* **Perito (Agilidade)** O primeiro Contra-Ataque com uma arma de Duelo não conta para o máximo de ataques por rodada.
+
+@@ 12 titulo
+Simples, mas Eficaz
+
+@@ 13 par
+*A fiel espada larga moldou o Império. Arma de Talos e suas Legiões Vermelhas, tem um legado inegável.* **Perito (Força, Agilidade)** Pode rolar de novo testes de Estilo de Combate fracassados com espada larga (ou espadas largas, se usar duas), uma vez por teste.
+
+@@ 14 titulo
+Lamento da Funda
+
+@@ 15 par
+*O projétil canta pelo ar: uma nota de morte iminente que aterroriza os inimigos.* **Perito (Agilidade)** Ao atacar com funda enquanto Escondido, personagens que não o percebam dentro do alcance curto da arma fazem um teste de Pânico +0.
+
+@@ 16 titulo
+Domínio do Bordão
+
+@@ 17 par
+*O treino torna instintiva a defesa com bordão.* **Perito (Força, Agilidade)** Ao usar Postura Defensiva com um bordão, pode fazer a próxima reação defensiva como Ação Livre. Seus bordões também ganham Esmagamento.
+
+@@ 18 titulo
+Olho da Víbora
+
+@@ 19 par
+*O personagem usa a lança com precisão e rapidez, além da força bruta.* **Perito (Força, Agilidade)** Suas lanças ganham Cortante. Golpes Precisos com lança trocam Cortante por Esmagamento e sofrem só -10. Em duas mãos, a lança perde Desajeitada e tem alcance de 3 m.
+
+@@ 20 titulo
+A Escola Giratória
+
+@@ 21 par
+*O personagem domina a boleadeira e seus vários usos.* **Perito (Agilidade)** Pode fazer um Golpe Preciso especial para enroscar a boleadeira no pescoço ou nas pernas do alvo. No pescoço, o alvo perde 1 PVg por rodada (não acumula). Nas pernas, fica Imobilizado. O efeito termina ao remover a arma: o alvo ou alguém a até 1 m pode tentar fazê-lo como Ação Principal, com um teste de Força +0.

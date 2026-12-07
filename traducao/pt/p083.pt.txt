@@ -1,0 +1,77 @@
+@@ 1 titulo
+Mestre de Magicka
+
+@@ 2 par
+*O personagem recupera magicka gasta sem enfraquecer o feitiço.* **Mestre (Vontade) Exige Reciclar Magicka ou Compreensão Profunda** Pode sobrecarregar um feitiço que tenha esse atributo mesmo ao contê-lo.
+
+@@ 3 titulo
+Fluxo de Magicka
+
+@@ 4 par
+*O personagem entende o fluxo e o refluxo da magicka e os usa para perturbar outros magos.* **Mestre (Vontade)** Como reação à conjuração de um feitiço, pode testar Misticismo com -20. Se seus graus de sucesso excederem o nível do feitiço, anula o efeito. Não pode anular assim efeitos ou habilidades mágicas sem Nível de Feitiço.
+
+@@ 5 titulo
+Curandeiro
+
+@@ 6 par
+*O personagem usa Restauração para tratar ferimentos mais graves.* **Adepto (Vontade)** Pode testar Restauração e gastar 10 de magicka num ritual de uma hora para tratar um ferimento seu ou de outro personagem, permitindo que comece a se curar naturalmente.
+
+@@ 7 titulo
+Guarda Mágica
+
+@@ 8 par
+*O personagem canaliza magicka excedente para fortalecer feitiços defensivos.* **Oficial (Vontade)** Pode somar +1 ao efeito de um feitiço seu com o atributo Reforçar. Para isso, não pode contê-lo durante a conjuração.
+
+@@ 9 titulo
+Defensor Arcano
+
+@@ 10 par
+*O personagem domina a defesa mágica e usa melhor a magicka excedente ao se defender.* **Mestre (Vontade) Exige Guarda Mágica** Aumenta o bônus de Guarda Mágica de 1 para BVo/2 (arredonde para cima).
+
+@@ 11 titulo
+Metódico
+
+@@ 12 par
+*O personagem é mais eficaz quando pode dominar regras e trabalhar dentro delas.* **Aprendiz (Vontade) Não pode adquirir Criativo** Aumenta em 1 seu bônus de Vontade para conter feitiços convencionais.
+
+@@ 13 titulo
+Sobrecarga
+
+@@ 14 par
+*O personagem gasta mais magicka num feitiço elemental para torná-lo mais poderoso.* **Perito (Vontade)** Pode dobrar o custo pago pelo feitiço após a contenção para rolar seu dano duas vezes e usar o maior resultado.
+
+@@ 15 titulo
+Piromante
+
+@@ 16 par
+*O personagem tem um dom para o fogo e reduz inimigos a cinzas.* **Oficial (Vontade)** Seus feitiços que causam dano de Fogo causam 1 de dano adicional.
+
+@@ 17 titulo
+Espada Mágica
+
+@@ 18 par
+*O personagem faz apenas os gestos mínimos para manipular magicka.* **Oficial (Vontade)** Precisa de só uma mão livre para conjurar sem penalidade, em vez de duas.
+
+@@ 19 titulo
+Lançador de Pensamentos
+
+@@ 20 par
+*O personagem conjura só com o pensamento.* **Mestre (Vontade), Exige Espada Mágica** Não precisa falar nem ter mãos livres para conjurar.
+
+@@ 21 titulo
+Vontade Firme
+
+@@ 22 par
+*O personagem impõe sua vontade aos invocados com mais eficácia; Daedra e espíritos resistem com dificuldade.* **Adepto (Vontade)** Ganha um Grau de Sucesso adicional em todos os testes bem-sucedidos de Conjuração.
+
+@@ 23 titulo
+Conjurador Experiente
+
+@@ 24 par
+*O conjurador experiente vincula seres à sua vontade com facilidade.* **Perito (Vontade), Exige Vontade Firme** Ao passar num teste de Conjuração, pode usar os graus de sucesso rolados ou um número igual ao seu grau nessa perícia.
+
+@@ 25 titulo
+Conjuração Livre
+
+@@ 26 par
+*O conjurador equilibra a eficiência da magicka e o controle dos invocados.* **Mestre (Vontade) Exige Vontade Firme** Suas criaturas invocadas não sofrem penalidade em PA por conter o feitiço de invocação.

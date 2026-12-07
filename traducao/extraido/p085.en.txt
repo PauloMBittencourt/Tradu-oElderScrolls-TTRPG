@@ -1,0 +1,47 @@
+@@ 1 titulo
+Blademaster
+
+@@ 2 par
+*The character has mastered the many forms of the longsword.* **Expert (Strength, Agility)** The character knows how to leverage their strength with a longsword using the hilt of their weapon or a well placed thrust to overcome their foe’s armor. When making Combat Style (Strength) tests to wield a longsword in two hands the character may choose to replace the Slashing quality with Crushing (1).
+
+@@ 3 par
+The character also knows that speed often triumphs over strength, and can take maximum advantage of quick precise blows to bring down an opponent. When making Combat Style (Agility) tests to wield a longsword in two hands the character may choose to use their Agility bonus in place of their Strength bonus for the purposes of the Slashing quality.
+
+@@ 4 par
+Additionally, when the character takes a Defensive Stance action while holding a longsword in two hands they gain an additional +10 to the next parry made before their next Turn.
+
+@@ 5 titulo
+Bruiser
+
+@@ 6 par
+*The character fights with simple, repeated, crushing blows.* **Expert (Strength)** The character increases their damage with thrown axes by their Strength bonus. This replaces the Agility bonus added by Dart Thrower, if chosen. Making throwing attacks with hand axes does not provoke attacks of opportunity, and thrown axes can be retrieved as a Free Action if the character is able to move to where the axe landed. Drawing hand axes does not provoke attacks of opportunity. Maces the character wields gain the Concussive quality, and All Out Attacks made with maces cause the target to lose one stamina if the target takes damage from the attack after mitigation.
+
+@@ 7 titulo
+Cleaver of Men
+
+@@ 8 par
+*The greatsword can be used to sweep through numerous opponents.* **Expert (Strength)** When wielding a greatsword this character may choose to replace the weapon’s Slashing quality with Crushing (2). When making All Out Attacks with a greatsword the character may strike one additional target within 2 meters of the original target. This only requires one attack test, and both targets defend normally. Roll damage separately for each target hit. This attack cannot win advantages. This talent can stack with Mighty Cleave.
+
+@@ 9 titulo
+Daisho
+
+@@ 10 par
+*Having mastered the art of Akaviri Blade-Dancing, the character has become intimately familiar with using their weapons in perfect harmony, treating them like extensions of his own limbs.* **Expert (Strength, Agility)** Any Katana Wielded in two hands increases their damage value to 1d10. Additionally, if the character is dual wielding with a Katana in one hand and a Wakizashi in the other they may use the two-handed damage value of each respective weapon(Katana 1d8; Wakizashi 1d6) instead of their one-handed damage value.
+
+@@ 11 titulo
+Death by a Thousand Cuts
+
+@@ 12 par
+*The character has mastered the art of slicing into their opponents with frightening accuracy.* **Master (Strength, Agility) Requires Daisho** When the character deals at least one point of damage to a target after mitigation using a Katana or a Wakizashi, they can apply the Bleeding (1) condition.
+
+@@ 13 titulo
+Dart Thrower
+
+@@ 14 par
+*The character can throw two knives or darts at once and places their throws for maximum damage.* **Expert (Agility)** The character increases their damage with all thrown weapons by their Agility bonus. Additionally, whenever the character makes a ranged attack with a thrown dagger or throwing star/ dart, they may choose to make this attack at a -10 penalty and expend another thrown weapon of the same type in order to cause two hits on a successful attack instead of just one.
+
+@@ 15 titulo
+Executioner
+
+@@ 16 par
+*The character’s sweeping blows are fueled by a savage brutality.* **Expert (Strength)** The character increases the bonus from All Out Attacks to +30 and adds 1d4 to their Strength bonus for the purpose of the Splitting/Slashing quality when All Out Attacking with great axes and scimitars. Additionally, this character’s foes suffer a -20 penalty to Shock tests made because of wounds inflicted by greataxes and scimitars.

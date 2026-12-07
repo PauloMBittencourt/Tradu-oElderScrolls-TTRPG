@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 4: Talents & Traits
+
+@@ 2 centro
+*“Like a sudden, violent snow squall that rends travelers blind and threatens to tear loose the very foundations*
+
+@@ 3 par
+*of the sturdiest hall, the Snow Prince did sweep into our numbers. Indeed the ice and snow did begin to swirl and churn about the Elf, as if called upon to serve his bidding. The spinning of that gleaming spear whistled a dirge to all those who would stand in the way of the Snow Prince, and our mightiest fell before him that day.”*
+
+@@ 4 centro
+*“Fall of the Snow Prince”*

@@ -1,0 +1,65 @@
+@@ 1 titulo
+Trespassar Poderoso
+
+@@ 2 par
+*O personagem atinge vários alvos com um só golpe.* **Perito (Força)** Com uma arma em duas mãos, pode atingir dois alvos válidos no seu alcance corpo a corpo como parte de um Ataque Total. Os alvos devem estar a até 2 metros um do outro. Faça uma só rolagem de ataque; cada alvo pode se defender separadamente contra ela. Role o dano de cada acerto em separado. O ataque não pode ganhar vantagens e conta como um só ataque na rodada.
+
+@@ 3 titulo
+Acerto Perfeito
+
+@@ 4 par
+*Os ataques do personagem atingem o ponto exato para causar o maior dano.* **Perito (Percepção)** Pode usar o bônus de Percepção no lugar do de Força para calcular dano Fendente, Cortante ou de Esmagamento.
+
+@@ 5 titulo
+Preciso
+
+@@ 6 par
+*O personagem é preciso em cada ataque.* **Adepto (Agilidade, Percepção)** Não sofre penalidades em ataques de Golpe Preciso.
+
+@@ 7 titulo
+Saque Rápido
+
+@@ 8 par
+*O personagem se prepara para lutar, bebe uma poção ou troca de arma rapidamente.* **Aprendiz (Agilidade)** Sua primeira ação Sacar Arma na rodada não custa PA (exceto recargas). Também pode escolher entre reduzir a 1 PA o custo de beber uma poção ou bebê-la sem provocar Ataques de Oportunidade.
+
+@@ 9 titulo
+Escaramuçador
+
+@@ 10 par
+*O personagem dispara em movimento.* **Oficial (Agilidade)** Sempre que fizer a ação Disparada, pode fazer um ataque à distância como Ação Livre, com -20.
+
+@@ 11 titulo
+Cortar e Surrupiar
+
+@@ 12 par
+*Um oponente desatento logo se separa de suas moedas.* **Adepto (Agilidade)** Depois de causar dano a um inimigo desatento ou surpreso, pode gastar 1 Ponto de Vigor e testar Subterfúgio contra a Observação dele para pegar um item aleatório que carregue, como uma poção no cinto ou uma bolsa de moedas. O item deve estar ao alcance e não pode exigir grande esforço para ser retirado, como ocorreria dentro de uma mochila.
+
+@@ 13 titulo
+Ataque Furtivo
+
+@@ 14 par
+*O personagem usa a furtividade para preparar um golpe mortal.* **Aprendiz (Agilidade)** Soma seu grau em Furtividade ao dano dos ataques bem-sucedidos se estava escondido do alvo ao atacar.
+
+@@ 15 titulo
+Assassinar
+
+@@ 16 par
+*O personagem explora as falhas na armadura do alvo.* **Oficial (Agilidade) Exige Ataque Furtivo** Com uma arma de uma mão que tenha a qualidade Explorar Fraqueza, o dano adicional de Ataque Furtivo pode ignorar toda a AR do local atingido.
+
+@@ 17 titulo
+Golpe das Sombras
+
+@@ 18 par
+*O personagem golpeia e volta às sombras.* **Perito (Agilidade) Exige Assassinar** Ao acertar um ataque enquanto escondido, pode testar Furtividade resistida pela Observação dos inimigos que poderiam perceber o ataque. Se passar, ou obtiver mais graus de sucesso, continua escondido deles. Num ataque corpo a corpo, precisa abrir mão da vantagem de Escondido para usar o talento. Perde a condição se terminar o Turno num lugar onde não seria plausível permanecer escondido.
+
+@@ 19 titulo
+Degolador
+
+@@ 20 par
+*O personagem domina emboscadas e aproveita os ferimentos do alvo.* **Mestre (Agilidade) Exige Assassinar** Ao causar dano após a mitigação com um ataque furtivo, aplica Sangrando (1) ao alvo. Além disso, causar dano com uma arma Pequena a um alvo Sangrando (X) aplica Sangrando (1) adicional.
+
+@@ 21 titulo
+Investida Trovejante
+
+@@ 22 par
+*O personagem avança sobre oponentes numa investida feroz.* **Oficial (Força, Agilidade)** Ao usar Disparada no seu Turno, pode fazer um Ataque Total por 1 PA, em vez de 2, se o movimento o levar ao alcance corpo a corpo de alguém fora dele no início do Turno. Deve percorrer pelo menos metade do seu Deslocamento básico em direção ao alvo nesse Turno.

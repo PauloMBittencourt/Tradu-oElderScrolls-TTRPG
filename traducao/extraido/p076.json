@@ -1,0 +1,780 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    56.391998291015625,
+    105.55419921875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Mighty Cleave",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    269.08447265625,
+    83.71800231933594
+   ],
+   [
+    36.1088981628418,
+    83.11100006103516,
+    114.26280212402344,
+    96.3219985961914
+   ],
+   [
+    34.99020004272461,
+    95.91300201416016,
+    299.6078186035156,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    298.9259338378906,
+    122.89399719238281
+   ],
+   [
+    36.222198486328125,
+    121.91300201416016,
+    298.9330139160156,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    299.5267028808594,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.42694091796875,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    299.8228454589844,
+    174.8939971923828
+   ],
+   [
+    36.416900634765625,
+    173.91299438476562,
+    298.7159118652344,
+    187.8939971923828
+   ]
+  ],
+  "en": "*The character cleaves through multiple targets in one blow.* **Expert (Strength)** While wielding a weapon in two hands the character can, as part of an All Out Attack, strike two viable targets within their melee range. Each target must be within 2 meters of one another. The character only rolls once for the attack and each defender has an opportunity to defend separately against that attack roll. Roll damage separately for each target that is hit. This attack cannot gain advantages and only counts as a single attack for the round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    199.39199829101562,
+    87.32749938964844,
+    213.38400268554688
+   ]
+  ],
+  "en": "Perfect Hit",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    212.91299438476562,
+    293.8015441894531,
+    226.71800231933594
+   ],
+   [
+    36.01319885253906,
+    225.91299438476562,
+    90.87570190429688,
+    239.71800231933594
+   ],
+   [
+    36.1088981628418,
+    239.11099243164062,
+    124.15180969238281,
+    252.32200622558594
+   ],
+   [
+    34.95830154418945,
+    251.91299438476562,
+    299.20025634765625,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.1662902832031,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    137.7972869873047,
+    291.8940124511719
+   ]
+  ],
+  "en": "*The character’s attacks land exactly where they need to inflict the most damage.* **Expert (Perception)** The character can use their Perception Bonus for the purposes of determining Splitting, Slashing, or Crushing damage in place of their Strength bonus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    303.3919982910156,
+    69.70069885253906,
+    317.3840026855469
+   ]
+  ],
+  "en": "Precise",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    316.9129943847656,
+    211.96371459960938,
+    330.7179870605469
+   ],
+   [
+    35.55120086669922,
+    330.1109924316406,
+    155.46109008789062,
+    343.3219909667969
+   ],
+   [
+    34.95830154418945,
+    342.9129943847656,
+    287.2839660644531,
+    356.8940124511719
+   ]
+  ],
+  "en": "*The character is precise in their every attack.* **Adept (Agility, Perception)** The character suffers no penalty for Precision Strike attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    368.3919982910156,
+    94.4873046875,
+    382.3840026855469
+   ]
+  ],
+  "en": "Quick Draw",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    381.9129943847656,
+    299.1452941894531,
+    395.7179870605469
+   ],
+   [
+    36.079200744628906,
+    394.9129943847656,
+    158.2001190185547,
+    408.7179870605469
+   ],
+   [
+    35.55120086669922,
+    408.1109924316406,
+    125.03510284423828,
+    421.3219909667969
+   ],
+   [
+    34.95830154418945,
+    420.9129943847656,
+    299.2789001464844,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    185.2479705810547,
+    447.8940124511719
+   ],
+   [
+    35.507198333740234,
+    446.9129943847656,
+    300.0890197753906,
+    460.8940124511719
+   ],
+   [
+    36.45539855957031,
+    459.9129943847656,
+    299.4488220214844,
+    473.8940124511719
+   ],
+   [
+    35.832801818847656,
+    472.9129943847656,
+    169.23858642578125,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character is able to quickly ready themself for combat, drink a potion, or switch out weapons.* **Apprentice (Agility)** The character’s first Ready Weapon action in a given round does not cost an AP (except for reloads). Additionally, the character can choose to either reduce the AP cost of drinking a potion to 1 or drink a potion without provoking Attacks of Opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    498.3919982910156,
+    87.86320495605469,
+    512.3839721679688
+   ]
+  ],
+  "en": "Skirmisher",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    511.9129943847656,
+    196.47573852539062,
+    525.718017578125
+   ],
+   [
+    35.81520080566406,
+    525.1110229492188,
+    131.27210998535156,
+    538.322021484375
+   ],
+   [
+    34.95830154418945,
+    537.9130249023438,
+    299.44427490234375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    252.6251678466797,
+    564.8939819335938
+   ]
+  ],
+  "en": "*The character is able to fire on the move.* **Journeyman (Agility)** The character can make a ranged attack as a Free Action whenever they take the Dash action but at a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    576.3920288085938,
+    111.58720397949219,
+    590.3839721679688
+   ]
+  ],
+  "en": "Slash and Stash",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.7317008972168,
+    589.9130249023438,
+    250.05345153808594,
+    603.718017578125
+   ],
+   [
+    35.55120086669922,
+    603.1110229492188,
+    102.78319549560547,
+    616.322021484375
+   ],
+   [
+    35.507198333740234,
+    615.9130249023438,
+    299.055908203125,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    299.44873046875,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.6241455078125,
+    655.8939819335938
+   ],
+   [
+    36.543399810791016,
+    654.9130249023438,
+    299.806396484375,
+    668.8939819335938
+   ],
+   [
+    36.466400146484375,
+    667.9130249023438,
+    299.23443603515625,
+    681.8939819335938
+   ],
+   [
+    36.466400146484375,
+    680.9130249023438,
+    299.5940856933594,
+    694.8939819335938
+   ],
+   [
+    36.24420166015625,
+    693.9130249023438,
+    144.39620971679688,
+    707.8939819335938
+   ]
+  ],
+  "en": "*An unaware opponent and their coin are soon parted.* **Adept (Agility)** After the character deals damage to an unaware or surprised enemy, they can spend a Stamina Point to roll Subterfuge against the enemy's Observe in order to grab a random item that is on said enemy's person, such as a potion hanging off their belt or a coin pouch. The item must be within reach and not stashed anywhere that would require extensive effort to acquire, like if it were inside a backpack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    378.4912109375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Sneak Attack",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    558.6697387695312,
+    83.71800231933594
+   ],
+   [
+    314.55120849609375,
+    83.11100006103516,
+    404.0351257324219,
+    96.3219985961914
+   ],
+   [
+    313.95831298828125,
+    95.91300201416016,
+    578.5380859375,
+    109.89399719238281
+   ],
+   [
+    315.54339599609375,
+    108.91300201416016,
+    578.7299194335938,
+    122.89399719238281
+   ],
+   [
+    315.0076904296875,
+    121.91300201416016,
+    431.8277282714844,
+    135.8939971923828
+   ]
+  ],
+  "en": "*The character takes advantage of stealth to set a deadly strike.* **Apprentice (Agility)** The character adds their Stealth skill rank to the damage of successful attacks made if they were hidden from the target when they made the attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    323.9670104980469,
+    147.39199829101562,
+    379.5858459472656,
+    161.38400268554688
+   ]
+  ],
+  "en": "Assassinate",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    160.91299438476562,
+    577.69921875,
+    174.71800231933594
+   ],
+   [
+    323.815185546875,
+    174.11099243164062,
+    419.2720947265625,
+    187.32200622558594
+   ],
+   [
+    324.0242004394531,
+    187.11099243164062,
+    424.35406494140625,
+    200.32200622558594
+   ],
+   [
+    322.95831298828125,
+    199.91299438476562,
+    578.7938842773438,
+    213.8939971923828
+   ],
+   [
+    323.5072021484375,
+    212.91299438476562,
+    578.37158203125,
+    226.8939971923828
+   ],
+   [
+    324.2673034667969,
+    225.91299438476562,
+    578.7084350585938,
+    239.8939971923828
+   ],
+   [
+    324.2673034667969,
+    238.91299438476562,
+    506.2491149902344,
+    252.8939971923828
+   ]
+  ],
+  "en": "*The character learns to exploit the weaknesses in a target's armor.* **Journeyman (Agility) Requires Sneak Attack** The character can cause the bonus damage from the Sneak Attack talent to ignore any AR of the hit location they are hitting if they are attacking with a one-handed weapon that has the Exploit Weakness Weapon Quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.1672058105469,
+    264.3919982910156,
+    394.1871643066406,
+    278.3840026855469
+   ]
+  ],
+  "en": "Shadow Strike",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    277.9129943847656,
+    549.935546875,
+    291.7179870605469
+   ],
+   [
+    324.10888671875,
+    291.1109924316406,
+    394.298828125,
+    304.3219909667969
+   ],
+   [
+    324.0242004394531,
+    304.1109924316406,
+    415.6090393066406,
+    317.3219909667969
+   ],
+   [
+    323.9361877441406,
+    316.9129943847656,
+    578.2783813476562,
+    330.8940124511719
+   ],
+   [
+    324.24420166015625,
+    329.9129943847656,
+    578.6214599609375,
+    343.8940124511719
+   ],
+   [
+    324.4664001464844,
+    342.9129943847656,
+    575.58447265625,
+    356.8940124511719
+   ],
+   [
+    324.0902099609375,
+    355.9129943847656,
+    578.4291381835938,
+    369.8940124511719
+   ],
+   [
+    324.2673034667969,
+    368.9129943847656,
+    580.68603515625,
+    382.8940124511719
+   ],
+   [
+    324.24420166015625,
+    381.9129943847656,
+    578.2306518554688,
+    395.8940124511719
+   ],
+   [
+    324.2673034667969,
+    394.9129943847656,
+    512.6842041015625,
+    408.8940124511719
+   ],
+   [
+    323.9361877441406,
+    407.9129943847656,
+    578.1571655273438,
+    421.8940124511719
+   ],
+   [
+    324.24420166015625,
+    420.9129943847656,
+    578.4501342773438,
+    434.8940124511719
+   ],
+   [
+    324.4664001464844,
+    433.9129943847656,
+    379.8404541015625,
+    447.8940124511719
+   ]
+  ],
+  "en": "*The character can strike and melt back into the shadows.* **Expert (Agility) Requires Assassinate** If the character makes a successful attack while hidden, then they can attempt a Stealth test opposed by the Observe of any enemies who would reasonably be able to notice the attack. On success, or if they roll more degrees of success, they remain hidden from those enemies. If the attack is a melee attack, then the character must forgo the advantage gained from the hidden condition to benefit from this talent. If the current Turn ends and the character is in a spot where they could not reasonably remain hidden, the Hidden condition is lost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.04730224609375,
+    459.3919982910156,
+    370.4033508300781,
+    473.3840026855469
+   ]
+  ],
+  "en": "Cutthroat",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    472.9129943847656,
+    577.932861328125,
+    486.7179870605469
+   ],
+   [
+    324.1308898925781,
+    485.9129943847656,
+    485.43377685546875,
+    499.7179870605469
+   ],
+   [
+    324.10888671875,
+    499.1109924316406,
+    395.4098205566406,
+    512.322021484375
+   ],
+   [
+    324.0242004394531,
+    512.1110229492188,
+    415.6090393066406,
+    525.322021484375
+   ],
+   [
+    322.9902038574219,
+    524.9130249023438,
+    578.684326171875,
+    538.8939819335938
+   ],
+   [
+    324.4664001464844,
+    537.9130249023438,
+    578.3388671875,
+    551.8939819335938
+   ],
+   [
+    324.24420166015625,
+    550.9130249023438,
+    578.4780883789062,
+    564.8939819335938
+   ],
+   [
+    324.0076904296875,
+    563.9130249023438,
+    579.0980224609375,
+    577.8939819335938
+   ],
+   [
+    324.4554138183594,
+    576.9130249023438,
+    514.0491943359375,
+    590.8939819335938
+   ]
+  ],
+  "en": "*The character has mastered their ability to ambush a target and take advantage of their existing injuries.* **Master (Agility) Requires Assassinate** When the character deals damage after mitigation as a result of a sneak attack, they apply the Bleeding (1) condition to the target. Additionally, any damage dealt using a weapon with the Small quality against a target with the Bleeding (X) condition applies an additional Bleeding (1).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    602.3920288085938,
+    391.43646240234375,
+    616.3839721679688
+   ]
+  ],
+  "en": "Thunder Charge",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    615.9130249023438,
+    539.6287841796875,
+    629.718017578125
+   ],
+   [
+    314.815185546875,
+    629.1110229492188,
+    453.9971008300781,
+    642.322021484375
+   ],
+   [
+    313.95831298828125,
+    641.9130249023438,
+    578.294189453125,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    578.6792602539062,
+    668.8939819335938
+   ],
+   [
+    314.410400390625,
+    667.9130249023438,
+    578.5029907226562,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    578.6046142578125,
+    694.8939819335938
+   ],
+   [
+    315.0076904296875,
+    693.9130249023438,
+    580.6634521484375,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.4868774414062,
+    720.8939819335938
+   ],
+   [
+    315.4664001464844,
+    719.9130249023438,
+    389.36444091796875,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The character rushes their opponents with a wild charge.* **Journeyman (Strength, Agility)** The character can make an All Out Attack using 1 AP, instead of the usual 2, whenever they take the Dash action on their Turn. This is applicable only if their movement would bring them into melee range with someone they were not initially within melee range of at the start of their Turn. Additionally, they must move at least half their base Speed toward the target during that Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

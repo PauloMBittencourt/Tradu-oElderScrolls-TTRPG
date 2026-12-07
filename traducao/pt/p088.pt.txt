@@ -1,0 +1,68 @@
+@@ 1 titulo
+Talentos Raciais
+
+@@ 2 par
+Esta seção traz talentos exclusivos dos povos de Tamriel. Eles refletem as qualidades naturais e culturais de cada raça de homens e mer, representando seus heróis e vilões exemplares.
+
+@@ 3 par
+**Nota:** O Mestre pode liberar esses talentos naturalmente para todo o grupo ao longo da campanha, conforme marcos de experiência, ou permitir sua compra do mesmo modo que os Talentos Básicos.
+
+@@ 4 titulo
+Altmer
+
+@@ 5 titulo
+Sangue de Aldmeris
+
+@@ 6 par
+*A linhagem ininterrupta do Altmer remonta a Aldmeris e lhe concede poder.* **Adepto (Qualquer)** Recebe Poço de Poder (10) adicional e aumenta em 25% sua Resistência a Doenças.
+
+@@ 7 titulo
+Alta Linhagem
+
+@@ 8 par
+*O Altmer fortalece sua magia com a pura ascendência élfica, pois os Aldmeri foram os pais da magicka.* **Perito (Qualquer), Exige Sangue de Aldmeris** Uma vez por dia, pode meditar brevemente com a ação Conjurar Magia para recuperar imediatamente 20 Pontos de Magicka.
+
+@@ 9 titulo
+Argoniano
+
+@@ 10 titulo
+Filho da Seiva
+
+@@ 11 par
+*O sangue do pântano e a seiva das árvores tornam o Argoniano mais resistente que seus pares.* **Adepto (Qualquer)** Troca Resistência a Doenças por Imunidade a Doenças e ganha +1 permanente no Deslocamento.
+
+@@ 12 titulo
+Pele de Hist
+
+@@ 13 par
+*O Argoniano recorre à seiva de Hist armazenada nas glândulas para regenerar ferimentos.* **Perito (Qualquer), Exige Filho da Seiva** Dobra seu deslocamento de natação e ganha +30 em testes de Furtividade ou Atletismo debaixo d’água. Uma vez por Descanso Curto, também pode recuperar imediatamente PV iguais ao BRe como Ação Livre.
+
+@@ 14 titulo
+Bosmer
+
+@@ 15 titulo
+Bênção da Natureza
+
+@@ 16 par
+*A bênção de Y’ffre endurece o Bosmer contra toxinas mortais e pragas da natureza.* **Adepto (Qualquer)** Aumenta em 25% sua Resistência a Doenças e em +1 sua Resistência (Veneno).
+
+@@ 17 titulo
+Senhor da Caça
+
+@@ 18 par
+*O Bosmer se mistura ao ambiente, sumindo e surgindo entre árvores que o escondem das presas.* **Perito (Qualquer), Exige Bênção da Natureza** Uma vez por Descanso Curto, pode testar Furtividade com +20 em vegetação ou terreno natural. Se passar, fica Invisível até fazer outra ação que normalmente encerraria a condição Escondido.
+
+@@ 19 titulo
+Bretão
+
+@@ 20 titulo
+Coração de Leão
+
+@@ 21 par
+*O Bretão resiste à magia e mergulha no sangue mer para acessar mais poder.* **Adepto (Qualquer)** Ganha Poço de Poder (10) adicional e aumenta em +1 sua Resistência (Magia).
+
+@@ 22 titulo
+Pele de Dragão
+
+@@ 23 par
+*O Bretão recorre a poderes meréticos antigos, bebendo a força dos inimigos ancestrais como leite nutritivo para saciar sua sede de magia.* **Perito (Qualquer), Exige Coração de Leão** Pode gastar 1 de Vigor como parte de uma Ação Livre para ganhar Absorção de Feitiço (5) por uma rodada.

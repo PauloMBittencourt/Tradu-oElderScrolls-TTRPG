@@ -1,0 +1,65 @@
+@@ 1 titulo
+Hyper Awareness
+
+@@ 2 par
+*The character uses their extreme awareness to dominate combat.* **Master (Perception) Requires Observant** When the character passes any Combat Style or Evade skill test they can choose to take the number of degrees of success that they rolled, or take a number equal to their Observe skill rank instead.
+
+@@ 3 titulo
+Invisible
+
+@@ 4 par
+*The character is aware of every leaf and branch around them as they move and rarely make a sound or leaves a trace.* **Apprentice (Perception)** Survival tests made to track the character suffer a -20 penalty.
+
+@@ 5 titulo
+Keen Intuition
+
+@@ 6 par
+*The character has a powerful intuition developed through experience and rarely misses important details.* **Expert (Perception)** When the character passes an Observe skill test they can choose to take the number of degrees of success that they rolled or take a number equal to their Observe skill rank instead.
+
+@@ 7 titulo
+Light Sleeper
+
+@@ 8 par
+*The character is a particularly light sleeper and seems to be able to sense danger approaching.* **Apprentice (Perception)** The character always counts as being awake for the purposes of making Observe tests and determining surprise, even if asleep.
+
+@@ 9 titulo
+Danger Sense
+
+@@ 10 par
+*The character has a sixth sense that allows them to anticipate danger.* **Journeyman (Perception) Requires Light Sleeper** The character can always test Perception to avoid surprise, regardless of the circumstances.
+
+@@ 11 titulo
+Combat
+
+@@ 12 par
+Combat talents improve a character’s ability to successfully engage and triumph in a variety of combat scenarios.
+
+@@ 13 titulo
+Arms Master
+
+@@ 14 par
+*The character is skilled in the fundamentals of combat and is at home using all sorts of weapons.* **Adept (Strength, Agility)** The character never suffers the usual -20 untrained penalty for using weapons not included in one of their Combat Styles.
+
+@@ 15 titulo
+Berserker
+
+@@ 16 par
+*The character can psych themselves up into a frenzy.* **Novice (Willpower)** The character may take a Primary Action to gain the Frenzied condition. They only attack enemies as long as the condition was entered voluntarily. When the character loses the frenzied condition, they only lose 1 SP instead of the usual 2.
+
+@@ 17 titulo
+Controlled Anger
+
+@@ 18 par
+*The character’s rage burns hot one moment, and vanishes the next.* **Adept (Willpower) Requires Berserker** Once per Short Rest, the character may remove the Frenzied condition as a Free Action. They can also roll a +0 Willpower test to take control of any involuntarily applied Frenzied condition. The character no longer loses SP as part of losing the Frenzied condition, but cannot retain SP over their max SP. They also halve any skill test penalties associated with the Frenzied condition.
+
+@@ 19 titulo
+Rage-fueled Frenzy
+
+@@ 20 par
+*The character pours their pent up rage into a few frightening moments of glorious destruction.* **Adept (Willpower) Requires Berserker** The character doubles bonuses to their Strength Bonus and their Stamina Points gained from the Frenzied condition.
+
+@@ 21 titulo
+'Tis But a Scratch
+
+@@ 22 par
+*The character can channel their frenzy to ignore debilitating wounds.* **Expert (Endurance) Requires Berserker** While the character is frenzied, they double the associated bonus to their Wound Threshold and ignore any Crippled or Lost Limb/Body Conditions that they gain during this frenzy. These effects are immediately applied as normal once the character loses the Frenzied condition.

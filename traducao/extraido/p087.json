@@ -1,0 +1,764 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    95.18870544433594,
+    70.38400268554688
+   ]
+  ],
+  "en": "Power Draw",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    298.8740539550781,
+    83.71800231933594
+   ],
+   [
+    36.15290069580078,
+    82.91300201416016,
+    299.0419006347656,
+    96.71800231933594
+   ],
+   [
+    36.01319885253906,
+    95.91300201416016,
+    227.88400268554688,
+    109.71800231933594
+   ],
+   [
+    36.1088981628418,
+    109.11100006103516,
+    150.02378845214844,
+    122.3219985961914
+   ],
+   [
+    35.9031982421875,
+    121.91300201416016,
+    299.5526428222656,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    299.6485900878906,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.1468811035156,
+    161.8939971923828
+   ],
+   [
+    36.145198822021484,
+    160.91299438476562,
+    299.8349609375,
+    174.8939971923828
+   ],
+   [
+    36.277198791503906,
+    173.91299438476562,
+    299.4298095703125,
+    187.8939971923828
+   ],
+   [
+    36.543399810791016,
+    186.91299438476562,
+    298.5650329589844,
+    200.8939971923828
+   ]
+  ],
+  "en": "*The character can aim their arrows with sufficient precision and strength to potentially send their targets sprawling. They can even make the bow itself a weapon in dire situations.* **Expert (Strength, Agility)** Before making an attack with a longbow the character can choose to spend one Stamina point. If the attack hits the target and deals damage (after mitigation) the target must make a Strength test or be knocked prone. Additionally, the character may use the longbow as if it were an Unwieldy wooden quarterstaff in melee, and longbows they wield gain Exploit Weakness.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    212.39199829101562,
+    70.73149871826172,
+    226.38400268554688
+   ]
+  ],
+  "en": "Pugilist",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    225.91299438476562,
+    299.0984802246094,
+    239.71800231933594
+   ],
+   [
+    36.101200103759766,
+    238.91299438476562,
+    203.10101318359375,
+    252.71800231933594
+   ],
+   [
+    36.1088981628418,
+    252.11099243164062,
+    114.26280212402344,
+    265.3219909667969
+   ],
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.3155517578125,
+    278.8940124511719
+   ],
+   [
+    36.277198791503906,
+    277.9129943847656,
+    299.55743408203125,
+    291.8940124511719
+   ],
+   [
+    35.925201416015625,
+    290.9129943847656,
+    299.8907165527344,
+    304.8940124511719
+   ],
+   [
+    36.543399810791016,
+    303.9129943847656,
+    299.6324768066406,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    262.4811706542969,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character is skilled in the art of unarmed martial combat and can deal devastating blows to their target.* **Expert (Strength)** The character upgrades the damage die of their Natural Weapon by one step and increases the Slashing or Crushing value of Hand to Hand weapons by 1. Also, the character does not suffer the -10 penalty for performing actions that require an open hand from the Hand to Hand Weapon Quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    342.3919982910156,
+    128.103515625,
+    356.3840026855469
+   ]
+  ],
+  "en": "Red Legion Throw",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    355.9129943847656,
+    298.9366455078125,
+    369.7179870605469
+   ],
+   [
+    36.145198822021484,
+    368.9129943847656,
+    126.32209014892578,
+    382.7179870605469
+   ],
+   [
+    36.1088981628418,
+    382.1109924316406,
+    150.02378845214844,
+    395.3219909667969
+   ],
+   [
+    34.99020004272461,
+    394.9129943847656,
+    299.22344970703125,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    299.8675537109375,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.2618713378906,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    299.4843444824219,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.4565734863281,
+    460.8940124511719
+   ],
+   [
+    36.222198486328125,
+    459.9129943847656,
+    299.8470458984375,
+    473.8940124511719
+   ],
+   [
+    36.0077018737793,
+    472.9129943847656,
+    169.55758666992188,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character is skilled in the use of the javelin and knows the value of a well aimed throw.* **Expert (Strength, Agility)** When a character throws a Javelin and successfully causes damage to the target (after mitigation), the target location (either a limb or the body) is Speared. A Speared hit location is treated as crippled until the Javelin is removed, either as a Free Action inflicting the Bleeding(1) condition or as a Secondary Action requiring a strength test, which if successful removes the spear without causing further harm.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    498.9129943847656,
+    299.40057373046875,
+    512.8939819335938
+   ],
+   [
+    36.543399810791016,
+    511.9129943847656,
+    299.5987854003906,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    301.37603759765625,
+    538.8939819335938
+   ],
+   [
+    35.925201416015625,
+    537.9130249023438,
+    299.20794677734375,
+    551.8939819335938
+   ],
+   [
+    36.543399810791016,
+    550.9130249023438,
+    244.65011596679688,
+    564.8939819335938
+   ]
+  ],
+  "en": "If the Javelin is blocked instead, the shield is Speared. A speared shield requires the wielder to spend one Stamina point in order to even attempt to block with the added weight of the javelin. Removing the javelin from the shield requires the character to succeed on a Strength test as a Secondary Action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    576.3920288085938,
+    96.0287094116211,
+    590.3839721679688
+   ]
+  ],
+  "en": "Rip and Tear",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.343299865722656,
+    589.9130249023438,
+    298.9341125488281,
+    603.718017578125
+   ],
+   [
+    36.05390167236328,
+    602.9130249023438,
+    298.9759216308594,
+    616.718017578125
+   ],
+   [
+    36.05390167236328,
+    615.9130249023438,
+    186.02572631835938,
+    629.718017578125
+   ],
+   [
+    36.1088981628418,
+    629.1110229492188,
+    150.02378845214844,
+    642.322021484375
+   ],
+   [
+    35.925201416015625,
+    641.9130249023438,
+    299.3966369628906,
+    655.8939819335938
+   ],
+   [
+    35.58530044555664,
+    654.9130249023438,
+    299.1543884277344,
+    668.8939819335938
+   ],
+   [
+    36.24420166015625,
+    667.9130249023438,
+    299.2254333496094,
+    681.8939819335938
+   ],
+   [
+    36.0077018737793,
+    680.9130249023438,
+    185.67147827148438,
+    694.8939819335938
+   ]
+  ],
+  "en": "*Countless hours of training has perfected the characters technique with Hooked weapons to the point that they can use them to find weaknesses in their opponents' armor.* **Expert (Strength, Agility)** Hook Swords wielded by this character replaces the Slashing (1) quality with the Slashing quality. Additionally, the penalties inflicted by the Hooked trait are increased to -20 while the weapon is wielded by the character.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    351.7955322265625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Riposte",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    512.1177978515625,
+    83.71800231933594
+   ],
+   [
+    315.10888671875,
+    83.11100006103516,
+    385.298828125,
+    96.3219985961914
+   ],
+   [
+    313.95831298828125,
+    95.91300201416016,
+    578.4568481445312,
+    109.89399719238281
+   ],
+   [
+    315.0076904296875,
+    108.91300201416016,
+    578.6386108398438,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    578.1138916015625,
+    135.8939971923828
+   ],
+   [
+    315.25628662109375,
+    134.91299438476562,
+    360.2792663574219,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character’s reflexes are as sharp as their blade.* **Expert (Agility)** The first Counter-Attack made by this character using a weapon with the Dueling Weapon Quality does not count towards that character’s maximum number of attacks that they can make per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    160.39199829101562,
+    411.9195861816406,
+    174.38400268554688
+   ]
+  ],
+  "en": "Simple, Yet Effective",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    173.91299438476562,
+    577.6963500976562,
+    187.71800231933594
+   ],
+   [
+    315.14520263671875,
+    186.91299438476562,
+    578.0307006835938,
+    200.71800231933594
+   ],
+   [
+    315.10888671875,
+    200.11099243164062,
+    429.0238342285156,
+    213.32200622558594
+   ],
+   [
+    313.95831298828125,
+    212.91299438476562,
+    578.2852783203125,
+    226.8939971923828
+   ],
+   [
+    315.2771911621094,
+    225.91299438476562,
+    578.352783203125,
+    239.8939971923828
+   ],
+   [
+    315.25628662109375,
+    238.91299438476562,
+    349.0043029785156,
+    252.8939971923828
+   ]
+  ],
+  "en": "*The faithful broadsword shaped the empire. As the weapon of choice of Talos and their Red Legions, it has a legacy that cannot be denied.* **Expert (Strength, Agility)** The character can reroll failed Combat Style tests made with a broadsword (or broadswords, if wielding two weapons) once per test.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    264.3919982910156,
+    381.1551818847656,
+    278.3840026855469
+   ]
+  ],
+  "en": "Slinger's Wail",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    277.9129943847656,
+    578.0153198242188,
+    291.7179870605469
+   ],
+   [
+    315.0791931152344,
+    290.9129943847656,
+    507.5989990234375,
+    304.7179870605469
+   ],
+   [
+    315.10888671875,
+    304.1109924316406,
+    385.298828125,
+    317.3219909667969
+   ],
+   [
+    313.9902038574219,
+    316.9129943847656,
+    578.3282470703125,
+    330.8940124511719
+   ],
+   [
+    315.0076904296875,
+    329.9129943847656,
+    578.6242065429688,
+    343.8940124511719
+   ],
+   [
+    315.2771911621094,
+    342.9129943847656,
+    404.91619873046875,
+    356.8940124511719
+   ]
+  ],
+  "en": "*The character’s missile sings at it flies through the air; a note of imminent death inciting terror in your enemies.* **Expert (Agility)** When the character attacks with a sling while Hidden, characters who are unaware of them within the weapon’s short range must make a +0 Panic test.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    368.3919982910156,
+    382.2100524902344,
+    382.3840026855469
+   ]
+  ],
+  "en": "Staff Mastery",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    381.9129943847656,
+    577.8898315429688,
+    395.7179870605469
+   ],
+   [
+    315.10888671875,
+    395.1109924316406,
+    429.0238342285156,
+    408.3219909667969
+   ],
+   [
+    313.9902038574219,
+    407.9129943847656,
+    578.0321044921875,
+    421.8940124511719
+   ],
+   [
+    315.0076904296875,
+    420.9129943847656,
+    578.4443359375,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.3090209960938,
+    447.8940124511719
+   ],
+   [
+    315.4169006347656,
+    446.9129943847656,
+    378.5569152832031,
+    460.8940124511719
+   ]
+  ],
+  "en": "*Through long hours of training your defense with a staff is instinctive.* **Expert (Strength, Agility)** When the character takes the Defensive Stance action while wielding a quarterstaff, they can take their next defensive reaction as a Free Action. Additionally, quarterstaffs they wield gain Crushing.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    472.3919982910156,
+    365.710693359375,
+    486.3840026855469
+   ]
+  ],
+  "en": "Viper’s Eye",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    485.9129943847656,
+    577.9857788085938,
+    499.7179870605469
+   ],
+   [
+    315.14520263671875,
+    498.9129943847656,
+    479.2179260253906,
+    512.718017578125
+   ],
+   [
+    315.10888671875,
+    512.1110229492188,
+    429.0238342285156,
+    525.322021484375
+   ],
+   [
+    315.14520263671875,
+    524.9130249023438,
+    578.4608154296875,
+    538.8939819335938
+   ],
+   [
+    315.14520263671875,
+    537.9130249023438,
+    578.5484008789062,
+    551.8939819335938
+   ],
+   [
+    315.2771911621094,
+    550.9130249023438,
+    578.712890625,
+    564.8939819335938
+   ],
+   [
+    315.24530029296875,
+    563.9130249023438,
+    497.1402587890625,
+    577.8939819335938
+   ]
+  ],
+  "en": "*The character uses a spear as a tool of precision and speed instead of merely a brutish thrusting instrument.* **Expert (Strength, Agility)** Spears the character wields gain Slashing. Additionally, Precision Strikes with a spear replace Slashing with Crushing and are only made at a -10 penalty. When wielding a spear in two hands it loses Unwieldy, and its range is simply 3m.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    589.3920288085938,
+    413.19244384765625,
+    603.3839721679688
+   ]
+  ],
+  "en": "The Whirling School",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.3004150390625,
+    602.9130249023438,
+    578.1171264648438,
+    616.718017578125
+   ],
+   [
+    315.10888671875,
+    616.1110229492188,
+    385.298828125,
+    629.322021484375
+   ],
+   [
+    313.95831298828125,
+    628.9130249023438,
+    578.1895751953125,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.7958984375,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    578.17822265625,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.1298217773438,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    578.3741455078125,
+    694.8939819335938
+   ],
+   [
+    315.4554138183594,
+    693.9130249023438,
+    578.4019165039062,
+    707.8939819335938
+   ],
+   [
+    315.4554138183594,
+    706.9130249023438,
+    578.2197875976562,
+    720.8939819335938
+   ],
+   [
+    314.9142150878906,
+    719.9130249023438,
+    507.6981201171875,
+    733.8939819335938
+   ]
+  ],
+  "en": "*By practice, the character has mastered the bola and its various uses.* **Expert (Agility)** The character can use a bola to make a special Precision Strike to attempt to wrap the bola around either the target's neck or their legs. Upon a successful hit, if the attack is against the neck, the target loses 1 SP per round (does not stack). If the attack is against the legs, then the target gains the immobilized condition. Either effect ends when the bola is removed, which can be attempted by the target or a character within 1m as a Primary Action by making a +0 Strength test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ }
+]

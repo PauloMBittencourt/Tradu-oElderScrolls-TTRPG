@@ -1,0 +1,727 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    347.9530029296875,
+    320.2599182128906,
+    354.6029968261719,
+    332.2698974609375
+   ]
+  ],
+  "en": "**X**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    393.5120849609375,
+    320.2599182128906,
+    522.2020263671875,
+    332.2698974609375
+   ]
+  ],
+  "en": "**Maximum Message Complexity**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    366.9986877441406,
+    335.6841735839844,
+    419.897705078125,
+    348.3941955566406
+   ]
+  ],
+  "en": "A single word",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    366.9986877441406,
+    350.93408203125,
+    433.1186828613281,
+    363.64410400390625
+   ]
+  ],
+  "en": "A short sentence.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    366.9986877441406,
+    366.1839904785156,
+    426.3686828613281,
+    378.8940124511719
+   ]
+  ],
+  "en": "A full sentence.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    367.4266052246094,
+    381.43389892578125,
+    446.93560791015625,
+    394.1439208984375
+   ]
+  ],
+  "en": "Up to five sentences.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    366.9986877441406,
+    396.68377685546875,
+    518.0667724609375,
+    409.393798828125
+   ]
+  ],
+  "en": "As many words as the character desires.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    367.49261474609375,
+    411.9336853027344,
+    396.8126220703125,
+    424.6437072753906
+   ]
+  ],
+  "en": "Images.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    367.54541015625,
+    427.18359375,
+    489.6753845214844,
+    439.89361572265625
+   ]
+  ],
+  "en": "Complex feelings and concepts.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    57.111000061035156,
+    116.03380584716797,
+    70.3219985961914
+   ],
+   [
+    35.507198333740234,
+    69.91300201416016,
+    299.4387512207031,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.2352600097656,
+    96.89399719238281
+   ],
+   [
+    36.45539855957031,
+    95.91300201416016,
+    192.5124053955078,
+    109.89399719238281
+   ]
+  ],
+  "en": "**Silver-Scarred (X)** Any damage inflicted on a character with this trait after mitigation by an attack from a silver weapon is increased by X before calculating the effects of the damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    122.11100006103516,
+    71.4738998413086,
+    135.32200622558594
+   ],
+   [
+    36.11220169067383,
+    134.91299438476562,
+    298.94866943359375,
+    148.8939971923828
+   ],
+   [
+    36.26729965209961,
+    147.91299438476562,
+    299.2218017578125,
+    161.8939971923828
+   ],
+   [
+    36.0077018737793,
+    160.91299438476562,
+    299.4466857910156,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    235.12525939941406,
+    187.8939971923828
+   ]
+  ],
+  "en": "**Skeletal** Characters with this trait have purely skeletal forms. Attempts to hit them with ranged weapons suffer a -20 penalty. Characters with this trait also automatically gain the Undead trait as well and are immune to the Burning (X) condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    200.11099243164062,
+    129.30091857910156,
+    213.32200622558594
+   ],
+   [
+    36.11220169067383,
+    212.91299438476562,
+    299.0829772949219,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    299.2283935546875,
+    239.8939971923828
+   ],
+   [
+    36.299198150634766,
+    238.91299438476562,
+    299.12042236328125,
+    252.8939971923828
+   ],
+   [
+    35.832801818847656,
+    251.91299438476562,
+    300.2206726074219,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    291.3330383300781,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Spell Absorption (X)** Characters with this trait absorb a portion of the magic directed at them to fuel their own magicka reserves. Whenever magic from another source/character affects them, roll a d10. If the value is less than or equal to X, the magic has no effect on them; instead, they regain missing MP up to the cost of the magic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    290.9129943847656,
+    299.8826599121094,
+    304.8940124511719
+   ],
+   [
+    36.543399810791016,
+    303.9129943847656,
+    299.1771545410156,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    178.71730041503906,
+    330.8940124511719
+   ]
+  ],
+  "en": "If a character with this trait would be affected by the Reflect spell, then the effects of each should be resolved in the reverse order to which they were applied.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    342.9129943847656,
+    299.4345397949219,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.1573486328125,
+    369.8940124511719
+   ],
+   [
+    36.45539855957031,
+    368.9129943847656,
+    299.1353759765625,
+    382.8940124511719
+   ],
+   [
+    35.925201416015625,
+    381.9129943847656,
+    299.61651611328125,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    101.10020446777344,
+    408.8940124511719
+   ]
+  ],
+  "en": "For example, if a character with this trait has the Reflect spell effect applied to them after this trait is applied, then when the character is affected by another spell effect they would resolve Reflect against that effect first, then Spell Aborption if the effect is not reflected.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    421.1109924316406,
+    89.23890686035156,
+    434.3219909667969
+   ],
+   [
+    35.507198333740234,
+    433.9129943847656,
+    299.4666748046875,
+    447.8940124511719
+   ],
+   [
+    36.277198791503906,
+    446.9129943847656,
+    299.220703125,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    299.340087890625,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    299.6353759765625,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    264.7449951171875,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Strong Jaws** A Bite attack made by this character that deals damage automatically starts a Grapple test. The test to contest this Grapple is made against the original test made by the attacker. If the target Counter Attacks againt a Bite attack, the Counter Attack ignores the creature’s AR and Natural Toughness trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    512.1110229492188,
+    112.5259017944336,
+    525.322021484375
+   ],
+   [
+    36.11220169067383,
+    524.9130249023438,
+    299.8206787109375,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    298.6042175292969,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Stunted Magicka** Characters with this trait do not regenerate magicka naturally and halve the benefits (round down) gained from Spell Restraint.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    564.1110229492188,
+    87.80890655517578,
+    577.322021484375
+   ],
+   [
+    34.95830154418945,
+    576.9130249023438,
+    299.61053466796875,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    299.70733642578125,
+    603.8939819335938
+   ],
+   [
+    36.45539855957031,
+    602.9130249023438,
+    139.03919982910156,
+    616.8939819335938
+   ],
+   [
+    36.471900939941406,
+    616.1110229492188,
+    108.3998031616211,
+    629.322021484375
+   ],
+   [
+    35.507198333740234,
+    628.9130249023438,
+    299.4678955078125,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.9188232421875,
+    655.8939819335938
+   ],
+   [
+    36.277198791503906,
+    654.9130249023438,
+    221.37420654296875,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Summoned** This creature or item has been conjured from another plane of existence. Upon its death or destruction, it returns to where it came from immediately. **Sun-Scarred (X)** Any damage inflicted on a character with this trait after mitigation by an attack that counts as sunlight is increased by X before calculating the effects of the damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    680.9130249023438,
+    300.0938720703125,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    299.4561767578125,
+    707.8939819335938
+   ],
+   [
+    36.145198822021484,
+    706.9130249023438,
+    298.9700012207031,
+    720.8939819335938
+   ],
+   [
+    36.24420166015625,
+    719.9130249023438,
+    298.78936767578125,
+    733.8939819335938
+   ]
+  ],
+  "en": "If this character is exposed to normal sunlight they lose 1 SP each hour. Cloud cover or other such weather halves the rate of SP loss. The character must spend an hour in a dark place before they can remove levels of fatigue/regain SP lost in this manner.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    57.111000061035156,
+    357.7889099121094,
+    70.3219985961914
+   ],
+   [
+    313.95831298828125,
+    69.91300201416016,
+    479.8811950683594,
+    83.89399719238281
+   ]
+  ],
+  "en": "**Swimmer** The character’s Swim Speed is doubled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    96.11100006103516,
+    375.77276611328125,
+    109.3219985961914
+   ],
+   [
+    315.1122131347656,
+    108.91300201416016,
+    578.4649047851562,
+    122.89399719238281
+   ],
+   [
+    315.25628662109375,
+    121.91300201416016,
+    578.4476318359375,
+    135.8939971923828
+   ],
+   [
+    315.2771911621094,
+    134.91299438476562,
+    578.5501708984375,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    580.5296020507812,
+    161.8939971923828
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    577.9775390625,
+    174.8939971923828
+   ],
+   [
+    315.2771911621094,
+    173.91299438476562,
+    575.259033203125,
+    187.8939971923828
+   ]
+  ],
+  "en": "**Telepathy (X)** Characters with this trait can communicate with others telepathically. They are capable of “broadcasting” thoughts to a maximum number of characters equal to their WB within a number of meters equal to one hundred times their WB. They must have line of sight to the character to whom they are broadcasting, unless the target character has this trait as well.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    199.91299438476562,
+    578.1334838867188,
+    213.8939971923828
+   ],
+   [
+    314.5072021484375,
+    212.91299438476562,
+    578.4338989257812,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.1005859375,
+    239.8939971923828
+   ],
+   [
+    313.9902038574219,
+    238.91299438476562,
+    542.315185546875,
+    252.8939971923828
+   ]
+  ],
+  "en": "Characters with this trait can make a Perception test as a Free Action to attempt to locate other characters with this trait within their broadcast range, though this test can be opposed by a Willpower test if a character wishes to remain hidden.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    264.9129943847656,
+    578.1798095703125,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    436.8481750488281,
+    291.8940124511719
+   ]
+  ],
+  "en": "The strength X of this trait determines the complexity of the thoughts they can broadcast.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    401.5960998535156,
+    304.1109924316406,
+    488.6709899902344,
+    317.3219909667969
+   ]
+  ],
+  "en": "**Telepathic Strength**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    446.9129943847656,
+    531.107177734375,
+    460.8940124511719
+   ]
+  ],
+  "en": "This trait can stack by adding together values of X.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.2508850097656,
+    473.1109924316406,
+    365.9289245605469,
+    486.3219909667969
+   ],
+   [
+    314.9361877441406,
+    485.9129943847656,
+    436.78204345703125,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Thick Skull** Immune to Stun and Dazed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4422912597656,
+    512.1110229492188,
+    365.4052734375,
+    525.322021484375
+   ],
+   [
+    313.95831298828125,
+    524.9130249023438,
+    578.5235595703125,
+    538.8939819335938
+   ],
+   [
+    315.2221984863281,
+    537.9130249023438,
+    578.5802001953125,
+    551.8939819335938
+   ],
+   [
+    315.1122131347656,
+    550.9130249023438,
+    402.2641296386719,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Vicious (X)** The creature treats their SB as being X for the purposes of resolving damage. This does not effect the character's Strength Characteristic Score.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

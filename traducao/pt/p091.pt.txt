@@ -1,0 +1,50 @@
+@@ 1 titulo
+Falmer
+
+@@ 2 titulo
+Nascido do Gelo
+
+@@ 3 par
+*Os Falmer, ou Elfos da Neve, eram muito ligados ao frio, mais até que os Nórdicos e os Atmorianos que os precederam.* **Adepto (Qualquer)** Aumenta sua Resistência (Gelo) em 1. Seus encantamentos e feitiços de Gelo também aumentam em 1 os efeitos baseados em gelo.
+
+@@ 4 titulo
+Legado do Príncipe da Neve
+
+@@ 5 par
+*O Príncipe da Neve é a última grande lenda falmer. Conjurou uma nevasca e liderou uma grande batalha contra os Nórdicos. Seu povo perdeu, mas ele cumpriu a promessa de que muitos Nórdicos morreriam naquele dia.* **Perito (Qualquer), Exige Nascido do Gelo** Uma vez por Descanso Longo, pode gastar 1 Ponto de Vigor como Ação Livre para criar em torno de si uma pequena nevasca: um Manto de Gelo de nível 3 por três Rodadas. Num ritual durante um Descanso Longo, também pode gastar 100 drakes em materiais e 100 PM para invocar uma nevasca na região imediata, em qualquer clima. Ela é mágica e impõe -20 em testes que dependam da visão, inclusive combate. Falmer são imunes a todos os seus efeitos. Dura 1d12 + bônus de Personalidade horas, roladas em segredo pelo Mestre.
+
+@@ 6 titulo
+Maormer
+
+@@ 7 titulo
+Pele Cintilante
+
+@@ 8 par
+*A pele do Maormer cintila e muda de cor sozinha, adaptando-se ao ambiente.* **Adepto (Qualquer)** Aumenta Poço de Poder em +10 e soma +10 ao bônus de Furtividade de Pele de Camaleão.
+
+@@ 9 titulo
+Feiticeiro das Serpentes
+
+@@ 10 par
+*O Maormer cria elos mentais com serpentes. Magias antigas e grandes magos subjugam serpentes marinhas aos nobres; para um aventureiro, qualquer cobra serve de companheira.* **Perito (Qualquer), Exige Pele Cintilante** Durante um Descanso Longo, pode gastar 50 drakes em ingredientes e 30 PM num ritual para tentar vincular permanentemente uma serpente ou criatura semelhante. Ao fim, ambos fazem um teste resistido de Vontade; o Maormer ganha um Grau de Sucesso extra por cada 30 PM gastos além dos primeiros 30. Se vencer, vincula a serpente à sua vontade, fundindo as mentes. Ela fica sob seu controle e ganha Vinculado. O Maormer ganha Elo Mental (1) e controle direto da cobra.
+
+@@ 11 titulo
+Sload
+
+@@ 12 titulo
+Inchaço Funesto
+
+@@ 13 par
+*O Sload está inchado de Magicka. E gordura. Muita gordura.* **Adepto (Qualquer)** Aumenta Poço de Poder em 10 e seu máximo de PV em 3.
+
+@@ 14 titulo
+Planejamento Meticuloso
+
+@@ 15 par
+*Os Sload não têm palavra para “aventura”. A expressão mais próxima significa “desastre trágico”.* **Perito (Qualquer), Exige Inchaço Funesto** Num Descanso Longo, pode se preparar rolando tantos d100 quanto seu bônus de Inteligência. Anote os resultados. Antes de uma rolagem, pode substituir o resultado de qualquer teste seu, de seu alvo ou de seu atacante por um desses números. Risque cada número usado: ele só volta ao gerar uma nova lista. Os números duram até que use todos ou passe outro Descanso Longo planejando e gerando novos resultados.
+
+@@ 16 par
+*“Os Sload são um povo sem deuses, talvez o mais odiado de Tamriel. E os Sload Marinhos são piores! Usam magia depravada e há muito cobiçam as Ilhas do Solstício. Acreditam que um dia foram deles. Saqueiam, espalham pragas. São horríveis!”*
+
+@@ 17 centro
+*— Valsirenn*

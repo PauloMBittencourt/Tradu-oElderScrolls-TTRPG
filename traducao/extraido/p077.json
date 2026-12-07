@@ -1,0 +1,828 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    56.391998291015625,
+    98.98330688476562,
+    70.38400268554688
+   ]
+  ],
+  "en": "Tricky Fighter",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    299.1299133300781,
+    83.71800231933594
+   ],
+   [
+    36.1088981628418,
+    83.11100006103516,
+    184.2117919921875,
+    96.3219985961914
+   ],
+   [
+    34.99020004272461,
+    95.91300201416016,
+    299.62249755859375,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.8616638183594,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    299.36932373046875,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    148.3771209716797,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character uses deceit and trickery to their advantage in combat.* **Expert (Intelligence, Personality)** When the character passes a Combat Style skill test made against an opponent in melee range they can choose to take the number of degrees of success that they rolled, or take a number equal to their Deceive skill rank.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    160.39199829101562,
+    101.10470581054688,
+    174.38400268554688
+   ]
+  ],
+  "en": "Rapid Reload",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    173.91299438476562,
+    273.0687255859375,
+    187.71800231933594
+   ],
+   [
+    35.81520080566406,
+    187.11099243164062,
+    131.27210998535156,
+    200.32200622558594
+   ],
+   [
+    34.95830154418945,
+    199.91299438476562,
+    299.0528869628906,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    256.65997314453125,
+    226.8939971923828
+   ]
+  ],
+  "en": "*The character is able to quickly reload to take a second shot.* **Journeyman (Agility)** The character reduces the Reload quality of any ranged weapons they wield by 1 (to a minimum of 0, a Free Action).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    238.39199829101562,
+    83.33649444580078,
+    252.38400268554688
+   ]
+  ],
+  "en": "Teamwork",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    251.91299438476562,
+    288.2366638183594,
+    265.7179870605469
+   ],
+   [
+    36.07590103149414,
+    265.1109924316406,
+    125.05380249023438,
+    278.3219909667969
+   ],
+   [
+    34.95830154418945,
+    277.9129943847656,
+    299.3982849121094,
+    291.8940124511719
+   ],
+   [
+    36.11220169067383,
+    290.9129943847656,
+    299.3135070800781,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.07452392578125,
+    317.8940124511719
+   ],
+   [
+    36.222198486328125,
+    316.9129943847656,
+    205.01715087890625,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character is able to coordiante their efforts with their allies.* **Novice (Perception)** The character adds a bonus degree of success to any successful Combat Style tests made to attack or defend against opponents in melee range as long as that opponent is also within melee range of an ally who also has this talent.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.3046989440918,
+    342.3919982910156,
+    106.86469268798828,
+    356.3840026855469
+   ]
+  ],
+  "en": "Back to Back",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    355.9129943847656,
+    299.1291198730469,
+    369.7179870605469
+   ],
+   [
+    44.81520080566406,
+    369.1109924316406,
+    158.12509155273438,
+    382.3219909667969
+   ],
+   [
+    45.024200439453125,
+    382.1109924316406,
+    133.59510803222656,
+    395.3219909667969
+   ],
+   [
+    43.95830154418945,
+    394.9129943847656,
+    299.4010314941406,
+    408.8940124511719
+   ],
+   [
+    45.466400146484375,
+    407.9129943847656,
+    299.4659118652344,
+    421.8940124511719
+   ],
+   [
+    45.466400146484375,
+    420.9129943847656,
+    177.09239196777344,
+    434.8940124511719
+   ]
+  ],
+  "en": "*The character fights best with allies, each watching over the other.* **Journeyman (Perception) Requires Teamwork** The character can make an attack of opportunity whenever an enemy within their melee range makes a melee attack against an ally who also has this talent.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.16389846801758,
+    446.3919982910156,
+    123.49990844726562,
+    460.3840026855469
+   ]
+  ],
+  "en": "Unarmed Prowess",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    459.9129943847656,
+    251.45262145996094,
+    473.7179870605469
+   ],
+   [
+    35.81520080566406,
+    473.1109924316406,
+    174.99708557128906,
+    486.3219909667969
+   ],
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.37896728515625,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    71.62240600585938,
+    512.8939819335938
+   ]
+  ],
+  "en": "*The character is a master of attacking while unarmed.* **Journeyman (Strength, Agility)** The character adds their Strength bonus to their unarmed damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.16389846801758,
+    524.3920288085938,
+    138.04393005371094,
+    538.3839721679688
+   ]
+  ],
+  "en": "Unarmed Defender",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    537.9130249023438,
+    297.4004821777344,
+    551.718017578125
+   ],
+   [
+    45.1088981628418,
+    551.1110229492188,
+    159.02378845214844,
+    564.322021484375
+   ],
+   [
+    45.024200439453125,
+    564.1110229492188,
+    167.05712890625,
+    577.322021484375
+   ],
+   [
+    43.99020004272461,
+    576.9130249023438,
+    299.1771240234375,
+    590.8939819335938
+   ],
+   [
+    45.277198791503906,
+    589.9130249023438,
+    300.018798828125,
+    603.8939819335938
+   ],
+   [
+    45.466400146484375,
+    602.9130249023438,
+    299.80731201171875,
+    616.8939819335938
+   ],
+   [
+    45.466400146484375,
+    615.9130249023438,
+    182.41419982910156,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The character is a master of defending themself while unarmed.* **Expert (Strength, Agility) Requires Unarmed Prowess** While unarmed the character can attempt to parry attacks made with weapons with an equal or longer range than their own (instead of merely longer ones) if they are within their own melee range of the attacker.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.16389846801758,
+    641.3920288085938,
+    92.50390625,
+    655.3839721679688
+   ]
+  ],
+  "en": "Unrelenting",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    654.9130249023438,
+    298.9109802246094,
+    668.718017578125
+   ],
+   [
+    36.13090133666992,
+    667.9130249023438,
+    59.05490493774414,
+    681.718017578125
+   ],
+   [
+    35.81520080566406,
+    681.1110229492188,
+    139.23721313476562,
+    694.322021484375
+   ],
+   [
+    35.899898529052734,
+    693.9130249023438,
+    299.3702697753906,
+    707.8939819335938
+   ],
+   [
+    35.9031982421875,
+    706.9130249023438,
+    111.1432113647461,
+    720.8939819335938
+   ]
+  ],
+  "en": "*The character is relentless in their assault, and few foes can escape them.* **Journeyman (Strength)** Enemies within melee range of the character cannot take the Disengage action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1639099121094,
+    56.391998291015625,
+    408.4027404785156,
+    70.38400268554688
+   ]
+  ],
+  "en": "Unstoppable Might",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    578.12353515625,
+    83.71800231933594
+   ],
+   [
+    315.14520263671875,
+    82.91300201416016,
+    374.7211608886719,
+    96.71800231933594
+   ],
+   [
+    315.10888671875,
+    96.11100006103516,
+    393.2627868652344,
+    109.3219985961914
+   ],
+   [
+    313.95831298828125,
+    108.91300201416016,
+    578.3739624023438,
+    122.89399719238281
+   ],
+   [
+    315.0076904296875,
+    121.91300201416016,
+    580.4739990234375,
+    135.8939971923828
+   ],
+   [
+    314.5072021484375,
+    134.91299438476562,
+    578.1671142578125,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    578.3873901367188,
+    161.8939971923828
+   ],
+   [
+    314.9252014160156,
+    160.91299438476562,
+    578.48486328125,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.4034423828125,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    433.3050537109375,
+    200.8939971923828
+   ]
+  ],
+  "en": "*The character is capable of wielding the mightiest of weapons in only one hand.* **Expert (Strength)** The character can dual wield using hand-and-a-half weapons while still benefitting from the two-handed damage value. Additionally, the character can wield two-handed weapons in a single hand, but cannot benefit from the effects of the Dual Fighter talent while doing so. When using their weapons in either of these ways, the character cannot use those weapons to Parry or Counter-Attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    212.39199829101562,
+    356.8294982910156,
+    226.38400268554688
+   ]
+  ],
+  "en": "Wrestler",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    225.91299438476562,
+    571.3297119140625,
+    239.71800231933594
+   ],
+   [
+    314.55120849609375,
+    239.11099243164062,
+    425.5071716308594,
+    252.32200622558594
+   ],
+   [
+    313.9902038574219,
+    251.91299438476562,
+    578.25439453125,
+    265.8940124511719
+   ],
+   [
+    315.4169006347656,
+    264.9129943847656,
+    578.4176635742188,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    578.1443481445312,
+    291.8940124511719
+   ],
+   [
+    315.4664001464844,
+    290.9129943847656,
+    523.8483276367188,
+    304.8940124511719
+   ]
+  ],
+  "en": "*The character is particularly skilled at subduing their opponents.* **Adept (Strength, Agility)** When the character passes a characteristic or skill test made to grapple, restrain or entangle their opponent they can choose to take the number of degrees of success that they rolled, or take a number equal to their Combat Style skill rank.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.13800048828125,
+    312.9360046386719,
+    368.5460205078125,
+    331.2239990234375
+   ]
+  ],
+  "en": "Crafting",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    329.9129943847656,
+    580.5591430664062,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    534.5379638671875,
+    356.8940124511719
+   ]
+  ],
+  "en": "Crafting talents improve a character’s ability to create items, including those produced through the arcane crafts.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    368.3919982910156,
+    408.99658203125,
+    382.3840026855469
+   ]
+  ],
+  "en": "Alchemist (School)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    381.9129943847656,
+    578.1178588867188,
+    395.7179870605469
+   ],
+   [
+    315.05389404296875,
+    394.9129943847656,
+    441.6517639160156,
+    408.7179870605469
+   ],
+   [
+    314.55120849609375,
+    408.1109924316406,
+    426.34307861328125,
+    421.3219909667969
+   ],
+   [
+    313.95831298828125,
+    420.9129943847656,
+    578.6611938476562,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.1421508789062,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    357.836181640625,
+    460.8940124511719
+   ]
+  ],
+  "en": "*The character is particularly practiced in creating efficient potions with effects from a given school.* **Apprentice (Intelligence)** The character increases the strength of alchemical ingredients of the chosen school by 10% (round down to the nearest whole number).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    472.3919982910156,
+    409.7073974609375,
+    486.3840026855469
+   ]
+  ],
+  "en": "Manifold Enchanter",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    485.9129943847656,
+    577.6448364257812,
+    499.7179870605469
+   ],
+   [
+    315.10888671875,
+    499.1109924316406,
+    407.6067810058594,
+    512.322021484375
+   ],
+   [
+    313.95831298828125,
+    511.9129943847656,
+    578.0979614257812,
+    525.8939819335938
+   ],
+   [
+    315.0076904296875,
+    524.9130249023438,
+    521.6527099609375,
+    538.8939819335938
+   ]
+  ],
+  "en": "*The character is able to craft enchantments with more than one effect.* **Expert (Intelligence)** The character can create cast, strike, and constant enchantments with up to three effects/spells instead of just one.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    550.3920288085938,
+    421.70745849609375,
+    564.3839721679688
+   ]
+  ],
+  "en": "Procedural Enchanting",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    563.9130249023438,
+    561.5165405273438,
+    577.718017578125
+   ],
+   [
+    314.815185546875,
+    577.1110229492188,
+    432.5800476074219,
+    590.322021484375
+   ],
+   [
+    313.9902038574219,
+    589.9130249023438,
+    578.3123168945312,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.5285034179688,
+    616.8939819335938
+   ],
+   [
+    315.54339599609375,
+    615.9130249023438,
+    546.2124633789062,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The character is able to craft consistently strong enchantments.* **Journeyman (Intelligence)** When the character passes an Enchant skill test when enchanting an item, they can choose to use their rolled DoS or their Enchant skill rank as the Binding Strength of the enchantment.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    641.3920288085938,
+    400.97021484375,
+    655.3839721679688
+   ]
+  ],
+  "en": "Master Alchemist",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    654.9130249023438,
+    577.8235473632812,
+    668.718017578125
+   ],
+   [
+    315.0791931152344,
+    667.9130249023438,
+    358.6501770019531,
+    681.718017578125
+   ],
+   [
+    315.10888671875,
+    681.1110229492188,
+    408.7177734375,
+    694.322021484375
+   ],
+   [
+    313.95831298828125,
+    693.9130249023438,
+    578.2185668945312,
+    707.8939819335938
+   ],
+   [
+    315.2771911621094,
+    706.9130249023438,
+    578.7657470703125,
+    720.8939819335938
+   ],
+   [
+    315.54339599609375,
+    719.9130249023438,
+    455.67022705078125,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The character knows how to safely get the most out of any given ingredient.* **Master (Intelligence)** The character increases the strength of alchemical ingredients by 20% (stacks to 30% with Alchemist [School]) and never suffers from alchemical backfires.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ }
+]

@@ -1,0 +1,624 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    95.95549774169922,
+    70.38400268554688
+   ]
+  ],
+  "en": "Blademaster",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    278.01654052734375,
+    83.71800231933594
+   ],
+   [
+    36.1088981628418,
+    83.11100006103516,
+    150.02378845214844,
+    96.3219985961914
+   ],
+   [
+    34.95830154418945,
+    95.91300201416016,
+    299.43194580078125,
+    109.89399719238281
+   ],
+   [
+    36.543399810791016,
+    108.91300201416016,
+    299.82073974609375,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.3277587890625,
+    135.8939971923828
+   ],
+   [
+    35.58530044555664,
+    134.91299438476562,
+    299.9345703125,
+    148.8939971923828
+   ],
+   [
+    36.277198791503906,
+    147.91299438476562,
+    300.39483642578125,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character has mastered the many forms of the longsword.* **Expert (Strength, Agility)** The character knows how to leverage their strength with a longsword using the hilt of their weapon or a well placed thrust to overcome their foe’s armor. When making Combat Style (Strength) tests to wield a longsword in two hands the character may choose to replace the Slashing quality with Crushing (1).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    173.91299438476562,
+    301.5289306640625,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.0523986816406,
+    200.8939971923828
+   ],
+   [
+    36.277198791503906,
+    199.91299438476562,
+    299.9799499511719,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    299.0700378417969,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    299.826171875,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    188.8009796142578,
+    252.8939971923828
+   ]
+  ],
+  "en": "The character also knows that speed often triumphs over strength, and can take maximum advantage of quick precise blows to bring down an opponent. When making Combat Style (Agility) tests to wield a longsword in two hands the character may choose to use their Agility bonus in place of their Strength bonus for the purposes of the Slashing quality.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    264.9129943847656,
+    299.3459167480469,
+    278.8940124511719
+   ],
+   [
+    36.0077018737793,
+    277.9129943847656,
+    299.3797302246094,
+    291.8940124511719
+   ],
+   [
+    34.550201416015625,
+    290.9129943847656,
+    249.14588928222656,
+    304.8940124511719
+   ]
+  ],
+  "en": "Additionally, when the character takes a Defensive Stance action while holding a longsword in two hands they gain an additional +10 to the next parry made before their next Turn.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    316.3919982910156,
+    71.53669738769531,
+    330.3840026855469
+   ]
+  ],
+  "en": "Bruiser",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    329.9129943847656,
+    267.65557861328125,
+    343.7179870605469
+   ],
+   [
+    36.1088981628418,
+    343.1109924316406,
+    114.26280212402344,
+    356.3219909667969
+   ],
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.66815185546875,
+    369.8940124511719
+   ],
+   [
+    36.145198822021484,
+    368.9129943847656,
+    299.45318603515625,
+    382.8940124511719
+   ],
+   [
+    34.95830154418945,
+    381.9129943847656,
+    299.0738525390625,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    299.4257507324219,
+    408.8940124511719
+   ],
+   [
+    36.277198791503906,
+    407.9129943847656,
+    299.01422119140625,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.1760559082031,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    299.2889709472656,
+    447.8940124511719
+   ],
+   [
+    36.11220169067383,
+    446.9129943847656,
+    299.24249267578125,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    299.39178466796875,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    149.36819458007812,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character fights with simple, repeated, crushing blows.* **Expert (Strength)** The character increases their damage with thrown axes by their Strength bonus. This replaces the Agility bonus added by Dart Thrower, if chosen. Making throwing attacks with hand axes does not provoke attacks of opportunity, and thrown axes can be retrieved as a Free Action if the character is able to move to where the axe landed. Drawing hand axes does not provoke attacks of opportunity. Maces the character wields gain the Concussive quality, and All Out Attacks made with maces cause the target to lose one stamina if the target takes damage from the attack after mitigation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    56.391998291015625,
+    389.4833068847656,
+    70.38400268554688
+   ]
+  ],
+  "en": "Cleaver of Men",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.94287109375,
+    83.71800231933594
+   ],
+   [
+    315.10888671875,
+    83.11100006103516,
+    393.2627868652344,
+    96.3219985961914
+   ],
+   [
+    313.9902038574219,
+    95.91300201416016,
+    578.155029296875,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.5432739257812,
+    122.89399719238281
+   ],
+   [
+    314.5072021484375,
+    121.91300201416016,
+    578.1162719726562,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    578.8867797851562,
+    148.8939971923828
+   ],
+   [
+    315.2221984863281,
+    147.91299438476562,
+    578.380859375,
+    161.8939971923828
+   ],
+   [
+    315.4664001464844,
+    160.91299438476562,
+    578.4219360351562,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    542.4702758789062,
+    187.8939971923828
+   ]
+  ],
+  "en": "*The greatsword can be used to sweep through numerous opponents.* **Expert (Strength)** When wielding a greatsword this character may choose to replace the weapon’s Slashing quality with Crushing (2). When making All Out Attacks with a greatsword the character may strike one additional target within 2 meters of the original target. This only requires one attack test, and both targets defend normally. Roll damage separately for each target hit. This attack cannot win advantages. This talent can stack with Mighty Cleave.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    199.39199829101562,
+    348.7847595214844,
+    213.38400268554688
+   ]
+  ],
+  "en": "Daisho",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1958923339844,
+    212.91299438476562,
+    577.8196411132812,
+    226.71800231933594
+   ],
+   [
+    315.1903076171875,
+    225.91299438476562,
+    575.235107421875,
+    239.71800231933594
+   ],
+   [
+    315.1903076171875,
+    238.91299438476562,
+    540.8079833984375,
+    252.71800231933594
+   ],
+   [
+    315.10888671875,
+    252.11099243164062,
+    429.0238342285156,
+    265.3219909667969
+   ],
+   [
+    314.5072021484375,
+    264.9129943847656,
+    577.968505859375,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    578.265380859375,
+    291.8940124511719
+   ],
+   [
+    314.9252014160156,
+    290.9129943847656,
+    578.114501953125,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    578.2510375976562,
+    317.8940124511719
+   ],
+   [
+    313.931884765625,
+    316.9129943847656,
+    577.44189453125,
+    330.8940124511719
+   ]
+  ],
+  "en": "*Having mastered the art of Akaviri Blade-Dancing, the character has become intimately familiar with using their weapons in perfect harmony, treating them like extensions of his own limbs.* **Expert (Strength, Agility)** Any Katana Wielded in two hands increases their damage value to 1d10. Additionally, if the character is dual wielding with a Katana in one hand and a Wakizashi in the other they may use the two-handed damage value of each respective weapon(Katana 1d8; Wakizashi 1d6) instead of their one-handed damage value.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.3046875,
+    342.3919982910156,
+    451.5863342285156,
+    356.3840026855469
+   ]
+  ],
+  "en": "Death by a Thousand Cuts",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    355.9129943847656,
+    578.100830078125,
+    369.7179870605469
+   ],
+   [
+    324.05389404296875,
+    368.9129943847656,
+    428.2876892089844,
+    382.7179870605469
+   ],
+   [
+    324.10888671875,
+    382.1109924316406,
+    439.13482666015625,
+    395.3219909667969
+   ],
+   [
+    324.0242004394531,
+    395.1109924316406,
+    398.1201477050781,
+    408.3219909667969
+   ],
+   [
+    322.9902038574219,
+    407.9129943847656,
+    578.5172119140625,
+    421.8940124511719
+   ],
+   [
+    324.24420166015625,
+    420.9129943847656,
+    578.8958740234375,
+    434.8940124511719
+   ],
+   [
+    324.4554138183594,
+    433.9129943847656,
+    482.97528076171875,
+    447.8940124511719
+   ]
+  ],
+  "en": "*The character has mastered the art of slicing into their opponents with frightening accuracy.* **Master (Strength, Agility) Requires Daisho** When the character deals at least one point of damage to a target after mitigation using a Katana or a Wakizashi, they can apply the Bleeding (1) condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    459.3919982910156,
+    381.9166564941406,
+    473.3840026855469
+   ]
+  ],
+  "en": "Dart Thrower",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    472.9129943847656,
+    578.1043701171875,
+    486.7179870605469
+   ],
+   [
+    315.1308898925781,
+    485.9129943847656,
+    458.49285888671875,
+    499.7179870605469
+   ],
+   [
+    315.10888671875,
+    499.1109924316406,
+    385.298828125,
+    512.322021484375
+   ],
+   [
+    313.95831298828125,
+    511.9129943847656,
+    578.2103881835938,
+    525.8939819335938
+   ],
+   [
+    315.2771911621094,
+    524.9130249023438,
+    578.9688720703125,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    576.9221801757812,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    578.4417724609375,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.1033935546875,
+    577.8939819335938
+   ],
+   [
+    315.4554138183594,
+    576.9130249023438,
+    550.6795654296875,
+    590.8939819335938
+   ]
+  ],
+  "en": "*The character can throw two knives or darts at once and places their throws for maximum damage.* **Expert (Agility)** The character increases their damage with all thrown weapons by their Agility bonus. Additionally, whenever the character makes a ranged attack with a thrown dagger or throwing star/ dart, they may choose to make this attack at a -10 penalty and expend another thrown weapon of the same type in order to cause two hits on a successful attack instead of just one.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    602.3920288085938,
+    371.9440002441406,
+    616.3839721679688
+   ]
+  ],
+  "en": "Executioner",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    615.9130249023438,
+    564.4194946289062,
+    629.718017578125
+   ],
+   [
+    315.10888671875,
+    629.1110229492188,
+    393.2627868652344,
+    642.322021484375
+   ],
+   [
+    313.95831298828125,
+    641.9130249023438,
+    578.2351684570312,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    578.0852661132812,
+    668.8939819335938
+   ],
+   [
+    315.14520263671875,
+    667.9130249023438,
+    578.658203125,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    578.3705444335938,
+    694.8939819335938
+   ],
+   [
+    312.5107116699219,
+    693.9130249023438,
+    578.2200927734375,
+    707.8939819335938
+   ],
+   [
+    315.2771911621094,
+    706.9130249023438,
+    427.2352600097656,
+    720.8939819335938
+   ]
+  ],
+  "en": "*The character’s sweeping blows are fueled by a savage brutality.* **Expert (Strength)** The character increases the bonus from All Out Attacks to +30 and adds 1d4 to their Strength bonus for the purpose of the Splitting/Slashing quality when All Out Attacking with great axes and scimitars. Additionally, this character’s foes suffer a -20 penalty to Shock tests made because of wounds inflicted by greataxes and scimitars.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

@@ -1,0 +1,47 @@
+@@ 1 titulo
+Mestre da Lâmina
+
+@@ 2 par
+*O personagem domina as várias formas da espada longa.* **Perito (Força, Agilidade)** Sabe usar a força com o punho da arma ou uma estocada certeira para vencer armaduras. Em testes de Estilo de Combate (Força) com uma espada longa em duas mãos, pode trocar a qualidade Cortante por Esmagamento (1).
+
+@@ 3 par
+Também sabe que a velocidade muitas vezes supera a força e aproveita golpes rápidos e precisos para derrubar oponentes. Em testes de Estilo de Combate (Agilidade) com uma espada longa em duas mãos, pode usar o bônus de Agilidade no lugar do de Força para a qualidade Cortante.
+
+@@ 4 par
+Além disso, ao usar Postura Defensiva com uma espada longa em duas mãos, ganha +10 adicional no próximo aparo antes do seu próximo Turno.
+
+@@ 5 titulo
+Espancador
+
+@@ 6 par
+*O personagem luta com golpes simples, repetidos e esmagadores.* **Perito (Força)** Soma o bônus de Força ao dano de machados arremessados, substituindo o de Agilidade de Arremessador de Dardos, se escolhido. Arremessar ou sacar machadinhas não provoca ataques de oportunidade. Pode recuperar machados arremessados como Ação Livre se alcançar onde caíram. Suas maças ganham Concussiva; Ataques Totais com elas fazem o alvo perder 1 de Vigor se causarem dano após a mitigação.
+
+@@ 7 titulo
+Ceifador de Homens
+
+@@ 8 par
+*O montante varre vários oponentes num golpe.* **Perito (Força)** Com um montante, pode trocar Cortante por Esmagamento (2). Num Ataque Total, pode atingir mais um alvo a até 2 metros do primeiro. Faça um só teste de ataque; ambos se defendem normalmente. Role o dano separado para cada acerto. O ataque não ganha vantagens. Acumula com Trespassar Poderoso.
+
+@@ 9 titulo
+Daisho
+
+@@ 10 par
+*Mestre da dança de lâminas akaviri, o personagem usa suas armas em perfeita harmonia, como extensões dos próprios membros.* **Perito (Força, Agilidade)** Katanas em duas mãos causam 1d10 de dano. Ao lutar com uma katana numa mão e uma wakizashi na outra, pode usar o dano de duas mãos de cada arma (katana 1d8; wakizashi 1d6) no lugar do dano de uma mão.
+
+@@ 11 titulo
+Morte por Mil Cortes
+
+@@ 12 par
+*O personagem corta os oponentes com precisão assustadora.* **Mestre (Força, Agilidade) Exige Daisho** Ao causar ao menos 1 de dano após a mitigação com katana ou wakizashi, pode aplicar Sangrando (1).
+
+@@ 13 titulo
+Arremessador de Dardos
+
+@@ 14 par
+*O personagem arremessa duas facas ou dardos de uma vez para causar o maior dano.* **Perito (Agilidade)** Soma seu bônus de Agilidade ao dano de todas as armas arremessadas. Ao atacar à distância com adaga, estrela de arremesso ou dardo, pode sofrer -10 e gastar mais uma arma do mesmo tipo para causar dois acertos, em vez de um, se o ataque acertar.
+
+@@ 15 titulo
+Carrasco
+
+@@ 16 par
+*Uma brutalidade selvagem alimenta os golpes amplos do personagem.* **Perito (Força)** Aumenta o bônus de Ataques Totais para +30 e soma 1d4 ao bônus de Força para a qualidade Fendente/Cortante ao fazê-los com machados grandes ou cimitarras. Inimigos também sofrem -20 em testes de Choque por ferimentos causados por essas armas.

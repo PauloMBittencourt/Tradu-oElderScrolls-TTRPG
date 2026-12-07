@@ -1,0 +1,56 @@
+@@ 1 titulo
+Duelist
+
+@@ 2 par
+*The character is used to fighting one on one, where they can focus entirely on their opponent.* **Novice (Strength, Agility)** The character adds a bonus degree of success to any successful Combat Style or Evade tests made while within melee range of only one opponent.
+
+@@ 3 titulo
+Exploit Advantage
+
+@@ 4 par
+*The character is a fearsome foe in duels, taking maximum advantage of every mistake.* **Journeyman (Strength, Agility) Requires Duelist** When the character uses the Press Advantage or Overextend Opponent advantages they may choose to double the penalty/ bonus (respectively), but only as long as there are no other characters within melee range of either the character or their opponent. The effect is lost if at any time another character, friend or foe, would enter melee range of either one.
+
+@@ 5 titulo
+Champion
+
+@@ 6 par
+*The character fights best one on one, where they can take the full measure of their opponent.* **Master (Strength, Agility) Requires Duelist and Exploit Advantage** When the character passes a Combat Style or Evade skill test made while within melee range of only one opponent (and made against that opponent) they can choose to take the number of degrees of success that they rolled or take a number equal to the corresponding skill rank instead.
+
+@@ 7 par
+*Note: The Duelist talent only applies to the rolled DoS.*
+
+@@ 8 titulo
+Dual Fighter
+
+@@ 9 par
+*The character is particularly skilled at fighting with two weapons, fluidly weaving attacks and parries together.* **Master (Strength, Agility)** When wielding two weapons, the character raises the maximum number of melee attacks they are allowed to make in one round from two to three as long as they use each weapon to attack at least once.
+
+@@ 10 titulo
+Eye of Vengeance
+
+@@ 11 par
+*The character’s well aimed shots can inflict terrible wounds.* **Apprentice (Agility)** The character treats all enemy Wound Thresholds as being one lower than normal when making ranged attacks.
+
+@@ 12 par
+**Optional Rule Note: Alternate Wounds** If your group is using the alternate rules for Wounds defined in the Physical Health section in Chapter 5, replace the rules of the Eye of Vengeance talent with the following: “The character causes enemies wounded by them with a ranged weapon attack to have a -10 penalty to their shock test. This stacks with any other penalties to shock tests.”
+
+@@ 13 titulo
+Fearsome
+
+@@ 14 par
+*The character is an imposing presence in a fight, and they use this to make their enemies think twice about confronting them directly.* **Expert (Strength)** The character may use the Persuade (Strength) skill in place of the Evade skill when taking the Evade reaction against melee attacks.
+
+@@ 15 titulo
+Follow-up Strike
+
+@@ 16 par
+*The character has mastered the art of following up any attack at unexpected angles.* **Journeyman (Agility)** Whenever this character fails a Combat Style test made to attack while dual wielding, they can choose to spend a SP to make a follow-up attack with the other weapon at a -20 penalty as a Free Action.
+
+@@ 17 par
+This follow-up attack does not count towards the character's attacks per round.
+
+@@ 18 titulo
+Lightning Reflexes
+
+@@ 19 par
+*The character reacts rapidly to danger.* **Expert (Agility)** When making an initiative roll, the character can roll twice and choose the higher of the two rolls. Additionally, the character can attempt to parry ranged attacks (but not spells) at a -20.

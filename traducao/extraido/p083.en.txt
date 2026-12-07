@@ -1,0 +1,77 @@
+@@ 1 titulo
+Master of Magicka
+
+@@ 2 par
+*The character is able to recapture magicka expended when casting spells without blunting the effect of the spell itself.* **Master (Willpower) Requires Magicka Cycling or Depth of Understanding** The character can overload a spell with the overload attribute even if they restrain that spell.
+
+@@ 3 titulo
+Flow of Magicka
+
+@@ 4 par
+*The character understands the ebb and flow of the forces of magicka, and can manipulate it to disrupt other mages.* **Master (Willpower)** As a reaction to a spell cast, the character may make a -20 Mysticism skill test. If their degrees of success exceed the spell level of the spell being cast, then the effect of the spell is negated. Spell effects or magical abilities which do not have Spell Levels cannot be negated in this way.
+
+@@ 5 titulo
+Healer
+
+@@ 6 par
+*The character has learned to use restoration in order to treat the damage caused by more severe wounds.* **Adept (Willpower)** The character can make a Restoration test and spend 10 magicka to perform an hour long ritual in order to treat a wound that they or another character has so that it can begin to heal naturally.
+
+@@ 7 titulo
+Mage Guard
+
+@@ 8 par
+*The character is able to channel excess magicka to harden their defensive spells.* **Journeyman (Willpower)** The character can add a +1 bonus to the effect of a spell they cast with the Reinforce attribute. They must not restrain the spell during casting to gain this benefit.
+
+@@ 9 titulo
+Arcane Defender
+
+@@ 10 par
+*The character has mastered their magical defensive abilities and is able to use excess magicka more effectively when on the defensive.* **Master (Willpower) Requires Mage Guard** The character increases the bonus gained from the Mage Guard Talent from 1 to WB/2 (round up).
+
+@@ 11 titulo
+Methodical
+
+@@ 12 par
+*The character is most effective when given rules which they can master and learn to work within.* **Apprentice (Willpower) The character cannot take the Creative talent** The character improves their Willpower bonus by 1 for spell restraint purposes when casting conventional spells.
+
+@@ 13 titulo
+Overcharge
+
+@@ 14 par
+*The character can overcharge an elemental spell by expending extra magicka to produce a more powerful effect.* **Expert (Willpower)** The character can double the cost they pay for a spell (after spell restraint) in order to roll damage twice and use the highest when calculating that spell’s damage.
+
+@@ 15 titulo
+Pyromancer
+
+@@ 16 par
+*The character has a gift for using fire and wields it to burn their enemies to a cinder.* **Journeyman (Willpower)** Whenever the character casts a spell that deals fire damage, increase the amount dealt by 1.
+
+@@ 17 titulo
+Spell Sword
+
+@@ 18 par
+*The character is able to perform the minimum necessary motions to manipulate the forces of magicka.* **Journeyman (Willpower)** The character only needs one free hand to cast spells without penalty instead of two.
+
+@@ 19 titulo
+Thought Caster
+
+@@ 20 par
+*The character can cast a spell purely by thought.* **Master (Willpower), Requires Spell Sword** The character does not need to speak or have hands free in order to cast spells.
+
+@@ 21 titulo
+Strong Willed
+
+@@ 22 par
+*The character is able to force their will upon summoned creatures more efficiently than others, making Daedra and Spirits have a harder time resisting their summons.* **Adept (Willpower)** The character gains a bonus Degree of Success on all successful Conjuration tests.
+
+@@ 23 titulo
+Seasoned Conjurer
+
+@@ 24 par
+*The conjurer is an experienced summoner, able to bind those to their will with relative ease.* **Expert (Willpower), Requires Strong Willed** When the character succeeds on a Conjuration test, they can choose to take the number of degrees of success that they rolled or take a number equal to their Conjuration skill rank instead.
+
+@@ 25 titulo
+Unfettered Conjuration
+
+@@ 26 par
+*The conjurer has mastered the balance between magicka efficiency and control of their summons.* **Master (Willpower) Requires Strong Willed** Creatures summoned by the character do not suffer a penalty to their AP as a result of restraining the summoning spell.

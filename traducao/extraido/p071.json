@@ -1,0 +1,78 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    104.59529876708984,
+    59.1832275390625,
+    509.0865478515625,
+    102.0572280883789
+   ]
+  ],
+  "en": "Chapter 4: Talents & Traits",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    107.99516296386719,
+    121.91312408447266,
+    542.252197265625,
+    135.71812438964844
+   ]
+  ],
+  "en": "*“Like a sudden, violent snow squall that rends travelers blind and threatens to tear loose the very foundations*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    72.1438980102539,
+    134.91311645507812,
+    541.9487915039062,
+    148.71812438964844
+   ],
+   [
+    72.11090087890625,
+    147.91311645507812,
+    541.9209594726562,
+    161.71812438964844
+   ],
+   [
+    72.05259704589844,
+    160.91311645507812,
+    441.0037841796875,
+    174.71812438964844
+   ]
+  ],
+  "en": "*of the sturdiest hall, the Snow Prince did sweep into our numbers. Indeed the ice and snow did begin to swirl and churn about the Elf, as if called upon to serve his bidding. The spinning of that gleaming spear whistled a dirge to all those who would stand in the way of the Snow Prince, and our mightiest fell before him that day.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    253.8148956298828,
+    186.91311645507812,
+    355.0787353515625,
+    200.71812438964844
+   ]
+  ],
+  "en": "*“Fall of the Snow Prince”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

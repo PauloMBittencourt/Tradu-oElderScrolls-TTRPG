@@ -1,0 +1,47 @@
+@@ 1 titulo
+Taskmaster
+
+@@ 2 par
+*The character is able to summon more Daedra at the same time and keep them all in line.* **Expert (Willpower)** The character may reduce the AP required by each Mindlock trait affecting them by 1 (to a minimum of 1).
+
+@@ 3 titulo
+Master of the Hordes
+
+@@ 4 par
+*The conjurer is a master at summoning Daedra and barely needs a thought to keep most under their control.* **Master (Willpower) Requires Taskmaster** The character may reduce the AP required by each Mindlock trait affecting them by 1 (to a minimum of 0). This can apply to a maximum number of creatures summoned in this way equal to the summoners WB. A character may use this talent or Taskmaster on a summoned creature, but not both at once.
+
+@@ 5 titulo
+Trickster
+
+@@ 6 par
+*The character has learned that even the simplest of illusions can have practical, everyday applications.* **Apprentice (Willpower)** The character can use the Illusion skill in place of the Deceive skill, but each time they do so they must spend 1 magicka point.
+
+@@ 7 titulo
+Void Channeler
+
+@@ 8 par
+*The conjurer can empower their summoned Daedra.* **Expert (Willpower)** The character can spend a Stamina Point to increase all their summoned Daedra’s Natural Toughness by the Conjurer’s Willpower Bonus for one Round.
+
+@@ 9 titulo
+The Mending Tides of Oblivion
+
+@@ 10 par
+*The conjurer can harness the rippling black tides of the void to replenish their minions.* **Master (Willpower) Requires Void Channeler** All summoned daedra under the character’s control gain the Regeneration (Conjurer’s WB) trait.
+
+@@ 11 titulo
+Weapon Expertise
+
+@@ 12 par
+These talents are distinct from general combat talents, which are mostly concerned with general styles of fighting, in that they reflect an advantage that a character has when wielding a specific weapon in a particular way. They are intended to enable specific play-styles based around the unique features of a given weapon.
+
+@@ 13 titulo
+Bearded Warrior
+
+@@ 14 par
+*The character has learned to make the best of their beard. The one on the axe, of course!* **Expert (Strength, Agility)** When the character makes a melee attack with a battle axe or war axe that their opponent successfully blocks, then the character can spend a Stamina point to immediately make an opposed Strength test against the target. If the character wins, the target drops their shield to the ground. Additionally, when the character deals at least one damage after mitigation with either a battle or war axe then they may choose to move the target one meter in any direction that does not cause their distance from the character to increase.
+
+@@ 15 titulo
+Beast of Steel
+
+@@ 16 par
+*The character has mastered the fickle flail, and wields it to deadly and terrifying effect on the field.* **Expert (Strength)** When wielding a flail or great flail, the character can spend either an Action Point or a Stamina Point to build up Momentum as they begin spinning the flail. Maintaining momentum is a Free Action. For attacks made with momentum, the character rolls an additional d4 (flail) or d6 (great flail) for damage. Momentum is lost when the character takes an Action other than attacking with the flail or dashing, when an attack with momentum is blocked, or at any other time the GM deems appropriate. Additionally, flails wielded by the character gain the Concussive quality.

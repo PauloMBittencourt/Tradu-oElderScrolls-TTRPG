@@ -1,0 +1,83 @@
+@@ 1 titulo
+Combatente Ardiloso
+
+@@ 2 par
+*O personagem usa enganos e truques em combate.* **Perito (Inteligência, Personalidade)** Ao passar num teste de Estilo de Combate contra um oponente em alcance corpo a corpo, pode usar os graus de sucesso rolados ou um número igual ao seu grau em Enganação.
+
+@@ 3 titulo
+Recarga Rápida
+
+@@ 4 par
+*O personagem recarrega depressa para disparar de novo.* **Oficial (Agilidade)** Reduz em 1 a qualidade Recarga das armas à distância que usa (mínimo 0, uma Ação Livre).
+
+@@ 5 titulo
+Trabalho em Equipe
+
+@@ 6 par
+*O personagem coordena seus esforços com os aliados.* **Novato (Percepção)** Ganha um grau de sucesso adicional em testes bem-sucedidos de Estilo de Combate para atacar ou defender contra um oponente em alcance corpo a corpo, desde que esse oponente também esteja no alcance de um aliado com este talento.
+
+@@ 7 titulo
+Costas com Costas
+
+@@ 8 par
+*O personagem luta melhor com aliados, cada um protegendo o outro.* **Oficial (Percepção) Exige Trabalho em Equipe** Pode fazer um ataque de oportunidade quando um inimigo no seu alcance corpo a corpo atacar em corpo a corpo um aliado que também tenha este talento.
+
+@@ 9 titulo
+Proeza Desarmada
+
+@@ 10 par
+*O personagem domina os ataques sem armas.* **Oficial (Força, Agilidade)** Soma seu bônus de Força ao dano desarmado.
+
+@@ 11 titulo
+Defensor Desarmado
+
+@@ 12 par
+*O personagem domina a defesa sem armas.* **Perito (Força, Agilidade) Exige Proeza Desarmada** Desarmado, pode tentar aparar armas de alcance igual ou maior que o seu (em vez de apenas maior), desde que o atacante esteja no seu alcance corpo a corpo.
+
+@@ 13 titulo
+Implacável
+
+@@ 14 par
+*O personagem ataca sem trégua, e poucos escapam dele.* **Oficial (Força)** Inimigos no seu alcance corpo a corpo não podem usar a ação Desengajar.
+
+@@ 15 titulo
+Força Irrefreável
+
+@@ 16 par
+*O personagem empunha armas poderosas com uma só mão.* **Perito (Força)** Pode lutar com duas armas de mão e meia usando o dano de duas mãos. Também pode empunhar armas de duas mãos com uma só, mas sem os efeitos de Combatente de Duas Armas. Em qualquer dessas formas de uso, não pode Aparar ou Contra-Atacar com essas armas.
+
+@@ 17 titulo
+Lutador de Agarrão
+
+@@ 18 par
+*O personagem é hábil em subjugar oponentes.* **Adepto (Força, Agilidade)** Ao passar num teste de característica ou perícia para agarrar, conter ou enredar um oponente, pode usar os graus de sucesso rolados ou um número igual ao seu grau em Estilo de Combate.
+
+@@ 19 titulo
+Fabricação
+
+@@ 20 par
+Talentos de fabricação aprimoram a criação de itens, inclusive os produzidos por artes arcanas.
+
+@@ 21 titulo
+Alquimista (Escola)
+
+@@ 22 par
+*O personagem pratica a criação de poções eficazes de uma escola.* **Aprendiz (Inteligência)** Aumenta em 10% a potência dos ingredientes alquímicos da escola escolhida (arredonde para baixo até o inteiro mais próximo).
+
+@@ 23 titulo
+Encantador Múltiplo
+
+@@ 24 par
+*O personagem cria encantamentos com vários efeitos.* **Perito (Inteligência)** Pode criar encantamentos de conjuração, de golpe e constantes com até três efeitos/feitiços, em vez de um.
+
+@@ 25 titulo
+Encantamento Metódico
+
+@@ 26 par
+*O personagem cria encantamentos de potência consistente.* **Oficial (Inteligência)** Ao passar num teste de Encantamento para encantar um item, pode usar os GS rolados ou seu grau em Encantamento como a Força do Vínculo.
+
+@@ 27 titulo
+Mestre Alquimista
+
+@@ 28 par
+*O personagem sabe extrair o máximo de cada ingrediente com segurança.* **Mestre (Inteligência)** Aumenta em 20% a potência dos ingredientes alquímicos (acumula com Alquimista [Escola], chegando a 30%) e nunca sofre efeitos adversos alquímicos.

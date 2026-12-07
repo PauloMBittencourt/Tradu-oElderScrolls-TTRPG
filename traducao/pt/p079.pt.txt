@@ -1,0 +1,53 @@
+@@ 1 titulo
+Intelectuais
+
+@@ 2 par
+Talentos intelectuais concedem feitos mentais e aprimoram as capacidades do personagem em diversas atividades intelectuais.
+
+@@ 3 titulo
+Atenção aos Detalhes
+
+@@ 4 par
+*O personagem sempre examina quem está ao seu redor.* **Novato (Inteligência, Percepção)** Pode usar Investigação para resistir a tentativas de enganá-lo.
+
+@@ 5 titulo
+Negociante
+
+@@ 6 par
+*O personagem é um negociante astuto, experiente na arte do comércio.* **Adepto (Inteligência)** Ao passar num teste de Comércio, pode usar os graus de sucesso rolados ou um número igual ao seu grau nessa perícia.
+
+@@ 7 titulo
+Misturar-se
+
+@@ 8 par
+*O personagem usa o conhecimento do lugar para se misturar aos moradores.* **Novato (Inteligência)** Pode usar Conhecimento no lugar de Furtividade ao seguir alguém numa área cheia de gente.
+
+@@ 9 par
+*“Não quero ver você maltratando nenhum destes livros. Ficou claro?”*
+
+@@ 10 centro
+*— Urag gro-Shub*
+
+@@ 11 titulo
+Interrogador
+
+@@ 12 par
+*O personagem sabe arrancar informações da maioria das pessoas com facilidade.* **Aprendiz (Inteligência)** Ao passar num teste de Persuasão para interrogar alguém, pode usar os graus de sucesso rolados ou um número igual ao seu grau em Persuasão.
+
+@@ 13 titulo
+Previsão
+
+@@ 14 par
+*O personagem é um guerreiro astuto, capaz de prever o perigo e a melhor resposta.* **Oficial (Inteligência)** Pode usar o bônus de Inteligência no lugar do de Agilidade ao calcular sua Iniciativa.
+
+@@ 15 titulo
+Erudito
+
+@@ 16 par
+*O personagem é um estudioso promissor, capaz de aprofundar muitos assuntos.* **Aprendiz (Inteligência)** Reduz à metade o custo básico em XP das Especializações de Conhecimento (50 em vez de 100) e pode ter o dobro da quantidade normal.
+
+@@ 17 titulo
+Estrategista
+
+@@ 18 par
+*O personagem é um comandante tático hábil e posiciona os aliados no lugar e na hora certos.* **Perito (Inteligência)** Seus aliados podem usar o resultado de iniciativa dele no lugar dos próprios ao determinar a iniciativa de combate.

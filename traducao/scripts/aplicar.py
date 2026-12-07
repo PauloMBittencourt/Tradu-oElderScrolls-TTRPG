@@ -104,10 +104,19 @@ def traduz_pagina(p, unidades, pt):
         for r in u["rects"]:
             rect[u["id"]] |= r
     feitas = [u for u in unidades if pt.get(u["id"]) and (pt[u["id"]] != u["en"] or u["tipo"] != "titulo")]  # título igual ao original fica com a fonte original
+    preservados = [rect[u["id"]] for u in unidades if u["tipo"] == "titulo" and u not in feitas]
     finos = [d["rect"] + (0, -0.5, 0, 0.5) for d in p.get_drawings() if d["rect"].height < 1.5 and d["rect"].width < 300]  # +-0.5: retângulo vazio não intersecta
     grifos = []
     for u in feitas:
         for r in u["rects"]:
+            r = pymupdf.Rect(r)
+            # As caixas de títulos consecutivos podem se sobrepor na fonte original.
+            for titulo in preservados:
+                if r.intersects(titulo):
+                    if titulo.y0 < r.y0:
+                        r.y0 = max(r.y0, titulo.y1)
+                    else:
+                        r.y1 = min(r.y1, titulo.y0)
             p.add_redact_annot(r)
             # grifo de link logo abaixo da linha
             grifos += [f for f in finos if u["tipo"] != "celula" and f.intersects(pymupdf.Rect(r) + (0, 0, 0, 3))]

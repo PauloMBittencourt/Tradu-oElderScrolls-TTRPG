@@ -1,0 +1,77 @@
+@@ 1 celula
+**X**
+
+@@ 2 celula
+**Complexidade Máxima da Mensagem**
+
+@@ 3 celula
+Uma palavra
+
+@@ 4 celula
+Uma frase curta.
+
+@@ 5 celula
+Uma frase completa.
+
+@@ 6 celula
+Até cinco frases.
+
+@@ 7 celula
+Quantas palavras quiser.
+
+@@ 8 celula
+Imagens.
+
+@@ 9 celula
+Sentimentos e conceitos complexos.
+
+@@ 10 par
+**Marcado pela Prata (X)** O dano sofrido de um ataque com arma de prata aumenta em X após a mitigação, antes de calcular seus efeitos.
+
+@@ 11 par
+**Esquelético** Tem forma puramente esquelética. Ataques de armas à distância contra ele sofrem -20. Ganha automaticamente Morto-Vivo e é imune a Em Chamas (X).
+
+@@ 12 par
+**Absorção de Feitiço (X)** Absorve parte da magia que o atinge para alimentar suas reservas. Quando for afetado por magia de outra fonte ou personagem, role 1d10. Se o resultado for menor ou igual a X, a magia não tem efeito sobre ele; em vez disso, recupera PM perdidos até o custo da magia.
+
+@@ 13 par
+Se for afetado pelo feitiço Refletir, resolva os efeitos na ordem inversa à de sua aplicação.
+
+@@ 14 par
+Por exemplo, se receber Refletir depois deste traço, ao ser afetado por outro feitiço resolve primeiro Refletir contra ele e, se não o refletir, Absorção de Feitiço.
+
+@@ 15 par
+**Mandíbulas Fortes** Um ataque de Mordida que cause dano inicia automaticamente um teste de Agarrão, resistido contra o teste original do atacante. Se o alvo Contra-Atacar uma Mordida, o Contra-Ataque ignora a AR e a Robustez Natural da criatura.
+
+@@ 16 par
+**Magicka Atrofiada** Não regenera magicka naturalmente e reduz à metade os benefícios da Contenção de Feitiços (arredonde para baixo).
+
+@@ 17 par
+**Invocado** A criatura ou item foi conjurado de outro plano. Ao morrer ou ser destruído, volta imediatamente para de onde veio. **Marcado pelo Sol (X)** O dano sofrido de um ataque que conte como luz solar aumenta em X após a mitigação, antes de calcular seus efeitos.
+
+@@ 18 par
+Sob luz solar normal, perde 1 PVg por hora. Nuvens ou clima semelhante reduzem essa perda à metade. Precisa passar uma hora num lugar escuro antes de remover níveis de fadiga ou recuperar PVg perdidos desse modo.
+
+@@ 19 par
+**Nadador** Dobra o Deslocamento de Natação.
+
+@@ 20 par
+**Telepatia (X)** Pode se comunicar mentalmente e “transmitir” pensamentos a até BVo personagens, num alcance de cem vezes BVo metros. Precisa de linha de visão até o destinatário, salvo se ele também tiver Telepatia.
+
+@@ 21 par
+Pode testar Percepção como Ação Livre para localizar outros personagens com este traço dentro do alcance de transmissão. Quem quiser permanecer oculto pode resistir com Vontade.
+
+@@ 22 par
+A força X determina a complexidade dos pensamentos transmitidos.
+
+@@ 23 centro
+**Força Telepática**
+
+@@ 24 par
+Este traço pode se acumular, somando os valores de X.
+
+@@ 25 par
+**Crânio Espesso** Imune a Atordoado e Zonzo.
+
+@@ 26 par
+**Feroz (X)** Trata seu BFo como X ao resolver dano. Não altera o Valor de Força do personagem.

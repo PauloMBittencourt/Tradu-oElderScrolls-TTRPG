@@ -1,0 +1,53 @@
+@@ 1 titulo
+Brigão
+
+@@ 2 par
+*O personagem está acostumado a brigas caóticas e tira proveito da confusão.* **Novato (Força, Agilidade)** Ganha um grau de sucesso adicional nos testes bem-sucedidos de Estilo de Combate ou Esquiva enquanto estiver no alcance corpo a corpo de dois ou mais oponentes.
+
+@@ 3 titulo
+Gladiador
+
+@@ 4 par
+*Acostumado à inferioridade numérica, o personagem se defende de vários oponentes com facilidade.* **Perito (Força, Agilidade) Exige Brigão** Se sofrer um ataque corpo a corpo enquanto estiver no alcance de pelo menos dois oponentes, pode fazer uma reação defensiva gratuita contra esse ataque, uma vez por rodada.
+
+@@ 5 titulo
+Deus da Guerra
+
+@@ 6 par
+*O personagem luta melhor cercado de inimigos, à vontade no turbilhão da batalha.* **Mestre (Força, Agilidade) Exige Brigão e Gladiador** Ao passar num teste de Estilo de Combate ou Esquiva contra um oponente, estando no alcance corpo a corpo de dois ou mais, pode usar os graus de sucesso rolados ou um número igual ao seu grau na perícia usada.
+
+@@ 7 par
+*Nota: Brigão só se aplica aos GS rolados.*
+
+@@ 8 titulo
+Atirador Exímio
+
+@@ 9 par
+*Com precisão ágil, o personagem faz do arco uma extensão da sua destreza.* **Perito (Agilidade)** Pode usar seu bônus de Agilidade no lugar do de Força para calcular o dano Fendente ou Cortante de ataques com flechas desses tipos.
+
+@@ 10 titulo
+Golpes Debilitantes
+
+@@ 11 par
+*O personagem concentra a força do golpe para estilhaçar ossos.* **Aprendiz (Força)** Em ataques corpo a corpo, trata o Limiar de Ferimento dos inimigos como um ponto menor.
+
+@@ 12 par
+**Regra Opcional: Ferimentos Alternativos** Se o grupo usa as regras alternativas de Ferimentos em Saúde Física, no Capítulo 5, substitua o efeito de Golpes Debilitantes por: “Inimigos feridos pelo personagem com um ataque de arma corpo a corpo sofrem -10 no teste de Choque. Isso se acumula com outras penalidades nesses testes.”
+
+@@ 13 titulo
+Golpe Mortal
+
+@@ 14 par
+*O personagem se entrega a um único ataque para encerrar a luta.* **Mestre (Força) Exige Golpes Debilitantes** Ao gastar Vigor num Ataque Poderoso, acrescenta ao dano três vezes os pontos gastos, até o máximo de 3 PVg para +9 de dano.
+
+@@ 15 titulo
+Baluarte Destemido
+
+@@ 16 par
+*O personagem assume a linha de frente e se empenha em proteger os aliados.* **Oficial (Força, Resistência)** Oponentes no seu alcance corpo a corpo não podem fazer ataques de oportunidade contra seus aliados.
+
+@@ 17 titulo
+Defensor
+
+@@ 18 par
+*O personagem aceita receber golpes pelos aliados.* **Oficial (Resistência, Vontade, Percepção)** Como reação de 1 PA, pode trocar de posição com um aliado a até 2 metros que seja atacado. Torna-se o novo alvo e pode Bloquear, Aparar ou Contra-Atacar por 0 PA. Nenhum dos dois gasta movimento ou provoca Ataques de Oportunidade com esse talento.

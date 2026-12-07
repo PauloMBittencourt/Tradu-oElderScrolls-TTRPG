@@ -1,0 +1,65 @@
+@@ 1 titulo
+Mighty Cleave
+
+@@ 2 par
+*The character cleaves through multiple targets in one blow.* **Expert (Strength)** While wielding a weapon in two hands the character can, as part of an All Out Attack, strike two viable targets within their melee range. Each target must be within 2 meters of one another. The character only rolls once for the attack and each defender has an opportunity to defend separately against that attack roll. Roll damage separately for each target that is hit. This attack cannot gain advantages and only counts as a single attack for the round.
+
+@@ 3 titulo
+Perfect Hit
+
+@@ 4 par
+*The character’s attacks land exactly where they need to inflict the most damage.* **Expert (Perception)** The character can use their Perception Bonus for the purposes of determining Splitting, Slashing, or Crushing damage in place of their Strength bonus.
+
+@@ 5 titulo
+Precise
+
+@@ 6 par
+*The character is precise in their every attack.* **Adept (Agility, Perception)** The character suffers no penalty for Precision Strike attacks.
+
+@@ 7 titulo
+Quick Draw
+
+@@ 8 par
+*The character is able to quickly ready themself for combat, drink a potion, or switch out weapons.* **Apprentice (Agility)** The character’s first Ready Weapon action in a given round does not cost an AP (except for reloads). Additionally, the character can choose to either reduce the AP cost of drinking a potion to 1 or drink a potion without provoking Attacks of Opportunity.
+
+@@ 9 titulo
+Skirmisher
+
+@@ 10 par
+*The character is able to fire on the move.* **Journeyman (Agility)** The character can make a ranged attack as a Free Action whenever they take the Dash action but at a -20 penalty.
+
+@@ 11 titulo
+Slash and Stash
+
+@@ 12 par
+*An unaware opponent and their coin are soon parted.* **Adept (Agility)** After the character deals damage to an unaware or surprised enemy, they can spend a Stamina Point to roll Subterfuge against the enemy's Observe in order to grab a random item that is on said enemy's person, such as a potion hanging off their belt or a coin pouch. The item must be within reach and not stashed anywhere that would require extensive effort to acquire, like if it were inside a backpack.
+
+@@ 13 titulo
+Sneak Attack
+
+@@ 14 par
+*The character takes advantage of stealth to set a deadly strike.* **Apprentice (Agility)** The character adds their Stealth skill rank to the damage of successful attacks made if they were hidden from the target when they made the attack.
+
+@@ 15 titulo
+Assassinate
+
+@@ 16 par
+*The character learns to exploit the weaknesses in a target's armor.* **Journeyman (Agility) Requires Sneak Attack** The character can cause the bonus damage from the Sneak Attack talent to ignore any AR of the hit location they are hitting if they are attacking with a one-handed weapon that has the Exploit Weakness Weapon Quality.
+
+@@ 17 titulo
+Shadow Strike
+
+@@ 18 par
+*The character can strike and melt back into the shadows.* **Expert (Agility) Requires Assassinate** If the character makes a successful attack while hidden, then they can attempt a Stealth test opposed by the Observe of any enemies who would reasonably be able to notice the attack. On success, or if they roll more degrees of success, they remain hidden from those enemies. If the attack is a melee attack, then the character must forgo the advantage gained from the hidden condition to benefit from this talent. If the current Turn ends and the character is in a spot where they could not reasonably remain hidden, the Hidden condition is lost.
+
+@@ 19 titulo
+Cutthroat
+
+@@ 20 par
+*The character has mastered their ability to ambush a target and take advantage of their existing injuries.* **Master (Agility) Requires Assassinate** When the character deals damage after mitigation as a result of a sneak attack, they apply the Bleeding (1) condition to the target. Additionally, any damage dealt using a weapon with the Small quality against a target with the Bleeding (X) condition applies an additional Bleeding (1).
+
+@@ 21 titulo
+Thunder Charge
+
+@@ 22 par
+*The character rushes their opponents with a wild charge.* **Journeyman (Strength, Agility)** The character can make an All Out Attack using 1 AP, instead of the usual 2, whenever they take the Dash action on their Turn. This is applicable only if their movement would bring them into melee range with someone they were not initially within melee range of at the start of their Turn. Additionally, they must move at least half their base Speed toward the target during that Turn.

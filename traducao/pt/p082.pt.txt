@@ -1,0 +1,71 @@
+@@ 1 titulo
+Conjuração de Feitiços
+
+@@ 2 par
+Estes talentos aprimoram a capacidade de canalizar e controlar magicka por meio de feitiços.
+
+@@ 3 titulo
+Dobrar a Realidade
+
+@@ 4 par
+*O personagem usa truques de Alteração para realizar feitos físicos difíceis.* **Oficial (Vontade)** Pode usar Alteração no lugar de Atletismo ou Acrobacia, gastando 2 Pontos de Magicka a cada uso.
+
+@@ 5 titulo
+Invocador de Lâminas
+
+@@ 6 par
+*O conjurador domina armas invocadas e canaliza sua fúria com a mesma vontade feroz que vincula seu armamento daédrico.* **Adepto (Vontade)** Pode usar o bônus de Vontade no lugar do de Força para calcular dano Cortante, Fendente ou de Esmagamento de uma Arma Vinculada invocada por Conjurar Arma.
+
+@@ 7 titulo
+Eco de Arma
+
+@@ 8 par
+*O personagem entrelaça uma arma conjurada a seus ataques.* **Perito (Vontade) Exige Invocador de Lâminas** Ao usar Conjurar Arma, pode reduzir a duração a 1 rodada e fazer a arma flutuar num espaço desocupado que veja. Pode atacar uma vez com ela no seu Turno, usando Estilo de Combate (Vontade). Isso conta para o limite de ataques por rodada. O primeiro ataque é uma Ação Livre; os seguintes com um eco de arma custam 1 PA. Imediatamente antes ou depois do ataque, pode mover a arma em qualquer direção por tantos metros quanto seu BVo.
+
+@@ 9 titulo
+Criativo
+
+@@ 10 par
+*O personagem gosta de experimentar com magia e é mais eficaz fora das regras tradicionais.* **Aprendiz (Vontade) Não pode adquirir Metódico** Aumenta em 1 seu bônus de Vontade para conter feitiços não convencionais.
+
+@@ 11 titulo
+Criomante
+
+@@ 12 par
+*O personagem prefere o frio elemental, congelando os inimigos onde estão.* **Oficial (Vontade)** Seus feitiços que causam dano de Gelo causam 1 de dano adicional.
+
+@@ 13 titulo
+Controle
+
+@@ 14 par
+*O personagem controla o gasto de magicka para limitar efeitos adversos.* **Adepto (Vontade)** Pode testar Vontade para anular um efeito adverso mágico.
+
+@@ 15 titulo
+Compreensão Profunda
+
+@@ 16 par
+*O personagem conjura sobretudo com suas reservas naturais de magicka e seu entendimento das artes mágicas.* **Perito (Inteligência)** Ganha o traço Poço de Poder (BIn × 5).
+
+@@ 17 par
+*“Embainhem suas espadas. Ponham seus escudos no chão. Não precisarão de armas nem armaduras, pois a Magicka em vocês será sua guarda e seu guia de hoje em diante.”*
+
+@@ 18 centro
+*Raminus Polus a um grupo de iniciados da Guilda dos Magos*
+
+@@ 19 titulo
+Eletromante
+
+@@ 20 par
+*O personagem tem talento com eletricidade e fulmina os inimigos com raios etéreos.* **Oficial (Vontade)** Seus feitiços que causam dano de Choque causam 1 de dano adicional.
+
+@@ 21 titulo
+Arsenal Vivo
+
+@@ 22 par
+*O conjurador afia a mente como uma lâmina e tempera o foco como aço da Forja Celeste. Com invocações mentais constantes, mantém armas e armaduras conjuradas por tempo indefinido, à custa da concentração.* **Mestre (Vontade)** Pode reduzir seus PA em 1 em vez de pagar a Manutenção em Magicka de todos os efeitos ativos de Conjurar Armadura e Conjurar Arma que afetem só a ele. Se perder a concentração — por ficar Atordoado, Zonzo, Inconsciente ou por escolha —, os efeitos terminam imediatamente, como se não tivesse pago a Manutenção.
+
+@@ 23 titulo
+Reciclar Magicka
+
+@@ 24 par
+*O personagem recupera parte da magicka usada num feitiço, mas isso pode ser arriscado...* **Perito (Vontade)** Aumenta em 2 seu bônus de Vontade para conter feitiços.

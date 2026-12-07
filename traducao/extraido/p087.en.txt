@@ -1,0 +1,62 @@
+@@ 1 titulo
+Power Draw
+
+@@ 2 par
+*The character can aim their arrows with sufficient precision and strength to potentially send their targets sprawling. They can even make the bow itself a weapon in dire situations.* **Expert (Strength, Agility)** Before making an attack with a longbow the character can choose to spend one Stamina point. If the attack hits the target and deals damage (after mitigation) the target must make a Strength test or be knocked prone. Additionally, the character may use the longbow as if it were an Unwieldy wooden quarterstaff in melee, and longbows they wield gain Exploit Weakness.
+
+@@ 3 titulo
+Pugilist
+
+@@ 4 par
+*The character is skilled in the art of unarmed martial combat and can deal devastating blows to their target.* **Expert (Strength)** The character upgrades the damage die of their Natural Weapon by one step and increases the Slashing or Crushing value of Hand to Hand weapons by 1. Also, the character does not suffer the -10 penalty for performing actions that require an open hand from the Hand to Hand Weapon Quality.
+
+@@ 5 titulo
+Red Legion Throw
+
+@@ 6 par
+*The character is skilled in the use of the javelin and knows the value of a well aimed throw.* **Expert (Strength, Agility)** When a character throws a Javelin and successfully causes damage to the target (after mitigation), the target location (either a limb or the body) is Speared. A Speared hit location is treated as crippled until the Javelin is removed, either as a Free Action inflicting the Bleeding(1) condition or as a Secondary Action requiring a strength test, which if successful removes the spear without causing further harm.
+
+@@ 7 par
+If the Javelin is blocked instead, the shield is Speared. A speared shield requires the wielder to spend one Stamina point in order to even attempt to block with the added weight of the javelin. Removing the javelin from the shield requires the character to succeed on a Strength test as a Secondary Action.
+
+@@ 8 titulo
+Rip and Tear
+
+@@ 9 par
+*Countless hours of training has perfected the characters technique with Hooked weapons to the point that they can use them to find weaknesses in their opponents' armor.* **Expert (Strength, Agility)** Hook Swords wielded by this character replaces the Slashing (1) quality with the Slashing quality. Additionally, the penalties inflicted by the Hooked trait are increased to -20 while the weapon is wielded by the character.
+
+@@ 10 titulo
+Riposte
+
+@@ 11 par
+*The character’s reflexes are as sharp as their blade.* **Expert (Agility)** The first Counter-Attack made by this character using a weapon with the Dueling Weapon Quality does not count towards that character’s maximum number of attacks that they can make per round.
+
+@@ 12 titulo
+Simple, Yet Effective
+
+@@ 13 par
+*The faithful broadsword shaped the empire. As the weapon of choice of Talos and their Red Legions, it has a legacy that cannot be denied.* **Expert (Strength, Agility)** The character can reroll failed Combat Style tests made with a broadsword (or broadswords, if wielding two weapons) once per test.
+
+@@ 14 titulo
+Slinger's Wail
+
+@@ 15 par
+*The character’s missile sings at it flies through the air; a note of imminent death inciting terror in your enemies.* **Expert (Agility)** When the character attacks with a sling while Hidden, characters who are unaware of them within the weapon’s short range must make a +0 Panic test.
+
+@@ 16 titulo
+Staff Mastery
+
+@@ 17 par
+*Through long hours of training your defense with a staff is instinctive.* **Expert (Strength, Agility)** When the character takes the Defensive Stance action while wielding a quarterstaff, they can take their next defensive reaction as a Free Action. Additionally, quarterstaffs they wield gain Crushing.
+
+@@ 18 titulo
+Viper’s Eye
+
+@@ 19 par
+*The character uses a spear as a tool of precision and speed instead of merely a brutish thrusting instrument.* **Expert (Strength, Agility)** Spears the character wields gain Slashing. Additionally, Precision Strikes with a spear replace Slashing with Crushing and are only made at a -10 penalty. When wielding a spear in two hands it loses Unwieldy, and its range is simply 3m.
+
+@@ 20 titulo
+The Whirling School
+
+@@ 21 par
+*By practice, the character has mastered the bola and its various uses.* **Expert (Agility)** The character can use a bola to make a special Precision Strike to attempt to wrap the bola around either the target's neck or their legs. Upon a successful hit, if the attack is against the neck, the target loses 1 SP per round (does not stack). If the attack is against the legs, then the target gains the immobilized condition. Either effect ends when the bola is removed, which can be attempted by the target or a character within 1m as a Primary Action by making a +0 Strength test.

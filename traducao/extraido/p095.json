@@ -1,0 +1,440 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    57.111000061035156,
+    101.88780975341797,
+    70.3219985961914
+   ],
+   [
+    36.11220169067383,
+    69.91300201416016,
+    299.4375305175781,
+    83.89399719238281
+   ],
+   [
+    36.0077018737793,
+    82.91300201416016,
+    299.1166687011719,
+    96.89399719238281
+   ],
+   [
+    36.299198150634766,
+    95.91300201416016,
+    299.8067626953125,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    207.3381805419922,
+    122.89399719238281
+   ]
+  ],
+  "en": "**Telekinesis (X)** Characters with this trait can move objects with their mind within a range of 10 * X meters. This can only be used to move fairly small objects (at most a large crate or barrel) at a speed of about 1 meter per second (6 per round).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    134.91299438476562,
+    299.1838073730469,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.37744140625,
+    161.8939971923828
+   ],
+   [
+    35.58530044555664,
+    160.91299438476562,
+    299.2879333496094,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.0817565917969,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    113.58740234375,
+    200.8939971923828
+   ]
+  ],
+  "en": "The character can also throw an object at an opponent. This is a Primary Action and a Ranged Attack, and it uses Mysticism (Willpower) for the test. Any object used in this manner counts as an improvised weapon and can only be thrown a distance of WB * 2 meters.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    213.11099243164062,
+    97.872802734375,
+    226.32200622558594
+   ],
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.2512512207031,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    110.93639373779297,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Terrifying (X)** Those who encounter this character must immediately make a Horror (X) test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    265.1109924316406,
+    81.8458023071289,
+    278.3219909667969
+   ],
+   [
+    35.93619918823242,
+    277.9129943847656,
+    175.40408325195312,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Tough (X)** Increase Wound Threshold by X.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    305.010009765625,
+    215.2327880859375,
+    317.0199890136719
+   ],
+   [
+    53.97249984741211,
+    317.8299865722656,
+    268.5205078125,
+    330.5400085449219
+   ],
+   [
+    53.91419982910156,
+    329.9129943847656,
+    269.5211486816406,
+    343.8940124511719
+   ],
+   [
+    53.707401275634766,
+    343.8299865722656,
+    268.307373046875,
+    356.5400085449219
+   ],
+   [
+    54.1859016418457,
+    356.8299865722656,
+    105.26591491699219,
+    369.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health on page 108, replace the text for the Tough trait with \"Character gains a +(10 * X) bonus to Shock Tests\".",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.932899475097656,
+    395.1109924316406,
+    70.9678955078125,
+    408.3219909667969
+   ],
+   [
+    36.11220169067383,
+    407.9129943847656,
+    299.25885009765625,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.3286437988281,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    301.5201721191406,
+    447.8940124511719
+   ],
+   [
+    36.299198150634766,
+    446.9129943847656,
+    299.28033447265625,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    299.0209045410156,
+    473.8940124511719
+   ],
+   [
+    36.0077018737793,
+    472.9129943847656,
+    298.9625244140625,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    299.43719482421875,
+    499.8940124511719
+   ],
+   [
+    36.0077018737793,
+    498.9129943847656,
+    208.5184783935547,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Undead** Characters with this trait are mere walking corpses. They do not breathe or require organs to function. They are immune to things such as disease, poison, passive wound effects, aging, fatigue, and a number of conditions including but not limited to dazed, deafened, and organ damage. Use common sense when deciding what can and cannot affect characters with this trait. The character cannot spend Stamina Points if doing so would bring their current SP to below 0.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.932899475097656,
+    525.1110229492188,
+    75.19189453125,
+    538.322021484375
+   ],
+   [
+    36.11220169067383,
+    537.9130249023438,
+    299.15399169921875,
+    551.8939819335938
+   ],
+   [
+    36.24420166015625,
+    550.9130249023438,
+    218.3491973876953,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Undying** Characters are free from most concerns of the living. They are immune to disease and the effects of aging.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.932899475097656,
+    577.1110229492188,
+    140.76182556152344,
+    590.322021484375
+   ],
+   [
+    34.95830154418945,
+    589.9130249023438,
+    299.3598937988281,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.1573791503906,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    300.1084289550781,
+    629.8939819335938
+   ],
+   [
+    36.277198791503906,
+    628.9130249023438,
+    299.0018310546875,
+    642.8939819335938
+   ],
+   [
+    36.26729965209961,
+    641.9130249023438,
+    302.7984313964844,
+    655.8939819335938
+   ],
+   [
+    36.24420166015625,
+    654.9130249023438,
+    216.7629852294922,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Unnatural Senses (*, X)** The character with this trait can perceive its surroundings using additional and/or different senses than the usual. Their Senses allow them to detect the things specified by * within range of X meters (even through solid objects). If * is “all” then their Senses have been replaced entirely, and they can simply see “normally” through solid objects up to X meters away.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.45330810546875,
+    57.111000061035156,
+    386.75628662109375,
+    70.3219985961914
+   ],
+   [
+    314.9252014160156,
+    69.91300201416016,
+    451.6870422363281,
+    83.89399719238281
+   ]
+  ],
+  "en": "**Weak Bones (X)** Reduce Wound Threshold by X.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.45330810546875,
+    96.11100006103516,
+    385.2822265625,
+    109.3219985961914
+   ],
+   [
+    315.1122131347656,
+    108.91300201416016,
+    578.8267822265625,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.4443359375,
+    135.8939971923828
+   ],
+   [
+    315.24420166015625,
+    134.91299438476562,
+    578.8483276367188,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    459.2342224121094,
+    161.8939971923828
+   ]
+  ],
+  "en": "**Weakness (*, X)** Characters with this trait are weak to a certain damage or effect type. They increase damage of * type by X after any other mitigation and suffer a -10 penalty per X to tests made to resist non-damaging effects of this type.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    173.91299438476562,
+    578.8078002929688,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    578.0415649414062,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    441.3603210449219,
+    213.8939971923828
+   ]
+  ],
+  "en": "If this trait would stack for a single damage type, instead only apply the highest value of X. Different values of * damage type are considered different traits.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    225.91299438476562,
+    580.5389404296875,
+    239.8939971923828
+   ],
+   [
+    315.2771911621094,
+    238.91299438476562,
+    578.9862060546875,
+    252.8939971923828
+   ],
+   [
+    315.1122131347656,
+    251.91299438476562,
+    578.9036254882812,
+    265.8940124511719
+   ],
+   [
+    315.24420166015625,
+    264.9129943847656,
+    459.92510986328125,
+    278.8940124511719
+   ]
+  ],
+  "en": "In cases where the character is not making the * related test, but rather a * related roll is being made against one of their Characteristics, decrease that characteristic by 10 times X for the purposes of resolving that roll.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ }
+]

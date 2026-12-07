@@ -1,0 +1,616 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.9651985168457,
+    52.93600082397461,
+    81.22920227050781,
+    71.51200103759766
+   ]
+  ],
+  "en": "Falmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    69.39199829101562,
+    89.30870056152344,
+    83.38400268554688
+   ]
+  ],
+  "en": "Born of Ice",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    82.91300201416016,
+    302.04156494140625,
+    96.71800231933594
+   ],
+   [
+    36.01319885253906,
+    95.91300201416016,
+    298.9506530761719,
+    109.71800231933594
+   ],
+   [
+    35.55120086669922,
+    109.11100006103516,
+    90.5951919555664,
+    122.3219985961914
+   ],
+   [
+    35.410400390625,
+    121.91300201416016,
+    301.4197692871094,
+    135.8939971923828
+   ],
+   [
+    35.507198333740234,
+    134.91299438476562,
+    299.4075622558594,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    276.4830627441406,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The Falmer, or Snow Elves, were dramatically attuned to the cold, more so than even the Nords, or the Atmorans that predated them.* **Adept (Any)** The Falmer increases their Resistance (Frost) trait by 1. Additionally, any Frost enchantments or spell effects created or cast by a Falmer increase their frost-based effects by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    173.39199829101562,
+    162.8195037841797,
+    187.38400268554688
+   ]
+  ],
+  "en": "Legacy of the Snow Prince",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    186.91299438476562,
+    301.92840576171875,
+    200.71800231933594
+   ],
+   [
+    35.195899963378906,
+    199.91299438476562,
+    298.9920349121094,
+    213.71800231933594
+   ],
+   [
+    35.38290023803711,
+    212.91299438476562,
+    298.95501708984375,
+    226.71800231933594
+   ],
+   [
+    36.13090133666992,
+    225.91299438476562,
+    213.37060546875,
+    239.71800231933594
+   ],
+   [
+    36.1088981628418,
+    239.11099243164062,
+    191.53668212890625,
+    252.32200622558594
+   ],
+   [
+    36.0901985168457,
+    251.91299438476562,
+    299.8377685546875,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.44427490234375,
+    278.8940124511719
+   ],
+   [
+    36.543399810791016,
+    277.9129943847656,
+    299.26922607421875,
+    291.8940124511719
+   ],
+   [
+    35.925201416015625,
+    290.9129943847656,
+    299.4027099609375,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.3152770996094,
+    317.8940124511719
+   ],
+   [
+    36.277198791503906,
+    316.9129943847656,
+    299.3080749511719,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.3415832519531,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.3961181640625,
+    356.8940124511719
+   ],
+   [
+    36.543399810791016,
+    355.9129943847656,
+    299.3795471191406,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    301.3851623535156,
+    382.8940124511719
+   ],
+   [
+    36.0077018737793,
+    381.9129943847656,
+    223.34649658203125,
+    395.8940124511719
+   ]
+  ],
+  "en": "*The legend of the Snow Prince is the last great tale of the Falmer. He conjured a great blizzard and lead a great battle against the Nords, and although the Falmer lost, he made good on his pledge that many Nords would die that fateful day.* **Expert (Any), Requires Born of Ice** Once per Long Rest, the Falmer can spend a Stamina Point as a Free Action to summon a miniaturized blizzard on themselves, which counts as a level 3 Frost Cloak that lasts for three Rounds. Additionally, as a ritual that must be performed during a Long Rest, the Falmer can use 100 drakes worth of ritual materials, and spend 100 Magicka Points to invoke a blizzard in the immediate region, no matter the climate. The blizzard is magical in nature and imposes a -20 on any tests reliant on sight (including combat). Falmer are immune to all the effects of the blizzard, which lasts for 1d12 + Personality Bonus hours, which should be rolled in secret by the GM.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.354000091552734,
+    403.9360046386719,
+    99.92200469970703,
+    422.2239990234375
+   ]
+  ],
+  "en": "Maormer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    420.3919982910156,
+    98.54320526123047,
+    434.3840026855469
+   ]
+  ],
+  "en": "Shimmerskin",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    433.9129943847656,
+    299.02398681640625,
+    447.7179870605469
+   ],
+   [
+    36.13090133666992,
+    446.9129943847656,
+    208.39971923828125,
+    460.7179870605469
+   ],
+   [
+    35.55120086669922,
+    460.1109924316406,
+    90.5951919555664,
+    473.3219909667969
+   ],
+   [
+    34.95830154418945,
+    472.9129943847656,
+    299.23431396484375,
+    486.8940124511719
+   ],
+   [
+    36.416900634765625,
+    485.9129943847656,
+    299.84490966796875,
+    499.8940124511719
+   ],
+   [
+    36.11220169067383,
+    498.9129943847656,
+    130.16221618652344,
+    512.8939819335938
+   ]
+  ],
+  "en": "*The Maormer’s flesh flickers and shifts colour involuntarily, adapting to its surroundings with a mind of its own.* **Adept (Any)** The Maormer increases their Power Well trait by +10 and gains an additional +10 to the stealth bonus gained from their Chameleon Skin trait.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    524.3920288085938,
+    119.75800323486328,
+    538.3839721679688
+   ]
+  ],
+  "en": "Serpent-Sorcerer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    537.9130249023438,
+    299.0876770019531,
+    551.718017578125
+   ],
+   [
+    36.01319885253906,
+    550.9130249023438,
+    299.8546142578125,
+    564.718017578125
+   ],
+   [
+    36.05390167236328,
+    563.9130249023438,
+    298.98687744140625,
+    577.718017578125
+   ],
+   [
+    36.1088981628418,
+    577.1110229492188,
+    201.415771484375,
+    590.322021484375
+   ],
+   [
+    34.95830154418945,
+    589.9130249023438,
+    299.3946533203125,
+    603.8939819335938
+   ],
+   [
+    35.259700775146484,
+    602.9130249023438,
+    299.4068298339844,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    301.115234375,
+    629.8939819335938
+   ],
+   [
+    35.507198333740234,
+    628.9130249023438,
+    299.5873107910156,
+    642.8939819335938
+   ],
+   [
+    36.277198791503906,
+    641.9130249023438,
+    299.2046813964844,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    299.24517822265625,
+    668.8939819335938
+   ],
+   [
+    35.91419982910156,
+    667.9130249023438,
+    299.84820556640625,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.8086242675781,
+    694.8939819335938
+   ],
+   [
+    36.277198791503906,
+    693.9130249023438,
+    299.8360595703125,
+    707.8939819335938
+   ],
+   [
+    36.24420166015625,
+    706.9130249023438,
+    299.697509765625,
+    720.8939819335938
+   ],
+   [
+    36.416900634765625,
+    719.9130249023438,
+    298.50103759765625,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The Maormer can form mental bonds with serpents. Their ancient magics and high wizards bind great sea serpents to their nobles’ will, but for an adventurer, any snake will suffice as a companion.* **Expert (Any), Requires Shimmerskin** The Maormer can, during a Long Rest, perform a ritual requiring 50 drakes of ritual ingredients, and 30 Magicka Points to attempt to permanently bind a snake or serpent-like creature to their will. At the conclusion of the ritual, the Maormer and the serpent make an Opposed Willpower test, where the Maormer scores an additional Degree of Success for every additional 30 Magicka Points spent on the ritual beyond the first 30. If the Maormer is successful, the serpent is bound to the Maormer’s will, their minds effectively fused. The serpent becomes a creature under the Maormer’s control, and gains the Bound trait. The Maormer gains the Mindlock (1) trait and has direct control of the snake.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    299.9360046386719,
+    351.6211853027344,
+    318.5119934082031
+   ]
+  ],
+  "en": "Sload",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    316.3919982910156,
+    390.71270751953125,
+    330.3840026855469
+   ]
+  ],
+  "en": "Baleful Bloating",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    329.9129943847656,
+    538.12060546875,
+    343.7179870605469
+   ],
+   [
+    314.55120849609375,
+    343.1109924316406,
+    369.59521484375,
+    356.3219909667969
+   ],
+   [
+    313.95831298828125,
+    355.9129943847656,
+    578.8446655273438,
+    369.8940124511719
+   ],
+   [
+    314.9252014160156,
+    368.9129943847656,
+    474.1063232421875,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The Sload is swollen with Magicka. And fat. Lots of fat.* **Adept (Any)** The Sload increases their Power Well trait by 10 and adds 3 Health Points to their HP maximum.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    394.3919982910156,
+    413.04217529296875,
+    408.3840026855469
+   ]
+  ],
+  "en": "Meticulous Planning",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    407.9129943847656,
+    577.8479614257812,
+    421.7179870605469
+   ],
+   [
+    315.1308898925781,
+    420.9129943847656,
+    452.18865966796875,
+    434.7179870605469
+   ],
+   [
+    315.10888671875,
+    434.1109924316406,
+    493.4496765136719,
+    447.3219909667969
+   ],
+   [
+    314.9031982421875,
+    446.9129943847656,
+    578.1854248046875,
+    460.8940124511719
+   ],
+   [
+    315.2771911621094,
+    459.9129943847656,
+    580.3572387695312,
+    473.8940124511719
+   ],
+   [
+    314.9252014160156,
+    472.9129943847656,
+    578.0450439453125,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    578.1815185546875,
+    499.8940124511719
+   ],
+   [
+    315.14520263671875,
+    498.9129943847656,
+    578.7822875976562,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.1719360351562,
+    525.8939819335938
+   ],
+   [
+    315.54339599609375,
+    524.9130249023438,
+    578.7993774414062,
+    538.8939819335938
+   ],
+   [
+    315.189208984375,
+    537.9130249023438,
+    578.8218383789062,
+    551.8939819335938
+   ],
+   [
+    314.84490966796875,
+    550.9130249023438,
+    571.6377563476562,
+    564.8939819335938
+   ]
+  ],
+  "en": "*The Sload have no word for “adventure.” The closest equivalent term translates to “tragic disaster\".* **Expert (Any), Requires Baleful Bloating** During a Long Rest, the Sload can prepare for all contingencies by rolling a number of d100s equal to their Intelligence Bonus. Record these results. Each of these numbers can be substituted out as the result of any test the Sload, the Sload’s target, or the Sload’s attacker makes before the roll is made. After a number is used, cross it off, and that number cannot be used until the sload's batch of numbers is refreshed. These numbers persist until the Sload uses all of them or until they spend another Long Rest planning and generating a new batch of numbers.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    328.7463073730469,
+    589.9130249023438,
+    526.337158203125,
+    603.718017578125
+   ],
+   [
+    333.1903076171875,
+    602.9130249023438,
+    545.0921020507812,
+    616.718017578125
+   ],
+   [
+    331.6129150390625,
+    615.9130249023438,
+    539.6317749023438,
+    629.718017578125
+   ],
+   [
+    332.6964111328125,
+    628.9130249023438,
+    557.5573120117188,
+    642.718017578125
+   ],
+   [
+    333.0791931152344,
+    641.9130249023438,
+    498.15301513671875,
+    655.718017578125
+   ]
+  ],
+  "en": "*“The Sload are a godless people, perhaps the most hated in Tamriel. And the Sea Sload are even worse! They employ depraved magic and have long coveted Summerset. They believe it once belonged to them. They pillage, release plagues. They’re horrible!”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    495.01251220703125,
+    654.9130249023438,
+    546.1826782226562,
+    668.718017578125
+   ]
+  ],
+  "en": "*–Valsirenn*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

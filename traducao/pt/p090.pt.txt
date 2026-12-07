@@ -1,0 +1,41 @@
+@@ 1 titulo
+Fúria de Malacath
+
+@@ 2 par
+*O Orsimer recorre à fúria primitiva de Malacath.* **Perito (Qualquer), Exige Wrothgariano** Aumenta em mais 2 os PV adicionais de Resiliente (total 7). Uma vez por Descanso Longo, como Ação Livre, também pode recuperar PV iguais ao BRe e, por 1 minuto, aumentar seu bônus de Força e sua Resistência (Magia) em BRe/2 (arredonde para baixo).
+
+@@ 3 titulo
+Redguard
+
+@@ 4 titulo
+Homens Superiores
+
+@@ 5 par
+*Os homens de Yokuda estão acima de trivialidades como doenças e venenos.* **Adepto (Qualquer)** Torna-se Imune a Doenças e aumenta sua Resistência (Veneno) em +1.
+
+@@ 6 titulo
+Explosão de Adrenalina
+
+@@ 7 par
+*Alguns Redguards se deleitam tanto com o combate que esquecem a agonia mortal.* **Perito (Qualquer), Exige Homens Superiores** Surto de Adrenalina passa a recuperar 2 Pontos de Vigor imediatamente e também cura 5 PV. Ignora todas as penalidades de Choque por ferimentos até o Surto de Adrenalina terminar.
+
+@@ 8 titulo
+Talentos Raciais Expandidos
+
+@@ 9 par
+Esta seção traz talentos para as raças jogáveis expandidas apresentadas em Raças Expandidas, página 43.
+
+@@ 10 titulo
+Ayleid
+
+@@ 11 titulo
+Aves de Rapina
+
+@@ 12 par
+*Os Ayleids tinham a ave como símbolo, admirando sua velocidade, natureza predatória e nobreza.* **Adepto (Qualquer)** Ganha +1 no Deslocamento e +10 no traço Poço de Poder.
+
+@@ 13 titulo
+Senhores do Niben
+
+@@ 14 par
+*Os Ayleids usavam a luz das estrelas em ataques aos antigos Nedes, até escravizá-los.* **Perito (Qualquer), Exige Aves de Rapina** Sob luz direta das estrelas, trata seu bônus de Vontade como 3 pontos maior, em vez de 2, para Fortalecido pela Luz das Estrelas. Ao usar a Ação Livre desse traço, pode escolher recuperar 15 de Magicka ou 8 PV.

@@ -1,0 +1,95 @@
+@@ 1 titulo
+Mobilidade
+
+@@ 2 par
+Talentos de mobilidade aprimoram a capacidade de se mover pelo ambiente com rapidez, eficácia e segurança, dentro e fora de combate.
+
+@@ 3 titulo
+Agilidade de Armadura
+
+@@ 4 par
+*Com treino, até guerreiros de armadura pesada se movem com graça.* **Perito (Agilidade)** Reduz as penalidades de armadura em testes de Acrobacia em (seu grau em Acrobacia - 1) × 10.
+
+@@ 5 titulo
+Golpe do Assassino
+
+@@ 6 par
+*O personagem golpeia depressa e recua.* **Oficial (Agilidade)** Se causar dano com um ataque após a mitigação, o alvo não pode fazer ataques de oportunidade contra ele naquele Turno.
+
+@@ 7 titulo
+Queda Felina
+
+@@ 8 par
+*O personagem cai de alturas surpreendentes sem se ferir.* **Aprendiz (Agilidade)** Ao calcular o dano de queda, reduza a distância em metros pelo seu bônus de Agilidade.
+
+@@ 9 titulo
+Fantasma
+
+@@ 10 par
+*O personagem se move com rapidez e silêncio.* **Perito (Agilidade)** Move-se com Deslocamento normal enquanto escondido.
+
+@@ 11 titulo
+Alvo Difícil
+
+@@ 12 par
+*O personagem se abaixa e desvia sem perder velocidade.* **Oficial (Agilidade)** Se usar Disparada e percorrer ao menos metade do Deslocamento básico, ataques à distância contra ele sofrem -20 até o início do seu próximo Turno.
+
+@@ 13 titulo
+Salto de Pé
+
+@@ 14 par
+*O personagem se põe de pé num salto fluido.* **Novato (Agilidade)** Pode se levantar de Caído sem gastar movimento nem provocar ataques de oportunidade.
+
+@@ 15 titulo
+Passo ao Lado
+
+@@ 16 par
+*O personagem atravessa uma luta caótica sem se ferir.* **Perito (Agilidade)** Reações de Esquivar contra ataques de oportunidade custam 0 PA, a menos que fracasse no teste de Esquiva.
+
+@@ 17 titulo
+Espadachim Audaz
+
+@@ 18 par
+*O personagem luta bem em situações incomuns, como pendurado, escalando ou em pisos instáveis ou escorregadios.* **Oficial (Agilidade)** Ignora os limites impostos por seus graus em Atletismo ou Acrobacia a testes de perícia de combate, exceto ao lutar debaixo d’água.
+
+@@ 19 titulo
+Agilidade Sobrenatural
+
+@@ 20 par
+*O personagem é tão rápido que desvia até de flechas.* **Adepto (Agilidade)** Se esquivar de um ataque de área, pode se mover imediatamente tantos metros quanto seu grau em Esquiva. Se sair da área afetada, não sofre dano do ataque. Esse movimento não conta para o total da rodada.
+
+@@ 21 titulo
+Resiliência
+
+@@ 22 par
+Talentos de resiliência aumentam a capacidade de sobreviver.
+
+@@ 23 titulo
+Duro de Matar
+
+@@ 24 par
+*O personagem supera os efeitos de muitos ferimentos.* **Adepto (Resistência)** Pode rolar de novo testes de Resistência fracassados para resistir ao choque de um ferimento ou evitar a morte, uma vez por teste.
+
+@@ 25 titulo
+Irrefreável
+
+@@ 26 par
+*O personagem segue em frente mesmo gravemente ferido.* **Mestre (Resistência), Exige Duro de Matar** Reduz à metade os efeitos passivos dos ferimentos.
+
+@@ 27 titulo
+Incansável
+
+@@ 28 par
+*O personagem prossegue mesmo exausto.* **Adepto (Resistência)** Reduz à metade as penalidades impostas pelos níveis de fadiga.
+
+@@ 29 titulo
+Mandíbula de Ferro
+
+@@ 30 par
+*É difícil derrubar ou deter o personagem.* **Aprendiz (Força, Resistência)** Sempre pode testar Resistência para evitar ser empurrado, derrubado ou atordoado.
+
+@@ 31 titulo
+Vontade de Ferro
+
+@@ 32 par
+*A mente do personagem é uma fortaleza contra manipulação.* **Adepto (Vontade)** Pode rolar de novo testes de Vontade fracassados contra Ilusão ou outras formas de manipulação mental ou coerção, uma vez por teste.

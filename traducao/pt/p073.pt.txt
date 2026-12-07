@@ -1,0 +1,65 @@
+@@ 1 titulo
+Atenção Extrema
+
+@@ 2 par
+*O personagem domina o combate com sua atenção extraordinária.* **Mestre (Percepção) Exige Observador** Ao passar num teste de Estilo de Combate ou Esquiva, pode usar os graus de sucesso rolados ou um número igual ao seu grau em Observação.
+
+@@ 3 titulo
+Invisível
+
+@@ 4 par
+*Atento a cada folha e galho no caminho, o personagem quase não faz barulho nem deixa rastros.* **Aprendiz (Percepção)** Testes de Sobrevivência para rastreá-lo sofrem uma penalidade de -20.
+
+@@ 5 titulo
+Intuição Aguçada
+
+@@ 6 par
+*A experiência deu ao personagem uma intuição poderosa, que raramente deixa passar detalhes importantes.* **Perito (Percepção)** Ao passar num teste de Observação, pode usar os graus de sucesso rolados ou um número igual ao seu grau nessa perícia.
+
+@@ 7 titulo
+Sono Leve
+
+@@ 8 par
+*O personagem tem sono leve e parece sentir o perigo se aproximar.* **Aprendiz (Percepção)** Sempre conta como acordado para testes de Observação e para determinar surpresa, mesmo dormindo.
+
+@@ 9 titulo
+Sentido de Perigo
+
+@@ 10 par
+*Um sexto sentido permite ao personagem antecipar o perigo.* **Oficial (Percepção) Exige Sono Leve** Sempre pode fazer um teste de Percepção para evitar surpresa, sejam quais forem as circunstâncias.
+
+@@ 11 titulo
+Combate
+
+@@ 12 par
+Talentos de combate aprimoram a capacidade de enfrentar e vencer os mais variados confrontos.
+
+@@ 13 titulo
+Mestre de Armas
+
+@@ 14 par
+*O personagem domina os fundamentos do combate e se sente à vontade com armas de todo tipo.* **Adepto (Força, Agilidade)** Nunca sofre a penalidade de -20 por usar armas sem treinamento que não façam parte de um dos seus Estilos de Combate.
+
+@@ 15 titulo
+Berserker
+
+@@ 16 par
+*O personagem consegue se lançar num frenesi.* **Novato (Vontade)** Pode usar uma Ação Principal para ganhar a condição Frenético. Se entrou nela voluntariamente, ataca apenas inimigos. Ao perder a condição, perde só 1 PVg em vez dos 2 normais.
+
+@@ 17 titulo
+Ira Controlada
+
+@@ 18 par
+*A ira do personagem arde num instante e some no seguinte.* **Adepto (Vontade) Exige Berserker** Uma vez por Descanso Curto, pode remover a condição Frenético como Ação Livre. Também pode fazer um teste de Vontade +0 para controlar um frenesi involuntário. Não perde mais PVg ao sair da condição, mas não pode manter PVg acima do máximo. Reduz à metade as penalidades em testes de perícia ligadas à condição Frenético.
+
+@@ 19 titulo
+Frenesi de Fúria
+
+@@ 20 par
+*O personagem libera a ira acumulada em momentos aterradores de destruição gloriosa.* **Adepto (Vontade) Exige Berserker** Dobra os bônus ao bônus de Força e aos Pontos de Vigor recebidos pela condição Frenético.
+
+@@ 21 titulo
+Só um Arranhão
+
+@@ 22 par
+*O personagem canaliza o frenesi para ignorar ferimentos debilitantes.* **Perito (Resistência) Exige Berserker** Enquanto Frenético, dobra o bônus ao Limiar de Ferimento e ignora condições de Membro Aleijado ou Perdido adquiridas nesse frenesi. Os efeitos se aplicam normalmente assim que perde a condição Frenético.

@@ -1,0 +1,77 @@
+@@ 1 celula
+**X**
+
+@@ 2 celula
+**Maximum Message Complexity**
+
+@@ 3 celula
+A single word
+
+@@ 4 celula
+A short sentence.
+
+@@ 5 celula
+A full sentence.
+
+@@ 6 celula
+Up to five sentences.
+
+@@ 7 celula
+As many words as the character desires.
+
+@@ 8 celula
+Images.
+
+@@ 9 celula
+Complex feelings and concepts.
+
+@@ 10 par
+**Silver-Scarred (X)** Any damage inflicted on a character with this trait after mitigation by an attack from a silver weapon is increased by X before calculating the effects of the damage.
+
+@@ 11 par
+**Skeletal** Characters with this trait have purely skeletal forms. Attempts to hit them with ranged weapons suffer a -20 penalty. Characters with this trait also automatically gain the Undead trait as well and are immune to the Burning (X) condition.
+
+@@ 12 par
+**Spell Absorption (X)** Characters with this trait absorb a portion of the magic directed at them to fuel their own magicka reserves. Whenever magic from another source/character affects them, roll a d10. If the value is less than or equal to X, the magic has no effect on them; instead, they regain missing MP up to the cost of the magic.
+
+@@ 13 par
+If a character with this trait would be affected by the Reflect spell, then the effects of each should be resolved in the reverse order to which they were applied.
+
+@@ 14 par
+For example, if a character with this trait has the Reflect spell effect applied to them after this trait is applied, then when the character is affected by another spell effect they would resolve Reflect against that effect first, then Spell Aborption if the effect is not reflected.
+
+@@ 15 par
+**Strong Jaws** A Bite attack made by this character that deals damage automatically starts a Grapple test. The test to contest this Grapple is made against the original test made by the attacker. If the target Counter Attacks againt a Bite attack, the Counter Attack ignores the creature’s AR and Natural Toughness trait.
+
+@@ 16 par
+**Stunted Magicka** Characters with this trait do not regenerate magicka naturally and halve the benefits (round down) gained from Spell Restraint.
+
+@@ 17 par
+**Summoned** This creature or item has been conjured from another plane of existence. Upon its death or destruction, it returns to where it came from immediately. **Sun-Scarred (X)** Any damage inflicted on a character with this trait after mitigation by an attack that counts as sunlight is increased by X before calculating the effects of the damage.
+
+@@ 18 par
+If this character is exposed to normal sunlight they lose 1 SP each hour. Cloud cover or other such weather halves the rate of SP loss. The character must spend an hour in a dark place before they can remove levels of fatigue/regain SP lost in this manner.
+
+@@ 19 par
+**Swimmer** The character’s Swim Speed is doubled.
+
+@@ 20 par
+**Telepathy (X)** Characters with this trait can communicate with others telepathically. They are capable of “broadcasting” thoughts to a maximum number of characters equal to their WB within a number of meters equal to one hundred times their WB. They must have line of sight to the character to whom they are broadcasting, unless the target character has this trait as well.
+
+@@ 21 par
+Characters with this trait can make a Perception test as a Free Action to attempt to locate other characters with this trait within their broadcast range, though this test can be opposed by a Willpower test if a character wishes to remain hidden.
+
+@@ 22 par
+The strength X of this trait determines the complexity of the thoughts they can broadcast.
+
+@@ 23 centro
+**Telepathic Strength**
+
+@@ 24 par
+This trait can stack by adding together values of X.
+
+@@ 25 par
+**Thick Skull** Immune to Stun and Dazed.
+
+@@ 26 par
+**Vicious (X)** The creature treats their SB as being X for the purposes of resolving damage. This does not effect the character's Strength Characteristic Score.

@@ -1,0 +1,53 @@
+@@ 1 titulo
+Intellectual
+
+@@ 2 par
+Intellectual talents grant a character different mental feats and can enhance their abilities in various intellectual pursuits.
+
+@@ 3 titulo
+Attention to Detail
+
+@@ 4 par
+*The character is always scrutinizing those around them.* **Novice (Intelligence, Perception)** The character can use the Investigate skill to oppose attempts to deceive them.
+
+@@ 5 titulo
+Businessman
+
+@@ 6 par
+*The character is a shrewd businessman and experienced in the art of commerce.* **Adept (Intelligence)** When the character passes a Commerce skill test they can choose to take the number of degrees of success that they rolled or take a number equal to their Commerce skill rank instead.
+
+@@ 7 titulo
+Blending
+
+@@ 8 par
+*The character is able to use their knowledge of an area to help them blend in with the locals.* **Novice (Intelligence)** The character can choose to use the Lore skill in place of the Stealth skill when shadowing someone through a crowded area.
+
+@@ 9 par
+*"I don't want to see you treating any of these books poorly. Are we clear?"*
+
+@@ 10 centro
+*- Urag gro-Shub*
+
+@@ 11 titulo
+Interrogator
+
+@@ 12 par
+*The character is a skilled interrogator, able to pry information out of most people with ease.* **Apprentice (Intelligence)** When the character passes a Persuade skill test made to interrogate a character they can choose to take the number of degrees of success that they rolled or take a number equal to their Persuade skill rank instead.
+
+@@ 13 titulo
+Prediction
+
+@@ 14 par
+*The character is a cunning warrior, able to deduce when danger might arise and determine how to best respond.* **Journeyman (Intelligence)** The character can choose to use their Intelligence bonus in place of their Agility bonus when calculating their Initiative Rating.
+
+@@ 15 titulo
+Scholar
+
+@@ 16 par
+*The character is a burgeoning academic, capable of learning about many subjects in great depth.* **Apprentice (Intelligence)** The character halves the base XP cost required to gain Specializations for the Lore skill (50 instead of 100), and may take twice the usual number.
+
+@@ 17 titulo
+Tactician
+
+@@ 18 par
+*The character is a skilled tactical commander, able to make sure their allies are all in the right place at the right time.* **Expert (Intelligence)** Allies of this character may use the character's initiative result in place of their own when determining initiative for combat.

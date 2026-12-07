@@ -1,0 +1,662 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.41550064086914,
+    54.00001525878906,
+    85.35930633544922,
+    76.86001586914062
+   ]
+  ],
+  "en": "Traits",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    95.91300201416016,
+    299.416259765625,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.2109069824219,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    301.4537658691406,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    301.5443420410156,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    298.9166564941406,
+    161.8939971923828
+   ],
+   [
+    36.24530029296875,
+    160.91299438476562,
+    301.1236267089844,
+    174.8939971923828
+   ]
+  ],
+  "en": "Traits are rules that reflect various natural facts about the character or certain abilities they possess. They include things such as the ability to fly, inherent physical weaknesses, personality traits, and so forth. They are typically the result of birth, upbringing, or racial circumstance but may be gained through other means later in life, though rarely by choice or without the use of magic.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    53.707401275634766,
+    200.8300018310547,
+    281.1495056152344,
+    213.5399932861328
+   ],
+   [
+    54.5015983581543,
+    213.8300018310547,
+    276.7586669921875,
+    226.5399932861328
+   ],
+   [
+    54.276100158691406,
+    226.8300018310547,
+    272.9041748046875,
+    239.5399932861328
+   ],
+   [
+    54.375099182128906,
+    239.8300018310547,
+    129.37510681152344,
+    252.5399932861328
+   ]
+  ],
+  "en": "Traits do not stack unless otherwise specified. If traits with an X value are applied to a target with an already existing instance of that trait, apply the highest value of X unless otherwise specified.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    278.1109924316406,
+    91.01321411132812,
+    291.3219909667969
+   ],
+   [
+    34.95830154418945,
+    290.9129943847656,
+    299.4363708496094,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.33392333984375,
+    317.8940124511719
+   ],
+   [
+    36.0077018737793,
+    316.9129943847656,
+    61.18669891357422,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Amphibious** The character can breathe water and ignores the skill cap placed on their combat rolls by their Athletics skill when fighting in water.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    343.1109924316406,
+    66.21920013427734,
+    356.3219909667969
+   ],
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.7070007324219,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.4983215332031,
+    382.8940124511719
+   ],
+   [
+    36.45539855957031,
+    381.9129943847656,
+    299.1393127441406,
+    395.8940124511719
+   ],
+   [
+    36.45539855957031,
+    394.9129943847656,
+    216.6112060546875,
+    408.8940124511719
+   ]
+  ],
+  "en": "**Bestial** The character has no need to make Survival skill tests in their natural habitat, but they must test Willpower to avoid fleeing combat if the GM feels that it’s appropriate (for example, if the creature would feel intimidated by its foe).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    421.1109924316406,
+    61.06019973754883,
+    434.3219909667969
+   ],
+   [
+    34.95830154418945,
+    433.9129943847656,
+    299.0239562988281,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.24053955078125,
+    460.8940124511719
+   ],
+   [
+    36.45539855957031,
+    459.9129943847656,
+    80.47740173339844,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Blind** The character has the blinded condition while they have this trait. See the Conditions section in Chapter 5 for rules on this condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    486.1109924316406,
+    66.71420288085938,
+    499.3219909667969
+   ],
+   [
+    34.95830154418945,
+    498.9129943847656,
+    299.85113525390625,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    298.9641418457031,
+    525.8939819335938
+   ],
+   [
+    36.25630187988281,
+    524.9130249023438,
+    299.41729736328125,
+    538.8939819335938
+   ],
+   [
+    36.45539855957031,
+    537.9130249023438,
+    299.2464599609375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.8489990234375,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    192.48818969726562,
+    577.8939819335938
+   ],
+   [
+    35.93619918823242,
+    576.9130249023438,
+    299.2053527832031,
+    590.8939819335938
+   ],
+   [
+    36.299198150634766,
+    589.9130249023438,
+    299.0296936035156,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.3200988769531,
+    616.8939819335938
+   ],
+   [
+    35.899898529052734,
+    615.9130249023438,
+    108.60990142822266,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Bound** This creature is bound by the will of their master. They must obey the commands of their master, except they will always prioritize defending themselves. Additionally, if the bound creature's master or their master's allies intentionally take hostile or harmful action against them for any reason, they immediately turn hostile and lose the bound trait. Items with this trait use their creator’s Willpower score when forced to roll any relevant test (except Combat Style). These items are practically weightless, counting as having an effective ENC rating of 0.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    642.1110229492188,
+    90.79319763183594,
+    655.322021484375
+   ],
+   [
+    34.95830154418945,
+    654.9130249023438,
+    301.4596862792969,
+    668.8939819335938
+   ],
+   [
+    34.95830154418945,
+    667.9130249023438,
+    192.2351837158203,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Climber (X)** The character can climb walls and ceilings as if open ground. Their Climb Speed is now set to Xm.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    57.111000061035156,
+    350.8841857910156,
+    70.3219985961914
+   ],
+   [
+    314.9252014160156,
+    69.91300201416016,
+    578.83056640625,
+    83.89399719238281
+   ],
+   [
+    315.2673034667969,
+    82.91300201416016,
+    578.7601928710938,
+    96.89399719238281
+   ],
+   [
+    315.2771911621094,
+    95.91300201416016,
+    453.86517333984375,
+    109.89399719238281
+   ]
+  ],
+  "en": "**Crawler** Rather than walking, a character with this trait crawls. They halve their normal Speed (round up) and take no penalties for moving through difficult terrain.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    122.11100006103516,
+    364.5242004394531,
+    135.32200622558594
+   ],
+   [
+    314.5072021484375,
+    134.91299438476562,
+    578.3753662109375,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    578.4911499023438,
+    161.8939971923828
+   ],
+   [
+    315.4664001464844,
+    160.91299438476562,
+    396.66845703125,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Dark Sight** A character with this trait can see normally even in areas with total darkness and never takes penalties for acting in areas with dim or no lighting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    187.11099243164062,
+    395.10418701171875,
+    200.32200622558594
+   ],
+   [
+    315.1122131347656,
+    199.91299438476562,
+    578.2001953125,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.1875610351562,
+    226.8939971923828
+   ],
+   [
+    315.0076904296875,
+    225.91299438476562,
+    578.2943725585938,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    578.636962890625,
+    252.8939971923828
+   ],
+   [
+    315.4554138183594,
+    251.91299438476562,
+    580.5958862304688,
+    265.8940124511719
+   ],
+   [
+    314.9361877441406,
+    264.9129943847656,
+    578.4461669921875,
+    278.8940124511719
+   ],
+   [
+    315.54339599609375,
+    277.9129943847656,
+    578.7725219726562,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    384.5002136230469,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Dawn-Cursed (X)** Characters with this trait are fatally sensitive to sunlight. While in direct sunlight, the character suffers X damage per round which ignores all damage mitigation. If the character covers themselves completely with clothing and a hood with sufficient coverage, this damage is reduced to X per hour in the sunlight. If the vampire is under full cover which would block out all sunlight, like a fully covered wagon or inside a building, they take no damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    317.1109924316406,
+    336.63916015625,
+    330.3219909667969
+   ],
+   [
+    313.95831298828125,
+    329.9129943847656,
+    578.1884155273438,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.2406616210938,
+    356.8940124511719
+   ],
+   [
+    315.4554138183594,
+    355.9129943847656,
+    359.4774169921875,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Deaf** The character has the deafened condition while they have this trait. See the Conditions section in Chapter 5 for rules on this condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    382.1109924316406,
+    424.8800048828125,
+    395.3219909667969
+   ],
+   [
+    313.9902038574219,
+    394.9129943847656,
+    578.306884765625,
+    408.8940124511719
+   ],
+   [
+    315.4554138183594,
+    407.9129943847656,
+    578.3429565429688,
+    421.8940124511719
+   ],
+   [
+    314.50390625,
+    420.9129943847656,
+    479.02984619140625,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Disease Resistance (X%)** Whenever a character with this trait would be infected by a common disease, roll a d100. If the roll is less than or equal to X, the character doesn’t get the disease.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    447.1109924316406,
+    387.83319091796875,
+    460.3219909667969
+   ],
+   [
+    314.9361877441406,
+    459.9129943847656,
+    578.1573486328125,
+    473.8940124511719
+   ],
+   [
+    314.5852966308594,
+    472.9129943847656,
+    578.3864135742188,
+    486.8940124511719
+   ],
+   [
+    315.24420166015625,
+    485.9129943847656,
+    578.0977172851562,
+    499.8940124511719
+   ],
+   [
+    313.5502014160156,
+    498.9129943847656,
+    467.572265625,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Diseased (+/- X)** If a character with this trait deals at least 1 point of damage (after mitigation) with their natural weapons to a target without the Diseased trait, then the affected target must test Endurance +/- X or contract a common disease.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    525.1110229492188,
+    355.00921630859375,
+    538.322021484375
+   ],
+   [
+    313.95831298828125,
+    537.9130249023438,
+    577.5924072265625,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Flyer (X)** The character can fly. They have a Speed equal to X when flying.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    564.1110229492188,
+    385.2922058105469,
+    577.322021484375
+   ],
+   [
+    313.95831298828125,
+    576.9130249023438,
+    578.2512817382812,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    382.7093811035156,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Frightening (X)** Those who encounter this character must immediately make a Panic (X) test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    616.1110229492188,
+    375.7991943359375,
+    629.322021484375
+   ],
+   [
+    313.95831298828125,
+    628.9130249023438,
+    580.35498046875,
+    642.8939819335938
+   ],
+   [
+    315.4664001464844,
+    641.9130249023438,
+    505.32635498046875,
+    655.8939819335938
+   ]
+  ],
+  "en": "**From Beyond** The character is immune to the effects of disease, fear, toxins, and any mind-affecting magic (i.e. illusions).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    668.1110229492188,
+    375.1941833496094,
+    681.322021484375
+   ],
+   [
+    313.95831298828125,
+    680.9130249023438,
+    578.4755859375,
+    694.8939819335938
+   ],
+   [
+    315.25628662109375,
+    693.9130249023438,
+    578.2114868164062,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    425.3421325683594,
+    720.8939819335938
+   ]
+  ],
+  "en": "**Immunity (*)** The character is immune to any effects of the type specified in parenthesis. The character may have multiple instances of this trait for different effects *.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

@@ -1,0 +1,50 @@
+@@ 1 titulo
+Falmer
+
+@@ 2 titulo
+Born of Ice
+
+@@ 3 par
+*The Falmer, or Snow Elves, were dramatically attuned to the cold, more so than even the Nords, or the Atmorans that predated them.* **Adept (Any)** The Falmer increases their Resistance (Frost) trait by 1. Additionally, any Frost enchantments or spell effects created or cast by a Falmer increase their frost-based effects by 1.
+
+@@ 4 titulo
+Legacy of the Snow Prince
+
+@@ 5 par
+*The legend of the Snow Prince is the last great tale of the Falmer. He conjured a great blizzard and lead a great battle against the Nords, and although the Falmer lost, he made good on his pledge that many Nords would die that fateful day.* **Expert (Any), Requires Born of Ice** Once per Long Rest, the Falmer can spend a Stamina Point as a Free Action to summon a miniaturized blizzard on themselves, which counts as a level 3 Frost Cloak that lasts for three Rounds. Additionally, as a ritual that must be performed during a Long Rest, the Falmer can use 100 drakes worth of ritual materials, and spend 100 Magicka Points to invoke a blizzard in the immediate region, no matter the climate. The blizzard is magical in nature and imposes a -20 on any tests reliant on sight (including combat). Falmer are immune to all the effects of the blizzard, which lasts for 1d12 + Personality Bonus hours, which should be rolled in secret by the GM.
+
+@@ 6 titulo
+Maormer
+
+@@ 7 titulo
+Shimmerskin
+
+@@ 8 par
+*The Maormer’s flesh flickers and shifts colour involuntarily, adapting to its surroundings with a mind of its own.* **Adept (Any)** The Maormer increases their Power Well trait by +10 and gains an additional +10 to the stealth bonus gained from their Chameleon Skin trait.
+
+@@ 9 titulo
+Serpent-Sorcerer
+
+@@ 10 par
+*The Maormer can form mental bonds with serpents. Their ancient magics and high wizards bind great sea serpents to their nobles’ will, but for an adventurer, any snake will suffice as a companion.* **Expert (Any), Requires Shimmerskin** The Maormer can, during a Long Rest, perform a ritual requiring 50 drakes of ritual ingredients, and 30 Magicka Points to attempt to permanently bind a snake or serpent-like creature to their will. At the conclusion of the ritual, the Maormer and the serpent make an Opposed Willpower test, where the Maormer scores an additional Degree of Success for every additional 30 Magicka Points spent on the ritual beyond the first 30. If the Maormer is successful, the serpent is bound to the Maormer’s will, their minds effectively fused. The serpent becomes a creature under the Maormer’s control, and gains the Bound trait. The Maormer gains the Mindlock (1) trait and has direct control of the snake.
+
+@@ 11 titulo
+Sload
+
+@@ 12 titulo
+Baleful Bloating
+
+@@ 13 par
+*The Sload is swollen with Magicka. And fat. Lots of fat.* **Adept (Any)** The Sload increases their Power Well trait by 10 and adds 3 Health Points to their HP maximum.
+
+@@ 14 titulo
+Meticulous Planning
+
+@@ 15 par
+*The Sload have no word for “adventure.” The closest equivalent term translates to “tragic disaster".* **Expert (Any), Requires Baleful Bloating** During a Long Rest, the Sload can prepare for all contingencies by rolling a number of d100s equal to their Intelligence Bonus. Record these results. Each of these numbers can be substituted out as the result of any test the Sload, the Sload’s target, or the Sload’s attacker makes before the roll is made. After a number is used, cross it off, and that number cannot be used until the sload's batch of numbers is refreshed. These numbers persist until the Sload uses all of them or until they spend another Long Rest planning and generating a new batch of numbers.
+
+@@ 16 par
+*“The Sload are a godless people, perhaps the most hated in Tamriel. And the Sea Sload are even worse! They employ depraved magic and have long coveted Summerset. They believe it once belonged to them. They pillage, release plagues. They’re horrible!”*
+
+@@ 17 centro
+*–Valsirenn*

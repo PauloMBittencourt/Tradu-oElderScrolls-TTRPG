@@ -1,0 +1,35 @@
+@@ 1 par
+**Incorporeal** Incorporeal characters are spirits, faintly visible and capable of moving through objects. They gain the Flyer (Speed) trait and may use it to freely move through solid objects. They can be targeted by attacks, but they cannot suffer damage except from magic damage or damage from attacks with the Magic quality.
+
+@@ 2 par
+Incorporeal characters do not normally affect the world, but they can use magic and make attacks that are capable of damaging non-incorporeal beings. Attacks from Incorporeal characters ignore all AR from any armor that does not have the Magic quality and cannot be blocked by shields without that quality.
+
+@@ 3 par
+**Natural Toughness (X)** The character with this trait is naturally tough and reduces incoming damage of all types by X. This functions like AR for the purposes of reducing damage, but it does not count as armor.
+
+@@ 4 par
+**Natural Weapons (Type, Damage, Range)** The character with this trait has unique natural weapons of some kind. The Type, Damage, and Range together specify the complete profile for the character’s natural weapons. This overrides the default natural weapons profile and they cannot be disarmed. Default Natural Weapons profiles can be found in Unarmed Combat on page 104. Natural Weapons cannot be enchanted.
+
+@@ 5 par
+**Power Well (X)** Characters with this trait have more magicka than usual. The size of their Magicka Pool is increased by X. If the character would receive this trait twice, combine the X values.
+
+@@ 6 par
+**Quadruped** Characters with this trait move up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.
+
+@@ 7 par
+**Regeneration (X)** Characters with this trait heal very quickly. They may make an Endurance test at the start of each round to heal X HP. This does not count as magical healing unless applied by some magical source.
+
+@@ 8 par
+**Resistance (*, X)** Characters with this trait reduce damage of * type by X after any other mitigation and gain a +10 bonus per X to tests made to resist non-damaging effects of the listed type.
+
+@@ 9 par
+In cases where the character is not making the * related test, but rather a * related roll is being made against one of their Characteristics, increase that characteristic by 10 times X for the purposes of resolving that roll.
+
+@@ 10 par
+**Resist Normal Weapons (X)** Characters with this trait are resistant to mundane weapons. If the character suffers damage from a weapon/attack without the Magic quality, reduce that damage by X after any other mitigation.
+
+@@ 11 par
+**Running Out of Luck** The character’s luck is running out. Whenever they would burn any amount of Luck, burn twice that amount. If the character does not have this much Luck remaining, just burn all remaining Luck.
+
+@@ 12 par
+**Savage** The character treats weapons that they wield (including Natural Weapons) as if they had the Proven Weapon Quality. If the Weapon has the Primitive Quality, then the character treats the weapon as having neither Quality.

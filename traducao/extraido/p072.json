@@ -1,0 +1,856 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    78.8019027709961,
+    560.2598876953125,
+    127.99089050292969,
+    572.2698974609375
+   ]
+  ],
+  "en": "**Talent Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    149.7006072998047,
+    560.2598876953125,
+    183.62059020996094,
+    572.2698974609375
+   ]
+  ],
+  "en": "**XP Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    197.86610412597656,
+    566.2598876953125,
+    250.86610412597656,
+    578.2698974609375
+   ]
+  ],
+  "en": "**Requirement**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    79.10440063476562,
+    581.6842041015625,
+    106.18439483642578,
+    594.3941650390625
+   ]
+  ],
+  "en": "Novice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    78.44110107421875,
+    596.9341430664062,
+    120.72109985351562,
+    609.6441040039062
+   ]
+  ],
+  "en": "Apprentice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    78.84040069580078,
+    612.1840209960938,
+    126.04039764404297,
+    624.8939819335938
+   ]
+  ],
+  "en": "Journeyman",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    78.44110107421875,
+    627.4338989257812,
+    101.74109649658203,
+    640.1438598632812
+   ]
+  ],
+  "en": "Adept",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    79.02519989013672,
+    642.683837890625,
+    104.62520599365234,
+    655.393798828125
+   ]
+  ],
+  "en": "Expert",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    78.93939971923828,
+    657.9337158203125,
+    105.55940246582031,
+    670.6436767578125
+   ]
+  ],
+  "en": "Master",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.463199615478516,
+    51.932647705078125,
+    50.43041229248047,
+    90.83515930175781
+   ],
+   [
+    50.67559814453125,
+    56.913002014160156,
+    300.1642761230469,
+    70.89399719238281
+   ],
+   [
+    50.97370147705078,
+    69.91300201416016,
+    302.0297546386719,
+    83.89399719238281
+   ],
+   [
+    36.130401611328125,
+    82.91300201416016,
+    299.82086181640625,
+    96.89399719238281
+   ],
+   [
+    36.97629928588867,
+    95.91300201416016,
+    300.2976989746094,
+    109.89399719238281
+   ],
+   [
+    37.01919937133789,
+    108.91300201416016,
+    300.711669921875,
+    122.89399719238281
+   ],
+   [
+    36.987300872802734,
+    121.91300201416016,
+    300.6021423339844,
+    135.8939971923828
+   ],
+   [
+    36.552799224853516,
+    134.91299438476562,
+    300.6796569824219,
+    148.8939971923828
+   ],
+   [
+    36.97629928588867,
+    147.91299438476562,
+    250.84593200683594,
+    161.8939971923828
+   ]
+  ],
+  "en": "Skills are not the only way a character’s abilities can be measured. Talents and traits are important parts of any Character. Talents are the various unique abilities the character has come to possess through training or experience. They include everything from passive bonuses to activated abilities and can even modify how the character uses certain skills. Traits are rules that reflect various natural facts about the character or certain abilities they possess, such as the ability to fly or see in the dark.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.53739929199219,
+    173.91299438476562,
+    300.1139831542969,
+    187.8939971923828
+   ],
+   [
+    36.96419906616211,
+    186.91299438476562,
+    299.9533996582031,
+    200.8939971923828
+   ],
+   [
+    37.17539978027344,
+    199.91299438476562,
+    300.1642761230469,
+    213.8939971923828
+   ],
+   [
+    37.1864013671875,
+    212.91299438476562,
+    299.9466857910156,
+    226.8939971923828
+   ],
+   [
+    36.99720001220703,
+    225.91299438476562,
+    299.92095947265625,
+    239.8939971923828
+   ],
+   [
+    36.96419906616211,
+    238.91299438476562,
+    299.93011474609375,
+    252.8939971923828
+   ],
+   [
+    37.17539978027344,
+    251.91299438476562,
+    300.03070068359375,
+    265.8940124511719
+   ],
+   [
+    37.1864013671875,
+    264.9129943847656,
+    163.97239685058594,
+    278.8940124511719
+   ]
+  ],
+  "en": "Most talents have a {Governing Characteristic} on which they are based. Talents governed by one of a character’s favored characteristics cost less. Some talents have more than one governing characteristic, in which case only one of them needs to be favored to reduce the cost (there is no bonus for having more than one of them favored). Some have none, in which case the character does not need to meet any characteristic requirements and simply pays the base cost.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.67829895019531,
+    290.9129943847656,
+    300.4158630371094,
+    304.8940124511719
+   ],
+   [
+    37.1864013671875,
+    303.9129943847656,
+    204.3621826171875,
+    317.8940124511719
+   ]
+  ],
+  "en": "The following sections divide talents into categories and offer descriptions and prerequisites for each.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.50450134277344,
+    329.3919982910156,
+    96.47531127929688,
+    343.3840026855469
+   ]
+  ],
+  "en": "Talent Levels",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.61989974975586,
+    342.9129943847656,
+    300.52862548828125,
+    356.8940124511719
+   ],
+   [
+    36.965301513671875,
+    355.9129943847656,
+    300.1642761230469,
+    369.8940124511719
+   ],
+   [
+    37.1864013671875,
+    368.9129943847656,
+    300.42205810546875,
+    382.8940124511719
+   ],
+   [
+    36.96419906616211,
+    381.9129943847656,
+    299.8971862792969,
+    395.8940124511719
+   ],
+   [
+    37.1864013671875,
+    394.9129943847656,
+    300.36395263671875,
+    408.8940124511719
+   ],
+   [
+    36.99720001220703,
+    407.9129943847656,
+    299.8809814453125,
+    421.8940124511719
+   ],
+   [
+    36.99720001220703,
+    420.9129943847656,
+    300.47760009765625,
+    434.8940124511719
+   ],
+   [
+    37.17539978027344,
+    433.9129943847656,
+    299.83477783203125,
+    447.8940124511719
+   ],
+   [
+    37.1864013671875,
+    446.9129943847656,
+    301.91094970703125,
+    460.8940124511719
+   ]
+  ],
+  "en": "Each talent has an associated {Talent Level}. Talents of higher levels have more powerful effects, as they represent more powerful abilities that are more difficult to acquire. The level of the talent determines the XP cost of that talent. The level also determines a talent’s characteristic requirements. A character must meet the base characteristic score requirement (unmodified by external effects) of at least one of the talent’s governing characteristics before they can purchase it. Some talents have additional requirements, which will be listed with those talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.65620040893555,
+    472.9129943847656,
+    300.1466979980469,
+    486.8940124511719
+   ],
+   [
+    36.96419906616211,
+    485.9129943847656,
+    300.02459716796875,
+    499.8940124511719
+   ],
+   [
+    37.17539978027344,
+    498.9129943847656,
+    300.0957336425781,
+    512.8939819335938
+   ],
+   [
+    37.01919937133789,
+    511.9129943847656,
+    129.05621337890625,
+    525.8939819335938
+   ]
+  ],
+  "en": "If a talent has no listed governing characteristic, then there is no need to meet any characteristic requirements and the talent’s cost is always reduced as if it was governed by the character’s favored characteristic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    103.2780990600586,
+    539.010009765625,
+    230.2870635986328,
+    551.02001953125
+   ]
+  ],
+  "en": "**Talent Costs and Requirements**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    195.70399475097656,
+    554.2598876953125,
+    255.0240020751953,
+    566.2698974609375
+   ]
+  ],
+  "en": "**Characteristic**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 16777215,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.0246887207031,
+    56.391998291015625,
+    393.759521484375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Learning Talents",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6783142089844,
+    69.91300201416016,
+    581.1676635742188,
+    83.89399719238281
+   ],
+   [
+    315.83221435546875,
+    82.91300201416016,
+    578.9481201171875,
+    96.89399719238281
+   ],
+   [
+    315.9653015136719,
+    95.91300201416016,
+    578.6202392578125,
+    109.89399719238281
+   ],
+   [
+    316.23040771484375,
+    109.11100006103516,
+    579.0780639648438,
+    122.3219985961914
+   ],
+   [
+    316.0632019042969,
+    122.11100006103516,
+    383.6582336425781,
+    135.32200622558594
+   ]
+  ],
+  "en": "The XP cost to learn a talent is based on that talent’s level. Characters must fulfill all requirements for a talent in order to learn it. **Learning talents governed by a favored characteristic costs 75% of the regular XP cost (round down to the nearest multiple of 5).**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.8924865722656,
+    138.4199981689453,
+    425.44171142578125,
+    161.27999877929688
+   ]
+  ],
+  "en": "Core Talents",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.83221435546875,
+    173.91299438476562,
+    579.1294555664062,
+    187.8939971923828
+   ],
+   [
+    316.2633972167969,
+    186.91299438476562,
+    579.1173706054688,
+    200.8939971923828
+   ],
+   [
+    316.1864013671875,
+    199.91299438476562,
+    578.9816284179688,
+    213.8939971923828
+   ],
+   [
+    315.9762878417969,
+    212.91299438476562,
+    578.9725952148438,
+    226.8939971923828
+   ],
+   [
+    315.9642028808594,
+    225.91299438476562,
+    579.1048583984375,
+    239.8939971923828
+   ],
+   [
+    316.1864013671875,
+    238.91299438476562,
+    547.7551879882812,
+    252.8939971923828
+   ]
+  ],
+  "en": "Core Talents form the backbone of your character’s abilities and strengths in the world of Tamriel. Within this segment, you’ll encounter an array of diverse talents that define your character’s prowess across various aspects of the game. These talents serve as the building blocks for your character’s combat ability, magical aptitude, interactions with the world, and much more.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.8699951171875,
+    260.9360046386719,
+    385.8380432128906,
+    279.2239990234375
+   ]
+  ],
+  "en": "Awareness",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.2272033691406,
+    277.9129943847656,
+    578.8167114257812,
+    291.8940124511719
+   ],
+   [
+    315.9762878417969,
+    290.9129943847656,
+    581.24951171875,
+    304.8940124511719
+   ]
+  ],
+  "en": "Awareness talents focus on enhancing a character’s ability to perceive their environment and glean information about others.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.7673034667969,
+    316.3919982910156,
+    393.4552917480469,
+    330.3840026855469
+   ]
+  ],
+  "en": "Combat Senses",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.3328857421875,
+    329.9129943847656,
+    475.3607482910156,
+    343.7179870605469
+   ],
+   [
+    315.7958984375,
+    343.1109924316406,
+    404.77374267578125,
+    356.3219909667969
+   ],
+   [
+    314.6783142089844,
+    355.9129943847656,
+    579.5318603515625,
+    369.8940124511719
+   ],
+   [
+    315.9642028808594,
+    368.9129943847656,
+    579.108154296875,
+    382.8940124511719
+   ],
+   [
+    315.9642028808594,
+    381.9129943847656,
+    393.2282409667969,
+    395.8940124511719
+   ]
+  ],
+  "en": "*The character has keen combat instincts.* **Novice (Perception)** The character can choose to calculate their Initiative Rating by taking twice their Perception Bonus and adding two instead of the usual formula.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.0246887207031,
+    407.3919982910156,
+    384.7366638183594,
+    421.3840026855469
+   ]
+  ],
+  "en": "Honed Senses",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.3328857421875,
+    420.9129943847656,
+    578.6451416015625,
+    434.7179870605469
+   ],
+   [
+    315.8652038574219,
+    433.9129943847656,
+    525.5010986328125,
+    447.7179870605469
+   ],
+   [
+    315.2712097167969,
+    447.1109924316406,
+    422.6080322265625,
+    460.3219909667969
+   ],
+   [
+    314.6783142089844,
+    459.9129943847656,
+    579.50244140625,
+    473.8940124511719
+   ],
+   [
+    316.1754150390625,
+    472.9129943847656,
+    579.164306640625,
+    486.8940124511719
+   ],
+   [
+    316.1864013671875,
+    485.9129943847656,
+    578.94384765625,
+    499.8940124511719
+   ],
+   [
+    316.2633972167969,
+    498.9129943847656,
+    578.866455078125,
+    512.8939819335938
+   ],
+   [
+    315.9642028808594,
+    511.9129943847656,
+    467.2362976074219,
+    525.8939819335938
+   ]
+  ],
+  "en": "*The character has honed their physical senses beyond the capabilities of the average person through training or experience.* **Apprentice (Perception)** The character has honed their senses so that they can partially compensate for the loss of one with the others. Halves all penalties imposed on any tests by the loss or impairment of one sense (bad lighting, blindness, deafness, and so on) as long as they have the others to fall back on.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.7673034667969,
+    537.3920288085938,
+    385.8353271484375,
+    551.3839721679688
+   ]
+  ],
+  "en": "One with All",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    323.3328857421875,
+    550.9130249023438,
+    578.4681396484375,
+    564.718017578125
+   ],
+   [
+    324.8288879394531,
+    564.1110229492188,
+    412.8717346191406,
+    577.322021484375
+   ],
+   [
+    324.74420166015625,
+    577.1110229492188,
+    471.2520446777344,
+    590.322021484375
+   ],
+   [
+    323.6783142089844,
+    589.9130249023438,
+    579.3853149414062,
+    603.8939819335938
+   ],
+   [
+    325.1754150390625,
+    602.9130249023438,
+    579.2166748046875,
+    616.8939819335938
+   ],
+   [
+    324.9762878417969,
+    615.9130249023438,
+    579.3239135742188,
+    629.8939819335938
+   ],
+   [
+    325.1864013671875,
+    628.9130249023438,
+    578.7013549804688,
+    642.8939819335938
+   ],
+   [
+    324.9653015136719,
+    641.9130249023438,
+    508.4773254394531,
+    655.8939819335938
+   ]
+  ],
+  "en": "*The character has honed their senses to the peak of their capabilities.* **Expert (Perception) Requires/Replaces Honed Senses** The character has honed their senses so that they can entirely compensate for the loss of one with the others. Negates all penalties imposed on any tests by the loss or impairment of one sense (bad lighting, blindness, deafness, and so on) as long as they have the others to fall back on.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.7673034667969,
+    667.3920288085938,
+    367.0661315917969,
+    681.3839721679688
+   ]
+  ],
+  "en": "Observant",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.3328857421875,
+    680.9130249023438,
+    520.5146484375,
+    694.718017578125
+   ],
+   [
+    315.8288879394531,
+    694.1110229492188,
+    403.8717346191406,
+    707.322021484375
+   ],
+   [
+    314.6783142089844,
+    706.9130249023438,
+    578.99755859375,
+    720.8939819335938
+   ],
+   [
+    315.9971923828125,
+    719.9130249023438,
+    376.7941589355469,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The character can spot threats coming at a distance.* **Expert (Perception)** The character can treat their Evade skill as also being governed by Perception.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ }
+]

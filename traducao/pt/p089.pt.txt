@@ -1,0 +1,71 @@
+@@ 1 titulo
+Dunmer
+
+@@ 2 titulo
+Proteção Ancestral
+
+@@ 3 par
+*O Dunmer honra os ancestrais e recebe o favor de seus espíritos.* **Adepto (Qualquer)** Aumenta sua Resistência (Fogo) em 1. Uma vez por descanso longo, também pode conjurar Santuário de nível 2 como Ação Livre, por três rodadas, sem gastar Pontos de Magicka nem fazer teste.
+
+@@ 4 titulo
+Ira Ancestral
+
+@@ 5 par
+*O Dunmer tem um laço especial com seu ancestral, que se manifesta do além para ajudá-lo na batalha.* **Perito (Qualquer), Exige Proteção Ancestral** O Santuário de Proteção Ancestral passa do nível 2 para o 3. Uma vez por descanso longo, também pode usar Conjurar Magia como Ação Secundária para conjurar Manto de Fogo de nível 2, por três rodadas, sem gastar Pontos de Magicka nem fazer teste.
+
+@@ 6 titulo
+Imperial
+
+@@ 7 titulo
+Diamante Vermelho
+
+@@ 8 par
+*O Imperial resiste como os alicerces da Torre de Ouro Branco. Inquebrável.* **Adepto (Qualquer)** Aumenta para 2 PVg os Pontos de Vigor adicionais de Estrela do Oeste.
+
+@@ 9 titulo
+Sorte Imperial
+
+@@ 10 par
+*O Império foi fundado pela lâmina, mas erguido com ouro.* **Perito (Qualquer), Exige Diamante Vermelho** Aumenta para 3 PVg o bônus de Estrela do Oeste. Ao gastar PS ou queimar Sorte para aumentar os GS de um teste, o primeiro PS gasto ou ponto de Sorte queimado concede 2 GS em vez de 1.
+
+@@ 11 titulo
+Khajiit
+
+@@ 12 titulo
+Olho da Noite
+
+@@ 13 par
+*Garras e olhos afiados abrem o caminho.* **Adepto (Qualquer)** Aumenta em um passo os dados de dano das Armas Naturais (d4 vira d6, d12 vira 2d8 etc.) e pode fazer um Golpe Preciso gratuito no primeiro ataque enquanto Escondido à noite ou na escuridão total. Veja Armas Naturais em Combate Desarmado, página 104.
+
+@@ 14 titulo
+Olho do Medo
+
+@@ 15 par
+*Há algo naqueles olhos. Terrível. Primitivo. Bestial. Cheios de... ira.* **Perito (Qualquer), Exige Olho da Noite** Uma vez por Descanso Longo, como Ação Livre, pode obrigar um alvo que veja a fazer um teste de Pânico com -30 na Vontade.
+
+@@ 16 titulo
+Nórdico
+
+@@ 17 titulo
+Filhos de Orlacéu
+
+@@ 18 par
+*O Nórdico é forte, altivo e resistente, como seu povo é conhecido por ser.* **Adepto (Qualquer)** Aumenta em 1 tanto Resistência (Gelo) quanto Robusto.
+
+@@ 19 titulo
+Pintura de Guerra
+
+@@ 20 par
+*O Nórdico se cobre com uma pintura de guerra abençoada por Kyne, chamada Woad, que concede poderes místicos de guerreiro.* **Perito (Qualquer), Exige Filhos de Orlacéu** Como Ação Principal, aplica uma dose preparada em ritual. Ganha um escudo físico e mágico que protege contra 5 de dano por 3 Rodadas, renovado de graça a cada Rodada. Depois da terceira, o escudo não se renova e se dissipa ao chegar a 0 PV ou quando o personagem faz um Descanso Longo.
+
+@@ 21 par
+O ritual para preparar uma dose exige plantas naturais e céu aberto e é feito durante um Descanso Longo, suplicando a Kyne por bênçãos nas batalhas futuras. A dose deve ser aplicada antes do próximo Descanso Longo.
+
+@@ 22 titulo
+Orsimer
+
+@@ 23 titulo
+Wrothgariano
+
+@@ 24 par
+*O Orsimer encarna a montanha: forte, alto, triunfante.* **Adepto (Qualquer)** Aumenta Robusto em 1 e acrescenta 2 aos PV de Resiliente, chegando a um total de 5.

@@ -1,0 +1,56 @@
+@@ 1 titulo
+Duelista
+
+@@ 2 par
+*O personagem está acostumado a duelos, em que pode se concentrar por inteiro no oponente.* **Novato (Força, Agilidade)** Ganha um grau de sucesso adicional nos testes bem-sucedidos de Estilo de Combate ou Esquiva enquanto estiver no alcance corpo a corpo de um único oponente.
+
+@@ 3 titulo
+Explorar Vantagem
+
+@@ 4 par
+*O personagem é temível em duelos e aproveita cada erro ao máximo.* **Oficial (Força, Agilidade) Exige Duelista** Ao usar Pressionar Vantagem ou Desequilibrar Oponente, pode dobrar a penalidade ou o bônus, respectivamente, desde que ninguém mais esteja no alcance corpo a corpo dele ou do oponente. O efeito termina assim que qualquer outro personagem, amigo ou inimigo, entra no alcance de um dos dois.
+
+@@ 5 titulo
+Campeão
+
+@@ 6 par
+*O personagem luta melhor em duelos, nos quais pode avaliar o oponente por inteiro.* **Mestre (Força, Agilidade) Exige Duelista e Explorar Vantagem** Ao passar num teste de Estilo de Combate ou Esquiva contra seu único oponente em alcance corpo a corpo, pode usar os graus de sucesso rolados ou um número igual ao seu grau na perícia usada.
+
+@@ 7 par
+*Nota: Duelista só se aplica aos GS rolados.*
+
+@@ 8 titulo
+Combatente de Duas Armas
+
+@@ 9 par
+*O personagem entrelaça ataques e aparos com duas armas numa sequência fluida.* **Mestre (Força, Agilidade)** Ao empunhar duas armas, aumenta de dois para três o máximo de ataques corpo a corpo por rodada, desde que ataque pelo menos uma vez com cada arma.
+
+@@ 10 titulo
+Olho da Vingança
+
+@@ 11 par
+*Os disparos certeiros do personagem causam ferimentos terríveis.* **Aprendiz (Agilidade)** Em ataques à distância, trata o Limiar de Ferimento dos inimigos como um ponto menor.
+
+@@ 12 par
+**Regra Opcional: Ferimentos Alternativos** Se o grupo usa as regras alternativas de Ferimentos em Saúde Física, no Capítulo 5, substitua o efeito de Olho da Vingança por: “Inimigos feridos pelo personagem com um ataque de arma à distância sofrem -10 no teste de Choque. Isso se acumula com outras penalidades nesses testes.”
+
+@@ 13 titulo
+Temível
+
+@@ 14 par
+*O personagem impõe sua presença na luta e faz os inimigos hesitarem em enfrentá-lo.* **Perito (Força)** Pode usar Persuasão (Força) no lugar de Esquiva ao fazer a reação Esquivar contra ataques corpo a corpo.
+
+@@ 15 titulo
+Golpe de Seguimento
+
+@@ 16 par
+*O personagem sabe emendar ataques de ângulos inesperados.* **Oficial (Agilidade)** Ao fracassar num teste de Estilo de Combate para atacar com duas armas, pode gastar 1 PVg para atacar com a outra arma, com -20, como Ação Livre.
+
+@@ 17 par
+Esse ataque não conta para o limite de ataques por rodada.
+
+@@ 18 titulo
+Reflexos Relâmpago
+
+@@ 19 par
+*O personagem reage depressa ao perigo.* **Perito (Agilidade)** Ao rolar a iniciativa, pode rolar duas vezes e escolher o maior resultado. Também pode tentar aparar ataques à distância (exceto feitiços) com -20.

@@ -1,0 +1,53 @@
+@@ 1 titulo
+Traços
+
+@@ 2 par
+Traços são regras que refletem aspectos naturais ou capacidades do personagem: voar, fraquezas físicas inerentes, traços de personalidade e outros. Em geral, vêm do nascimento, da criação ou da raça, mas podem surgir por outros meios mais tarde, raramente por escolha ou sem magia.
+
+@@ 3 par
+Traços não se acumulam, salvo indicação contrária. Se um traço com valor X for aplicado a quem já o possui, use o maior valor de X, salvo indicação contrária.
+
+@@ 4 par
+**Anfíbio** Respira na água e ignora o limite imposto pelo grau em Atletismo às rolagens de combate na água.
+
+@@ 5 par
+**Bestial** Dispensa testes de Sobrevivência no habitat natural, mas deve testar Vontade para não fugir do combate se o Mestre julgar apropriado (por exemplo, se a criatura se sentir intimidada pelo inimigo).
+
+@@ 6 par
+**Cego** Tem a condição Cego enquanto possuir este traço. Veja Condições, no Capítulo 5.
+
+@@ 7 par
+**Vinculado** A criatura é vinculada à vontade do mestre e obedece às suas ordens, mas sempre prioriza a própria defesa. Se o mestre ou seus aliados agirem de propósito de modo hostil ou nocivo contra ela, torna-se imediatamente hostil e perde Vinculado. Itens com este traço usam a Vontade do criador nos testes pertinentes, exceto Estilo de Combate. São quase sem peso, com CAR efetiva 0.
+
+@@ 8 par
+**Escalador (X)** Escala paredes e tetos como se fossem chão livre. Seu Deslocamento de Escalada passa a X m.
+
+@@ 9 par
+**Rastejante** Rasteja em vez de andar. Reduz à metade o Deslocamento normal (arredonde para cima) e não sofre penalidades em terreno difícil.
+
+@@ 10 par
+**Visão no Escuro** Enxerga normalmente na escuridão total e nunca sofre penalidades por agir com pouca ou nenhuma luz.
+
+@@ 11 par
+**Amaldiçoado pela Aurora (X)** É fatalmente sensível à luz do sol. Sob luz solar direta, sofre X de dano por rodada, ignorando toda mitigação. Se cobrir o corpo inteiro com roupas e capuz adequados, o dano cai para X por hora ao sol. Sob cobertura que bloqueie toda a luz, como uma carroça fechada ou dentro de um prédio, o vampiro não sofre dano.
+
+@@ 12 par
+**Surdo** Tem a condição Surdo enquanto possuir este traço. Veja Condições, no Capítulo 5.
+
+@@ 13 par
+**Resistência a Doenças (X%)** Quando seria infectado por uma doença comum, role 1d100. Com resultado menor ou igual a X, não contrai a doença.
+
+@@ 14 par
+**Doente (+/- X)** Se causar ao menos 1 de dano após a mitigação com armas naturais a um alvo sem Doente, o alvo testa Resistência +/- X ou contrai uma doença comum.
+
+@@ 15 par
+**Voador (X)** Pode voar, com Deslocamento X em voo.
+
+@@ 16 par
+**Assustador (X)** Quem o encontrar deve fazer imediatamente um teste de Pânico (X).
+
+@@ 17 par
+**Do Além** Imune a doenças, medo, toxinas e magia que afete a mente, como ilusões.
+
+@@ 18 par
+**Imunidade (\*)** Imune a efeitos do tipo indicado entre parênteses. Pode ter este traço várias vezes para efeitos diferentes \*.

@@ -1,0 +1,71 @@
+@@ 1 titulo
+Spellcasting
+
+@@ 2 par
+Spellcasting talents improve a character’s ability to channel and control magicka through spells.
+
+@@ 3 titulo
+Bend Reality
+
+@@ 4 par
+*The character is able to use Alteration cantrips in order to perform otherwise difficult physical feats.* **Journeyman (Willpower)** The character can use the Alteration skill in place of the Athletics or Acrobatics skills, but each time they do so they must spend 2 magicka points.
+
+@@ 5 titulo
+Bladecaller
+
+@@ 6 par
+*The conjurer is proficient with the use of summoned weapons. They use the same ferocious will used to bind their Daedric armaments to channel their inner fury.* **Adept (Willpower)** The character can use their Willpower Bonus in place of their Strength Bonus when determining Slashing, Splitting, or Crushing damage when using a Bound Weapon summoned by the Conjure Weapon spell.
+
+@@ 7 titulo
+Weapon Echo
+
+@@ 8 par
+*The character has mastered the art of weaving a conjured weapon in with their attacks.* **Expert (Willpower) Requires Bladecaller** When the character casts a Conjure Weapon spell, they may choose to reduce the duration of the spell to 1 round and allow the weapon to freely float above the ground in an unoccupied space they can see. When summoned in this way, the conjurer may make a single attack with the weapon on their Turn (which still counts as one of the total number of attacks they can do each round) using Combat Style (Willpower) for its test. The first of these attacks can be made as a Free Action, but subsequent attacks with a weapon echo require 1 AP. Immediately before or after making this attack, the character can move the weapon their WB meters in any direction.
+
+@@ 9 titulo
+Creative
+
+@@ 10 par
+*The character takes joy in the experiemental side of magic and is more efficient when not bound by traditional rules.* **Apprentice (Willpower) The character cannot take the Methodical talent** The character improves their Willpower bonus by 1 for spell restraint purposes when casting unconventional spells.
+
+@@ 11 titulo
+Cryomancer
+
+@@ 12 par
+*The character prefers the cold of elemental frost, freezing their enemies in their tracks.* **Journeyman (Willpower)** Whenever the character casts a spell that deals frost damage, increase the amount dealt by 1.
+
+@@ 13 titulo
+Control
+
+@@ 14 par
+*The character is able to control their expenditure of magicka in order to limit the possibility of backfires.* **Adept (Willpower)** The character can test Willpower to negate a magical backfire.
+
+@@ 15 titulo
+Depth of Understanding
+
+@@ 16 par
+*The character primarily relies on the depth of their natural magicka reserves and their understanding of the magical arts to cast spells.* **Expert (Intelligence)** The character gains the Power Well (IB x 5) Trait.
+
+@@ 17 par
+*“Sheathe your swords. Lay your shields on the ground. You will need no weapon and no armor, for the Magicka within you will be your guard and your guide from this day forward.”*
+
+@@ 18 centro
+*Raminus Polus to a group of Mages Guild initiates*
+
+@@ 19 titulo
+Electromancer
+
+@@ 20 par
+*The character is a natural with electricity, blasting their enemies with aetheric lightning.* **Journeyman (Willpower)** Whenever the character casts a spell that deals shock damage, increase the amount dealt by 1.
+
+@@ 21 titulo
+Living Armory
+
+@@ 22 par
+*The conjurer has sharpened their mind like a keen blade and tempered their focus like skyforged steel. Through constant mental incantation they maintain their conjured arms and armour indefinitely, at the expense of their own focus.* **Master (Willpower)** The character can choose to reduce their AP by 1 point instead of paying the Magicka cost of Upkeeping all active Conjure Armour and Conjure Weapon effects that affect only the caster. If the character ever loses concentration, such as by being Stunned, Dazed, knocked Unconscious, or simply choosing to drop concentration, the spells’ effects immediately end as if they had not paid their Upkeep.
+
+@@ 23 titulo
+Magicka Cycling
+
+@@ 24 par
+*The character is able to recapture some of the magicka used to cast a spell, but doing so can be risky...* **Expert (Willpower)** The character improves their Willpower bonus by 2 for spell restraint purposes.

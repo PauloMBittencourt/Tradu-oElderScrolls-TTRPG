@@ -1,0 +1,41 @@
+@@ 1 titulo
+Malacath's Fury
+
+@@ 2 par
+*The Orsimer can tap into the primal fury of Malacath.* **Expert (Any), Requires Wrothgarian** The Orsimer increases their bonus HP from their Resilient trait by yet another 2 (total 7). Additionally, once per Long Rest, as a Free Action, the Orsimer can immediately heal themselves for EB Health Points then increase their Strength Bonus and Resistance (Magic) trait by EB / 2 (round down) for 1 minute.
+
+@@ 3 titulo
+Redguard
+
+@@ 4 titulo
+High Men
+
+@@ 5 par
+*The men of Yokuda are unaffected by such trifling things as disease or venom. They are above it.* **Adept (Any)** The Redguard becomes Immune to Disease, and increases their Resistance (Poison) trait by +1.
+
+@@ 6 titulo
+Adrenaline Burst
+
+@@ 7 par
+*Some Redguards revel in the thrill of combat to such a degree that their delight numbs them to mortal agony.* **Expert (Any), Requires High Men** The Redguard’s Adrenaline Rush power instead regenerates 2 Stamina Points immediately, and also heals the Redguard for 5 Health Points. Additionally, the Redguard ignores all Shock penalties from wounds until the Adrenaline Rush expires.
+
+@@ 8 titulo
+Expanded Racial Talents
+
+@@ 9 par
+This section contains Talents for the expanded playable character races found in Expanded Races on page 43.
+
+@@ 10 titulo
+Ayleid
+
+@@ 11 titulo
+Birds of Prey
+
+@@ 12 par
+*The Ayleids had a distinct bird motif, respecting their speed and predatory nature, but also their nobility.* **Adept (Any)** The Ayleid gains +1 to their movement Speed and a +10 bonus to their Power Well trait.
+
+@@ 13 titulo
+Lords of the Niben
+
+@@ 14 par
+*The Ayleids used the power of starlight to fuel their raids on the ancient Nedes, eventually enslaving them.* **Expert (Any), Requires Birds of Prey** The Ayleid treats their Willpower Bonus as being 3 higher instead of 2 higher when under direct starlight for the purpose of the Empowered by Starlight Trait. Additionally, when they use the Free Action from Empowered by Starlight, the Ayleid can instead choose to regenerate 15 Magicka or 8 Health Points.

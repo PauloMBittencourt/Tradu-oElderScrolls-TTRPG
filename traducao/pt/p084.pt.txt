@@ -1,0 +1,47 @@
+@@ 1 titulo
+Feitor
+
+@@ 2 par
+*O personagem invoca mais Daedra de uma vez e mantém todos sob controle.* **Perito (Vontade)** Pode reduzir em 1 os PA exigidos por cada traço Elo Mental que o afete (mínimo 1).
+
+@@ 3 titulo
+Mestre das Hordas
+
+@@ 4 par
+*O conjurador domina a invocação de Daedra e mal precisa pensar para controlá-los.* **Mestre (Vontade) Exige Feitor** Pode reduzir em 1 os PA exigidos por cada traço Elo Mental (mínimo 0). Aplica-se a um máximo de criaturas invocadas igual ao seu BVo. Pode usar este talento ou Feitor numa criatura invocada, mas nunca ambos ao mesmo tempo.
+
+@@ 5 titulo
+Trapaceiro
+
+@@ 6 par
+*O personagem sabe que até as ilusões mais simples têm usos no dia a dia.* **Aprendiz (Vontade)** Pode usar Ilusão no lugar de Enganação, gastando 1 Ponto de Magicka a cada uso.
+
+@@ 7 titulo
+Canalizador do Vazio
+
+@@ 8 par
+*O conjurador fortalece os Daedra invocados.* **Perito (Vontade)** Pode gastar 1 Ponto de Vigor para aumentar a Robustez Natural de todos os seus Daedra invocados pelo seu bônus de Vontade, por uma Rodada.
+
+@@ 9 titulo
+As Marés Restauradoras de Oblivion
+
+@@ 10 par
+*O conjurador usa as marés negras do vazio para restaurar seus servos.* **Mestre (Vontade) Exige Canalizador do Vazio** Todos os Daedra invocados sob seu controle ganham Regeneração (BVo do conjurador).
+
+@@ 11 titulo
+Domínio de Armas
+
+@@ 12 par
+Estes talentos refletem benefícios de empunhar uma arma específica de determinada maneira, enquanto os talentos gerais de combate lidam com formas mais amplas de lutar. Permitem estilos de jogo baseados nas particularidades de cada arma.
+
+@@ 13 titulo
+Guerreiro Barbado
+
+@@ 14 par
+*O personagem aproveita bem a barba. A do machado, claro!* **Perito (Força, Agilidade)** Se um oponente bloquear seu ataque corpo a corpo de machado de batalha ou de guerra, pode gastar 1 Ponto de Vigor e fazer de imediato um teste resistido de Força contra ele. Se vencer, o alvo deixa o escudo cair. Se causar ao menos 1 de dano após a mitigação com um desses machados, também pode mover o alvo 1 metro em qualquer direção que não aumente a distância entre os dois.
+
+@@ 15 titulo
+Fera de Aço
+
+@@ 16 par
+*O personagem domina o mangual imprevisível e aterroriza o campo de batalha.* **Perito (Força)** Com um mangual ou mangual grande, pode gastar 1 Ponto de Ação ou de Vigor para fazê-lo girar e ganhar Ímpeto. Mantê-lo é uma Ação Livre. Ataques com Ímpeto causam +1d4 (mangual) ou +1d6 (mangual grande) de dano. Perde o Ímpeto ao fazer uma ação além de atacar com o mangual ou usar Disparada, ao ter um ataque com Ímpeto bloqueado ou quando o Mestre julgar apropriado. Seus manguais também ganham a qualidade Concussiva.

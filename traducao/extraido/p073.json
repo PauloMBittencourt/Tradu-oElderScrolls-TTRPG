@@ -1,0 +1,684 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.3046989440918,
+    56.391998291015625,
+    129.14871215820312,
+    70.38400268554688
+   ]
+  ],
+  "en": "Hyper Awareness",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    69.91300201416016,
+    298.7667236328125,
+    83.71800231933594
+   ],
+   [
+    45.1088981628418,
+    83.11100006103516,
+    134.2628173828125,
+    96.3219985961914
+   ],
+   [
+    45.024200439453125,
+    96.11100006103516,
+    133.54010009765625,
+    109.3219985961914
+   ],
+   [
+    43.99020004272461,
+    108.91300201416016,
+    299.5810852050781,
+    122.89399719238281
+   ],
+   [
+    45.24420166015625,
+    121.91300201416016,
+    299.37567138671875,
+    135.8939971923828
+   ],
+   [
+    45.24420166015625,
+    134.91299438476562,
+    299.24835205078125,
+    148.8939971923828
+   ],
+   [
+    45.543399810791016,
+    147.91299438476562,
+    122.7634048461914,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character uses their extreme awareness to dominate combat.* **Master (Perception) Requires Observant** When the character passes any Combat Style or Evade skill test they can choose to take the number of degrees of success that they rolled, or take a number equal to their Observe skill rank instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    173.39199829101562,
+    74.70470428466797,
+    187.38400268554688
+   ]
+  ],
+  "en": "Invisible",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    186.91299438476562,
+    299.0687255859375,
+    200.71800231933594
+   ],
+   [
+    36.13090133666992,
+    199.91299438476562,
+    246.1286163330078,
+    213.71800231933594
+   ],
+   [
+    35.55120086669922,
+    213.11099243164062,
+    142.8881072998047,
+    226.32200622558594
+   ],
+   [
+    36.145198822021484,
+    225.91299438476562,
+    295.7957458496094,
+    239.8939971923828
+   ]
+  ],
+  "en": "*The character is aware of every leaf and branch around them as they move and rarely make a sound or leaves a trace.* **Apprentice (Perception)** Survival tests made to track the character suffer a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    251.39199829101562,
+    104.08070373535156,
+    265.3840026855469
+   ]
+  ],
+  "en": "Keen Intuition",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    264.9129943847656,
+    298.9983825683594,
+    278.7179870605469
+   ],
+   [
+    36.11220169067383,
+    277.9129943847656,
+    177.99899291992188,
+    291.7179870605469
+   ],
+   [
+    36.1088981628418,
+    291.1109924316406,
+    124.15180969238281,
+    304.3219909667969
+   ],
+   [
+    34.99020004272461,
+    303.9129943847656,
+    299.10943603515625,
+    317.8940124511719
+   ],
+   [
+    36.24420166015625,
+    316.9129943847656,
+    299.2589111328125,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    251.6461639404297,
+    343.8940124511719
+   ]
+  ],
+  "en": "*The character has a powerful intuition developed through experience and rarely misses important details.* **Expert (Perception)** When the character passes an Observe skill test they can choose to take the number of degrees of success that they rolled or take a number equal to their Observe skill rank instead.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    355.3919982910156,
+    100.07030487060547,
+    369.3840026855469
+   ]
+  ],
+  "en": "Light Sleeper",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    368.9129943847656,
+    289.1969299316406,
+    382.7179870605469
+   ],
+   [
+    36.13090133666992,
+    381.9129943847656,
+    150.0502166748047,
+    395.7179870605469
+   ],
+   [
+    35.55120086669922,
+    395.1109924316406,
+    142.8881072998047,
+    408.3219909667969
+   ],
+   [
+    34.95830154418945,
+    407.9129943847656,
+    299.643310546875,
+    421.8940124511719
+   ],
+   [
+    36.277198791503906,
+    420.9129943847656,
+    298.6590576171875,
+    434.8940124511719
+   ]
+  ],
+  "en": "*The character is a particularly light sleeper and seems to be able to sense danger approaching.* **Apprentice (Perception)** The character always counts as being awake for the purposes of making Observe tests and determining surprise, even if asleep.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.3046989440918,
+    446.3919982910156,
+    112.50469970703125,
+    460.3840026855469
+   ]
+  ],
+  "en": "Danger Sense",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    459.9129943847656,
+    298.9465026855469,
+    473.7179870605469
+   ],
+   [
+    45.15729904174805,
+    472.9129943847656,
+    74.61529541015625,
+    486.7179870605469
+   ],
+   [
+    44.81520080566406,
+    486.1109924316406,
+    158.12509155273438,
+    499.3219909667969
+   ],
+   [
+    45.024200439453125,
+    499.1109924316406,
+    146.2121124267578,
+    512.322021484375
+   ],
+   [
+    43.95830154418945,
+    511.9129943847656,
+    301.4819030761719,
+    525.8939819335938
+   ],
+   [
+    45.222198486328125,
+    524.9130249023438,
+    177.63909912109375,
+    538.8939819335938
+   ]
+  ],
+  "en": "*The character has a sixth sense that allows them to anticipate danger.* **Journeyman (Perception) Requires Light Sleeper** The character can always test Perception to avoid surprise, regardless of the circumstances.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.13800048828125,
+    65.93599700927734,
+    366.97802734375,
+    84.2239990234375
+   ]
+  ],
+  "en": "Combat",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    82.91300201416016,
+    578.8441772460938,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    539.5353393554688,
+    109.89399719238281
+   ]
+  ],
+  "en": "Combat talents improve a character’s ability to successfully engage and triumph in a variety of combat scenarios.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    121.39199829101562,
+    379.34698486328125,
+    135.38400268554688
+   ]
+  ],
+  "en": "Arms Master",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    134.91299438476562,
+    578.1848754882812,
+    148.71800231933594
+   ],
+   [
+    315.1903076171875,
+    147.91299438476562,
+    442.7110595703125,
+    161.71800231933594
+   ],
+   [
+    314.55120849609375,
+    161.11099243164062,
+    425.5071716308594,
+    174.32200622558594
+   ],
+   [
+    313.95831298828125,
+    173.91299438476562,
+    578.8274536132812,
+    187.8939971923828
+   ],
+   [
+    315.189208984375,
+    186.91299438476562,
+    564.4348754882812,
+    200.8939971923828
+   ]
+  ],
+  "en": "*The character is skilled in the fundamentals of combat and is at home using all sorts of weapons.* **Adept (Strength, Agility)** The character never suffers the usual -20 untrained penalty for using weapons not included in one of their Combat Styles.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    212.39199829101562,
+    362.2966613769531,
+    226.38400268554688
+   ]
+  ],
+  "en": "Berserker",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    225.91299438476562,
+    520.1895751953125,
+    239.71800231933594
+   ],
+   [
+    315.0758972167969,
+    239.11099243164062,
+    403.5038146972656,
+    252.32200622558594
+   ],
+   [
+    313.95831298828125,
+    251.91299438476562,
+    578.3203735351562,
+    265.8940124511719
+   ],
+   [
+    315.4554138183594,
+    264.9129943847656,
+    578.5875244140625,
+    278.8940124511719
+   ],
+   [
+    315.0076904296875,
+    277.9129943847656,
+    578.2608642578125,
+    291.8940124511719
+   ],
+   [
+    315.4554138183594,
+    290.9129943847656,
+    538.8324584960938,
+    304.8940124511719
+   ]
+  ],
+  "en": "*The character can psych themselves up into a frenzy.* **Novice (Willpower)** The character may take a Primary Action to gain the Frenzied condition. They only attack enemies as long as the condition was entered voluntarily. When the character loses the frenzied condition, they only lose 1 SP instead of the usual 2.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.04730224609375,
+    316.3919982910156,
+    406.6300964355469,
+    330.3840026855469
+   ]
+  ],
+  "en": "Controlled Anger",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    329.9129943847656,
+    577.8961791992188,
+    343.7179870605469
+   ],
+   [
+    323.55120849609375,
+    343.1109924316406,
+    408.0851135253906,
+    356.3219909667969
+   ],
+   [
+    324.0242004394531,
+    356.1109924316406,
+    408.6240539550781,
+    369.3219909667969
+   ],
+   [
+    324.0902099609375,
+    368.9129943847656,
+    578.2491455078125,
+    382.8940124511719
+   ],
+   [
+    324.4554138183594,
+    381.9129943847656,
+    578.8102416992188,
+    395.8940124511719
+   ],
+   [
+    324.24420166015625,
+    394.9129943847656,
+    578.3429565429688,
+    408.8940124511719
+   ],
+   [
+    324.4554138183594,
+    407.9129943847656,
+    578.4884643554688,
+    421.8940124511719
+   ],
+   [
+    324.24420166015625,
+    420.9129943847656,
+    578.5641479492188,
+    434.8940124511719
+   ],
+   [
+    324.14520263671875,
+    433.9129943847656,
+    578.1380615234375,
+    447.8940124511719
+   ],
+   [
+    323.9252014160156,
+    446.9129943847656,
+    406.8211975097656,
+    460.8940124511719
+   ]
+  ],
+  "en": "*The character’s rage burns hot one moment, and vanishes the next.* **Adept (Willpower) Requires Berserker** Once per Short Rest, the character may remove the Frenzied condition as a Free Action. They can also roll a +0 Willpower test to take control of any involuntarily applied Frenzied condition. The character no longer loses SP as part of losing the Frenzied condition, but cannot retain SP over their max SP. They also halve any skill test penalties associated with the Frenzied condition.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.3046875,
+    472.3919982910156,
+    417.7114562988281,
+    486.3840026855469
+   ]
+  ],
+  "en": "Rage-fueled Frenzy",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    485.9129943847656,
+    578.1130981445312,
+    499.7179870605469
+   ],
+   [
+    324.0132141113281,
+    498.9129943847656,
+    453.3599548339844,
+    512.718017578125
+   ],
+   [
+    323.55120849609375,
+    512.1110229492188,
+    408.0851135253906,
+    525.322021484375
+   ],
+   [
+    324.0242004394531,
+    525.1110229492188,
+    408.6240539550781,
+    538.322021484375
+   ],
+   [
+    322.95831298828125,
+    537.9130249023438,
+    578.28173828125,
+    551.8939819335938
+   ],
+   [
+    324.24420166015625,
+    550.9130249023438,
+    566.5612182617188,
+    564.8939819335938
+   ]
+  ],
+  "en": "*The character pours their pent up rage into a few frightening moments of glorious destruction.* **Adept (Willpower) Requires Berserker** The character doubles bonuses to their Strength Bonus and their Stamina Points gained from the Frenzied condition.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    322.6106872558594,
+    576.3920288085938,
+    406.657470703125,
+    590.3839721679688
+   ]
+  ],
+  "en": "'Tis But a Scratch",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    589.9130249023438,
+    578.1016845703125,
+    603.718017578125
+   ],
+   [
+    324.05389404296875,
+    602.9130249023438,
+    357.5598449707031,
+    616.718017578125
+   ],
+   [
+    324.10888671875,
+    616.1110229492188,
+    412.6357421875,
+    629.322021484375
+   ],
+   [
+    324.0242004394531,
+    629.1110229492188,
+    408.6240539550781,
+    642.322021484375
+   ],
+   [
+    322.9902038574219,
+    641.9130249023438,
+    578.4898071289062,
+    655.8939819335938
+   ],
+   [
+    324.2771911621094,
+    654.9130249023438,
+    578.3821411132812,
+    668.8939819335938
+   ],
+   [
+    324.4664001464844,
+    667.9130249023438,
+    577.95703125,
+    681.8939819335938
+   ],
+   [
+    324.2991943359375,
+    680.9130249023438,
+    578.1642456054688,
+    694.8939819335938
+   ],
+   [
+    324.24420166015625,
+    693.9130249023438,
+    502.85015869140625,
+    707.8939819335938
+   ]
+  ],
+  "en": "*The character can channel their frenzy to ignore debilitating wounds.* **Expert (Endurance) Requires Berserker** While the character is frenzied, they double the associated bonus to their Wound Threshold and ignore any Crippled or Lost Limb/Body Conditions that they gain during this frenzy. These effects are immediately applied as normal once the character loses the Frenzied condition.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

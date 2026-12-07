@@ -1,0 +1,44 @@
+@@ 1 titulo
+Quem Não Arrisca Não Petisca
+
+@@ 2 par
+*O personagem sabe quando contornar regras para obter resultados.* **Adepto (Inteligência)** Pode ignorar os procedimentos de segurança ao criar uma poção. Ganha +20 no teste de Alquimia, mas a poção gera um efeito adverso se rolar dígitos iguais. Se o teste fracassar, o efeito adverso é automático (role 1d4 na tabela correspondente e some o maior nível de feitiço incluído). Ignore Mestre Alquimista ao usar esse efeito.
+
+@@ 3 titulo
+Tentativa e Erro
+
+@@ 4 par
+*O personagem aprende com cada erro.* **Oficial (Inteligência)** Ganha +10 cumulativos em testes de Alquimia para preparar uma poção ou veneno se seu último teste foi uma tentativa fracassada de criar a mesma poção (máximo +30).
+
+@@ 5 titulo
+Recuperar Energia
+
+@@ 6 par
+*O personagem desfaz com cuidado a trama de magicka de um encantamento fracassado e recupera a energia.* **Perito (Inteligência)** Ao fracassar num teste de Encantamento para criar um encantamento, pode fazer outro teste com -40. Se passar, a gema de alma não é destruída e mantém toda a energia. Pode tentar com -20 em vez disso: se passar, a gema sobrevive, mas perde a energia.
+
+@@ 7 titulo
+Gerais
+
+@@ 8 par
+Talentos gerais têm aplicação ampla ou não se encaixam em outra categoria.
+
+@@ 9 titulo
+Perito (Especialização)
+
+@@ 10 par
+*O personagem domina sua área de especialização.* **Perito ([Características Regentes da perícia]) Exige grau adepto na perícia** Escolha uma especialização que já tenha. Pode rolar de novo testes fracassados nessa especialização, uma vez por teste. Este talento pode ser comprado várias vezes, para especializações diferentes.
+
+@@ 11 titulo
+Grão-Mestre (Perícia)
+
+@@ 12 par
+*O personagem é o melhor no que faz.* **Mestre ([Características Regentes da perícia]) Exige grau mestre na perícia escolhida** Pode rolar de novo testes fracassados da perícia escolhida, uma vez por teste. Não se acumula com outros talentos que permitam novas rolagens. Pode ser comprado para várias perícias. Numa perícia mágica, aumenta em +1 o bônus ao grau efetivo, permitindo conjurar feitiços de Grão-Mestre, encantar efeitos de feitiços de Mestre ou criar efeitos de poções/venenos de nível 6 sem penalidade.
+
+@@ 13 titulo
+Intocável
+
+@@ 14 par
+*O personagem tem muita sorte e sempre parece sair ileso dos piores apuros. Mas até quando?* **Mestre (Qualquer)** Pode substituir seu Limiar de Ferimento por três vezes o bônus de Sorte. Se for atingido por um ataque, após a rolagem de dano pode gastar quantos PS disponíveis quiser para aumentar seu LF no mesmo valor ao resolver esse ataque.
+
+@@ 15 par
+**Regra Opcional: Ferimentos Alternativos** Se o grupo usa as regras alternativas de Ferimentos em Saúde Física, no Capítulo 5, substitua o efeito de Intocável por: “O personagem pode gastar um Ponto de Sorte para rolar de novo um teste de Choque fracassado. Pode fazer isso várias vezes num mesmo teste.”

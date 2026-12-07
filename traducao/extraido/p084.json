@@ -1,0 +1,570 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    225.39199829101562,
+    87.7405014038086,
+    239.38400268554688
+   ]
+  ],
+  "en": "Taskmaster",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    238.91299438476562,
+    298.8872985839844,
+    252.71800231933594
+   ],
+   [
+    36.11220169067383,
+    251.91299438476562,
+    139.8092041015625,
+    265.7179870605469
+   ],
+   [
+    36.1088981628418,
+    265.1109924316406,
+    123.60179901123047,
+    278.3219909667969
+   ],
+   [
+    34.95830154418945,
+    277.9129943847656,
+    299.785400390625,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    232.72508239746094,
+    304.8940124511719
+   ]
+  ],
+  "en": "*The character is able to summon more Daedra at the same time and keep them all in line.* **Expert (Willpower)** The character may reduce the AP required by each Mindlock trait affecting them by 1 (to a minimum of 1).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.14739990234375,
+    316.3919982910156,
+    149.3194122314453,
+    330.3840026855469
+   ]
+  ],
+  "en": "Master of the Hordes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    329.9129943847656,
+    251.7516326904297,
+    343.7179870605469
+   ],
+   [
+    44.96590042114258,
+    342.9129943847656,
+    267.3935852050781,
+    356.7179870605469
+   ],
+   [
+    45.1088981628418,
+    356.1109924316406,
+    133.7128143310547,
+    369.3219909667969
+   ],
+   [
+    45.024200439453125,
+    369.1109924316406,
+    136.8961944580078,
+    382.3219909667969
+   ],
+   [
+    43.95830154418945,
+    381.9129943847656,
+    299.7542419433594,
+    395.8940124511719
+   ],
+   [
+    45.24420166015625,
+    394.9129943847656,
+    299.9266357421875,
+    408.8940124511719
+   ],
+   [
+    45.24420166015625,
+    407.9129943847656,
+    299.6058349609375,
+    421.8940124511719
+   ],
+   [
+    45.466400146484375,
+    420.9129943847656,
+    299.7249450683594,
+    434.8940124511719
+   ],
+   [
+    45.466400146484375,
+    433.9129943847656,
+    298.70703125,
+    447.8940124511719
+   ]
+  ],
+  "en": "*The conjurer is a master at summoning Daedra and barely needs a thought to keep most under their control.* **Master (Willpower) Requires Taskmaster** The character may reduce the AP required by each Mindlock trait affecting them by 1 (to a minimum of 0). This can apply to a maximum number of creatures summoned in this way equal to the summoners WB. A character may use this talent or Taskmaster on a summoned creature, but not both at once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    459.3919982910156,
+    75.49929809570312,
+    473.3840026855469
+   ]
+  ],
+  "en": "Trickster",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    472.9129943847656,
+    299.0744934082031,
+    486.7179870605469
+   ],
+   [
+    36.19029998779297,
+    485.9129943847656,
+    185.32717895507812,
+    499.7179870605469
+   ],
+   [
+    35.55120086669922,
+    499.1109924316406,
+    142.33810424804688,
+    512.322021484375
+   ],
+   [
+    34.95830154418945,
+    511.9129943847656,
+    299.2001953125,
+    525.8939819335938
+   ],
+   [
+    36.543399810791016,
+    524.9130249023438,
+    298.4453430175781,
+    538.8939819335938
+   ]
+  ],
+  "en": "*The character has learned that even the simplest of illusions can have practical, everyday applications.* **Apprentice (Willpower)** The character can use the Illusion skill in place of the Deceive skill, but each time they do so they must spend 1 magicka point.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    550.3920288085938,
+    108.15470886230469,
+    564.3839721679688
+   ]
+  ],
+  "en": "Void Channeler",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    563.9130249023438,
+    244.15963745117188,
+    577.718017578125
+   ],
+   [
+    36.1088981628418,
+    577.1110229492188,
+    123.60179901123047,
+    590.322021484375
+   ],
+   [
+    34.95830154418945,
+    589.9130249023438,
+    299.8074951171875,
+    603.8939819335938
+   ],
+   [
+    36.543399810791016,
+    602.9130249023438,
+    299.3775939941406,
+    616.8939819335938
+   ],
+   [
+    34.99020004272461,
+    615.9130249023438,
+    177.38409423828125,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The conjurer can empower their summoned Daedra.* **Expert (Willpower)** The character can spend a Stamina Point to increase all their summoned Daedra’s Natural Toughness by the Conjurer’s Willpower Bonus for one Round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    43.78450012207031,
+    641.3920288085938,
+    194.19129943847656,
+    655.3839721679688
+   ]
+  ],
+  "en": "The Mending Tides of Oblivion",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    654.9130249023438,
+    262.5777893066406,
+    668.718017578125
+   ],
+   [
+    45.06489944458008,
+    667.9130249023438,
+    170.68492126464844,
+    681.718017578125
+   ],
+   [
+    45.1088981628418,
+    681.1110229492188,
+    133.7128143310547,
+    694.322021484375
+   ],
+   [
+    45.024200439453125,
+    694.1110229492188,
+    156.7830810546875,
+    707.322021484375
+   ],
+   [
+    44.507198333740234,
+    706.9130249023438,
+    299.19012451171875,
+    720.8939819335938
+   ],
+   [
+    44.925201416015625,
+    719.9130249023438,
+    197.60409545898438,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The conjurer can harness the rippling black tides of the void to replenish their minions.* **Master (Willpower) Requires Void Channeler** All summoned daedra under the character’s control gain the Regeneration (Conjurer’s WB) trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.514404296875,
+    65.93599700927734,
+    433.61688232421875,
+    84.2239990234375
+   ]
+  ],
+  "en": "Weapon Expertise",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    82.91300201416016,
+    578.0953369140625,
+    96.89399719238281
+   ],
+   [
+    315.2771911621094,
+    95.91300201416016,
+    578.7744750976562,
+    109.89399719238281
+   ],
+   [
+    315.2221984863281,
+    108.91300201416016,
+    578.0889892578125,
+    122.89399719238281
+   ],
+   [
+    315.0076904296875,
+    121.91300201416016,
+    578.263427734375,
+    135.8939971923828
+   ],
+   [
+    315.25628662109375,
+    134.91299438476562,
+    577.85009765625,
+    148.8939971923828
+   ]
+  ],
+  "en": "These talents are distinct from general combat talents, which are mostly concerned with general styles of fighting, in that they reflect an advantage that a character has when wielding a specific weapon in a particular way. They are intended to enable specific play-styles based around the unique features of a given weapon.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    160.39199829101562,
+    396.8674621582031,
+    174.38400268554688
+   ]
+  ],
+  "en": "Bearded Warrior",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    173.91299438476562,
+    577.8857421875,
+    187.71800231933594
+   ],
+   [
+    315.14520263671875,
+    186.91299438476562,
+    397.9520568847656,
+    200.71800231933594
+   ],
+   [
+    315.10888671875,
+    200.11099243164062,
+    431.6638488769531,
+    213.32200622558594
+   ],
+   [
+    313.9902038574219,
+    212.91299438476562,
+    578.0353393554688,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.1807250976562,
+    239.8939971923828
+   ],
+   [
+    315.4554138183594,
+    238.91299438476562,
+    578.336669921875,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    578.7474365234375,
+    265.8940124511719
+   ],
+   [
+    315.0076904296875,
+    264.9129943847656,
+    580.5369262695312,
+    278.8940124511719
+   ],
+   [
+    315.0076904296875,
+    277.9129943847656,
+    578.1864013671875,
+    291.8940124511719
+   ],
+   [
+    315.0076904296875,
+    290.9129943847656,
+    578.1829833984375,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    578.8251342773438,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    480.8382263183594,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character has learned to make the best of their beard. The one on the axe, of course!* **Expert (Strength, Agility)** When the character makes a melee attack with a battle axe or war axe that their opponent successfully blocks, then the character can spend a Stamina point to immediately make an opposed Strength test against the target. If the character wins, the target drops their shield to the ground. Additionally, when the character deals at least one damage after mitigation with either a battle or war axe then they may choose to move the target one meter in any direction that does not cause their distance from the character to increase.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    511.3919982910156,
+    382.1807556152344,
+    525.3839721679688
+   ]
+  ],
+  "en": "Beast of Steel",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    524.9130249023438,
+    578.017578125,
+    538.718017578125
+   ],
+   [
+    315.1122131347656,
+    537.9130249023438,
+    443.7681579589844,
+    551.718017578125
+   ],
+   [
+    315.10888671875,
+    551.1110229492188,
+    393.2627868652344,
+    564.322021484375
+   ],
+   [
+    313.9902038574219,
+    563.9130249023438,
+    578.7897338867188,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.507080078125,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    578.1597290039062,
+    603.8939819335938
+   ],
+   [
+    314.9252014160156,
+    602.9130249023438,
+    578.4747924804688,
+    616.8939819335938
+   ],
+   [
+    315.24420166015625,
+    615.9130249023438,
+    580.5892333984375,
+    629.8939819335938
+   ],
+   [
+    314.8174133300781,
+    628.9130249023438,
+    578.8322143554688,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.1195678710938,
+    655.8939819335938
+   ],
+   [
+    315.2771911621094,
+    654.9130249023438,
+    578.1701049804688,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    578.5101318359375,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    413.0221252441406,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character has mastered the fickle flail, and wields it to deadly and terrifying effect on the field.* **Expert (Strength)** When wielding a flail or great flail, the character can spend either an Action Point or a Stamina Point to build up Momentum as they begin spinning the flail. Maintaining momentum is a Free Action. For attacks made with momentum, the character rolls an additional d4 (flail) or d6 (great flail) for damage. Momentum is lost when the character takes an Action other than attacking with the flail or dashing, when an attack with momentum is blocked, or at any other time the GM deems appropriate. Additionally, flails wielded by the character gain the Concussive quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

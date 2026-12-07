@@ -1,0 +1,35 @@
+@@ 1 par
+**Telekinesis (X)** Characters with this trait can move objects with their mind within a range of 10 * X meters. This can only be used to move fairly small objects (at most a large crate or barrel) at a speed of about 1 meter per second (6 per round).
+
+@@ 2 par
+The character can also throw an object at an opponent. This is a Primary Action and a Ranged Attack, and it uses Mysticism (Willpower) for the test. Any object used in this manner counts as an improvised weapon and can only be thrown a distance of WB * 2 meters.
+
+@@ 3 par
+**Terrifying (X)** Those who encounter this character must immediately make a Horror (X) test.
+
+@@ 4 par
+**Tough (X)** Increase Wound Threshold by X.
+
+@@ 5 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health on page 108, replace the text for the Tough trait with "Character gains a +(10 * X) bonus to Shock Tests".
+
+@@ 6 par
+**Undead** Characters with this trait are mere walking corpses. They do not breathe or require organs to function. They are immune to things such as disease, poison, passive wound effects, aging, fatigue, and a number of conditions including but not limited to dazed, deafened, and organ damage. Use common sense when deciding what can and cannot affect characters with this trait. The character cannot spend Stamina Points if doing so would bring their current SP to below 0.
+
+@@ 7 par
+**Undying** Characters are free from most concerns of the living. They are immune to disease and the effects of aging.
+
+@@ 8 par
+**Unnatural Senses (*, X)** The character with this trait can perceive its surroundings using additional and/or different senses than the usual. Their Senses allow them to detect the things specified by * within range of X meters (even through solid objects). If * is “all” then their Senses have been replaced entirely, and they can simply see “normally” through solid objects up to X meters away.
+
+@@ 9 par
+**Weak Bones (X)** Reduce Wound Threshold by X.
+
+@@ 10 par
+**Weakness (*, X)** Characters with this trait are weak to a certain damage or effect type. They increase damage of * type by X after any other mitigation and suffer a -10 penalty per X to tests made to resist non-damaging effects of this type.
+
+@@ 11 par
+If this trait would stack for a single damage type, instead only apply the highest value of X. Different values of * damage type are considered different traits.
+
+@@ 12 par
+In cases where the character is not making the * related test, but rather a * related roll is being made against one of their Characteristics, decrease that characteristic by 10 times X for the purposes of resolving that roll.

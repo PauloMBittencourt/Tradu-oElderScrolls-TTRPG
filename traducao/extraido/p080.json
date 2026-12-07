@@ -1,0 +1,826 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.354000091552734,
+    52.93600082397461,
+    92.49640655517578,
+    71.51200103759766
+   ]
+  ],
+  "en": "Mobility",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.0400695800781,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.6987609863281,
+    96.89399719238281
+   ],
+   [
+    36.26729965209961,
+    95.91300201416016,
+    231.56016540527344,
+    109.89399719238281
+   ]
+  ],
+  "en": "The mobility talents improve a character’s ability to move through their environment quickly, effectively, and without harming themself, both in and out of combat.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    121.39199829101562,
+    112.57382202148438,
+    135.38400268554688
+   ]
+  ],
+  "en": "Armored Agility",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.577701568603516,
+    134.91299438476562,
+    298.52947998046875,
+    148.71800231933594
+   ],
+   [
+    36.05390167236328,
+    147.91299438476562,
+    80.21891021728516,
+    161.71800231933594
+   ],
+   [
+    36.1088981628418,
+    161.11099243164062,
+    106.29879760742188,
+    174.32200622558594
+   ],
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.8609619140625,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.3109436035156,
+    200.8939971923828
+   ],
+   [
+    36.277198791503906,
+    199.91299438476562,
+    63.029197692871094,
+    213.8939971923828
+   ]
+  ],
+  "en": "*With enough training even heavily armored warriors can maneuver with grace.* **Expert (Agility)** The character reduces Acrobatics test penalties gained from their armor class by their Acrobatics skill rank minus 1 multiplied by 10.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    225.39199829101562,
+    109.07099914550781,
+    239.38400268554688
+   ]
+  ],
+  "en": "Assassin Strike",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    238.91299438476562,
+    239.6397247314453,
+    252.71800231933594
+   ],
+   [
+    35.81520080566406,
+    252.11099243164062,
+    131.27210998535156,
+    265.3219909667969
+   ],
+   [
+    35.93619918823242,
+    264.9129943847656,
+    299.5741271972656,
+    278.8940124511719
+   ],
+   [
+    36.277198791503906,
+    277.9129943847656,
+    299.6350402832031,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    265.153076171875,
+    304.8940124511719
+   ]
+  ],
+  "en": "*The character can strike rapidly and then fall back.* **Journeyman (Agility)** If the character successfully inflicts damage with an attack (after mitigation), then the target of that attack cannot make an attack of opportunity against the character during that Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    316.3919982910156,
+    66.6593017578125,
+    330.3840026855469
+   ]
+  ],
+  "en": "Catfall",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    329.9129943847656,
+    268.1275329589844,
+    343.7179870605469
+   ],
+   [
+    35.55120086669922,
+    343.1109924316406,
+    125.03510284423828,
+    356.3219909667969
+   ],
+   [
+    35.925201416015625,
+    355.9129943847656,
+    299.1441650390625,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    280.73236083984375,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The character can fall a surprising distance without harm.* **Apprentice (Agility)** Reduce the distance the character falls by a number of meters equal to their Agility bonus when calculating fall damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    394.3919982910156,
+    65.27930450439453,
+    408.3840026855469
+   ]
+  ],
+  "en": "Ghost",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    407.9129943847656,
+    232.3675994873047,
+    421.7179870605469
+   ],
+   [
+    36.1088981628418,
+    421.1109924316406,
+    106.29879760742188,
+    434.3219909667969
+   ],
+   [
+    34.95830154418945,
+    433.9129943847656,
+    275.1971130371094,
+    447.8940124511719
+   ]
+  ],
+  "en": "*The character can move both quickly and silently.* **Expert (Agility)** The character moves at their normal speed when hidden.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    459.3919982910156,
+    92.12870788574219,
+    473.3840026855469
+   ]
+  ],
+  "en": "Hard Target",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    472.9129943847656,
+    298.9906311035156,
+    486.7179870605469
+   ],
+   [
+    35.81520080566406,
+    486.1109924316406,
+    131.27210998535156,
+    499.3219909667969
+   ],
+   [
+    35.93619918823242,
+    498.9129943847656,
+    299.5181884765625,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.1834716796875,
+    525.8939819335938
+   ],
+   [
+    36.18920135498047,
+    524.9130249023438,
+    258.1438903808594,
+    538.8939819335938
+   ]
+  ],
+  "en": "*The character can move fast, ducking and dodging without slowing.* **Journeyman (Agility)** If the character takes the Dash action and moves at least half of their base Speed, then any ranged attacks made against them until the start of their next Turn suffer a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    550.3920288085938,
+    77.16468811035156,
+    564.3839721679688
+   ]
+  ],
+  "en": "Leap Up",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    563.9130249023438,
+    298.88214111328125,
+    577.718017578125
+   ],
+   [
+    36.07590103149414,
+    577.1110229492188,
+    107.20079803466797,
+    590.322021484375
+   ],
+   [
+    34.95830154418945,
+    589.9130249023438,
+    299.7821350097656,
+    603.8939819335938
+   ],
+   [
+    36.277198791503906,
+    602.9130249023438,
+    278.9327392578125,
+    616.8939819335938
+   ]
+  ],
+  "en": "*The character is able to quickly leap to their feet in a smooth motion.* **Novice (Agility)** The character can stand up from prone without spending any movement and without triggering attacks of opportunity.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    628.3920288085938,
+    88.43921661376953,
+    642.3839721679688
+   ]
+  ],
+  "en": "Step Aside",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    641.9130249023438,
+    298.8675231933594,
+    655.718017578125
+   ],
+   [
+    36.1088981628418,
+    655.1110229492188,
+    106.29879760742188,
+    668.322021484375
+   ],
+   [
+    35.899898529052734,
+    667.9130249023438,
+    299.2069091796875,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    217.4119873046875,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character can easily dance through a swirling melee unharmed.* **Expert (Agility)** Evade reactions against attacks of opportunity cost 0 AP unless the character fails the associated evade test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    380.879150390625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Swashbuckler",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.8758544921875,
+    83.71800231933594
+   ],
+   [
+    315.15289306640625,
+    82.91300201416016,
+    580.8983764648438,
+    96.71800231933594
+   ],
+   [
+    315.1122131347656,
+    95.91300201416016,
+    369.36309814453125,
+    109.71800231933594
+   ],
+   [
+    314.815185546875,
+    109.11100006103516,
+    410.2720947265625,
+    122.3219985961914
+   ],
+   [
+    313.95831298828125,
+    121.91300201416016,
+    578.288330078125,
+    135.8939971923828
+   ],
+   [
+    315.54339599609375,
+    134.91299438476562,
+    578.7088623046875,
+    148.8939971923828
+   ],
+   [
+    315.0076904296875,
+    147.91299438476562,
+    431.33160400390625,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character is able to fight well in a number of unconventional situations (such as swinging, climbing, on wobbly or slippery surfaces, and so forth).* **Journeyman (Agility)** The character ignores any limits placed on any combat related skill tests by their Athletics or Acrobatics skill ranks (except for when fighting underwater).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1639099121094,
+    173.39199829101562,
+    397.7467346191406,
+    187.38400268554688
+   ]
+  ],
+  "en": "Unnaturally Agile",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    186.91299438476562,
+    517.142578125,
+    200.71800231933594
+   ],
+   [
+    314.55120849609375,
+    200.11099243164062,
+    381.78216552734375,
+    213.32200622558594
+   ],
+   [
+    314.9361877441406,
+    212.91299438476562,
+    578.538330078125,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.9456176757812,
+    239.8939971923828
+   ],
+   [
+    314.89990234375,
+    238.91299438476562,
+    578.171875,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    578.4442138671875,
+    265.8940124511719
+   ],
+   [
+    315.2771911621094,
+    264.9129943847656,
+    577.8070678710938,
+    278.8940124511719
+   ]
+  ],
+  "en": "*The character is so fast they can even dodge arrows.* **Adept (Agility)** If the character successfully evades an area of effect attack, then they may immediately move a number of meters equal to their Evade skill rank. If this move would allow them to escape the affected area, they take no damage from the attack. This movement does not count toward their total movement for the round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    286.9360046386719,
+    380.81048583984375,
+    305.2239990234375
+   ]
+  ],
+  "en": "Resilience",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    303.9129943847656,
+    552.7750854492188,
+    317.8940124511719
+   ]
+  ],
+  "en": "Resilience talents enhance a character’s raw survivability.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    329.3919982910156,
+    360.9394836425781,
+    343.3840026855469
+   ]
+  ],
+  "en": "Die-Hard",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    342.9129943847656,
+    555.126708984375,
+    356.7179870605469
+   ],
+   [
+    314.55108642578125,
+    356.1109924316406,
+    400.12005615234375,
+    369.3219909667969
+   ],
+   [
+    313.95831298828125,
+    368.9129943847656,
+    578.6484375,
+    382.8940124511719
+   ],
+   [
+    315.46630859375,
+    381.9129943847656,
+    570.8414306640625,
+    395.8940124511719
+   ]
+  ],
+  "en": "*The character is able to shrug off the effects of many wounds.* **Adept (Endurance)** The character can reroll failed Endurance tests to resist the shock effects of a wound, or to avoid death, but only once per test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.1637878417969,
+    407.3919982910156,
+    384.9558410644531,
+    421.3840026855469
+   ]
+  ],
+  "en": "Unstoppable",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    420.9129943847656,
+    574.8516235351562,
+    434.7179870605469
+   ],
+   [
+    324.1087951660156,
+    434.1109924316406,
+    504.3745422363281,
+    447.3219909667969
+   ],
+   [
+    322.95831298828125,
+    446.9129943847656,
+    535.1131591796875,
+    460.8940124511719
+   ]
+  ],
+  "en": "*The character is able to soldier on even when heavily wounded.* **Master (Endurance), Requires Die-Hard** The character halves the passive effects of wounds.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.21990966796875,
+    472.3919982910156,
+    358.5878601074219,
+    486.3840026855469
+   ]
+  ],
+  "en": "Enduring",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    485.9129943847656,
+    529.4417114257812,
+    499.7179870605469
+   ],
+   [
+    314.55108642578125,
+    499.1109924316406,
+    400.12005615234375,
+    512.322021484375
+   ],
+   [
+    313.95819091796875,
+    511.9129943847656,
+    577.5370483398438,
+    525.8939819335938
+   ]
+  ],
+  "en": "*The character is able to push on even when exhausted.* **Adept (Endurance)** The character halves the penalties imposed by levels of fatigue.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3045959472656,
+    537.3920288085938,
+    353.52459716796875,
+    551.3839721679688
+   ]
+  ],
+  "en": "Iron Jaw",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.61279296875,
+    550.9130249023438,
+    491.4805908203125,
+    564.718017578125
+   ],
+   [
+    314.55108642578125,
+    564.1110229492188,
+    466.096923828125,
+    577.322021484375
+   ],
+   [
+    313.95819091796875,
+    576.9130249023438,
+    578.3103637695312,
+    590.8939819335938
+   ],
+   [
+    315.277099609375,
+    589.9130249023438,
+    522.10791015625,
+    603.8939819335938
+   ]
+  ],
+  "en": "*The character is hard to knock down or stop.* **Apprentice (Strength, Endurance)** The character is always entitled to an Endurance test to avoid being knocked back, knocked down, or stunned.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3045959472656,
+    615.3920288085938,
+    357.3045959472656,
+    629.3839721679688
+   ]
+  ],
+  "en": "Iron Will",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.61279296875,
+    628.9130249023438,
+    574.2774047851562,
+    642.718017578125
+   ],
+   [
+    314.55108642578125,
+    642.1110229492188,
+    399.0849914550781,
+    655.322021484375
+   ],
+   [
+    313.95819091796875,
+    654.9130249023438,
+    578.3488159179688,
+    668.8939819335938
+   ],
+   [
+    315.277099609375,
+    667.9130249023438,
+    580.4693603515625,
+    681.8939819335938
+   ],
+   [
+    315.277099609375,
+    680.9130249023438,
+    410.3171081542969,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character’s mind is a fortress protected against manipulation.* **Adept (Willpower)** The character may reroll failed Willpower tests to resist Illusion magic and any others forms of mental manipulation or coercion, but only once per test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

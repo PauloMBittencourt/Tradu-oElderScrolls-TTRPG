@@ -1,0 +1,764 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.98249816894531,
+    65.93599700927734,
+    115.3488998413086,
+    84.2239990234375
+   ]
+  ],
+  "en": "Spellcasting",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    37.06650161743164,
+    82.91300201416016,
+    300.38623046875,
+    96.89399719238281
+   ],
+   [
+    37.37670135498047,
+    95.91300201416016,
+    170.55258178710938,
+    109.89399719238281
+   ]
+  ],
+  "en": "Spellcasting talents improve a character’s ability to channel and control magicka through spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    37.22600173950195,
+    121.39199829101562,
+    98.64080810546875,
+    135.38400268554688
+   ]
+  ],
+  "en": "Bend Reality",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.53419876098633,
+    134.91299438476562,
+    299.9678039550781,
+    148.71800231933594
+   ],
+   [
+    37.06650161743164,
+    147.91299438476562,
+    166.0843963623047,
+    161.71800231933594
+   ],
+   [
+    36.73649978637695,
+    161.11099243164062,
+    149.49639892578125,
+    174.32200622558594
+   ],
+   [
+    35.879600524902344,
+    173.91299438476562,
+    300.2056884765625,
+    187.8939971923828
+   ],
+   [
+    37.387699127197266,
+    186.91299438476562,
+    300.20953369140625,
+    200.8939971923828
+   ],
+   [
+    36.55500030517578,
+    199.91299438476562,
+    111.74002075195312,
+    213.8939971923828
+   ]
+  ],
+  "en": "*The character is able to use Alteration cantrips in order to perform otherwise difficult physical feats.* **Journeyman (Willpower)** The character can use the Alteration skill in place of the Athletics or Acrobatics skills, but each time they do so they must spend 2 magicka points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    37.22600173950195,
+    225.39199829101562,
+    89.70201110839844,
+    239.38400268554688
+   ]
+  ],
+  "en": "Bladecaller",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.53419876098633,
+    238.91299438476562,
+    281.8538818359375,
+    252.71800231933594
+   ],
+   [
+    35.53419876098633,
+    251.91299438476562,
+    271.117919921875,
+    265.7179870605469
+   ],
+   [
+    37.03350067138672,
+    264.9129943847656,
+    193.5602264404297,
+    278.7179870605469
+   ],
+   [
+    36.47249984741211,
+    278.1109924316406,
+    121.00640106201172,
+    291.3219909667969
+   ],
+   [
+    35.879600524902344,
+    290.9129943847656,
+    300.7265930175781,
+    304.8940124511719
+   ],
+   [
+    37.06650161743164,
+    303.9129943847656,
+    300.9283142089844,
+    317.8940124511719
+   ],
+   [
+    37.03350067138672,
+    316.9129943847656,
+    300.3736877441406,
+    330.8940124511719
+   ],
+   [
+    37.19850158691406,
+    329.9129943847656,
+    163.64236450195312,
+    343.8940124511719
+   ]
+  ],
+  "en": "*The conjurer is proficient with the use of summoned weapons. They use the same ferocious will used to bind their Daedric armaments to channel their inner fury.* **Adept (Willpower)** The character can use their Willpower Bonus in place of their Strength Bonus when determining Slashing, Splitting, or Crushing damage when using a Bound Weapon summoned by the Conjure Weapon spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.36800003051758,
+    355.3919982910156,
+    112.2560043334961,
+    369.3840026855469
+   ]
+  ],
+  "en": "Weapon Echo",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.53419876098633,
+    368.9129943847656,
+    299.86639404296875,
+    382.7179870605469
+   ],
+   [
+    46.0004997253418,
+    381.9129943847656,
+    130.71151733398438,
+    395.7179870605469
+   ],
+   [
+    46.03020095825195,
+    395.1109924316406,
+    133.52310180664062,
+    408.3219909667969
+   ],
+   [
+    45.945499420166016,
+    408.1109924316406,
+    137.31039428710938,
+    421.3219909667969
+   ],
+   [
+    44.9114990234375,
+    420.9129943847656,
+    300.756103515625,
+    434.8940124511719
+   ],
+   [
+    46.37670135498047,
+    433.9129943847656,
+    300.3661193847656,
+    447.8940124511719
+   ],
+   [
+    46.16550064086914,
+    446.9129943847656,
+    299.9934997558594,
+    460.8940124511719
+   ],
+   [
+    46.464698791503906,
+    459.9129943847656,
+    300.7679138183594,
+    473.8940124511719
+   ],
+   [
+    46.19850158691406,
+    472.9129943847656,
+    300.3571472167969,
+    486.8940124511719
+   ],
+   [
+    45.50659942626953,
+    485.9129943847656,
+    300.83721923828125,
+    499.8940124511719
+   ],
+   [
+    46.37670135498047,
+    498.9129943847656,
+    300.1356201171875,
+    512.8939819335938
+   ],
+   [
+    46.16550064086914,
+    511.9129943847656,
+    302.4435119628906,
+    525.8939819335938
+   ],
+   [
+    46.19850158691406,
+    524.9130249023438,
+    302.5142822265625,
+    538.8939819335938
+   ],
+   [
+    45.85749816894531,
+    537.9130249023438,
+    300.8559265136719,
+    551.8939819335938
+   ],
+   [
+    46.37670135498047,
+    550.9130249023438,
+    284.017333984375,
+    564.8939819335938
+   ]
+  ],
+  "en": "*The character has mastered the art of weaving a conjured weapon in with their attacks.* **Expert (Willpower) Requires Bladecaller** When the character casts a Conjure Weapon spell, they may choose to reduce the duration of the spell to 1 round and allow the weapon to freely float above the ground in an unoccupied space they can see. When summoned in this way, the conjurer may make a single attack with the weapon on their Turn (which still counts as one of the total number of attacks they can do each round) using Combat Style (Willpower) for its test. The first of these attacks can be made as a Free Action, but subsequent attacks with a weapon echo require 1 AP. Immediately before or after making this attack, the character can move the weapon their WB meters in any direction.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.96860122680664,
+    576.3920288085938,
+    76.1365966796875,
+    590.3839721679688
+   ]
+  ],
+  "en": "Creative",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.53419876098633,
+    589.9130249023438,
+    300.135009765625,
+    603.718017578125
+   ],
+   [
+    36.93450164794922,
+    602.9130249023438,
+    241.85020446777344,
+    616.718017578125
+   ],
+   [
+    36.47249984741211,
+    616.1110229492188,
+    143.25941467285156,
+    629.322021484375
+   ],
+   [
+    36.17219924926758,
+    629.1110229492188,
+    250.74696350097656,
+    642.322021484375
+   ],
+   [
+    35.879600524902344,
+    641.9130249023438,
+    300.19415283203125,
+    655.8939819335938
+   ],
+   [
+    37.14350128173828,
+    654.9130249023438,
+    266.8322448730469,
+    668.8939819335938
+   ]
+  ],
+  "en": "*The character takes joy in the experiemental side of magic and is more efficient when not bound by traditional rules.* **Apprentice (Willpower) The character cannot take the Methodical talent** The character improves their Willpower bonus by 1 for spell restraint purposes when casting unconventional spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.9685974121094,
+    56.391998291015625,
+    374.5645751953125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Cryomancer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    69.91300201416016,
+    578.7706298828125,
+    83.71800231933594
+   ],
+   [
+    316.03350830078125,
+    82.91300201416016,
+    408.4104309082031,
+    96.71800231933594
+   ],
+   [
+    315.73651123046875,
+    96.11100006103516,
+    428.49639892578125,
+    109.3219985961914
+   ],
+   [
+    314.9114990234375,
+    108.91300201416016,
+    581.4744873046875,
+    122.89399719238281
+   ],
+   [
+    316.1654968261719,
+    121.91300201416016,
+    448.7914123535156,
+    135.8939971923828
+   ]
+  ],
+  "en": "*The character prefers the cold of elemental frost, freezing their enemies in their tracks.* **Journeyman (Willpower)** Whenever the character casts a spell that deals frost damage, increase the amount dealt by 1.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.9685974121094,
+    147.39199829101562,
+    352.1006164550781,
+    161.38400268554688
+   ]
+  ],
+  "en": "Control",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    160.91299438476562,
+    578.7708129882812,
+    174.71800231933594
+   ],
+   [
+    316.0664978027344,
+    173.91299438476562,
+    476.8513488769531,
+    187.71800231933594
+   ],
+   [
+    315.4725036621094,
+    187.11099243164062,
+    400.00640869140625,
+    200.32200622558594
+   ],
+   [
+    314.8796081542969,
+    199.91299438476562,
+    576.720458984375,
+    213.8939971923828
+   ]
+  ],
+  "en": "*The character is able to control their expenditure of magicka in order to limit the possibility of backfires.* **Adept (Willpower)** The character can test Willpower to negate a magical backfire.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.22601318359375,
+    225.39199829101562,
+    433.0580749511719,
+    239.38400268554688
+   ]
+  ],
+  "en": "Depth of Understanding",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    238.91299438476562,
+    578.8070678710938,
+    252.71800231933594
+   ],
+   [
+    316.03021240234375,
+    251.91299438476562,
+    576.0548706054688,
+    265.7179870605469
+   ],
+   [
+    316.03021240234375,
+    265.1109924316406,
+    408.5281066894531,
+    278.3219909667969
+   ],
+   [
+    314.8796081542969,
+    277.9129943847656,
+    524.2294921875,
+    291.8940124511719
+   ]
+  ],
+  "en": "*The character primarily relies on the depth of their natural magicka reserves and their understanding of the magical arts to cast spells.* **Expert (Intelligence)** The character gains the Power Well (IB x 5) Trait.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    329.8370056152344,
+    304.8299865722656,
+    560.5709838867188,
+    317.3800048828125
+   ],
+   [
+    334.0071105957031,
+    317.8299865722656,
+    553.4942626953125,
+    330.3800048828125
+   ],
+   [
+    334.03570556640625,
+    330.8299865722656,
+    552.0820922851562,
+    343.3800048828125
+   ]
+  ],
+  "en": "*“Sheathe your swords. Lay your shields on the ground. You will need no weapon and no armor, for the Magicka within you will be your guard and your guide from this day forward.”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    351.9212951660156,
+    356.8299865722656,
+    552.0584106445312,
+    369.3800048828125
+   ]
+  ],
+  "en": "*Raminus Polus to a group of Mages Guild initiates*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.14129638671875,
+    381.3919982910156,
+    385.3800964355469,
+    395.3840026855469
+   ]
+  ],
+  "en": "Electromancer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    394.9129943847656,
+    578.8522338867188,
+    408.7179870605469
+   ],
+   [
+    315.9751892089844,
+    407.9129943847656,
+    410.82818603515625,
+    421.7179870605469
+   ],
+   [
+    315.73651123046875,
+    421.1109924316406,
+    428.49639892578125,
+    434.3219909667969
+   ],
+   [
+    314.9114990234375,
+    433.9129943847656,
+    581.673828125,
+    447.8940124511719
+   ],
+   [
+    316.1654968261719,
+    446.9129943847656,
+    448.7914123535156,
+    460.8940124511719
+   ]
+  ],
+  "en": "*The character is a natural with electricity, blasting their enemies with aetheric lightning.* **Journeyman (Willpower)** Whenever the character casts a spell that deals shock damage, increase the amount dealt by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.22601318359375,
+    472.3919982910156,
+    384.4808349609375,
+    486.3840026855469
+   ]
+  ],
+  "en": "Living Armory",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    485.9129943847656,
+    579.055908203125,
+    499.7179870605469
+   ],
+   [
+    316.05218505859375,
+    498.9129943847656,
+    578.814697265625,
+    512.718017578125
+   ],
+   [
+    316.00048828125,
+    511.9129943847656,
+    579.0513916015625,
+    525.718017578125
+   ],
+   [
+    316.00048828125,
+    524.9130249023438,
+    477.53326416015625,
+    538.718017578125
+   ],
+   [
+    316.03021240234375,
+    538.1110229492188,
+    404.6341247558594,
+    551.322021484375
+   ],
+   [
+    314.8796081542969,
+    550.9130249023438,
+    579.3671264648438,
+    564.8939819335938
+   ],
+   [
+    316.3876953125,
+    563.9130249023438,
+    579.010986328125,
+    577.8939819335938
+   ],
+   [
+    315.4284973144531,
+    576.9130249023438,
+    581.5216674804688,
+    590.8939819335938
+   ],
+   [
+    315.8575134277344,
+    589.9130249023438,
+    579.569091796875,
+    603.8939819335938
+   ],
+   [
+    316.0664978027344,
+    602.9130249023438,
+    579.431884765625,
+    616.8939819335938
+   ],
+   [
+    316.1654968261719,
+    615.9130249023438,
+    579.483642578125,
+    629.8939819335938
+   ],
+   [
+    316.1654968261719,
+    628.9130249023438,
+    452.27728271484375,
+    642.8939819335938
+   ]
+  ],
+  "en": "*The conjurer has sharpened their mind like a keen blade and tempered their focus like skyforged steel. Through constant mental incantation they maintain their conjured arms and armour indefinitely, at the expense of their own focus.* **Master (Willpower)** The character can choose to reduce their AP by 1 point instead of paying the Magicka cost of Upkeeping all active Conjure Armour and Conjure Weapon effects that affect only the caster. If the character ever loses concentration, such as by being Stunned, Dazed, knocked Unconscious, or simply choosing to drop concentration, the spells’ effects immediately end as if they had not paid their Upkeep.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    316.0686950683594,
+    654.3920288085938,
+    394.2114562988281,
+    668.3839721679688
+   ]
+  ],
+  "en": "Magicka Cycling",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5342102050781,
+    667.9130249023438,
+    578.86328125,
+    681.718017578125
+   ],
+   [
+    316.03350830078125,
+    680.9130249023438,
+    452.5962829589844,
+    694.718017578125
+   ],
+   [
+    316.03021240234375,
+    694.1110229492188,
+    403.52313232421875,
+    707.322021484375
+   ],
+   [
+    314.8796081542969,
+    706.9130249023438,
+    579.1942749023438,
+    720.8939819335938
+   ],
+   [
+    316.14349365234375,
+    719.9130249023438,
+    393.79254150390625,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The character is able to recapture some of the magicka used to cast a spell, but doing so can be risky...* **Expert (Willpower)** The character improves their Willpower bonus by 2 for spell restraint purposes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ }
+]

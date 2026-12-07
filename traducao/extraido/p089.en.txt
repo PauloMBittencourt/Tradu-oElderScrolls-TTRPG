@@ -1,0 +1,71 @@
+@@ 1 titulo
+Dunmer
+
+@@ 2 titulo
+Ancestor’s Protection
+
+@@ 3 par
+*The Dunmer has paid great respect to their ancestors, and in return, their spirits smile upon them.* **Adept (Any)** The Dunmer increases their Resistance (Fire) trait by 1. Additionally, once per long rest, the dunmer can cast Sanctuary at level 2 as a Free Action. The spell lasts for three rounds, costs no Magicka Points, and requires no test to successfully cast.
+
+@@ 4 titulo
+Ancestor’s Wrath
+
+@@ 5 par
+*The Dunmer has a special bond with their ancestor, who is capable of manifesting from beyond to lend their aid in battle.* **Expert (Any), Requires Ancestor’s Protection** Increase the Sanctuary spell gained from the Ancestor’s Protection talent from level 2 to level 3. Additionally, once per long rest, the character can use a Secondary Cast Magic Action to cast the Fire Cloak spell at level 2. The spell lasts for three rounds, costs no Magicka Points, and requires no test to successfully cast.
+
+@@ 6 titulo
+Imperial
+
+@@ 7 titulo
+Red Diamond
+
+@@ 8 par
+*The Imperial endures like the cornerstones of the White Gold Tower. Unbreakable.* **Adept (Any)** The Imperial increases their bonus Stamina Points from Star of the West to 2 SP.
+
+@@ 9 titulo
+Imperial Luck
+
+@@ 10 par
+*The Empire was founded on the blade, but was built with gold.* **Expert (Any), Requires Red Diamond** The Imperial increases their bonus Stamina Points from Star of the West to 3 SP. Additionally, any time the Imperial spends LP or burns luck to increase the DoS of a test, the first LP they spend or luck they burn on that test adds 2 DoS to the test instead of the usual 1.
+
+@@ 11 titulo
+Khajiit
+
+@@ 12 titulo
+Eye of Night
+
+@@ 13 par
+*Sharp claws and sharp eyes pave the way.* **Adept (Any)** The Khajiit increases the size of their Natural Weapon damage dice by one step (d4 becomes d6, d12 becomes 2d8, etc), and can make a free Precision Strike with their first attack made while Hidden at night time or in total darkness. See Unarmed Combat on page 104 for details on Natural Weapons.
+
+@@ 14 titulo
+Eye of Fear
+
+@@ 15 par
+*Something about the eyes. Terrifying. Primal. Bestial. Filled with... rage.* **Expert (Any), Requires Eye of Night** The Khajiit can, once per Long Rest, force a single target they can see to take a Panic test with a -30 penalty to their Willpower, as a Free Action.
+
+@@ 16 titulo
+Nord
+
+@@ 17 titulo
+Sons of Skyrim
+
+@@ 18 par
+*The Nord is tough, haughty, and enduring, as their people are famed for.* **Adept (Any)** The Nord increases both their Resistance (Frost) trait and their Tough trait by 1.
+
+@@ 19 titulo
+Woad
+
+@@ 20 par
+*The Nord can daub themselves with war paint, called Woad, that is blessed by Kyne, and grants them mystical warrior-powers.* **Expert (Any), Requires Sons of Skyrim** The Nord can, as a Primary Action, apply a smear of ritually prepared Woad war paint, which grants a Physical and Magical shield that protects against 5 points of damage for 3 Rounds that refreshes for free each Round. After the third round, the shield is no longer refreshed and dissipates once the shield HP is reduced to 0 or the character takes a Long Rest.
+
+@@ 21 par
+The ritual necessary to prepare one dose of Woad paint requires the Nord have access to natural plants, an open sky, and must be performed over a Long Rest as they beseech Kyne for her blessings in the battles to come. This dose of Woad paint must be applied before the character’s next Long Rest.
+
+@@ 22 titulo
+Orsimer
+
+@@ 23 titulo
+Wrothgarian
+
+@@ 24 par
+*The Orsimer embodies the mountain: strong, tall, triumphant.* **Adept (Any)** The Orsimer increases their Tough trait by 1, and increases the HP gained from their Resilient trait by 2 to a total of 5.

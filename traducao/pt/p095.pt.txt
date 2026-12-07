@@ -1,0 +1,35 @@
+@@ 1 par
+**Telecinese (X)** Move objetos com a mente num alcance de 10 × X metros. Só move objetos relativamente pequenos, no máximo um caixote grande ou barril, a cerca de 1 metro por segundo (6 por rodada).
+
+@@ 2 par
+Também pode arremessar um objeto num oponente. É uma Ação Principal e um Ataque à Distância que usa Misticismo (Vontade). O objeto conta como arma improvisada e só pode ser arremessado a até BVo × 2 metros.
+
+@@ 3 par
+**Aterrorizante (X)** Quem o encontrar deve fazer imediatamente um teste de Horror (X).
+
+@@ 4 par
+**Robusto (X)** Aumenta o Limiar de Ferimento em X.
+
+@@ 5 par
+**Regra Opcional: Ferimentos Alternativos** Se usar essas regras em Saúde Física, página 108, substitua o texto de Robusto por: “Ganha um bônus de +(10 × X) em testes de Choque”.
+
+@@ 6 par
+**Morto-Vivo** É um cadáver ambulante. Não respira nem precisa de órgãos para funcionar. É imune a doenças, veneno, efeitos passivos de ferimentos, envelhecimento, fadiga e várias condições, como Zonzo, Surdo e Dano a Órgão, entre outras. Use o bom senso para decidir o que pode afetá-lo. Não pode gastar Pontos de Vigor se isso reduzir seus PVg atuais abaixo de 0.
+
+@@ 7 par
+**Imorredouro** Livre da maioria das preocupações dos vivos. Imune a doenças e aos efeitos do envelhecimento.
+
+@@ 8 par
+**Sentidos Sobrenaturais (\*, X)** Percebe o ambiente com sentidos adicionais ou diferentes dos comuns. Detecta o que for indicado por \* a até X metros, mesmo através de objetos sólidos. Se \* for “tudo”, seus sentidos foram substituídos por inteiro e ele enxerga “normalmente” através de objetos sólidos a até X metros.
+
+@@ 9 par
+**Ossos Fracos (X)** Reduz o Limiar de Ferimento em X.
+
+@@ 10 par
+**Fraqueza (\*, X)** É vulnerável a um tipo de dano ou efeito. O dano do tipo \* aumenta em X após outras mitigações, e testes para resistir a efeitos sem dano desse tipo sofrem -10 por X.
+
+@@ 11 par
+Se este traço se acumular para um só tipo de dano, use apenas o maior X. Valores diferentes de \* são considerados traços diferentes.
+
+@@ 12 par
+Se, em vez de fazer um teste ligado a \*, uma rolagem desse tipo for feita contra uma de suas Características, reduza essa característica em 10 vezes X ao resolver a rolagem.

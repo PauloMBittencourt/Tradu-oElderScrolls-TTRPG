@@ -1,0 +1,646 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    154.64369201660156,
+    76.86001586914062
+   ]
+  ],
+  "en": "Racial Talents",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    95.91300201416016,
+    299.1474304199219,
+    109.89399719238281
+   ],
+   [
+    35.832801818847656,
+    108.91300201416016,
+    299.4718933105469,
+    122.89399719238281
+   ],
+   [
+    36.45539855957031,
+    121.91300201416016,
+    301.5947570800781,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    299.6964111328125,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    61.04920196533203,
+    161.8939971923828
+   ]
+  ],
+  "en": "This section contains additional Talents that are locked to the various peoples of Tamriel. They each pertain to natural and cultural qualities that embody each of the races of men and mer, and help represent the exemplary heroes and villains amongst them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.07590103149414,
+    173.91299438476562,
+    271.4992370605469,
+    187.8939971923828
+   ],
+   [
+    54.24420166015625,
+    186.91299438476562,
+    276.03369140625,
+    200.8939971923828
+   ],
+   [
+    54.277198791503906,
+    199.91299438476562,
+    270.1928405761719,
+    213.8939971923828
+   ],
+   [
+    54.466400146484375,
+    212.91299438476562,
+    270.04107666015625,
+    226.8939971923828
+   ],
+   [
+    54.466400146484375,
+    225.91299438476562,
+    209.05926513671875,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Note:** A GM might choose to unlock these Talents naturally over the course of a campaign for all members of the party based on experience benchmarks; or, alternatively, they will be available for purchase exactly the same as the Core Talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    533.9359741210938,
+    81.95800018310547,
+    552.5120239257812
+   ]
+  ],
+  "en": "Altmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    550.3920288085938,
+    123.41150665283203,
+    564.3839721679688
+   ]
+  ],
+  "en": "Blood of Aldmeris",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    563.9130249023438,
+    302.0548095703125,
+    577.718017578125
+   ],
+   [
+    36.11220169067383,
+    576.9130249023438,
+    174.7220916748047,
+    590.718017578125
+   ],
+   [
+    35.55120086669922,
+    590.1110229492188,
+    90.5951919555664,
+    603.322021484375
+   ],
+   [
+    34.95830154418945,
+    602.9130249023438,
+    299.2963562011719,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    254.64695739746094,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The Altmer directly traces their unbroken family line to Aldmeris, and is empowered by their lineage.* **Adept (Any)** The Altmer receives an additional Power Well (10), and increases their Disease Resistance trait by an additional 25%.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    641.3920288085938,
+    81.64070129394531,
+    655.3839721679688
+   ]
+  ],
+  "en": "Highborn",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    654.9130249023438,
+    298.67303466796875,
+    668.718017578125
+   ],
+   [
+    36.01319885253906,
+    667.9130249023438,
+    238.19210815429688,
+    681.718017578125
+   ],
+   [
+    36.1088981628418,
+    681.1110229492188,
+    223.4267578125,
+    694.322021484375
+   ],
+   [
+    36.0901985168457,
+    693.9130249023438,
+    298.9707336425781,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    259.9060974121094,
+    720.8939819335938
+   ]
+  ],
+  "en": "*The Altmer harnesses their pure elven ancestry to empower their magic, as the Aldmeri were the fathers of magicka.* **Expert (Any), Requires Blood of Aldmeris** Once per day the Altmer can rapidly meditate as a Cast Magic action to immediately regenerate 20 Magicka Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1499938964844,
+    65.93599700927734,
+    374.22198486328125,
+    84.2239990234375
+   ]
+  ],
+  "en": "Argonian",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    82.39199829101562,
+    392.1353454589844,
+    96.38400268554688
+   ]
+  ],
+  "en": "Child of the Sap",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    95.91300201416016,
+    577.9100341796875,
+    109.71800231933594
+   ],
+   [
+    315.14520263671875,
+    108.91300201416016,
+    461.2449951171875,
+    122.71800231933594
+   ],
+   [
+    314.55120849609375,
+    122.11100006103516,
+    369.59521484375,
+    135.32200622558594
+   ],
+   [
+    313.95831298828125,
+    134.91299438476562,
+    578.945556640625,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    577.4466552734375,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The Argonian is hardier than their peers, toughened by the blood of the marsh and the sap of the trees.* **Adept (Any)** The Argonian exchanges their Resist Disease trait for Immunity to Disease, and permanently gains +1 to their movement Speed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    173.39199829101562,
+    354.2207946777344,
+    187.38400268554688
+   ]
+  ],
+  "en": "Histskin",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    186.91299438476562,
+    577.8372802734375,
+    200.71800231933594
+   ],
+   [
+    315.1308898925781,
+    199.91299438476562,
+    475.7716064453125,
+    213.71800231933594
+   ],
+   [
+    315.10888671875,
+    213.11099243164062,
+    493.5927429199219,
+    226.32200622558594
+   ],
+   [
+    314.410400390625,
+    225.91299438476562,
+    578.3046875,
+    239.8939971923828
+   ],
+   [
+    313.5502014160156,
+    238.91299438476562,
+    580.6386108398438,
+    252.8939971923828
+   ],
+   [
+    314.5072021484375,
+    251.91299438476562,
+    578.7161865234375,
+    265.8940124511719
+   ],
+   [
+    315.2221984863281,
+    264.9129943847656,
+    507.632080078125,
+    278.8940124511719
+   ]
+  ],
+  "en": "*The Argonian can call upon the reservoirs of Hist sap stored within their glands to rapidly regenerate injury.* **Expert (Any), Requires Child of the Sap** The Argonian doubles their swimming speed, and gains +30 to any Stealth or Athletics tests made while underwater. Additionally, once per Short Rest, the Argonian can immediately regenerate EB Health Points as a Free Action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    286.9360046386719,
+    366.092041015625,
+    305.2239990234375
+   ]
+  ],
+  "en": "Bosmer",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    303.3919982910156,
+    395.94281005859375,
+    317.3840026855469
+   ]
+  ],
+  "en": "Nature’s Blessing",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    316.9129943847656,
+    577.9251708984375,
+    330.7179870605469
+   ],
+   [
+    315.1308898925781,
+    329.9129943847656,
+    434.8548278808594,
+    343.7179870605469
+   ],
+   [
+    314.55120849609375,
+    343.1109924316406,
+    369.59521484375,
+    356.3219909667969
+   ],
+   [
+    313.95831298828125,
+    355.9129943847656,
+    578.4396362304688,
+    369.8940124511719
+   ],
+   [
+    314.6336975097656,
+    368.9129943847656,
+    552.7803955078125,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The Bosmer is blessed by the Y’ffre, and is toughened to the deadly toxins and blights of the wild.* **Adept (Any)** The Bosmer increases their Disease Resistance by an additional 25%, and increases their Resistance (Poison) trait by +1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    394.3919982910156,
+    395.8367614746094,
+    408.3840026855469
+   ]
+  ],
+  "en": "Lord of the Hunt",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    407.9129943847656,
+    578.0838623046875,
+    421.7179870605469
+   ],
+   [
+    315.1122131347656,
+    420.9129943847656,
+    578.0571899414062,
+    434.7179870605469
+   ],
+   [
+    314.9867858886719,
+    433.9129943847656,
+    376.73974609375,
+    447.7179870605469
+   ],
+   [
+    315.10888671875,
+    447.1109924316406,
+    496.1446838378906,
+    460.3219909667969
+   ],
+   [
+    315.0902099609375,
+    459.9129943847656,
+    578.2242431640625,
+    473.8940124511719
+   ],
+   [
+    313.5502014160156,
+    472.9129943847656,
+    578.441162109375,
+    486.8940124511719
+   ],
+   [
+    315.24420166015625,
+    485.9129943847656,
+    578.6492309570312,
+    499.8940124511719
+   ],
+   [
+    315.0076904296875,
+    498.9129943847656,
+    545.4215087890625,
+    512.8939819335938
+   ]
+  ],
+  "en": "*The Bosmer can blend into their surroundings, shimmering in and out of the terrain as the trees themselves work to conceal them from their prey.* **Expert (Any), Requires Nature’s Blessing** Once per Short Rest, the Bosmer can attempt a Stealth test with +20 while in natural foliage or terrain. If successful, they gain the Invisible condition until they perform another action that would normally cause the Hidden status to be broken.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    520.9359741210938,
+    359.4343566894531,
+    539.2239990234375
+   ]
+  ],
+  "en": "Breton",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3883056640625,
+    537.2960205078125,
+    365.6070861816406,
+    551.3839721679688
+   ]
+  ],
+  "en": "Lionheart",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    550.9130249023438,
+    578.0867309570312,
+    564.718017578125
+   ],
+   [
+    314.9659118652344,
+    563.9130249023438,
+    436.8876953125,
+    577.718017578125
+   ],
+   [
+    314.55120849609375,
+    577.1110229492188,
+    369.59521484375,
+    590.322021484375
+   ],
+   [
+    313.95831298828125,
+    589.9130249023438,
+    578.1696166992188,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    467.6690368652344,
+    616.8939819335938
+   ]
+  ],
+  "en": "*The Breton is steeled to magic, and taps deeper into their own merish blood to access yet more power.* **Adept (Any)** The Breton gains an additional Power Well (10) and increases their Resistance (Magic) trait by +1.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    628.3920288085938,
+    370.0366516113281,
+    642.3839721679688
+   ]
+  ],
+  "en": "Dragonskin",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    641.9130249023438,
+    577.7393798828125,
+    655.718017578125
+   ],
+   [
+    315.0791931152344,
+    654.9130249023438,
+    578.1131591796875,
+    668.718017578125
+   ],
+   [
+    315.1308898925781,
+    667.9130249023438,
+    460.2978820800781,
+    681.718017578125
+   ],
+   [
+    315.10888671875,
+    681.1110229492188,
+    464.9376525878906,
+    694.322021484375
+   ],
+   [
+    313.95831298828125,
+    693.9130249023438,
+    578.184814453125,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    502.6160583496094,
+    720.8939819335938
+   ]
+  ],
+  "en": "*The Breton taps into ancient Merethic powers, drinking in the powers of their ancestral enemies like a nourishing milk to slake their unquenchable thirst for magic.* **Expert (Any), Requires Lionheart** The Breton can spend a Stamina as part of a Free Action to gain the Spell Absorption (5) trait for one round.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

@@ -1,0 +1,83 @@
+@@ 1 titulo
+Tricky Fighter
+
+@@ 2 par
+*The character uses deceit and trickery to their advantage in combat.* **Expert (Intelligence, Personality)** When the character passes a Combat Style skill test made against an opponent in melee range they can choose to take the number of degrees of success that they rolled, or take a number equal to their Deceive skill rank.
+
+@@ 3 titulo
+Rapid Reload
+
+@@ 4 par
+*The character is able to quickly reload to take a second shot.* **Journeyman (Agility)** The character reduces the Reload quality of any ranged weapons they wield by 1 (to a minimum of 0, a Free Action).
+
+@@ 5 titulo
+Teamwork
+
+@@ 6 par
+*The character is able to coordiante their efforts with their allies.* **Novice (Perception)** The character adds a bonus degree of success to any successful Combat Style tests made to attack or defend against opponents in melee range as long as that opponent is also within melee range of an ally who also has this talent.
+
+@@ 7 titulo
+Back to Back
+
+@@ 8 par
+*The character fights best with allies, each watching over the other.* **Journeyman (Perception) Requires Teamwork** The character can make an attack of opportunity whenever an enemy within their melee range makes a melee attack against an ally who also has this talent.
+
+@@ 9 titulo
+Unarmed Prowess
+
+@@ 10 par
+*The character is a master of attacking while unarmed.* **Journeyman (Strength, Agility)** The character adds their Strength bonus to their unarmed damage.
+
+@@ 11 titulo
+Unarmed Defender
+
+@@ 12 par
+*The character is a master of defending themself while unarmed.* **Expert (Strength, Agility) Requires Unarmed Prowess** While unarmed the character can attempt to parry attacks made with weapons with an equal or longer range than their own (instead of merely longer ones) if they are within their own melee range of the attacker.
+
+@@ 13 titulo
+Unrelenting
+
+@@ 14 par
+*The character is relentless in their assault, and few foes can escape them.* **Journeyman (Strength)** Enemies within melee range of the character cannot take the Disengage action.
+
+@@ 15 titulo
+Unstoppable Might
+
+@@ 16 par
+*The character is capable of wielding the mightiest of weapons in only one hand.* **Expert (Strength)** The character can dual wield using hand-and-a-half weapons while still benefitting from the two-handed damage value. Additionally, the character can wield two-handed weapons in a single hand, but cannot benefit from the effects of the Dual Fighter talent while doing so. When using their weapons in either of these ways, the character cannot use those weapons to Parry or Counter-Attack.
+
+@@ 17 titulo
+Wrestler
+
+@@ 18 par
+*The character is particularly skilled at subduing their opponents.* **Adept (Strength, Agility)** When the character passes a characteristic or skill test made to grapple, restrain or entangle their opponent they can choose to take the number of degrees of success that they rolled, or take a number equal to their Combat Style skill rank.
+
+@@ 19 titulo
+Crafting
+
+@@ 20 par
+Crafting talents improve a character’s ability to create items, including those produced through the arcane crafts.
+
+@@ 21 titulo
+Alchemist (School)
+
+@@ 22 par
+*The character is particularly practiced in creating efficient potions with effects from a given school.* **Apprentice (Intelligence)** The character increases the strength of alchemical ingredients of the chosen school by 10% (round down to the nearest whole number).
+
+@@ 23 titulo
+Manifold Enchanter
+
+@@ 24 par
+*The character is able to craft enchantments with more than one effect.* **Expert (Intelligence)** The character can create cast, strike, and constant enchantments with up to three effects/spells instead of just one.
+
+@@ 25 titulo
+Procedural Enchanting
+
+@@ 26 par
+*The character is able to craft consistently strong enchantments.* **Journeyman (Intelligence)** When the character passes an Enchant skill test when enchanting an item, they can choose to use their rolled DoS or their Enchant skill rank as the Binding Strength of the enchantment.
+
+@@ 27 titulo
+Master Alchemist
+
+@@ 28 par
+*The character knows how to safely get the most out of any given ingredient.* **Master (Intelligence)** The character increases the strength of alchemical ingredients by 20% (stacks to 30% with Alchemist [School]) and never suffers from alchemical backfires.

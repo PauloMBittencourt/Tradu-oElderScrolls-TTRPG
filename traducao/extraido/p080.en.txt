@@ -1,0 +1,95 @@
+@@ 1 titulo
+Mobility
+
+@@ 2 par
+The mobility talents improve a character’s ability to move through their environment quickly, effectively, and without harming themself, both in and out of combat.
+
+@@ 3 titulo
+Armored Agility
+
+@@ 4 par
+*With enough training even heavily armored warriors can maneuver with grace.* **Expert (Agility)** The character reduces Acrobatics test penalties gained from their armor class by their Acrobatics skill rank minus 1 multiplied by 10.
+
+@@ 5 titulo
+Assassin Strike
+
+@@ 6 par
+*The character can strike rapidly and then fall back.* **Journeyman (Agility)** If the character successfully inflicts damage with an attack (after mitigation), then the target of that attack cannot make an attack of opportunity against the character during that Turn.
+
+@@ 7 titulo
+Catfall
+
+@@ 8 par
+*The character can fall a surprising distance without harm.* **Apprentice (Agility)** Reduce the distance the character falls by a number of meters equal to their Agility bonus when calculating fall damage.
+
+@@ 9 titulo
+Ghost
+
+@@ 10 par
+*The character can move both quickly and silently.* **Expert (Agility)** The character moves at their normal speed when hidden.
+
+@@ 11 titulo
+Hard Target
+
+@@ 12 par
+*The character can move fast, ducking and dodging without slowing.* **Journeyman (Agility)** If the character takes the Dash action and moves at least half of their base Speed, then any ranged attacks made against them until the start of their next Turn suffer a -20 penalty.
+
+@@ 13 titulo
+Leap Up
+
+@@ 14 par
+*The character is able to quickly leap to their feet in a smooth motion.* **Novice (Agility)** The character can stand up from prone without spending any movement and without triggering attacks of opportunity.
+
+@@ 15 titulo
+Step Aside
+
+@@ 16 par
+*The character can easily dance through a swirling melee unharmed.* **Expert (Agility)** Evade reactions against attacks of opportunity cost 0 AP unless the character fails the associated evade test.
+
+@@ 17 titulo
+Swashbuckler
+
+@@ 18 par
+*The character is able to fight well in a number of unconventional situations (such as swinging, climbing, on wobbly or slippery surfaces, and so forth).* **Journeyman (Agility)** The character ignores any limits placed on any combat related skill tests by their Athletics or Acrobatics skill ranks (except for when fighting underwater).
+
+@@ 19 titulo
+Unnaturally Agile
+
+@@ 20 par
+*The character is so fast they can even dodge arrows.* **Adept (Agility)** If the character successfully evades an area of effect attack, then they may immediately move a number of meters equal to their Evade skill rank. If this move would allow them to escape the affected area, they take no damage from the attack. This movement does not count toward their total movement for the round.
+
+@@ 21 titulo
+Resilience
+
+@@ 22 par
+Resilience talents enhance a character’s raw survivability.
+
+@@ 23 titulo
+Die-Hard
+
+@@ 24 par
+*The character is able to shrug off the effects of many wounds.* **Adept (Endurance)** The character can reroll failed Endurance tests to resist the shock effects of a wound, or to avoid death, but only once per test.
+
+@@ 25 titulo
+Unstoppable
+
+@@ 26 par
+*The character is able to soldier on even when heavily wounded.* **Master (Endurance), Requires Die-Hard** The character halves the passive effects of wounds.
+
+@@ 27 titulo
+Enduring
+
+@@ 28 par
+*The character is able to push on even when exhausted.* **Adept (Endurance)** The character halves the penalties imposed by levels of fatigue.
+
+@@ 29 titulo
+Iron Jaw
+
+@@ 30 par
+*The character is hard to knock down or stop.* **Apprentice (Strength, Endurance)** The character is always entitled to an Endurance test to avoid being knocked back, knocked down, or stunned.
+
+@@ 31 titulo
+Iron Will
+
+@@ 32 par
+*The character’s mind is a fortress protected against manipulation.* **Adept (Willpower)** The character may reroll failed Willpower tests to resist Illusion magic and any others forms of mental manipulation or coercion, but only once per test.

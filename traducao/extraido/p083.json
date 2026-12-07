@@ -1,0 +1,802 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.14739990234375,
+    56.391998291015625,
+    137.2462158203125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Master of Magicka",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    69.91300201416016,
+    298.9561767578125,
+    83.71800231933594
+   ],
+   [
+    45.15290069580078,
+    82.91300201416016,
+    243.306884765625,
+    96.71800231933594
+   ],
+   [
+    45.1088981628418,
+    96.11100006103516,
+    133.7128143310547,
+    109.3219985961914
+   ],
+   [
+    45.024200439453125,
+    109.11100006103516,
+    287.5609436035156,
+    122.3219985961914
+   ],
+   [
+    43.95830154418945,
+    121.91300201416016,
+    299.2054138183594,
+    135.8939971923828
+   ],
+   [
+    45.466400146484375,
+    134.91299438476562,
+    172.68028259277344,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character is able to recapture magicka expended when casting spells without blunting the effect of the spell itself.* **Master (Willpower) Requires Magicka Cycling or Depth of Understanding** The character can overload a spell with the overload attribute even if they restrain that spell.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    160.39199829101562,
+    116.0320053100586,
+    174.38400268554688
+   ]
+  ],
+  "en": "Flow of Magicka",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    173.91299438476562,
+    301.88232421875,
+    187.71800231933594
+   ],
+   [
+    36.11220169067383,
+    186.91299438476562,
+    220.64601135253906,
+    200.71800231933594
+   ],
+   [
+    36.1088981628418,
+    200.11099243164062,
+    124.71279907226562,
+    213.32200622558594
+   ],
+   [
+    35.507198333740234,
+    212.91299438476562,
+    299.2490234375,
+    226.8939971923828
+   ],
+   [
+    35.81740188598633,
+    225.91299438476562,
+    299.4653625488281,
+    239.8939971923828
+   ],
+   [
+    36.24530029296875,
+    238.91299438476562,
+    301.3253173828125,
+    252.8939971923828
+   ],
+   [
+    36.145198822021484,
+    251.91299438476562,
+    299.35748291015625,
+    265.8940124511719
+   ],
+   [
+    36.45539855957031,
+    264.9129943847656,
+    164.35018920898438,
+    278.8940124511719
+   ]
+  ],
+  "en": "*The character understands the ebb and flow of the forces of magicka, and can manipulate it to disrupt other mages.* **Master (Willpower)** As a reaction to a spell cast, the character may make a -20 Mysticism skill test. If their degrees of success exceed the spell level of the spell being cast, then the effect of the spell is negated. Spell effects or magical abilities which do not have Spell Levels cannot be negated in this way.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    290.3919982910156,
+    68.1886978149414,
+    304.3840026855469
+   ]
+  ],
+  "en": "Healer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    303.9129943847656,
+    298.8333740234375,
+    317.7179870605469
+   ],
+   [
+    36.15729904174805,
+    316.9129943847656,
+    191.7391357421875,
+    330.7179870605469
+   ],
+   [
+    35.55120086669922,
+    330.1109924316406,
+    120.08509826660156,
+    343.3219909667969
+   ],
+   [
+    34.95830154418945,
+    342.9129943847656,
+    299.29443359375,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    299.7051696777344,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    298.79193115234375,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The character has learned to use restoration in order to treat the damage caused by more severe wounds.* **Adept (Willpower)** The character can make a Restoration test and spend 10 magicka to perform an hour long ritual in order to treat a wound that they or another character has so that it can begin to heal naturally.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    394.3919982910156,
+    96.81940460205078,
+    408.3840026855469
+   ]
+  ],
+  "en": "Mage Guard",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    407.9129943847656,
+    298.97235107421875,
+    421.7179870605469
+   ],
+   [
+    36.15729904174805,
+    420.9129943847656,
+    97.14130401611328,
+    434.7179870605469
+   ],
+   [
+    35.81520080566406,
+    434.1109924316406,
+    148.57510375976562,
+    447.3219909667969
+   ],
+   [
+    34.95830154418945,
+    446.9129943847656,
+    299.943115234375,
+    460.8940124511719
+   ],
+   [
+    36.45539855957031,
+    459.9129943847656,
+    299.3826599121094,
+    473.8940124511719
+   ],
+   [
+    36.543399810791016,
+    472.9129943847656,
+    203.58938598632812,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character is able to channel excess magicka to harden their defensive spells.* **Journeyman (Willpower)** The character can add a +1 bonus to the effect of a spell they cast with the Reinforce attribute. They must not restrain the spell during casting to gain this benefit.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    44.96699905395508,
+    498.3919982910156,
+    126.03901672363281,
+    512.3839721679688
+   ]
+  ],
+  "en": "Arcane Defender",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    511.9129943847656,
+    299.25787353515625,
+    525.718017578125
+   ],
+   [
+    45.11220169067383,
+    524.9130249023438,
+    298.9039306640625,
+    538.718017578125
+   ],
+   [
+    45.1088981628418,
+    538.1110229492188,
+    133.7128143310547,
+    551.322021484375
+   ],
+   [
+    45.024200439453125,
+    551.1110229492188,
+    142.6370849609375,
+    564.322021484375
+   ],
+   [
+    43.95830154418945,
+    563.9130249023438,
+    299.21783447265625,
+    577.8939819335938
+   ],
+   [
+    44.410400390625,
+    576.9130249023438,
+    195.71429443359375,
+    590.8939819335938
+   ]
+  ],
+  "en": "*The character has mastered their magical defensive abilities and is able to use excess magicka more effectively when on the defensive.* **Master (Willpower) Requires Mage Guard** The character increases the bonus gained from the Mage Guard Talent from 1 to WB/2 (round up).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    602.3920288085938,
+    90.72221374511719,
+    616.3839721679688
+   ]
+  ],
+  "en": "Methodical",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    615.9130249023438,
+    298.92559814453125,
+    629.718017578125
+   ],
+   [
+    36.01319885253906,
+    628.9130249023438,
+    170.43101501464844,
+    642.718017578125
+   ],
+   [
+    35.55120086669922,
+    642.1110229492188,
+    142.33810424804688,
+    655.322021484375
+   ],
+   [
+    35.25090026855469,
+    655.1110229492188,
+    235.5575408935547,
+    668.322021484375
+   ],
+   [
+    34.95830154418945,
+    667.9130249023438,
+    299.2728576660156,
+    681.8939819335938
+   ],
+   [
+    36.222198486328125,
+    680.9130249023438,
+    254.50392150878906,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character is most effective when given rules which they can master and learn to work within.* **Apprentice (Willpower) The character cannot take the Creative talent** The character improves their Willpower bonus by 1 for spell restraint purposes when casting conventional spells.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    56.391998291015625,
+    370.61932373046875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Overcharge",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.9558715820312,
+    83.71800231933594
+   ],
+   [
+    315.0132141113281,
+    82.91300201416016,
+    486.5560607910156,
+    96.71800231933594
+   ],
+   [
+    315.10888671875,
+    96.11100006103516,
+    402.601806640625,
+    109.3219985961914
+   ],
+   [
+    313.95831298828125,
+    108.91300201416016,
+    578.1309204101562,
+    122.89399719238281
+   ],
+   [
+    315.2221984863281,
+    121.91300201416016,
+    578.431396484375,
+    135.8939971923828
+   ],
+   [
+    315.4554138183594,
+    134.91299438476562,
+    445.40838623046875,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character can overcharge an elemental spell by expending extra magicka to produce a more powerful effect.* **Expert (Willpower)** The character can double the cost they pay for a spell (after spell restraint) in order to roll damage twice and use the highest when calculating that spell’s damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    160.39199829101562,
+    371.9435119628906,
+    174.38400268554688
+   ]
+  ],
+  "en": "Pyromancer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    173.91299438476562,
+    577.60986328125,
+    187.71800231933594
+   ],
+   [
+    315.1122131347656,
+    186.91299438476562,
+    393.87109375,
+    200.71800231933594
+   ],
+   [
+    314.815185546875,
+    200.11099243164062,
+    427.5750732421875,
+    213.32200622558594
+   ],
+   [
+    313.9902038574219,
+    212.91299438476562,
+    580.7384033203125,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    447.8701171875,
+    239.8939971923828
+   ]
+  ],
+  "en": "*The character has a gift for using fire and wields it to burn their enemies to a cinder.* **Journeyman (Willpower)** Whenever the character casts a spell that deals fire damage, increase the amount dealt by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    251.39199829101562,
+    372.91119384765625,
+    265.3840026855469
+   ]
+  ],
+  "en": "Spell Sword",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    264.9129943847656,
+    578.089599609375,
+    278.7179870605469
+   ],
+   [
+    315.1308898925781,
+    277.9129943847656,
+    460.1417236328125,
+    291.7179870605469
+   ],
+   [
+    314.815185546875,
+    291.1109924316406,
+    427.5750732421875,
+    304.3219909667969
+   ],
+   [
+    313.95831298828125,
+    303.9129943847656,
+    578.7124633789062,
+    317.8940124511719
+   ],
+   [
+    315.25628662109375,
+    316.9129943847656,
+    411.5932312011719,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character is able to perform the minimum necessary motions to manipulate the forces of magicka.* **Journeyman (Willpower)** The character only needs one free hand to cast spells without penalty instead of two.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    322.78448486328125,
+    342.3919982910156,
+    397.6044921875,
+    356.3840026855469
+   ]
+  ],
+  "en": "Thought Caster",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    355.9129943847656,
+    513.6355590820312,
+    369.7179870605469
+   ],
+   [
+    324.10888671875,
+    369.1109924316406,
+    512.833740234375,
+    382.3219909667969
+   ],
+   [
+    322.95831298828125,
+    381.9129943847656,
+    578.257080078125,
+    395.8940124511719
+   ],
+   [
+    324.4664001464844,
+    394.9129943847656,
+    404.8874816894531,
+    408.8940124511719
+   ]
+  ],
+  "en": "*The character can cast a spell purely by thought.* **Master (Willpower), Requires Spell Sword** The character does not need to speak or have hands free in order to cast spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    420.3919982910156,
+    382.2471923828125,
+    434.3840026855469
+   ]
+  ],
+  "en": "Strong Willed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    433.9129943847656,
+    578.1288452148438,
+    447.7179870605469
+   ],
+   [
+    315.0132141113281,
+    446.9129943847656,
+    577.7155151367188,
+    460.7179870605469
+   ],
+   [
+    315.1903076171875,
+    459.9129943847656,
+    461.6102294921875,
+    473.7179870605469
+   ],
+   [
+    314.55120849609375,
+    473.1109924316406,
+    399.0851135253906,
+    486.3219909667969
+   ],
+   [
+    313.95831298828125,
+    485.9129943847656,
+    575.5158081054688,
+    499.8940124511719
+   ],
+   [
+    315.1122131347656,
+    498.9129943847656,
+    391.4412536621094,
+    512.8939819335938
+   ]
+  ],
+  "en": "*The character is able to force their will upon summoned creatures more efficiently than others, making Daedra and Spirits have a harder time resisting their summons.* **Adept (Willpower)** The character gains a bonus Degree of Success on all successful Conjuration tests.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.1672058105469,
+    524.3920288085938,
+    415.4007568359375,
+    538.3839721679688
+   ]
+  ],
+  "en": "Seasoned Conjurer",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    537.9130249023438,
+    578.0550537109375,
+    551.718017578125
+   ],
+   [
+    324.1308898925781,
+    550.9130249023438,
+    436.0877990722656,
+    564.718017578125
+   ],
+   [
+    324.10888671875,
+    564.1110229492188,
+    521.2377319335938,
+    577.322021484375
+   ],
+   [
+    322.9902038574219,
+    576.9130249023438,
+    578.833740234375,
+    590.8939819335938
+   ],
+   [
+    324.4554138183594,
+    589.9130249023438,
+    578.850341796875,
+    603.8939819335938
+   ],
+   [
+    324.24420166015625,
+    602.9130249023438,
+    578.5659790039062,
+    616.8939819335938
+   ],
+   [
+    324.2221984863281,
+    615.9130249023438,
+    378.8262023925781,
+    629.8939819335938
+   ]
+  ],
+  "en": "*The conjurer is an experienced summoner, able to bind those to their will with relative ease.* **Expert (Willpower), Requires Strong Willed** When the character succeeds on a Conjuration test, they can choose to take the number of degrees of success that they rolled or take a number equal to their Conjuration skill rank instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.1639099121094,
+    641.3920288085938,
+    434.98272705078125,
+    655.3839721679688
+   ]
+  ],
+  "en": "Unfettered Conjuration",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    654.9130249023438,
+    578.112548828125,
+    668.718017578125
+   ],
+   [
+    324.1122131347656,
+    667.9130249023438,
+    444.68206787109375,
+    681.718017578125
+   ],
+   [
+    324.10888671875,
+    681.1110229492188,
+    412.7127990722656,
+    694.322021484375
+   ],
+   [
+    324.0242004394531,
+    694.1110229492188,
+    428.1612548828125,
+    707.322021484375
+   ],
+   [
+    324.1122131347656,
+    706.9130249023438,
+    578.8026123046875,
+    720.8939819335938
+   ],
+   [
+    324.24420166015625,
+    719.9130249023438,
+    568.6181640625,
+    733.8939819335938
+   ]
+  ],
+  "en": "*The conjurer has mastered the balance between magicka efficiency and control of their summons.* **Master (Willpower) Requires Strong Willed** Creatures summoned by the character do not suffer a penalty to their AP as a result of restraining the summoning spell.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

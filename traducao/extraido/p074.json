@@ -1,0 +1,602 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    73.7686996459961,
+    70.38400268554688
+   ]
+  ],
+  "en": "Brawler",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    299.0113830566406,
+    83.71800231933594
+   ],
+   [
+    36.101200103759766,
+    82.91300201416016,
+    135.95809936523438,
+    96.71800231933594
+   ],
+   [
+    36.07590103149414,
+    96.11100006103516,
+    150.92579650878906,
+    109.3219985961914
+   ],
+   [
+    34.95830154418945,
+    108.91300201416016,
+    299.3982849121094,
+    122.89399719238281
+   ],
+   [
+    36.11220169067383,
+    121.91300201416016,
+    299.7483215332031,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    138.80711364746094,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character is used to fighting in chaotic brawls and can use that chaos to their advantage.* **Novice (Strength, Agility)** The character adds a bonus degree of success to any successful Combat Style or Evade tests made while within melee range of two or more opponents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.047298431396484,
+    160.39199829101562,
+    89.21929931640625,
+    174.38400268554688
+   ]
+  ],
+  "en": "Gladiator",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    173.91299438476562,
+    298.94561767578125,
+    187.71800231933594
+   ],
+   [
+    45.11220169067383,
+    186.91299438476562,
+    243.80514526367188,
+    200.71800231933594
+   ],
+   [
+    45.1088981628418,
+    200.11099243164062,
+    159.02378845214844,
+    213.32200622558594
+   ],
+   [
+    45.024200439453125,
+    213.11099243164062,
+    121.94611358642578,
+    226.32200622558594
+   ],
+   [
+    44.93619918823242,
+    225.91299438476562,
+    298.9773864746094,
+    239.8939971923828
+   ],
+   [
+    45.277198791503906,
+    238.91299438476562,
+    299.0518798828125,
+    252.8939971923828
+   ],
+   [
+    45.466400146484375,
+    251.91299438476562,
+    298.8385314941406,
+    265.8940124511719
+   ]
+  ],
+  "en": "*The character is accustomed to fighting outnumbered and can easily defend themself against multiple opponents.* **Expert (Strength, Agility) Requires Brawler** If the character is the target of a melee attack while within the melee range of at least two opponents, then they make a free defensive reaction against that attack, but only once per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    45.047298431396484,
+    277.3919982910156,
+    102.3113021850586,
+    291.3840026855469
+   ]
+  ],
+  "en": "God of War",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    290.9129943847656,
+    298.9234313964844,
+    304.7179870605469
+   ],
+   [
+    45.079200744628906,
+    303.9129943847656,
+    159.87518310546875,
+    317.7179870605469
+   ],
+   [
+    45.1088981628418,
+    317.1109924316406,
+    160.13479614257812,
+    330.3219909667969
+   ],
+   [
+    45.024200439453125,
+    330.1109924316406,
+    187.22999572753906,
+    343.3219909667969
+   ],
+   [
+    43.99020004272461,
+    342.9129943847656,
+    299.50341796875,
+    356.8940124511719
+   ],
+   [
+    45.277198791503906,
+    355.9129943847656,
+    299.3821716308594,
+    369.8940124511719
+   ],
+   [
+    44.58530044555664,
+    368.9129943847656,
+    299.38861083984375,
+    382.8940124511719
+   ],
+   [
+    45.24420166015625,
+    381.9129943847656,
+    299.44659423828125,
+    395.8940124511719
+   ],
+   [
+    45.24420166015625,
+    394.9129943847656,
+    275.176025390625,
+    408.8940124511719
+   ]
+  ],
+  "en": "*The character fights best when surrounded by foes and is at home in the swirling tide of battle.* **Master (Strength, Agility) Requires Brawler and Gladiator** When the character passes a Combat Style or Evade skill test made while within melee range of two or more opponents (and made against those opponents) they can choose to take the number of degrees of success that they rolled, or take a number equal to the corresponding skill rank instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.38290023803711,
+    420.9129943847656,
+    267.78955078125,
+    434.7179870605469
+   ]
+  ],
+  "en": "*Note: The Brawler talent only applies to the rolled DoS.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    56.391998291015625,
+    363.01129150390625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Crackshot",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.9431762695312,
+    83.71800231933594
+   ],
+   [
+    315.1122131347656,
+    82.91300201416016,
+    409.22711181640625,
+    96.71800231933594
+   ],
+   [
+    315.10888671875,
+    96.11100006103516,
+    385.298828125,
+    109.3219985961914
+   ],
+   [
+    313.95831298828125,
+    108.91300201416016,
+    578.39013671875,
+    122.89399719238281
+   ],
+   [
+    315.4664001464844,
+    121.91300201416016,
+    578.7536010742188,
+    135.8939971923828
+   ],
+   [
+    315.14520263671875,
+    134.91299438476562,
+    578.6641845703125,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    345.9254455566406,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character unleashes agile precision as their bow becomes an extension of their grace.* **Expert (Agility)** The character can use their Agility Bonus for the purposes of determining Splitting or Slashing damage in place of their Strength bonus for attacks made using Splitting or Slashing arrows.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    173.39199829101562,
+    395.2432556152344,
+    187.38400268554688
+   ]
+  ],
+  "en": "Crippling Strikes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    186.91299438476562,
+    577.997802734375,
+    200.71800231933594
+   ],
+   [
+    314.9659118652344,
+    199.91299438476562,
+    412.8328857421875,
+    213.71800231933594
+   ],
+   [
+    314.55120849609375,
+    213.11099243164062,
+    412.00018310546875,
+    226.32200622558594
+   ],
+   [
+    313.95831298828125,
+    225.91299438476562,
+    578.1632080078125,
+    239.8939971923828
+   ],
+   [
+    315.24530029296875,
+    238.91299438476562,
+    515.786376953125,
+    252.8939971923828
+   ]
+  ],
+  "en": "*The character can direct and focus the force of their blow to inflict bone-shattering injuries.* **Apprentice (Strength)** The character treats all enemy Wound Thresholds as being one lower than normal when making melee attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.15618896484375,
+    265.1109924316406,
+    510.4408264160156,
+    278.3219909667969
+   ],
+   [
+    332.9361877441406,
+    277.9129943847656,
+    558.3009643554688,
+    291.8940124511719
+   ],
+   [
+    333.4664001464844,
+    290.9129943847656,
+    545.479248046875,
+    304.8940124511719
+   ],
+   [
+    332.25970458984375,
+    303.9129943847656,
+    545.8335571289062,
+    317.8940124511719
+   ],
+   [
+    333.0076904296875,
+    316.9129943847656,
+    546.208740234375,
+    330.8940124511719
+   ],
+   [
+    333.0076904296875,
+    329.9129943847656,
+    544.403564453125,
+    343.8940124511719
+   ],
+   [
+    333.24420166015625,
+    342.9129943847656,
+    541.2542724609375,
+    356.8940124511719
+   ],
+   [
+    333.0076904296875,
+    355.9129943847656,
+    500.7886047363281,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If your group is using the alternate rules for Wounds defined in the Physical Health section in Chapter 5, replace the rules of the Crippling Strikes Talent with the following: “The character causes enemies wounded by them with a melee weapon attack to take a -10 penalty to their shock test. This stacks with any other penalties to shock tests.”",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.3046875,
+    381.3919982910156,
+    381.2926940917969,
+    395.3840026855469
+   ]
+  ],
+  "en": "Killing Blow",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    394.9129943847656,
+    577.9218139648438,
+    408.7179870605469
+   ],
+   [
+    324.1308898925781,
+    407.9129943847656,
+    387.4908447265625,
+    421.7179870605469
+   ],
+   [
+    324.10888671875,
+    421.1109924316406,
+    403.373779296875,
+    434.3219909667969
+   ],
+   [
+    324.0242004394531,
+    434.1109924316406,
+    443.153076171875,
+    447.3219909667969
+   ],
+   [
+    322.9902038574219,
+    446.9129943847656,
+    578.8593139648438,
+    460.8940124511719
+   ],
+   [
+    324.4664001464844,
+    459.9129943847656,
+    578.246337890625,
+    473.8940124511719
+   ],
+   [
+    324.4664001464844,
+    472.9129943847656,
+    472.83447265625,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The character can put all of themself into a single attack aimed to end the fight.* **Master (Strength) Requires Crippling Strikes** When the character spends a Stamina point to make a power attack, they add three times the amount of stamina spent to a maximum of 3SP for +9 damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    498.3919982910156,
+    405.1606750488281,
+    512.3839721679688
+   ]
+  ],
+  "en": "Dauntless Bulwark",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    511.9129943847656,
+    577.8052978515625,
+    525.718017578125
+   ],
+   [
+    315.1122131347656,
+    524.9130249023438,
+    475.4229431152344,
+    538.718017578125
+   ],
+   [
+    314.815185546875,
+    538.1110229492188,
+    472.3340148925781,
+    551.322021484375
+   ],
+   [
+    315.0902099609375,
+    550.9130249023438,
+    578.2180786132812,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    532.3281860351562,
+    577.8939819335938
+   ]
+  ],
+  "en": "*The character positions themself at the front of any fight and strives always to protect their allies from harm.* **Journeyman (Strength, Endurance)** Opponents within the character’s melee range cannot make attacks of opportunity against this character’s allies.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    589.3920288085938,
+    360.01666259765625,
+    603.3839721679688
+   ]
+  ],
+  "en": "Defender",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    602.9130249023438,
+    567.436767578125,
+    616.718017578125
+   ],
+   [
+    314.815185546875,
+    616.1110229492188,
+    533.9658813476562,
+    629.322021484375
+   ],
+   [
+    314.5072021484375,
+    628.9130249023438,
+    578.6829833984375,
+    642.8939819335938
+   ],
+   [
+    315.0076904296875,
+    641.9130249023438,
+    578.578857421875,
+    655.8939819335938
+   ],
+   [
+    315.24420166015625,
+    654.9130249023438,
+    578.8472900390625,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.7178955078125,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    568.5303344726562,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The character is willing to step in and take a hit for their allies.* **Journeyman (Endurance, Willpower, Perception)** As a 1 AP reaction the character can switch positions with an ally within 2 meters if that ally is attacked. They become the new target of the attack and either block, parry, or counter attack it for 0 AP. Neither the character nor the ally spend movement or provoke Attacks of Opportunity when this talent is used.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

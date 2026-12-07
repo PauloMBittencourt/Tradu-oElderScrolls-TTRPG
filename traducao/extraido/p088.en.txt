@@ -1,0 +1,68 @@
+@@ 1 titulo
+Racial Talents
+
+@@ 2 par
+This section contains additional Talents that are locked to the various peoples of Tamriel. They each pertain to natural and cultural qualities that embody each of the races of men and mer, and help represent the exemplary heroes and villains amongst them.
+
+@@ 3 par
+**Note:** A GM might choose to unlock these Talents naturally over the course of a campaign for all members of the party based on experience benchmarks; or, alternatively, they will be available for purchase exactly the same as the Core Talents.
+
+@@ 4 titulo
+Altmer
+
+@@ 5 titulo
+Blood of Aldmeris
+
+@@ 6 par
+*The Altmer directly traces their unbroken family line to Aldmeris, and is empowered by their lineage.* **Adept (Any)** The Altmer receives an additional Power Well (10), and increases their Disease Resistance trait by an additional 25%.
+
+@@ 7 titulo
+Highborn
+
+@@ 8 par
+*The Altmer harnesses their pure elven ancestry to empower their magic, as the Aldmeri were the fathers of magicka.* **Expert (Any), Requires Blood of Aldmeris** Once per day the Altmer can rapidly meditate as a Cast Magic action to immediately regenerate 20 Magicka Points.
+
+@@ 9 titulo
+Argonian
+
+@@ 10 titulo
+Child of the Sap
+
+@@ 11 par
+*The Argonian is hardier than their peers, toughened by the blood of the marsh and the sap of the trees.* **Adept (Any)** The Argonian exchanges their Resist Disease trait for Immunity to Disease, and permanently gains +1 to their movement Speed.
+
+@@ 12 titulo
+Histskin
+
+@@ 13 par
+*The Argonian can call upon the reservoirs of Hist sap stored within their glands to rapidly regenerate injury.* **Expert (Any), Requires Child of the Sap** The Argonian doubles their swimming speed, and gains +30 to any Stealth or Athletics tests made while underwater. Additionally, once per Short Rest, the Argonian can immediately regenerate EB Health Points as a Free Action.
+
+@@ 14 titulo
+Bosmer
+
+@@ 15 titulo
+Nature’s Blessing
+
+@@ 16 par
+*The Bosmer is blessed by the Y’ffre, and is toughened to the deadly toxins and blights of the wild.* **Adept (Any)** The Bosmer increases their Disease Resistance by an additional 25%, and increases their Resistance (Poison) trait by +1.
+
+@@ 17 titulo
+Lord of the Hunt
+
+@@ 18 par
+*The Bosmer can blend into their surroundings, shimmering in and out of the terrain as the trees themselves work to conceal them from their prey.* **Expert (Any), Requires Nature’s Blessing** Once per Short Rest, the Bosmer can attempt a Stealth test with +20 while in natural foliage or terrain. If successful, they gain the Invisible condition until they perform another action that would normally cause the Hidden status to be broken.
+
+@@ 19 titulo
+Breton
+
+@@ 20 titulo
+Lionheart
+
+@@ 21 par
+*The Breton is steeled to magic, and taps deeper into their own merish blood to access yet more power.* **Adept (Any)** The Breton gains an additional Power Well (10) and increases their Resistance (Magic) trait by +1.
+
+@@ 22 titulo
+Dragonskin
+
+@@ 23 par
+*The Breton taps into ancient Merethic powers, drinking in the powers of their ancestral enemies like a nourishing milk to slake their unquenchable thirst for magic.* **Expert (Any), Requires Lionheart** The Breton can spend a Stamina as part of a Free Action to gain the Spell Absorption (5) trait for one round.
