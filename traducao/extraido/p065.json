@@ -1,0 +1,732 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    316.3919982910156,
+    151.45130920410156,
+    330.3840026855469
+   ]
+  ],
+  "en": "Command (Str, Int, Prs)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    329.9129943847656,
+    282.0799560546875,
+    343.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Battlefield Commander, Inspiration*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    355.9129943847656,
+    301.6275329589844,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.434326171875,
+    382.8940124511719
+   ],
+   [
+    35.832801818847656,
+    381.9129943847656,
+    299.4910888671875,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    218.12696838378906,
+    408.8940124511719
+   ]
+  ],
+  "en": "Command measures a character’s skill at coordinating allies, inspiring them and, if necessary, instilling fear in order to motivate them. Your GM may ask you to test Command when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    420.9129943847656,
+    214.96197509765625,
+    434.8940124511719
+   ]
+  ],
+  "en": "Giving effective orders during a battle",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    433.9129943847656,
+    235.79705810546875,
+    447.8940124511719
+   ]
+  ],
+  "en": "Organizing civilians to defend their homes",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    446.9129943847656,
+    236.7859344482422,
+    460.8940124511719
+   ]
+  ],
+  "en": "Riling up a crowd with an inspiring speech",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    459.9129943847656,
+    219.6919708251953,
+    473.8940124511719
+   ]
+  ],
+  "en": "Convincing cowards to stand and fight",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    485.3919982910156,
+    135.2609100341797,
+    499.3840026855469
+   ]
+  ],
+  "en": "Commerce (Int, Prs)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    498.9129943847656,
+    251.2248992919922,
+    512.718017578125
+   ]
+  ],
+  "en": "*Example Specializations: Haggling, Acquisition, Sales*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    524.9130249023438,
+    299.02386474609375,
+    538.8939819335938
+   ],
+   [
+    36.222198486328125,
+    537.9130249023438,
+    299.4886779785156,
+    551.8939819335938
+   ],
+   [
+    36.45539855957031,
+    550.9130249023438,
+    299.80377197265625,
+    564.8939819335938
+   ],
+   [
+    36.11220169067383,
+    563.9130249023438,
+    298.60882568359375,
+    577.8939819335938
+   ]
+  ],
+  "en": "Commerce reflects a character’s ability to engage in business related activities and covers anything involving the practical application of economics. Your GM may ask you to test Commerce when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    589.9130249023438,
+    215.92005920410156,
+    603.8939819335938
+   ]
+  ],
+  "en": "Haggling for a better price on an item",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    602.9130249023438,
+    159.5417938232422,
+    616.8939819335938
+   ]
+  ],
+  "en": "Locating an item for sale",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    615.9130249023438,
+    137.11610412597656,
+    629.8939819335938
+   ]
+  ],
+  "en": "Running a business",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    628.9130249023438,
+    135.14712524414062,
+    642.8939819335938
+   ]
+  ],
+  "en": "Appraising an item",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    654.9130249023438,
+    299.23236083984375,
+    668.8939819335938
+   ],
+   [
+    36.466400146484375,
+    667.9130249023438,
+    252.98777770996094,
+    681.8939819335938
+   ]
+  ],
+  "en": "The rules for using the Commerce skill to buy and sell items are handled in Pricing & Acquisition in Chapter 7.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    400.6126708984375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Deceive (Int, Prs)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    69.91300201416016,
+    523.1420288085938,
+    83.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Blathering, Impersonation*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    95.91300201416016,
+    578.1981201171875,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    578.5360107421875,
+    122.89399719238281
+   ],
+   [
+    315.2771911621094,
+    121.91300201416016,
+    578.7652587890625,
+    135.8939971923828
+   ],
+   [
+    315.4554138183594,
+    134.91299438476562,
+    578.5537109375,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    578.67333984375,
+    161.8939971923828
+   ],
+   [
+    314.9031982421875,
+    160.91299438476562,
+    577.3159790039062,
+    174.8939971923828
+   ]
+  ],
+  "en": "Deceive measures a character’s aptitude for fooling others into believing something that is not true. A Deceive test should only be required if the character believes that they are lying. This test can be opposed by a Logic test or an Observe test, depending on the nature of the deception. Your GM may ask you to test Deceive when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    481.5100402832031,
+    200.8939971923828
+   ]
+  ],
+  "en": "Pretend to be someone you are not",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    454.8262634277344,
+    213.8939971923828
+   ]
+  ],
+  "en": "Talk your way out of trouble",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    421.2168273925781,
+    226.8939971923828
+   ]
+  ],
+  "en": "Lie about something",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    485.8440246582031,
+    239.8939971923828
+   ]
+  ],
+  "en": "Pretend to be an expert on a subject",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    251.39199829101562,
+    380.6920166015625,
+    265.3840026855469
+   ]
+  ],
+  "en": "Enchant (Int)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    264.9129943847656,
+    578.1640625,
+    278.7179870605469
+   ],
+   [
+    313.57769775390625,
+    277.9129943847656,
+    417.3835144042969,
+    291.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Destruction Enchantments, Enchanting Weapons, Creating Scrolls*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    303.9129943847656,
+    578.8721923828125,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.7867431640625,
+    330.8940124511719
+   ],
+   [
+    315.25628662109375,
+    329.9129943847656,
+    578.3817749023438,
+    343.8940124511719
+   ],
+   [
+    314.94171142578125,
+    342.9129943847656,
+    515.3035888671875,
+    356.8940124511719
+   ]
+  ],
+  "en": "Enchanting is the arcane art of creating enchanted items by binding the energy contained within soul gems to another physical object. Your GM may ask you to test Enchant when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    368.9129943847656,
+    443.0550842285156,
+    382.8940124511719
+   ]
+  ],
+  "en": "Create an enchanted item",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    495.2830810546875,
+    395.8940124511719
+   ]
+  ],
+  "en": "Identify the effects of an enchantment",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    394.9129943847656,
+    530.8318481445312,
+    408.8940124511719
+   ]
+  ],
+  "en": "Learn how to use a mysterious enchanted item",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    407.9129943847656,
+    443.0220947265625,
+    421.8940124511719
+   ]
+  ],
+  "en": "Repair an enchanted item",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    433.9129943847656,
+    578.4486694335938,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    529.6539916992188,
+    460.8940124511719
+   ]
+  ],
+  "en": "The specific uses of the Enchanting skill for creating enchanted items are handled under Enchanting in Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    472.3919982910156,
+    371.6440124511719,
+    486.3840026855469
+   ]
+  ],
+  "en": "Evade (Ag)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    486.1109924316406,
+    565.744873046875,
+    499.3219909667969
+   ],
+   [
+    314.89990234375,
+    498.9129943847656,
+    580.526611328125,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.6580200195312,
+    525.8939819335938
+   ],
+   [
+    315.2221984863281,
+    524.9130249023438,
+    578.5365600585938,
+    538.8939819335938
+   ],
+   [
+    315.4664001464844,
+    537.9130249023438,
+    578.5994873046875,
+    551.8939819335938
+   ],
+   [
+    315.2771911621094,
+    550.9130249023438,
+    578.3040161132812,
+    564.8939819335938
+   ],
+   [
+    315.24530029296875,
+    563.9130249023438,
+    397.5462646484375,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Characters may not acquire specializations for this skill.** Evade measures a character’s ability to escape from observed, impending danger through the use of fluid movement and quick reaction times. This skill is most often used to defend against attacks in combat, or to avoid other physical dangers. Your GM may ask you to test Evade when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    589.9130249023438,
+    471.65509033203125,
+    603.8939819335938
+   ]
+  ],
+  "en": "Duck beneath an incoming spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    602.9130249023438,
+    424.6741638183594,
+    616.8939819335938
+   ]
+  ],
+  "en": "Dodge a sword swing",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    615.9130249023438,
+    415.7641296386719,
+    629.8939819335938
+   ]
+  ],
+  "en": "Avoid falling debris",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    628.9130249023438,
+    494.8420715332031,
+    642.8939819335938
+   ]
+  ],
+  "en": "Stay out of reach of multiple attackers",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    654.9130249023438,
+    577.6148071289062,
+    668.8939819335938
+   ]
+  ],
+  "en": "For rules regarding its use in combat, see Combat in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ }
+]

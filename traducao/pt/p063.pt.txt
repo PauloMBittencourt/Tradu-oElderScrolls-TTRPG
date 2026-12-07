@@ -1,0 +1,287 @@
+@@ 1 celula
+**Grau (Valor)**
+
+@@ 2 celula
+**(Bônus)**
+
+@@ 3 celula
+**XP Totais**
+
+@@ 4 celula
+**Exigidos**
+
+@@ 5 celula
+**XP (total)**
+
+@@ 6 celula
+**Equivalência**
+
+@@ 7 celula
+(Destreinado) (-20)
+
+@@ 8 celula
+Sem saber.
+
+@@ 9 celula
+Novato (0) (+0)
+
+@@ 10 celula
+Noções
+
+@@ 11 celula
+rudimentares.
+
+@@ 12 celula
+Aprendiz (1) (+10)
+
+@@ 13 celula
+Aptidão
+
+@@ 14 celula
+básica.
+
+@@ 15 celula
+Oficial (2) (+20)
+
+@@ 16 celula
+Competente.
+
+@@ 17 celula
+Adepto (3) (+30)
+
+@@ 18 celula
+Ampla
+
+@@ 19 celula
+experiência ou
+
+@@ 20 celula
+treino.
+
+@@ 21 celula
+Perito (4) (+40)
+
+@@ 22 celula
+Aptidão
+
+@@ 23 celula
+profissional.
+
+@@ 24 celula
+Mestre (5) (+50)
+
+@@ 25 celula
+Domínio
+
+@@ 26 celula
+completo.
+
+@@ 27 celula
+**Perícias**
+
+@@ 28 celula
+**Perícia**
+
+@@ 29 celula
+**Características Regentes**
+
+@@ 30 celula
+Acrobacia
+
+@@ 31 celula
+Força, Agilidade
+
+@@ 32 celula
+Alquimia
+
+@@ 33 celula
+Inteligência
+
+@@ 34 celula
+Alteração
+
+@@ 35 celula
+Vontade
+
+@@ 36 celula
+Atletismo
+
+@@ 37 celula
+Força, Resistência
+
+@@ 38 celula
+Estilo de Combate [Campo]
+
+@@ 39 celula
+Força, Agilidade
+
+@@ 40 celula
+Comando
+
+@@ 41 celula
+Força, Inteligência,
+
+@@ 42 celula
+Personalidade
+
+@@ 43 celula
+Comércio
+
+@@ 44 celula
+Inteligência, Personalidade
+
+@@ 45 celula
+Conjuração
+
+@@ 46 celula
+Vontade
+
+@@ 47 celula
+Enganação
+
+@@ 48 celula
+Inteligência, Personalidade
+
+@@ 49 celula
+Destruição
+
+@@ 50 celula
+Vontade
+
+@@ 51 celula
+Encantamento
+
+@@ 52 celula
+Inteligência
+
+@@ 53 celula
+Esquiva
+
+@@ 54 celula
+Agilidade
+
+@@ 55 celula
+Ilusão
+
+@@ 56 celula
+Vontade
+
+@@ 57 celula
+Investigação
+
+@@ 58 celula
+Inteligência, Percepção
+
+@@ 59 celula
+Lógica
+
+@@ 60 celula
+Inteligência, Percepção
+
+@@ 61 celula
+Conhecimento
+
+@@ 62 celula
+Inteligência
+
+@@ 63 celula
+Misticismo
+
+@@ 64 celula
+Vontade
+
+@@ 65 celula
+Navegação
+
+@@ 66 celula
+Inteligência, Percepção
+
+@@ 67 celula
+Necromancia
+
+@@ 68 celula
+Inteligência
+
+@@ 69 celula
+Observação
+
+@@ 70 celula
+Percepção
+
+@@ 71 celula
+Persuasão
+
+@@ 72 celula
+Força, Personalidade
+
+@@ 73 celula
+Ofício [Campo]
+
+@@ 74 celula
+(Varia)
+
+@@ 75 celula
+Restauração
+
+@@ 76 celula
+Vontade
+
+@@ 77 celula
+Montaria
+
+@@ 78 celula
+Agilidade
+
+@@ 79 celula
+Furtividade
+
+@@ 80 celula
+Agilidade, Percepção
+
+@@ 81 celula
+Subterfúgio
+
+@@ 82 celula
+Agilidade, Inteligência
+
+@@ 83 celula
+Sobrevivência
+
+@@ 84 celula
+Inteligência, Percepção
+
+@@ 85 par
+A maioria das tarefas que um personagem pode realizar é medida pelas suas perícias. Os graus de perícia refletem sua experiência, treinamento e capacidade geral de realizar essas ações. As perícias são treinadas ou destreinadas. Cada perícia treinada tem um {Grau de Perícia}, com valor de 0 a 5, que indica a capacidade do personagem de usá-la. Cada perícia tem uma ou mais Características Regentes: características que refletem as várias maneiras de usar uma mesma perícia.
+
+@@ 86 par
+Ao fazer um teste de perícia, o personagem soma à característica escolhida um bônus de +10 vezes o valor do seu grau de perícia (de +0 para novato [grau 0] até +50 para mestre [grau 5]). Em geral, o jogador escolhe a característica, mas o Mestre pode exigir uma específica se achar que as circunstâncias pedem. Usar uma perícia destreinada impõe uma penalidade de -20 ao teste.
+
+@@ 87 titulo
+Especializações
+
+@@ 88 par
+Perícias treinadas também podem ter {Especializações}, que representam áreas de foco no treinamento e na experiência do personagem. Ele pode adquirir tantas especializações quanto seu grau naquela perícia, por 100 XP cada. Ao fazer um teste na área de especialização indicada, ganha um bônus adicional de +10. Só pode se beneficiar de uma especialização por vez. Cada perícia traz exemplos, mas os jogadores podem criar os próprios com a permissão do Mestre.
+
+@@ 89 titulo
+Tipos de Perícia
+
+@@ 90 par
+Há dois tipos de perícia: {Perícias Padrão} e {Perícias de Campo}. As primeiras funcionam como descrito acima. As de campo são diferentes e trazem “[Campo]” no nome.
+
+@@ 91 par
+Perícias de campo são conjuntos de perícias relacionadas que funcionam, cada uma, como uma perícia padrão independente. Por exemplo, Ofício [Ferraria] e Ofício [Medicina] são perícias distintas, treinadas e avançadas separadamente. Cada uma tem seu próprio grau de perícia, embora funcionem de modo parecido por partilharem a mesma perícia de origem. Às vezes, os campos têm as mesmas características regentes; outras vezes, cada um tem as suas.
+
+@@ 92 titulo
+Aprender e Avançar Perícias
+
+@@ 93 par
+Aprender uma perícia (torná-la treinada, no grau novato) custa 100 XP. Depois disso, o custo de avanço varia conforme o grau desejado. Os graus devem ser adquiridos em ordem.
+
+@@ 94 titulo
+Perícias Favoritas
+
+@@ 95 par
+As perícias favoritas são regidas por pelo menos uma Característica Favorita do personagem. Avançar seu grau ou adquirir uma especialização nelas custa 75% dos XP normais (arredonde para baixo até o múltiplo de 5 mais próximo).
+
+@@ 96 centro
+**Graus de Perícia**

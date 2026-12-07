@@ -1,0 +1,41 @@
+@@ 1 titulo
+Exemplos de Estilos de Combate
+
+@@ 2 par
+Abaixo estão alguns exemplos de Estilos de Combate para inspirar suas campanhas.
+
+@@ 3 par
+**Estilo de Combate [Capa e Adaga]** *O personagem treina com armas pequenas e fáceis de ocultar, em espaços apertados, contra um único oponente, em geral sem armadura.*
+
+@@ 4 item
+**Equipamento:** Adaga, Espada Curta, Adaga de Arremesso, Combate Desarmado, Armadura Leve.
+
+@@ 5 item
+**Vantagem Especial:** Finta
+
+@@ 6 par
+**Estilo de Combate [Legionário Imperial]** *Legionários treinam para lutar em formação com espada, lança e escudo, usando azagaias para enfraquecer o inimigo.*
+
+@@ 7 item
+**Equipamento:** Lança, Espada Curta, Azagaia, Escudo de Corpo, Armadura Média.
+
+@@ 8 item
+**Vantagem Especial:** Empurrão
+
+@@ 9 par
+**Estilo de Combate [Cavaleiro]** *Cavaleiros dominam o combate cavalheiresco e preferem enfrentar oponentes em duelos de honra e habilidade. Em batalha aberta, usam armadura pesada e lutam sobretudo a cavalo.*
+
+@@ 10 item
+**Equipamento:** Lança de Cavalaria, Escudo, Espada Longa, Maça, Armadura Pesada.
+
+@@ 11 item
+**Vantagem Especial:** Forçar Movimento
+
+@@ 12 par
+**Estilo de Combate [Guerrilheiro Argoniano]** *O Pântano Negro é conhecido em Tamriel pelos seus guerrilheiros. Os guerreiros argonianos usam armaduras leves, lâminas curtas, lanças e armas à distância para enfrentar os inimigos em pequenas escaramuças.*
+
+@@ 13 item
+**Equipamento:** Espada Curta, Lança, Arco Curto, Azagaia, Combate Desarmado.
+
+@@ 14 item
+**Vantagem Especial:** Cegar Oponente

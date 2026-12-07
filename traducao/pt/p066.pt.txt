@@ -1,0 +1,131 @@
+@@ 1 titulo
+Investigação (Int, Per)
+
+@@ 2 par
+*Exemplos de Especialização: Coleta de Informações, Pesquisa*
+
+@@ 3 par
+Investigação reflete a capacidade de conduzir uma investigação, de perguntas simples à coordenação de uma apuração complexa e à análise de pilhas de pistas em busca de uma resposta. O Mestre pode pedir um teste de Investigação para tarefas como...
+
+@@ 4 item
+Colher informações numa multidão
+
+@@ 5 item
+Vasculhar um arquivo em busca de informações
+
+@@ 6 item
+Encontrar uma pessoa ou lugar numa cidade grande
+
+@@ 7 item
+Usar pistas para resolver um mistério
+
+@@ 8 titulo
+Lógica (Int, Per)
+
+@@ 9 par
+*Exemplos de Especialização: Quebra-Cabeças, Jogos de Azar, Enigmas*
+
+@@ 10 par
+Lógica representa a capacidade de pensar logicamente, resolver quebra-cabeças e analisar informações com razão e rapidez. O Mestre pode pedir um teste de Lógica para tarefas como...
+
+@@ 11 item
+Resolver um quebra-cabeça ou enigma
+
+@@ 12 item
+Fazer cálculos matemáticos
+
+@@ 13 item
+Entender uma situação confusa
+
+@@ 14 item
+Perceber algo simples que passou despercebido
+
+@@ 15 item
+Melhorar suas chances num jogo de azar
+
+@@ 16 titulo
+Conhecimento (Int)
+
+@@ 17 par
+*Exemplos de Especialização: Arte, Daedra, História, Magia, Lendas, Pântano Negro, Guerra, Altmer*
+
+@@ 18 par
+Conhecimento representa a capacidade de recordar informações de todo tipo. Abrange aquilo que o personagem sabe por educação ou experiência e representa seus conhecimentos gerais.
+
+@@ 19 par
+As especializações refletem o foco num assunto específico. Lembre que “conhecimentos gerais e educação” são relativos: por mais inteligente que seja, o personagem só deve poder rolar para lembrar um fato obscuro se for plausível que já tenha tido contato com ele. O Mestre pode pedir um teste de Conhecimento para tarefas como...
+
+@@ 20 item
+Lembrar detalhes específicos de algo que aprendeu
+
+@@ 21 item
+Identificar uma criatura sobre a qual só leu
+
+@@ 22 item
+Conciliar novas informações com o que já sabe
+
+@@ 23 item
+Encontrar semelhanças entre duas lendas antigas
+
+@@ 24 titulo
+Navegação (Int, Per)
+
+@@ 25 par
+*Exemplos de Especialização: Cartografia, Navegação Marítima, Senso de Direção*
+
+@@ 26 par
+Navegação reflete a capacidade de traçar e seguir um caminho entre dois pontos, além de dar orientações e conduzir outros pelo trajeto. O Mestre pode pedir um teste de Navegação para tarefas como...
+
+@@ 27 item
+Encontrar a saída de uma masmorra
+
+@@ 28 item
+Traçar a rota de um navio
+
+@@ 29 item
+Criar o mapa de uma cordilheira
+
+@@ 30 item
+Conduzir o grupo por uma floresta
+
+@@ 31 titulo
+Observação (Per)
+
+@@ 32 par
+*Exemplos de Especialização: Atenção, Escrutínio, Busca, Audição, Olfato, Visão*
+
+@@ 33 par
+Observação representa a atenção geral ao ambiente e a capacidade de notar o que outros deixam passar. O Mestre pode pedir um teste de Observação para tarefas como...
+
+@@ 34 item
+Perceber uma emboscada antes que aconteça
+
+@@ 35 item
+Notar quando alguém age de modo estranho
+
+@@ 36 item
+Encontrar um mecanismo oculto ou armadilha numa sala
+
+@@ 37 item
+Avistar uma criatura estranha ao longe
+
+@@ 38 titulo
+Persuasão (For, Pre)
+
+@@ 39 par
+*Exemplos de Especialização: Charme, Intimidação, Sedução*
+
+@@ 40 par
+Persuasão mede o jeito de influenciar pessoas pela força da personalidade ou pela intimidação. Se o alvo quiser resistir, o teste costuma ser resistido por Vontade. O Mestre pode pedir um teste de Persuasão para tarefas como...
+
+@@ 41 item
+Impressionar os outros com relatos dos seus feitos
+
+@@ 42 item
+Intimidar alguém para que faça o que você quer
+
+@@ 43 item
+Fazer um novo amigo ou seduzir alguém do seu interesse
+
+@@ 44 item
+Convencer os outros a concordar com você

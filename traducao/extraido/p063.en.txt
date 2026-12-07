@@ -1,0 +1,287 @@
+@@ 1 celula
+**Skill Rank (Value)**
+
+@@ 2 celula
+**(Bonus)**
+
+@@ 3 celula
+**Total XP**
+
+@@ 4 celula
+**Required**
+
+@@ 5 celula
+**XP (total)**
+
+@@ 6 celula
+**Equivalence**
+
+@@ 7 celula
+(Untrained) (-20)
+
+@@ 8 celula
+No knowledge.
+
+@@ 9 celula
+Novice (0) (+0)
+
+@@ 10 celula
+Rudimentary
+
+@@ 11 celula
+knowledge.
+
+@@ 12 celula
+Apprentice (1) (+10)
+
+@@ 13 celula
+Basic
+
+@@ 14 celula
+proficiency.
+
+@@ 15 celula
+Journeyman (2) (+20)
+
+@@ 16 celula
+Competent.
+
+@@ 17 celula
+Adept (3) (+30)
+
+@@ 18 celula
+Extensive
+
+@@ 19 celula
+experience or
+
+@@ 20 celula
+training.
+
+@@ 21 celula
+Expert (4) (+40)
+
+@@ 22 celula
+Professional
+
+@@ 23 celula
+level ability.
+
+@@ 24 celula
+Master (5) (+50)
+
+@@ 25 celula
+Complete
+
+@@ 26 celula
+mastery.
+
+@@ 27 celula
+**Skills**
+
+@@ 28 celula
+**Skill**
+
+@@ 29 celula
+**Governing Characteristics**
+
+@@ 30 celula
+Acrobatics
+
+@@ 31 celula
+Strength, Agility
+
+@@ 32 celula
+Alchemy
+
+@@ 33 celula
+Intelligence
+
+@@ 34 celula
+Alteration
+
+@@ 35 celula
+Willpower
+
+@@ 36 celula
+Athletics
+
+@@ 37 celula
+Strength, Endurance
+
+@@ 38 celula
+Combat Style [Field]
+
+@@ 39 celula
+Strength, Agility
+
+@@ 40 celula
+Command
+
+@@ 41 celula
+Strength, Intelligence,
+
+@@ 42 celula
+Personality
+
+@@ 43 celula
+Commerce
+
+@@ 44 celula
+Intelligence, Personality
+
+@@ 45 celula
+Conjuration
+
+@@ 46 celula
+Willpower
+
+@@ 47 celula
+Deceive
+
+@@ 48 celula
+Intelligence, Personality
+
+@@ 49 celula
+Destruction
+
+@@ 50 celula
+Willpower
+
+@@ 51 celula
+Enchant
+
+@@ 52 celula
+Intelligence
+
+@@ 53 celula
+Evade
+
+@@ 54 celula
+Agility
+
+@@ 55 celula
+Illusion
+
+@@ 56 celula
+Willpower
+
+@@ 57 celula
+Investigate
+
+@@ 58 celula
+Intelligence, Perception
+
+@@ 59 celula
+Logic
+
+@@ 60 celula
+Intelligence, Perception
+
+@@ 61 celula
+Lore
+
+@@ 62 celula
+Intelligence
+
+@@ 63 celula
+Mysticism
+
+@@ 64 celula
+Willpower
+
+@@ 65 celula
+Navigate
+
+@@ 66 celula
+Intelligence, Perception
+
+@@ 67 celula
+Necromancy
+
+@@ 68 celula
+Intelligence
+
+@@ 69 celula
+Observe
+
+@@ 70 celula
+Perception
+
+@@ 71 celula
+Persuade
+
+@@ 72 celula
+Strength, Personality
+
+@@ 73 celula
+Profession [Field]
+
+@@ 74 celula
+(Varies)
+
+@@ 75 celula
+Restoration
+
+@@ 76 celula
+Willpower
+
+@@ 77 celula
+Ride
+
+@@ 78 celula
+Agility
+
+@@ 79 celula
+Stealth
+
+@@ 80 celula
+Agility, Perception
+
+@@ 81 celula
+Subterfuge
+
+@@ 82 celula
+Agility, Intelligence
+
+@@ 83 celula
+Survival
+
+@@ 84 celula
+Intelligence, Perception
+
+@@ 85 par
+Most tasks that a character can perform are measured by their skills. Skill ranks reflect the character’s experience, training, and overall ability to perform these actions. Skills are either trained or untrained. Each trained skill has a corresponding {Skill Rank}, which has an associated value from 0 to 5. This reflects how capable the character is at utilizing that skill. Each skill has one or more Governing Characteristics: a set of characteristics that reflect the many ways that a character can utilize a single skill.
+
+@@ 86 par
+When a character makes a skill test, they apply a bonus equal to +10 times the value of their skill rank (starting at +0 for novice [rank 0], and up to +50 at master [rank 5]) to the chosen characteristic. Typically the player chooses which characteristic to use, but the GM may require that they must use a particular one if they feel the circumstances dictate such. If a character uses an untrained skill, the test suffers a -20 penalty.
+
+@@ 87 titulo
+Specializations
+
+@@ 88 par
+Trained skills can also have accompanying {Specializations}, which represent areas of concentration and focus in a character’s training and experience with that skill. A character may take as many specializations as their rank in a given skill for 100 Xp each. When making a skill test in the listed area of specialization, the character gains an additional +10 bonus to the test. A character may not benefit from more than one specialization at once. Example specializations are provided for each skill, but players should feel free to create their own with GM permission.
+
+@@ 89 titulo
+Skill Types
+
+@@ 90 par
+There are two types of skills, {Standard Skills} and {Field Skills}. Standard skills function as described above, but field skills are different and can be identified by the “[Field]” in their name.
+
+@@ 91 par
+Field skills are collections of related skills that all function independently as standard skills. For example: Profession [Smithing] and Profession [Medicine] function as separate skills that must be trained and ranked up independently. Both skills have their own separate skill rank, though they function similarly because they share the same “parent” skill. Sometimes the fields will share governing characteristics, but sometimes each will have its own.
+
+@@ 92 titulo
+Learning and Advancing Skills
+
+@@ 93 par
+The XP cost to learn a skill (upgrade it to trained, novice rank) is 100 XP. From then on, the cost to advance to the desired rank varies. Skill ranks are advanced in order.
+
+@@ 94 titulo
+Favored Skills
+
+@@ 95 par
+A character’s favored skills are those skills that are governed by at least one of the character’s Favored Characteristics. Favored skills cost 75% of the usual XP to advance in rank or gain a specialization in (round down to the nearest multiple of 5).
+
+@@ 96 centro
+**Skill Ranks**

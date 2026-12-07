@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 3: Skills
+
+@@ 2 centro
+*“To achieve true mastery, you must understand what it is you’re doing. It ain’t simply enough to perform a*
+
+@@ 3 centro
+*perfect thrust of a blade -- you must also know what you are doing and why.”*
+
+@@ 4 centro
+*Seryne Relas, “Breathing Water”*

@@ -1,0 +1,95 @@
+@@ 1 titulo
+Skills Descriptions
+
+@@ 2 par
+This section gives an overview of each skill, what it represents, its governing characteristics (listed in parentheses), and some common applications.
+
+@@ 3 titulo
+Standard Skills
+
+@@ 4 titulo
+Acrobatics (Str, Ag)
+
+@@ 5 par
+*Example Specializations: Contortion, Balance, Jumping*
+
+@@ 6 par
+Acrobatics covers the spectrum of physical activities involving explosive body movements and feats of flexibility and balance. Your GM may ask you to test Acrobatics when you try to accomplish tasks like the following...
+
+@@ 7 item
+Leaping deftly between rooftops or over an enemy
+
+@@ 8 item
+Escaping from bonds
+
+@@ 9 item
+Squeezing into a small space
+
+@@ 10 item
+Balancing on the edge of a cliff
+
+@@ 11 par
+For rules regarding jumping, see Movement (page 115).
+
+@@ 12 titulo
+Alchemy (Int)
+
+@@ 13 par
+*Example Specializations: Healing, Fortifying, Poisons*
+
+@@ 14 par
+Alchemy is the arcane art of brewing potions and poisons by combining ingredients in order to exploit their magical effects. This skill can be used to create a variety of concoctions with dramatic effects ranging from potions of levitation or healing to magical poisons. Your GM may ask you to test Alchemy when you try to accomplish tasks like the following...
+
+@@ 15 item
+Brewing a potion or poison
+
+@@ 16 item
+Identifying magical ingredients
+
+@@ 17 item
+Identifying the effects of an unknown potion
+
+@@ 18 item
+Creating alchemical explosives
+
+@@ 19 par
+The rules for potions are found under Alchemy in Chapter 6.
+
+@@ 20 titulo
+Athletics (Str, End)
+
+@@ 21 par
+*Example Specializations: Running, Swimming, Climbing*
+
+@@ 22 par
+Athletics represents a character’s ability to perform physically taxing activities, often under stress or with little to no preparation. Your GM may ask you to test Athletics when you try to accomplish tasks like the following...
+
+@@ 23 item
+Jumping a particularly long distance through brute strength
+
+@@ 24 item
+Walking a long distance without stopping
+
+@@ 25 item
+Lifting a heavy object
+
+@@ 26 item
+Climbing up the side of a cliff
+
+@@ 27 par
+For more information, see Movement & Size in Chapter 5.
+
+@@ 28 titulo
+Combat Style [Field] (Str, Ag)
+
+@@ 29 par
+*Example Specializations: Dueling, Mounted Combat, Formation Fighting*
+
+@@ 30 par
+**For the purposes of game balance, allowing characters to specialize in the use of specific weapons is not generally recommended.**
+
+@@ 31 par
+Fighting skills are packaged into Combat Styles, which represent the complete package of training, tactics, and experience that constitutes a specific style of combat. Combat Styles can be associated with culture, careers, or even schools of combat.
+
+@@ 32 par
+Specifically, individual Combat Styles are represented by the Combat Style [Field] skill, where the field represents the name of the combat style. This skill is used to make melee or ranged attack and defense tests in combat when using the equipment associated with the style. For full information on Combat Styles, see Combat Styles (page 69).

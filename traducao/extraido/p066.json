@@ -1,0 +1,886 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    133.91270446777344,
+    70.38400268554688
+   ]
+  ],
+  "en": "Investigate (Int, Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    69.91300201416016,
+    223.251953125,
+    83.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Canvassing, Research*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    95.91300201416016,
+    299.4443054199219,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.1519470214844,
+    122.89399719238281
+   ],
+   [
+    36.45539855957031,
+    121.91300201416016,
+    299.4518127441406,
+    135.8939971923828
+   ],
+   [
+    36.25630187988281,
+    134.91299438476562,
+    299.7139587402344,
+    148.8939971923828
+   ],
+   [
+    35.93619918823242,
+    147.91299438476562,
+    298.6016845703125,
+    161.8939971923828
+   ]
+  ],
+  "en": "Investigate reflects the character’s skill at conducting an investigation. This encompasses everything from simple inquiries to coordinating a complex investigation and searching through piles of clues to find an answer. Your GM may ask you to test Investigate when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    173.91299438476562,
+    198.00985717773438,
+    187.8939971923828
+   ]
+  ],
+  "en": "Gather information from a crowd",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    186.91299438476562,
+    263.40594482421875,
+    200.8939971923828
+   ]
+  ],
+  "en": "Sift through an archive searching for information",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    199.91299438476562,
+    216.4337615966797,
+    213.8939971923828
+   ]
+  ],
+  "en": "Locate a person or place in a large city",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    172.03009033203125,
+    226.8939971923828
+   ]
+  ],
+  "en": "Use clues to solve a mystery",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    238.39199829101562,
+    108.81832122802734,
+    252.38400268554688
+   ]
+  ],
+  "en": "Logic (Int, Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    251.91299438476562,
+    248.91600036621094,
+    265.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Puzzles, Gambling, Riddles*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    277.9129943847656,
+    301.5190124511719,
+    291.8940124511719
+   ],
+   [
+    36.543399810791016,
+    290.9129943847656,
+    301.4143371582031,
+    304.8940124511719
+   ],
+   [
+    35.145301818847656,
+    303.9129943847656,
+    299.3270568847656,
+    317.8940124511719
+   ],
+   [
+    36.24420166015625,
+    316.9129943847656,
+    141.5241241455078,
+    330.8940124511719
+   ]
+  ],
+  "en": "The Logic skill represents a character’s ability to think logically, solve puzzles, and dissect information rationally and quickly. Your GM may ask you to test Logic when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    342.9129943847656,
+    153.110107421875,
+    356.8940124511719
+   ]
+  ],
+  "en": "Solve a puzzle or riddle",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    355.9129943847656,
+    201.6420440673828,
+    369.8940124511719
+   ]
+  ],
+  "en": "Perform mathematical calculations",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    368.9129943847656,
+    205.5492706298828,
+    382.8940124511719
+   ]
+  ],
+  "en": "Make sense of a confusing situation",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    381.9129943847656,
+    272.4908752441406,
+    395.8940124511719
+   ]
+  ],
+  "en": "Realize something simple you may have overlooked",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    394.9129943847656,
+    222.11196899414062,
+    408.8940124511719
+   ]
+  ],
+  "en": "Improve your odds in a game of chance",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    420.3919982910156,
+    84.58070373535156,
+    434.3840026855469
+   ]
+  ],
+  "en": "Lore (Int)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    433.9129943847656,
+    302.1775207519531,
+    447.7179870605469
+   ],
+   [
+    34.61289978027344,
+    446.9129943847656,
+    174.189697265625,
+    460.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Art, Daedra, History, Magic, Legends, The Black Marsh, Warfare, Altmer*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    472.9129943847656,
+    299.45330810546875,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    299.33599853515625,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.7183532714844,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    171.02830505371094,
+    525.8939819335938
+   ]
+  ],
+  "en": "Lore represents a character’s ability to recall information of all types. This includes any knowledge that they would possess due to their education or experience and is meant to represent a character’s general knowledge.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    537.9130249023438,
+    299.1362609863281,
+    551.8939819335938
+   ],
+   [
+    36.25630187988281,
+    550.9130249023438,
+    299.3752136230469,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.79425048828125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.1770935058594,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    299.7843322753906,
+    603.8939819335938
+   ],
+   [
+    36.0901985168457,
+    602.9130249023438,
+    299.3291931152344,
+    616.8939819335938
+   ],
+   [
+    36.24530029296875,
+    615.9130249023438,
+    118.54621124267578,
+    629.8939819335938
+   ]
+  ],
+  "en": "Specializations in this skill reflect a character’s focus on one particular subject. Remember that “general knowledge and education” is a relative term: no matter how smart a character is, they shouldn’t be able to roll to recall an obscure fact unless they would have reasonably encountered the fact before. Your GM may ask you to test Lore when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    290.8817443847656,
+    655.8939819335938
+   ]
+  ],
+  "en": "Remember specific details about something you learned",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    654.9130249023438,
+    260.973876953125,
+    668.8939819335938
+   ]
+  ],
+  "en": "Identify a creature that you have only read about",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    667.9130249023438,
+    292.90576171875,
+    681.8939819335938
+   ]
+  ],
+  "en": "Reconcile new information with what you already know",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    680.9130249023438,
+    246.99285888671875,
+    694.8939819335938
+   ]
+  ],
+  "en": "Find similarities between two ancient legends",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    56.391998291015625,
+    403.68402099609375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Navigate (Int, Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    69.91300201416016,
+    581.0794677734375,
+    83.71800231933594
+   ],
+   [
+    314.2069091796875,
+    82.91300201416016,
+    376.4118957519531,
+    96.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Cartography, Marine Navigation, Direction Sense*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    108.91300201416016,
+    578.064697265625,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    578.1859130859375,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    578.8583374023438,
+    148.8939971923828
+   ],
+   [
+    315.2771911621094,
+    147.91299438476562,
+    578.3630981445312,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    420.5242004394531,
+    174.8939971923828
+   ]
+  ],
+  "en": "The Navigate skill reflects a character’s ability to plot and follow a course from one point to another, as well as the ability to provide directions and lead others along the plotted course. Your GM may ask you to test Navigation when you try to accomplish tasks like the following...",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    470.6430969238281,
+    200.8939971923828
+   ]
+  ],
+  "en": "Find your way out of a dungeon",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    430.55914306640625,
+    213.8939971923828
+   ]
+  ],
+  "en": "Plot a course for a ship",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    479.19012451171875,
+    226.8939971923828
+   ]
+  ],
+  "en": "Create a map of a mountain range",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    467.86566162109375,
+    239.8939971923828
+   ]
+  ],
+  "en": "Lead your party through a fores",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    251.39199829101562,
+    384.9689025878906,
+    265.3840026855469
+   ]
+  ],
+  "en": "Observe (Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    264.9129943847656,
+    580.796875,
+    278.7179870605469
+   ],
+   [
+    314.6964111328125,
+    277.9129943847656,
+    363.0084228515625,
+    291.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Awareness, Scrutiny, Searching, Hearing, Smell, Sight*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    303.9129943847656,
+    578.4443359375,
+    317.8940124511719
+   ],
+   [
+    315.2221984863281,
+    316.9129943847656,
+    578.6613159179688,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.8263549804688,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    482.3321533203125,
+    356.8940124511719
+   ]
+  ],
+  "en": "Observe represents a character’s general awareness of their surroundings and their ability to notice things that others might dismiss. Your GM may ask you to test Observe when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    368.9129943847656,
+    478.2650146484375,
+    382.8940124511719
+   ]
+  ],
+  "en": "Spot an ambush before it happens",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    511.1451110839844,
+    395.8940124511719
+   ]
+  ],
+  "en": "Identify when someone is acting strangely",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    394.9129943847656,
+    507.0696716308594,
+    408.8940124511719
+   ]
+  ],
+  "en": "Locate a hidden switch or trap in a room",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    407.9129943847656,
+    503.2702331542969,
+    421.8940124511719
+   ]
+  ],
+  "en": "Notice a strange creature in the distance",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    433.3919982910156,
+    405.37664794921875,
+    447.3840026855469
+   ]
+  ],
+  "en": "Persuade (Str, Prs)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 38
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    446.9129943847656,
+    549.14501953125,
+    460.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Charm, Intimidation, Seduction*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9142150878906,
+    472.9129943847656,
+    578.2681884765625,
+    486.8940124511719
+   ],
+   [
+    315.25628662109375,
+    485.9129943847656,
+    580.3109130859375,
+    499.8940124511719
+   ],
+   [
+    314.9142150878906,
+    498.9129943847656,
+    578.3535766601562,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.1937866210938,
+    525.8939819335938
+   ],
+   [
+    315.0076904296875,
+    524.9130249023438,
+    541.175537109375,
+    538.8939819335938
+   ]
+  ],
+  "en": "Persuade is a measure of the character’s knack for influencing people through strength of personality or threat of intimidation. Persuade tests are most often opposed by Willpower tests if the target wishes to resist. Your GM may ask you to test Persuade when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    550.9130249023438,
+    562.3809814453125,
+    564.8939819335938
+   ]
+  ],
+  "en": "Impressing others with tales of one’s accomplishments",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    563.9130249023438,
+    531.6029663085938,
+    577.8939819335938
+   ]
+  ],
+  "en": "Intimidate someone into doing what you want",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    576.9130249023438,
+    560.0610961914062,
+    590.8939819335938
+   ]
+  ],
+  "en": "Making a new friend, or seducing a person of interest",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    589.9130249023438,
+    488.8789367675781,
+    603.8939819335938
+   ]
+  ],
+  "en": "Convincing others to agree with you",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 44
+ }
+]

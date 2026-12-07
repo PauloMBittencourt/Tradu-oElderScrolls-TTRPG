@@ -1,0 +1,1076 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.79530334472656,
+    183.25987243652344,
+    119.26530456542969,
+    195.26988220214844
+   ]
+  ],
+  "en": "**Field**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.61489868164062,
+    189.25987243652344,
+    227.53492736816406,
+    201.26988220214844
+   ]
+  ],
+  "en": "**Characteristic**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.02860260009766,
+    204.32981872558594,
+    123.48860168457031,
+    217.03981018066406
+   ]
+  ],
+  "en": "Acting",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.63580322265625,
+    204.32981872558594,
+    212.73583984375,
+    217.03981018066406
+   ]
+  ],
+  "en": "Personality",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.02860260009766,
+    219.57981872558594,
+    161.26864624023438,
+    232.28981018066406
+   ]
+  ],
+  "en": "Animal Training",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    219.57981872558594,
+    215.2025604248047,
+    232.28981018066406
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.02860260009766,
+    234.82957458496094,
+    110.72860717773438,
+    247.53956604003906
+   ]
+  ],
+  "en": "Art",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.63580322265625,
+    234.82957458496094,
+    212.73583984375,
+    247.53956604003906
+   ]
+  ],
+  "en": "Personality",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.62480163574219,
+    250.0795135498047,
+    145.7548065185547,
+    262.7895202636719
+   ]
+  ],
+  "en": "Bureaucracy",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    250.0795135498047,
+    215.2025604248047,
+    262.7895202636719
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.2155990600586,
+    265.3293762207031,
+    161.84458923339844,
+    278.0393981933594
+   ]
+  ],
+  "en": "(Physical Crafts)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.02859497070312,
+    265.3293762207031,
+    195.77862548828125,
+    278.0393981933594
+   ]
+  ],
+  "en": "Agility",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.61270141601562,
+    280.5793762207031,
+    145.44273376464844,
+    293.2893981933594
+   ]
+  ],
+  "en": "Engineering",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    280.5793762207031,
+    215.2025604248047,
+    293.2893981933594
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.56210327148438,
+    295.82928466796875,
+    140.162109375,
+    308.539306640625
+   ]
+  ],
+  "en": "Linguistics",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    295.82928466796875,
+    215.2025604248047,
+    308.539306640625
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.52690124511719,
+    311.0791931152344,
+    134.80691528320312,
+    323.7892150878906
+   ]
+  ],
+  "en": "Medicine",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    311.0791931152344,
+    215.2025604248047,
+    323.7892150878906
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.52690124511719,
+    326.3291015625,
+    150.0869140625,
+    339.03912353515625
+   ]
+  ],
+  "en": "Musicianship",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.02859497070312,
+    326.3291015625,
+    195.77862548828125,
+    339.03912353515625
+   ]
+  ],
+  "en": "Agility",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.73590087890625,
+    341.5789794921875,
+    144.6859130859375,
+    354.28900146484375
+   ]
+  ],
+  "en": "Seamanship",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.5225067138672,
+    341.5789794921875,
+    215.2025604248047,
+    354.28900146484375
+   ]
+  ],
+  "en": "Intelligence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 22
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    98.73590087890625,
+    356.8288879394531,
+    134.32591247558594,
+    369.5389099121094
+   ]
+  ],
+  "en": "Smithing",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 23
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    170.73590087890625,
+    356.8288879394531,
+    203.56591796875,
+    369.5389099121094
+   ]
+  ],
+  "en": "Strength",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    159.46072387695312,
+    70.38400268554688
+   ]
+  ],
+  "en": "Profession [Field] (Varies)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    69.91300201416016,
+    299.59765625,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.31512451171875,
+    96.89399719238281
+   ],
+   [
+    36.25630187988281,
+    95.91300201416016,
+    299.31561279296875,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.42730712890625,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.5160217285156,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    298.6610412597656,
+    148.8939971923828
+   ]
+  ],
+  "en": "Profession [Field] represents the character’s formal or informal training and experience in a specific profession. It is used to perform work related tasks, or to reference specialized knowledge that someone trained in that profession might have. The following table contains a list of common fields and their governing characteristics. Feel free to invent your own with GM permission.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    131.77589416503906,
+    162.00999450683594,
+    200.73489379882812,
+    174.02000427246094
+   ]
+  ],
+  "en": "**Profession Fields**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    170.61489868164062,
+    177.25987243652344,
+    215.9449005126953,
+    189.26988220214844
+   ]
+  ],
+  "en": "**Governing**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 16777215,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    381.9129943847656,
+    299.8735656738281,
+    395.8940124511719
+   ],
+   [
+    36.543399810791016,
+    394.9129943847656,
+    299.7317199707031,
+    408.8940124511719
+   ],
+   [
+    35.259700775146484,
+    407.9129943847656,
+    299.44427490234375,
+    421.8940124511719
+   ],
+   [
+    36.299198150634766,
+    420.9129943847656,
+    184.5559844970703,
+    434.8940124511719
+   ]
+  ],
+  "en": "For information regarding the use of the Profession [Medicine] skill to care for injured characters, see Physical Health in Chapter 5. For information regarding the various crafting oriented professions, see Crafting in Chapter 7.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    446.3919982910156,
+    86.11670684814453,
+    460.3840026855469
+   ]
+  ],
+  "en": "Ride (Ag)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    459.9129943847656,
+    265.8769226074219,
+    473.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Horse Racing, Mounted Fighter*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.389404296875,
+    499.8940124511719
+   ],
+   [
+    35.832801818847656,
+    498.9129943847656,
+    299.1726989746094,
+    512.8939819335938
+   ],
+   [
+    36.277198791503906,
+    511.9129943847656,
+    299.06365966796875,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.2222900390625,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    192.08119201660156,
+    551.8939819335938
+   ]
+  ],
+  "en": "The Ride skill is a measure of your character’s ability to control various mounts. The difficulty is associated with the demands being placed upon the creature and its level of familiarity to the rider. Your GM may ask you to test Ride when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    563.9130249023438,
+    165.90090942382812,
+    577.8939819335938
+   ]
+  ],
+  "en": "Push a horse to ride faster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    576.9130249023438,
+    200.52777099609375,
+    590.8939819335938
+   ]
+  ],
+  "en": "Leap over an obstacle on a mount.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    589.9130249023438,
+    187.25408935546875,
+    603.8939819335938
+   ]
+  ],
+  "en": "Attempt to ride a strange beast.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    396.4420166015625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Stealth (Ag, Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    69.91300201416016,
+    565.8209228515625,
+    83.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Camouflage, Shadowing, Infiltration*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    95.91300201416016,
+    578.1317138671875,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.4443359375,
+    122.89399719238281
+   ],
+   [
+    315.2771911621094,
+    121.91300201416016,
+    578.3829956054688,
+    135.8939971923828
+   ],
+   [
+    315.0902099609375,
+    134.91299438476562,
+    578.652587890625,
+    148.8939971923828
+   ],
+   [
+    315.14520263671875,
+    147.91299438476562,
+    573.114013671875,
+    161.8939971923828
+   ]
+  ],
+  "en": "Stealth is a measure of a character’s ability to remain unnoticed in a variety of settings and environments through the employment of specific techniques. This test can be opposed by an Observe test when appropriate. Your GM may ask you to test Stealth when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    519.1510620117188,
+    187.8939971923828
+   ]
+  ],
+  "en": "Shadowing someone through a marketplace",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    469.82904052734375,
+    200.8939971923828
+   ]
+  ],
+  "en": "Sneaking up on an enemy camp",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    515.5099487304688,
+    213.8939971923828
+   ]
+  ],
+  "en": "Camouflaging yourself in the undergrowth",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    473.6681213378906,
+    226.8939971923828
+   ]
+  ],
+  "en": "Sneaking past a sleeping monster",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    238.91299438476562,
+    578.6849365234375,
+    252.8939971923828
+   ],
+   [
+    315.24420166015625,
+    251.91299438476562,
+    372.3232116699219,
+    265.8940124511719
+   ]
+  ],
+  "en": "For rules regarding the use of Stealth in combat, see Combat in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    407.3919982910156,
+    414.1659851074219,
+    421.3840026855469
+   ]
+  ],
+  "en": "Subterfuge (Ag, Int)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 44
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    420.9129943847656,
+    561.684814453125,
+    434.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Lockpicking, Sleight of Hand, Traps*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 45
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    446.9129943847656,
+    578.3927001953125,
+    460.8940124511719
+   ],
+   [
+    315.189208984375,
+    459.9129943847656,
+    578.4180297851562,
+    473.8940124511719
+   ],
+   [
+    315.24530029296875,
+    472.9129943847656,
+    578.2269897460938,
+    486.8940124511719
+   ],
+   [
+    315.0076904296875,
+    485.9129943847656,
+    541.175537109375,
+    499.8940124511719
+   ]
+  ],
+  "en": "The Subterfuge skill is a measure of the character’s ability to use artifice, guile, and manual dexterity to circumvent normal limits and restrictions. Your GM may ask you to test Subterfuge when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 46
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    483.56689453125,
+    525.8939819335938
+   ]
+  ],
+  "en": "Disguising yourself as someone else",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 47
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    524.9130249023438,
+    437.1700439453125,
+    538.8939819335938
+   ]
+  ],
+  "en": "Picking a lock on a door",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 48
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    537.9130249023438,
+    475.04302978515625,
+    551.8939819335938
+   ]
+  ],
+  "en": "Palming a small object unnoticed",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 49
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    550.9130249023438,
+    405.8310241699219,
+    564.8939819335938
+   ]
+  ],
+  "en": "Disarming a trap",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 50
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1671142578125,
+    576.3920288085938,
+    400.4127197265625,
+    590.3839721679688
+   ]
+  ],
+  "en": "Survival (Int, Prc)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 51
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1881103515625,
+    589.9130249023438,
+    561.0028076171875,
+    603.718017578125
+   ]
+  ],
+  "en": "*Example Specializations: Desert Survival, Foraging, Tracking*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 52
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    615.9130249023438,
+    578.6810302734375,
+    629.8939819335938
+   ],
+   [
+    315.46630859375,
+    628.9130249023438,
+    578.3544921875,
+    642.8939819335938
+   ],
+   [
+    315.2452087402344,
+    641.9130249023438,
+    578.7467651367188,
+    655.8939819335938
+   ],
+   [
+    315.1451110839844,
+    654.9130249023438,
+    577.6920776367188,
+    668.8939819335938
+   ]
+  ],
+  "en": "The Survival skill is a measure of a character’s ability to subsist away from civilization. The difficulty is associated with the local environmental constraints. Your GM may ask you to test Survival when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 53
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    680.9130249023438,
+    540.7318115234375,
+    694.8939819335938
+   ]
+  ],
+  "en": "Gathering food and water from the environment",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 54
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    693.9130249023438,
+    534.883056640625,
+    707.8939819335938
+   ]
+  ],
+  "en": "Tracking a person or animal through the woods",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 55
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    706.9130249023438,
+    454.889892578125,
+    720.8939819335938
+   ]
+  ],
+  "en": "Identifying dangerous plants",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 56
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    719.9130249023438,
+    577.68310546875,
+    733.8939819335938
+   ]
+  ],
+  "en": "Applying first aid to a character in order to stabilize them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 57
+ }
+]

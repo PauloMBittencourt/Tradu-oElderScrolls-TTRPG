@@ -1,0 +1,66 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    185.00950622558594,
+    61.15191650390625,
+    428.6636962890625,
+    104.02591705322266
+   ]
+  ],
+  "en": "Chapter 3: Skills",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    107.9949951171875,
+    121.91312408447266,
+    541.6243286132812,
+    135.71812438964844
+   ]
+  ],
+  "en": "*“To achieve true mastery, you must understand what it is you’re doing. It ain’t simply enough to perform a*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    72.07830047607422,
+    134.91311645507812,
+    379.3413391113281,
+    148.71812438964844
+   ]
+  ],
+  "en": "*perfect thrust of a blade -- you must also know what you are doing and why.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    242.19189453125,
+    160.91311645507812,
+    370.6531677246094,
+    174.71812438964844
+   ]
+  ],
+  "en": "*Seryne Relas, “Breathing Water”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

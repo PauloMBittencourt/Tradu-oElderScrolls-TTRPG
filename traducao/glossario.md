@@ -3,7 +3,7 @@
 Proposta para o autor aprovar. Toda página traduzida usa exatamente estes termos. Termo novo entra aqui antes de entrar na tradução.
 
 Regras:
-- Nomes de lugares seguem o `CLAUDE.md` (Orlacéu, Cyrodília, Ventálva, Malhocaído, Alhure, Valenverde, Ilhas do Solstício, Pântano Negro, Alta Rocha).
+- Nomes de lugares: Orlacéu (Skyrim), Cyrodília (Cyrodiil), Ventálva (Morrowind), Malhocaído (Hammerfell), Alhure (Elsweyr), Valenverde (Valenwood), Ilhas do Solstício (Summerset Isles), Pântano Negro (Black Marsh), Alta Rocha (High Rock), Marcha Branca (Whiterun), Dobravento (Windhelm), Fortelamento (Mournhold) e Luz Negra (Blacklight). Stormcloaks = Tempesmanto.
 - Nomes de raças e de subtipos khajiit ficam no original (Altmer, Ohmes-Raht, Pahmar...). Exceções já usadas no livro: Bretão, Imperial, Nórdico, Redguard, Argoniano.
 - Siglas de regra ficam em português quando a palavra muda (PV, PM, PE); siglas de bônus seguem o atributo (BFo = Bônus de Força).
 
@@ -280,3 +280,24 @@ Regras:
 | Character Traits / Trait Points | Traços de Personagem / Pontos de Traço |
 | drakes (moeda) | drakes (fica) |
 | Nomes de personagem | ficam no original; só os rótulos são traduzidos |
+
+## Perícias e estilos de combate (Cap. 3)
+
+| Original | Português |
+|---|---|
+| Standard Skills / Field Skills | Perícias Padrão / Perícias de Campo |
+| Favored Skills | Perícias Favoritas |
+| Spellcasting Skills | Perícias de Conjuração |
+| Trained Equipment / Special Advantage | Equipamento Treinado / Vantagem Especial |
+| Profession fields: Acting / Art / Bureaucracy / Physical Crafts | Atuação / Arte / Burocracia / Artesanato |
+| Profession fields: Engineering / Linguistics / Medicine / Musicianship / Seamanship | Engenharia / Linguística / Medicina / Música / Marinharia |
+| Burden / Armor / Repair | Fardo / Armadura / Reparar |
+| Summon Atronach / Sunder Binding | Invocar Atronach / Romper Vínculo |
+| Fire Bolt / Shock Ball / Disintegrate Armor | Projétil de Fogo / Bola de Choque / Desintegrar Armadura |
+| Blind / Horror / Sanctuary | Cegar / Horror / Santuário |
+| Recall / Absorb Magicka / Soul Trap | Retorno / Absorver Magicka / Aprisionar Alma |
+| Heal Ally / Replenish / Resistance to Fire | Curar Aliado / Reabastecer / Resistência a Fogo |
+| Light / Medium / Heavy / Super Heavy (armor) | Leve / Média / Pesada / Superpesada |
+| Dagger / Shortsword / Throwing Dagger / Unarmed Combat | Adaga / Espada Curta / Adaga de Arremesso / Combate Desarmado |
+| Spear / Javelin / Tower Shield / Lance / Shield / Longsword / Mace / Short Bow | Lança / Azagaia / Escudo de Corpo / Lança de Cavalaria / Escudo / Espada Longa / Maça / Arco Curto |
+| Cloak and Dagger / Imperial Legionnaire / Knight / Argonian Guerrilla Fighter | Capa e Adaga / Legionário Imperial / Cavaleiro / Guerrilheiro Argoniano |

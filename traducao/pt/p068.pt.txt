@@ -1,0 +1,114 @@
+@@ 1 titulo
+Perícias de Conjuração
+
+@@ 2 par
+As perícias desta seção servem para conjurar feitiços das respectivas escolas de magia. Para mais informações, veja Conjurar Feitiços (página 128).
+
+@@ 3 par
+As especializações em perícias de conjuração são mais específicas que as das perícias padrão. O personagem escolhe um feitiço convencional ou não convencional que conheça para se especializar na escola. Ao conjurá-lo em qualquer nível, aplica as regras normais de Especializações.
+
+@@ 4 titulo
+Alteração (Von)
+
+@@ 5 par
+*Exemplos de Especialização: Fardo, Armadura, Reparar*
+
+@@ 6 par
+Esta perícia rege o uso dos feitiços de Alteração, escola dedicada a alterar as propriedades físicas e mágicas das coisas. O Mestre pode pedir um teste de Alteração para tarefas como...
+
+@@ 7 item
+Conjurar um feitiço de Alteração
+
+@@ 8 item
+Identificar os efeitos de magia de Alteração
+
+@@ 9 par
+Para as regras detalhadas desta perícia, veja o Capítulo 6.
+
+@@ 10 titulo
+Conjuração (Von)
+
+@@ 11 par
+*Exemplos de Especialização: Invocar Atronach, Romper Vínculo*
+
+@@ 12 par
+Esta perícia rege o uso dos feitiços de Conjuração, escola dedicada a invocar entidades de outros mundos e interagir com elas. O Mestre pode pedir um teste de Conjuração para tarefas como...
+
+@@ 13 item
+Conjurar um feitiço de Conjuração
+
+@@ 14 item
+Identificar uma entidade invocada
+
+@@ 15 par
+Para as regras detalhadas desta perícia, veja o Capítulo 6.
+
+@@ 16 titulo
+Destruição (Von)
+
+@@ 17 par
+*Exemplos de Especialização: Projétil de Fogo, Bola de Choque, Desintegrar Armadura*
+
+@@ 18 par
+Esta perícia rege o uso dos feitiços de Destruição, escola dedicada a ferir seres e danificar objetos com ataques elementais e mágicos de vários tipos. O Mestre pode pedir um teste de Destruição para tarefas como...
+
+@@ 19 item
+Conjurar um feitiço de Destruição
+
+@@ 20 item
+Identificar os efeitos de magia de Destruição
+
+@@ 21 par
+Para as regras detalhadas desta perícia, veja o Capítulo 6.
+
+@@ 22 titulo
+Ilusão (Von)
+
+@@ 23 par
+*Exemplos de Especialização: Cegar, Horror, Santuário*
+
+@@ 24 par
+Esta perícia rege o uso dos feitiços de Ilusão, escola que usa manipulação e engano para afetar a mente dos alvos e a luz ao seu redor. O Mestre pode pedir um teste de Ilusão para tarefas como...
+
+@@ 25 item
+Conjurar um feitiço de Ilusão
+
+@@ 26 item
+Identificar os efeitos de magia de Ilusão
+
+@@ 27 par
+Para as regras detalhadas desta perícia, veja o Capítulo 6.
+
+@@ 28 titulo
+Misticismo (Von)
+
+@@ 29 par
+*Exemplos de Especialização: Retorno, Absorver Magicka, Aprisionar Alma*
+
+@@ 30 par
+Esta perícia rege o uso dos feitiços de Misticismo, disciplina pouco compreendida que manipula a própria magicka para produzir diversos efeitos exóticos. O Mestre pode pedir um teste de Misticismo para tarefas como...
+
+@@ 31 item
+Conjurar um feitiço de Misticismo
+
+@@ 32 item
+Identificar os efeitos de magia de Misticismo
+
+@@ 33 par
+Para as regras detalhadas desta perícia, veja o Capítulo 6.
+
+@@ 34 titulo
+Restauração (Von)
+
+@@ 35 par
+*Exemplos de Especialização: Curar Aliado, Reabastecer, Resistência a Fogo*
+
+@@ 36 par
+Esta perícia rege o uso dos feitiços de Restauração, escola dedicada a curar e restaurar os alvos e a ferir mortos-vivos. O Mestre pode pedir um teste de Restauração para tarefas como...
+
+@@ 37 item
+Conjurar um feitiço de Restauração
+
+@@ 38 item
+Identificar os efeitos de magia de Restauração
+Para as regras desta perícia, veja o Capítulo 6.

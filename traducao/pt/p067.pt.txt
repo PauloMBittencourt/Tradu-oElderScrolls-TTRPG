@@ -1,0 +1,170 @@
+@@ 1 celula
+**Campo**
+
+@@ 2 celula
+**Regente**
+
+@@ 3 celula
+Atuação
+
+@@ 4 celula
+Personalidade
+
+@@ 5 celula
+Adestramento
+
+@@ 6 celula
+Inteligência
+
+@@ 7 celula
+Arte
+
+@@ 8 celula
+Personalidade
+
+@@ 9 celula
+Burocracia
+
+@@ 10 celula
+Inteligência
+
+@@ 11 celula
+(Artesanato)
+
+@@ 12 celula
+Agilidade
+
+@@ 13 celula
+Engenharia
+
+@@ 14 celula
+Inteligência
+
+@@ 15 celula
+Linguística
+
+@@ 16 celula
+Inteligência
+
+@@ 17 celula
+Medicina
+
+@@ 18 celula
+Inteligência
+
+@@ 19 celula
+Música
+
+@@ 20 celula
+Agilidade
+
+@@ 21 celula
+Marinharia
+
+@@ 22 celula
+Inteligência
+
+@@ 23 celula
+Ferraria
+
+@@ 24 celula
+Força
+
+@@ 25 titulo
+Ofício [Campo] (Varia)
+
+@@ 26 par
+Ofício [Campo] representa o treinamento formal ou informal e a experiência numa profissão específica. Serve para realizar tarefas do ofício ou recorrer a conhecimentos especializados de quem o exerce. A tabela abaixo lista campos comuns e suas características regentes. Você pode criar outros com a permissão do Mestre.
+
+@@ 27 centro
+**Campos de Ofício**
+
+@@ 28 centro
+**Característica**
+
+@@ 29 par
+Para usar Ofício [Medicina] no cuidado de feridos, veja Saúde Física, no Capítulo 5. Para as profissões de fabricação, veja Fabricação, no Capítulo 7.
+
+@@ 30 titulo
+Montaria (Agi)
+
+@@ 31 par
+*Exemplos de Especialização: Corrida de Cavalos, Combatente Montado*
+
+@@ 32 par
+Montaria mede a capacidade de controlar diferentes montarias. A dificuldade depende do que se exige da criatura e da familiaridade entre ela e o cavaleiro. O Mestre pode pedir um teste de Montaria para tarefas como...
+
+@@ 33 item
+Fazer um cavalo correr mais rápido.
+
+@@ 34 item
+Saltar um obstáculo montado.
+
+@@ 35 item
+Tentar montar uma fera estranha.
+
+@@ 36 titulo
+Furtividade (Agi, Per)
+
+@@ 37 par
+*Exemplos de Especialização: Camuflagem, Seguir Alguém, Infiltração*
+
+@@ 38 par
+Furtividade mede a capacidade de passar despercebido em situações e ambientes diversos por meio de técnicas específicas. Quando apropriado, o teste pode ser resistido por Observação. O Mestre pode pedir um teste de Furtividade para tarefas como...
+
+@@ 39 item
+Seguir alguém por um mercado
+
+@@ 40 item
+Aproximar-se às escondidas de um acampamento inimigo
+
+@@ 41 item
+Camuflar-se na vegetação
+
+@@ 42 item
+Passar despercebido por um monstro adormecido
+
+@@ 43 par
+Para usar Furtividade em combate, veja Combate, no Capítulo 5.
+
+@@ 44 titulo
+Subterfúgio (Agi, Int)
+
+@@ 45 par
+*Exemplos de Especialização: Abrir Fechaduras, Prestidigitação, Armadilhas*
+
+@@ 46 par
+Subterfúgio mede a capacidade de usar artifícios, astúcia e destreza manual para contornar limites e restrições comuns. O Mestre pode pedir um teste de Subterfúgio para tarefas como...
+
+@@ 47 item
+Disfarçar-se de outra pessoa
+
+@@ 48 item
+Abrir a fechadura de uma porta
+
+@@ 49 item
+Ocultar um objeto pequeno na mão sem ser notado
+
+@@ 50 item
+Desarmar uma armadilha
+
+@@ 51 titulo
+Sobrevivência (Int, Per)
+
+@@ 52 par
+*Exemplos de Especialização: Desertos, Coleta, Rastreamento*
+
+@@ 53 par
+Sobrevivência mede a capacidade de se sustentar longe da civilização. A dificuldade depende das limitações do ambiente local. O Mestre pode pedir um teste de Sobrevivência para tarefas como...
+
+@@ 54 item
+Obter comida e água no ambiente
+
+@@ 55 item
+Rastrear uma pessoa ou animal pela mata
+
+@@ 56 item
+Identificar plantas perigosas
+
+@@ 57 item
+Prestar primeiros socorros para estabilizar um personagem.

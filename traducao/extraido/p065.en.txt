@@ -1,0 +1,110 @@
+@@ 1 titulo
+Command (Str, Int, Prs)
+
+@@ 2 par
+*Example Specializations: Battlefield Commander, Inspiration*
+
+@@ 3 par
+Command measures a character’s skill at coordinating allies, inspiring them and, if necessary, instilling fear in order to motivate them. Your GM may ask you to test Command when you try to accomplish tasks like the following...
+
+@@ 4 item
+Giving effective orders during a battle
+
+@@ 5 item
+Organizing civilians to defend their homes
+
+@@ 6 item
+Riling up a crowd with an inspiring speech
+
+@@ 7 item
+Convincing cowards to stand and fight
+
+@@ 8 titulo
+Commerce (Int, Prs)
+
+@@ 9 par
+*Example Specializations: Haggling, Acquisition, Sales*
+
+@@ 10 par
+Commerce reflects a character’s ability to engage in business related activities and covers anything involving the practical application of economics. Your GM may ask you to test Commerce when you try to accomplish tasks like the following...
+
+@@ 11 item
+Haggling for a better price on an item
+
+@@ 12 item
+Locating an item for sale
+
+@@ 13 item
+Running a business
+
+@@ 14 item
+Appraising an item
+
+@@ 15 par
+The rules for using the Commerce skill to buy and sell items are handled in Pricing & Acquisition in Chapter 7.
+
+@@ 16 titulo
+Deceive (Int, Prs)
+
+@@ 17 par
+*Example Specializations: Blathering, Impersonation*
+
+@@ 18 par
+Deceive measures a character’s aptitude for fooling others into believing something that is not true. A Deceive test should only be required if the character believes that they are lying. This test can be opposed by a Logic test or an Observe test, depending on the nature of the deception. Your GM may ask you to test Deceive when you try to accomplish tasks like the following...
+
+@@ 19 item
+Pretend to be someone you are not
+
+@@ 20 item
+Talk your way out of trouble
+
+@@ 21 item
+Lie about something
+
+@@ 22 item
+Pretend to be an expert on a subject
+
+@@ 23 titulo
+Enchant (Int)
+
+@@ 24 par
+*Example Specializations: Destruction Enchantments, Enchanting Weapons, Creating Scrolls*
+
+@@ 25 par
+Enchanting is the arcane art of creating enchanted items by binding the energy contained within soul gems to another physical object. Your GM may ask you to test Enchant when you try to accomplish tasks like the following...
+
+@@ 26 item
+Create an enchanted item
+
+@@ 27 item
+Identify the effects of an enchantment
+
+@@ 28 item
+Learn how to use a mysterious enchanted item
+
+@@ 29 item
+Repair an enchanted item
+
+@@ 30 par
+The specific uses of the Enchanting skill for creating enchanted items are handled under Enchanting in Chapter 6.
+
+@@ 31 titulo
+Evade (Ag)
+
+@@ 32 par
+**Characters may not acquire specializations for this skill.** Evade measures a character’s ability to escape from observed, impending danger through the use of fluid movement and quick reaction times. This skill is most often used to defend against attacks in combat, or to avoid other physical dangers. Your GM may ask you to test Evade when you try to accomplish tasks like the following...
+
+@@ 33 item
+Duck beneath an incoming spell
+
+@@ 34 item
+Dodge a sword swing
+
+@@ 35 item
+Avoid falling debris
+
+@@ 36 item
+Stay out of reach of multiple attackers
+
+@@ 37 par
+For rules regarding its use in combat, see Combat in Chapter 5.

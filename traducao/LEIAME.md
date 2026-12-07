@@ -1,6 +1,6 @@
 # Tradução do UESRPG 3e (v4) para português
 
-Projeto à parte do livro: traduzir o PDF `fontes/pdf/UESRPG 3e v4 - Rules Compendium.pdf` (255 págs., fora do git) mantendo o visual (fundo, artes, tabelas, títulos).
+Tradução do PDF `fontes/pdf/UESRPG 3e v4 - Rules Compendium.pdf` (255 págs., fora do git), mantendo o visual (fundo, artes, tabelas, títulos). Este é o único projeto ativo nesta pasta.
 
 ## Pastas
 
@@ -12,13 +12,13 @@ Projeto à parte do livro: traduzir o PDF `fontes/pdf/UESRPG 3e v4 - Rules Compe
 
 ## Fluxo (3 passos)
 
-1. **Extrair:** `python traducao/scripts/extrair.py 24 61` gera `extraido/pNNN.en.txt` e `pNNN.json`. O `.en.txt` tem uma unidade por cabeçalho `@@ id tipo`.
+1. **Extrair:** `python traducao/scripts/extrair.py 62 70` gera `extraido/pNNN.en.txt` e `pNNN.json`. O `.en.txt` tem uma unidade por cabeçalho `@@ id tipo`. Trocar o intervalo pelo trecho a traduzir.
 2. **Traduzir:** escrever `pt/pNNN.pt.txt` com **os mesmos cabeçalhos** `@@ id tipo` e o texto em português.
    - Marcação: `**negrito**`, `*itálico*`, `{termo em vermelho}`; manter a do original.
    - Termos de regra: sempre os do `glossario.md`. Termo novo entra no glossário.
    - Título igual ao original (nome de raça, de lugar) fica com a fonte original da página.
    - Célula de tabela é estreita: preferir forma curta (ex.: "Pen. em Testes").
-3. **Aplicar:** `python traducao/scripts/aplicar.py 24 61` monta **o livro inteiro** em `dist/traducao/UESRPG-PT.pdf` (páginas sem tradução saem em inglês) e gera o PNG das páginas 24 a 61 em `dist/traducao/conferir/`. Sem números, gera o PNG de todas as traduzidas. Avisa a unidade que encolheu (<90%) ou não coube: conferir no PNG. Leva cerca de 1 minuto.
+3. **Aplicar:** `python traducao/scripts/aplicar.py 62 70` monta **o livro inteiro** em `dist/traducao/UESRPG-PT.pdf` (páginas sem tradução saem em inglês) e gera o PNG das páginas 62 a 70 em `dist/traducao/conferir/`. Sem números, gera o PNG de todas as traduzidas. Avisa a unidade que encolheu (<90%) ou não coube: conferir no PNG. A geração pode levar alguns minutos.
 
 Rodar o extrator de novo é seguro enquanto ele não mudar: os ids saem iguais. Se o extrator mudar, comparar os `.en.txt` antes e depois.
 
@@ -41,6 +41,7 @@ Dependência: `pip install pymupdf`.
 ## Como o extrator reconhece as coisas
 
 - Tabela: faixa de cabeçalho preenchida (altura < 20pt) ou área com 3+ filetes horizontais; também linha com spans muito espaçados.
+- Na p63, o cabeçalho duplo e as linhas altas da tabela de graus recebem limites próprios. A extração dessa página foi refeita e a tradução remapeada; a extração das páginas anteriores permanece igual.
 - Parágrafo novo: espaço vertical > 3pt, marcador `•`, ou início da linha a mais de 30pt do da anterior (coluna de tabela sem filetes).
 
 ## Armadilhas já resolvidas (não repetir)
@@ -55,6 +56,7 @@ Dependência: `pip install pymupdf`.
 
 ## Estado
 
-- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23) e Capítulo 2 (págs. 24 a 61).
+- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23), Capítulo 2 (págs. 24 a 61) e Capítulo 3, Perícias (págs. 62 a 70). Total: 66 de 255 páginas.
+- PNGs das páginas 62 a 70 conferidos visualmente. A tabela da p63 foi corrigida; sua célula de Estilo de Combate usa 81% do tamanho original e continua legível.
 - Sumário (págs. 7 a 9): por último, quando os títulos dos capítulos estiverem fechados.
-- Próximo: Capítulo 3, Perícias (a partir da pág. 62).
+- Próximo: Capítulo 4, Talentos e Traços (a partir da pág. 71).

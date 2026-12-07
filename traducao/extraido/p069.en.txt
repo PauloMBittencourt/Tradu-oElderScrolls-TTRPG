@@ -1,0 +1,50 @@
+@@ 1 titulo
+Combat Styles
+
+@@ 2 par
+Fighting skills are packaged into {Combat Styles}, which represent the complete package of training, tactics, and experience that constitutes a specific style of combat. Combat Styles can be associated with culture, careers, or even schools of combat.
+
+@@ 3 par
+Specifically, individual Combat Styles are represented by the Combat Style [Field] skill, where the field is the name of the combat style. This skill is used to make melee (or ranged) attack and defense tests in combat when using the equipment associated with the style. The character may use either their Strength or Agility as a base for the skill test when making melee attacks and most defense tests but must use their Agility when making ranged attacks.
+
+@@ 4 par
+Rather than creating preset combat styles we have allowed players and GMs to invent their own to more accurately reflect the characters they wish to portray. Each combat style should be accompanied by a list of equipment it incorporates (see below), and a description of the style of fighting that it represents (see examples to the bottom right).
+
+@@ 5 titulo
+Trained Equipment
+
+@@ 6 par
+Each Combat Style has an associated set of weapon, armor, and shield types. A character with that Combat Style is capable of using that equipment effectively in the situations the style is designed for. **Combat Styles may include up to five different types of equipment when the skill is purchased for the first time.** Unarmed combat is included in this category as well, reflecting that the character is trained to fight without weapons. Armor is divided into types using the associated weight class quality: light, medium, heavy, or super heavy. Armor without a quality requires no training.
+
+@@ 7 par
+Each style’s associated trained equipment is chosen when the character learns the style, and it can be expanded to a maximum of ten different types of equipment. **Expanding a combat style by adding a weapon, armor, or shield type to the list of a style’s trained equipment costs 25 XP.**
+
+@@ 8 titulo
+Special Advantages
+
+@@ 9 par
+In addition to equipment, each Combat Style also has an associated set of Special Advantages. This list is a set of Special Actions (page 100) that the character is able to use as an advantage instead of the listed action type. **A Combat Style starts with a single chosen Special Action in this list of Special Advantages. Expanding this list of Special Advantages costs 25 XP per Special Action.** There is no limit to the number of Special Advantages that can be included in a Combat Style.
+
+@@ 10 par
+When the character uses this Special Action as an advantage, they ignore the AP cost, **or** automatically win any opposed roll involved.
+
+@@ 11 titulo
+Fighting in Unfamiliar Circumstances
+
+@@ 12 par
+Occasionally characters may be forced to fight with familiar weapons, but in strange circumstances. For example, a noble who is used to fighting honorable one-on-one duels might be forced into a chaotic bar-brawl. Or perhaps a battlefield soldier used to fighting on horseback finds themself face to face with an assassin at home.
+
+@@ 13 par
+Generally most characters are trained to use the weapons in their style in widely applicable circumstances, but in certain cases like these the GM shouldn’t be afraid to impose a -10 penalty (or more, if appropriate) on Combat Style tests made by a character who is out of their element.
+
+@@ 14 par
+*“The Prince’s longblade slashed across the Akavir’s chest and the sudden, intense pain caused him to drop both his weapons. In a moment, it was over. Savirien-Chorak was prostrate in the dust with the Prince’s longsword at his throat. “The game’s over!” shouted the Emperor, barely heard over the applause from the stadium.”*
+
+@@ 15 centro
+*“2920, The Last Year of the First Era”*
+
+@@ 16 titulo
+Utilizing Untrained Weapons/Armor
+
+@@ 17 par
+Characters who use weapons, armor, or other equipment that they are not trained to use suffer the usual -20 penalty for using an untrained skill on any associated combat tests, movement tests in the case of armor, or any other tests that the GM deems appropriate. The GM may choose to alter or ignore this penalty if they feel the circumstances do not apply.

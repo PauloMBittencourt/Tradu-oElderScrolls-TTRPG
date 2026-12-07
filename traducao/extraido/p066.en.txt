@@ -1,0 +1,131 @@
+@@ 1 titulo
+Investigate (Int, Prc)
+
+@@ 2 par
+*Example Specializations: Canvassing, Research*
+
+@@ 3 par
+Investigate reflects the character’s skill at conducting an investigation. This encompasses everything from simple inquiries to coordinating a complex investigation and searching through piles of clues to find an answer. Your GM may ask you to test Investigate when you try to accomplish tasks like the following...
+
+@@ 4 item
+Gather information from a crowd
+
+@@ 5 item
+Sift through an archive searching for information
+
+@@ 6 item
+Locate a person or place in a large city
+
+@@ 7 item
+Use clues to solve a mystery
+
+@@ 8 titulo
+Logic (Int, Prc)
+
+@@ 9 par
+*Example Specializations: Puzzles, Gambling, Riddles*
+
+@@ 10 par
+The Logic skill represents a character’s ability to think logically, solve puzzles, and dissect information rationally and quickly. Your GM may ask you to test Logic when you try to accomplish tasks like the following...
+
+@@ 11 item
+Solve a puzzle or riddle
+
+@@ 12 item
+Perform mathematical calculations
+
+@@ 13 item
+Make sense of a confusing situation
+
+@@ 14 item
+Realize something simple you may have overlooked
+
+@@ 15 item
+Improve your odds in a game of chance
+
+@@ 16 titulo
+Lore (Int)
+
+@@ 17 par
+*Example Specializations: Art, Daedra, History, Magic, Legends, The Black Marsh, Warfare, Altmer*
+
+@@ 18 par
+Lore represents a character’s ability to recall information of all types. This includes any knowledge that they would possess due to their education or experience and is meant to represent a character’s general knowledge.
+
+@@ 19 par
+Specializations in this skill reflect a character’s focus on one particular subject. Remember that “general knowledge and education” is a relative term: no matter how smart a character is, they shouldn’t be able to roll to recall an obscure fact unless they would have reasonably encountered the fact before. Your GM may ask you to test Lore when you try to accomplish tasks like the following...
+
+@@ 20 item
+Remember specific details about something you learned
+
+@@ 21 item
+Identify a creature that you have only read about
+
+@@ 22 item
+Reconcile new information with what you already know
+
+@@ 23 item
+Find similarities between two ancient legends
+
+@@ 24 titulo
+Navigate (Int, Prc)
+
+@@ 25 par
+*Example Specializations: Cartography, Marine Navigation, Direction Sense*
+
+@@ 26 par
+The Navigate skill reflects a character’s ability to plot and follow a course from one point to another, as well as the ability to provide directions and lead others along the plotted course. Your GM may ask you to test Navigation when you try to accomplish tasks like the following...
+
+@@ 27 item
+Find your way out of a dungeon
+
+@@ 28 item
+Plot a course for a ship
+
+@@ 29 item
+Create a map of a mountain range
+
+@@ 30 item
+Lead your party through a fores
+
+@@ 31 titulo
+Observe (Prc)
+
+@@ 32 par
+*Example Specializations: Awareness, Scrutiny, Searching, Hearing, Smell, Sight*
+
+@@ 33 par
+Observe represents a character’s general awareness of their surroundings and their ability to notice things that others might dismiss. Your GM may ask you to test Observe when you try to accomplish tasks like the following...
+
+@@ 34 item
+Spot an ambush before it happens
+
+@@ 35 item
+Identify when someone is acting strangely
+
+@@ 36 item
+Locate a hidden switch or trap in a room
+
+@@ 37 item
+Notice a strange creature in the distance
+
+@@ 38 titulo
+Persuade (Str, Prs)
+
+@@ 39 par
+*Example Specializations: Charm, Intimidation, Seduction*
+
+@@ 40 par
+Persuade is a measure of the character’s knack for influencing people through strength of personality or threat of intimidation. Persuade tests are most often opposed by Willpower tests if the target wishes to resist. Your GM may ask you to test Persuade when you try to accomplish tasks like the following...
+
+@@ 41 item
+Impressing others with tales of one’s accomplishments
+
+@@ 42 item
+Intimidate someone into doing what you want
+
+@@ 43 item
+Making a new friend, or seducing a person of interest
+
+@@ 44 item
+Convincing others to agree with you

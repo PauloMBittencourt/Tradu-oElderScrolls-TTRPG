@@ -1,0 +1,790 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    52.93600082397461,
+    152.3699951171875,
+    71.51200103759766
+   ]
+  ],
+  "en": "Spellcasting Skills",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.939697265625,
+    83.89399719238281
+   ],
+   [
+    36.222198486328125,
+    82.91300201416016,
+    299.1498718261719,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    174.51417541503906,
+    109.89399719238281
+   ]
+  ],
+  "en": "The skills in this section are used when casting spells from their respective spell schools. See Casting Spells (page 128) for more information about casting spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    121.91300201416016,
+    299.442138671875,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    299.47174072265625,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.7726745605469,
+    161.8939971923828
+   ],
+   [
+    36.18920135498047,
+    160.91299438476562,
+    299.8993835449219,
+    174.8939971923828
+   ],
+   [
+    36.24530029296875,
+    173.91299438476562,
+    298.4621276855469,
+    187.8939971923828
+   ]
+  ],
+  "en": "Adding specializations to spellcasting skills is more specific than in the standard skills. Characters who wish to add a specialization to a spellcasting school may choose a conventional or unconventional spell that they know to specialize in. When any level of that spell is cast, standard rules for Specializations apply.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    199.39199829101562,
+    114.99781036376953,
+    213.38400268554688
+   ]
+  ],
+  "en": "Alteration (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    212.91299438476562,
+    231.38201904296875,
+    226.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Burden, Armor, Repair*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    238.91299438476562,
+    301.4935302734375,
+    252.8939971923828
+   ],
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.0762939453125,
+    265.8940124511719
+   ],
+   [
+    36.277198791503906,
+    264.9129943847656,
+    299.8223571777344,
+    278.8940124511719
+   ],
+   [
+    35.507198333740234,
+    277.9129943847656,
+    298.7986145019531,
+    291.8940124511719
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Alteration. As a school, Alteration focuses on altering the physical and magical properties of things. Your GM may ask you to test Alteration when you try to accomplish tasks like the following...",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    303.9129943847656,
+    154.10008239746094,
+    317.8940124511719
+   ]
+  ],
+  "en": "Cast an Alteration spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    218.0650634765625,
+    330.8940124511719
+   ]
+  ],
+  "en": "Identify the effects of Alteration magic",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    342.9129943847656,
+    298.66650390625,
+    356.8940124511719
+   ]
+  ],
+  "en": "For detailed rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    368.3919982910156,
+    123.80331420898438,
+    382.3840026855469
+   ]
+  ],
+  "en": "Conjuration (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    381.9129943847656,
+    284.2469482421875,
+    395.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Summon Atronach, Sunder Binding*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    407.9129943847656,
+    299.5527648925781,
+    421.8940124511719
+   ],
+   [
+    36.11220169067383,
+    420.9129943847656,
+    299.34295654296875,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    300.03167724609375,
+    447.8940124511719
+   ],
+   [
+    36.277198791503906,
+    446.9129943847656,
+    299.36676025390625,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    141.5241241455078,
+    473.8940124511719
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Conjuration. As a school, Conjuration focuses on calling upon and interacting with various otherworldly entities. Your GM may ask you to test Conjuration when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    485.9129943847656,
+    158.21408081054688,
+    499.8940124511719
+   ]
+  ],
+  "en": "Cast a Conjuration spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    498.9129943847656,
+    173.04208374023438,
+    512.8939819335938
+   ]
+  ],
+  "en": "Identify a summoned entity",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    524.9130249023438,
+    298.66650390625,
+    538.8939819335938
+   ]
+  ],
+  "en": "For detailed rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    550.3920288085938,
+    125.41431427001953,
+    564.3839721679688
+   ]
+  ],
+  "en": "Destruction (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    563.9130249023438,
+    295.97601318359375,
+    577.718017578125
+   ]
+  ],
+  "en": "*Example Specializations: Fire Bolt, Shock Ball, Disintegrate Armor*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    589.9130249023438,
+    299.5527648925781,
+    603.8939819335938
+   ],
+   [
+    35.9031982421875,
+    602.9130249023438,
+    299.5663757324219,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.3605041503906,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    299.3507995605469,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.2355651855469,
+    655.8939819335938
+   ],
+   [
+    36.299198150634766,
+    654.9130249023438,
+    84.5011978149414,
+    668.8939819335938
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Destruction. As a school, Destruction focuses on harming targeted objects and beings through the use of various kinds of elemental and magical attacks. Your GM may ask you to test Destruction when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    680.9130249023438,
+    156.49697875976562,
+    694.8939819335938
+   ]
+  ],
+  "en": "Cast a Destruction spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    226.23696899414062,
+    707.8939819335938
+   ]
+  ],
+  "en": "Identify the effects of Destruction magic",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    719.9130249023438,
+    298.66650390625,
+    733.8939819335938
+   ]
+  ],
+  "en": "For detailed rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    380.77667236328125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Illusion (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    69.91300201416016,
+    519.2688598632812,
+    83.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Blind, Horror, Sanctuary*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    95.91300201416016,
+    580.5974731445312,
+    109.89399719238281
+   ],
+   [
+    314.5072021484375,
+    108.91300201416016,
+    578.4985961914062,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.8450317382812,
+    135.8939971923828
+   ],
+   [
+    315.0902099609375,
+    134.91299438476562,
+    578.3303833007812,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    420.5242004394531,
+    161.8939971923828
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Illusion. As a school, Illusion focuses on manipulation and deception to affect the minds of targets and the light around them. Your GM may ask you to test Illusion when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    422.5951232910156,
+    187.8939971923828
+   ]
+  ],
+  "en": "Cast an Illusion spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    486.5589904785156,
+    200.8939971923828
+   ]
+  ],
+  "en": "Identify the effects of Illusion magic",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    212.91299438476562,
+    577.66650390625,
+    226.8939971923828
+   ]
+  ],
+  "en": "For detailed rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    394.3919982910156,
+    395.9793701171875,
+    408.3840026855469
+   ]
+  ],
+  "en": "Mysticism (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    407.9129943847656,
+    556.73486328125,
+    421.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Recall, Absorb Magicka, Soul Trap*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    433.9129943847656,
+    580.49609375,
+    447.8940124511719
+   ],
+   [
+    314.5072021484375,
+    446.9129943847656,
+    578.123779296875,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    578.2500610351562,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.8153686523438,
+    486.8940124511719
+   ],
+   [
+    315.24420166015625,
+    485.9129943847656,
+    482.3321533203125,
+    499.8940124511719
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Mysticism. As a school, Mysticism is a rather obscure discipline focused on manipulating magicka itself to produce a number of exotic effects. Your GM may ask you to test Mysticism when you try to accomplish tasks like the following...",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    428.315185546875,
+    525.8939819335938
+   ]
+  ],
+  "en": "Cast a Mysticism spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    524.9130249023438,
+    498.0540466308594,
+    538.8939819335938
+   ]
+  ],
+  "en": "Identify the effects of Mysticism magic",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    550.9130249023438,
+    577.66650390625,
+    564.8939819335938
+   ]
+  ],
+  "en": "For detailed rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    576.3920288085938,
+    402.6755676269531,
+    590.3839721679688
+   ]
+  ],
+  "en": "Restoration (Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    589.9130249023438,
+    572.5859985351562,
+    603.718017578125
+   ]
+  ],
+  "en": "*Example Specializations: Heal Ally, Replenish, Resistance to Fire*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    615.9130249023438,
+    578.552490234375,
+    629.8939819335938
+   ],
+   [
+    314.9252014160156,
+    628.9130249023438,
+    578.4663696289062,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.5151977539062,
+    655.8939819335938
+   ],
+   [
+    314.9252014160156,
+    654.9130249023438,
+    577.709228515625,
+    668.8939819335938
+   ]
+  ],
+  "en": "This skill influences the use of spells from the school of Restoration. Restoration is focused on healing and restoring targets and harming the undead. Your GM may ask you to test Restoration when you try to accomplish tasks like the following...",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    680.9130249023438,
+    433.6171875,
+    694.8939819335938
+   ]
+  ],
+  "en": "Cast a Restoration spell",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    693.9130249023438,
+    503.3560485839844,
+    707.8939819335938
+   ],
+   [
+    314.9252014160156,
+    706.9130249023438,
+    542.7982177734375,
+    720.8939819335938
+   ]
+  ],
+  "en": "Identify the effects of Restoration magic For rules regarding the use of this skill, see Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ }
+]

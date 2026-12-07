@@ -1,0 +1,95 @@
+@@ 1 titulo
+Descrição das Perícias
+
+@@ 2 par
+Esta seção apresenta cada perícia, o que ela representa, suas características regentes (entre parênteses) e alguns usos comuns.
+
+@@ 3 titulo
+Perícias Padrão
+
+@@ 4 titulo
+Acrobacia (For, Agi)
+
+@@ 5 par
+*Exemplos de Especialização: Contorcionismo, Equilíbrio, Saltos*
+
+@@ 6 par
+Acrobacia abrange atividades físicas que envolvem movimentos explosivos e feitos de flexibilidade e equilíbrio. O Mestre pode pedir um teste de Acrobacia para tarefas como...
+
+@@ 7 item
+Saltar com destreza entre telhados ou por cima de um inimigo
+
+@@ 8 item
+Escapar de amarras
+
+@@ 9 item
+Espremer-se num espaço apertado
+
+@@ 10 item
+Equilibrar-se à beira de um penhasco
+
+@@ 11 par
+Para as regras de saltos, veja Movimento (página 115).
+
+@@ 12 titulo
+Alquimia (Int)
+
+@@ 13 par
+*Exemplos de Especialização: Cura, Fortificação, Venenos*
+
+@@ 14 par
+Alquimia é a arte arcana de preparar poções e venenos, combinando ingredientes para aproveitar seus efeitos mágicos. Permite criar misturas com efeitos notáveis, de poções de levitação ou cura a venenos mágicos. O Mestre pode pedir um teste de Alquimia para tarefas como...
+
+@@ 15 item
+Preparar uma poção ou um veneno
+
+@@ 16 item
+Identificar ingredientes mágicos
+
+@@ 17 item
+Identificar os efeitos de uma poção desconhecida
+
+@@ 18 item
+Criar explosivos alquímicos
+
+@@ 19 par
+As regras de poções estão em Alquimia, no Capítulo 6.
+
+@@ 20 titulo
+Atletismo (For, Res)
+
+@@ 21 par
+*Exemplos de Especialização: Corrida, Natação, Escalada*
+
+@@ 22 par
+Atletismo representa a capacidade de realizar atividades fisicamente desgastantes, muitas vezes sob pressão ou com pouca ou nenhuma preparação. O Mestre pode pedir um teste de Atletismo para tarefas como...
+
+@@ 23 item
+Saltar uma distância muito longa com força bruta
+
+@@ 24 item
+Caminhar uma longa distância sem parar
+
+@@ 25 item
+Erguer um objeto pesado
+
+@@ 26 item
+Escalar a face de um penhasco
+
+@@ 27 par
+Para mais informações, veja Movimento e Tamanho, no Capítulo 5.
+
+@@ 28 titulo
+Estilo de Combate [Campo] (For, Agi)
+
+@@ 29 par
+*Exemplos de Especialização: Duelos, Combate Montado, Luta em Formação*
+
+@@ 30 par
+**Por equilíbrio de jogo, em geral não se recomenda permitir especializações no uso de armas específicas.**
+
+@@ 31 par
+As perícias de luta são reunidas em Estilos de Combate: conjuntos de treinamento, táticas e experiência que compõem uma forma específica de lutar. Podem estar ligados a uma cultura, profissão ou até escola de combate.
+
+@@ 32 par
+Cada estilo é representado pela perícia Estilo de Combate [Campo], em que o campo é o nome do estilo. Ela serve para testes de ataque e defesa corpo a corpo ou à distância com o equipamento do estilo. Para mais informações, veja Estilos de Combate (página 69).

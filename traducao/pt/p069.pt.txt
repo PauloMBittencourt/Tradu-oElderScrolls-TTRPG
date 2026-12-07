@@ -1,0 +1,50 @@
+@@ 1 titulo
+Estilos de Combate
+
+@@ 2 par
+As perícias de luta são reunidas em {Estilos de Combate}: conjuntos de treinamento, táticas e experiência que compõem uma forma específica de lutar. Podem estar ligados a uma cultura, profissão ou até escola de combate.
+
+@@ 3 par
+Cada estilo é representado pela perícia Estilo de Combate [Campo], em que o campo é o nome do estilo. Ela serve para testes de ataque e defesa corpo a corpo (ou à distância) com o equipamento do estilo. O personagem pode usar Força ou Agilidade como base para ataques corpo a corpo e a maioria das defesas, mas precisa usar Agilidade para ataques à distância.
+
+@@ 4 par
+Em vez de definir estilos prontos, deixamos que jogadores e Mestres criem os seus, para refletir melhor os personagens que desejam interpretar. Cada estilo deve trazer uma lista do equipamento que abrange (veja abaixo) e uma descrição da forma de lutar que representa (veja os exemplos à direita, embaixo).
+
+@@ 5 titulo
+Equipamento Treinado
+
+@@ 6 par
+Cada Estilo de Combate tem um conjunto de tipos de arma, armadura e escudo. Quem conhece o estilo sabe usar esse equipamento nas situações para as quais ele foi criado. **Ao adquirir a perícia pela primeira vez, o Estilo de Combate pode incluir até cinco tipos de equipamento.** Combate desarmado também conta como um tipo, indicando treino para lutar sem armas. Armaduras se dividem pela qualidade de peso: leve, média, pesada ou superpesada. Armaduras sem essa qualidade dispensam treinamento.
+
+@@ 7 par
+O equipamento treinado é escolhido ao aprender o estilo, e a lista pode ser ampliada até dez tipos de equipamento. **Adicionar um tipo de arma, armadura ou escudo ao equipamento treinado de um estilo custa 25 XP.**
+
+@@ 8 titulo
+Vantagens Especiais
+
+@@ 9 par
+Além do equipamento, cada Estilo de Combate tem Vantagens Especiais: uma lista de Ações Especiais (página 100) que o personagem pode usar como vantagem, em vez do tipo de ação indicado. **O estilo começa com uma Ação Especial escolhida para essa lista. Cada Ação Especial adicionada custa 25 XP.** Não há limite de Vantagens Especiais num Estilo de Combate.
+
+@@ 10 par
+Ao usar a Ação Especial como vantagem, o personagem ignora o custo em PA **ou** vence automaticamente qualquer rolagem resistida envolvida.
+
+@@ 11 titulo
+Lutar em Circunstâncias Incomuns
+
+@@ 12 par
+Às vezes, o personagem precisa lutar com armas conhecidas em circunstâncias estranhas. Um nobre acostumado a duelos honrados pode se ver numa caótica briga de taverna. Ou um soldado que luta a cavalo no campo de batalha pode ficar cara a cara com um assassino dentro de casa.
+
+@@ 13 par
+Em geral, o treinamento de um estilo abrange situações variadas. Ainda assim, em casos como esses, o Mestre pode impor uma penalidade de -10 (ou maior, se apropriado) aos testes de Estilo de Combate de quem está fora do seu elemento.
+
+@@ 14 par
+*“A lâmina longa do Príncipe cortou o peito do Akavir, e a dor súbita e intensa o fez soltar as duas armas. Num instante, tudo acabou. Savirien-Chorak jazia na poeira, com a espada longa do Príncipe na garganta. ‘O jogo acabou!’, gritou o Imperador, mal se fazendo ouvir sob os aplausos do estádio.”*
+
+@@ 15 centro
+*“2920, O Último Ano da Primeira Era”*
+
+@@ 16 titulo
+Usar Armas e Armaduras sem Treino
+
+@@ 17 par
+Quem usa armas, armaduras ou outro equipamento sem treinamento sofre a penalidade normal de -20 por perícia destreinada nos testes de combate relacionados, nos de movimento ao usar armadura e em outros que o Mestre julgar apropriados. O Mestre pode alterar ou ignorar a penalidade se achar que ela não cabe nas circunstâncias.

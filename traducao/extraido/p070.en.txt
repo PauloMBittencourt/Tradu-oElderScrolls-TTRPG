@@ -1,0 +1,41 @@
+@@ 1 titulo
+Combat Style Examples
+
+@@ 2 par
+Below are some example Combat Styles to use for inspiration in your campaigns.
+
+@@ 3 par
+**Combat Style [Cloak and Dagger]** *The character is trained to use small, concealable weapons in close quarters against single, typically unarmored, opponents.*
+
+@@ 4 item
+**Equipment:** Dagger, Shortsword, Throwing Dagger, Unarmed Combat, Light Armor.
+
+@@ 5 item
+**Special Advantage:** Feint
+
+@@ 6 par
+**Combat Style [Imperial Legionnaire]** *Legionnaires are trained to fight in battlefield formations with sword, spear, and shield, using javelins to soften up the enemy.*
+
+@@ 7 item
+**Equipment:** Spear, Shortsword, Javelin, Tower Shield, Medium Armor.
+
+@@ 8 item
+**Special Advantage:** Bash
+
+@@ 9 par
+**Combat Style [Knight]** *Knights are masters of chivalrous combat, preferring to engage their opponents in duels of honor and skill. In open battle they wear heavy armor and fight primarily from horseback.*
+
+@@ 10 item
+**Equipment:** Lance, Shield, Longsword, Mace, Heavy Armor.
+
+@@ 11 item
+**Special Advantage:** Force Movement
+
+@@ 12 par
+**Combat Style [Argonian Guerrilla Fighter]** *The Black Marsh is known across Tamriel for its guerrilla fighters. Argonian warriors fight in light armor with short blades, spears, and at range, engaging their enemies in small skirmishes.*
+
+@@ 13 item
+**Equipment:** Shortsword, Spear, Short Bow, Javelin, Unarmed Combat.
+
+@@ 14 item
+**Special Advantage:** Blind Opponent

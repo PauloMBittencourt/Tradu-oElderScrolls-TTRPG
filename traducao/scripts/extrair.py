@@ -78,13 +78,14 @@ def so_numero(t):
 def pagina(doc, n):
     p = doc[n - 1]
     desenhos = p.get_drawings()
-    celulas = [d["rect"] for d in desenhos if d.get("fill") and 6 < d["rect"].height < 20]  # faixa de cabeçalho; caixas de regra opcional são mais altas
+    # A tabela de graus da p63 tem cabeçalho duplo e linhas de até três linhas de texto.
+    celulas = [d["rect"] for d in desenhos if d.get("fill") and 6 < d["rect"].height < (35 if n == 63 else 20)]
     # tabelas sem fundo: área coberta por filetes horizontais (2 ou mais) + o cabeçalho logo acima
     filetes = sorted((d["rect"] + (0, -0.5, 0, 0.5) for d in desenhos if d["rect"].height < 1.5 and 15 < d["rect"].width < 560), key=lambda r: r.y0)
     areas = []
     for f in filetes:  # (retângulo vazio não entra em união: por isso o +-0.5 acima)
         for i, a in enumerate(areas):
-            if f.x0 < a.x1 and f.x1 > a.x0 and f.y0 - a.y1 < 25:
+            if f.x0 < a.x1 and f.x1 > a.x0 and f.y0 - a.y1 < (42 if n == 63 else 25):
                 areas[i] = a | f  # |= reatribuiria só a variável do laço
                 break
         else:

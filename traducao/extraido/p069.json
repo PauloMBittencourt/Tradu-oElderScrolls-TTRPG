@@ -1,0 +1,610 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    52.93600082397461,
+    131.84201049804688,
+    71.51200103759766
+   ]
+  ],
+  "en": "Combat Styles",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    69.91300201416016,
+    299.44329833984375,
+    83.89399719238281
+   ],
+   [
+    36.543399810791016,
+    82.91300201416016,
+    299.1573486328125,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.3643798828125,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    299.87896728515625,
+    122.89399719238281
+   ]
+  ],
+  "en": "Fighting skills are packaged into {Combat Styles}, which represent the complete package of training, tactics, and experience that constitutes a specific style of combat. Combat Styles can be associated with culture, careers, or even schools of combat.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    134.91299438476562,
+    299.36407470703125,
+    148.8939971923828
+   ],
+   [
+    36.11220169067383,
+    147.91299438476562,
+    299.3938903808594,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    299.7670593261719,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.44427490234375,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.58026123046875,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    298.96832275390625,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.3950500488281,
+    226.8939971923828
+   ],
+   [
+    36.222198486328125,
+    225.91299438476562,
+    102.10120391845703,
+    239.8939971923828
+   ]
+  ],
+  "en": "Specifically, individual Combat Styles are represented by the Combat Style [Field] skill, where the field is the name of the combat style. This skill is used to make melee (or ranged) attack and defense tests in combat when using the equipment associated with the style. The character may use either their Strength or Agility as a base for the skill test when making melee attacks and most defense tests but must use their Agility when making ranged attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    251.91299438476562,
+    299.4330139160156,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.1558837890625,
+    278.8940124511719
+   ],
+   [
+    36.45539855957031,
+    277.9129943847656,
+    299.2932434082031,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    301.4097900390625,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.1353454589844,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    166.2993927001953,
+    330.8940124511719
+   ]
+  ],
+  "en": "Rather than creating preset combat styles we have allowed players and GMs to invent their own to more accurately reflect the characters they wish to portray. Each combat style should be accompanied by a list of equipment it incorporates (see below), and a description of the style of fighting that it represents (see examples to the bottom right).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    342.3919982910156,
+    124.4365005493164,
+    356.3840026855469
+   ]
+  ],
+  "en": "Trained Equipment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    355.9129943847656,
+    299.11968994140625,
+    369.8940124511719
+   ],
+   [
+    36.543399810791016,
+    368.9129943847656,
+    299.5533447265625,
+    382.8940124511719
+   ],
+   [
+    36.18920135498047,
+    381.9129943847656,
+    299.3601989746094,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    299.17852783203125,
+    408.8940124511719
+   ],
+   [
+    36.32229995727539,
+    408.1109924316406,
+    299.3048400878906,
+    421.3219909667969
+   ],
+   [
+    36.32229995727539,
+    420.9129943847656,
+    301.4101257324219,
+    434.8940124511719
+   ],
+   [
+    36.222198486328125,
+    433.9129943847656,
+    301.3582458496094,
+    447.8940124511719
+   ],
+   [
+    35.507198333740234,
+    446.9129943847656,
+    298.973388671875,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    299.6963806152344,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    161.92030334472656,
+    486.8940124511719
+   ]
+  ],
+  "en": "Each Combat Style has an associated set of weapon, armor, and shield types. A character with that Combat Style is capable of using that equipment effectively in the situations the style is designed for. **Combat Styles may include up to five different types of equipment when the skill is purchased for the first time.** Unarmed combat is included in this category as well, reflecting that the character is trained to fight without weapons. Armor is divided into types using the associated weight class quality: light, medium, heavy, or super heavy. Armor without a quality requires no training.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    498.9129943847656,
+    299.4017333984375,
+    512.8939819335938
+   ],
+   [
+    36.45539855957031,
+    511.9129943847656,
+    299.2857360839844,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    298.7996520996094,
+    538.8939819335938
+   ],
+   [
+    36.4828987121582,
+    538.1110229492188,
+    299.06488037109375,
+    551.322021484375
+   ],
+   [
+    36.60940170288086,
+    551.1110229492188,
+    204.35720825195312,
+    564.322021484375
+   ]
+  ],
+  "en": "Each style’s associated trained equipment is chosen when the character learns the style, and it can be expanded to a maximum of ten different types of equipment. **Expanding a combat style by adding a weapon, armor, or shield type to the list of a style’s trained equipment costs 25 XP.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    407.69805908203125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Special Advantages",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    69.91300201416016,
+    578.4237670898438,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.1194458007812,
+    96.89399719238281
+   ],
+   [
+    314.5852966308594,
+    95.91300201416016,
+    578.3390502929688,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    577.913330078125,
+    122.89399719238281
+   ],
+   [
+    315.6094055175781,
+    122.11100006103516,
+    580.4697265625,
+    135.32200622558594
+   ],
+   [
+    315.10888671875,
+    135.11099243164062,
+    578.41064453125,
+    148.32200622558594
+   ],
+   [
+    315.4718933105469,
+    147.91299438476562,
+    578.40185546875,
+    161.8939971923828
+   ],
+   [
+    314.5072021484375,
+    160.91299438476562,
+    533.76806640625,
+    174.8939971923828
+   ]
+  ],
+  "en": "In addition to equipment, each Combat Style also has an associated set of Special Advantages. This list is a set of Special Actions (page 100) that the character is able to use as an advantage instead of the listed action type. **A Combat Style starts with a single chosen Special Action in this list of Special Advantages. Expanding this list of Special Advantages costs 25 XP per Special Action.** There is no limit to the number of Special Advantages that can be included in a Combat Style.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    186.91299438476562,
+    580.738525390625,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.3521118164062,
+    213.8939971923828
+   ],
+   [
+    315.2221984863281,
+    212.91299438476562,
+    371.0791320800781,
+    226.8939971923828
+   ]
+  ],
+  "en": "When the character uses this Special Action as an advantage, they ignore the AP cost, **or** automatically win any opposed roll involved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    238.39199829101562,
+    491.018798828125,
+    252.38400268554688
+   ]
+  ],
+  "en": "Fighting in Unfamiliar Circumstances",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    251.91299438476562,
+    578.9498901367188,
+    265.8940124511719
+   ],
+   [
+    315.0076904296875,
+    264.9129943847656,
+    578.2051391601562,
+    278.8940124511719
+   ],
+   [
+    315.0076904296875,
+    277.9129943847656,
+    578.1717529296875,
+    291.8940124511719
+   ],
+   [
+    315.2991943359375,
+    290.9129943847656,
+    578.9014282226562,
+    304.8940124511719
+   ],
+   [
+    315.189208984375,
+    303.9129943847656,
+    578.3314208984375,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    400.2324523925781,
+    330.8940124511719
+   ]
+  ],
+  "en": "Occasionally characters may be forced to fight with familiar weapons, but in strange circumstances. For example, a noble who is used to fighting honorable one-on-one duels might be forced into a chaotic bar-brawl. Or perhaps a battlefield soldier used to fighting on horseback finds themself face to face with an assassin at home.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    342.9129943847656,
+    578.2977294921875,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.6355590820312,
+    369.8940124511719
+   ],
+   [
+    315.4554138183594,
+    368.9129943847656,
+    578.4640502929688,
+    382.8940124511719
+   ],
+   [
+    315.25628662109375,
+    381.9129943847656,
+    578.1332397460938,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    494.1262512207031,
+    408.8940124511719
+   ]
+  ],
+  "en": "Generally most characters are trained to use the weapons in their style in widely applicable circumstances, but in certain cases like these the GM shouldn’t be afraid to impose a -10 penalty (or more, if appropriate) on Combat Style tests made by a character who is out of their element.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    328.91571044921875,
+    434.8299865722656,
+    530.982666015625,
+    447.3800048828125
+   ],
+   [
+    332.9967041015625,
+    447.8299865722656,
+    544.0646362304688,
+    460.3800048828125
+   ],
+   [
+    333.1144104003906,
+    460.8299865722656,
+    544.7814331054688,
+    473.3800048828125
+   ],
+   [
+    333.1253967285156,
+    473.8299865722656,
+    559.1624145507812,
+    486.3800048828125
+   ],
+   [
+    328.91571044921875,
+    486.8299865722656,
+    554.732666015625,
+    499.3800048828125
+   ],
+   [
+    332.9967041015625,
+    499.8299865722656,
+    438.48480224609375,
+    512.3800048828125
+   ]
+  ],
+  "en": "*“The Prince’s longblade slashed across the Akavir’s chest and the sudden, intense pain caused him to drop both his weapons. In a moment, it was over. Savirien-Chorak was prostrate in the dust with the Prince’s longsword at his throat. “The game’s over!” shouted the Emperor, barely heard over the applause from the stadium.”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    387.0,
+    525.8300170898438,
+    525.807861328125,
+    538.3800048828125
+   ]
+  ],
+  "en": "*“2920, The Last Year of the First Era”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1639099121094,
+    576.3920288085938,
+    488.82666015625,
+    590.3839721679688
+   ]
+  ],
+  "en": "Utilizing Untrained Weapons/Armor",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    589.9130249023438,
+    578.6945190429688,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    578.5652465820312,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.9237060546875,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    578.1326293945312,
+    642.8939819335938
+   ],
+   [
+    315.4664001464844,
+    641.9130249023438,
+    578.5731811523438,
+    655.8939819335938
+   ],
+   [
+    315.24420166015625,
+    654.9130249023438,
+    496.093017578125,
+    668.8939819335938
+   ]
+  ],
+  "en": "Characters who use weapons, armor, or other equipment that they are not trained to use suffer the usual -20 penalty for using an untrained skill on any associated combat tests, movement tests in the case of armor, or any other tests that the GM deems appropriate. The GM may choose to alter or ignore this penalty if they feel the circumstances do not apply.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

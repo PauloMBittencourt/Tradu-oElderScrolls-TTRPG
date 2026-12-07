@@ -1,0 +1,316 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    56.391998291015625,
+    149.9993133544922,
+    70.38400268554688
+   ]
+  ],
+  "en": "Combat Style Examples",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    69.91300201416016,
+    299.4278869628906,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    119.81121063232422,
+    96.89399719238281
+   ]
+  ],
+  "en": "Below are some example Combat Styles to use for inspiration in your campaigns.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    109.11100006103516,
+    188.92311096191406,
+    122.3219985961914
+   ],
+   [
+    34.61289978027344,
+    121.91300201416016,
+    298.9483337402344,
+    135.71800231933594
+   ],
+   [
+    36.06930160522461,
+    134.91299438476562,
+    259.1570129394531,
+    148.71800231933594
+   ]
+  ],
+  "en": "**Combat Style [Cloak and Dagger]** *The character is trained to use small, concealable weapons in close quarters against single, typically unarmored, opponents.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.034400939941406,
+    147.91299438476562,
+    301.67083740234375,
+    161.8939971923828
+   ],
+   [
+    54.58530044555664,
+    160.91299438476562,
+    193.96405029296875,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Equipment:** Dagger, Shortsword, Throwing Dagger, Unarmed Combat, Light Armor.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    173.91299438476562,
+    163.76458740234375,
+    187.8939971923828
+   ]
+  ],
+  "en": "**Special Advantage:** Feint",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    200.11099243164062,
+    201.95697021484375,
+    213.32200622558594
+   ],
+   [
+    35.217899322509766,
+    212.91299438476562,
+    301.9778137207031,
+    226.71800231933594
+   ],
+   [
+    36.15290069580078,
+    225.91299438476562,
+    255.83058166503906,
+    239.71800231933594
+   ]
+  ],
+  "en": "**Combat Style [Imperial Legionnaire]** *Legionnaires are trained to fight in battlefield formations with sword, spear, and shield, using javelins to soften up the enemy.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    238.91299438476562,
+    301.568359375,
+    252.8939971923828
+   ],
+   [
+    54.66230010986328,
+    251.91299438476562,
+    124.50019836425781,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Equipment:** Spear, Shortsword, Javelin, Tower Shield, Medium Armor.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    264.9129943847656,
+    162.0925750732422,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Special Advantage:** Bash",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    57.111000061035156,
+    420.5472106933594,
+    70.3219985961914
+   ],
+   [
+    314.2839050292969,
+    69.91300201416016,
+    577.9710083007812,
+    83.71800231933594
+   ],
+   [
+    315.14520263671875,
+    82.91300201416016,
+    577.72216796875,
+    96.71800231933594
+   ],
+   [
+    315.1903076171875,
+    95.91300201416016,
+    511.7252197265625,
+    109.71800231933594
+   ]
+  ],
+  "en": "**Combat Style [Knight]** *Knights are masters of chivalrous combat, preferring to engage their opponents in duels of honor and skill. In open battle they wear heavy armor and fight primarily from horseback.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    108.91300201416016,
+    578.9747314453125,
+    122.89399719238281
+   ],
+   [
+    333.35211181640625,
+    121.91300201416016,
+    363.6010437011719,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Equipment:** Lance, Shield, Longsword, Mace, Heavy Armor.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    134.91299438476562,
+    493.12261962890625,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Special Advantage:** Force Movement",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    161.11099243164062,
+    509.2490539550781,
+    174.32200622558594
+   ],
+   [
+    313.6129150390625,
+    173.91299438476562,
+    580.732421875,
+    187.71800231933594
+   ],
+   [
+    313.731689453125,
+    186.91299438476562,
+    581.111328125,
+    200.71800231933594
+   ],
+   [
+    315.1122131347656,
+    199.91299438476562,
+    543.6229248046875,
+    213.71800231933594
+   ]
+  ],
+  "en": "**Combat Style [Argonian Guerrilla Fighter]** *The Black Marsh is known across Tamriel for its guerrilla fighters. Argonian warriors fight in light armor with short blades, spears, and at range, engaging their enemies in small skirmishes.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    580.6830444335938,
+    226.8939971923828
+   ],
+   [
+    333.5852966308594,
+    225.91299438476562,
+    414.35833740234375,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Equipment:** Shortsword, Spear, Short Bow, Javelin, Unarmed Combat.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    238.91299438476562,
+    491.67059326171875,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Special Advantage:** Blind Opponent",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ }
+]

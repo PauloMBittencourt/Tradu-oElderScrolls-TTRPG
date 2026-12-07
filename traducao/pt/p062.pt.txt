@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 3: Perícias
+
+@@ 2 centro
+*“Para alcançar a verdadeira maestria, você precisa entender o que faz. Não basta executar uma*
+
+@@ 3 centro
+*estocada perfeita com a lâmina — você também precisa saber o que está fazendo e por quê.”*
+
+@@ 4 centro
+*Seryne Relas, “Respirar na Água”*

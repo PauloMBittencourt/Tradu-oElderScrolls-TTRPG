@@ -1,0 +1,170 @@
+@@ 1 celula
+**Field**
+
+@@ 2 celula
+**Characteristic**
+
+@@ 3 celula
+Acting
+
+@@ 4 celula
+Personality
+
+@@ 5 celula
+Animal Training
+
+@@ 6 celula
+Intelligence
+
+@@ 7 celula
+Art
+
+@@ 8 celula
+Personality
+
+@@ 9 celula
+Bureaucracy
+
+@@ 10 celula
+Intelligence
+
+@@ 11 celula
+(Physical Crafts)
+
+@@ 12 celula
+Agility
+
+@@ 13 celula
+Engineering
+
+@@ 14 celula
+Intelligence
+
+@@ 15 celula
+Linguistics
+
+@@ 16 celula
+Intelligence
+
+@@ 17 celula
+Medicine
+
+@@ 18 celula
+Intelligence
+
+@@ 19 celula
+Musicianship
+
+@@ 20 celula
+Agility
+
+@@ 21 celula
+Seamanship
+
+@@ 22 celula
+Intelligence
+
+@@ 23 celula
+Smithing
+
+@@ 24 celula
+Strength
+
+@@ 25 titulo
+Profession [Field] (Varies)
+
+@@ 26 par
+Profession [Field] represents the character’s formal or informal training and experience in a specific profession. It is used to perform work related tasks, or to reference specialized knowledge that someone trained in that profession might have. The following table contains a list of common fields and their governing characteristics. Feel free to invent your own with GM permission.
+
+@@ 27 centro
+**Profession Fields**
+
+@@ 28 centro
+**Governing**
+
+@@ 29 par
+For information regarding the use of the Profession [Medicine] skill to care for injured characters, see Physical Health in Chapter 5. For information regarding the various crafting oriented professions, see Crafting in Chapter 7.
+
+@@ 30 titulo
+Ride (Ag)
+
+@@ 31 par
+*Example Specializations: Horse Racing, Mounted Fighter*
+
+@@ 32 par
+The Ride skill is a measure of your character’s ability to control various mounts. The difficulty is associated with the demands being placed upon the creature and its level of familiarity to the rider. Your GM may ask you to test Ride when you try to accomplish tasks like the following...
+
+@@ 33 item
+Push a horse to ride faster.
+
+@@ 34 item
+Leap over an obstacle on a mount.
+
+@@ 35 item
+Attempt to ride a strange beast.
+
+@@ 36 titulo
+Stealth (Ag, Prc)
+
+@@ 37 par
+*Example Specializations: Camouflage, Shadowing, Infiltration*
+
+@@ 38 par
+Stealth is a measure of a character’s ability to remain unnoticed in a variety of settings and environments through the employment of specific techniques. This test can be opposed by an Observe test when appropriate. Your GM may ask you to test Stealth when you try to accomplish tasks like the following...
+
+@@ 39 item
+Shadowing someone through a marketplace
+
+@@ 40 item
+Sneaking up on an enemy camp
+
+@@ 41 item
+Camouflaging yourself in the undergrowth
+
+@@ 42 item
+Sneaking past a sleeping monster
+
+@@ 43 par
+For rules regarding the use of Stealth in combat, see Combat in Chapter 5.
+
+@@ 44 titulo
+Subterfuge (Ag, Int)
+
+@@ 45 par
+*Example Specializations: Lockpicking, Sleight of Hand, Traps*
+
+@@ 46 par
+The Subterfuge skill is a measure of the character’s ability to use artifice, guile, and manual dexterity to circumvent normal limits and restrictions. Your GM may ask you to test Subterfuge when you try to accomplish tasks like the following...
+
+@@ 47 item
+Disguising yourself as someone else
+
+@@ 48 item
+Picking a lock on a door
+
+@@ 49 item
+Palming a small object unnoticed
+
+@@ 50 item
+Disarming a trap
+
+@@ 51 titulo
+Survival (Int, Prc)
+
+@@ 52 par
+*Example Specializations: Desert Survival, Foraging, Tracking*
+
+@@ 53 par
+The Survival skill is a measure of a character’s ability to subsist away from civilization. The difficulty is associated with the local environmental constraints. Your GM may ask you to test Survival when you try to accomplish tasks like the following...
+
+@@ 54 item
+Gathering food and water from the environment
+
+@@ 55 item
+Tracking a person or animal through the woods
+
+@@ 56 item
+Identifying dangerous plants
+
+@@ 57 item
+Applying first aid to a character in order to stabilize them.

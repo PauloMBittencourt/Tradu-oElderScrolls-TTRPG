@@ -1,0 +1,110 @@
+@@ 1 titulo
+Comando (For, Int, Pre)
+
+@@ 2 par
+*Exemplos de Especialização: Comando em Batalha, Inspiração*
+
+@@ 3 par
+Comando mede a capacidade de coordenar aliados, inspirá-los e, se necessário, incutir medo para motivá-los. O Mestre pode pedir um teste de Comando para tarefas como...
+
+@@ 4 item
+Dar ordens eficazes durante uma batalha
+
+@@ 5 item
+Organizar civis para defender suas casas
+
+@@ 6 item
+Incitar uma multidão com um discurso inspirador
+
+@@ 7 item
+Convencer covardes a ficar e lutar
+
+@@ 8 titulo
+Comércio (Int, Pre)
+
+@@ 9 par
+*Exemplos de Especialização: Barganha, Aquisição, Vendas*
+
+@@ 10 par
+Comércio reflete a capacidade de fazer negócios e abrange os usos práticos da economia. O Mestre pode pedir um teste de Comércio para tarefas como...
+
+@@ 11 item
+Barganhar um preço melhor por um item
+
+@@ 12 item
+Encontrar um item à venda
+
+@@ 13 item
+Administrar um negócio
+
+@@ 14 item
+Avaliar um item
+
+@@ 15 par
+As regras de compra e venda com Comércio estão em Preços e Aquisição, no Capítulo 7.
+
+@@ 16 titulo
+Enganação (Int, Pre)
+
+@@ 17 par
+*Exemplos de Especialização: Lábia, Personificação*
+
+@@ 18 par
+Enganação mede a aptidão de fazer os outros acreditarem em algo falso. O teste só deve ser exigido se o personagem acreditar que está mentindo. Pode ser resistido por Lógica ou Observação, conforme a natureza do engano. O Mestre pode pedir um teste de Enganação para tarefas como...
+
+@@ 19 item
+Fingir ser outra pessoa
+
+@@ 20 item
+Sair de uma enrascada na conversa
+
+@@ 21 item
+Mentir sobre algo
+
+@@ 22 item
+Fingir ser especialista num assunto
+
+@@ 23 titulo
+Encantamento (Int)
+
+@@ 24 par
+*Exemplos de Especialização: Encantos de Destruição, Encantar Armas, Criar Pergaminhos*
+
+@@ 25 par
+Encantamento é a arte arcana de criar itens encantados, ligando a energia contida em gemas de alma a outro objeto físico. O Mestre pode pedir um teste de Encantamento para tarefas como...
+
+@@ 26 item
+Criar um item encantado
+
+@@ 27 item
+Identificar os efeitos de um encantamento
+
+@@ 28 item
+Aprender a usar um item encantado misterioso
+
+@@ 29 item
+Reparar um item encantado
+
+@@ 30 par
+Os usos da perícia para criar itens encantados estão em Encantamento, no Capítulo 6.
+
+@@ 31 titulo
+Esquiva (Agi)
+
+@@ 32 par
+**Esta perícia não permite especializações.** Esquiva mede a capacidade de escapar de um perigo iminente percebido, com movimentos fluidos e reações rápidas. É mais usada para se defender de ataques em combate ou evitar outros perigos físicos. O Mestre pode pedir um teste de Esquiva para tarefas como...
+
+@@ 33 item
+Abaixar-se para evitar um feitiço
+
+@@ 34 item
+Desviar de um golpe de espada
+
+@@ 35 item
+Evitar destroços em queda
+
+@@ 36 item
+Ficar fora do alcance de vários atacantes
+
+@@ 37 par
+Para seu uso em combate, veja Combate, no Capítulo 5.

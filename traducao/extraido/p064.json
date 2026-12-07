@@ -1,0 +1,658 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    54.00001525878906,
+    192.16159057617188,
+    76.86001586914062
+   ]
+  ],
+  "en": "Skills Descriptions",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    95.91300201416016,
+    301.5201110839844,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.13916015625,
+    122.89399719238281
+   ],
+   [
+    36.45539855957031,
+    121.91300201416016,
+    131.00042724609375,
+    135.8939971923828
+   ]
+  ],
+  "en": "This section gives an overview of each skill, what it represents, its governing characteristics (listed in parentheses), and some common applications.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    143.93600463867188,
+    136.19320678710938,
+    162.51199340820312
+   ]
+  ],
+  "en": "Standard Skills",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    173.39199829101562,
+    132.39779663085938,
+    187.38400268554688
+   ]
+  ],
+  "en": "Acrobatics (Str, Ag)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    186.91299438476562,
+    260.1789245605469,
+    200.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Contortion, Balance, Jumping*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    212.91299438476562,
+    299.5159606933594,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    301.4002380371094,
+    239.8939971923828
+   ],
+   [
+    35.145301818847656,
+    238.91299438476562,
+    299.4040222167969,
+    252.8939971923828
+   ],
+   [
+    36.25630187988281,
+    251.91299438476562,
+    164.62521362304688,
+    265.8940124511719
+   ]
+  ],
+  "en": "Acrobatics covers the spectrum of physical activities involving explosive body movements and feats of flexibility and balance. Your GM may ask you to test Acrobatics when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    277.9129943847656,
+    267.2405700683594,
+    291.8940124511719
+   ]
+  ],
+  "en": "Leaping deftly between rooftops or over an enemy",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    290.9129943847656,
+    144.70169067382812,
+    304.8940124511719
+   ]
+  ],
+  "en": "Escaping from bonds",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    303.9129943847656,
+    174.93409729003906,
+    317.8940124511719
+   ]
+  ],
+  "en": "Squeezing into a small space",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    185.85711669921875,
+    330.8940124511719
+   ]
+  ],
+  "en": "Balancing on the edge of a cliff",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    342.9129943847656,
+    301.50628662109375,
+    356.8940124511719
+   ]
+  ],
+  "en": "For rules regarding jumping, see Movement (page 115).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    56.391998291015625,
+    382.7430114746094,
+    70.38400268554688
+   ]
+  ],
+  "en": "Alchemy (Int)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    69.91300201416016,
+    528.9929809570312,
+    83.71800231933594
+   ]
+  ],
+  "en": "*Example Specializations: Healing, Fortifying, Poisons*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    95.91300201416016,
+    578.9895629882812,
+    109.89399719238281
+   ],
+   [
+    315.4554138183594,
+    108.91300201416016,
+    580.6720581054688,
+    122.89399719238281
+   ],
+   [
+    313.95831298828125,
+    121.91300201416016,
+    578.314697265625,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    578.0254516601562,
+    148.8939971923828
+   ],
+   [
+    315.2771911621094,
+    147.91299438476562,
+    578.6090087890625,
+    161.8939971923828
+   ],
+   [
+    314.94171142578125,
+    160.91299438476562,
+    515.3035888671875,
+    174.8939971923828
+   ]
+  ],
+  "en": "Alchemy is the arcane art of brewing potions and poisons by combining ingredients in order to exploit their magical effects. This skill can be used to create a variety of concoctions with dramatic effects ranging from potions of levitation or healing to magical poisons. Your GM may ask you to test Alchemy when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    450.1171875,
+    200.8939971923828
+   ]
+  ],
+  "en": "Brewing a potion or poison",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    465.536865234375,
+    213.8939971923828
+   ]
+  ],
+  "en": "Identifying magical ingredients",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    524.5629272460938,
+    226.8939971923828
+   ]
+  ],
+  "en": "Identifying the effects of an unknown potion",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    462.6219482421875,
+    239.8939971923828
+   ]
+  ],
+  "en": "Creating alchemical explosives",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    251.91299438476562,
+    576.2060546875,
+    265.8940124511719
+   ]
+  ],
+  "en": "The rules for potions are found under Alchemy in Chapter 6.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    277.3919982910156,
+    408.44580078125,
+    291.3840026855469
+   ]
+  ],
+  "en": "Athletics (Str, End)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    290.9129943847656,
+    546.3849487304688,
+    304.7179870605469
+   ]
+  ],
+  "en": "*Example Specializations: Running, Swimming, Climbing*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    316.9129943847656,
+    578.8512573242188,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.4443359375,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.2523193359375,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    471.0813293457031,
+    369.8940124511719
+   ]
+  ],
+  "en": "Athletics represents a character’s ability to perform physically taxing activities, often under stress or with little to no preparation. Your GM may ask you to test Athletics when you try to accomplish tasks like the following...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    575.35791015625,
+    395.8940124511719
+   ]
+  ],
+  "en": "Jumping a particularly long distance through brute strength",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    394.9129943847656,
+    510.0892028808594,
+    408.8940124511719
+   ]
+  ],
+  "en": "Walking a long distance without stopping",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    407.9129943847656,
+    425.1658020019531,
+    421.8940124511719
+   ]
+  ],
+  "en": "Lifting a heavy object",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    420.9129943847656,
+    461.32611083984375,
+    434.8940124511719
+   ]
+  ],
+  "en": "Climbing up the side of a cliff",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    446.9129943847656,
+    565.557861328125,
+    460.8940124511719
+   ]
+  ],
+  "en": "For more information, see Movement & Size in Chapter 5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    472.3919982910156,
+    458.0032958984375,
+    486.3840026855469
+   ]
+  ],
+  "en": "Combat Style [Field] (Str, Ag)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    485.9129943847656,
+    578.0440063476562,
+    499.7179870605469
+   ],
+   [
+    314.2839050292969,
+    498.9129943847656,
+    348.3949279785156,
+    512.718017578125
+   ]
+  ],
+  "en": "*Example Specializations: Dueling, Mounted Combat, Formation Fighting*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    525.1110229492188,
+    578.2052001953125,
+    538.322021484375
+   ],
+   [
+    315.6094055175781,
+    538.1110229492188,
+    578.6312255859375,
+    551.322021484375
+   ],
+   [
+    315.3761901855469,
+    551.1110229492188,
+    381.8051452636719,
+    564.322021484375
+   ]
+  ],
+  "en": "**For the purposes of game balance, allowing characters to specialize in the use of specific weapons is not generally recommended.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    576.9130249023438,
+    578.6029052734375,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.7053833007812,
+    603.8939819335938
+   ],
+   [
+    315.4554138183594,
+    602.9130249023438,
+    578.0115966796875,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    566.4623413085938,
+    629.8939819335938
+   ]
+  ],
+  "en": "Fighting skills are packaged into Combat Styles, which represent the complete package of training, tactics, and experience that constitutes a specific style of combat. Combat Styles can be associated with culture, careers, or even schools of combat.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    641.9130249023438,
+    578.3642578125,
+    655.8939819335938
+   ],
+   [
+    315.1122131347656,
+    654.9130249023438,
+    578.0551147460938,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    578.3224487304688,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    578.68017578125,
+    694.8939819335938
+   ],
+   [
+    315.4664001464844,
+    693.9130249023438,
+    580.3471069335938,
+    707.8939819335938
+   ],
+   [
+    315.54339599609375,
+    706.9130249023438,
+    437.79620361328125,
+    720.8939819335938
+   ]
+  ],
+  "en": "Specifically, individual Combat Styles are represented by the Combat Style [Field] skill, where the field represents the name of the combat style. This skill is used to make melee or ranged attack and defense tests in combat when using the equipment associated with the style. For full information on Combat Styles, see Combat Styles (page 69).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]
