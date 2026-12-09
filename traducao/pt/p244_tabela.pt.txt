@@ -1,0 +1,7 @@
+Armadura Elemental|O alvo ganha NF de RA contra o [tipo] escolhido por 1 minuto.|[Fogo, Gelo, Choque, Veneno]; Manutenção; Poção; Reforço; Instantâneo|4 × NF
+Armadura Mágica|O alvo ganha NF de RA mágica por 1 minuto.|Manutenção; Poção; Reforço; Instantâneo|6 × NF
+Armadura|O alvo ganha NF de RA por 1 minuto.|Manutenção; Poção; Reforço; Instantâneo|5 × NF
+Fardo|O alvo testa Força com 30 − 10 × NF ou aumenta a Carga em 1 grau por 1 rodada. Instâncias se acumulam e são mantidas separadamente.|Manutenção; Toxina|3 × NF
+Pluma|O alvo reduz a Carga em 1 grau por 1 rodada e trata a armadura como uma classe de peso mais leve, mesmo sem treinamento. Sempre conta como feitiço de nível 3.|Manutenção; Poção; Instantâneo|10
+Escudo|Barreira mágica com NF PV absorve dano físico por 1 rodada. Se restar algum PV ao fim, a manutenção é gratuita e restaura a barreira; se chegar a zero, é preciso conjurar de novo.|Reforço; Manutenção; Poção; Instantâneo|2 × NF
+Escudo Mágico|Barreira mágica com NF PV absorve dano mágico por 1 rodada. Se restar algum PV ao fim, a manutenção é gratuita e restaura a barreira; se chegar a zero, é preciso conjurar de novo.|Reforço; Manutenção; Poção; Instantâneo|2 × NF

@@ -1,0 +1,10 @@
+Escudo de [Tipo]|Barreira mágica com NF PV absorve dano do [tipo] por 1 rodada. Se restar algum PV ao fim, a manutenção é gratuita e restaura a barreira; se chegar a zero, é preciso conjurar de novo.|Reforço; [Fogo, Gelo, Choque, Veneno]; Manutenção; Poção; Instantâneo|1 × NF
+Salto|No próximo salto dentro de 1 minuto, o alvo salta NF metros mais alto ou longe.|Poção; Instantâneo|NF
+Levitação|O alvo ganha Voador (3 × NF) por 1 minuto.|Manutenção; Poção|6 × NF
+Trancar|A porta ou recipiente se tranca. Abrir exige teste estendido de Subterfúgio com limiar de 2 × NF.|Instantâneo|3 × NF
+Abrir|Uma porta ou recipiente a até 1 m se destranca se o limiar para abri-lo for 2 × NF ou menor.|Instantâneo|3 × NF
+Reparar|Remove NF graus de Danificado (X) de uma armadura, escudo ou arma.|Manutenção; Instantâneo|3 × NF
+Queda Lenta|Na próxima queda dentro de 1 minuto, ignora os primeiros 2 × NF metros ao calcular dano. Pode ser conjurado como Reação à queda.|Manutenção; Poção; Instantâneo|1 × NF
+Respirar na Água|O alvo respira água como se fosse ar por NF minutos.|Poção; Manutenção; Instantâneo|1 × NF
+Andar na Água|O alvo anda sobre água como terra por NF minutos.|Poção; Manutenção; Instantâneo|1 × NF
+Proteção|Como Reação a um ataque, substitui a defesa normal sem provocar Ataque de Oportunidade. Cria escudo mágico com [5 + NF] RB física e mágica; incompatível com Bloqueio Poderoso.|Instantâneo; Reforço|2 × NF

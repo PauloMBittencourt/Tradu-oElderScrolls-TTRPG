@@ -153,6 +153,29 @@ def separar_reacoes(n, unidades, pt):
 
 
 def traduz_pagina(p, unidades, pt):
+    tabelas_referencia = {
+        244: {5, 6, 7, 8, 9}, 245: set(), 246: set(range(5, 15)),
+        247: set(), 249: {21}, 250: {13}, 251: {7},
+        252: {21}, 253: {15},
+    }
+    if p.number + 1 in tabelas_referencia:
+        pt = {i: t for i, t in pt.items() if i in tabelas_referencia[p.number + 1]}
+    if p.number + 1 in (7, 8, 9):
+        # O sumário agrupa vários verbetes em uma unidade separada por \b.
+        # Cada tradução fica no retângulo da linha correspondente.
+        novos = []
+        proximo = 1000
+        for u in unidades:
+            partes = pt.get(u['id'], '').split('|')
+            if len(u['rects']) > 1 and len(partes) == len(u['rects']):
+                for r, parte in zip(u['rects'], partes):
+                    v = dict(u, id=proximo, rects=[r], en='')
+                    novos.append(v)
+                    pt[proximo] = parte.strip()
+                    proximo += 1
+            else:
+                novos.append(u)
+        unidades = novos
     unidades, pt = separar_reacoes(p.number + 1, unidades, pt)
     if p.number + 1 == 196:
         pt = {i: t for i, t in pt.items() if i in (1, 2, 19, 20)}
@@ -314,6 +337,37 @@ def traduz_pagina(p, unidades, pt):
                     problemas.append(f'linha {i+1} da tabela {n} não coube')
                 elif escala < .8:
                     problemas.append(f'linha {i+1} da tabela {n} encolheu para {escala:.0%}')
+    if p.number + 1 in tabelas_referencia:
+        n = p.number + 1
+        marcas = sorted(set(round(d['rect'].y0, 2) for d in p.get_drawings()
+                            if d['rect'].width > 100 and d['rect'].height < 2))
+        grupos = [marcas] if n != 252 else [marcas[:4], marcas[4:]]
+        for g, faixas in enumerate(grupos, 1):
+            sufixo = f'_tabela{g}' if n == 252 else '_tabela'
+            linhas = (PT / f'p{n}{sufixo}.pt.txt').read_text(encoding='utf-8').splitlines()
+            assert len(linhas) == len(faixas) - 1, (n, len(linhas), len(faixas))
+            topo = faixas[0] - 15
+            p.add_redact_annot(pymupdf.Rect(36, topo, 577, faixas[-1] - .2))
+            p.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE,
+                               graphics=pymupdf.PDF_REDACT_LINE_ART_NONE,
+                               text=pymupdf.PDF_REDACT_TEXT_REMOVE)
+            colunas = [(39, 125), (129, 401), (405, 518), (522, 574)]
+            for cab, (x0, x1) in zip(('Efeito', 'Regra', 'Atributos', 'Custo'), colunas):
+                p.insert_htmlbox(pymupdf.Rect(x0, topo + 1, x1, faixas[0] - .5),
+                                 f'<p style="font-size:8pt;color:white"><b>{cab}</b></p>',
+                                 css=CSS, archive=ARC)
+            for i, (linha, cima, baixo) in enumerate(zip(linhas, faixas, faixas[1:])):
+                partes = linha.split('|')
+                assert len(partes) == 4, (n, i, linha)
+                for parte, (x0, x1) in zip(partes, colunas):
+                    sobra, escala = p.insert_htmlbox(
+                        pymupdf.Rect(x0, cima + .6, x1, baixo - .5),
+                        f'<p style="font-size:8.4pt;line-height:1.12">{html(parte)}</p>',
+                        css=CSS, archive=ARC, scale_low=.68)
+                    if sobra < 0:
+                        problemas.append(f'tabela {n}, linha {i+1}: não coube')
+                    elif escala < .8:
+                        problemas.append(f'tabela {n}, linha {i+1}: {escala:.0%}')
     return problemas
 
 

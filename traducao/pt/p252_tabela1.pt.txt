@@ -1,0 +1,3 @@
+Romper Vínculo|Um alvo Invocado testa Vontade contra o conjurador com 30 − 10 × NF ou retorna ao plano de origem. Também é efeito de Conjuração.|—|1 × NF
+Telecinese|O alvo ganha Telecinese (NF) por 1 minuto.|Manutenção; Poção; Instantâneo|3 × NF
+Telepatia|O alvo ganha Telepatia (NF) por 1 minuto.|Manutenção; Poção; Instantâneo|3 × NF

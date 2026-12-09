@@ -1,0 +1,95 @@
+@@ 1 titulo
+Capítulo 1: Primeiros Passos
+
+@@ 2 titulo
+Mecânicas Básicas
+
+@@ 3 par
+Fazer Testes|Graus de Sucesso e Falha|Dificuldade e Modificadores|Sucessos e Falhas Críticas|Tipos de Teste|Testes de Característica e Perícia
+
+@@ 4 titulo
+Definir um Personagem
+
+@@ 5 par
+Características|Atributos|Perícias|Talentos|Traços|Magia
+
+@@ 6 titulo
+Vigor
+
+@@ 7 par
+Pontos de Vigor|Gastar Vigor
+
+@@ 8 titulo
+Sorte
+
+@@ 9 par
+Gastar Pontos de Sorte|Testes de Sorte|Queimar Sorte
+
+@@ 10 titulo
+Descanso e Viagem
+
+@@ 11 par
+Descanso|Viagem
+
+@@ 12 titulo
+Itens e Carga
+
+@@ 13 titulo
+Avanço do Personagem
+
+@@ 14 titulo
+Capítulo 2: Criação de Personagem
+
+@@ 15 titulo
+Otimizar Personagens
+
+@@ 16 titulo
+Raças Básicas
+
+@@ 17 par
+Altmer|Argoniano|Bosmer|Bretão|Dunmer|Imperial|Khajiit|Nórdico|Orsimer|Redguard
+
+@@ 18 titulo
+Variantes Raciais Básicas
+
+@@ 19 par
+Bosmer: Sem Glamour|Bretão ou Nórdico: Povo do Alcance|Dunmer: Ashlanders|Redguard: Coroas e Antepassados
+
+@@ 20 titulo
+Linhagens Khajiit
+
+@@ 21 par
+Alfiq|Cathay|Ohmes|Ohmes-Raht|Dagi-Raht|Pahmar|Senche|Tojay
+
+@@ 22 titulo
+Raças Expandidas
+
+@@ 23 par
+As Protorraças|Ayleids|Dwemer|Falmer|Maormer|Sload
+
+@@ 24 titulo
+Gerar Características
+
+@@ 25 centro
+Rolar Valores das Características
+
+@@ 26 titulo
+Determinar Signo de Nascimento
+
+@@ 27 par
+O Guerreiro|O Mago|O Ladrão
+
+@@ 28 titulo
+Gastar XP
+
+@@ 29 titulo
+Retoques Finais
+
+@@ 30 par
+Calcular Atributos|Gerar Números da Sorte|Comprar Equipamento|Preencher a Ficha|Desenvolver o Personagem|Vínculos
+
+@@ 31 titulo
+Traços do Personagem
+
+@@ 32 par
+Traços Positivos|Traços Negativos

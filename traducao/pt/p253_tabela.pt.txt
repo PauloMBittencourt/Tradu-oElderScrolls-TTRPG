@@ -1,0 +1,11 @@
+Curar Doença|Remove Doença de nível NF. NF 2: comum; NF 4: mágica. Só pode ser nível 2 ou 4.|Poção; Instantâneo|3 × NF
+Curar Paralisia|Remove Paralisado. Sempre conta como feitiço de nível 2.|Poção; Instantâneo|8
+Fortificar [Característica]|Aumenta a característica em 5 × NF por 1 rodada.|Manutenção; Poção; [Força, Resistência, Agilidade, Inteligência, Vontade, Percepção, Presença]|8 × NF
+Curar|O alvo recupera 2 × NF PV.|Poção; Instantâneo|2 × NF
+Rejuvenescer|O alvo recupera 1 Ponto de Vigor ou remove 1 nível de Fadiga. Sempre conta como feitiço de nível 3.|Poção; Instantâneo|16
+Repor Magicka|Um alvo a até 1 m recupera 2 × NF PM ou o custo de conjuração, o menor. Não pode usar a forma Pessoal.|Poção; Instantâneo|3 × NF
+Resistência Elemental|O alvo ganha Resistência ([tipo], NF) por 1 rodada.|[Fogo, Gelo, Choque, Veneno]; Manutenção; Poção; Instantâneo|2 × NF
+Resistência à Magia|O alvo ganha Resistência (magia, NF) por 1 rodada.|Manutenção; Poção; Instantâneo|4 × NF
+Estabilizar|Estabiliza um alvo moribundo. Sempre conta como feitiço de nível 1.|Poção; Instantâneo|1
+Repelir Mortos-vivos|Um Morto-vivo testa Vontade com 30 − 10 × NF. Se falhar, gasta os recursos necessários no próximo turno para fugir até ficar a pelo menos 40 m.|Manutenção; Toxina|3 × NF
+Proteção|Como Reação a um ataque, substitui a defesa normal sem provocar Ataque de Oportunidade. Cria escudo mágico com [5 + NF] RB física e mágica; incompatível com Bloqueio Poderoso.|Instantâneo; Reforço|2 × NF

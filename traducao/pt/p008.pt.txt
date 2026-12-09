@@ -1,0 +1,104 @@
+@@ 1 par
+Traços Negativos Graves|Nomes de Personagem
+
+@@ 2 titulo
+Poderes
+
+@@ 3 titulo
+Capítulo 3: Perícias
+
+@@ 4 titulo
+Descrições das Perícias
+
+@@ 5 par
+Perícias Padrão|Perícias de Conjuração|Estilos de Combate
+
+@@ 6 titulo
+Capítulo 4: Talentos e Traços
+
+@@ 7 titulo
+Talentos Básicos
+
+@@ 8 par
+Percepção|Combate|Ofícios|Geral|Intelectual|Mobilidade|Resiliência|Social|Conjuração|Especialidade em Armas
+
+@@ 9 titulo
+Talentos Raciais
+
+@@ 10 par
+Altmer|Argoniano|Bosmer|Bretão|Dunmer|Imperial|Khajiit|Nórdico|Orsimer|Redguard
+
+@@ 11 titulo
+Talentos Raciais Expandidos
+
+@@ 12 par
+Ayleid|Falmer|Maormer|Sload
+
+@@ 13 titulo
+Traços
+
+@@ 14 titulo
+Capítulo 5: Mecânicas Avançadas
+
+@@ 15 titulo
+Combate
+
+@@ 16 par
+Visão Geral do Combate|Ações Primárias|Ações Secundárias|Reações|Ações Livres|Ações Especiais|Atacar e Defender
+
+@@ 17 par
+Cenários de Combate Incomuns|Combate Corpo a Corpo|Combate à Distância|Exemplo de Combate
+
+@@ 18 titulo
+Saúde Física
+
+@@ 19 par
+Dano e Locais Atingidos|Ferimentos|Cura|Condições
+
+@@ 20 titulo
+Medo
+
+@@ 21 titulo
+Movimento e Tamanho
+
+@@ 22 par
+Movimento|Tamanho
+
+@@ 23 titulo
+Doenças
+
+@@ 24 par
+Contrair uma Doença|Doenças Comuns|Doenças Mágicas|Maldições
+
+@@ 25 titulo
+Capítulo 6: Magia
+
+@@ 26 titulo
+Conjuração
+
+@@ 27 centro
+Conjurar Feitiços
+
+@@ 28 titulo
+Feitiços Convencionais
+
+@@ 29 par
+Atributos de Feitiços|Alteração|Conjuração|Destruição|Ilusão|Misticismo|Necromancia|Restauração
+
+@@ 30 titulo
+Feitiços Não Convencionais
+
+@@ 31 centro
+Criar um Feitiço
+
+@@ 32 titulo
+Rituais
+
+@@ 33 par
+Conjuração Ritual|Rito da Conjuração|Rito da Criação da Carne|Rito do Foco|Rito da Inscrição Morfolítica|Rito do Movimento|Rito da Invocação Principesca|Rito da Visão|Rito da Inscrição Textual|Rito da Não Vida|Rito da Transcendência Necromântica|Rito da Visão da Alma|Rito da Transferência Mortal|Armadilha de Almas
+
+@@ 34 titulo
+Alquimia
+
+@@ 35 par
+Ingredientes Alquímicos|Criar Poções

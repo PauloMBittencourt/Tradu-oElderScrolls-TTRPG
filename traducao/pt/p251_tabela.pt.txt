@@ -1,0 +1,11 @@
+Absorver [Característica]|Escolha uma característica ao comprar. Por 1 rodada, o alvo sofre -5 × NF em seus testes e o conjurador ganha igual bônus. Se refletido, não produz efeito líquido.|Manutenção|8 × NF
+Absorver Vida|O alvo sofre [dado] de dano mágico; o conjurador recupera metade do dano após mitigação em PV, arredondada para cima. Se refletido, não produz efeito líquido. Dado por NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|3 × NF
+Absorver Magicka|O alvo testa Vontade ou perde [dado] de Magicka, recuperado pelo conjurador. Se refletido, não produz efeito líquido. Dado por NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|—|3 × NF
+Detectar [Tipo]|O alvo vê objetos ou efeitos do [tipo] a até 10 × NF m como contornos tênues, mesmo no escuro, através de objetos ou se estiver cego, por 1 minuto.|[Vida, Magia, Morto-vivo, outro]; Manutenção; Poção; Instantâneo|5 × NF
+Dissipar|Remove do alvo efeitos mágicos de nível NF ou menor, sejam poções, feitiços ou encantamentos. Encantamentos constantes retornam após 1d4 rodadas.|Poção|4 × NF
+Forma Etérea|O alvo ganha Incorpóreo por 1 rodada. Sempre conta como feitiço de nível 5.|Manutenção; Poção|10
+Marcar|Deixa uma marca mágica invisível na posição do alvo. Pode manter tantas marcas quanto seu bônus de Inteligência. Sempre conta como feitiço de nível 2 e só usa a forma Pessoal.|Poção; Instantâneo|5
+Recordar|Transporta imediatamente um alvo voluntário a uma marca do conjurador. Não permite viajar entre planos. Sempre conta como feitiço de nível 3.|Poção; Instantâneo|15
+Refletir|Quando um feitiço atingir o alvo, após defesas e antes dos efeitos, role 1d10. Se sair NF ou menos, aplique-o ao conjurador original. Dura 1 rodada.|Manutenção; Poção; Instantâneo|3 × NF
+Aprisionar Alma|Vincula a alma de um alvo a até 50 m a uma gema de alma vazia e adequada a até 1 m do conjurador. Só gemas negras guardam almas de humanos, mer e povos-fera. Se o alvo morrer em 1 minuto, a gema recebe a energia da alma. Sempre conta como nível 2.|Manutenção|12
+Absorção de Feitiços|O alvo ganha Absorção de Feitiços (NF) por 1 rodada.|Manutenção; Poção; Instantâneo|3 × NF

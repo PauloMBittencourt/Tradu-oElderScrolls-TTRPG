@@ -1,0 +1,119 @@
+@@ 1 centro
+Criar Venenos
+
+@@ 2 titulo
+Falhas Mágicas
+
+@@ 3 par
+Tabelas de Reação Adversa|Reações Alquímicas Adversas
+
+@@ 4 titulo
+Encantamento
+
+@@ 5 par
+Almas e Gemas de Alma|Encantamentos de Conjuração|Encantamentos de Golpe|Encantamentos Constantes|Pergaminhos de Feitiço
+
+@@ 6 titulo
+Capítulo 7: Economia e Equipamento
+
+@@ 7 titulo
+Preços e Aquisição
+
+@@ 8 titulo
+Armas
+
+@@ 9 par
+Qualidades das Armas|Armas à Distância e Corpo a Corpo
+
+@@ 10 titulo
+Armaduras
+
+@@ 11 par
+Qualidades das Armaduras|Classes de Peso|Armaduras Vestidas|Escudos
+
+@@ 12 titulo
+Bens e Serviços
+
+@@ 13 titulo
+Itens Arcanos
+
+@@ 14 centro
+Poções Comuns
+
+@@ 15 titulo
+Manufatura
+
+@@ 16 par
+Armas e Armaduras Rúnicas|Reparar Armas e Armaduras|Armas e Armaduras Daédricas
+
+@@ 17 titulo
+Capítulo 8: Avanços de Elite
+
+@@ 18 titulo
+Artífice do Ouro Branco
+
+@@ 19 par
+Talentos|Equipamento Ayleid|Imbuir Equipamento|Rituais Ayleid
+
+@@ 20 titulo
+Lichificação
+
+@@ 21 par
+Rito da Não Vida|Traços de Lich|Habilidades Especiais
+
+@@ 22 titulo
+Feiticeiro da Dor
+
+@@ 23 par
+Magia Ayleid da Carne|Efeitos de Corrupção|Talentos da Feitiçaria da Dor|Rituais da Dor
+
+@@ 24 titulo
+Cantor da Espada
+
+@@ 25 par
+Shehai Shen She Ru|Esgrima Aberrante|Técnicas
+
+@@ 26 titulo
+Voz da Tempestade
+
+@@ 27 titulo
+Guardião
+
+@@ 28 titulo
+Filho da Noite
+
+@@ 29 par
+Talentos do Filho da Noite|Segredos Vampíricos
+
+@@ 30 titulo
+Lorde Vampiro
+
+@@ 31 par
+Manto do Lorde|Talentos de Lorde Vampiro
+
+@@ 32 titulo
+A Fera Interior
+
+@@ 33 centro
+Talentos
+
+@@ 34 titulo
+Magia das Sombras
+
+@@ 35 par
+Talentos|Desarmonias Menores|Desarmonias Maiores
+
+@@ 36 titulo
+Apêndice
+
+@@ 37 titulo
+Referência para Criar Feitiços
+
+@@ 38 par
+Atributos de Feitiços|Formas de Feitiço|Efeitos de Feitiço
+
+@@ 39 titulo
+Graus dos Dados de Dano Físico
+
+@@ 40 titulo
+Recursos Complementares

@@ -1,0 +1,11 @@
+Desintegrar Armadura|A peça de armadura no local atingido ganha Danificado (NF).|Ataque|4 × NF
+Desintegrar Arma|As armas empunhadas pelo alvo ganham Danificado (NF).|Ataque|4 × NF
+Drenar Magicka|O alvo testa Vontade ou perde 4 × NF PM. Em Toxina, o efeito não possui Manutenção.|Manutenção; Toxina|2 × NF
+Fadiga|O alvo testa Resistência com 30 − 10 × NF ou perde 1 Ponto de Vigor. Em Toxina, o efeito não possui Manutenção.|Toxina; Ataque; Manutenção|2 × NF
+Fogo|Causa [dado] de dano de fogo. O dado depende do NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|2 × NF
+Gelo|Causa [dado] de dano de gelo. O dado depende do NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|2 × NF
+Choque|Causa [dado] de dano de choque. O dado depende do NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|2 × NF
+Veneno|Causa [dado] de dano de veneno. O dado depende do NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|2 × NF
+Luz Solar|Causa [dado] de dano de fogo que conta como luz solar. O dado depende do NF: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.|Sobrecarga (+BVo ao dano); Ataque|3 × NF
+Fraqueza Elemental|O alvo ganha Fraqueza ([tipo], NF) por 1 rodada.|[Fogo, Gelo, Choque, Veneno]; Manutenção|1 × NF
+Fraqueza à Magia|O alvo ganha Fraqueza (magia, NF) por 1 rodada.|Manutenção|3 × NF

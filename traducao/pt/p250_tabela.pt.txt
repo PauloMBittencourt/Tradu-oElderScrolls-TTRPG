@@ -1,0 +1,15 @@
+Cegueira|O alvo testa Vontade com 30 − 10 × NF ou fica Cego por 1 rodada.|Manutenção; Toxina|3 × NF
+Acalmar|O alvo testa Vontade com 30 − 10 × NF ou fica calmo por 1 minuto. Enquanto calmo, não ataca voluntariamente, salvo se for atacado primeiro. Frenesi encerra o efeito.|Toxina|3 × NF
+Camaleão|O alvo ganha Camaleão (-5 × NF) por 1 minuto.|Manutenção; Poção; Instantâneo|3 × NF
+Encanto|O alvo fica receptivo. O próximo teste de Persuadir ou Enganar contra ele em 1 minuto ganha +5 × NF.|Manutenção; Toxina; Instantâneo|2 × NF
+Coragem|Alvo voluntário ganha +5 × NF em testes de Medo por 1 minuto. Quem já estiver sob medo pode repetir o teste de Vontade com o mesmo bônus.|Manutenção; Instantâneo|2 × NF
+Pânico|O alvo testa Pânico com 30 − 10 × NF.|—|2 × NF
+Horror|O alvo testa Horror com 30 − 10 × NF.|Ataque|8 × NF
+Frenesi|O alvo testa Vontade com 30 − 10 × NF ou fica Frenético. Acalmar encerra o efeito.|Toxina|4 × NF
+Invisibilidade|O alvo fica Invisível por 1 rodada, até atacar ou conjurar. Sempre conta como feitiço de nível 5.|Manutenção; Poção|12
+Luz|Uma luz orbita o alvo e ilumina um raio de 10 × NF m por 1 minuto.|Manutenção; Poção; Instantâneo|1 × NF
+Abafar|O alvo ganha Abafado (-5 × NF) por 1 minuto.|Manutenção; Poção; Instantâneo|3 × NF
+Olho Noturno|O alvo enxerga no escuro até 10 × NF m por 1 minuto.|Manutenção; Poção; Instantâneo|3 × NF
+Paralisar|O alvo testa Vontade com 30 − 10 × NF ou fica Paralisado por 1 rodada.|Manutenção; Toxina|7 × NF
+Santuário|O alvo ganha NF graus de sucesso extras em defesas bem-sucedidas por 1 rodada. Em Esquiva bem-sucedida, pode mover-se 1 m extra para evitar ataque em área.|Manutenção; Poção; Instantâneo|7 × NF
+Silenciar|O alvo testa Vontade com 30 − 10 × NF ou fica Silenciado por 1 rodada.|Manutenção; Toxina|3 × NF

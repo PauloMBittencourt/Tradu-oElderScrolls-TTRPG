@@ -58,12 +58,12 @@ Dependência: `pip install pymupdf`.
 
 ## Estado
 
-- Texto traduzido: págs. 1, 3 a 6 e 10 a 254, totalizando 250 das 255 páginas. As págs. 2 e 255 não contêm texto. Restam as págs. 7 a 9 do sumário e a conferência visual final das páginas recentes.
+- Texto traduzido: págs. 1 e 3 a 254, totalizando 253 das 255 páginas. As págs. 2 e 255 não contêm conteúdo a traduzir.
 - PNGs das páginas 62 a 70 conferidos visualmente. A tabela da p63 foi corrigida; sua célula de Estilo de Combate usa 81% do tamanho original e continua legível.
 - PNGs das páginas 71 a 95 conferidos visualmente, sem avisos de texto encolhido ou que não coube. Tabela da p72 ajustada e títulos preservados nas págs. 88 a 91.
-- Sumário (págs. 7 a 9): por último, quando os títulos dos capítulos estiverem fechados.
+- Sumário (págs. 7 a 9) traduzido e conferido visualmente com números de página preservados.
 - PNGs do Capítulo 5 conferidos visualmente; tabelas e trechos estreitos ajustados.
 - PNGs das páginas 125 a 166 conferidos visualmente, sem avisos de texto encolhido ou que não coube. As tabelas de reações adversas das páginas 156 a 160 foram divididas por linha durante a aplicação para manter os efeitos alinhados.
-- As páginas 167 a 254 foram traduzidas localmente. As tabelas das páginas 196, 236 e 237 são reconstruídas por linha durante a aplicação.
-- A versão montada e conferida do livro está em `dist/traducao/UESRPG-PT-ate-p166.pdf`. A montagem e conferência das páginas restantes ainda estão em andamento; os PDFs e PNGs em `dist/` ficam fora do Git.
-- Próximo: traduzir o sumário (págs. 7 a 9), conferir a diagramação das páginas 167 a 254 e montar o PDF completo.
+- As páginas 167 a 254 foram traduzidas localmente. As tabelas das páginas 196, 236, 237 e 244 a 253 (exceto 248) são reconstruídas por linha durante a aplicação.
+- A versão final do livro está em `dist/traducao/UESRPG-PT-final.pdf`, com 255 páginas. Os PDFs e PNGs em `dist/` ficam fora do Git.
+- As páginas 200 a 254 e o sumário foram conferidos por imagens de contato; as tabelas de referência, após reconstrução, também foram renderizadas e conferidas individualmente. As páginas 167 a 199 e trechos anteriores foram conferidos durante cada etapa da tradução.
