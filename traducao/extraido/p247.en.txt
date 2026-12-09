@@ -1,0 +1,83 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 centro
+The caster picks a target with the Summoned trait that must make an
+
+@@ 6 par
+Sunder Binding
+
+@@ 7 par
+opposed Willpower test vs the caster with a 30 - (10 x SL) modifier or be sent back to the place from whence it came. This is also a Mysticism effect. Summons a construct with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Construct must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Construct gains the Bound trait and persists for 1 round, If the Construct wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Construct can test Willpower at the end of each round to maintain itself in Mundus. Keeping the Construct in line imposes [Spell Str] Mindlock on the caster. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned
+
+@@ 8 par
+Summon Construct
+
+@@ 9 centro
+trait and returns to their plane of origin.
+
+@@ 10 par
+Roll initiative for the Construct when it’s summoned, as it acts on its own Turn. If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait.
+
+@@ 11 par
+For each time the spell is bought, pick one spell profile from the table below and mark it on your sheet.
+
+@@ 12 par
+Note: Spell Strength depends on the construct summoned, which can be found in its profile on the page below. Summons a Daedra with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Daedra must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Daedra gains the Bound trait and persists for 1 round, If the Daedra wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Daedra can test Willpower at the end of each round to maintain itself in Mundus. Keeping the Daedra in line imposes [Spell Str] Mindlock on the caster. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and
+
+@@ 13 par
+Summon Daedra
+
+@@ 14 centro
+returns to their plane of origin.
+
+@@ 15 par
+Roll initiative for the Daedra when it’s summoned, as it acts on its own Turn. If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait.
+
+@@ 16 par
+For each time the spell is bought, pick one spell profile from the table below and mark it on your sheet.
+
+@@ 17 par
+Note: Spell Strength depends on the construct summoned, which can be found in its profile on the page below.
+
+@@ 18 centro
+1 x SL
+
+@@ 19 centro
+Upkeep,
+
+@@ 20 centro
+See Profile
+
+@@ 21 centro
+Mindlock(Spell
+
+@@ 22 centro
+Table
+
+@@ 23 centro
+Strength)
+
+@@ 24 centro
+Upkeep,
+
+@@ 25 centro
+See Profile
+
+@@ 26 centro
+Mindlock(Spell
+
+@@ 27 centro
+Table
+
+@@ 28 centro
+Strength)

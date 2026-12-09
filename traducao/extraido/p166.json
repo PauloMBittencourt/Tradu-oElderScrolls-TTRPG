@@ -1,0 +1,358 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    364.9360046386719,
+    116.00639343261719,
+    383.2239990234375
+   ]
+  ],
+  "en": "Spell Scrolls",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    381.9129943847656,
+    299.69207763671875,
+    395.8940124511719
+   ],
+   [
+    36.0,
+    394.9129943847656,
+    299.7947082519531,
+    408.8940124511719
+   ],
+   [
+    36.0,
+    407.9129943847656,
+    299.7337341308594,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    299.9013977050781,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    218.2677764892578,
+    447.8940124511719
+   ]
+  ],
+  "en": "Spell scrolls are another form of magic item that can be created with enchanting. Spell scrolls are a hybrid of the spellcasting and enchanting arts, allowing mages to store their spells in an easily accessible form: a scroll enchanted with magic runes that reproduce the effect of the spell when read.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    460.1109924316406,
+    82.79400634765625,
+    473.3219909667969
+   ],
+   [
+    36.0,
+    472.9129943847656,
+    299.4892578125,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    299.6618347167969,
+    499.8940124511719
+   ],
+   [
+    36.0,
+    498.9129943847656,
+    299.8658752441406,
+    512.8939819335938
+   ],
+   [
+    36.0,
+    511.9129943847656,
+    299.5788269042969,
+    525.8939819335938
+   ],
+   [
+    36.0,
+    524.9130249023438,
+    299.8460388183594,
+    538.8939819335938
+   ],
+   [
+    36.0,
+    537.9130249023438,
+    300.0000305175781,
+    551.8939819335938
+   ],
+   [
+    36.0,
+    550.9130249023438,
+    299.7348327636719,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    299.9798583984375,
+    577.8939819335938
+   ],
+   [
+    36.0,
+    576.9130249023438,
+    198.10699462890625,
+    590.8939819335938
+   ]
+  ],
+  "en": "**The Basics** Spell scrolls are single use items that a character can activate by using the Cast Magic action. This allows them to cast the stored spell at no magicka cost automatically: they count as having passed the casting test with a number of degrees of success equal to the {Binding Strength} of the scroll. This represents how effectively the magic of the spell was imprinted on the scroll. The scroll reproduces the effects of the spell exactly as decided by the creator, including whether or not the spell is overloaded or extended via upkeep (if applicable).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    603.1110229492188,
+    104.9359130859375,
+    616.322021484375
+   ],
+   [
+    36.0,
+    615.9130249023438,
+    299.7008056640625,
+    629.8939819335938
+   ],
+   [
+    36.0,
+    628.9130249023438,
+    299.76898193359375,
+    642.8939819335938
+   ],
+   [
+    36.0,
+    641.9130249023438,
+    299.46746826171875,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    84.59800720214844,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Learning Spells** A character can only create a spell scroll for a conventional or unconventional spell that they themselves know. Using a spell with a level higher than the character’s enchant skill rank can be difficult.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    368.9129943847656,
+    486.3779296875,
+    382.8940124511719
+   ]
+  ],
+  "en": "Follow these steps to create a spell scroll:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    394.3919982910156,
+    429.88800048828125,
+    408.3840026855469
+   ]
+  ],
+  "en": "Step 1: Gather Materials",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    407.9129943847656,
+    578.503173828125,
+    421.8940124511719
+   ],
+   [
+    315.0,
+    420.9129943847656,
+    462.63104248046875,
+    434.8940124511719
+   ]
+  ],
+  "en": "Creating a spell scroll consumes materials worth approximately 25 drakes and an hour long ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    446.3919982910156,
+    437.80804443359375,
+    460.3840026855469
+   ]
+  ],
+  "en": "Step 2: Create Spell Scroll",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    459.9129943847656,
+    578.7249755859375,
+    473.8940124511719
+   ],
+   [
+    315.0,
+    472.9129943847656,
+    578.7557373046875,
+    486.8940124511719
+   ],
+   [
+    315.0,
+    485.9129943847656,
+    578.72509765625,
+    499.8940124511719
+   ],
+   [
+    315.0,
+    498.9129943847656,
+    578.93408203125,
+    512.8939819335938
+   ],
+   [
+    315.0,
+    511.9129943847656,
+    578.909423828125,
+    525.8939819335938
+   ],
+   [
+    315.0,
+    524.9130249023438,
+    578.7021484375,
+    538.8939819335938
+   ],
+   [
+    315.0,
+    537.9130249023438,
+    578.8699340820312,
+    551.8939819335938
+   ],
+   [
+    315.0,
+    550.9130249023438,
+    578.589111328125,
+    564.8939819335938
+   ],
+   [
+    315.0,
+    563.9130249023438,
+    578.6123657226562,
+    577.8939819335938
+   ],
+   [
+    315.0,
+    576.9130249023438,
+    382.6280517578125,
+    590.8939819335938
+   ]
+  ],
+  "en": "The character picks one of the spells they know and makes an enchant skill test penalized by -10 for each level by which the spell level exceeds their enchant skill rank. They must pay the cost of the spell as if they had cast it, either from their own magicka pool or by subtracting the cost from the soul energy of a soul gem in their possession (this does not destroy the gem). The character must choose if they wish to overload the spell (use their Willpower bonus for the scroll’s effect) or extend the duration via upkeep, if applicable, and must pay the appropriate associated costs.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0,
+    602.3920288085938,
+    415.8479919433594,
+    616.3839721679688
+   ]
+  ],
+  "en": "Step 3: Finalize Scroll",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    615.9130249023438,
+    576.0001831054688,
+    629.8939819335938
+   ],
+   [
+    315.0,
+    628.9130249023438,
+    578.7230834960938,
+    642.8939819335938
+   ],
+   [
+    315.0,
+    641.9130249023438,
+    578.686279296875,
+    655.8939819335938
+   ],
+   [
+    315.0,
+    654.9130249023438,
+    576.0787963867188,
+    668.8939819335938
+   ]
+  ],
+  "en": "On success, the character creates the spell scroll. The binding strength of the enchantment is equal to the DoS of the Enchanting test. Write down the effects of the spell somewhere you can reference it, and add the scroll to the character’s gear list.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

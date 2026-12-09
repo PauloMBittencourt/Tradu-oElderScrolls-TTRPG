@@ -1,0 +1,71 @@
+@@ 1 titulo
+Alvo
+
+@@ 2 par
+**Direto; custo:** 4. Afeta um alvo a até 50 m. Se alterar sua mente ou o prejudicar, vira Ataque Direto.
+
+@@ 3 titulo
+Bola
+
+@@ 4 par
+**À distância, área (1 + Z m, esfera); custo:** 5 + Z. Afeta todos num raio de 1 + Z m de um ponto a até 100 m.
+
+@@ 5 titulo
+Feixe
+
+@@ 6 par
+**À distância, área (10 + 10 × Z m, feixe); custo:** 5 + Z. Afeta todos numa linha de 1 m de largura e 10 + 10 × Z m de comprimento, numa direção escolhida.
+
+@@ 7 titulo
+Corrente
+
+@@ 8 par
+**À distância (50 m); custo:** 5 + Z. Afeta um alvo a até 50 m e até Z alvos adicionais escolhidos, cada um a até 10 m do anterior.
+
+@@ 9 titulo
+Manto
+
+@@ 10 par
+**Manutenção; custo:** 4. Ao fim de cada turno do conjurador, afeta todos a até 1 m. A critério do Mestre, ignora o atributo Ataque.
+
+@@ 11 titulo
+Cone
+
+@@ 12 par
+**Área (3 + Z m, cone); custo:** 5 + Z. Afeta todos num cone de comprimento e largura iguais a 3 + Z m.
+
+@@ 13 titulo
+Pulso
+
+@@ 14 par
+**Área (1 + Z m, esfera); custo:** 4 + Z. Afeta todos num raio de 1 + Z m do conjurador.
+
+@@ 15 titulo
+Runa
+
+@@ 16 par
+**Custo:** 5 + Z. Cria uma runa de 1 m² numa superfície a até 1 m. Após 1 rodada, torna-se quase invisível (-20 para percebê-la pela visão). O conjurador escolhe uma ou mais condições de detonação; a runa persiste indefinidamente.
+
+@@ 17 item
+**Proximidade:** alguém se aproxima à distância definida.
+
+@@ 18 item
+**Tempo:** passa o período definido.
+
+@@ 19 item
+**Manual:** o conjurador a detona de qualquer distância com Conjurar Magia.
+
+@@ 20 par
+Ao detonar, afeta todos num raio de 1 + Z m. Conta como ataque em área e pode ser evitado se o alvo souber da runa. A critério do Mestre, ignora Ataque.
+
+@@ 21 titulo
+Tempestade
+
+@@ 22 par
+**Manutenção, área (1 + 3 × Z m, esfera), perde Sobrecarga; custo:** 5 + Z. Afeta todos num raio de 1 + 3 × Z m de um ponto a até 100 m. A zona persiste por 1 rodada e afeta quem a atravessar ou terminar o turno nela. A manutenção renova efeito e duração, sem mover a zona.
+
+@@ 23 titulo
+Muralha
+
+@@ 24 par
+**Manutenção, área (X, muralha); custo:** 5 + Z. Cria a até 100 m uma muralha de 1 m de largura e X = 1 + 2 × Z m de comprimento, na orientação escolhida. Afeta quem estiver nela. A zona persiste por 1 rodada e afeta quem entrar ou terminar o turno nela. A manutenção renova efeito e duração, sem mover a muralha.

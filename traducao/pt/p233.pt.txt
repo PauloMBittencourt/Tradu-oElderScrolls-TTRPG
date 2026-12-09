@@ -1,0 +1,29 @@
+@@ 1 par
+**Arma Sombria** *Molda sombras numa arma terrível.* **Custo:** 100 XP **Dificuldade:** -10 − (5 × X) **Efeito (Ação Secundária):** escolha duração X e tipo de arma. Invoque-a com material penumbral descrito abaixo. Se sair de seu alcance, desaparece; pode dispensá-la à vontade. Dura X minutos ou até a morte do invocador. Sempre conta como parte de seu Estilo de Combate.
+
+@@ 2 par
+Material penumbral concede +3 de bônus de material. Ao resolver Cortante, Fendente ou Esmagamento, use o IC do poder no lugar do bônus de Força. O dano extra dessas qualidades e do material é dano de Sombra.
+
+@@ 3 par
+**Invocar Horror Sombrio** *Traz à tona uma criatura nascida das forças que moldam as sombras.* **Custo:** 75 XP **Dificuldade:** +0 **Efeito (Ação Primária):** um Horror Sombrio (p. 238) surge a até 5 m com o traço Invocado. Obedece enquanto estiver neste plano. Dura 1 minuto ou até a morte do invocador.
+
+@@ 4 par
+O Horror testa Vontade contra o conjurador. Se este vencer, ele ganha Vinculado; se o Horror vencer, não fica vinculado. O conjurador recebe +5 × IC no teste resistido. Mantê-lo sob controle impõe Bloqueio Mental (3).
+
+@@ 5 par
+Alternativamente, o personagem pode soltá-lo sem vínculo; então ele desobedece e é hostil a todos.
+
+@@ 6 par
+**Torcer a Fortuna** *As sombras sabotam sutilmente cada ação do alvo.* **Custo:** 50 XP **Dificuldade:** +10 **Efeito (Ação Secundária):** escolha um alvo a até 20 × IC metros. Se ele perder o teste resistido, sofre azar por IC rodadas, tropeçando e cometendo erros. O Mestre define os efeitos exatos.
+
+@@ 7 titulo
+Rituais de Congruência
+
+@@ 8 par
+Só podem ser usados depois de aprendidos. Quem tem IC de pelo menos 1 pode aprendê-los com XP. Embora mágicos, não contam como rituais para outros efeitos.
+
+@@ 9 par
+Cada ritual tem dificuldade básica, aplicada além do modificador pelo IC comprometido.
+
+@@ 10 par
+**Vincular Arma Sombria (30 minutos)** *Transforma uma arma física num instrumento sombrio ligado à sombra de alguém.* **Custo:** 75 XP **Dificuldade:** -30 **Efeito:** escolha uma arma física, não invocada, e o próprio personagem ou uma criatura voluntária. A arma mergulha na sombra do alvo e deixa de existir fisicamente. Ele pode invocá-la ou dispensá-la à vontade como Ação Livre. Ao ser invocada, mantém perfil, modificações e encantamentos; o dano das qualidades e do bônus de material vira dano de Sombra. Cada personagem só pode manter uma arma vinculada assim; uma nova substitui e destrói a anterior.

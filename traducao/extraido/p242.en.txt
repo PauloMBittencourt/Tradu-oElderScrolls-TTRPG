@@ -1,0 +1,74 @@
+@@ 1 titulo
+Spell Making Reference
+
+@@ 2 par
+The reference materials in this section are for players to use to create their own spells. See Unconventional Spells (page 145) for more details on spell creation.
+
+@@ 3 titulo
+Spell Attributes
+
+@@ 4 par
+Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The rules for spell attributes apply to all types of spells but are included in this section for convenience:
+
+@@ 5 item
+**Attack:** Using this effect is considered an Attack for the purposes of determining Attacks per round. Requires a Primary Cast Magic action to cast.
+
+@@ 6 item
+**Instant:** This spell can be cast using a Secondary Action, permitting the caster to either cast the spell on their Turn or as a Reaction outside of their Turn.
+
+@@ 7 item
+**Potion:** A potion can be created with this spell effect.
+
+@@ 8 item
+**Toxin:** A toxin can be created with this spell effect.
+
+@@ 9 item
+**Upkeep:** The caster can, as a Free Action, refresh the effect (including any required tests or rolls, not including the casting test, using the original target(s)) and duration of this spell when it ends by paying the original cost that they paid for the spell as long as the requirements for the spell (like range) are still met. If the spell has no listed duration, then the character cannot upkeep the spell if they have cast a different spell since the original cast. If a spell has the Attack attribute, then upkeeping the spell counts toward the maximum attacks per round limit.
+
+@@ 10 item
+**Overload:** The caster benefits from an extra effect (as specified) if not restraining this spell.
+
+@@ 11 item
+**Reinforce:** By default, spells with this attribute have no extra effects. When a character takes the Mage Guard and the Arcane Defender talents, they benefit from a bonus to the spell effect if not restraining the spell.
+
+@@ 12 item
+**Ranged (range):** Spell can affect a target within the listed range.
+
+@@ 13 item
+**Melee (range):** Spell counts as melee with the listed range. Does not provoke attacks of opportunity.
+
+@@ 14 item
+**Direct:** This spell has a target or targets. Spells with this attribute cannot do damage and cannot be defended against by normal means.
+
+@@ 15 item
+**AoE (range, form):** This spell counts as a ranged area of effect of the given form/radius.
+
+@@ 16 item
+**Mindlock (X):** Reduces the caster’s max AP by X to a minimum of zero.
+
+@@ 17 item
+**[Variation]:** This spell has multiple variations, each corresponding to one of the listed items. Each variation is its own spell that must be learned separately.
+
+@@ 18 titulo
+Spell Forms
+
+@@ 19 par
+This page contains a list of spell forms. A {Form} is the “shape” of the spell. Some spells are cast across wide areas (like a fireball, which uses the “ball” form) while others are cast only on the caster themselves (the “self” form). Most spell form have a base cost associated with them and a single parameter (which is represented by the variable Z) to determine their “size.” **Many also have attributes associated with them: these are imparted to the final spell.**
+
+@@ 20 titulo
+Self
+
+@@ 21 par
+**Potion Cost:** 1 Affects the caster.
+
+@@ 22 titulo
+Touch
+
+@@ 23 par
+**Ranged (1m) Cost:** 1 Affects a single target character within 1m of the caster.
+
+@@ 24 titulo
+Bolt
+
+@@ 25 par
+**Ranged (100m) Cost:** 2 Affects a single target character within 100m of the caster.

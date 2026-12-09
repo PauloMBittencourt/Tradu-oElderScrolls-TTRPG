@@ -1,0 +1,110 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str]**
+
+@@ 13 celula
+**Level:**
+
+@@ 14 celula
+**Cost:**
+
+@@ 15 celula
+**[Spell Str]**
+
+@@ 16 celula
+**Level:**
+
+@@ 17 celula
+**Cost:**
+
+@@ 18 celula
+**[Spell Str]**
+
+@@ 19 titulo
+Slowfall
+
+@@ 20 par
+*“Maybe you did not watch your step. Maybe you got carried away with your levitation spells. Keep this handy so you have time to rectify your mistake before you splatter all over the ground.”* **Upkeep, Instant**
+
+@@ 21 par
+The next time the caster falls within 1 minute they may ignore up to the first [Spell Strength] meters when calculating their distance for fall damage.
+
+@@ 22 titulo
+[Type] Armor
+
+@@ 23 par
+*“If you know ahead of time what sort of energies your enemies will use against you, this spell proves to be invaluable protection.”* **Upkeep, Reinforce, Instant, [Fire, Frost, Shock, Poison]**
+
+@@ 24 par
+Caster gains [Spell Strength] [Type] AR to all hit locations for 1 minute. This spell only stacks with physical armor.
+
+@@ 25 titulo
+[Type] Shield
+
+@@ 26 par
+*“Use this in conjunction with the appropriate armor spell and laugh in the face of that cocky Pyromancer as your very flesh takes on properties of the fire that they themselves wield.”* **Upkeep, Reinforce, Instant, [Fire, Frost, Shock, Poison]**
+
+@@ 27 par
+Target character within 50m of the caster gains a magical barrier with [Spell Strength] HP that envelopes them and protects against [Type] damage for 1 round. Any damage the caster takes from this damage type reduces the barrier’s HP first.
+
+@@ 28 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.
+
+@@ 29 titulo
+Water Breathing
+
+@@ 30 par
+*“Ah, the spell made infamous by ‘Breathing Water’. Please test your mastery of this spell in a wash basin at your local mages guild before you go pearl diving in the ocean.”* **Upkeep, Instant**
+
+@@ 31 par
+The character can breathe water as if it were air for [Spell Strength] minutes.
+
+@@ 32 titulo
+Water Walking
+
+@@ 33 par
+*“It’s so calming to walk along the surface of Lake Rumare early in the morning on my way back to the university.*” **Upkeep, Instant**
+
+@@ 34 par
+The character can walk on water as if it were land for [Spell Strength] minutes.
+
+@@ 35 titulo
+Ward
+
+@@ 36 par
+*“Another reliable method to reduce all the hard work an enemy puts into killing you to nothing.”* **Reinforce, Instant, Ward is also a Restoration spell**
+
+@@ 37 par
+May be cast as a reaction to an attack in place of the character’s normal defense and does not provoke Attacks of Opportunity. Caster generates a magical ward that acts as a shield for all damage, gaining [Spell Strength] Magical and Physical BR. Power Block is incompatible with this shield.

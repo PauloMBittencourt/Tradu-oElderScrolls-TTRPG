@@ -1,0 +1,20 @@
+Tremores violentos impõem −10 em testes baseados em Agilidade.
+Os olhos ficam vermelhos e turvos; −10 em testes de Observar.
+A pele se estica sobre os ossos e fica ressequida; o máximo de PVg diminui em 1.
+Uma sonolência extrema causa 1 nível de Fadiga até a sede de dor ser saciada.
+Tiques perturbadores impõem −10 em testes baseados em Personalidade.
+Os músculos se atrofiam; −10 em testes baseados em Força.
+Feridas dolorosas surgem na pele; recebe Sangrando (1) sempre que sofrer dano.
+A constituição enfraquece; −10 em testes de Resistência, exceto para evitar a morte.
+Os olhos ficam sensíveis à luz; −10 em testes visuais ao sol ou sob tochas fortes.
+Torna-se antissocial e retraído; −20 em Comando, Comércio e Persuasão.
+Adoece: testa Resistência uma vez ao dia, a critério do Mestre. Se falhar, vomita por 1d4 rodadas e recebe 1 nível de Fadiga.
+Sente o corpo pesado e aumenta a Carga em 1 nível.
+Fica lento e reduz a Velocidade pela metade.
+Os dedos tremem; −20 em Subterfúgio, Profissão pertinente (inclusive Medicina) e conjuração com gestos.
+Não consegue se concentrar; −10 em testes de Percepção.
+Pústulas negras surgem; sofre uma Doença Comum aleatória.
+Tocado por Oblivion, fica mórbido e fanático: −20 em Personalidade, mas +10 em Conjuração, Magia da Carne e Profissão [Medicina].
+Uma imagem da própria feiura o assombra; causa Pânico +0 em quem vir seu rosto descoberto, até aliados e amigos.
+A ansiedade impõe −20 em testes baseados em Vontade.
+O vício impõe −20 em testes de Inteligência.

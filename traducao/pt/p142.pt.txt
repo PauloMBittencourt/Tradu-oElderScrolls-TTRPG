@@ -1,0 +1,155 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+Ínf.
+
+@@ 5 celula
+Mín.
+
+@@ 6 celula
+Peq.
+
+@@ 7 celula
+Padr.
+
+@@ 8 celula
+Grd.
+
+@@ 9 celula
+Enor.
+
+@@ 10 celula
+Mac.
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 celula
+**Nível:**
+
+@@ 18 celula
+**Custo:**
+
+@@ 19 celula
+**[Força]**
+
+@@ 20 celula
+**Nível:**
+
+@@ 21 celula
+**Nível:**
+
+@@ 22 celula
+**Custo:**
+
+@@ 23 celula
+**[Força]**
+
+@@ 24 titulo
+Necromancia
+
+@@ 25 par
+Necromancia é a arte sombria da magia da morte: erguer os mortos e criar monstruosidades mortas-vivas. Alimenta-se de magia negra e dos vivos, oferecendo um atalho tentador ao poder para os magos menos escrupulosos de Tamriel.
+
+@@ 26 titulo
+Reanimação
+
+@@ 27 par
+*Comum entre necromantes, este feitiço dá temporariamente uma falsa vida a um cadáver para que os sirva.* **Manutenção, Direto, Elo Mental (1)**
+
+@@ 28 par
+*(Ínf. = Ínfimo; Mín. = Mínimo; Peq. = Pequeno; Padr. = Padrão; Grd. = Grande; Enor. = Enorme; Mac. = Maciço.)*
+
+@@ 29 par
+Um cadáver de tamanho [Força do Feitiço] é reanimado por 1 minuto, usando o perfil que tinha em vida. Ele faz imediatamente um teste de Vontade resistido pelo do conjurador. Se o conjurador vencer, recebe o Traço Vinculado. Se o cadáver vencer, é reanimado sem ficar Vinculado.
+
+@@ 30 par
+O alvo é reanimado com PV, Pontos de Estamina, Pontos de Ação e Magicka completos, além de todos os usos de habilidades limitadas.
+
+@@ 31 par
+O corpo recebe o espírito de um daedra menor, sem consciência, alma ou lembranças da pessoa morta, exceto perícias, talentos, traços e feitiços. Não conserva poderes raciais.
+
+@@ 32 par
+Quando a criatura reanimada morrer novamente ou o feitiço terminar por falta de Manutenção ou qualquer outro motivo, ela vira cinzas e não pode ser reanimada.
+
+@@ 33 titulo
+Invocar Fantasma
+
+@@ 34 par
+*Uma invocação simples que vincula um espírito à vontade do necromante.* **Manutenção, Elo Mental (1)**
+
+@@ 35 par
+*([Força do Feitiço] 1 invoca um Fantasma; 2 invoca um Fantasma Ancestral.)*
+
+@@ 36 par
+O conjurador invoca um Fantasma ou Fantasma Ancestral em Mundus por 1 rodada. Ambos fazem um teste de Vontade resistido; se o conjurador vencer, o Fantasma recebe o Traço Vinculado pela duração.
+
+@@ 37 titulo
+Invocar Aparição
+
+@@ 38 par
+*Uma invocação simples que vincula um espírito à vontade do necromante.* **Manutenção, Elo Mental (2)**
+
+@@ 39 par
+*([Força do Feitiço] 1 invoca uma Aparição; 2 invoca uma Aparição Sombria.)*
+
+@@ 40 par
+O conjurador invoca uma Aparição ou Aparição Sombria em Mundus por 1 rodada. Ambos fazem um teste de Vontade resistido; se o conjurador vencer, a Aparição recebe o Traço Vinculado pela duração.
+
+@@ 41 titulo
+Restauração
+
+@@ 42 par
+A escola de Restauração aprimora e recupera as capacidades e o corpo de um alvo. Também contém efeitos específicos contra mortos-vivos.
+
+@@ 43 titulo
+Curar Doença
+
+@@ 44 par
+*“Uma doença pode arruinar uma viagem. Detenha-a e siga seu caminho.”* **Instantâneo**
+
+@@ 45 par
+O conjurador remove de si a condição Doente [Força do Feitiço]. [Força do Feitiço] 1 = Comum; 2 = Mágica.
+
+@@ 46 titulo
+Curar Paralisia
+
+@@ 47 par
+*“As primeiras versões, paradoxalmente, só podiam ser lançadas em si mesmo. Como lançá-las quando são mais necessárias?”* **Direto, Instantâneo**
+
+@@ 48 centro
+**Custo:** 9
+
+@@ 49 par
+Remove a condição Paralisado de um personagem a até 1 m.
+
+@@ 50 titulo
+Toque Curativo
+
+@@ 51 par
+*“Algumas doenças exigem contato direto. Elimine as infecções e mantenha todos saudáveis.”* **Direto, Instantâneo**
+
+@@ 52 par
+Remove a condição Doente [Força do Feitiço] de um personagem a até 1 m. [Força do Feitiço] 1 = Comum; 2 = Mágica.

@@ -1,0 +1,496 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    96.4668960571289,
+    76.86001586914062
+   ]
+  ],
+  "en": "Rituals",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    95.91300201416016,
+    299.298828125,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.4481506347656,
+    122.89399719238281
+   ],
+   [
+    36.222198486328125,
+    121.91300201416016,
+    299.4379577636719,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    87.78140258789062,
+    148.8939971923828
+   ]
+  ],
+  "en": "Ritual magic is a hybrid of the other forms of magic combining elements of spellcasting, enchanting, and alchemy into extended rituals that require preparation and can achieve extremely powerful effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    160.91299438476562,
+    299.2875671386719,
+    174.8939971923828
+   ],
+   [
+    36.222198486328125,
+    173.91299438476562,
+    299.4241027832031,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.3034362792969,
+    200.8939971923828
+   ],
+   [
+    36.25630187988281,
+    199.91299438476562,
+    299.1551513671875,
+    213.8939971923828
+   ],
+   [
+    36.26729965209961,
+    212.91299438476562,
+    299.9347839355469,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    173.16119384765625,
+    239.8939971923828
+   ]
+  ],
+  "en": "Rituals require a source of magicka, which is used to pay the ritual’s cost, and require the character to prepare for a certain amount of time. The purpose of the ritual is to amplify the power of the source of magicka chosen. Because characters are harnessing so much energy, there is always a potential for danger if the character errs in the ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    251.91299438476562,
+    301.5705261230469,
+    265.8940124511719
+   ],
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.89898681640625,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    299.1871032714844,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.4438781738281,
+    304.8940124511719
+   ],
+   [
+    36.25630187988281,
+    303.9129943847656,
+    120.38322448730469,
+    317.8940124511719
+   ]
+  ],
+  "en": "Rituals require specific steps and have unique magical effects. They represent more obscure forms of magic, often known only to a few. Each one must be learned independently and has its own steps that must be taken, costs that must be paid, and penalties for failure.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    329.9129943847656,
+    299.1744689941406,
+    343.8940124511719
+   ],
+   [
+    36.0901985168457,
+    342.9129943847656,
+    299.1211242675781,
+    356.8940124511719
+   ],
+   [
+    36.4994010925293,
+    356.1109924316406,
+    298.65625,
+    369.3219909667969
+   ],
+   [
+    36.521400451660156,
+    368.9129943847656,
+    299.71856689453125,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    299.0415954589844,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    301.56280517578125,
+    408.8940124511719
+   ],
+   [
+    35.91419982910156,
+    407.9129943847656,
+    299.1022033691406,
+    421.8940124511719
+   ],
+   [
+    36.45539855957031,
+    420.9129943847656,
+    107.30530548095703,
+    434.8940124511719
+   ]
+  ],
+  "en": "Because rituals represent obscure, specialized forms of magic, the GM should not allow just any character to learn them. **Learning a ritual costs 25 XP and the character must have some means of learning the ritual (such as a book or a teacher)**. Not every character should be allowed to learn every ritual (GM’s discretion). Below are a few of the many such rituals that exist. Players and GMs are encouraged to collaborate in order to create their own.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    65.93599700927734,
+    435.74493408203125,
+    84.2239990234375
+   ]
+  ],
+  "en": "Ritual Spellcasting",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    82.91300201416016,
+    580.3836669921875,
+    96.89399719238281
+   ],
+   [
+    314.5072021484375,
+    95.91300201416016,
+    578.14111328125,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    533.3170776367188,
+    122.89399719238281
+   ]
+  ],
+  "en": "Ritual spellcasting is a means of utilizing rituals to power a spell. A character can perform a ritual in order to utilize alternative magicka sources to power a particularly costly spell.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    134.39199829101562,
+    474.623779296875,
+    148.38400268554688
+   ]
+  ],
+  "en": "Magicka Source and Ritual Focus",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    147.91299438476562,
+    580.5126953125,
+    161.8939971923828
+   ],
+   [
+    315.1122131347656,
+    160.91299438476562,
+    581.2119750976562,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.7670288085938,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.3258056640625,
+    200.8939971923828
+   ],
+   [
+    315.25628662109375,
+    199.91299438476562,
+    578.2005615234375,
+    213.8939971923828
+   ],
+   [
+    315.25628662109375,
+    212.91299438476562,
+    520.0433349609375,
+    226.8939971923828
+   ]
+  ],
+  "en": "The character must choose a source of magicka to fuel the spell. Characters may use their own magicka reserves, a unit of alchem- ical ingredients, a filled soul gem, or any combination of any number of the above. If multiple characters are cooperating to perform a ritual, they can combine their magicka pools for the purposes of paying the magicka cost of the spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    238.91299438476562,
+    580.5523681640625,
+    252.8939971923828
+   ],
+   [
+    315.0076904296875,
+    251.91299438476562,
+    578.12451171875,
+    265.8940124511719
+   ],
+   [
+    315.24420166015625,
+    264.9129943847656,
+    577.9756469726562,
+    278.8940124511719
+   ],
+   [
+    315.24530029296875,
+    277.9129943847656,
+    578.3798828125,
+    291.8940124511719
+   ],
+   [
+    315.4664001464844,
+    290.9129943847656,
+    578.054931640625,
+    304.8940124511719
+   ],
+   [
+    315.0076904296875,
+    303.9129943847656,
+    578.2906494140625,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.60791015625,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.6272583007812,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    509.4250793457031,
+    356.8940124511719
+   ]
+  ],
+  "en": "Additionally, each ritual requires a ritual focus. This is an item, which can differ from ritual to ritual, that focuses and amplifies the magic forces involved in the ritual. The nature of this item is left to the GM (though they should feel free to pass this decision off to the player performing the ritual), but it should be in some way thematically related to the ritual being performed. This can be anything from a human heart to an ornate tattoo created on the body of the character performing the ritual. The only limit is the imagination of the GM and the players.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    368.3919982910156,
+    383.7863464355469,
+    382.3840026855469
+   ]
+  ],
+  "en": "Resolve Ritual",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    381.9129943847656,
+    580.2432861328125,
+    395.8940124511719
+   ],
+   [
+    314.9361877441406,
+    394.9129943847656,
+    578.6762084960938,
+    408.8940124511719
+   ],
+   [
+    315.4664001464844,
+    407.9129943847656,
+    578.6417846679688,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    578.078369140625,
+    434.8940124511719
+   ],
+   [
+    315.4169006347656,
+    433.9129943847656,
+    578.4646606445312,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    575.9301147460938,
+    460.8940124511719
+   ]
+  ],
+  "en": "The magicka cost must be paid from the chosen magicka source. If the character is using their own magicka reserves, simply deduct the cost as you would for a spell. If the character is using a soul gem, deduct the cost from its soul energy and destroy the gem. If the character is using alchemical ingredients, deduct the cost from the ingredient pool and destroy the ingredients.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    472.9129943847656,
+    578.1871337890625,
+    486.8940124511719
+   ],
+   [
+    315.2771911621094,
+    485.9129943847656,
+    578.7627563476562,
+    499.8940124511719
+   ],
+   [
+    315.25628662109375,
+    498.9129943847656,
+    577.6690063476562,
+    512.8939819335938
+   ]
+  ],
+  "en": "If the cost would reduce the magicka in the magicka source to below zero, then the casting fails automatically. If the character passed their casting test, the spell is resolved as it normally would.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    524.9130249023438,
+    578.2137451171875,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.3262329101562,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.2725219726562,
+    564.8939819335938
+   ],
+   [
+    315.2991943359375,
+    563.9130249023438,
+    578.38623046875,
+    577.8939819335938
+   ],
+   [
+    314.8174133300781,
+    576.9130249023438,
+    437.7959899902344,
+    590.8939819335938
+   ]
+  ],
+  "en": "If the character failed their casting test, the spell is not cast and the ritual has backfired. Roll on the backfire table corresponding to the school of the spell and add one to the resulting roll for each degree of failure. Rules for backfires can be found in Magical Mishaps (page 156).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ }
+]

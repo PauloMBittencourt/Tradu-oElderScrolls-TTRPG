@@ -1,0 +1,778 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    56.391998291015625,
+    124.83521270751953,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 5: Round End",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    69.91300201416016,
+    299.25067138671875,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.2154235839844,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.16839599609375,
+    109.89399719238281
+   ],
+   [
+    36.222198486328125,
+    108.91300201416016,
+    110.62510681152344,
+    122.89399719238281
+   ]
+  ],
+  "en": "Once all characters have had a Turn, the round is over, regardless of the amount of AP any characters have remaining. Any effects or Conditions that specify a duration of “until the end of the round” end now.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    134.39199829101562,
+    147.8272247314453,
+    148.38400268554688
+   ]
+  ],
+  "en": "Step 6: Encounter Ends",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    147.91299438476562,
+    299.7271728515625,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    276.13983154296875,
+    174.8939971923828
+   ]
+  ],
+  "en": "Repeat steps 4 and 5 until the combat is finished or the event that triggered the switch into structured time is resolved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    186.39199829101562,
+    120.74739074707031,
+    200.38400268554688
+   ]
+  ],
+  "en": "Mapping Combat",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    199.91299438476562,
+    299.265625,
+    213.8939971923828
+   ],
+   [
+    36.277198791503906,
+    212.91299438476562,
+    299.21771240234375,
+    226.8939971923828
+   ],
+   [
+    36.515899658203125,
+    226.11099243164062,
+    301.43896484375,
+    239.32200622558594
+   ],
+   [
+    35.81740188598633,
+    238.91299438476562,
+    299.1661682128906,
+    252.8939971923828
+   ],
+   [
+    36.416900634765625,
+    251.91299438476562,
+    261.38555908203125,
+    265.8940124511719
+   ]
+  ],
+  "en": "This chapter assumes players are using some sort of grid or battle map to track the positions of characters. **For ease of use, each grid square in such a system should represent a square meter.** More details on using a combat grid, or advice for playing the game without one, can be found later in this chapter.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    277.3919982910156,
+    97.09380340576172,
+    291.3840026855469
+   ]
+  ],
+  "en": "Action Types",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    290.9129943847656,
+    299.4605407714844,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.74774169921875,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    299.13250732421875,
+    330.8940124511719
+   ],
+   [
+    36.37620162963867,
+    330.1109924316406,
+    295.498779296875,
+    343.3219909667969
+   ]
+  ],
+  "en": "{Actions} represent all the things that a character can do during an encounter. The maximum number of times that a character can act during a round is determined by their max AP. **All non-free actions cost at least 1 AP unless otherwise stated.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    355.9129943847656,
+    299.42327880859375,
+    369.8940124511719
+   ],
+   [
+    35.410400390625,
+    368.9129943847656,
+    299.9002380371094,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.2435607910156,
+    395.8940124511719
+   ],
+   [
+    35.7953987121582,
+    394.9129943847656,
+    299.0602722167969,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    298.48114013671875,
+    421.8940124511719
+   ]
+  ],
+  "en": "{Primary Actions} can only be taken during the character’s own Turn. They are dedicated combat actions where the character is the instigator, and a character may take any number. An {extended action} is an Action that requires the use of more than one AP, which can cause it to require more than one Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    433.9129943847656,
+    299.1772766113281,
+    447.8940124511719
+   ],
+   [
+    36.466400146484375,
+    446.9129943847656,
+    298.981689453125,
+    460.8940124511719
+   ],
+   [
+    36.24530029296875,
+    459.9129943847656,
+    299.6843566894531,
+    473.8940124511719
+   ],
+   [
+    36.222198486328125,
+    472.9129943847656,
+    299.29083251953125,
+    486.8940124511719
+   ],
+   [
+    36.466400146484375,
+    485.9129943847656,
+    128.66842651367188,
+    499.8940124511719
+   ]
+  ],
+  "en": "{Secondary Actions} can only be taken during the character’s own Turn **or** as reactions. They are combat actions that require less dedication from the character and can be taken somewhat reactively to battlefield circumstances. A character may take any number of these.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    511.9129943847656,
+    299.83538818359375,
+    525.8939819335938
+   ],
+   [
+    36.45539855957031,
+    524.9130249023438,
+    301.3655090332031,
+    538.8939819335938
+   ],
+   [
+    36.0901985168457,
+    537.9130249023438,
+    301.45208740234375,
+    551.8939819335938
+   ],
+   [
+    36.277198791503906,
+    550.9130249023438,
+    299.1833190917969,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    298.7100524902344,
+    577.8939819335938
+   ]
+  ],
+  "en": "{Reactions} are actions that are taken to counter or resist other characters’ actions or other events that the character is aware of. Only one reaction attempt is permitted for each threat or event, but any number of reactions may be made per round (provided that the character has Action Points left for that round to spend).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    589.9130249023438,
+    299.538818359375,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.389404296875,
+    616.8939819335938
+   ],
+   [
+    36.26729965209961,
+    615.9130249023438,
+    298.9839782714844,
+    629.8939819335938
+   ],
+   [
+    36.145198822021484,
+    628.9130249023438,
+    299.2567443847656,
+    642.8939819335938
+   ],
+   [
+    36.45539855957031,
+    641.9130249023438,
+    299.7647705078125,
+    655.8939819335938
+   ],
+   [
+    36.299198150634766,
+    654.9130249023438,
+    264.2499084472656,
+    668.8939819335938
+   ]
+  ],
+  "en": "{Special Actions} are a unique class of actions that are often taken when a character has gained Advantage in combat and has included the chosen Special Action in their Combat Style’s Special Advantages (page 69). Otherwise, Special Actions can be either primary/secondary actions or reactions, and they follow all the normal rules for an Action of their type.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    680.9130249023438,
+    299.5577087402344,
+    694.8939819335938
+   ],
+   [
+    36.222198486328125,
+    693.9130249023438,
+    300.0474548339844,
+    707.8939819335938
+   ],
+   [
+    36.543399810791016,
+    706.9130249023438,
+    299.17193603515625,
+    720.8939819335938
+   ],
+   [
+    36.24420166015625,
+    719.9130249023438,
+    96.81021118164062,
+    733.8939819335938
+   ]
+  ],
+  "en": "{Free Actions} can be taken at any time during the combat round and cost no Action Points to activate; though the GM should keep in mind what is reasonable for a character to achieve in six seconds.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    56.391998291015625,
+    419.4981689453125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Multiple Action Turns",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    69.91300201416016,
+    578.6409301757812,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.2147827148438,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.2213134765625,
+    109.89399719238281
+   ],
+   [
+    315.0076904296875,
+    108.91300201416016,
+    578.2056274414062,
+    122.89399719238281
+   ],
+   [
+    315.3222961425781,
+    122.11100006103516,
+    580.792236328125,
+    135.32200622558594
+   ],
+   [
+    315.3761901855469,
+    135.11099243164062,
+    577.92333984375,
+    148.32200622558594
+   ],
+   [
+    315.4993896484375,
+    148.11099243164062,
+    422.8571472167969,
+    161.32200622558594
+   ]
+  ],
+  "en": "Because characters can take multiple primary or secondary actions on their Turn, it is possible that characters can use up all of their AP to create some interesting action combinations when their Turn arises. **When declaring multiple actions on their Turn, the character must declare them individually, resolving other character’s reactions first before declaring and resolving any more.**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    169.93600463867188,
+    420.3384704589844,
+    188.2239990234375
+   ]
+  ],
+  "en": "Primary Actions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    186.91299438476562,
+    578.1334838867188,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    580.684326171875,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    377.547119140625,
+    226.8939971923828
+   ]
+  ],
+  "en": "The following primary actions are all actions that can only be taken during a character’s own Turn. Unless otherwise noted, they cost 1 AP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.55120849609375,
+    239.11099243164062,
+    343.7561950683594,
+    252.32200622558594
+   ],
+   [
+    313.95831298828125,
+    251.91299438476562,
+    580.3624267578125,
+    265.8940124511719
+   ],
+   [
+    314.55120849609375,
+    265.1109924316406,
+    578.3042602539062,
+    278.3219909667969
+   ],
+   [
+    315.4993896484375,
+    277.9129943847656,
+    578.27685546875,
+    291.8940124511719
+   ],
+   [
+    315.4664001464844,
+    290.9129943847656,
+    578.7992553710938,
+    304.8940124511719
+   ],
+   [
+    315.4554138183594,
+    303.9129943847656,
+    578.7076416015625,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    397.6122131347656,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Attack** The character can make an attack with a melee or ranged weapon. **A character may make no more than two total attacks in a single round.** When attacking they can use one of three optional variations of this action. A player must declare if their character is choosing one of these variations before the attack test has been made.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    342.9129943847656,
+    577.7774047851562,
+    356.8940124511719
+   ],
+   [
+    334.3113098144531,
+    355.9129943847656,
+    578.2886352539062,
+    369.8940124511719
+   ],
+   [
+    334.089111328125,
+    368.9129943847656,
+    447.55303955078125,
+    382.8940124511719
+   ]
+  ],
+  "en": "**All Out Attack (melee only):** The character makes a melee attack with a +20 bonus by spending an additional AP. This is not an Extended Action.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    578.76806640625,
+    395.8940124511719
+   ],
+   [
+    334.3113098144531,
+    394.9129943847656,
+    578.9519653320312,
+    408.8940124511719
+   ],
+   [
+    334.0340881347656,
+    407.9129943847656,
+    578.4266967773438,
+    421.8940124511719
+   ],
+   [
+    334.089111328125,
+    420.9129943847656,
+    578.2061157226562,
+    434.8940124511719
+   ],
+   [
+    334.089111328125,
+    433.9129943847656,
+    578.4326782226562,
+    447.8940124511719
+   ],
+   [
+    334.089111328125,
+    446.9129943847656,
+    580.4741821289062,
+    460.8940124511719
+   ],
+   [
+    333.7701110839844,
+    459.9129943847656,
+    577.7396850585938,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Coup de Grâce:** The character makes a killing blow against a helpless target. A helpless target is one who is either unconscious, both restrained *and* prone, or otherwise physically incapable of defending themselves. The GM may rule that certain characters cannot be killed in this way depending on the circumstances. This kills the target outright. For unarmed Coup de Grâce, refer to the Grappling rules.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    472.9129943847656,
+    578.1605224609375,
+    486.8940124511719
+   ],
+   [
+    334.089111328125,
+    485.9129943847656,
+    578.7832641601562,
+    499.8940124511719
+   ],
+   [
+    334.3113098144531,
+    498.9129943847656,
+    580.2259521484375,
+    512.8939819335938
+   ],
+   [
+    334.089111328125,
+    511.9129943847656,
+    578.6638793945312,
+    525.8939819335938
+   ],
+   [
+    334.3113098144531,
+    524.9130249023438,
+    577.773681640625,
+    538.8939819335938
+   ],
+   [
+    315.0682067871094,
+    538.1110229492188,
+    361.4441833496094,
+    551.322021484375
+   ],
+   [
+    313.95831298828125,
+    550.9130249023438,
+    577.309326171875,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.3528442382812,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.92626953125,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    577.468505859375,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Precision Strike:** A character attempting a precision strike is aiming to hit a particular part of their opponent’s body and thus suffers a -20 penalty on the attack test. If successful, the character may choose the hit location of that attack in addition to resolving any other effects the attack would have. **Disengage** The character can use this action to retreat from combat with an enemy. If they move out of an enemy’s engagement range during this Turn then the attack of opportunity reaction or other delayed actions/reactions, may not be taken against them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    616.1110229492188,
+    365.32720947265625,
+    629.322021484375
+   ],
+   [
+    313.95831298828125,
+    628.9130249023438,
+    578.5744018554688,
+    642.8939819335938
+   ],
+   [
+    315.54339599609375,
+    641.9130249023438,
+    578.592041015625,
+    655.8939819335938
+   ],
+   [
+    315.48291015625,
+    655.1110229492188,
+    578.5258178710938,
+    668.322021484375
+   ],
+   [
+    315.34320068359375,
+    668.1110229492188,
+    558.6818237304688,
+    681.322021484375
+   ]
+  ],
+  "en": "**Cast Magic** The character casts a spell that they know using the rules for spellcasting found in Chapter 6: Magic (page 125). **This may be used to cast spells that count as attacks, but a character may make no more than two attacks in a single round.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    694.1110229492188,
+    365.34918212890625,
+    707.322021484375
+   ],
+   [
+    313.95831298828125,
+    706.9130249023438,
+    578.8421020507812,
+    720.8939819335938
+   ],
+   [
+    315.0076904296875,
+    719.9130249023438,
+    578.4843139648438,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Delay Turn** The character declares a set of circumstances in which they will act. The character then skips their Turn without spending",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

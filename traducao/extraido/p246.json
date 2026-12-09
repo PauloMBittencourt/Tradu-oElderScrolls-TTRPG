@@ -1,0 +1,652 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.84519958496094,
+    242.25987243652344,
+    91.27519989013672,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    265.22021484375,
+    242.25987243652344,
+    287.740234375,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Rules**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    456.87030029296875,
+    242.25987243652344,
+    497.8503112792969,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Attributes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    541.0100708007812,
+    242.25987243652344,
+    559.8700561523438,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    249.6204071044922,
+    57.111000061035156,
+    362.38031005859375,
+    70.3219985961914
+   ]
+  ],
+  "en": "**Conjuration Spell Effects**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    69.91300201416016,
+    579.0784912109375,
+    83.89399719238281
+   ],
+   [
+    36.0,
+    82.91300201416016,
+    578.8336181640625,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    182.71798706054688,
+    109.89399719238281
+   ]
+  ],
+  "en": "When summoning anything in unconventional spellcasting, regardless of spell form only 1 creature/object is summoned per every instance of the effect. For example, a Summon Scamp Ball will only summon 1 scamp unless the Summon Scamp Ball has 2 or more Summon Scamp effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    121.91300201416016,
+    406.8529357910156,
+    135.8939971923828
+   ]
+  ],
+  "en": "A summoned creature will appear at a target point determined by the form of this spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    134.91299438476562,
+    331.13848876953125,
+    148.8939971923828
+   ]
+  ],
+  "en": "Any AoE form: creature is summoned anywhere within that area.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    147.91299438476562,
+    329.86578369140625,
+    161.8939971923828
+   ]
+  ],
+  "en": "Cloak/Self forms: creature is summoned 5 meters near the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    160.91299438476562,
+    455.1559143066406,
+    174.8939971923828
+   ]
+  ],
+  "en": "Target/Bolt/Touch: creature is summoned 5 meters near the target or target area the spell is hit",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    186.91299438476562,
+    417.7550048828125,
+    200.8939971923828
+   ]
+  ],
+  "en": "A summoned object will appear on a target character determined by the form of this spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    199.91299438476562,
+    473.060546875,
+    213.8939971923828
+   ]
+  ],
+  "en": "Any AoE form: object is summoned on a target of the caster’s choosing within the area of the AoE.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    212.91299438476562,
+    275.9195556640625,
+    226.8939971923828
+   ]
+  ],
+  "en": "Cloak/Self forms: object is summoned on the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    45.0,
+    225.91299438476562,
+    335.27783203125,
+    239.8939971923828
+   ]
+  ],
+  "en": "Target/Bolt/Touch: object is summoned on the target of the form.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    259.3398742675781,
+    418.6479797363281,
+    272.0498962402344
+   ],
+   [
+    127.12000274658203,
+    271.3398742675781,
+    411.0270080566406,
+    284.0498962402344
+   ],
+   [
+    127.12000274658203,
+    283.3398742675781,
+    416.8000183105469,
+    296.0498962402344
+   ],
+   [
+    127.12000274658203,
+    295.3398742675781,
+    157.7100067138672,
+    308.0498962402344
+   ]
+  ],
+  "en": "Summons one of the following sets of Bound Daedric armour (Both Arms; Both Legs, Body; or Head;) that follows the profile determined by its SL. The armour slots this spell summons must be determined when the spell is learned.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    319.3398742675781,
+    406.4671325683594,
+    332.0498962402344
+   ],
+   [
+    127.12000274658203,
+    331.3398742675781,
+    426.9790344238281,
+    344.0498962402344
+   ],
+   [
+    127.12000274658203,
+    343.3398742675781,
+    428.050048828125,
+    356.0498962402344
+   ],
+   [
+    127.12000274658203,
+    355.3398742675781,
+    428.32012939453125,
+    368.0498962402344
+   ],
+   [
+    127.12000274658203,
+    367.3398742675781,
+    271.43902587890625,
+    380.0498962402344
+   ],
+   [
+    127.12000274658203,
+    379.3398742675781,
+    239.85906982421875,
+    392.0498962402344
+   ]
+  ],
+  "en": "This piece of armor magically replaces whatever armor a willing target is currently wearing on that location for one minute. The armor piece counts as one weight class lighter for the purpose of armor penalties, and does not need to be among the target's trained armor classes in its combat style. The armour has the Bound and Summoned traits. SL 2: Inferior Partial Daedric",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    40.0,
+    380.8398742675781,
+    106.4000015258789,
+    393.5498962402344
+   ]
+  ],
+  "en": "Conjure [Armor]",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    391.3398742675781,
+    230.39906311035156,
+    404.0498962402344
+   ],
+   [
+    127.12000274658203,
+    403.3398742675781,
+    207.91903686523438,
+    416.0498962402344
+   ],
+   [
+    127.12000274658203,
+    415.3398742675781,
+    198.46002197265625,
+    428.0498962402344
+   ],
+   [
+    127.12000274658203,
+    427.3398742675781,
+    243.2890625,
+    440.0498962402344
+   ],
+   [
+    127.12000274658203,
+    439.3398742675781,
+    233.8290557861328,
+    452.0498962402344
+   ]
+  ],
+  "en": "SL 3: Inferior Full Daedric SL 4: Partial Daedric SL 5: Full Daedric SL 6: Superior Partial Daedric SL 7: Superior Full Daedric",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.12000274658203,
+    463.3398742675781,
+    149.69000244140625,
+    475.889892578125
+   ]
+  ],
+  "en": "*Notes:*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    136.1199951171875,
+    475.4228820800781,
+    308.69671630859375,
+    489.2278747558594
+   ]
+  ],
+  "en": "*This effect cannot be used at Spell level 1*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    136.1199951171875,
+    488.4228820800781,
+    428.5243225097656,
+    502.2278747558594
+   ],
+   [
+    145.1199951171875,
+    501.4228820800781,
+    426.06341552734375,
+    515.2279052734375
+   ]
+  ],
+  "en": "*Adding more than 1 instance of this effect causes the cost of all instances of this effect after the first to be 4 x SL, but only if used in the self form.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    519.5999145507812,
+    417.2159423828125,
+    532.3098754882812
+   ],
+   [
+    127.12000274658203,
+    531.5999145507812,
+    415.8258056640625,
+    544.3098754882812
+   ],
+   [
+    127.12000274658203,
+    543.5999145507812,
+    251.09005737304688,
+    556.3098754882812
+   ],
+   [
+    127.12000274658203,
+    555.5999145507812,
+    217.4590606689453,
+    568.3098754882812
+   ],
+   [
+    127.12000274658203,
+    567.5999145507812,
+    184.44898986816406,
+    580.3098754882812
+   ],
+   [
+    127.12000274658203,
+    579.5999145507812,
+    208.70004272460938,
+    592.3098754882812
+   ]
+  ],
+  "en": "Summons a Bound Daedric weapon or shield of casters choice that follows the profile determined by its [Spell Level]. The weapon type must be determined when the spell is learned. SL 2: Primitive Quality SL 4: Standard SL 6: Proven Quality",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    603.5999145507812,
+    404.9680480957031,
+    616.3098754882812
+   ],
+   [
+    127.12000274658203,
+    615.5999145507812,
+    416.6761474609375,
+    628.3098754882812
+   ]
+  ],
+  "en": "This weapon appears in a willing target’s hand(s) for the duration of the spell or until the weapon leaves the target's hands. The target gains a [Spell",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    40.0,
+    616.5999145507812,
+    113.03899383544922,
+    629.3098754882812
+   ]
+  ],
+  "en": "Conjure [Weapon]",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    627.5999145507812,
+    425.5269775390625,
+    640.3098754882812
+   ],
+   [
+    127.12000274658203,
+    639.5999145507812,
+    413.78704833984375,
+    652.3098754882812
+   ],
+   [
+    127.12000274658203,
+    651.5999145507812,
+    411.0870361328125,
+    664.3098754882812
+   ],
+   [
+    127.12000274658203,
+    663.5999145507812,
+    423.0270690917969,
+    676.3098754882812
+   ],
+   [
+    127.12000274658203,
+    675.5999145507812,
+    244.0490264892578,
+    688.3098754882812
+   ]
+  ],
+  "en": "Strength] weapon (with ammo) with the Bound and Summoned traits of the chosen type for 1 minute. Weapons with the reload quality are not loaded when they are summoned; however, the value of the first Reload action is reduced by 1. If the weapon is not in any of the target's Combat Styles, they count it as being Trained (+0).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.12000274658203,
+    700.5999145507812,
+    149.69000244140625,
+    713.14990234375
+   ]
+  ],
+  "en": "*Notes:*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    136.1199951171875,
+    712.6829223632812,
+    364.345703125,
+    726.4879150390625
+   ]
+  ],
+  "en": "*This effect can only be used at Spell Levels 2, 4, and 6.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    380.8398742675781,
+    495.8900451660156,
+    393.5498962402344
+   ]
+  ],
+  "en": "Upkeep, Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    380.8398742675781,
+    553.6200561523438,
+    393.5498962402344
+   ]
+  ],
+  "en": "7 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    616.5999145507812,
+    495.8900451660156,
+    629.3098754882812
+   ]
+  ],
+  "en": "Upkeep, Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    616.5999145507812,
+    553.6200561523438,
+    629.3098754882812
+   ]
+  ],
+  "en": "7 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ }
+]

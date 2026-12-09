@@ -1,0 +1,438 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    402.7449035644531,
+    274.2599182128906,
+    433.9949035644531,
+    286.2698974609375
+   ]
+  ],
+  "en": "**Quality**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    455.27801513671875,
+    280.2599182128906,
+    498.27801513671875,
+    292.2698974609375
+   ]
+  ],
+  "en": "**Willpower**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    390.77569580078125,
+    295.6841735839844,
+    420.2156982421875,
+    308.3941955566406
+   ]
+  ],
+  "en": "Inferior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    468.6402893066406,
+    295.6841735839844,
+    483.6402893066406,
+    308.3941955566406
+   ]
+  ],
+  "en": "<40",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    390.8284912109375,
+    310.93408203125,
+    428.4984436035156,
+    323.64410400390625
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    390.9891052246094,
+    326.1839904785156,
+    423.859130859375,
+    338.8940124511719
+   ]
+  ],
+  "en": "Superior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    52.93600082397461,
+    205.3704071044922,
+    71.51200103759766
+   ]
+  ],
+  "en": "Runed Weapons & Armor",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    69.91300201416016,
+    299.3626708984375,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.6413879394531,
+    96.89399719238281
+   ],
+   [
+    36.45539855957031,
+    95.91300201416016,
+    299.6897888183594,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.783447265625,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.100341796875,
+    135.8939971923828
+   ],
+   [
+    35.507198333740234,
+    134.91299438476562,
+    299.8360290527344,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    229.2512664794922,
+    161.8939971923828
+   ]
+  ],
+  "en": "Characters with knowledge of Enchanting can imbue weapons and armor with magic runes that make them effective against certain types of enemies. The character must pass an Enchant test **when creating the item**. On success, add the Magic quality to the armor or weapon and, if creating armor, add 1 Magic AR. On failure, the item is created without the Magic quality and the test cannot be repeated for this item.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    169.93600463867188,
+    225.84881591796875,
+    188.2239990234375
+   ]
+  ],
+  "en": "Repairing Weapons & Armor",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    186.91299438476562,
+    299.28106689453125,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.8173828125,
+    213.8939971923828
+   ],
+   [
+    36.45539855957031,
+    212.91299438476562,
+    301.45526123046875,
+    226.8939971923828
+   ],
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.1551513671875,
+    239.8939971923828
+   ],
+   [
+    36.25630187988281,
+    238.91299438476562,
+    299.023193359375,
+    252.8939971923828
+   ],
+   [
+    36.45539855957031,
+    251.91299438476562,
+    297.98040771484375,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    298.5281982421875,
+    278.8940124511719
+   ]
+  ],
+  "en": "Much like people, gear does not always survive combat. In the event that a weapon or piece of armor is damaged, a character can attempt to repair it with a Profession [Smithing] skill test. This takes about an hour and requires raw materials worth five percent of the price of the item. Given a successful skill test, the character can reduce the X value of the Damaged (X) weapon/ armor quality on the damaged item by their degrees of success.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    286.9360046386719,
+    215.12881469726562,
+    305.2239990234375
+   ]
+  ],
+  "en": "Daedric Weapons & Armor",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    303.9129943847656,
+    299.5109558105469,
+    317.8940124511719
+   ],
+   [
+    36.24420166015625,
+    316.9129943847656,
+    299.42388916015625,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.5411376953125,
+    343.8940124511719
+   ],
+   [
+    36.25630187988281,
+    342.9129943847656,
+    299.4410095214844,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    299.38580322265625,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    204.0799560546875,
+    382.8940124511719
+   ],
+   [
+    35.9031982421875,
+    381.9129943847656,
+    301.146728515625,
+    395.8940124511719
+   ]
+  ],
+  "en": "The Daedra are undisputed masters of craftsmanship, and it is possible for mortals to utilize many of their secret ritual techniques to create Daedric armor and weaponry, which draw power from a Daedric soul consumed during the creation of the item itself. However, detailed knowledge of the specifics of this process can be hard to come across. Daedric equipment is made by binding Daedric essence to ebony.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    56.913002014160156,
+    578.6463623046875,
+    70.89399719238281
+   ],
+   [
+    315.24420166015625,
+    69.91300201416016,
+    578.6712646484375,
+    83.89399719238281
+   ],
+   [
+    315.0076904296875,
+    82.91300201416016,
+    580.6210327148438,
+    96.89399719238281
+   ],
+   [
+    314.5072021484375,
+    95.91300201416016,
+    578.5587158203125,
+    109.89399719238281
+   ],
+   [
+    315.2673034667969,
+    108.91300201416016,
+    566.22900390625,
+    122.89399719238281
+   ]
+  ],
+  "en": "As such, the process for creating Daedric armor or weaponry is mostly the same as it would be for the ebony equivalent but with a -40 penalty to the crafting test rather than the usual -30. Additionally, the character may only work at night and must have a Soul Gem containing the captured soul of a Daedra.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    134.91299438476562,
+    578.4584350585938,
+    148.8939971923828
+   ],
+   [
+    314.89990234375,
+    147.91299438476562,
+    578.4051513671875,
+    161.8939971923828
+   ],
+   [
+    315.25628662109375,
+    160.91299438476562,
+    578.9749145507812,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.1683959960938,
+    187.8939971923828
+   ],
+   [
+    315.2771911621094,
+    186.91299438476562,
+    578.2545166015625,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.1488037109375,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.3741455078125,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    490.1981506347656,
+    239.8939971923828
+   ]
+  ],
+  "en": "Halfway through the process the character must make a -10 Enchant skill test. On failure they are unable to bind the soul properly and the only thing that they can salvage from their efforts is the ebony version of the item. On success, the soul is bound to the item and its power begins to twist the item into its Daedric form. The Willpower of the captured Daedra caps the item’s quality as specified below. Either way, the soul gem is destroyed and the energy within is lost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    378.24090576171875,
+    253.00999450683594,
+    512.2698974609375,
+    265.0199890136719
+   ]
+  ],
+  "en": "**Daedra Willpower Requirements**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    459.5061950683594,
+    268.2598876953125,
+    496.48614501953125,
+    280.2698669433594
+   ]
+  ],
+  "en": "**Daedra’s**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 16777215,
+  "id": 16
+ }
+]

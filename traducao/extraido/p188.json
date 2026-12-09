@@ -1,0 +1,62 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    118.70240020751953,
+    59.42578125,
+    495.0110168457031,
+    102.2997817993164
+   ]
+  ],
+  "en": "Chapter 8: Elite Advances",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    67.74700164794922,
+    108.91300201416016,
+    532.1848754882812,
+    122.71800231933594
+   ],
+   [
+    68.92070007324219,
+    121.91300201416016,
+    520.0891723632812,
+    135.71800231933594
+   ],
+   [
+    71.96659851074219,
+    134.91299438476562,
+    420.62261962890625,
+    148.71800231933594
+   ]
+  ],
+  "en": "*“You should have acted -- they’re already here. The Elder Scrolls told of their return. Their defeat was merely a delay, ‘Til the time after Oblivion opened. When the sons of Skyrim would spill their own blood. But no one wanted to believe -- believe they even existed. And when the truth finally dawns, it dawns in fire!”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    291.6058044433594,
+    160.91299438476562,
+    318.86383056640625,
+    174.71800231933594
+   ]
+  ],
+  "en": "*Esbern*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ }
+]

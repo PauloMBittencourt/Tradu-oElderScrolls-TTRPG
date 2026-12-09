@@ -1,0 +1,50 @@
+@@ 1 titulo
+Creating Potions
+
+@@ 2 par
+This section contains the rules for creating potions. Alchemy can only be performed if one has an Alchemy Lab, which can be found in Tools (page 181).
+
+@@ 3 par
+**The Basics** Unlike spells, potions do not have forms. Creating a potion is simply a matter of choosing the desired effects, setting the parameters of that effect to determine a final cost, and then writing down the effects of the potion for reference.
+
+@@ 4 par
+**Multi Effect Potions** Characters can create potions that impart multiple effects when consumed. Creating these sorts of potions can prove more difficult for the character but is not much more complicated than creating a normal potion.
+
+@@ 5 par
+**Learning Effects** A character can use any effect from any school when creating potions, but attempting to use effects of a higher level than the character’s rank in the Alchemy skill can be difficult.
+
+@@ 6 par
+**Reference Materials** A complete list of effects can be found in the Appendix.
+
+@@ 7 titulo
+Step 1: Choose Ingredients
+
+@@ 8 par
+First, decide on which ingredients you will use for the potion. Each ingredient included allows for a single effect to be added to the potion, and no more than three ingredients (and thus three effects, **which must be unique**) can be used in a single potion.
+
+@@ 9 titulo
+Step 2: Pick Effects & Determine Parameters
+
+@@ 10 par
+Next, pick the effect(s) (maximum 3) that the potion will produce, and decide on their parameters. **Only effects with the potion attribute may be used.**
+
+@@ 11 par
+The school(s) from which effects are chosen are limited to the school and number of ingredients used in the potion (for example, one destruction and one alteration ingredient would allow for one destruction and one alteration effect). Each effect has an associated value, called spell level, that determines its strength. The chosen spell level may not be higher than the depth of the chosen ingredient.
+
+@@ 12 titulo
+Step 3: Determine Spell Cost
+
+@@ 13 par
+Next, simply “plug in” your chosen spell level values to the effect cost formula provided for your chosen effect(s). If the cost of an effect is higher than the strength of the corresponding ingredient, then you must reduce the spell level of that effect or use a stronger ingredient.
+
+@@ 14 titulo
+Step 4: Create Potion
+
+@@ 15 par
+To create a potion a character must pass an Alchemy skill test. **This test suffers a -10 penalty for each level by which the potion’s highest spell level effect exceeds the Alchemy skill rank of the character and an additional -10 for potions with more than one effect.** Creating a potion takes a number of hours equal to the total of the spell levels of its effects, and requires a set of alchemical tools. Ingredients are lost on failure.
+
+@@ 16 par
+**Important Note:** It’s easy to miss, but calculating penalties for an Alchemy test is distinct from that of a Spellcasting test. Here, there is no concept of a Spellcasting Level; so, for example, a Novice (0) level alchemist attempting to create a potion with a level 1 spell effect will suffer a -10 penalty to their Alchemy test.
+
+@@ 17 par
+If a character critically fails this test, or fails normally when creating a potion that either includes multiple effects **or** an effect with a level above their Alchemy skill rank, the potion backfires. Roll a d4 on the creation backfire table and add the highest spell level included in the potion to the result.

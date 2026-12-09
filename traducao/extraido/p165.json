@@ -1,0 +1,829 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    356.0223083496094,
+    73.25988006591797,
+    433.361328125,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Total Spell Level(s)**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    447.13629150390625,
+    73.25988006591797,
+    540.6362915039062,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Minimum Soul Energy**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    336.47039794921875,
+    686.684326171875,
+    360.4303894042969,
+    699.394287109375
+   ]
+  ],
+  "en": "1/min",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    372.46258544921875,
+    686.684326171875,
+    389.20257568359375,
+    699.394287109375
+   ]
+  ],
+  "en": "1/hr",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    402.0321044921875,
+    686.684326171875,
+    423.8121032714844,
+    699.394287109375
+   ]
+  ],
+  "en": "1/day",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    435.164306640625,
+    686.684326171875,
+    454.85430908203125,
+    699.394287109375
+   ]
+  ],
+  "en": "1/wk",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    464.8786926269531,
+    686.684326171875,
+    489.2386779785156,
+    699.394287109375
+   ]
+  ],
+  "en": "1/mth",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    501.4190979003906,
+    686.684326171875,
+    517.3890991210938,
+    699.394287109375
+   ]
+  ],
+  "en": "1/yr",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    531.7186889648438,
+    686.684326171875,
+    552.46875,
+    699.394287109375
+   ]
+  ],
+  "en": "never",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    65.93599700927734,
+    193.3907928466797,
+    84.2239990234375
+   ]
+  ],
+  "en": "Constant Enchantments",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.73907470703125,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    98.72640228271484,
+    109.89399719238281
+   ]
+  ],
+  "en": "This section contains rules for creating and using constant enchantments.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    122.11100006103516,
+    82.04490661621094,
+    135.32200622558594
+   ],
+   [
+    36.11220169067383,
+    134.91299438476562,
+    299.1881103515625,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.84002685546875,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    298.8421325683594,
+    174.8939971923828
+   ],
+   [
+    36.4994010925293,
+    174.11099243164062,
+    299.0298156738281,
+    187.32200622558594
+   ],
+   [
+    36.32229995727539,
+    186.91299438476562,
+    301.37689208984375,
+    200.8939971923828
+   ],
+   [
+    35.93619918823242,
+    199.91299438476562,
+    299.7182922363281,
+    213.8939971923828
+   ],
+   [
+    36.222198486328125,
+    212.91299438476562,
+    299.2685241699219,
+    226.8939971923828
+   ],
+   [
+    36.24530029296875,
+    225.91299438476562,
+    299.8067321777344,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.77337646484375,
+    252.8939971923828
+   ],
+   [
+    36.222198486328125,
+    251.91299438476562,
+    169.30018615722656,
+    265.8940124511719
+   ]
+  ],
+  "en": "**The Basics** Constant enchantments are passive enchantments that can be applied to any sort of item, and that constantly affect the wearer or wielder of that item. **In game terms, constant enchantments apply their effects to the character wearing/wielding them at the start of each round (regardless of their normal duration)**. If the effect is dispelled, it returns to full functionality after 1d4 rounds. Constant enchantments do not need to be recharged like cast enchantments and have no soul energy pool. The wearer or wielder of a constant enchantment can willingly disable or re-enable its effects at any time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0098991394043,
+    278.1109924316406,
+    151.07872009277344,
+    291.3219909667969
+   ],
+   [
+    35.507198333740234,
+    290.9129943847656,
+    299.7527770996094,
+    304.8940124511719
+   ],
+   [
+    36.18920135498047,
+    303.9129943847656,
+    299.1991882324219,
+    317.8940124511719
+   ],
+   [
+    35.74039840698242,
+    316.9129943847656,
+    299.62872314453125,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    161.4021759033203,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Learning Effects & Forms** A character may attempt to create a constant enchantment using any effect from any school as long as that effect has the Upkeep Attribute and a listed duration. It is not dependent on their knowledge of any spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    356.1109924316406,
+    157.0968017578125,
+    369.3219909667969
+   ],
+   [
+    36.11220169067383,
+    368.9129943847656,
+    298.9923400878906,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.1441955566406,
+    395.8940124511719
+   ],
+   [
+    36.277198791503906,
+    394.9129943847656,
+    299.0533142089844,
+    408.8940124511719
+   ],
+   [
+    36.1088981628418,
+    407.9129943847656,
+    213.207275390625,
+    421.8940124511719
+   ]
+  ],
+  "en": "**Multi Effect Enchantments** Characters can create constant enchantments that have more than one effect (to a maximum of 3).These enchantments are more difficult to create, and characters **require the Manifold Enchanter (page 77)** talent to attempt it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.024200439453125,
+    434.1109924316406,
+    124.22111511230469,
+    447.3219909667969
+   ],
+   [
+    35.507198333740234,
+    446.9129943847656,
+    271.78497314453125,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Reference Materials** A complete list of effects can be found in the Appendix.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    472.3919982910156,
+    129.25120544433594,
+    486.3840026855469
+   ]
+  ],
+  "en": "Step 1: Choose Item",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    485.9129943847656,
+    299.69744873046875,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.3255615234375,
+    512.8939819335938
+   ],
+   [
+    36.0077018737793,
+    511.9129943847656,
+    299.7909851074219,
+    525.8939819335938
+   ],
+   [
+    36.543399810791016,
+    524.9130249023438,
+    299.24639892578125,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    191.9173126220703,
+    551.8939819335938
+   ]
+  ],
+  "en": "First the enchanter must pick an item to enchant. Constant enchantments can be applied to any item, but only some items will have an enchantment level high enough to reasonably support more powerful enchantments. Items without a listed enchantment level have an EL of 10.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    563.3920288085938,
+    157.47520446777344,
+    577.3839721679688
+   ]
+  ],
+  "en": "Step 2: Choose Soul Gem",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    576.9130249023438,
+    299.60614013671875,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    301.389404296875,
+    603.8939819335938
+   ],
+   [
+    36.0901985168457,
+    602.9130249023438,
+    299.1849060058594,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    201.0362548828125,
+    629.8939819335938
+   ]
+  ],
+  "en": "Next the enchanter must pick the soul gem they will use for the enchantment. This gem must contain stored soul energy. Once a soul gem has been used to create an enchantment, it is destroyed and any excess energy is lost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    641.3920288085938,
+    201.09400939941406,
+    655.3839721679688
+   ]
+  ],
+  "en": "Step 3: Choose Constant Effect(s)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    654.9130249023438,
+    299.4243469238281,
+    668.8939819335938
+   ],
+   [
+    36.277198791503906,
+    667.9130249023438,
+    300.13299560546875,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.9156799316406,
+    694.8939819335938
+   ],
+   [
+    36.45539855957031,
+    693.9130249023438,
+    177.71629333496094,
+    707.8939819335938
+   ]
+  ],
+  "en": "Constant enchantments are not created using the normal spell making rules. Instead, the enchanter simply picks the effect(s) they want and compares the combined spell level(s) of their chosen effects to the table below.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    373.2593994140625,
+    57.111000061035156,
+    517.4451904296875,
+    70.3219985961914
+   ]
+  ],
+  "en": "**Soul Energy and Enchant Levels**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.2508850097656,
+    200.11117553710938,
+    578.338134765625,
+    213.3221893310547
+   ],
+   [
+    315.4092102050781,
+    213.11117553710938,
+    450.4562072753906,
+    226.3221893310547
+   ]
+  ],
+  "en": "**The chosen effects must have the upkeep attribute, and must have a specific listed duration.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    239.11117553710938,
+    577.9156494140625,
+    252.3221893310547
+   ],
+   [
+    315.15618896484375,
+    252.11117553710938,
+    527.8058471679688,
+    265.3221740722656
+   ]
+  ],
+  "en": "**The Become Ethereal effect or any effects from the Conjuration or Necromancy cannot be chosen.**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.93609619140625,
+    277.9132080078125,
+    580.5094604492188,
+    291.89422607421875
+   ],
+   [
+    315.2441101074219,
+    290.9132080078125,
+    578.4320068359375,
+    304.89422607421875
+   ],
+   [
+    315.2441101074219,
+    303.9132080078125,
+    553.9629516601562,
+    317.89422607421875
+   ]
+  ],
+  "en": "If the soul gem has enough energy to power the enchantment, then they can attempt to create it; otherwise it is impossible as the enchantment cannot sustain itself on so little energy.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1671142578125,
+    329.3922119140625,
+    466.4511413574219,
+    343.38421630859375
+   ]
+  ],
+  "en": "Step 4: Create the Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8503112792969,
+    342.9132080078125,
+    580.291259765625,
+    356.89422607421875
+   ],
+   [
+    313.95831298828125,
+    355.9132080078125,
+    578.1887817382812,
+    369.89422607421875
+   ],
+   [
+    315.4554138183594,
+    368.9132080078125,
+    543.2083129882812,
+    382.89422607421875
+   ]
+  ],
+  "en": "Now the enchanter can attempt to create the enchantment. This requires a ritual that lasts approximately eight hours and consumes materials worth approximately 100 drakes.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    394.9132080078125,
+    578.7589721679688,
+    408.89422607421875
+   ],
+   [
+    315.2991027832031,
+    407.9132080078125,
+    579.0676879882812,
+    421.89422607421875
+   ],
+   [
+    315.46630859375,
+    420.9132080078125,
+    514.2802734375,
+    434.89422607421875
+   ]
+  ],
+  "en": "The enchanter then makes an enchant skill test with a -10 penalty for each level by which the **total** level of the chosen effect(s) exceeds their enchant skill rank (if applicable).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1671142578125,
+    446.3922119140625,
+    452.1830749511719,
+    460.38421630859375
+   ]
+  ],
+  "en": "Step 5: Finalize Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.92510986328125,
+    459.9132080078125,
+    578.2705078125,
+    473.89422607421875
+   ],
+   [
+    315.46630859375,
+    472.9132080078125,
+    578.55810546875,
+    486.89422607421875
+   ],
+   [
+    315.5433044433594,
+    485.9132080078125,
+    578.410400390625,
+    499.89422607421875
+   ],
+   [
+    315.2441101074219,
+    498.9132080078125,
+    509.0618896484375,
+    512.8942260742188
+   ]
+  ],
+  "en": "Regardless of the outcome of the tests, the soul gem is destroyed and its energy is lost. If the enchanter passes a test, then they successfully create the enchanted item. Be sure to write down the effect(s) of the enchantment for reference.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0647888183594,
+    525.8302612304688,
+    532.251708984375,
+    538.5402221679688
+   ],
+   [
+    333.1859130859375,
+    538.8302001953125,
+    554.7738647460938,
+    551.5401611328125
+   ],
+   [
+    332.972412109375,
+    551.8302001953125,
+    555.6593627929688,
+    564.5401611328125
+   ],
+   [
+    333.0627136230469,
+    564.8302001953125,
+    506.2204895019531,
+    577.5401611328125
+   ],
+   [
+    333.22210693359375,
+    577.8302001953125,
+    387.1017150878906,
+    590.5401611328125
+   ],
+   [
+    333.184814453125,
+    590.8302001953125,
+    530.59228515625,
+    603.5401611328125
+   ],
+   [
+    333.13958740234375,
+    603.8302001953125,
+    558.6175537109375,
+    616.5401611328125
+   ],
+   [
+    332.2882080078125,
+    616.8302001953125,
+    551.275390625,
+    629.5401611328125
+   ],
+   [
+    333.2760009765625,
+    629.8302001953125,
+    404.1651916503906,
+    642.5401611328125
+   ],
+   [
+    332.4784851074219,
+    642.8302001953125,
+    525.278564453125,
+    655.5401611328125
+   ],
+   [
+    333.32659912109375,
+    655.8302001953125,
+    497.1142883300781,
+    668.5401611328125
+   ]
+  ],
+  "en": "**Optional Rule - Cursed Constant Enchantments** Some groups may like the idea of Cursed Enchantments. If you’re using this optional rule, then the following Spell Effect can also be added to an enchantment: **Name:** Curse **Rules:** This enchantment cannot be disabled by its wearer. To remove the enchanted item, the wearer can test Willpower immediately after equipping it, removing the item on a success. After the initial equipping, the SL determines the frequency at which the test can be retried:",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    332.2684020996094,
+    707.8302001953125,
+    558.846435546875,
+    720.5401611328125
+   ]
+  ],
+  "en": "This effect can only be applied to Constant Enchantments.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

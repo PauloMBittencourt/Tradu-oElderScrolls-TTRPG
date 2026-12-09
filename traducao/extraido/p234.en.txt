@@ -1,0 +1,29 @@
+@@ 1 par
+**Precognition (30 Minutes)** *The character can see the reflection of future events amongst the forces that shape the shadows around them.* **Cost:** 50 XP **Difficulty:** +0 **Effect:** The character sees a vision of their own future hidden within the shadows. This vision lasts a number of seconds equal to twice the CR of the ritual. The character can look up to CR days into their own future while this effect is active. The higher the CR, the more the character is able to control what these visions focus on (up to GM discretion).
+
+@@ 2 par
+**Shadow Gate (1 Hour)** *The character binds the shadows, securing an object from prying eyes and the fingers of thieves.* **Cost:** 75 XP **Difficulty:** -20 **Effect:** The character creates an impenetrable shadow gate which secures a target door, chest, or other container or portal. This shadow gate lasts forever, and can only be opened by a shadow key or by the character that created it (with a Free Action). CR cannot be dedicated to this ritual.
+
+@@ 3 par
+A Shadowkey is an exceedingly rare and priceless arcane relic, which can be used to bypass shadow gates. It has also been recorded as having other, more esoteric uses, stemming from its ability to unlock possibilities in the shadows.]
+
+@@ 4 par
+**Shadow Double (8 Hours)** *The character forcibly moves an alternate version of someone from another reality to this one. The party in question is usually not happy with this arrangement.* **Cost:** 300 XP **Difficulty:** -30, with an additional -20 penalty if the target is another character. **Effect:** The character being doubled must be chosen as the ritual focus, and thus must take part in the ritual. The character performing the ritual can choose to double themselves. Forcibly pulls an alternate version of the target character into this reality with none of their belongings or equipment,. The higher the CR, the less divergent from this reality’s version of the character the alternate version will be. The exact nature of this character is left entirely to the GM. The GM has complete control over their actions, unless they deem that the character is an exact or near exact duplicate of one of the PCs, in which case the player in question may control themselves and their double.
+
+@@ 5 par
+The double enters the world in a pure black “shadow” state (though they are fully physical) and slowly gains color and detail over an hour as they adapt to this plane. Characters exposed to alternate versions of themselves must make a fear test with a +20 bonus, and an additional -5 penalty for each CR above 4:
+
+@@ 6 par
+the more exact the duplicate, the more Traumatizing the effect. If the character performing the ritual is duplicating themselves, they are exempt from this requirement. If the alternate version of the character dies, they return to their realm “reset” to the state they were in when they were removed from it.
+
+@@ 7 par
+**Shadow Portal (10 Hours)** *The character shapes the shadows so that they may pass through their realms in an instant to cross great distances.* **Cost:** 75 XP **Difficulty:** -20, with an additional -20 penalty if the desired destination is in another plane or dimension. **Effect:** Creates a portal, within 5 meters of the character, which tunnels through the shadows to target location (the location can be anywhere the character has visited before, as long as they can clearly picture it in their mind).
+
+@@ 8 par
+When the first character passes through the portal, the character who created it must make an Intelligence test, the difficulty of which is determined by the GM based on how long it has been since the character was at the target location, how far away the location is, their state of mind when the portal was created, other circumstances, and so forth. If they pass this test, then the character (and any subsequent ones) who passes through this portal arrives at the desired destination instantly. On failure, the GM may choose an alternate destination (the nature of which is left to their discretion). The character makes this test at a +5 bonus for each CR.
+
+@@ 9 par
+Anyone passing through the portal must make a Willpower test with a -20 penalty or suffer a minor disharmony when they emerge (adding their degrees of failure to the result on the table). The portal persists for 5 minutes, or until the character who created it closes it (which may be done at will, instantly).
+
+@@ 10 par
+**Shadow Scry (5 Minutes)** *The character peers through the shadows themselves, casting their gaze across the world.* **Cost:** 50 XP **Difficulty:** -10 **Effect:** The character sees events currently happening somewhere else: the higher the CR the more the character can control what the vision centers on, and the more detail they receive from the vision. The vision lasts a number of seconds equal to three times the CR of the ritual. This counts as “visiting” a location for the purposes of choosing a target for the Shadow Portal power.

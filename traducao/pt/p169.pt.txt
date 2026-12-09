@@ -1,0 +1,77 @@
+@@ 1 celula
+**Circunstância**
+
+@@ 2 celula
+**Mod. Disp.**
+
+@@ 3 celula
+**Preço**
+
+@@ 4 celula
+Mercadoria ilegal
+
+@@ 5 celula
+1 grau mais difícil
+
+@@ 6 celula
+Produto roubado
+
+@@ 7 celula
+2 graus mais difícil
+
+@@ 8 titulo
+Modificadores de Localidade
+
+@@ 9 par
+Tamriel tem um mercado internacional próspero graças às guildas mercantes, mas alguns produtos precisam ser importados ou adquiridos por meios ilícitos. A tabela sugere ajustes de disponibilidade e preço.
+
+@@ 10 par
+Produto local (quitina em
+
+@@ 11 centro
+1 grau mais fácil
+
+@@ 12 centro
+N/D
+
+@@ 13 par
+Morrowind) Importado de região próxima (adamantino
+
+@@ 14 centro
+1 grau mais difícil
+
+@@ 15 par
+fora de High Rock) Importação rara (artefatos Dwemer,
+
+@@ 16 centro
+2 graus mais difícil
+
+@@ 17 par
+restos de dragão)
+
+@@ 18 titulo
+Pechinchando
+
+@@ 19 par
+Barganhar faz parte da vida cotidiana e é quase esperado entre mercadores profissionais.
+
+@@ 20 par
+Para negociar o preço, faça um teste resistido de Comércio contra o mercador. Cada GS do personagem acima dos GS do mercador concede desconto de 5%. Se o mercador vencer, o preço sobe 5% por GS de diferença.
+
+@@ 21 par
+O personagem pode recusar uma oferta ruim, mas o mercado local é vivo e comentários sobre clientes difíceis se espalham. Se recusar a “pechincha” e procurar outro vendedor, o Mestre pode impor penalidade igual ao percentual da oferta recusada.
+
+@@ 22 titulo
+Comerciantes Inescrupulosos
+
+@@ 23 par
+Alguns comerciantes são especialmente inescrupulosos, seja por monopolizar um produto, seja por poder cobrar a mais de quem não tem alternativa. Um receptador, por exemplo, pode pagar menos por bens roubados. Nesses casos, o Mestre pode impor de −10 a −40 ao teste de Comércio para negociar um preço melhor.
+
+@@ 24 titulo
+Avaliando um Item
+
+@@ 25 par
+Não saber o valor de mercado prejudica qualquer negociação. Antes de pechinchar, faça um teste de Comércio com modificador igual à raridade do item (veja Modificadores de Disponibilidade, página 168) para conhecer o preço corrente. Se passar, receba +10 ao negociar.
+
+@@ 26 par
+Se falhar, sofra −5 por grau de falha ao negociar, pois interpretou mal o mercado.

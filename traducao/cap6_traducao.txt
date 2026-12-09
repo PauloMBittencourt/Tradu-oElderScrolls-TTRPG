@@ -1,0 +1,1649 @@
+@@ 135:43
+Destruição
+
+@@ 135:44
+A escola de Destruição se concentra em ferir alvos de várias maneiras, seja causando dano direto, seja enfraquecendo suas capacidades e defesas.
+
+@@ 135:45
+Relâmpago em Cadeia
+
+@@ 135:46
+*“A satisfação de fazer a cabeça dos inimigos estourar com um relâmpago em cadeia bem colocado é difícil de descrever.”* **À Distância (50 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 135:47
+Lança um raio contra um personagem a até 50 m, causando [Força do Feitiço] de dano de choque. O raio salta para outro alvo escolhido pelo conjurador a até 10 m e causa dano (use a primeira rolagem). Repita para um terceiro e último alvo.
+
+@@ 135:48
+Desintegrar Armadura
+
+@@ 135:49
+*“Esqueça o perigo! Só o vexame de ficar despido em plena batalha pode fazer até o oponente mais firme fugir.”* **À Distância (100 m), Ataque**
+
+@@ 135:50
+Lança um raio de energia contra um personagem a até 100 m. Em vez de causar dano, o ataque aplica a qualidade Danificada ([Força do Feitiço]) à peça de armadura no local atingido (ou ao escudo, se ele bloquear o ataque).
+
+@@ 135:51
+Desintegrar Arma
+
+@@ 135:52
+*“Bela arma você tem aí. Seria uma pena se algo acontecesse com ela.”* **À Distância (100 m), Ataque**
+
+@@ 135:53
+Lança um raio de energia contra um personagem a até 100 m. Em vez de causar dano, aplica a qualidade Danificada ([Força do Feitiço]) às armas que ele empunha.
+
+@@ 135:54
+Drenar Magicka
+
+@@ 135:55
+*“Um desperdício de boa magicka. Drena a preciosa energia do alvo, deixando apenas uma pessoa de vestido.”* **Manutenção, Direto**
+
+@@ 135:56
+Um personagem a até 50 m deve passar em um teste de Vontade ou perder [Força do Feitiço] PM.
+
+@@ 135:57
+Exaustão
+
+@@ 135:58
+*“Se por algum motivo não quiser matar o alvo, reduza sua eficácia em combate e torça para que se renda.”* **Direto, Ataque, Manutenção**
+
+@@ 135:59
+Um personagem a até 50 m deve passar em um teste de Resistência com modificador de [Força do Feitiço] ou perder 1 PVg.
+
+@@ 135:60
+Flor Venenosa
+
+@@ 135:61
+*“Um feitiço vil para a maioria. Venenos gerados por magicka causam uma morte agonizante.”* **Área de Efeito (esfera de 2 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 135:62
+Um ponto a até 100 m explode em gás venenoso, causando [Força do Feitiço] de dano de veneno a todos os alvos em um raio de 2 m.
+
+@@ 135:63
+Raio Solar
+
+@@ 135:64
+*“Ao enfrentar um covil cheio de vampiros, não aceite substitutos.”* **Área de Efeito (feixe de 30 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 135:65
+Causa [Força do Feitiço] de dano de fogo a todos os alvos em uma linha de 1 m de largura e 30 m de extensão na direção escolhida. O dano conta como luz solar.
+
+@@ 136:51
+Bola de [Tipo]
+
+@@ 136:52
+*“Perfeito para dispersar multidões. Só tente não acertar seus amigos.”* **Área de Efeito (esfera de 2 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 136:53
+Um ponto a até 100 m explode em energia elemental, causando [Força do Feitiço] de dano de [Tipo] a todos os alvos em um raio de 2 m.
+
+@@ 136:54
+Mordida de [Tipo]
+
+@@ 136:55
+*“Um clássico do arsenal do espadachim arcano. Simples e eficiente.”* **Corpo a Corpo (1 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 136:56
+Dispara uma rajada de energia elemental contra um personagem a até 1 m, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 136:57
+Projétil de [Tipo]
+
+@@ 136:58
+*“Seja a fúria do Projétil de Fogo ou o frio do Projétil de Gelo, são estes os feitiços que uma pessoa comum imagina ao pensar em Destruição.”* **À Distância (100 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 136:59
+Dispara um projétil de energia elemental contra um personagem a até 100 m, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 136:60
+Manto de [Tipo]
+
+@@ 136:61
+*“Como os espinhos de um Durzog, os feitiços de Manto avisam que quem chegar perto vai se arrepender.”* **Manutenção, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 136:62
+Energia elemental rodopia em torno do conjurador por 1 rodada. Ao fim de cada um de seus turnos, causa [Força do Feitiço] de dano de [Tipo] a todos os alvos a até 1 m enquanto o feitiço estiver ativo.
+
+@@ 136:63
+Cone de [Tipo]
+
+@@ 136:64
+*“Aponte para algo de que não goste. Lance o feitiço. Gargalhe enquanto tudo queima, congela ou se desfaz.”* **Área de Efeito (cone de 5 m), Ataque, [Fogo, Gelo, Choque], Sobrecarga (+BVo no Dano)**
+
+@@ 136:65
+Um fluxo de energia elemental atinge todos os alvos em um cone de 5 m a partir do conjurador, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 136:66
+*“Ha! Hoje pus fogo no cabelo daquela bretã metida e até consegui lançar um raio. Acertei o alvo! Não acredito; aqueles livros eram tudo de que eu precisava. Pareciam difíceis, mas bastou esvaziar a mente e não deixar os nervos atrapalharem. E Guzgikh? Ele começou do mesmo jeito: passou anos sem lançar um feitiço, mas logo já podia destruir uma aldeia inteira! Que maravilha!”*
+
+@@ 136:67
+*Diário de Destruição de Oshgura*
+
+@@ 137:27
+Runa de [Tipo]
+
+@@ 137:28
+*“Se você gosta de tática, uma runa mágica bem posicionada pode render muito mais tempo e magicka quando planejada com cuidado.”* **[Fogo, Gelo, Choque], Sobrecarga (+BVo no Dano)**
+
+@@ 137:29
+Cria uma runa mágica que ocupa 1 metro quadrado de uma superfície a até 1 m. Após 1 rodada, a runa se torna quase invisível (−20 em testes baseados na visão para encontrá-la). O conjurador escolhe uma ou mais condições para detoná-la. A runa persiste indefinidamente.
+
+@@ 137:30
+**Proximidade:** A runa detona quando um personagem chega à distância definida pelo conjurador.
+
+@@ 137:31
+**Tempo:** A runa detona após um período definido.
+
+@@ 137:32
+**Manual:** O conjurador pode detoná-la de qualquer distância com a ação Conjurar Magia.
+
+@@ 137:33
+Quando detona, a runa libera energia elemental e causa [Força do Feitiço] de dano de [Tipo] a todos os alvos a até 3 m. Conta como ataque de área de efeito e pode ser esquivada, mas apenas por quem souber da existência da runa.
+
+@@ 137:34
+Tempestade de [Tipo]
+
+@@ 137:35
+*“Para quando dano colateral não for problema.”* **Área de Efeito (esfera de 7 m), Ataque, Manutenção, [Fogo, Gelo, Choque]**
+
+@@ 137:36
+Um ponto a até 100 m explode em energia elemental e causa [Força do Feitiço] de dano de [Tipo] aos alvos a até 7 m. A área permanece por 1 rodada e causa o mesmo dano a quem a atravessa (ou termina o turno nela, se já estava lá). Manter o feitiço renova o efeito e a duração, mas não desloca a tempestade.
+
+@@ 137:37
+Fraqueza a [Tipo]
+
+@@ 137:38
+*“Uma Bola de Fogo já dói; e se você quiser que doa ainda mais?”* **Manutenção, [Fogo, Gelo, Choque, Veneno], Direto**
+
+@@ 137:39
+Um personagem a até 50 m recebe o Traço Fraqueza ([Tipo], [Força do Feitiço]) por 1 rodada.
+
+@@ 137:40
+Fraqueza à Magia
+
+@@ 137:41
+*“Para causar o máximo de sofrimento.”* **Manutenção, Direto**
+
+@@ 137:42
+Um personagem a até 50 m recebe o Traço Fraqueza (Magia, [Força do Feitiço]) por 1 rodada.
+
+@@ 138:22
+Ilusão
+
+@@ 138:23
+A escola de Ilusão afeta a luz e a mente de seres sencientes. Pode alterar a percepção da realidade de um inimigo ou aprimorar a própria percepção do conjurador.
+
+@@ 138:24
+Cegar
+
+@@ 138:25
+*“Você não pode acertar o que não consegue ver.”* **Manutenção, Direto**
+
+@@ 138:26
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Cego por 1 rodada.
+
+@@ 138:27
+Acalmar
+
+@@ 138:28
+*“Suprime a maioria das emoções intensas. Às vezes é preciso lançar este feitiço em todos os participantes de uma negociação hostil para que conversem com sensatez.”* **Direto**
+
+@@ 138:29
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar calmo por 1 minuto. Enquanto estiver calmo, perde a vontade de lutar e não pode atacar voluntariamente ninguém, a menos que essa pessoa o ataque primeiro, encerrando o efeito.
+
+@@ 138:30
+*Nota: Se um personagem sob este efeito for atingido por Frenesi, Acalmar termina imediatamente.*
+
+@@ 138:31
+Camaleão
+
+@@ 138:32
+*“Mais fácil que a invisibilidade completa e bem menos frágil. Permite usar todas as suas capacidades sem abrir mão da furtividade.”* **Manutenção, Instantâneo**
+
+@@ 138:33
+O conjurador recebe a condição Camaleão ([Força do Feitiço]) por 1 minuto.
+
+@@ 138:34
+Encantar
+
+@@ 138:35
+*“Embora seu uso em quase qualquer situação social seja, no mínimo, uma gafe e, no máximo, ilegal, continua sendo um dos feitiços de Ilusão mais ensinados.”* **Direto, Instantâneo**
+
+@@ 138:36
+Um personagem a até 50 m se torna receptivo. O próximo personagem que tentar Persuadir ou Enganar o alvo dentro de 1 minuto recebe bônus de [Força do Feitiço].
+
+@@ 138:37
+Coragem
+
+@@ 138:38
+*“Alguns detratores dizem que isso é apenas uma leve loucura induzida no conjurador. E não, uma dose de conhaque não substitui uma poção de coragem.”* **Manutenção, Área de Efeito (pulso de 7 m), Instantâneo**
+
+@@ 138:39
+Todos os personagens dispostos a até 7 m do conjurador recebem bônus de [Força do Feitiço] em testes de Medo por 1 minuto. Quem estiver com medo pode testar Vontade com o mesmo bônus para encerrar o efeito. Isso não conta como Ataque.
+
+@@ 138:40
+Frenesi
+
+@@ 138:41
+*“Se a situação exigir toda a sutileza de um nórdico bêbado, este feitiço não decepciona.”* **Direto**
+
+@@ 138:42
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou receber a condição Frenético.
+
+@@ 138:43
+*Nota: Se um personagem sob este efeito for atingido por Acalmar, Frenesi termina imediatamente.*
+
+@@ 138:44
+Horror
+
+@@ 138:45
+*“Um inimigo assustado demais para lutar deixa de ser uma preocupação.”* **Direto, Ataque**
+
+@@ 138:46
+Um personagem a até 50 m deve fazer um teste de Horror ([Força do Feitiço]).
+
+@@ 139:23
+Invisibilidade
+
+@@ 139:24
+*“O feitiço emblemático de Ilusão é bastante frágil: quase toda atividade vigorosa o desfaz e deixa você exposto.”* **Manutenção**
+
+@@ 139:26
+O conjurador recebe a condição Invisível por 1 rodada. Perde essa condição se atacar ou lançar outro feitiço nesse período.
+
+@@ 139:27
+Luz
+
+@@ 139:28
+*“Um dos truques mais simples que um aprendiz de Ilusão domina. Uma fonte de luz sem combustível, sempre à mão, é uma comodidade subestimada.”* **Manutenção, Instantâneo**
+
+@@ 139:29
+Cria uma luz que orbita o conjurador e ilumina uma área de [Força do Feitiço] metros por 1 minuto.
+
+@@ 139:30
+Abafar
+
+@@ 139:31
+*“Encantamento comum nos equipamentos de gente pouco confiável. Torna quase tudo que você faz mais difícil de ouvir.”* **Manutenção, Instantâneo**
+
+@@ 139:32
+O conjurador recebe a condição Abafado ([Força do Feitiço]) por 1 minuto.
+
+@@ 139:33
+Visão Noturna
+
+@@ 139:34
+*“Por que gastar magicka com invisibilidade cara e frágil se a escuridão comum e este feitiço oferecem boa parte das mesmas vantagens?”* **Manutenção, Instantâneo**
+
+@@ 139:35
+O conjurador pode enxergar no escuro a até [Força do Feitiço] metros por 1 minuto.
+
+@@ 139:36
+Pânico
+
+@@ 139:37
+*“Versão menos drástica de Horror. Provoca pânico leve ou grave, em vez de medo capaz de ameaçar a vida.”* **Direto**
+
+@@ 139:38
+Um personagem a até 50 m deve fazer um teste de Pânico ([Força do Feitiço]).
+
+@@ 139:39
+Paralisar
+
+@@ 139:40
+*“Pode encerrar uma luta se atingir o alvo. É cansativo de lançar, mas vale a pena.”* **Manutenção, Direto**
+
+@@ 139:41
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Paralisado por 1 rodada.
+
+@@ 139:42
+Santuário
+
+@@ 139:43
+*“Ao contrário dos métodos brutos de Alteração, este feitiço altera discretamente as ações alheias para diminuir sua chance de ser atingido.”* **Manutenção, Instantâneo**
+
+@@ 139:44
+O conjurador recebe [Força do Feitiço] graus de sucesso adicionais em testes de defesa bem-sucedidos por 1 rodada. Em uma esquiva bem-sucedida contra um ataque de área, também pode se mover 1 m além do normal.
+
+@@ 139:45
+Silêncio
+
+@@ 139:46
+*“Divertido contra gente tagarela, mas não subestime sua capacidade de atrapalhar até um mago experiente ao lançar um feitiço.”* **Manutenção, Direto**
+
+@@ 139:47
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Silenciado por 1 rodada.
+
+@@ 140:32
+Misticismo
+
+@@ 140:33
+Misticismo é uma escola mais obscura, cujos feitiços manipulam a própria magicka. Seus efeitos incluem vincular ou aprisionar almas e refletir feitiços.
+
+@@ 140:34
+Absorver [Característica]
+
+@@ 140:35
+*“Guerreiros e magos dependem de suas especialidades. Enfraqueça-as e torne suas habilidades quase inúteis.”* **À Distância (100 m), [For, Res, Agi, Int, Von, Per, Car], Manutenção**
+
+@@ 140:36
+Lança magia drenante contra um personagem a até 100 m. Por 1 rodada, o alvo sofre penalidade de [Força do Feitiço] em testes da [Característica], e o conjurador recebe bônus igual nesses testes. Se o feitiço for Refletido, seu efeito líquido é nulo.
+
+@@ 140:37
+Absorver Vida
+
+@@ 140:38
+*“Várias escolas já reivindicaram este feitiço: Restauração, Necromancia e Misticismo. Guarde-o para quando se sentir vampiresco.”* **Corpo a Corpo (1 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 140:39
+Drena a vida de um personagem a até 1 m, causando [Força do Feitiço] de dano mágico. O conjurador recupera PV iguais à metade do dano causado após reduções (arredonde para cima). Se for Refletido, o efeito líquido é nulo.
+
+@@ 140:40
+Absorver Magicka
+
+@@ 140:41
+*“Normalmente, todos acabam perdendo. Mas, encantado em uma arma, é essencial para quem nasceu sob o signo do Atronach.”* **Direto**
+
+@@ 140:42
+Um personagem a até 50 m deve passar em um teste de Vontade ou perder [Força do Feitiço] de magicka. O conjurador recupera PM iguais à perda. Se for Refletido, o efeito líquido é nulo.
+
+@@ 140:43
+Detectar [Tipo]
+
+@@ 140:44
+*“A intenção e o uso de um objeto alteram sua assinatura mágica. Assim é possível distinguir uma chave de uma adaga.”* **Manutenção, Instantâneo, [Vida, Mortos-Vivos, Magia, (outros)]**
+
+@@ 140:45
+O conjurador enxerga objetos e efeitos do [Tipo] escolhido a até [Força do Feitiço] metros por 1 minuto. Eles aparecem como contornos tênues e cintilantes, mesmo no escuro, através de objetos ou quando o conjurador está Cego.
+
+@@ 140:46
+Dissipar
+
+@@ 140:47
+*“Desfaz efeitos mágicos benéficos e nocivos de todas as escolas.”*
+
+@@ 140:48
+Remove do conjurador todos os efeitos mágicos de qualquer origem cujo nível seja [Força do Feitiço] ou menor. Encantamentos constantes reativam após 1d4 rodadas.
+
+@@ 140:49
+Forma Etérea
+
+@@ 140:50
+*“Antes que tenha ideias, os dormitórios femininos do campus são protegidos contra este feitiço. Use-o com responsabilidade, a menos que queira explicar ao Arquimago por que ficou preso em uma parede.”* **Manutenção**
+
+@@ 140:52
+O conjurador recebe o Traço Incorpóreo por 1 rodada.
+
+@@ 140:53
+Marca
+
+@@ 140:54
+*“Como diz o ditado: lar é onde está sua marca!”* **Instantâneo**
+
+@@ 140:56
+Cria uma marca mágica invisível no local onde o conjurador está. Um personagem pode se teleportar para ela com o feitiço Retorno. O número de marcas que pode manter é igual a seu Bônus de Inteligência.
+
+@@ 141:18
+Retorno
+
+@@ 141:19
+*“Bom para escapar depressa ou apenas facilitar a vida.”* **Instantâneo**
+
+@@ 141:21
+Transporta instantaneamente o conjurador para uma de suas marcas mágicas criadas por Marca. Não permite viajar entre planos.
+
+@@ 141:22
+Refletir
+
+@@ 141:23
+*“Difícil de lançar, mas vale a pena fazer os inimigos provarem da própria magicka.”* **Manutenção, Instantâneo**
+
+@@ 141:24
+Quando o conjurador seria atingido por um feitiço (após a defesa, mas antes dos efeitos), role 1d10. Se o resultado for [Força do Feitiço] ou menos, o feitiço atinge seu conjurador original. Dura 1 rodada.
+
+@@ 141:25
+Aprisionar Alma
+
+@@ 141:26
+*“Um feitiço mórbido, mesmo quando usado de modo ‘ético’ em almas brancas. Aprisiona, após a morte, a energia da alma numa gema da alma natural.”* **Manutenção, Direto**
+
+@@ 141:28
+A alma de um personagem a até 50 m fica ligada a uma gema da alma vazia apropriada, escolhida pelo conjurador e a até 1 m dele (apenas gemas negras comportam as almas de homens, mer e raças bestiais). Se o alvo morrer em até 1 minuto, sua alma é aprisionada e a gema recebe energia igual ao tamanho da alma. Se o feitiço for Refletido, a própria alma do conjurador é aprisionada. Lançá-lo contra alguém involuntário é hostil, mas não conta como Ataque.
+
+@@ 141:29
+Absorção de Feitiço
+
+@@ 141:30
+*“Por que desperdiçar magicka quando o inimigo insiste em arremessá-la em você?”* **Manutenção, Instantâneo**
+
+@@ 141:31
+O conjurador recebe o Traço Absorção de Feitiço ([Força do Feitiço]) por 1 rodada.
+
+@@ 141:32
+Telecinese
+
+@@ 141:33
+*“Muitas assombrações atribuídas a poltergeists são aprendizes entediados praticando telecinese nos moradores.”* **Manutenção, Instantâneo**
+
+@@ 141:34
+O conjurador recebe o Traço Telecinese ([Força do Feitiço]) por 1 minuto.
+
+@@ 141:35
+Romper Vínculo
+
+@@ 141:36
+*O conjurador concentra sua vontade para romper o vínculo de uma criatura invocada que possa ver.* **Direto; Romper Vínculo também é um feitiço de Conjuração**
+
+@@ 141:37
+O conjurador escolhe um alvo a até 50 m com o Traço Invocado. O alvo faz um teste de Vontade resistido pelo do conjurador, com modificador de [Força do Feitiço], ou retorna a seu lugar de origem.
+
+@@ 141:38
+Telepatia
+
+@@ 141:39
+*“Há quem acredite que os Dwemer se comunicavam a grandes distâncias por uma conexão telepática rudimentar. O resto de nós precisa fazer isso do jeito difícil.”* **Manutenção, Instantâneo**
+
+@@ 141:40
+O conjurador recebe o Traço Telepatia ([Força do Feitiço]) por 1 minuto.
+
+@@ 142:24
+Necromancia
+
+@@ 142:25
+Necromancia é a arte sombria da magia da morte: erguer os mortos e criar monstruosidades mortas-vivas. Alimenta-se de magia negra e dos vivos, oferecendo um atalho tentador ao poder para os magos menos escrupulosos de Tamriel.
+
+@@ 142:26
+Reanimação
+
+@@ 142:27
+*Comum entre necromantes, este feitiço dá temporariamente uma falsa vida a um cadáver para que os sirva.* **Manutenção, Direto, Elo Mental (1)**
+
+@@ 142:28
+*(Ínf. = Ínfimo; Mín. = Mínimo; Peq. = Pequeno; Padr. = Padrão; Grd. = Grande; Enor. = Enorme; Mac. = Maciço.)*
+
+@@ 142:29
+Um cadáver de tamanho [Força do Feitiço] é reanimado por 1 minuto, usando o perfil que tinha em vida. Ele faz imediatamente um teste de Vontade resistido pelo do conjurador. Se o conjurador vencer, recebe o Traço Vinculado. Se o cadáver vencer, é reanimado sem ficar Vinculado.
+
+@@ 142:30
+O alvo é reanimado com PV, Pontos de Estamina, Pontos de Ação e Magicka completos, além de todos os usos de habilidades limitadas.
+
+@@ 142:31
+O corpo recebe o espírito de um daedra menor, sem consciência, alma ou lembranças da pessoa morta, exceto perícias, talentos, traços e feitiços. Não conserva poderes raciais.
+
+@@ 142:32
+Quando a criatura reanimada morrer novamente ou o feitiço terminar por falta de Manutenção ou qualquer outro motivo, ela vira cinzas e não pode ser reanimada.
+
+@@ 142:33
+Invocar Fantasma
+
+@@ 142:34
+*Uma invocação simples que vincula um espírito à vontade do necromante.* **Manutenção, Elo Mental (1)**
+
+@@ 142:35
+*([Força do Feitiço] 1 invoca um Fantasma; 2 invoca um Fantasma Ancestral.)*
+
+@@ 142:36
+O conjurador invoca um Fantasma ou Fantasma Ancestral em Mundus por 1 rodada. Ambos fazem um teste de Vontade resistido; se o conjurador vencer, o Fantasma recebe o Traço Vinculado pela duração.
+
+@@ 142:37
+Invocar Aparição
+
+@@ 142:38
+*Uma invocação simples que vincula um espírito à vontade do necromante.* **Manutenção, Elo Mental (2)**
+
+@@ 142:39
+*([Força do Feitiço] 1 invoca uma Aparição; 2 invoca uma Aparição Sombria.)*
+
+@@ 142:40
+O conjurador invoca uma Aparição ou Aparição Sombria em Mundus por 1 rodada. Ambos fazem um teste de Vontade resistido; se o conjurador vencer, a Aparição recebe o Traço Vinculado pela duração.
+
+@@ 142:41
+Restauração
+
+@@ 142:42
+A escola de Restauração aprimora e recupera as capacidades e o corpo de um alvo. Também contém efeitos específicos contra mortos-vivos.
+
+@@ 142:43
+Curar Doença
+
+@@ 142:44
+*“Uma doença pode arruinar uma viagem. Detenha-a e siga seu caminho.”* **Instantâneo**
+
+@@ 142:45
+O conjurador remove de si a condição Doente [Força do Feitiço]. [Força do Feitiço] 1 = Comum; 2 = Mágica.
+
+@@ 142:46
+Curar Paralisia
+
+@@ 142:47
+*“As primeiras versões, paradoxalmente, só podiam ser lançadas em si mesmo. Como lançá-las quando são mais necessárias?”* **Direto, Instantâneo**
+
+@@ 142:49
+Remove a condição Paralisado de um personagem a até 1 m.
+
+@@ 142:50
+Toque Curativo
+
+@@ 142:51
+*“Algumas doenças exigem contato direto. Elimine as infecções e mantenha todos saudáveis.”* **Direto, Instantâneo**
+
+@@ 142:52
+Remove a condição Doente [Força do Feitiço] de um personagem a até 1 m. [Força do Feitiço] 1 = Comum; 2 = Mágica.
+
+@@ 143:23
+Fortalecer [Característica]
+
+@@ 143:24
+*“O aprimoramento mágico é quase tão antigo quanto o estudo da magia. Hoje o aplicamos às características principais.”* **Manutenção, [Força, Resistência, Agilidade, Inteligência, Vontade, Percepção, Personalidade]**
+
+@@ 143:25
+O conjurador aumenta a [Característica] em [Força do Feitiço] por 1 rodada. Isso afeta todos os atributos derivados dela.
+
+@@ 143:26
+Curar Aliado
+
+@@ 143:27
+*“Para quando você quer ajudar alguém, mas essa pessoa está lá longe!”* **Direto, Instantâneo**
+
+@@ 143:28
+Um personagem a até 50 m recupera [Força do Feitiço] PV.
+
+@@ 143:29
+Toque de Cura
+
+@@ 143:30
+*“Em geral, um alcance menor produz um feitiço mais eficiente. Restauração não é exceção.”* **Direto, Instantâneo**
+
+@@ 143:31
+Um personagem a até 1 m recupera [Força do Feitiço] PV.
+
+@@ 143:32
+Cura
+
+@@ 143:33
+*“O feitiço emblemático da escola de Restauração.”* **Instantâneo**
+
+@@ 143:34
+O conjurador recupera [Força do Feitiço] PV.
+
+@@ 143:35
+Rejuvenescer
+
+@@ 143:36
+*“Alivia as dores e o cansaço de um corpo exausto.”* **Direto, Instantâneo**
+
+@@ 143:38
+Um personagem a até 1 m recupera 1 PVg **ou** remove 1 nível de fadiga, se tiver algum.
+
+@@ 143:39
+Reabastecer
+
+@@ 143:40
+*“Não é eficiente, mas às vezes eles precisam mais do que você.”* **Direto, Instantâneo**
+
+@@ 143:41
+Um personagem a até 1 m recupera [Força do Feitiço] PM ou [Custo de Conjuração] PM, o que for menor.
+
+@@ 143:42
+Resistência a [Tipo]
+
+@@ 143:43
+*“Você nem imagina quantos jovens invocadores nos procuram pedindo proteção contra fogo.”* **Manutenção, Instantâneo, [Fogo, Gelo, Choque, Veneno]**
+
+@@ 143:44
+O conjurador recebe o Traço Resistência ([Tipo], [Força do Feitiço]) por 1 rodada.
+
+@@ 143:45
+Resistência à Magia
+
+@@ 143:46
+*“Resistência geral custa mais magicka que a especializada, mas às vezes convém estar preparado para tudo.”* **Manutenção, Instantâneo**
+
+@@ 143:47
+O conjurador recebe o Traço Resistência (**magia**, [Força do Feitiço]) por 1 rodada.
+
+@@ 144:8
+Estabilizar
+
+@@ 144:9
+*“Espero que nunca precise deste feitiço, mas você ficará grato por conhecê-lo.”* **Direto, Instantâneo**
+
+@@ 144:11
+Estabiliza um personagem moribundo a até 1 m.
+
+@@ 144:12
+Expulsar Mortos-Vivos
+
+@@ 144:13
+*“Ao contrário do que pensam alguns aspirantes a lich, este feitiço serve para repelir os mortos-vivos.”* **Direto, Manutenção**
+
+@@ 144:14
+Um personagem com o Traço Morto-Vivo a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço]. Se falhar, deve gastar no próximo turno os PA, PVg e demais recursos necessários para fugir do conjurador até estar a pelo menos 40 m dele.
+
+@@ 144:15
+Proteção
+
+@@ 144:16
+*“Outro modo confiável de reduzir a nada o esforço do inimigo para matar você.”* **Reforçar, Instantâneo; Barreira também é um feitiço de Alteração**
+
+@@ 144:17
+Pode ser lançado como reação a um ataque em vez da defesa normal, sem provocar Ataques de Oportunidade. O conjurador cria uma barreira mágica que funciona como escudo contra todo dano e recebe [Força do Feitiço] de RB Mágica e Física. Bloqueio Poderoso é incompatível com esse escudo.
+
+@@ 145:1
+Feitiços Não Convencionais
+
+@@ 145:2
+Ao contrário dos feitiços convencionais, testados e comprovados, os não convencionais pertencem ao campo da magia única, experimental e potencialmente perigosa.
+
+@@ 145:3
+{Feitiços Não Convencionais} produzem mais de um efeito, pertencem a mais de uma escola ou variam de modo singular um efeito comum. São o domínio de aprendizes afoitos e mestres eruditos: magia experimental capaz de trazer grandes riscos e recompensas.
+
+@@ 145:4
+**Em termos de jogo, feitiços não convencionais são feitiços personalizados. Não há uma lista deles: o termo abrange os feitiços únicos criados a partir dos efeitos e formas mágicos do sistema.** Esta seção explica como criá-los e usá-los.
+
+@@ 145:5
+**Nota importante:** Criar e usar Feitiços Não Convencionais permite personalizar amplamente o arsenal de um conjurador e faz parte da experiência clássica de Elder Scrolls. A flexibilidade do sistema também permite combinações excessivamente poderosas. **Jogadores devem sempre discutir esses feitiços com o Mestre antes de usá-los em jogo.**
+
+@@ 145:6
+Criando um Feitiço
+
+@@ 145:7
+Para criar um feitiço não convencional, combine peças até obter um feitiço funcional, usado como qualquer feitiço convencional pronto.
+
+@@ 145:8
+**O básico:** As duas peças combináveis são efeitos e formas.
+
+@@ 145:9
+Um {Efeito} é o conteúdo do feitiço: fogo causa dano de fogo, enquanto cura recupera PV. Uma {Forma} é seu formato. Alguns feitiços atingem áreas amplas, como Bola de Fogo, que usa a forma Bola; outros só afetam o próprio conjurador, usando a forma Pessoal.
+
+@@ 145:10
+Combine efeitos e formas compatíveis, defina os parâmetros de cada um e anote o resultado para consultá-lo durante o jogo.
+
+@@ 145:11
+**Feitiços de múltiplas partes:** Um feitiço não convencional pode conter vários feitiços num só. Por exemplo, pode permitir saltar mais longe e andar sobre a água. Cada efeito distinto é uma {Parte do Feitiço}; o conjunto é o {Feitiço Principal}.
+
+@@ 145:12
+Ao lançar um feitiço de múltiplas partes, resolva todas simultaneamente. Nenhuma parte se beneficia dos efeitos de outra.
+
+@@ 145:13
+**Aprendendo efeitos e formas:** Um personagem pode usar qualquer forma, mas apenas efeitos de escolas nas quais é treinado (perícia no grau Novato ou superior). **Atributos de feitiço:** São etiquetas que modificam as regras ou esclarecem o funcionamento. Os atributos dos efeitos e das formas se combinam no perfil final.
+
+@@ 145:14
+**Material de consulta:** A lista completa de efeitos, formas e atributos de feitiço está na Referência de Criação de Feitiços, no Apêndice.
+
+@@ 145:15
+Siga estas etapas para criar um feitiço não convencional:
+
+@@ 145:16
+Etapa 1: Criar as Partes
+
+@@ 145:17
+Escolha as combinações de efeitos e formas que compõem cada parte do feitiço.
+
+@@ 145:18
+Etapa 2: Definir os Parâmetros
+
+@@ 145:19
+Defina os parâmetros de cada efeito e forma. Seu nível de feitiço e magnitude determinam, respectivamente, a força do efeito e o tamanho da forma.
+
+@@ 145:20
+Etapa 3: Definir o Custo
+
+@@ 145:21
+Insira os valores escolhidos nas fórmulas de custo dos efeitos e formas. A soma dos custos de todas as partes é o custo total de magicka do feitiço.
+
+@@ 145:22
+Etapa 4: Definir o Nível e a Escola
+
+@@ 145:23
+O nível de um feitiço não convencional é o maior nível usado em uma de suas partes. Se o Feitiço Principal tiver várias partes, aumente esse nível em 1 para cada parte além da primeira. A escola é a da parte de maior nível.
+
+@@ 146:1
+Etapa 5: Criar o Feitiço
+
+@@ 146:2
+Para criar um feitiço, o personagem deve passar em um teste estendido da perícia da escola correspondente. **O limiar de sucesso é três vezes o nível do feitiço. Cada teste representa um dia de estudo e experimentos e consome materiais no valor aproximado de 25 drakes.** Isso reflete a imprevisibilidade da pesquisa mágica e os recursos e tempo que ela exige.
+
+@@ 146:3
+Etapa 6: Finalizar o Feitiço
+
+@@ 146:4
+Anote os detalhes do novo feitiço para consulta: custo, nível, atributos e partes. Adicione-o aos feitiços conhecidos do personagem e dê a ele um nome adequado!
+
+@@ 147:1
+Rituais
+
+@@ 147:2
+A magia ritual combina elementos da conjuração de feitiços, do encantamento e da alquimia em processos prolongados, que exigem preparo e podem produzir efeitos muito poderosos.
+
+@@ 147:3
+Rituais exigem uma fonte de magicka para pagar o custo e um período de preparação. Seu objetivo é ampliar o poder da fonte escolhida. Como o personagem canaliza muita energia, um erro sempre pode ser perigoso.
+
+@@ 147:4
+Cada ritual tem etapas próprias e efeitos mágicos únicos. São formas obscuras de magia, conhecidas por poucos. É preciso aprender cada um separadamente, com seus procedimentos, custos e penalidades por falha.
+
+@@ 147:5
+Como são magias obscuras e especializadas, o Mestre deve limitar quem pode aprendê-las. **Aprender um ritual custa 25 XP e exige uma fonte de aprendizado, como livro ou professor.** Nem todo personagem deve poder aprender qualquer ritual (a critério do Mestre). Os exemplos abaixo são apenas alguns dos existentes; jogadores e Mestre podem criar outros juntos.
+
+@@ 147:6
+Conjuração Ritual
+
+@@ 147:7
+Por meio de um ritual, é possível usar fontes alternativas de magicka para alimentar um feitiço particularmente caro.
+
+@@ 147:8
+Fonte de Magicka e Foco Ritual
+
+@@ 147:9
+Escolha uma fonte de magicka: reservas próprias, uma unidade de ingredientes alquímicos, uma gema da alma preenchida ou qualquer combinação dessas fontes, em qualquer quantidade. Se vários personagens cooperarem, podem somar suas reservas de magicka para pagar o custo do feitiço.
+
+@@ 147:10
+Cada ritual exige também um foco: um item que concentra e amplia as forças mágicas envolvidas. O Mestre define sua natureza, podendo deixar a escolha a quem executa o ritual. O item deve combinar com o tema do ritual. Pode ser desde um coração humano até uma tatuagem elaborada no corpo do personagem. O limite é a imaginação do grupo.
+
+@@ 147:11
+Resolver o Ritual
+
+@@ 147:12
+Pague o custo de magicka com a fonte escolhida. Se forem as reservas do personagem, subtraia como faria para um feitiço. Se for uma gema da alma, subtraia da energia da alma e destrua a gema. Se forem ingredientes alquímicos, subtraia do conjunto de ingredientes e destrua-os.
+
+@@ 147:13
+Se o custo reduzir a magicka da fonte a menos de zero, a conjuração falha automaticamente. Se o personagem passar no teste de conjuração, resolva o feitiço normalmente.
+
+@@ 147:14
+Se falhar no teste, o feitiço não é lançado e o ritual produz uma reação adversa. Role na tabela de reação adversa da escola do feitiço e some 1 ao resultado para cada grau de falha. Veja Contratempos Mágicos (página 156).
+
+@@ 148:1
+Rito da Conjuração
+
+@@ 148:2
+Este rito cria um círculo mágico capaz de prender um ser Daédrico à mercê do conjurador. O círculo exige incenso místico, velas e tintas no valor de 1.000 drakes e 5 horas de trabalho. Criá-lo corretamente requer um teste de Saber com −30, limitado por Conjuração, rolado em segredo pelo Mestre. Antes de prosseguir, o personagem pode testar Observar, limitado por Saber, para descobrir se o círculo está perfeito. Um círculo imperfeito deve ser refeito desde o início, com novos materiais e teste.
+
+@@ 148:3
+Depois, o personagem pode invocar um Daedra no círculo normalmente com o feitiço Invocação. Conjurador e Daedra fazem um teste estendido e resistido de Vontade durante 1 minuto. O Daedra não pode sair do círculo nem afetar o mundo além dele. Se o conjurador alcançar 10 GS antes do Daedra, ele fica Vinculado a Mundus e à vontade do conjurador. Funciona como um Daedra invocado comum, inclusive com Elo Mental, mas não custa PM para permanecer em Mundus, perde o Traço Invocado e deixa o corpo para trás se morrer. Se o Daedra vencer, o conjurador pode tentar novamente, pagando a magicka necessária para mantê-lo por mais 1 minuto.
+
+@@ 148:4
+Se o círculo for imperfeito, o Daedra surge desvinculado, não pode ser subjugado e fica livre para cruzar a borda e matar o conjurador e todos por perto.
+
+@@ 148:5
+O conjurador também pode criar uma arma Daédrica vinculada em vez de uma criatura. Crie o círculo, coloque nele um item de ébano, faça o teste de Conjuração e gaste um coração de Daedra ou uma gema da alma com a alma de um Daedra.
+
+@@ 148:6
+Em caso de sucesso, o item de ébano vira um item Daédrico do mesmo tipo. Se a energia da alma ou do coração do Daedra for até 500, a arma tem qualidade Inferior; de 501 a 1.000, Padrão; de 1.001 a 1.500, Superior.
+
+@@ 148:7
+Rito da Criação de Carne
+
+@@ 148:8
+Magos poderosos, muitas vezes necromantes, conhecem o ritual que transforma carne e essência de Daedra num Atronach de Carne vinculado à sua vontade.
+
+@@ 148:9
+O rito exige 6 horas para preencher corretamente um círculo com Medula Óssea, Membrana Dérmica, Essência da Respiração e Licor de Sangue. Esses ingredientes especiais raramente são vendidos e precisam ser encontrados. Podem ser extraídos de Daedra mortos com um teste de Alquimia com −20, limitado por Saber; um Daedra geralmente fornece apenas um deles.
+
+@@ 148:10
+Com os ingredientes no círculo e as 6 horas concluídas, faça um teste de Conjuração ou Necromancia com +0. Em caso de sucesso, o Atronach de Carne se ergue com o Traço Vinculado. Ele surge desarmado; será preciso equipá-lo. O Mestre decide como obter ou criar suas armas, por exemplo contratando um ferreiro.
+
+@@ 148:11
+Para criar um Atronach de Carne Colossal, use duas unidades de cada ingrediente; o restante do rito é igual.
+
+@@ 148:12
+Rito do Foco
+
+@@ 148:13
+Transforma uma arma em um “foco” mágico para canalizar magicka. Exige 1 hora de preparo, um ritual de 5 minutos e um teste de Encantamento com +0. O personagem também paga 200 magicka de qualquer fonte, pelas regras de conjuração ritual. Em caso de sucesso, a arma recebe a qualidade Foco.
+
+@@ 148:14
+Rito da Inscrição Morfolítica
+
+@@ 148:15
+Permite criar uma Pedra de Sigilo. Exige um morfolito Daédrico raro, uma variedade de gema da alma encontrada apenas em Oblivion. O ritual é conhecido só pelos mestres mais experientes de Conjuração e Misticismo. Primeiro, prepare uma câmara protegida da luz do dia e de interrupções, com teto e paredes de pedra branca e piso de ladrilhos negros. Purifique ritualmente todas as superfícies com uma solução de sais do vazio (ingrediente alquímico caro [Misticismo]).
+
+@@ 148:16
+Coloque uma mesa quadrada no centro da câmara com um recipiente para o morfolito. Prepare quatro incensários com incenso de gorvix (ingrediente alquímico caro [Misticismo]) e harrada (ingrediente alquímico caro [Conjuração]).
+
+@@ 149:1
+No equinócio, coloque o morfolito no recipiente e entoe os ritos do Livro da Lei, do amanhecer ao pôr do sol sem interrupção. Escolha o Príncipe Daédrico que deseja contatar e faça um teste de Misticismo com −20 para verificar se executou os ritos corretamente.
+
+@@ 149:2
+Depois, se o Príncipe julgar o personagem digno, apresente-lhe o morfolito purificado para inscrição. Uma vez inscrito, ele se torna uma Pedra de Sigilo. A inscrição representa um pacto entre ambos, que pode ser invocado mediante o uso posterior da pedra.
+
+@@ 149:3
+Se falhar no teste de Misticismo, o ritual produz uma reação adversa. Role 2d4 + 3 na tabela de reações adversas de Misticismo.
+
+@@ 149:4
+**Usando a pedra:** Se o personagem se comunicar diretamente com o Príncipe que inscreveu a Pedra de Sigilo, poderá invocar o pacto entre eles (a carta de conjuração). Então ativa a pedra carregada com um teste de Misticismo. A pedra atravessa a barreira liminar e abre um portal entre Mundus e o reino de Oblivion do Príncipe. O portal dura no máximo 1 minuto, e o Príncipe decide onde ele se abre em seu reino.
+
+@@ 149:5
+Se falhar no teste de Misticismo, o ritual produz uma reação adversa. Role 2d4 + 3 na tabela de reações adversas de Misticismo.
+
+@@ 149:6
+Rito do Movimento
+
+@@ 149:7
+Teleporta o personagem ou várias pessoas a grandes distâncias. Exige criar um círculo mágico com um teste de Misticismo, rolado em segredo pelo Mestre, que anota o resultado. Poucos magos conhecem este ritual.
+
+@@ 149:8
+O rito consiste em 1 hora de invocações e exige um teste de Misticismo com −20, além de 500 magicka pagos de qualquer fonte pelas regras de conjuração ritual. Todos que serão teleportados devem permanecer no círculo. Ao testar, o personagem escolhe um destino que já visitou ou observou por vidência e que consiga visualizar claramente. Se passar, todos no círculo são transportados instantaneamente. Se rolar um número azarado, vão para um local aleatório escolhido pelo Mestre.
+
+@@ 149:9
+O personagem ativo também pode usar as lembranças de outra pessoa no círculo para definir o destino. Essa pessoa testa Vontade, e o teste de Misticismo do personagem ativo sofre −10.
+
+@@ 149:10
+Rito de Invocação dos Príncipes
+
+@@ 149:11
+Mestres de Conjuração podem invocar a presença dos próprios Príncipes Daédricos. O ritual exige 6 horas de invocações complexas no Dia de Invocação do Príncipe (abaixo). Ao fim, faça um teste de Conjuração com −30. Em caso de sucesso, o Príncipe ouve o chamado e pode responder se quiser.
+
+@@ 149:12
+Se o rito ocorrer em outro dia, role 1d10. Com 10, o Príncipe atende; com 4–9, nada acontece; com 2–3, fica ofendido e fulmina o conjurador, causando 10d10 de dano mágico; com 1, ouve o chamado, mas provavelmente não gosta de ser incomodado fora de seu dia.
+
+@@ 149:13
+Se o rito ocorrer no Dia de Invocação do Príncipe durante uma tempestade com trovões, Sheogorath aparecerá no lugar dele com resultado 8+ em 1d10.
+
+@@ 149:14
+**Dias de Invocação dos Príncipes:** 1º de Estrela da Manhã — Clavicus Vile; 13 de Estrela da Manhã — Meridia; 2 de Aurora — Sheogorath; 16 de Aurora — Sanguine; 5 de Primeira Semente — Hermaeus Mora; 21 de Primeira Semente — Azura; 9 de Mão da Chuva — Peryite; 9 de Segunda Semente — Namira; 5 de Meio do Ano — Hircine; 10 de Altura do Sol — Vaermina; 8 de Fogo da Lareira — Nocturnal; 8 de Queda do Gelo — Malacath; 13 de Queda do Gelo — Mephala; 2 de Crepúsculo do Sol — Boethiah; 20 de Crepúsculo do Sol — Mehrunes Dagon; 20 de Estrela da Noite — Molag Bal.
+
+@@ 150:1
+Rito da Visão
+
+@@ 150:2
+Permite projetar a visão por grandes distâncias e até através do tempo. Exige uma Pedra de Vidência (artefato raríssimo) ou o sacrifício de um animal ou pessoa viva. Poucos além de estudantes avançados de Misticismo o conhecem. Só pode ser realizado à noite, com a pedra exposta ao luar. Dez minutos antes da meia-noite, o personagem começa as invocações e faz um teste de Misticismo com −10. Durante esse tempo, concentra-se na pessoa, lugar, evento ou objeto que deseja observar. A vidência só alcança coisas em Mundus.
+
+@@ 150:3
+Em vez da pedra, o personagem pode matar um animal ou pessoa e ler suas entranhas ao luar, pouco antes da meia-noite. O teste de Misticismo continua necessário e sofre −20 adicionais se a vítima tiver alma Branca. Em caso de sucesso, à meia-noite começam as visões do alvo, na pedra ou na mente do personagem enquanto lê as entranhas. O Mestre define sua natureza: podem mostrar passado, presente ou futuro. Quanto mais GS no teste, mais informações são obtidas.
+
+@@ 150:4
+Rito da Inscrição Textual
+
+@@ 150:5
+Imbui um texto com runas mágicas ativadas quando alguém o lê. Empregada pela Hegemonia Direnni para proteger escritos, a técnica ainda ajuda muitos magos a guardar segredos de olhos curiosos.
+
+@@ 150:6
+O ritual exige várias horas para inscrever runas em páginas numa ordem precisa. Crie um único componente mágico como se fosse um feitiço não convencional, obrigatoriamente com a forma Toque. Calcule custo, efeitos e dificuldade, então faça um teste da perícia da escola escolhida no nível do feitiço, com penalidade adicional de −10. Se passar, o feitiço fica ligado ao texto. A próxima pessoa que o ler sem saber evitar a armadilha o ativará: a magia será lançada automaticamente do livro contra ela, sem possibilidade de esquiva ou outra defesa.
+
+@@ 150:7
+Rito da Não Vida
+
+@@ 150:8
+Exige cadáveres, esqueletos ou corpos recentes. Não se pode usar um cadáver sepultado conforme os ritos de Arkay, prática comum para afastar a Necromancia. O rito é conhecido entre necromantes, mas amplamente proibido pelos povos de Tamriel.
+
+@@ 150:9
+O morto-vivo criado por estes ritos permanece em Mundus até ser destruído ou banido. Ao criá-lo, o necromante lhe dá uma ordem simples: suas Palavras de Vínculo. Ele fica vinculado a essa tarefa acima de todas as outras. Como Ação Secundária, o necromante pode fazer um teste de Necromancia com +20 para dar outra ordem; o morto-vivo a cumpre e depois retoma a tarefa original. Ele conta como um Capanga.
+
+@@ 150:10
+Os ritos profanos de animação dos mortos são descritos aqui. Cada criatura exige componentes e experiência próprios e conta como ritual separado para aprendizado. Todos exigem um teste de Necromancia (Inteligência) com +20. Em caso de falha, os mortos se erguem como retornados sem controle e atacam imediatamente o necromante.
+
+@@ 150:11
+Um necromante pode restaurar todos os PV de um de seus mortos-vivos com um ritual simples de 30 minutos e materiais no valor de 1 drake por PV recuperado.
+
+@@ 150:12
+**Andarilho dos Ossos:** Erguê-lo custa 100 Magicka e 30 minutos de ritual. Exige um cadáver humanoide recente e mais um esqueleto humanoide. Os ossos deste devem ser quebrados e implantados no cadáver em 4 horas; depois, lave o corpo com óleos e unguentos sagrados, o que leva cerca de 1 hora e custa 100 drakes em materiais.
+
+@@ 150:13
+O Andarilho dos Ossos precisa receber as magias que poderá lançar. Antes da reanimação, ao fim do ritual, lance nele um feitiço Paralisar de nível 5 ou superior. Sem isso, não poderá usar Toque Paralisante nem Drenar.
+
+@@ 151:1
+**Senhor dos Ossos:** Exige 300 Magicka, 2 horas de ritual e pelo menos dois esqueletos humanoides. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 100 drakes em materiais.
+
+@@ 151:2
+Também são necessárias inscrições sagradas gravadas nos ossos, com 6 horas de trabalho e um teste de Saber com +0. Se falhar, um esqueleto é perdido e deve ser substituído. O Senhor dos Ossos recebe seus feitiços durante o rito. Pode conhecer até seis, de qualquer escola conhecida pelo conjurador, mas nenhum acima do nível 4.
+
+@@ 151:3
+Suas Palavras de Vínculo devem ordenar a proteção de um local específico. Não pode receber outras ordens sem relação com essa guarda.
+
+@@ 151:4
+**Lobo de Ossos:** Exige 50 Magicka, 30 minutos de ritual e um esqueleto do tamanho de um lobo. Pode ser de felino grande, cão ou ossos diversos unidos na forma aproximada de um lobo. Reforce os membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 25 drakes em materiais.
+
+@@ 151:5
+É possível erguer uma matilha de uma vez. Cada lobo adicional exige 25 Magicka e um esqueleto preparado. A cada cinco lobos adicionais, o teste de Necromancia sofre −10.
+
+@@ 151:6
+**Esqueleto:** Exige 50 Magicka, 30 minutos de ritual e um esqueleto humanoide quase inteiro. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 25 drakes em materiais. Ele pode usar armas e armaduras e é proficiente em todo equipamento que receber.
+
+@@ 151:7
+É possível erguer vários esqueletos de uma vez. Cada adicional exige 25 Magicka e um esqueleto preparado. A cada cinco adicionais, o teste de Necromancia sofre −10.
+
+@@ 151:8
+**Campeão Esqueleto:** Exige 200 Magicka, 30 minutos de ritual e um esqueleto humanoide quase inteiro. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 50 drakes em materiais. Pode usar armas e armaduras e é proficiente em todo equipamento que receber.
+
+@@ 151:9
+**Zumbi:** Exige 25 Magicka, 30 minutos de ritual e um cadáver relativamente recente. Deve ser enfaixado ou embalsamado para não se decompor completamente em uma semana. Embalsamá-lo leva 6 horas e custa 25 drakes em materiais, mas é opcional se o necromante não quiser perder tempo.
+
+@@ 151:10
+É possível erguer vários zumbis de uma vez. Cada adicional exige 10 Magicka e um cadáver recente, embalsamado ou não. A cada cinco adicionais, o teste de Necromancia sofre −10.
+
+@@ 151:11
+**Zumbi Pavoroso:** Exige 100 Magicka e 30 minutos de ritual. Deve ser enfaixado ou embalsamado para não se decompor em uma semana; isso leva 6 horas e custa 50 drakes. Também deve receber um ingrediente de Misticismo de qualidade ao menos Incomum; sem ele, não transmite a doença Vapores Astrais.
+
+@@ 151:12
+Rito da Transcendência Necromântica
+
+@@ 151:13
+Permite criar uma gema da alma negra. O conhecimento é raro e restrito a estudantes experientes de Necromancia com acesso a certos textos profanos.
+
+@@ 151:14
+É preciso esperar que as estrelas iluminem um altar necromântico preparado. Essa luz profana é a Sombra do Retornado. Preparar o altar exige cerca de 6 horas e um teste de Necromancia com +10. Coloque nele uma gema da alma grandiosa vazia e entoe uma invocação de 5 minutos, com outro teste de Necromancia com +10. Ao fim, lance alguma forma de Aprisionar Alma na própria gema.
+
+@@ 151:15
+Poucos sabem quando ocorre a Sombra do Retornado; a informação está escondida em certos textos necromânticos. Descobrir o momento adequado para o local exige um teste de Saber com −30 e acesso prévio a esses textos. Se tudo for feito corretamente, a gema grandiosa vira uma poderosa gema da alma negra.
+
+@@ 152:1
+Rito da Visão da Alma
+
+@@ 152:2
+Ritual necromântico relativamente simples para sondar a mente de uma alma negra aprisionada em uma gema. É rápido e exige teste de Necromancia com +20 resistido por teste de Vontade do alvo com −10. Em caso de sucesso, o necromante lê a mente da alma; se falhar, não pode repetir o ritual por 7 dias.
+
+@@ 152:3
+Rito da Transferência Mortal
+
+@@ 152:4
+Permite prolongar a própria vida por artes necromânticas. Exige o coração recente de um ser com alma Negra (homem, mer ou pessoa bestial). O conhecimento é muito raro e só aparece em textos negros obscuros.
+
+@@ 152:5
+O rito só pode ser feito à noite. Prepare magicamente um altar com teste de Necromancia com +0, rolado em segredo pelo Mestre. Prepare também uma arma com a qualidade Mágica e um cálice ritual de 1.500 drakes, ambos com testes de Necromancia.
+
+@@ 152:6
+Coloque o coração no altar e golpeie-o com a arma preparada. Recolha no cálice cada gota de sangue que ficar na arma. Se beber o sangue em até 5 minutos, sua vida natural se prolonga por 1d100 anos. Se for um lich, apenas deixa de se decompor e mantém aparência viva durante esse período.
+
+@@ 152:7
+Se o teste inicial de Necromancia falhar, o rito dá errado e a vida não é prolongada. Role 1d5 e então essa quantidade de dados de 5 faces; some os resultados. O personagem envelhece esse número de anos (ou se decompõe, se for um lich).
+
+@@ 152:8
+Armadilha de Almas
+
+@@ 152:9
+Cria uma rede etérea que atrai almas a quilômetros de distância. Quando seres inteligentes morrem na área, seus últimos pensamentos tornam-se iscas para o desejo da alma de alcançar a vida após a morte. Pouquíssimos conhecem o rito; menos ainda podem executá-lo. Até Príncipes Daédricos negociariam por tal tesouro.
+
+@@ 152:10
+Exige um altar especial com uma Urna das Almas ornamentada, artefato misterioso e inestimável cujo acesso sempre requer grande sacrifício. O rito leva 12 horas e exige teste de Necromancia com −20. Em caso de sucesso, a rede cobre um número de quilômetros igual a 50 vezes os GS. Almas Negras que morrerem na área são presas na urna até serem transferidas para gemas da alma.
+
+@@ 152:11
+Há formas de evitar a armadilha. Em geral, seguir os ensinamentos de uma divindade e cumprir seus sacramentos ajuda a alma a chegar ao destino adequado. Solo consagrado também repele a rede. Por fim, guias espirituais muito habilidosos podem conduzir uma alma perdida, mas isso exige um ritual complexo e grande rapidez.
+
+@@ 153:15
+2 ingredientes Comuns
+
+@@ 153:16
+1 ingrediente Incomum
+
+@@ 153:17
+1 ingrediente Raro
+
+@@ 153:18
+1 ingrediente Muito Raro
+
+@@ 153:19
+1 ingrediente Extremamente Raro
+
+@@ 153:20
+1 ingrediente Lendário
+
+@@ 153:21
+Alquimia
+
+@@ 153:22
+Alquimia mistura ingredientes naturais e sobrenaturais para produzir poções imbuídas de efeitos mágicos. Alquimistas aproveitam a magicka armazenada neles para reproduzir muitos efeitos de feitiços ou criar venenos capazes de derrubar inimigos rapidamente.
+
+@@ 153:23
+{Poções} são frascos de uso único feitos com ingredientes alquímicos e capazes de conceder efeitos mágicos. O Capítulo 7 traz uma lista de poções comuns. Poções têm ENC 0.
+
+@@ 153:24
+Ingredientes Alquímicos
+
+@@ 153:25
+O poder de uma poção é limitado pela qualidade de seus ingredientes. {Ingredientes Alquímicos} têm três atributos principais: escola, força e profundidade.
+
+@@ 153:26
+A {Escola} determina os tipos de efeito que o ingrediente pode produzir. Cada efeito desejado na poção exige um ingrediente da escola correspondente.
+
+@@ 153:27
+A {Força} mede a magicka armazenada no ingrediente e limita o custo do efeito que ele pode criar. Ingredientes melhores têm mais força e permitem efeitos mais poderosos.
+
+@@ 153:28
+A {Profundidade} mede a complexidade e o poder dos efeitos possíveis. Um efeito criado com o ingrediente não pode ter nível de feitiço acima dessa profundidade.
+
+@@ 153:29
+Qualidade dos Ingredientes
+
+@@ 153:30
+Ingredientes melhores têm maior Força e Profundidade. A tabela apresenta os níveis de qualidade, custos e valores correspondentes para ingredientes alquímicos de qualquer tipo.
+
+@@ 153:32
+Coletando Ingredientes
+
+@@ 153:33
+Qualquer pessoa com noções de Alquimia identifica ingredientes comuns, mas alquimistas experientes sabem onde encontrar os melhores. Para procurá-los, faça um teste de Alquimia a cada 4 horas (no máximo dois testes por dia de tempo livre). Compare os GS com a tabela. Escolha a escola de cada ingrediente coletado.
+
+@@ 153:35
+8 ingredientes Onipresentes OU 4 Abundantes OU
+
+@@ 153:36
+É possível reduzir um resultado para uma linha inferior. **Em caso de sucesso crítico na coleta, conte como se tivesse obtido os maiores GS possíveis para seu número-alvo, mais 1** (por exemplo, 8 GS com alvo 74).
+
+@@ 154:1
+Criando Poções
+
+@@ 154:2
+Esta seção traz as regras para criar poções. A Alquimia exige um Laboratório de Alquimia, descrito em Ferramentas (página 181).
+
+@@ 154:3
+**O básico:** Diferentemente dos feitiços, poções não têm formas. Escolha os efeitos, defina seus parâmetros para calcular o custo final e anote-os para consulta.
+
+@@ 154:4
+**Poções de múltiplos efeitos:** É possível criar poções que produzem vários efeitos ao serem consumidas. São mais difíceis de fazer, mas o processo pouco difere do de uma poção normal.
+
+@@ 154:5
+**Aprendendo efeitos:** Qualquer efeito de qualquer escola pode ser usado em poções, embora efeitos acima do grau do personagem em Alquimia sejam mais difíceis.
+
+@@ 154:6
+**Material de consulta:** A lista completa de efeitos está no Apêndice.
+
+@@ 154:7
+Etapa 1: Escolher Ingredientes
+
+@@ 154:8
+Escolha os ingredientes da poção. Cada um permite acrescentar um efeito. Uma poção pode conter no máximo três ingredientes e, portanto, três efeitos, **que devem ser diferentes**.
+
+@@ 154:9
+Etapa 2: Escolher Efeitos e Parâmetros
+
+@@ 154:10
+Escolha até três efeitos e defina seus parâmetros. **Só podem ser usados efeitos com o atributo Poção.**
+
+@@ 154:11
+As escolas dos efeitos dependem das escolas e da quantidade dos ingredientes. Por exemplo, ingredientes de Destruição e Alteração permitem um efeito de cada escola. Cada efeito tem um nível de feitiço que determina sua força e não pode superar a Profundidade do ingrediente correspondente.
+
+@@ 154:12
+Etapa 3: Determinar o Custo
+
+@@ 154:13
+Insira os níveis escolhidos nas fórmulas de custo dos efeitos. Se o custo exceder a Força do ingrediente correspondente, reduza o nível do efeito ou use um ingrediente mais forte.
+
+@@ 154:14
+Etapa 4: Criar a Poção
+
+@@ 154:15
+Faça um teste de Alquimia. **Ele sofre −10 por nível em que o efeito de maior nível superar o grau do personagem em Alquimia e mais −10 se a poção tiver vários efeitos.** O preparo leva um número de horas igual à soma dos níveis dos efeitos e exige ferramentas alquímicas. Ingredientes são perdidos se o teste falhar.
+
+@@ 154:16
+**Nota importante:** As penalidades do teste de Alquimia diferem das de conjuração. Aqui não há Nível de Conjuração: um alquimista Novato (0) que tente criar uma poção com efeito de nível 1 sofre −10 no teste de Alquimia.
+
+@@ 154:17
+Se o teste falhar criticamente, ou falhar normalmente ao criar uma poção com vários efeitos **ou** com um efeito acima do grau em Alquimia, ocorre uma reação adversa. Role 1d4 na tabela de reações adversas de criação e some o maior nível de feitiço da poção.
+
+@@ 155:20
+Etapa 5: Finalizar a Poção
+
+@@ 155:21
+Anote os efeitos da nova poção para consulta e acrescente-a ao equipamento do personagem!
+
+@@ 155:22
+**Duração:** Se um efeito tiver o atributo Manutenção, multiplique sua duração básica pela Força do ingrediente dividida pelo custo do efeito (arredonde para baixo).
+
+@@ 155:23
+*Exemplo: Um efeito que normalmente dura 1 rodada e custa 3 magicka no nível escolhido durará 3 rodadas se for feito com um ingrediente de Força 10.*
+
+@@ 155:24
+Criando Venenos
+
+@@ 155:25
+Alquimistas também criam venenos para aplicar em armas. Isso exige uma unidade de ingredientes de Destruição, 1 hora e um teste de Alquimia, com −10 por nível em que o veneno superar o grau do personagem em Alquimia. Aplique em armas ou munições com a ação Preparar Arma; dura 1 minuto (10 rodadas). Quem sofrer dano de arma ou munição envenenada deve passar em um teste de Resistência ou sofrer dano de veneno que ignora armadura.
+
+@@ 155:27
+Toxinas
+
+@@ 155:28
+Venenos com efeitos que não causam dano são toxinas e seguem outras regras. São preparados como poções normais, mas apenas com efeitos de feitiço que tenham o atributo Toxina.
+
+@@ 155:29
+Esses compostos complexos perdem a potência mais depressa quando aplicados em armas ou munições: duram 1 minuto (10 rodadas) ou três acertos, o que ocorrer primeiro.
+
+@@ 155:30
+Quem sofrer dano de uma arma com toxina usa Resistência em todos os testes de característica exigidos pelos efeitos mágicos da toxina.
+
+@@ 156:5
+Contratempos Mágicos
+
+@@ 156:6
+A magia pode ser perigosa tanto para o alvo quanto para quem a usa. Quando um processo mágico produz uma {Reação Adversa} contra seu operador, consulte esta seção. Reações alquímicas seguem outras regras, descritas adiante. O Mestre pode criar efeitos próprios.
+
+@@ 156:7
+Tabelas de Reação Adversa de Feitiços
+
+@@ 156:8
+As reações dependem da escola do efeito que falhou. **Por padrão, role 1d4 na tabela correspondente.** Em geral, some o nível do feitiço ao resultado, conforme a regra que causou a reação.
+
+@@ 156:9
+**Reações Adversas de Alteração**
+
+@@ 156:10
+**Brisa:** Um vento leve surge a algumas dezenas de metros do conjurador. **Vazamento de Magicka:** Perde 2d8 magicka. Para onde foi? **Troca:** Troca instantaneamente de lugar com outro personagem aleatório a até 30 m. **Peso Esmagador:** Todos a até 30 m, inclusive o conjurador, sofrem −10 em testes por 1d4 rodadas. **Solavanco:** O mundo parece se esticar e arremessa todos a até 10 m, inclusive o conjurador, 2d10 m numa direção horizontal aleatória. **Escorregar:** A área de 20 m fica escorregadia por 1d4 rodadas; cada personagem testa Agilidade a cada rodada para não cair. **Distúrbio Cronológico:** Por 1d4 minutos, os feitiços do conjurador só surtem efeito 1d4 rodadas após lançados. É preciso passar em Percepção para notar seu surgimento e poder reagir. **Levitação Descontrolada:** O conjurador sobe 1d12 m, flutua por 1d4 rodadas e cai; sofre −20 em ações enquanto gira sem controle. **Gravidade Solta:** Todos a até 10 m, inclusive o conjurador, caem para cima 3d8 m e depois despencam. **Força:** O conjurador testa Vontade ou morre instantaneamente, despedaçado por forças incríveis.
+
+@@ 156:11
+**Reações Adversas de Conjuração**
+
+@@ 156:12
+**Voz de Outro Mundo:** Todos a algumas dezenas de metros ouvem sussurros estranhos. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **O Que É Aquilo?:** Um objeto de outro mundo cai de uma fenda próxima. O Mestre o escolhe; é feito de material estranho e desaparece após 1d4 rodadas. **Desvinculado:** Se o feitiço invocaria ou vincularia uma entidade, funciona, mas ela surge sem o Traço ou qualidade Vinculado e pode agir livremente.
+
+@@ 156:13
+Se Desvinculado não se aplicar, use o resultado seguinte. **Retaliação:** A entidade contatada ataca mentalmente; o conjurador perde 3d10 magicka. **Visitante Mental:** Uma entidade entra sem convite na mente do conjurador por 1d6 rodadas e impõe −10 em todos os testes. **Scamps de Repente!:** Um clarão abre uma fenda e 2d6 Scamps surgem, espalhando confusão. **Fenda:** Uma abertura aparece a até 10 m; a gravidade puxa lentamente todos a até 2d8 m. Agarrar-se ao chão ou a um objeto exige teste de Força. A fenda dura 1d4 rodadas; quem a atravessa vai para outro lugar. **Glup!:** O personagem testa Vontade ou é sugado para outro reino, desaparecendo para sempre.
+
+@@ 157:5
+deve ser retirado do jogo.
+
+@@ 157:6
+**Reações Adversas de Destruição**
+
+@@ 157:7
+**Dor Misteriosa:** Todos a algumas dezenas de metros sentem pontadas. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **Drenado:** Perde 1 PVg. **Explosão de Energia:** Todos a até 20 m, exceto o conjurador, testam Força ou caem. **Geada:** Objetos inanimados a até 30 m congelam; quem se move ali testa Agilidade ou cai. **Exausto:** O conjurador perde 1d4 PVg. **Para-raios:** Um raio atinge um alvo aleatório a até 10 m, inclusive o conjurador, causando 2d8 de dano de choque no local atingido. **Redirecionado:** Se o feitiço tinha alvo, ele atinge o conjurador; caso contrário, use o resultado anterior. **Poder Avassalador:** O conjurador testa Vontade ou morre consumido pela energia invocada. **Bum!:** Testa Vontade ou explode e morre; todos a até 2d8 m sofrem 4d10 de dano de fogo.
+
+@@ 157:8
+**Reações Adversas de Ilusão**
+
+@@ 157:9
+**Eca!:** A magia só deixa um cheiro horrível. **Funcionou, Sim!:** O conjurador acredita ter lançado o feitiço, mas não lançou. **Língua Pesada:** Não consegue falar por 1d4 rodadas. **Escuridão:** Todas as luzes a até 100 m apagam por 1d4 rodadas. **Clarão!:** Todos a até 20 m, inclusive o conjurador, ficam Cegos e Surdos por 1d4 rodadas. **Tô Bêbado? Imagina!:** Perde 2 PVg e fica muito embriagado por 1d12 minutos. **Meu Pior Inimigo:** Quem olhar nos olhos do conjurador parecerá um inimigo para ele. **Visão Dupla:** Uma cópia surge e tenta matá-lo por 1d6 rodadas, depois desaparece. **Prisão Mental:** Fica inconsciente e indefeso, preso na própria mente por 1d4 dias. **Desapareceu:** Testa Vontade ou sua mente vira uma página em branco; o personagem
+
+@@ 157:10
+*“Isso foi só parte do que aconteceu. A magia como a conhecemos vem de Vanus Galerion. Ele reorganizou as escolas para que todos as entendessem. Inventou instrumentos de alquimia e encantamento para que qualquer um criasse o que quisesse, conforme a habilidade e os recursos, sem medo de reações adversas. Bem, foi isso que ele conseguiu no fim.”*
+
+@@ 157:11
+*Feyfolken*
+
+@@ 158:5
+**Reações Adversas de Necromancia**
+
+@@ 158:6
+**Visões...:** Contornos de fantasmas aparecem, encaram e sussurram, causando um arrepio, antes de sumir. **Morte Demais na Mente:** As almas tocadas pela magia rasgam os pensamentos do conjurador, que perde 2d8 PM. **Decomposição Acelerada:** Cadáveres inanimados a até 10 m perdem carne e músculos; só restam ossos. **Podridão:** Manchas escuras surgem na pele. Por 1d4 rodadas, sofre 1d4 de dano mágico no início do turno. Cura por poção ou feitiço encerra o efeito. **...De Grande Perigo!:** Um Fantasma surge em local aleatório a até 10 m, segue o conjurador e prega peças por 2d6 rodadas. Todos no encontro testam Pânico com −10. Não é hostil, a menos que provocado. **Isso Me Cura... Certo?:** A vida em volta murcha; todos a até 20 m, inclusive o conjurador, sofrem 2d6 de dano mágico.
+
+@@ 158:7
+**Rigor Mortis Tardio:** Todos os mortos-vivos a até 10 m do conjurador e do alvo testam Vontade com −10 ou ficam Paralisados por 2d4 rodadas. **Necromancia em Sua Melhor Forma... Quase:** Cadáveres, ossos e outros materiais necromânticos a até 10 m são reanimados, desvinculados e hostis aos vivos por 1d4 rodadas. O Mestre define o que surge. **Parecem Irritados...:** Mortos vingativos rompem os vínculos e atacam o mestre. Todos os mortos-vivos nas distâncias seguintes recebem os efeitos por 2d4 rodadas:
+
+@@ 158:8
+10 m: Desvinculados
+
+@@ 158:9
+5 m: Frenéticos; atacam apenas os vivos
+
+@@ 158:10
+2 m: Frenéticos; atacam o conjurador. **Um de Nós! Um de Nós!:** O conjurador testa Vontade ou sua vida é drenada e ele vira uma monstruosidade morta-viva com seu próprio perfil, agora um PNJ controlado pelo Mestre.
+
+@@ 159:5
+**Reações Adversas de Misticismo**
+
+@@ 159:6
+**Visão:** Todos a algumas dezenas de metros veem flashes de eventos aleatórios. **Sifão de Magicka:** O conjurador perde 1d8 magicka; um personagem aleatório a até 30 m recebe o mesmo valor. **Esquecimento:** Na próxima tentativa de lançar um feitiço em até 1 minuto, descobre que o esqueceu até o fim do período. **Torvelinho:** Percebe o tempo de modo não linear por 1d4 rodadas e precisa passar em Percepção para agir. **Visão Infinita:** Enxerga vários planos da realidade e fica Cego por 1d4 rodadas. **Dobra:** Desaparece e reaparece num ponto aleatório a até 300 m. **Conversa Involuntária:** Liga-se telepaticamente a alguém aleatório a até 100 m. Ambos ouvem os pensamentos um do outro por 1d4 minutos e precisam testar Vontade a cada rodada para agir. **Inversão:** Por 1d6 rodadas, os feitiços do conjurador têm efeitos opostos; o Mestre decide quais. **Zona Antimagia:** Uma área de 25 m surge em volta do conjurador. Todos nela perdem a magicka atual; encantamentos constantes param até sair, outros perdem a carga e poções perdem o efeito para sempre. Dura 1d4 minutos. **Fogo da Alma:** O conjurador testa Vontade ou sua alma é destruída, matando-o instantaneamente.
+
+@@ 159:7
+**Reações Adversas de Restauração**
+
+@@ 159:8
+**Sobressalto:** Todos a algumas dezenas de metros se contraem levemente. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **Praga:** Plantas a até 50 m murcham e morrem. **Sem Fôlego:** Perde 1d4 PVg. **Envelhecimento Localizado:** Um membro aleatório fica Inutilizado por 1d8 rodadas. **Força Recém-Descoberta:** Recebe 50 de Força por 1 minuto, mas qualquer ação além de ficar parado exige teste de Agilidade com −40; se falhar, cai. **Algo Está Errado...:** Seu corpo se transforma. Role 1d10 para cada Característica; resultados 6+ trocam de valor com o próximo 6+. Repita a cada hora por 1d4 horas, depois o corpo volta ao normal. **Contorções:** Espasmos o deixam indefeso por 1d4 rodadas. **Crescimento Excessivo:** Um membro aleatório cresce sem controle e fica Inutilizado por 1d4 minutos. Teste Resistência com −20; se falhar, no turno seguinte o membro explode e se perde, causando 3d8 de dano que ignora armadura e reduções. Depois da duração, volta ao normal. **Adrenalina:** O conjurador testa Resistência ou morre em segundos.
+
+@@ 160:7
+Os olhos ficam azuis por 1d5 horas.
+
+@@ 160:8
+O hálito fica refrescante por 1d5 horas.
+
+@@ 160:9
+Surge uma cicatriz estranha e aleatória.
+
+@@ 160:10
+O personagem fica invisível para si mesmo.
+
+@@ 160:11
+O cabelo fica verde por 1d5 horas.
+
+@@ 160:12
+A pele fica transparente por 1d5 minutos.
+
+@@ 160:13
+O hálito fica fétido por 1d5 horas.
+
+@@ 160:14
+Sente cheiro de fumaça por 1d5 horas.
+
+@@ 160:15
+Sua em excesso por 1d5 minutos.
+
+@@ 160:16
+Sente uma sede extrema.
+
+@@ 160:17
+Sente coceira pelo corpo por 1d5 minutos.
+
+@@ 160:18
+Sente um gosto residual estranho.
+
+@@ 160:19
+A voz fica mais grave por 1d5 horas.
+
+@@ 160:20
+Fica muito perfumado por 1d5 minutos.
+
+@@ 160:21
+O cabelo cresce depressa por uma semana.
+
+@@ 160:22
+Reações Adversas Alquímicas
+
+@@ 160:23
+Há dois tipos de reação adversa de poções: na criação e no consumo. **Por padrão, role 1d4 na tabela correspondente.** Em geral, some ao resultado o nível do efeito que causou a reação, conforme a regra específica.
+
+@@ 160:24
+**Reações Adversas de Criação**
+
+@@ 160:25
+**Nada!:** A poção borbulha sem parar, mas funciona normalmente. **Nada!:** É espessa, marrom e malcheirosa, mas parece normal; conte como reação adversa. **Puf!:** Vira uma coluna de espuma e se perde. **Ops!:** Vira massa borrachuda; perde-se a poção. Teste Sorte ou as ferramentas também são destruídas. **Eca!:** Tem odor terrível e grumos; conte como reação adversa. **Fsss:** Ferve sem controle, exalando vapores horríveis; perde-se a poção. Todos na área testam Vontade ou vomitam. **Veneno!:** Exala vapores tóxicos. Quem os respirar sofre 1d8 de dano de veneno no corpo; quem beber a poção sofre 3d8. Ignora armadura. **Queima!:** Vira ácido fervente e atravessa o recipiente. Teste Agilidade ou sofra 1d6 de dano em local aleatório. Poção e ferramentas se perdem. **O Quê?:** Fica negra, borbulha e solta vapor que parece gritar; conte como reação adversa. **Bum!:** Explode, causando 2d8 de dano de fogo a todos a até 5 m. Poção e ferramentas se perdem, junto com bastante cabelo.
+
+@@ 160:26
+Reações Adversas de Poções
+
+@@ 160:27
+Alguns resultados acima indicam que a própria poção sofreu reação adversa: ganhou um efeito extra, geralmente negativo. Marque-a assim na ficha. Ao consumi-la, role 1d10 na tabela abaixo.
+
+@@ 160:28
+**Reações Adversas de Poções**
+
+@@ 160:29
+**Podia Ser Pior!:** Role 2d8 na tabela de Efeitos Menores e aplique o resultado junto aos efeitos normais. **Nada!:** Nada acontece. **Eca!:** A poção funciona, mas tem gosto horrível. Teste Vontade com −20 ou vomite sem controle e fique indefeso por 1 rodada. **Veneno!:** Além dos efeitos normais, causa 2d10 de dano de veneno no corpo, ignorando armadura. **Não Enxergo!:** Além dos efeitos normais, causa Cegueira por 1d5 horas. **Queima!:** Além dos efeitos normais, o personagem pega fogo e recebe Queimando (1) no corpo. **Paralisia!:** Fica Paralisado imediatamente por 1d5 rodadas. **Veneno Letal!:** Além dos efeitos normais, sofre 3d8 de dano de veneno no corpo, ignorando armadura.
+
+@@ 161:17
+Encantamento
+
+@@ 161:18
+Encantar é conferir propriedades mágicas a objetos por meio da energia de uma alma aprisionada e de rituais arcanos.
+
+@@ 161:19
+Almas e Gemas da Alma
+
+@@ 161:20
+Todo ser em Elder Scrolls tem alma: a essência que anima seu corpo. Há almas negras e brancas. {Almas Negras} são as mais poderosas, de seres superiores como homens e mer. {Almas} {Brancas} pertencem a seres menores, como animais ou Daedra.
+
+@@ 161:21
+Para alimentar um encantamento, primeiro aprisione a alma numa {Gema da Alma}, cristal mágico natural. O feitiço Aprisionar Alma vincula o alvo à gema. Se ele morrer sob esse efeito, a alma é capturada e convertida em energia da alma.
+
+@@ 161:22
+{Energia da Alma} é a magicka da alma disponível para encantamentos. Depois que uma gema recebe qualquer energia, não pode receber mais. **Almas Negras têm sempre 1.500 de energia; usar uma Gema da Alma Negra limita os testes de Encantamento pela perícia Necromancia do encantador.**
+
+@@ 161:23
+Cada tipo de gema tem capacidade máxima e aceita apenas certos tipos de alma. Uma alma não cabe numa gema cuja capacidade seja inferior à energia dela.
+
+@@ 161:25
+Nível de Encantamento do Item e do Material
+
+@@ 161:26
+A energia da alma não é o único limite: cada item suporta certa potência. Itens encantáveis têm um {Nível de Encantamento} (NE), a energia máxima da alma que pode ser usada para encantá-los. O excedente se perde ao fim do processo.
+
+@@ 161:27
+Itens sem nível de encantamento indicado têm NE 10. Veja o Capítulo 7.
+
+@@ 161:28
+Encantando Armas e Armaduras
+
+@@ 161:29
+Uma arma ou peça de armadura encantada recebe a qualidade Mágica além dos efeitos descritos do encantamento.
+
+@@ 161:30
+Usando Equipamento Encantado
+
+@@ 161:31
+Um personagem só pode usar um item encantado por local de acerto (braços e pernas esquerdo e direito, corpo e cabeça), ou um conjunto de roupas ou vestes, um colar e dois anéis, além de um item empunhado (arma ou escudo) em cada mão.
+
+@@ 161:32
+Restrição e Atributos de Feitiço
+
+@@ 161:33
+Ao aplicar ou usar efeitos de feitiço em encantamentos, Contenção de Feitiço, Sobrecarga e Reforço não se aplicam.
+
+@@ 161:34
+*“Conhecimento perigoso ainda é conhecimento e, portanto, útil. Pela minha experiência, geralmente é o mais útil.”*
+
+@@ 161:35
+*Lorde Mago Neloth, Mestre de Sadrith Mora*
+
+@@ 162:1
+Encantamentos de Conjuração
+
+@@ 162:2
+Esta seção explica como criar e usar encantamentos de conjuração.
+
+@@ 162:3
+**O básico:** São feitiços “armazenados” em um item. **Quem o empunha pode invocar a magia com a Ação Primária Conjurar Magia, lançando o feitiço como se o fizesse pessoalmente, mas sem teste de conjuração.** O feitiço pode ser convencional ou não convencional. Seu custo sai da reserva de energia da alma do item, não da magicka do usuário. **Feitiços com Manutenção podem ser mantidos pagando dessa reserva, mas só um efeito de Manutenção por encantamento pode permanecer ativo de cada vez.**
+
+@@ 162:4
+A {Força do Vínculo} indica a qualidade do encantamento. Quanto maior, mais facilmente o usuário molda o feitiço. Ela é calculada na etapa final de criação.
+
+@@ 162:5
+Ao lançar um feitiço pelo item, o usuário conta como se tivesse passado no teste de conjuração com GS iguais à Força do Vínculo.
+
+@@ 162:6
+**Reserva de Energia da Alma e Recarga:** Cada uso consome energia da {Reserva de Energia da Alma} do item, calculada na etapa final. Se o custo a reduziria abaixo de zero, o encantamento não pode ser usado até ser recarregado. Para recarregar, o personagem precisa ser treinado em Encantamento (sem teste) e possuir uma gema com energia. Após um ritual de 1 minuto, a energia da gema passa para a reserva. O excedente acima do máximo se perde, e a gema é destruída.
+
+@@ 162:7
+**Encantamentos de vários feitiços:** Podem armazenar até três feitiços. São mais difíceis de criar e exigem o talento **Encantador Múltiplo (página 77)**. Ao usar o item, escolha um feitiço e pague seu custo com a reserva de energia da alma.
+
+@@ 162:8
+**Aprendendo efeitos e formas:** O encantador não precisa conhecer o feitiço armazenado. Pode combinar quaisquer efeitos e formas disponíveis para criar feitiços, sem treinamento na escola correspondente. Usar um feitiço acima de seu grau em Encantamento pode ser mais difícil.
+
+@@ 162:9
+**Elo Mental:** Se o efeito tiver este atributo, quem empunha o encantamento paga o custo em PA.
+
+@@ 162:10
+**Encantamentos de Invocar Arma ou Armadura:** Um item invocado não pode ocupar o mesmo espaço do item encantado que o gerou, sob risco de instabilidade quando entra e sai de Oblivion.
+
+@@ 162:11
+Da mesma forma, substituir por outro item vinculado um item encantado que gera um item Vinculado provoca falha em cascata dos encantamentos.
+
+@@ 162:12
+Em termos de regras, se um item invocado coexistir no mesmo local de acerto do item encantado (como peitoral encantado que invoca outro peitoral, ou botas que invocam um peitoral sobre o peitoral que gera um elmo), role 1d100 no início de cada turno. Com 20 ou menos, o personagem sofre imediatamente um ferimento nesse local.
+
+@@ 162:13
+**Material de consulta:** Os efeitos e formas estão no Apêndice. Siga as etapas para imbuir um item com encantamento de conjuração.
+
+@@ 162:14
+Etapa 1: Escolher o Item
+
+@@ 162:15
+Escolha o item a encantar. Qualquer item serve, mas alguns têm Nível de Encantamento baixo demais para efeitos poderosos. Itens sem nível indicado têm NE 10.
+
+@@ 162:16
+Etapa 2: Escolher a Gema da Alma
+
+@@ 162:17
+Escolha uma gema com energia da alma armazenada. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 162:18
+Etapa 3: Escolher os Feitiços
+
+@@ 162:19
+O encantamento pode armazenar feitiços convencionais ou não convencionais. Para os convencionais, escolha na lista deste capítulo. Os não convencionais
+
+@@ 163:1
+devem ser construídos com os efeitos e formas do Apêndice, mas o encantador não precisa gastar tempo nem dinheiro para criar o feitiço, nem fazer teste para isso.
+
+@@ 163:2
+Anote o nível e o custo de conjuração de cada feitiço escolhido para a próxima etapa. Se houver vários, anote os detalhes de todos.
+
+@@ 163:3
+Etapa 4: Criar o Encantamento
+
+@@ 163:4
+Realize um ritual de cerca de 8 horas que consome aproximadamente 100 drakes em materiais.
+
+@@ 163:5
+**Faça um teste de Encantamento com −10 por nível em que o feitiço escolhido superar seu grau na perícia, se aplicável.** Teste novamente para cada feitiço adicional. Uma falha indica que aquele feitiço não foi encantado.
+
+@@ 163:6
+**Nota importante:** As penalidades do teste de Encantamento diferem das de conjuração. Não há Nível de Conjuração aqui: um encantador Novato (0) que tente incluir um efeito de nível 1 sofre −10 no teste de Encantamento.
+
+@@ 163:7
+Etapa 5: Finalizar o Encantamento
+
+@@ 163:8
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se algum teste passar, o item encantado é criado. Anote os seguintes dados:
+
+@@ 163:9
+**Feitiços:** Registre custo, nível e efeitos de cada feitiço incluído.
+
+@@ 163:10
+**Força do Vínculo:** É igual aos GS do teste de Encantamento; com sucesso crítico, vale o máximo de GS possível mais 1.
+
+@@ 163:11
+**Reserva máxima de energia da alma:** É a energia da gema, limitada pelo NE do item.
+
+@@ 164:2
+**Efeito (NF = Nível do Feitiço)**
+
+@@ 164:4
+[Fogo, Gelo, Choque, Veneno]
+
+@@ 164:5
+A arma causa NF de dano adicional de [Tipo].
+
+@@ 164:7
+Exaustão
+
+@@ 164:8
+O alvo testa Resistência com (30 − [10 × NF]) ou perde 1 PVg.
+
+@@ 164:10
+Luz Solar
+
+@@ 164:11
+A arma causa NF de dano de fogo adicional, que conta como luz solar.
+
+@@ 164:13
+Drenar Magicka
+
+@@ 164:14
+A arma faz o alvo perder 4 × NF PM.
+
+@@ 164:16
+[Fogo, Gelo, Choque, Veneno]
+
+@@ 164:17
+A arma dá ao alvo o Traço Fraqueza ([Tipo], NF) por Y rodadas.
+
+@@ 164:19
+Fraqueza à Magia
+
+@@ 164:20
+A arma dá ao alvo o Traço Fraqueza (Magia, NF) por Y rodadas.
+
+@@ 164:22
+Paralisar
+
+@@ 164:23
+O alvo testa Vontade com (30 − [10 × NF]) ou fica Paralisado por Y rodadas.
+
+@@ 164:25
+Aprisionar Alma (NF 2)
+
+@@ 164:26
+gema adequada à escolha de quem empunha (limitada pela capacidade da gema).
+
+@@ 164:27
+Absorver Vida
+
+@@ 164:28
+Quem empunha recupera NF PV, até o dano causado pelo golpe após reduções.
+
+@@ 164:30
+Absorver Magicka
+
+@@ 164:31
+A arma faz o alvo perder 4 × NF PM; quem empunha recupera o mesmo valor.
+
+@@ 164:33
+Dissipar
+
+@@ 164:34
+Dissipa efeitos mágicos de NF ou menos. Encantamentos constantes voltam após 1d4 rodadas.
+
+@@ 164:36
+Desintegrar
+
+@@ 164:37
+A arma aplica Danificada (NF) à armadura atingida ou à arma usada para aparar ou contra-atacar.
+
+@@ 164:39
+Expulsar Mortos-Vivos
+
+@@ 164:40
+Alvo Morto-Vivo testa Vontade com (30 − [10 × NF]) ou foge por Y rodadas.
+
+@@ 164:42
+Silêncio
+
+@@ 164:43
+O alvo testa Vontade com (30 − [10 × NF]) ou fica Silenciado por Y rodadas.
+
+@@ 164:45
+Encantamentos de Golpe
+
+@@ 164:46
+Esta seção explica como criar e usar encantamentos de golpe.
+
+@@ 164:47
+**O básico:** Aprimoramentos de armas que produzem efeitos ofensivos em combate. **Seus efeitos se aplicam a cada acerto bem-sucedido da arma.** Não precisam de recarga nem têm reserva de energia da alma. Munição assim encantada funciona apenas uma vez.
+
+@@ 164:48
+**Aprendendo efeitos:** Esses encantamentos usam os efeitos próprios da tabela abaixo.
+
+@@ 164:49
+Etapa 1: Escolher o Item
+
+@@ 164:50
+Escolha uma arma corpo a corpo ou à distância. Algumas têm NE baixo demais para efeitos poderosos. Munição pode ser encantada em lotes de 25 disparos (use o NE de um disparo). Itens sem nível indicado têm NE 10.
+
+@@ 164:51
+Etapa 2: Escolher a Gema da Alma
+
+@@ 164:52
+Escolha uma gema com energia da alma. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 164:54
+Fraqueza Elemental
+
+@@ 164:55
+Se o alvo atingido morrer em até 1 minuto, sua alma fica presa numa
+
+@@ 164:56
+Etapa 3: Escolher o Efeito
+
+@@ 164:57
+Escolha um efeito da tabela Encantamentos de Golpe ao fim desta seção; escolha no máximo um, a menos que o personagem tenha o talento Encantador Múltiplo (página 77). Defina o nível do feitiço. O custo total dos efeitos não pode superar a energia da alma na gema nem o NE do item.
+
+@@ 164:58
+Etapa 4: Criar o Encantamento
+
+@@ 164:59
+O ritual leva cerca de 8 horas e consome aproximadamente 100 drakes em materiais. Faça um teste de Encantamento com −10 por nível em que a soma dos níveis dos efeitos superar seu grau na perícia, se aplicável. Se falhar, o efeito não é encantado.
+
+@@ 164:60
+Etapa 5: Finalizar o Encantamento
+
+@@ 164:61
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se passar no teste, o item encantado é criado. Anote os detalhes para consulta.
+
+@@ 164:62
+**Regra opcional — Cargas dos Encantamentos de Golpe:** Para funcionarem como encantamentos de conjuração, divida o custo final por dez e use as regras de Energia da Alma e Níveis de Encantamento (página 165).
+
+@@ 165:3
+1/min
+
+@@ 165:4
+1/h
+
+@@ 165:5
+1/dia
+
+@@ 165:6
+1/sem.
+
+@@ 165:7
+1/mês
+
+@@ 165:8
+1/ano
+
+@@ 165:9
+nunca
+
+@@ 165:10
+Encantamentos Constantes
+
+@@ 165:11
+Esta seção explica como criar e usar encantamentos constantes.
+
+@@ 165:12
+**O básico:** Encantamentos passivos aplicáveis a qualquer item, que afetam continuamente quem o veste ou empunha. **Seus efeitos são aplicados no início de cada rodada, independentemente da duração normal.** Se dissipados, voltam após 1d4 rodadas. Não exigem recarga nem têm reserva de energia da alma. O usuário pode ativá-los ou desativá-los voluntariamente a qualquer momento.
+
+@@ 165:13
+**Aprendendo efeitos e formas:** Pode-se usar qualquer efeito de qualquer escola que tenha o atributo Manutenção e duração definida, mesmo sem conhecer o feitiço correspondente.
+
+@@ 165:14
+**Encantamentos de vários efeitos:** Podem conter até três efeitos. São mais difíceis de criar e exigem o talento **Encantador Múltiplo (página 77)**.
+
+@@ 165:15
+**Material de consulta:** A lista completa de efeitos está no Apêndice.
+
+@@ 165:16
+Etapa 1: Escolher o Item
+
+@@ 165:17
+Escolha o item a encantar. Qualquer item serve, mas alguns têm NE baixo demais para efeitos poderosos. Itens sem nível indicado têm NE 10.
+
+@@ 165:18
+Etapa 2: Escolher a Gema da Alma
+
+@@ 165:19
+Escolha uma gema com energia da alma armazenada. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 165:20
+Etapa 3: Escolher os Efeitos Constantes
+
+@@ 165:21
+Eles não seguem as regras normais de criação de feitiços. Escolha os efeitos e compare a soma de seus níveis com a tabela abaixo.
+
+@@ 165:23
+**Os efeitos escolhidos devem ter o atributo Manutenção e uma duração específica.**
+
+@@ 165:24
+**Forma Etérea e efeitos de Conjuração ou Necromancia não podem ser escolhidos.**
+
+@@ 165:25
+Se a gema tiver energia suficiente, prossiga; caso contrário, o encantamento não consegue se sustentar e é impossível criá-lo.
+
+@@ 165:26
+Etapa 4: Criar o Encantamento
+
+@@ 165:27
+O ritual leva cerca de 8 horas e consome aproximadamente 100 drakes em materiais.
+
+@@ 165:28
+Faça um teste de Encantamento com −10 por nível em que o nível **total** dos efeitos superar seu grau na perícia, se aplicável.
+
+@@ 165:29
+Etapa 5: Finalizar o Encantamento
+
+@@ 165:30
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se passar no teste, o item encantado é criado. Anote os efeitos para consulta.
+
+@@ 165:31
+**Regra opcional — Encantamentos Constantes Amaldiçoados:** Se o grupo usar esta regra, o seguinte efeito também poderá ser incluído: **Nome:** Maldição. **Regra:** O usuário não pode desativar o encantamento. Pode testar Vontade logo após equipá-lo para removê-lo. Depois disso, o NF determina a frequência de novas tentativas:
+
+@@ 165:32
+Este efeito só pode ser aplicado a Encantamentos Constantes.
+
+@@ 166:1
+Pergaminhos de Feitiço
+
+@@ 166:2
+São itens mágicos feitos por Encantamento. Combinam conjuração de feitiços e encantamento, guardando a magia em um pergaminho com runas que reproduzem o efeito quando lidas.
+
+@@ 166:3
+**O básico:** Pergaminhos são de uso único e ativados com a ação Conjurar Magia. O feitiço armazenado é lançado automaticamente, sem custo de magicka; conta como sucesso com GS iguais à {Força do Vínculo} do pergaminho, que representa a qualidade da inscrição. O efeito é reproduzido exatamente como definido pelo criador, inclusive Sobrecarga ou extensão por Manutenção, quando aplicável.
+
+@@ 166:4
+**Aprendendo feitiços:** Só é possível criar pergaminhos de feitiços convencionais ou não convencionais que o personagem conheça. Um feitiço acima de seu grau em Encantamento pode ser difícil de usar.
+
+@@ 166:5
+Siga estas etapas para criar um pergaminho de feitiço:
+
+@@ 166:6
+Etapa 1: Reunir Materiais
+
+@@ 166:7
+Criar o pergaminho exige cerca de 25 drakes em materiais e um ritual de 1 hora.
+
+@@ 166:8
+Etapa 2: Criar o Pergaminho
+
+@@ 166:9
+Escolha um feitiço conhecido e faça um teste de Encantamento com −10 por nível em que o feitiço superar seu grau na perícia. Pague o custo como se o lançasse, com sua magicka ou a energia de uma gema da alma (que não é destruída). Decida se usará Sobrecarga (com seu Bônus de Vontade para o efeito do pergaminho) ou estenderá a duração por Manutenção, quando aplicável, e pague os custos respectivos.
+
+@@ 166:10
+Etapa 3: Finalizar o Pergaminho
+
+@@ 166:11
+Se passar, o pergaminho é criado. Sua Força do Vínculo é igual aos GS do teste de Encantamento. Anote os efeitos para consulta e acrescente o pergaminho ao equipamento do personagem.

@@ -1,0 +1,32 @@
+@@ 1 titulo
+Magia das Sombras
+
+@@ 2 par
+*O personagem aprendeu os segredos das sombras e pode usar sua magia.* **400 XP e conclusão de um rito que concede o avanço de elite.** Essa magia obscura e poderosa foi descoberta por Azra, o Senhor da Noite, primeiro mago a perceber que a sombra é reflexo de mundos possíveis gerados por forças em conflito, e não apenas ausência de luz.
+
+@@ 3 par
+Ao manipular sombras, o mago afeta as forças que as criaram e pode até mudar passado, presente ou futuro. A Magia das Sombras é mais comum perto das fronteiras entre Martelo Caído, Orlacéu e Alta Rocha, e rara em outros lugares.
+
+@@ 4 titulo
+Tornar-se Mago das Sombras
+
+@@ 5 par
+Para comprar talentos, possuir Índice de Convergência ou usar Poderes e Rituais de Congruência, é preciso o avanço de elite Mago das Sombras. A jornada é árdua, mas abre possibilidades além da magia comum: dominar as sombras e transcender luz e escuridão.
+
+@@ 6 par
+O caminho exige um ritual que une o personagem às sombras, abre sua alma a essa magia e vincula seu poder a uma característica: Inteligência, Percepção ou Presença. Cada uma representa uma abordagem própria. Esses rituais são raríssimos e em geral só conhecidos por quem já os realizou. Depois de encontrar um, é preciso passar num teste de Saber -20 para aprendê-lo; pode repetir no dia seguinte se falhar.
+
+@@ 7 par
+Cada ritual exige um teste do personagem contra si próprio: o jogador rola normalmente e o Mestre faz secretamente outro teste com o mesmo valor-alvo. Resolva como teste resistido; empate exige repetir. Isso representa a disputa com versões alternativas de si. Ao completar o ritual, o personagem ganha Índice de Convergência (1).
+
+@@ 8 titulo
+Rito do Conhecimento Secreto
+
+@@ 9 par
+Exige rigor intelectual e isolamento: uma semana ininterrupta de contemplação solitária, durante a qual o futuro mago cria um livro único, receptáculo de sua compreensão das sombras.
+
+@@ 10 par
+Primeiro, confeccione um tomo de obsidiana com papel, obsidiana polida na capa e cabelos de uma criatura de alma negra para prender as páginas. Misture um pouco do próprio sangue à tinta, sofrendo 1 de dano. Alguns materiais são difíceis de obter e não têm preço fixo. Encadernar o livro exige 8 horas de trabalho ativo na primeira tentativa; nas seguintes, metade desse tempo.
+
+@@ 11 par
+O ritual é mais complexo que a encadernação. Enquanto o mago cria o livro, incontáveis sombras suas fazem o mesmo. O tomo serve de ligação com versões alternativas de si,

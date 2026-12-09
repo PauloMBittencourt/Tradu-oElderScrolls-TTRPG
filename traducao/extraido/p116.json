@@ -1,0 +1,826 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    54.00001525878906,
+    105.39300537109375,
+    76.86001586914062
+   ]
+  ],
+  "en": "Diseases",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    95.91300201416016,
+    301.5019836425781,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.25531005859375,
+    122.89399719238281
+   ],
+   [
+    36.543399810791016,
+    121.91300201416016,
+    299.27105712890625,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    299.40411376953125,
+    148.8939971923828
+   ],
+   [
+    36.11220169067383,
+    147.91299438476562,
+    74.01710510253906,
+    161.8939971923828
+   ]
+  ],
+  "en": "Diseases are contracted from contact with diseased people, diseased animals, or other creatures which are filthy; such as skeevers or mudcrabs. Sometimes diseases can be caught as the result of traps, poisons, or environmental effects, such as Corprus.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    175.00999450683594,
+    208.1721954345703,
+    187.02000427246094
+   ],
+   [
+    54.1859016418457,
+    187.8300018310547,
+    267.1939392089844,
+    200.5399932861328
+   ],
+   [
+    54.5015983581543,
+    200.8300018310547,
+    279.4178161621094,
+    213.5399932861328
+   ],
+   [
+    54.1088981628418,
+    213.8300018310547,
+    275.99591064453125,
+    226.5399932861328
+   ],
+   [
+    54.276100158691406,
+    226.8300018310547,
+    263.7831726074219,
+    239.5399932861328
+   ],
+   [
+    54.5015983581543,
+    239.8300018310547,
+    275.3886413574219,
+    252.5399932861328
+   ],
+   [
+    54.444400787353516,
+    252.8300018310547,
+    269.3144226074219,
+    265.5400085449219
+   ],
+   [
+    54.375099182128906,
+    265.8299865722656,
+    259.4031677246094,
+    278.5400085449219
+   ],
+   [
+    54.375099182128906,
+    278.8299865722656,
+    184.1031951904297,
+    291.5400085449219
+   ]
+  ],
+  "en": "**Considerations When Using Diseases** Some groups love diseases, as they add opportunity for adventure and adversity for their characters, as well as provide a level of realism to their games. They are also useful to make characters with skill in Profession [Medicine] and resistance or immunity to disease really shine. Other groups might find diseases to be too much to track and only useful to add dramatic effect. Others still might decide to ignore them altogether.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    53.97249984741211,
+    304.8299865722656,
+    269.8914794921875,
+    317.5400085449219
+   ],
+   [
+    54.2849006652832,
+    317.8299865722656,
+    266.45196533203125,
+    330.5400085449219
+   ],
+   [
+    53.96260070800781,
+    330.8299865722656,
+    246.2425994873047,
+    343.5400085449219
+   ],
+   [
+    54.40589904785156,
+    343.8299865722656,
+    268.8819274902344,
+    356.5400085449219
+   ],
+   [
+    54.276100158691406,
+    356.8299865722656,
+    275.576171875,
+    369.5400085449219
+   ],
+   [
+    54.25630187988281,
+    369.8299865722656,
+    275.80328369140625,
+    382.5400085449219
+   ],
+   [
+    54.276100158691406,
+    382.8299865722656,
+    262.15313720703125,
+    395.5400085449219
+   ],
+   [
+    54.570899963378906,
+    395.8299865722656,
+    271.2779541015625,
+    408.5400085449219
+   ]
+  ],
+  "en": "It’s up to your group and the GM to discuss and decide how much of this ruleset to implement for your game. However, keep in mind that some diseases can be particularly nasty and might ruin the fun for a player if they completely cripple their character with no satisfying resolution. For this reason, GMs should take care in how they implement this ruleset and make sure to provide some realistic or interesting path to a cure when needed.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    429.9360046386719,
+    179.7028045654297,
+    448.2239990234375
+   ]
+  ],
+  "en": "Contracting a Disease",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    446.9129943847656,
+    299.2376403808594,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    289.7358093261719,
+    473.8940124511719
+   ]
+  ],
+  "en": "Diseases are contracted after an encounter with a creature with the Diseased (+/- X) trait or a magical/environmental effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    485.9129943847656,
+    299.54010009765625,
+    499.8940124511719
+   ],
+   [
+    36.45539855957031,
+    498.9129943847656,
+    299.3247985839844,
+    512.8939819335938
+   ],
+   [
+    36.0077018737793,
+    511.9129943847656,
+    299.779296875,
+    525.8939819335938
+   ],
+   [
+    35.899898529052734,
+    524.9130249023438,
+    299.4141540527344,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    299.4180603027344,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.28125,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    128.97531127929688,
+    577.8939819335938
+   ]
+  ],
+  "en": "In an encounter with creatures, a disease has a chance of being contracted when an attack from a Diseased creature causes a wound. The target of the attack must then successfully test Endurance +/- X or contract the creature’s disease. In an encounter with an effect (magical, environmental, etc), the effect will determine when Endurance is tested to contract the disease and at what difficulty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    585.9359741210938,
+    157.90440368652344,
+    604.2239990234375
+   ]
+  ],
+  "en": "Common Diseases",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    602.9130249023438,
+    301.4871826171875,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.2438049316406,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    299.45599365234375,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    241.31495666503906,
+    655.8939819335938
+   ]
+  ],
+  "en": "Common Diseases are caught most often from traps, poisons, or from fighting Diseased animals or people. Common Diseases are often spread through contact or bodily fluids, preventing them from breaking out into full blown plagues.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    667.9130249023438,
+    299.158203125,
+    681.8939819335938
+   ],
+   [
+    36.466400146484375,
+    680.9130249023438,
+    299.44921875,
+    694.8939819335938
+   ],
+   [
+    36.11220169067383,
+    693.9130249023438,
+    299.18817138671875,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    217.9993896484375,
+    720.8939819335938
+   ]
+  ],
+  "en": "Common Diseases bear mild social stigma, which can escalate to disgust and suspicion in extreme cases. Given the ease of treating Common Diseases, only the truly destitute and unfaithful are afflicted with what is seen as their just due.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    489.8860168457031,
+    70.38400268554688
+   ]
+  ],
+  "en": "Shared Effects of Common Diseases",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    69.91300201416016,
+    576.6636962890625,
+    83.89399719238281
+   ]
+  ],
+  "en": "All Common Diseases cause the following effects in their victims:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    95.91300201416016,
+    391.674072265625,
+    109.89399719238281
+   ]
+  ],
+  "en": "Diseased (+0)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    108.91300201416016,
+    513.1559448242188,
+    122.89399719238281
+   ]
+  ],
+  "en": "Gain the Social Stigma (1) Character Trait",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    134.91299438476562,
+    578.1827392578125,
+    148.8939971923828
+   ],
+   [
+    314.9031982421875,
+    147.91299438476562,
+    578.4105834960938,
+    161.8939971923828
+   ],
+   [
+    315.2771911621094,
+    160.91299438476562,
+    578.2113647460938,
+    174.8939971923828
+   ],
+   [
+    314.89990234375,
+    173.91299438476562,
+    578.5480346679688,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    457.362060546875,
+    200.8939971923828
+   ]
+  ],
+  "en": "All Common Diseases can be cured by using any spell level Cure Disease spell or potion. Any Common Disease can also be cured by sincere repentance and piousness at a shrine to one of the Eight and One. Infected animals typically ignore the effects of the Common Diseases they carry.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    212.91299438476562,
+    578.4310302734375,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.16943359375,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    386.9752197265625,
+    252.8939971923828
+   ]
+  ],
+  "en": "The Diseases include a d100 result in case you want to randomize Disease contraction without regard to which creatures are typically carriers.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    264.9129943847656,
+    578.4066162109375,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    577.7713623046875,
+    291.8940124511719
+   ]
+  ],
+  "en": "After contraction, a common disease takes effect after the character takes a long rest or the next morning, whichever comes first.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    303.3919982910156,
+    344.6790466308594,
+    317.3840026855469
+   ]
+  ],
+  "en": "Ataxia",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15728759765625,
+    316.9129943847656,
+    362.3912658691406,
+    330.7179870605469
+   ],
+   [
+    314.5072021484375,
+    329.9129943847656,
+    578.09228515625,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.3731079101562,
+    356.8940124511719
+   ],
+   [
+    315.54339599609375,
+    355.9129943847656,
+    578.1599731445312,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    580.4185180664062,
+    382.8940124511719
+   ],
+   [
+    315.14520263671875,
+    381.9129943847656,
+    578.4072265625,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    578.291015625,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    406.35614013671875,
+    421.8940124511719
+   ]
+  ],
+  "en": "*d100: 1-10* Ataxia is a common and relatively mild disease found across the breadth of Tamriel. Its symptoms include general pain and soreness, muscle stiffness, and anemia. Victims of Ataxia are often pale, groggy, and irritable because of their symptoms. Some particularly devious bandits and trap-makers are known to spring vials or lace nails with the bodily fluids of dead animals that carry the disease.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    434.1109924316406,
+    365.86285400390625,
+    447.3219909667969
+   ]
+  ],
+  "en": "**Symptoms:**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    446.9129943847656,
+    413.47613525390625,
+    460.8940124511719
+   ]
+  ],
+  "en": "Drain Agility 5 pts",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    459.9129943847656,
+    421.26416015625,
+    473.8940124511719
+   ]
+  ],
+  "en": "Drain Strength 5 pts",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    472.9129943847656,
+    484.9145202636719,
+    486.8940124511719
+   ]
+  ],
+  "en": "-10 to Agility-based Subterfuge tests",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    485.9129943847656,
+    405.3526611328125,
+    499.8940124511719
+   ]
+  ],
+  "en": "-10 to Block tests",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    511.9129943847656,
+    580.3146362304688,
+    525.8939819335938
+   ],
+   [
+    314.76239013671875,
+    524.9130249023438,
+    379.9814453125,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Carriers:** Cave Rats, Bears, Alit, Giant Spiders, Slaughterfish, Zombies, Traps",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    550.3920288085938,
+    361.5647277832031,
+    564.3839721679688
+   ]
+  ],
+  "en": "Brain Rot",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15728759765625,
+    563.9130249023438,
+    367.8912658691406,
+    577.718017578125
+   ],
+   [
+    314.9031982421875,
+    576.9130249023438,
+    580.4533081054688,
+    590.8939819335938
+   ],
+   [
+    314.9361877441406,
+    589.9130249023438,
+    578.1947631835938,
+    603.8939819335938
+   ],
+   [
+    314.8327941894531,
+    602.9130249023438,
+    578.76611328125,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.2130126953125,
+    629.8939819335938
+   ],
+   [
+    315.54339599609375,
+    628.9130249023438,
+    458.1231689453125,
+    642.8939819335938
+   ]
+  ],
+  "en": "*d100: 11-15* Brain Rot is a progressively worsening, mind affecting disease. It dampens the intelligence, intuition, and mental acuity of its victims. Eventually, Brain Rot destroys any semblance of sanity and of the self in its victims, leaving them to shuffle in a broken stupor until they are cured or die.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    655.1110229492188,
+    365.86285400390625,
+    668.322021484375
+   ]
+  ],
+  "en": "**Symptoms:**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    667.9130249023438,
+    426.8741455078125,
+    681.8939819335938
+   ]
+  ],
+  "en": "Drain Magicka 15 pts",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    680.9130249023438,
+    439.7991027832031,
+    694.8939819335938
+   ]
+  ],
+  "en": "Drain Intelligence 15 pts",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    693.9130249023438,
+    436.9611511230469,
+    707.8939819335938
+   ]
+  ],
+  "en": "Drain Personality 15 pts",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    719.9130249023438,
+    520.2273559570312,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Carriers:** Cave Rats, Zombies, Hagravens, Traps",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

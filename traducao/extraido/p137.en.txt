@@ -1,0 +1,125 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+1d4
+
+@@ 5 celula
+1d6
+
+@@ 6 celula
+1d8
+
+@@ 7 celula
+1d10
+
+@@ 8 celula
+2d6
+
+@@ 9 celula
+2d8
+
+@@ 10 celula
+2d10
+
+@@ 11 celula
+**Level:**
+
+@@ 12 celula
+**Cost:**
+
+@@ 13 celula
+**[Spell Str]**
+
+@@ 14 celula
+1d4
+
+@@ 15 celula
+1d6
+
+@@ 16 celula
+1d8
+
+@@ 17 celula
+1d10
+
+@@ 18 celula
+2d6
+
+@@ 19 celula
+2d8
+
+@@ 20 celula
+2d10
+
+@@ 21 celula
+**Level:**
+
+@@ 22 celula
+**Cost:**
+
+@@ 23 celula
+**[Spell Str]**
+
+@@ 24 celula
+**Level:**
+
+@@ 25 celula
+**Cost:**
+
+@@ 26 celula
+**[Spell Str]**
+
+@@ 27 titulo
+[Type] Rune
+
+@@ 28 par
+*“If you are feeling tactical, a magical rune cunningly placed can be a far more effective use of your time and magicka if planned well.”* **[Fire, Frost, Shock], Overload (+WB to Dmg)**
+
+@@ 29 par
+Creates a magical rune that takes up 1 square meter on target surface within 1 meter. After a 1 round delay the rune becomes barely visible (-20 to any vision based tests to spot it). The caster chooses one or more conditions upon which the rune detonates. The rune persists indefinitely.
+
+@@ 30 item
+**Proximity:** The rune detonates whenever a character comes within a certain distance (chosen by the caster).
+
+@@ 31 item
+**Time:** The rune detonates after a set amount of time.
+
+@@ 32 item
+**Manual:** The caster can detonate the rune manually from any distance by using the Cast Magic action.
+
+@@ 33 par
+When the rune detonates it does so in a burst of elemental energy, dealing [Spell Strength] [Type] damage to all targets within 3 meters. This counts as an area of effect attack and can be evaded, but only if a character is aware of the rune.
+
+@@ 34 titulo
+[Type] Storm
+
+@@ 35 par
+*“For when collateral damage is a non-issue.”* **AoE (7m, sphere), Attack, Upkeep, [Fire, Frost, Shock]**
+
+@@ 36 par
+Target point within 100m explodes with elemental energy. Deals [Spell Strength] [Type] damage to all targets caught within 7m. Leaves behind a persistent zone in this area for 1 round that deals the same damage to any characters who pass through it (or end their Turn in it if they started there). Upkeeping the spell does not let you move the storm, it merely refreshes the effect and duration.
+
+@@ 37 titulo
+Weakness to [Type]
+
+@@ 38 par
+*“Sure a Fireball hurts, but what if you want it to hurt even more?”* **Upkeep, [Fire, Frost, Shock, Poison], Direct**
+
+@@ 39 par
+Target character within 50m gains the Weakness ([Type], [Spell Strength]) trait for 1 round.
+
+@@ 40 titulo
+Weakness to Magic
+
+@@ 41 par
+*“For when you want to cause the utmost suffering.”* **Upkeep, Direct**
+
+@@ 42 par
+Target character within 50m gains the Weakness (Magic, [Spell Strength]) trait for 1 round.

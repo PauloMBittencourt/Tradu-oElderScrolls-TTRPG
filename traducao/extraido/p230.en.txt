@@ -1,0 +1,35 @@
+@@ 1 par
+selves linked by the shadows. Over the course of this ritual’s duration, the character must scribe their knowledge into the book - an offering to their shadows - while obfuscating it and attempting to glean additional knowledge from the dark sanguine ink that appears magically on the obsidian tome’s pages. Each shadow attempts to obfuscate their own knowledge while solving the riddles and overly-complex formulas entered into these pages by their alternates.
+
+@@ 2 par
+At the culmination of seven gruelling days of competitive study, the character must make an Opposed Intelligence test against themselves. If the character fails, the book is claimed by a shadow and is lost by the character completely.
+
+@@ 3 par
+Failure is not without its lessons, however; the prospective shadow mage gains a cumulative +10 bonus (only applied to the player’s character) to the opposed test of their next attempt. Once the character succeeds, they triumph over their alternates and can finally claim the book for themselves. By doing so, they complete the Rite of Secret Knowledge and gain the Shadow Magic Elite Advance using Intelligence as its governing characteristic once they spend the required XP.
+
+@@ 4 titulo
+Rite of Penumbric Insight
+
+@@ 5 par
+Prospective Shadow Mages seeking to wield the power of the shadows through the use of their Perception must find a site of great conflict. This place must be the epicenter of some great calamity, turmoil, or tragedy. Before they begin this ritual, the character must ritually prepare their body by receiving a permanent marking of an eye with obsidian dust as the main material. This eye must be at least the size of the character’s own eyes. They must also come prepared with some sort of mind-altering substance which would alter or expand their perception of reality. Once the prospective Shadow Mage arrives at their chosen location with the required materials for this ritual, they must choose a serene location at the site, imbibe the hallucinogen, and remain within the chosen location for the next 7 harrowing days. Over the course of this duration, the character will witness occurrences surrounding and leading up to the event associated with this site. The character must peer into and beyond these occurrences with the aid of the hallucinogen, attempting to witness alternate versions thereof. For example, at the site of a betrayal, the character might witness cooperation against a common foe instead. During this time, the character eats and takes rests as normal.
+
+@@ 6 par
+At the culmination of this seven day ritual, the character must make an opposed Perception test against themselves. On a failure, the marking of the eye which the character used for this ritual is still visible, but permanently closes. However, failure improves the character’s ability to peer into the shadows of this place. They can begin the next attempt at this ritual with a cumulative +10 bonus (which only applies to the player character’s test) for the opposed test on the next attempt.
+
+@@ 7 par
+Once they succeed, the character has gained the ability to peer into the shadows beyond those of their own realm without alchemical assistance. As a result, they gain the Shadow Magic Elite Advance using Perception as its governing characteristic once they spend the required XP.
+
+@@ 8 titulo
+Rite of Dark Conspiracy
+
+@@ 9 par
+The Rite of Dark Conspiracy asks much of the prospective Shadow Mage’s force of character. Completing it requires that the character choose and bring with them an object, character, or creature of great importance to them as a tribute. Additionally, they must prepare the ritual space, which must be a place of total isolation, by setting up a circle of obsidian mirrors.
+
+@@ 10 par
+When the character is ready to begin the ritual, they must sit at the center of this circle and perform a sacrifice of their chosen tribute. Deep within the reflections of the obsidian mirrors, the character witnesses the same and similar events occurring nearly infinitely before them. Then, over the course of 8 hours, the character and their shadows enter into intense negotiations to determine which of them deserves the power granted by this ritual.
+
+@@ 11 par
+At the culmination of this 8 hours, the character must make an opposed Personality test against themselves. On a failure, the mirrors fade to black, returning the character to total isolation without having achieved their goal. However, this failure improves the character’s ability to reason with themselves, which grants them a cumulative +10 bonus (which only applies to the player character’s test) for the opposed test on their next attempt.
+
+@@ 12 par
+On a success, each of the infinite shadows that participated in this ritual grants them an inconsequential portion of themselves, combining to great effect. This grants the character the Shadow Magic Elite Advance with Personality as their Governing Characteristic once they spend the required XP.

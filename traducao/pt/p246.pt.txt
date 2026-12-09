@@ -1,0 +1,92 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 centro
+**Efeitos de Conjuração**
+
+@@ 6 par
+Em feitiços não convencionais, cada instância do efeito invoca apenas uma criatura ou objeto, independentemente da forma. Uma Bola de Invocar Scamp, por exemplo, invoca só um scamp, salvo se contiver o efeito duas vezes ou mais.
+
+@@ 7 par
+A criatura surge no ponto definido pela forma do feitiço:
+
+@@ 8 item
+Qualquer forma em área: em qualquer ponto da área.
+
+@@ 9 item
+Manto/Pessoal: a até 5 m do conjurador.
+
+@@ 10 item
+Alvo/Projétil/Toque: a até 5 m do alvo ou ponto atingido.
+
+@@ 11 par
+O objeto invocado aparece no personagem definido pela forma:
+
+@@ 12 item
+Forma em área: num alvo escolhido na área.
+
+@@ 13 item
+Manto/Pessoal: no conjurador.
+
+@@ 14 item
+Alvo/Projétil/Toque: no alvo da forma.
+
+@@ 15 par
+Invoca uma peça de armadura daédrica Vinculada (ambos os braços, ambas as pernas, corpo ou cabeça), conforme o NF. Escolha os locais ao aprender o feitiço.
+
+@@ 16 par
+Por 1 minuto, substitui magicamente a armadura do alvo voluntário no local. Conta como uma classe de peso mais leve para penalidades e dispensa treinamento. Tem Vinculada e Invocada. NF 2: Daédrica Parcial Inferior.
+
+@@ 17 par
+Invocar [Armadura]
+
+@@ 18 par
+NF 3: Daédrica Completa Inferior. NF 4: Daédrica Parcial. NF 5: Daédrica Completa. NF 6: Daédrica Parcial Superior. NF 7: Daédrica Completa Superior.
+
+@@ 19 centro
+*Notas:*
+
+@@ 20 item
+*Não pode usar este efeito no nível 1.*
+
+@@ 21 item
+*Na forma Pessoal, instâncias adicionais custam 4 × NF cada.*
+
+@@ 22 par
+Invoca arma ou escudo daédrico Vinculado à escolha do conjurador, com perfil definido pelo NF; escolha o tipo ao aprender. NF 2: Primitiva. NF 4: Normal. NF 6: Comprovada.
+
+@@ 23 par
+Surge nas mãos de um alvo voluntário até o fim do feitiço ou até sair delas. Ele ganha uma arma [Força do
+
+@@ 24 par
+Invocar [Arma]
+
+@@ 25 par
+Feitiço] do tipo escolhido, com munição e os traços Vinculada e Invocada, por 1 minuto. Armas de Recarga surgem descarregadas, mas a primeira ação de Recarga vale 1 a mais. Sem Estilo de Combate correspondente, o alvo conta como Treinado (+0).
+
+@@ 26 centro
+*Notas:*
+
+@@ 27 item
+*Só pode usar nos níveis 2, 4 e 6.*
+
+@@ 28 centro
+Manutenção, Instantâneo
+
+@@ 29 centro
+7 × NF
+
+@@ 30 centro
+Manutenção, Instantâneo
+
+@@ 31 centro
+7 × NF

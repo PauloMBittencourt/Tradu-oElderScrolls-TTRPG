@@ -1,0 +1,128 @@
+@@ 1 celula
+**Quality**
+
+@@ 2 celula
+**Difficulty**
+
+@@ 3 celula
+Inferior
+
+@@ 4 celula
+Common
+
+@@ 5 celula
+Superior
+
+@@ 6 celula
+**Material**
+
+@@ 7 celula
+**Difficulty**
+
+@@ 8 celula
+**Material**
+
+@@ 9 celula
+**Difficulty**
+
+@@ 10 celula
+Adamantium
+
+@@ 11 celula
+Leather
+
+@@ 12 celula
+Bonemold
+
+@@ 13 celula
+Malachite
+
+@@ 14 celula
+Bone
+
+@@ 15 celula
+Mithril
+
+@@ 16 celula
+Chitin
+
+@@ 17 celula
+Moonstone
+
+@@ 18 celula
+Dragonscale
+
+@@ 19 celula
+Orichalcum
+
+@@ 20 celula
+Dreugh Hide
+
+@@ 21 celula
+Padded
+
+@@ 22 celula
+Dwemer
+
+@@ 23 celula
+Silver
+
+@@ 24 celula
+Ebony
+
+@@ 25 celula
+Stahlrim
+
+@@ 26 celula
+Fur
+
+@@ 27 celula
+Steel
+
+@@ 28 celula
+Iron
+
+@@ 29 celula
+Wood
+
+@@ 30 titulo
+Crafting
+
+@@ 31 par
+The variety of items found in this Chapter do not simply make themselves: someone has to gather the materials and create the item. This section contains rules for characters wishing to create items of all types.
+
+@@ 32 titulo
+Step 1: Determine Item
+
+@@ 33 par
+First, the character must choose the item they wish to create. Some items cannot be created, such as those that only occur naturally, so the GM should use discretion when determining if a character can craft an item. The character must also choose the quality of the item, if applicable, which when combined with the item’s base price will allow them to determine the approximate market value of the item.
+
+@@ 34 titulo
+Step 2: Gather Raw Materials
+
+@@ 35 par
+Next the character must gather the raw materials necessary to create the item. Exactly what this entails will vary from item to item, but **as a general rule of thumb if the character wishes to purchase all the raw materials it will cost roughly one third of the item’s standard price.**
+
+@@ 36 titulo
+Step 3: Determine Test Difficulty
+
+@@ 37 par
+Third the character determines the difficulty of the crafting test. The difficulty of the crafting test for most items is based solely on the quality of the item, and modified further as the GM sees fit. When creating weapons or armor the material also provides a modifier. See the tables below for test difficulties.
+
+@@ 38 centro
+**Crafting Difficulty**
+
+@@ 39 centro
+**Material Difficulty (Smithing)**
+
+@@ 40 centro
+Dragonbone/
+
+@@ 41 titulo
+Step 4: Make Crafting Test
+
+@@ 42 par
+Next the character makes the actual crafting test using the difficulty determined in the previous step. The skill that the character tests is based on the item they wish to craft. Creating weapons or armor uses the Profession [Smithing] skill, while other items will usually use some other variation of the Profession [Field] skill as appropriate. Failure produces no item, while critical success halves the time required.
+
+@@ 43 par
+Creating any item requires the appropriate craft tools. In the case of smithing, the character will also need access to a forge (along with the related facilities and tools) in order to complete the product. The actual act of crafting can take anywhere from a few hours to a few days (and sometimes even longer). During this time the character must be focused on creating the item. The duration required is left to the GM and should be based on the complexity of the item in question.

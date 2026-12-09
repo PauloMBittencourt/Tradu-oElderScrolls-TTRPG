@@ -1,0 +1,703 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    60.94170379638672,
+    99.25988006591797,
+    84.84169006347656,
+    111.2698745727539
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.2849006652832,
+    114.86412811279297,
+    84.74491119384766,
+    126.8741226196289
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    43.66419982910156,
+    130.11399841308594,
+    84.63420867919922,
+    142.12400817871094
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    60.94170379638672,
+    242.25987243652344,
+    84.84169006347656,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.2849006652832,
+    257.8641357421875,
+    84.74491119384766,
+    269.8741149902344
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    43.66419982910156,
+    273.114013671875,
+    84.63420867919922,
+    285.1239929199219
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    60.94170379638672,
+    502.2599182128906,
+    84.84169006347656,
+    514.2698974609375
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.2849006652832,
+    517.8641967773438,
+    84.74491119384766,
+    529.8742065429688
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    43.66419982910156,
+    533.1141357421875,
+    84.63420867919922,
+    545.1241455078125
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    60.94170379638672,
+    658.2598876953125,
+    84.84169006347656,
+    670.2698974609375
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.2849006652832,
+    673.8641357421875,
+    84.74491119384766,
+    685.8741455078125
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.88779830932617,
+    689.1141357421875,
+    84.51780700683594,
+    701.1241455078125
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    339.94171142578125,
+    541.2598876953125,
+    363.8417663574219,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    342.284912109375,
+    556.8641357421875,
+    363.74493408203125,
+    568.8741455078125
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    322.6642150878906,
+    572.1141357421875,
+    363.63421630859375,
+    584.1241455078125
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    56.391998291015625,
+    101.37939453125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Magic Armor",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    69.91300201416016,
+    288.4698181152344,
+    83.71800231933594
+   ],
+   [
+    35.932899475097656,
+    83.11100006103516,
+    156.90980529785156,
+    96.3219985961914
+   ]
+  ],
+  "en": "*“A generic protection spell against all forms of magical damage.”* **Upkeep, Reinforce, Instant**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    147.91299438476562,
+    299.8962097167969,
+    161.8939971923828
+   ],
+   [
+    34.93190002441406,
+    160.91299438476562,
+    257.0735168457031,
+    174.8939971923828
+   ]
+  ],
+  "en": "Caster gains [Spell Strength] **magic** AR to all hit locations for 1 minute. This spell only stacks with physical armor.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    186.39199829101562,
+    99.32740783691406,
+    200.38400268554688
+   ]
+  ],
+  "en": "Magic Shield",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    199.91299438476562,
+    299.0320129394531,
+    213.71800231933594
+   ],
+   [
+    35.96590042114258,
+    212.91299438476562,
+    222.79873657226562,
+    226.71800231933594
+   ],
+   [
+    35.932899475097656,
+    226.11099243164062,
+    156.90980529785156,
+    239.32200622558594
+   ]
+  ],
+  "en": "*“I am sure you are starting to realize just how powerful magic can be. This spell is for when your enemy does too.”* **Upkeep, Reinforce, Instant**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    290.9129943847656,
+    299.7567138671875,
+    304.8940124511719
+   ],
+   [
+    36.0077018737793,
+    303.9129943847656,
+    299.110107421875,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.9580383300781,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    280.6938781738281,
+    343.8940124511719
+   ]
+  ],
+  "en": "Target character within 50m of the caster gains a magical barrier with [Spell Strength] HP that envelopes them and protects against magical damage for 1 round. Any damage the caster takes from this damage type reduces the barrier’s HP first.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.3580017089844,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.975341796875,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    299.51202392578125,
+    395.8940124511719
+   ],
+   [
+    35.81740188598633,
+    394.9129943847656,
+    301.2862548828125,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.5190124511719,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    298.8702087402344,
+    434.8940124511719
+   ]
+  ],
+  "en": "This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    446.3919982910156,
+    63.611297607421875,
+    460.3840026855469
+   ]
+  ],
+  "en": "Open",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    459.9129943847656,
+    295.885986328125,
+    473.7179870605469
+   ],
+   [
+    36.079200744628906,
+    472.9129943847656,
+    194.68820190429688,
+    486.7179870605469
+   ],
+   [
+    36.046199798583984,
+    486.1109924316406,
+    68.01220703125,
+    499.3219909667969
+   ]
+  ],
+  "en": "*“Why bother fiddling around with flimsy lockpicks when you can pop just about any lock with this spell?”* **Instant**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    550.9130249023438,
+    301.5769348144531,
+    564.8939819335938
+   ],
+   [
+    35.93619918823242,
+    563.9130249023438,
+    299.7134094238281,
+    577.8939819335938
+   ],
+   [
+    36.24530029296875,
+    576.9130249023438,
+    192.5750732421875,
+    590.8939819335938
+   ]
+  ],
+  "en": "The caster chooses a locked door or container within 1 meter. If the extended test threshold to unlock it is [Spell Strength] or lower, then it instantly unlocks itself.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    602.3920288085938,
+    68.02069854736328,
+    616.3839721679688
+   ]
+  ],
+  "en": "Repair",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    615.9130249023438,
+    298.7593994140625,
+    629.718017578125
+   ],
+   [
+    35.9911994934082,
+    628.9130249023438,
+    292.4078063964844,
+    642.718017578125
+   ],
+   [
+    35.932899475097656,
+    642.1110229492188,
+    108.180908203125,
+    655.322021484375
+   ]
+  ],
+  "en": "*“How many backwater village blacksmiths would you trust to repair your masterwork ebony scimitar? I thought so. Use this instead.”* **Upkeep, Instant**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    706.9130249023438,
+    299.9671630859375,
+    720.8939819335938
+   ],
+   [
+    36.299198150634766,
+    719.9130249023438,
+    298.7273864746094,
+    733.8939819335938
+   ]
+  ],
+  "en": "Removes [Spell Strength] levels of the Damaged (X) quality from a piece of armor, shield, or weapon within 1m of the caster.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    485.3919982910156,
+    344.9031677246094,
+    499.3840026855469
+   ]
+  ],
+  "en": "Shield",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    498.9129943847656,
+    578.0929565429688,
+    512.718017578125
+   ],
+   [
+    315.14520263671875,
+    511.9129943847656,
+    502.3288269042969,
+    525.718017578125
+   ],
+   [
+    314.9328918457031,
+    525.1110229492188,
+    435.9096984863281,
+    538.322021484375
+   ]
+  ],
+  "en": "*“Eventually, you may slip up. This spell makes sure that your mistakes only cost you your dignity, instead of your life.”* **Upkeep, Reinforce, Instant**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    589.9130249023438,
+    578.7569580078125,
+    603.8939819335938
+   ],
+   [
+    315.0076904296875,
+    602.9130249023438,
+    578.1101684570312,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.8038940429688,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    559.6939086914062,
+    642.8939819335938
+   ]
+  ],
+  "en": "Target character within 50m of the caster gains a magical barrier with [Spell Strength] HP that envelopes them and protects against physical damage for 1 round. Any damage the caster takes from this damage type reduces the barrier’s HP first.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    654.9130249023438,
+    578.3578491210938,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.9752197265625,
+    681.8939819335938
+   ],
+   [
+    315.2221984863281,
+    680.9130249023438,
+    578.5117797851562,
+    694.8939819335938
+   ],
+   [
+    314.8174133300781,
+    693.9130249023438,
+    580.2852172851562,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.5188598632812,
+    720.8939819335938
+   ],
+   [
+    315.24420166015625,
+    719.9130249023438,
+    577.8147583007812,
+    733.8939819335938
+   ]
+  ],
+  "en": "This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

@@ -1,0 +1,38 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Resultado**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 titulo
+Contratempos Mágicos
+
+@@ 6 par
+A magia pode ser perigosa tanto para o alvo quanto para quem a usa. Quando um processo mágico produz uma {Reação Adversa} contra seu operador, consulte esta seção. Reações alquímicas seguem outras regras, descritas adiante. O Mestre pode criar efeitos próprios.
+
+@@ 7 titulo
+Tabelas de Reação Adversa de Feitiços
+
+@@ 8 par
+As reações dependem da escola do efeito que falhou. **Por padrão, role 1d4 na tabela correspondente.** Em geral, some o nível do feitiço ao resultado, conforme a regra que causou a reação.
+
+@@ 9 centro
+**Reações Adversas de Alteração**
+
+@@ 10 par
+**Brisa:** Um vento leve surge a algumas dezenas de metros do conjurador. **Vazamento de Magicka:** Perde 2d8 magicka. Para onde foi? **Troca:** Troca instantaneamente de lugar com outro personagem aleatório a até 30 m. **Peso Esmagador:** Todos a até 30 m, inclusive o conjurador, sofrem −10 em testes por 1d4 rodadas. **Solavanco:** O mundo parece se esticar e arremessa todos a até 10 m, inclusive o conjurador, 2d10 m numa direção horizontal aleatória. **Escorregar:** A área de 20 m fica escorregadia por 1d4 rodadas; cada personagem testa Agilidade a cada rodada para não cair. **Distúrbio Cronológico:** Por 1d4 minutos, os feitiços do conjurador só surtem efeito 1d4 rodadas após lançados. É preciso passar em Percepção para notar seu surgimento e poder reagir. **Levitação Descontrolada:** O conjurador sobe 1d12 m, flutua por 1d4 rodadas e cai; sofre −20 em ações enquanto gira sem controle. **Gravidade Solta:** Todos a até 10 m, inclusive o conjurador, caem para cima 3d8 m e depois despencam. **Força:** O conjurador testa Vontade ou morre instantaneamente, despedaçado por forças incríveis.
+
+@@ 11 centro
+**Reações Adversas de Conjuração**
+
+@@ 12 par
+**Voz de Outro Mundo:** Todos a algumas dezenas de metros ouvem sussurros estranhos. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **O Que É Aquilo?:** Um objeto de outro mundo cai de uma fenda próxima. O Mestre o escolhe; é feito de material estranho e desaparece após 1d4 rodadas. **Desvinculado:** Se o feitiço invocaria ou vincularia uma entidade, funciona, mas ela surge sem o Traço ou qualidade Vinculado e pode agir livremente.
+
+@@ 13 par
+Se Desvinculado não se aplicar, use o resultado seguinte. **Retaliação:** A entidade contatada ataca mentalmente; o conjurador perde 3d10 magicka. **Visitante Mental:** Uma entidade entra sem convite na mente do conjurador por 1d6 rodadas e impõe −10 em todos os testes. **Scamps de Repente!:** Um clarão abre uma fenda e 2d6 Scamps surgem, espalhando confusão. **Fenda:** Uma abertura aparece a até 10 m; a gravidade puxa lentamente todos a até 2d8 m. Agarrar-se ao chão ou a um objeto exige teste de Força. A fenda dura 1d4 rodadas; quem a atravessa vai para outro lugar. **Glup!:** O personagem testa Vontade ou é sugado para outro reino, desaparecendo para sempre.

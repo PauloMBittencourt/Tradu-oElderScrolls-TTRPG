@@ -1,0 +1,26 @@
+@@ 1 titulo
+Marcha Terrosa
+
+@@ 2 par
+*Criado por Hoag, o Matador de Elfos, na invasão de Ventálva, este Thu’um ergue a terra para curar aliados.* **Dificuldade:** -20, mais -20 por palavra adicional. GOL **Gol: Terra** Cura 1d6 PV de até tantos alvos quanto o bônus de Vontade, cobrindo feridas com terra. GRON **Gron: Vínculo** Como Gol, mas cure 2d6 ou dobre os alvos; também remove efeitos de choque não permanentes dos ferimentos. 4V **Aav: Unidade** Como Gron, mas acrescente um dado à cura ou dobre novamente os alvos. Pode remover efeitos permanentes de ferimentos, inclusive antigos, porém as partes terrosas substitutas impõem os custos abaixo.
+
+@@ 3 item
+**Orelhas de terra:** remove Orelha Perdida e Surdez, mas reduz Percepção em 5, pois tudo soa distante e abafado.
+
+@@ 4 item
+**Olhos de terra:** remove Olho Perdido e Cegueira, mas reduz Percepção em 5, pois a visão permanece turva.
+
+@@ 5 item
+**Pé ou perna de terra:** remove Pé/Perna Perdido e, se ambos foram perdidos, Imobilizado; mantém Lento, pois a parte nova parece presa ao chão.
+
+@@ 6 item
+**Mão ou braço de terra:** remove Mão/Braço Perdido, mas impõe -5 em Força pela lentidão e dormência.
+
+@@ 7 item
+**Entranhas de terra:** remove Dano em Órgão, mas mantém reduzido em 1 o máximo de Vigor ou o limiar de ferimento, à escolha do personagem.
+
+@@ 8 titulo
+Canções do Destino
+
+@@ 9 par
+*Celebrizado por Barfok, a Donzela das Planícies, na invasão de Ventálva, este Grito força o destino a obedecer à vontade da Língua, que o “canta” continuamente.* **{Canto Thu’um:}** É uma canção literal, repetida sem parar para manter a realidade alterada. Usa os testes normais de Gritos, mas custa o triplo de Vigor. Enquanto canta, a Língua não pode falar normalmente nem usar outros Gritos e perde 1 do máximo de PA. Se parar, o efeito termina. **Dificuldade:** -20, mais -20 por palavra adicional. PRODAH **Prodah: Destino Inevitável** Antes do teste, declare um acontecimento futuro, como “Hoje venceremos os dunmer”. Em caso de sucesso, a área ao redor da Língua com raio em metros igual à sua Vontade se dobra a esse destino. Testes de quem se opõe à profecia sofrem -10; os de quem tenta cumpri-la ganham +10. Isso inclui testes que afetam algo dentro da área, mesmo originados fora dela. D4N **Daan: Profecia** Como Prodah, com bônus e penalidade de 20. Na área, um resultado igual a um dos Números da Sorte da Língua vira Falha Crítica para opositores e Sucesso Crítico para aliados da profecia. M3R4D **Miiraad: Escolha** Como Daan, com bônus e penalidade de 30. Resultados iguais a Números da Sorte **ou** do Azar causam os mesmos efeitos críticos. Opositores só podem Queimar Sorte para evitar a morte; aliados que a queimam reduzem em 1 a perda permanente de Sorte, até o mínimo de 1.

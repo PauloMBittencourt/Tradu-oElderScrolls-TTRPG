@@ -1,0 +1,134 @@
+@@ 1 titulo
+Febre Quebra-Ossos
+
+@@ 2 par
+*d100: 16–20* A Febre Quebra-Ossos é particularmente cruel. Transmitida sobretudo por ratos e ursos, ataca agressivamente os ossos da vítima, tornando-os frágeis e propensos a fraturas. Sem tratamento, muitas vezes deixa membros aleijados ou até decepados.
+
+@@ 3 par
+**Sintomas:**
+
+@@ 4 item
+Drena 10 pontos de Força
+
+@@ 5 item
+Drena 10 pontos de Resistência
+
+@@ 6 item
+-10 em Testes de Choque
+
+@@ 7 par
+**Portadores:** Ratos das Cavernas, Ursos, Lobos
+
+@@ 8 titulo
+Pulmão Sangrento
+
+@@ 9 par
+*d100: 21–24* Uma doença relativamente leve e geralmente não fatal, o Pulmão Sangrento provoca cistos hemorrágicos nos pulmões da vítima. Eles podem se romper em momentos inconvenientes ou durante esforço físico. Embora a doença não seja grave nem costume piorar, facilita a instalação de outras doenças e pode contagiar outras pessoas pelo sangue expelido na tosse.
+
+@@ 10 par
+**Sintomas:**
+
+@@ 11 item
+Drena 5 pontos de Resistência
+
+@@ 12 item
+Ganha 1 nível de Fadiga
+
+@@ 13 item
+Cada PVg gasto causa a Condição Sangrando (1)
+
+@@ 14 par
+**Portadores:** Ratos das Cavernas, Cães-Nix
+
+@@ 15 titulo
+Praga do Coração Negro (Comum)
+
+@@ 16 par
+*d100: 25–28* Embora pertença à família de doenças de praga criada por Dagoth Ur, a Praga do Coração Negro é também uma Doença Comum e menos grave que suas parentes. Após o fim da Praga em 3E 427, sobreviveu ao passar para os mortos-vivos. Depois da destruição de Dagoth Ur, é transmitida apenas por zumbis; antes, também era carregada por feras infectadas pela praga e monstros com Corprus de Ventálva. É uma doença aguda que enfraquece a vitalidade e a resistência da vítima. Esta é sua versão de Doença Comum.
+
+@@ 17 par
+**Sintomas:**
+
+@@ 18 item
+Drena 10 pontos de Resistência
+
+@@ 19 item
++1 Nível de Carga
+
+@@ 20 par
+**Portadores:** Zumbis
+
+@@ 21 titulo
+Calafrios
+
+@@ 22 par
+*d100: 29–32* Os Calafrios são uma infecção severa transmitida pelo contato com mortos-vivos. Causam uma sensação avassaladora de frio que não cede nem com o calor do fogo nem com a luz do sol. Muitos aventureiros desafortunados morreram perdidos e solitários nas criptas espalhadas por Tamriel, vencidos por essa doença.
+
+@@ 23 par
+**Sintomas:**
+
+@@ 24 item
+Drena 20 pontos de Inteligência
+
+@@ 25 item
+Drena 20 pontos de Vontade
+
+@@ 26 item
+Drena 20 pontos de Agilidade
+
+@@ 27 item
+-10 em todos os testes
+
+@@ 28 par
+**Portadores:** Zumbis, Senhores dos Ossos, Andarilhos dos Ossos
+
+@@ 29 titulo
+Tremedeira
+
+@@ 30 par
+*d100: 33–35* Os principais sintomas da Tremedeira são tremores incontroláveis e dores crônicas. Os espasmos constantes podem debilitar a vítima e deixam seus músculos doloridos.
+
+@@ 31 par
+**Sintomas:**
+
+@@ 32 item
+Drena 10 pontos de Agilidade
+
+@@ 33 item
+Drena 10 pontos de Resistência
+
+@@ 34 item
+Reduz o máximo de PA em 1
+
+@@ 35 par
+**Portadores:** Zumbis, Shalks
+
+@@ 36 titulo
+Verme Úmido
+
+@@ 37 par
+*d100: 36–40* O Verme Úmido é um parasita que infesta os músculos da vítima, rastejando entre os tecidos. Às vezes é possível senti-lo se mover sob a pele, uma experiência repulsiva. Os sintomas incluem pequenos espasmos, perda ocasional da coordenação motora ampla e suor incontrolável.
+
+@@ 38 par
+**Sintomas:** Reduz o Deslocamento em 2
+
+@@ 39 par
+**Portadores:** Cães-Nix, Cavalos, Falmer
+
+@@ 40 titulo
+Fraqueza Muscular
+
+@@ 41 par
+*d100: 40–50* A Fraqueza Muscular é uma Doença Comum conhecida e séria que deixa os músculos fracos e exaustos. Provoca Fadiga excessiva após praticamente qualquer esforço físico.
+
+@@ 42 par
+**Sintomas:**
+
+@@ 43 item
+Drena 5 pontos de Força
+
+@@ 44 item
++1 PVg no custo de todas as capacidades de Vigor
+
+@@ 45 par
+**Portadores:** Zumbis, Ovelhas, Kwama

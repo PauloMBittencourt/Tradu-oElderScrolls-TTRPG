@@ -1,0 +1,206 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Total**
+
+@@ 3 celula
+Squalid
+
+@@ 4 celula
+Poor
+
+@@ 5 celula
+Modest
+
+@@ 6 celula
+Comfortable
+
+@@ 7 celula
+Wealthy
+
+@@ 8 celula
+Aristocratic
+
+@@ 9 celula
+**Type**
+
+@@ 10 celula
+**ENC**
+
+@@ 11 celula
+**Price**
+
+@@ 12 celula
+Ale (mug)
+
+@@ 13 celula
+Ale (gallon)
+
+@@ 14 celula
+Meat (serving)
+
+@@ 15 celula
+Wine (common, pitcher)
+
+@@ 16 celula
+Wine (fine, bottle)
+
+@@ 17 celula
+Bread (loaf)
+
+@@ 18 celula
+Cheese (hunk)
+
+@@ 19 celula
+**Type**
+
+@@ 20 celula
+**Price Per Day**
+
+@@ 21 celula
+Squalid
+
+@@ 22 celula
+Free
+
+@@ 23 celula
+Poor
+
+@@ 24 celula
+Modest
+
+@@ 25 celula
+Comfortable
+
+@@ 26 celula
+Wealthy
+
+@@ 27 celula
+Aristocratic
+
+@@ 28 celula
+**Type**
+
+@@ 29 celula
+**Price**
+
+@@ 30 celula
+Errand Runner (per task)
+
+@@ 31 celula
+Courier (per 5 kilometers)
+
+@@ 32 celula
+Post (letter/province crossed)
+
+@@ 33 celula
+Post (box/province crossed)
+
+@@ 34 celula
+Uncomfortable Transport (land or sea, w/food)
+
+@@ 35 celula
+10/day
+
+@@ 36 celula
+Comfortable Transport (land or sea, w/food)
+
+@@ 37 celula
+40/day
+
+@@ 38 celula
+**Type**
+
+@@ 39 celula
+**Price per Day**
+
+@@ 40 celula
+Slave (food/upkeep)
+
+@@ 41 celula
+Laborers
+
+@@ 42 celula
+Servants
+
+@@ 43 celula
+Thugs (enforcers, thieves)
+
+@@ 44 celula
+Guard (sentries, town militia)
+
+@@ 45 celula
+Ranger (scout, guide)
+
+@@ 46 celula
+Craftsmen (smith, tailor, jeweler)
+
+@@ 47 celula
+Apprentice (spellcaster, alchemist, enchanter)
+
+@@ 48 celula
+Mercenary (professional soldier)
+
+@@ 49 celula
+Scribe/Clerk (lawyer, bureaucrat)
+
+@@ 50 celula
+Mage (spellcaster, alchemist, enchanter)
+
+@@ 51 titulo
+Goods & Services
+
+@@ 52 par
+This section contains prices for all the common, everyday things that characters need to survive, the luxuries that separate the rich from the poor, and all the various properties and services that adventurers might need on their journey.
+
+@@ 53 titulo
+Lifestyle Expenses
+
+@@ 54 par
+Lifestyle expenses are a simple, average number players can use to track their spending during downtime and reflect the average amount a character spends on a daily basis to maintain a lifestyle of a certain comfort level. More comfortable lifestyles are typically more expensive but bring potential advantages in one’s status and perception.
+
+@@ 55 par
+These expenses include housing, food, entertainment, and all the other costs a character might accrue during normal daily life.
+
+@@ 56 centro
+**Lifestyle Expenses**
+
+@@ 57 titulo
+Food & Drink
+
+@@ 58 par
+The various cultures of Tamriel eat many different foods. For convenience, simply assume that food purchased reflects the food of the local culture unless the character goes out of their way to find something else. Superior quality food tastes better, but otherwise there are no game effects.
+
+@@ 59 par
+When consuming alcohol, every drink a character consumes in excess of their Endurance bonus causes them to lose 1 SP.
+
+@@ 60 centro
+**Food & Drink**
+
+@@ 61 titulo
+Lodging
+
+@@ 62 par
+Often on the road an adventurer won’t have the option of choosing where to spend the night. But when they do, they’ll quickly discover that luxury is expensive. This section contains prices for a single night of lodging in an inn or other temporary accommodations, with more comfortable lodgings costing more while offering their own advantages.
+
+@@ 63 centro
+**Lodging Prices**
+
+@@ 64 titulo
+Common Services
+
+@@ 65 par
+This section contains rules for basic services a character may need, including transportation and message delivery.
+
+@@ 66 centro
+**Common Services**
+
+@@ 67 titulo
+Hirelings
+
+@@ 68 par
+This section contains prices for hiring NPCs to perform particular tasks. This can range from legions of hired mercenaries and servants to the services of a single skilled enchanter or smith.
+
+@@ 69 centro
+**Hirelings**

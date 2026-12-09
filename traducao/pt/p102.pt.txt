@@ -1,0 +1,116 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Local de Acerto**
+
+@@ 3 celula
+Tronco
+
+@@ 4 celula
+Perna Direita
+
+@@ 5 celula
+Perna Esquerda
+
+@@ 6 celula
+Braço Direito
+
+@@ 7 celula
+Braço Esquerdo
+
+@@ 8 celula
+Cabeça
+
+@@ 9 titulo
+Etapa 4: Resolver o Ataque e as Vantagens
+
+@@ 10 par
+Por fim, resolva o ataque conforme o resultado.
+
+@@ 11 centro
+**Atacante Venceu**
+
+@@ 12 centro
+**Locais de Acerto**
+
+@@ 13 par
+O ataque atinge o alvo e causa dano. Se os valores de Proteção do alvo variam conforme o Local de Acerto, use o algarismo das unidades da rolagem de ataque ou um d10 para determinar o local atingido; trate 10 como 0. *(Muitas vezes é possível pular esta etapa ou adiá-la até que seja necessária.)*
+
+@@ 14 par
+Em seguida, resolva as Vantagens obtidas na Rolagem de Combate (veja a próxima página). **Atacantes à distância e feitiços não podem obter nem usar Vantagens.** Role então o dano do ataque e subtraia a Proteção (AR) do Local de Acerto. Reduza os PV do alvo pelo valor restante. Alguns tipos de Proteção só mitigam determinados tipos de dano. Se o dano após a redução superar o Limiar de Ferimento do alvo, o ataque também causa um Ferimento. Veja Saúde Física para detalhes.
+
+@@ 15 par
+**Nota sobre Regra Opcional: Ferimentos Alternativos** Se usar as regras de Ferimentos Alternativos apresentadas em Saúde Física adiante neste capítulo, o ataque causa um Ferimento se reduzir o alvo a 0 PV ou se obtiver Sucesso Crítico e causar dano ao alvo.
+
+@@ 16 par
+**Defensor Venceu** Se o defensor ganhou uma Vantagem, resolva-a primeiro:
+
+@@ 17 item
+**Esquivar:** Se o ataque for esquivado, é anulado por completo. O personagem pode se mover até 1 metro em qualquer direção, sem custo. Esse movimento não provoca Ataques de Oportunidade.
+
+@@ 18 item
+**Aparar:** Se o ataque for aparado, é anulado por completo.
+
+@@ 19 item
+**Bloquear:** Se o ataque for bloqueado, role seu dano. Se o dano exceder o Valor de Bloqueio do escudo contra aquele tipo de dano, o personagem sofre o dano integral no braço que segura o escudo. Caso contrário, não sofre dano. **Contra dano mágico, use metade do BR, arredondada para cima, salvo se houver um BR mágico.** Se houver vários defensores contra um único ataque, apenas um deles ganha Vantagem defensiva.
+
+@@ 20 par
+**Vantagem** Personagens com Vantagem podem usá-la das seguintes maneiras:
+
+@@ 21 item
+**Golpe Preciso (somente ataque):** Escolha o Local de Acerto.
+
+@@ 22 item
+**Penetrar Armadura (somente ataque):** Para resolver o ataque, trate armadura completa como parcial, e armadura parcial como ausência de armadura. Isso não altera a Proteção.
+
+@@ 23 item
+**Pressionar Vantagem (somente ataque):** Recebe +10 no próximo ataque corpo a corpo contra o oponente em até 1 rodada.
+
+@@ 24 item
+**Impacto Poderoso (somente ataque):** O personagem pode aplicar a qualidade Danificado (1) a uma peça de armadura ou escudo no Local de Acerto.
+
+@@ 25 item
+**Desequilibrar Oponente (somente bloqueio, esquiva ou aparo):** O próximo teste de ataque do oponente dentro de 1 rodada sofre -10.
+
+@@ 26 item
+**Sobrepujar:** Seu ataque ou defesa prende toda a atenção do oponente. Ele não pode realizar Ataques de Oportunidade até o próximo Turno do personagem atacante.
+
+@@ 27 item
+**Vantagem Especial:** Realize imediatamente uma Vantagem Especial da lista do Estilo de Combate do personagem. Ignore o custo em PA **ou** vença automaticamente qualquer rolagem resistida envolvida.
+
+@@ 28 titulo
+Situações de Combate Incomuns
+
+@@ 29 par
+Os personagens podem se encontrar em diversas situações de combate incomuns.
+
+@@ 30 titulo
+Escalar
+
+@@ 31 par
+Os testes de perícias de combate de um personagem que está escalando são limitados por seu Grau em Atletismo. Ele só pode lutar com um membro, a menos que tenha membros extras.
+
+@@ 32 titulo
+Superfícies Escorregadias
+
+@@ 33 par
+Ao lutar sobre uma superfície escorregadia ou instável, o personagem tem todos os seus testes de combate limitados pela perícia Acrobacia. Se seu Grau em Estilo de Combate for maior, use o Grau em Acrobacia no lugar dele. Se fracassar numa Rolagem de Combate nessas circunstâncias, deve passar num teste de Acrobacia ou cair.
+
+@@ 34 titulo
+Nadar
+
+@@ 35 par
+Um personagem que está nadando tem seus testes de combate limitados pela perícia Atletismo. Se seu Grau em Estilo de Combate for maior, use o Grau em Atletismo no lugar dele. Seus ataques causam metade do dano.
+
+@@ 36 titulo
+Prender a Respiração
+
+@@ 37 par
+Um personagem pode prender a respiração por 12 segundos, ou 2 rodadas de combate, para cada ponto de seu Bônus de Resistência. A duração dobra se ele apenas prender a respiração, sem agir nem se mover. Para cada rodada além de seu Bônus de Resistência em que continuar sem respirar, ganha um nível temporário de Fadiga até morrer ou voltar a ter acesso a ar fresco. Depois disso, a Fadiga temporária diminui à razão de um nível por rodada.
+
+@@ 38 titulo
+Balancear-se ou Saltar
+
+@@ 39 par
+Um personagem que se balança ou salta para entrar ou sair do combate tem seus testes de combate limitados pela perícia Acrobacia. Se seu Grau em Estilo de Combate for maior, use o Grau em Acrobacia no lugar dele. Se fracassar numa Rolagem de Combate, deve passar num teste de Acrobacia ou cair e sofrer o dano de queda apropriado.

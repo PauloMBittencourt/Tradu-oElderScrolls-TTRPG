@@ -1,0 +1,530 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    354.1653137207031,
+    359.2599182128906,
+    389.9653015136719,
+    371.2698974609375
+   ]
+  ],
+  "en": "**Modifier**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    459.9153137207031,
+    359.2599182128906,
+    540.0743408203125,
+    371.2698974609375
+   ]
+  ],
+  "en": "**Common Examples**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    321.2181091308594,
+    374.6841735839844,
+    422.5071716308594,
+    387.3941955566406
+   ]
+  ],
+  "en": "Minor Disadvantage (-10)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    462.20989990234375,
+    374.6841735839844,
+    537.969970703125,
+    387.3941955566406
+   ]
+  ],
+  "en": "Firing in light wind",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    321.3160095214844,
+    389.93408203125,
+    395.1060791015625,
+    402.64410400390625
+   ]
+  ],
+  "en": "Disadvantage (-20)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    430.84368896484375,
+    389.93408203125,
+    569.1416015625,
+    402.64410400390625
+   ]
+  ],
+  "en": "Firing in moderate wind, target prone",
+  "tam": 9.9,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    321.2181091308594,
+    405.1839904785156,
+    421.2571716308594,
+    417.8940124511719
+   ]
+  ],
+  "en": "Major Disadvantage (-30)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    430.84368896484375,
+    405.1839904785156,
+    569.7048950195312,
+    417.8940124511719
+   ]
+  ],
+  "en": "Firing in heavy wind or low visibility",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    338.9360046386719,
+    141.56239318847656,
+    357.2239990234375
+   ]
+  ],
+  "en": "Ranged Combat",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    355.9129943847656,
+    298.8997497558594,
+    369.8940124511719
+   ],
+   [
+    36.0077018737793,
+    368.9129943847656,
+    299.9746398925781,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.55194091796875,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    154.66026306152344,
+    408.8940124511719
+   ]
+  ],
+  "en": "Ranged combat is any form of combat that happens at a distance with weapons which must be shot, thrown, or slung at their target. The ranged weapons a character can use are listed as part of their Combat Style skills.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    420.9129943847656,
+    299.4355163574219,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    299.5257873535156,
+    447.8940124511719
+   ],
+   [
+    36.4994010925293,
+    446.9129943847656,
+    299.09490966796875,
+    460.8940124511719
+   ],
+   [
+    36.18920135498047,
+    459.9129943847656,
+    294.89483642578125,
+    473.8940124511719
+   ]
+  ],
+  "en": "Ranged attacks are resolved similarly to melee attacks, except they cannot be parried or Counter-Attacked. **Ranged attack ers cannot gain or utilize advantage.** Ranged weapons have unique attributes that distinguish them from melee weapons:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    485.9129943847656,
+    299.2483215332031,
+    499.8940124511719
+   ],
+   [
+    36.24420166015625,
+    498.9129943847656,
+    301.48492431640625,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.16015625,
+    525.8939819335938
+   ],
+   [
+    36.25630187988281,
+    524.9130249023438,
+    298.9356994628906,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    260.39007568359375,
+    551.8939819335938
+   ]
+  ],
+  "en": "{Range} for ranged weapons is defined in terms of three numbers instead of just one, representing the maximum close, effective, and long ranges of the weapon. Attacking targets in close range provides a +10 bonus to attack tests with the weapon, while attacking targets at long range imposes a -20 penalty.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    563.9130249023438,
+    299.3652038574219,
+    577.8939819335938
+   ],
+   [
+    36.0077018737793,
+    576.9130249023438,
+    299.0950012207031,
+    590.8939819335938
+   ],
+   [
+    36.222198486328125,
+    589.9130249023438,
+    90.65020751953125,
+    603.8939819335938
+   ]
+  ],
+  "en": "{Reload} represents the number of AP required to reload a weapon which fires ammunition. This requires the use of the ready action.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    615.3920288085938,
+    231.94911193847656,
+    629.3839721679688
+   ]
+  ],
+  "en": "Ranged Combat Circumstance Modifiers",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    628.9130249023438,
+    299.356689453125,
+    642.8939819335938
+   ],
+   [
+    36.543399810791016,
+    641.9130249023438,
+    299.3298645019531,
+    655.8939819335938
+   ],
+   [
+    36.24420166015625,
+    654.9130249023438,
+    299.4581298828125,
+    668.8939819335938
+   ],
+   [
+    36.543399810791016,
+    667.9130249023438,
+    299.42041015625,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.30352783203125,
+    694.8939819335938
+   ],
+   [
+    36.543399810791016,
+    693.9130249023438,
+    143.1553955078125,
+    707.8939819335938
+   ]
+  ],
+  "en": "Like all tests, tests made in ranged combat should always be subject to difficulty based on the environment or circumstances in which the combat is happening. Disadvantageous circumstances can be rated in a simple scale by the GM and should not usually be worse than -30. The table below provides the scale and some examples.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    361.91619873046875,
+    344.010009765625,
+    528.5542602539062,
+    356.0199890136719
+   ]
+  ],
+  "en": "**Ranged Combat Circumstance Modifiers**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    446.3919982910156,
+    418.1667785644531,
+    460.3840026855469
+   ]
+  ],
+  "en": "Firing while Mounted",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    459.9129943847656,
+    578.43603515625,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.2069702148438,
+    486.8940124511719
+   ],
+   [
+    315.25628662109375,
+    485.9129943847656,
+    578.8317260742188,
+    499.8940124511719
+   ],
+   [
+    315.4664001464844,
+    498.9129943847656,
+    580.4345703125,
+    512.8939819335938
+   ]
+  ],
+  "en": "A character can use ranged weapons even while mounted, however their Combat Style skill is limited by the Ride skill of the personal controlling the mount (if their Combat Style rank exceeds their Ride skill rank, use their Ride skill rank instead).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    524.3920288085938,
+    420.15667724609375,
+    538.3839721679688
+   ]
+  ],
+  "en": "Area of Effect Attacks",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    537.9130249023438,
+    578.7247314453125,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    578.7130737304688,
+    564.8939819335938
+   ],
+   [
+    315.2771911621094,
+    563.9130249023438,
+    578.1094970703125,
+    577.8939819335938
+   ],
+   [
+    315.24420166015625,
+    576.9130249023438,
+    389.3512268066406,
+    590.8939819335938
+   ]
+  ],
+  "en": "Some ranged attacks, typically spells, affect an area. Area of effect attacks that cause damage can only be defended against by evading or blocking and only if the character is aware of the incoming attack.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    602.9130249023438,
+    578.2266235351562,
+    616.8939819335938
+   ],
+   [
+    314.5852966308594,
+    615.9130249023438,
+    580.5214233398438,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    578.5291748046875,
+    642.8939819335938
+   ],
+   [
+    315.0076904296875,
+    641.9130249023438,
+    578.2576904296875,
+    655.8939819335938
+   ],
+   [
+    315.4554138183594,
+    654.9130249023438,
+    578.6746826171875,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    350.8863830566406,
+    681.8939819335938
+   ]
+  ],
+  "en": "On a successful Block, the character halves the incoming damage (round up) before resolving the effects. On a successful evade, the character may move a single meter in any direction as normal without provoking any Attacks of Opportunity. If this would carry them outside the range of the area of effect, they are not affected.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    693.9130249023438,
+    528.0579833984375,
+    707.8939819335938
+   ]
+  ],
+  "en": "Area of effect attacks are resolved against the body.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

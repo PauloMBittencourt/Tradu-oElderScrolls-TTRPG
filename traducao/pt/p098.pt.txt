@@ -1,0 +1,68 @@
+@@ 1 titulo
+Etapa 5: Fim da Rodada
+
+@@ 2 par
+Depois que todos os personagens tiverem realizado um Turno, a rodada termina, independentemente de quantos PA ainda lhes restem. Todos os efeitos ou Condições com duração “até o fim da rodada” terminam agora.
+
+@@ 3 titulo
+Etapa 6: Fim do Encontro
+
+@@ 4 par
+Repita as etapas 4 e 5 até que o combate termine ou se resolva o acontecimento que levou à mudança para o tempo estruturado.
+
+@@ 5 titulo
+Mapeando o Combate
+
+@@ 6 par
+Este capítulo pressupõe que os jogadores usem algum tipo de grade ou mapa de batalha para acompanhar a posição dos personagens. **Para facilitar o uso, cada quadrado da grade deve representar um metro quadrado.** Mais adiante neste capítulo há detalhes sobre o uso da grade de combate e orientações para jogar sem ela.
+
+@@ 7 titulo
+Tipos de Ação
+
+@@ 8 par
+As {Ações} representam tudo o que um personagem pode fazer durante um encontro. O número máximo de vezes que ele pode agir numa rodada depende de seu máximo de PA. **Toda ação que não seja livre custa pelo menos 1 PA, salvo indicação em contrário.**
+
+@@ 9 par
+As {Ações Principais} só podem ser realizadas durante o próprio Turno do personagem. São ações de combate nas quais ele toma a iniciativa, e ele pode realizar quantas quiser. Uma {ação estendida} exige o gasto de mais de 1 PA e, por isso, pode ocupar mais de um Turno.
+
+@@ 10 par
+As {Ações Secundárias} só podem ser realizadas durante o próprio Turno do personagem **ou** como Reações. Exigem menos dedicação e podem ser tomadas em resposta às circunstâncias do campo de batalha. Um personagem pode realizar quantas quiser.
+
+@@ 11 par
+As {Reações} são ações realizadas para enfrentar ou resistir às ações de outros personagens ou a acontecimentos que o personagem percebe. Só é permitida uma tentativa de Reação por ameaça ou acontecimento, mas o personagem pode realizar qualquer número de Reações por rodada, desde que ainda tenha PA para gastar.
+
+@@ 12 par
+As {Ações Especiais} são uma categoria particular de ações, frequentemente usadas quando o personagem obtém Vantagem em combate e incluiu a Ação Especial escolhida entre as Vantagens Especiais de seu Estilo de Combate (página 69). Fora isso, podem ser Ações Principais ou Secundárias, ou Reações, e seguem todas as regras normais do respectivo tipo de Ação.
+
+@@ 13 par
+As {Ações Livres} podem ser realizadas a qualquer momento da rodada de combate e não custam PA. O Mestre deve considerar o que um personagem pode fazer razoavelmente em seis segundos.
+
+@@ 14 titulo
+Turnos com Múltiplas Ações
+
+@@ 15 par
+Como os personagens podem realizar várias Ações Principais ou Secundárias em seu Turno, podem gastar todos os seus PA em combinações interessantes. **Ao declarar várias ações em seu Turno, o personagem deve declará-las uma de cada vez, resolvendo primeiro as Reações dos outros personagens antes de declarar e resolver a próxima.**
+
+@@ 16 titulo
+Ações Principais
+
+@@ 17 par
+As Ações Principais a seguir só podem ser realizadas durante o próprio Turno do personagem. Salvo indicação em contrário, custam 1 PA.
+
+@@ 18 par
+**Atacar** O personagem pode atacar com uma arma corpo a corpo ou à distância. **Um personagem não pode realizar mais de dois ataques no total numa mesma rodada.** Ao atacar, pode escolher uma das três variações opcionais desta ação. O jogador deve declarar a variação antes de fazer o teste de ataque.
+
+@@ 19 item
+**Ataque Total (somente corpo a corpo):** O personagem gasta 1 PA adicional para realizar um ataque corpo a corpo com bônus de +20. Esta não é uma Ação Estendida.
+
+@@ 20 item
+**Golpe de Misericórdia:** O personagem desfere um golpe fatal contra um alvo indefeso. Um alvo é indefeso se estiver inconsciente, contido *e* caído, ou se for fisicamente incapaz de se defender por outro motivo. O Mestre pode decidir que certos personagens não podem ser mortos dessa forma, conforme as circunstâncias. O alvo morre imediatamente. Para um Golpe de Misericórdia desarmado, consulte as regras de Agarrão.
+
+@@ 21 item
+**Golpe Preciso:** O personagem mira uma parte específica do corpo do oponente e sofre penalidade de -20 no teste de ataque. Se tiver sucesso, poderá escolher o Local de Acerto, além de resolver os demais efeitos do ataque. **Desengajar** Com esta ação, o personagem recua do combate com um inimigo. Se sair do alcance de engajamento do inimigo durante este Turno, o inimigo não poderá realizar um Ataque de Oportunidade nem outras ações ou Reações adiadas contra ele.
+
+@@ 22 par
+**Conjurar Magia** O personagem conjura um feitiço que conhece, seguindo as regras de conjuração do Capítulo 6: Magia (página 125). **Esta ação pode conjurar feitiços que contam como ataques, mas um personagem não pode realizar mais de dois ataques numa mesma rodada.**
+
+@@ 23 par
+**Adiar Turno** O personagem declara as circunstâncias em que agirá. Então, deixa passar seu Turno sem gastar

@@ -1,0 +1,701 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    45.489601135253906,
+    346.2599182128906,
+    98.06961059570312,
+    358.2698974609375
+   ]
+  ],
+  "en": "**Item Quality**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    106.31009674072266,
+    346.2599182128906,
+    170.73008728027344,
+    358.2698974609375
+   ]
+  ],
+  "en": "**Profile Changes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    262.8753967285156,
+    346.2599182128906,
+    283.5154113769531,
+    358.2698974609375
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    45.25640106201172,
+    361.6841735839844,
+    74.69640350341797,
+    374.3941955566406
+   ]
+  ],
+  "en": "Inferior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    106.05709838867188,
+    361.6841735839844,
+    236.4861297607422,
+    374.3941955566406
+   ]
+  ],
+  "en": "Increases weight class by one step.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    45.309200286865234,
+    376.93408203125,
+    82.97920227050781,
+    389.64410400390625
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    106.22650146484375,
+    376.93408203125,
+    147.97650146484375,
+    389.64410400390625
+   ]
+  ],
+  "en": "No change",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    45.46979904174805,
+    392.1839904785156,
+    78.33979797363281,
+    404.8940124511719
+   ]
+  ],
+  "en": "Superior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    106.1594009399414,
+    392.1839904785156,
+    239.7784423828125,
+    404.8940124511719
+   ]
+  ],
+  "en": "Decreases weight class by one step.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.1875,
+    54.00001525878906,
+    92.95740509033203,
+    76.86001586914062
+   ]
+  ],
+  "en": "Armor",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    95.91300201416016,
+    299.4056091308594,
+    109.89399719238281
+   ],
+   [
+    35.410400390625,
+    108.91300201416016,
+    299.3772277832031,
+    122.89399719238281
+   ],
+   [
+    36.299198150634766,
+    121.91300201416016,
+    220.47213745117188,
+    135.8939971923828
+   ]
+  ],
+  "en": "There are many styles and types of armor that the people of Tamriel use to defend themselves. This section provides rules for the use of both worn armor and shields.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    53.485198974609375,
+    161.8300018310547,
+    247.98223876953125,
+    174.3800048828125
+   ],
+   [
+    54.12540054321289,
+    174.8300018310547,
+    269.6324768066406,
+    187.3800048828125
+   ],
+   [
+    54.15729904174805,
+    187.8300018310547,
+    278.8653259277344,
+    200.3800048828125
+   ],
+   [
+    54.12540054321289,
+    200.8300018310547,
+    196.4228973388672,
+    213.3800048828125
+   ]
+  ],
+  "en": "*On the battlefield, a soldier’s armor should reflect his principal duties. Scouts, light cavalry, archers, and raiding skirmishers should wear light armor. Mobility and speed is of paramount importance to these troops.*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    180.0,
+    213.8300018310547,
+    271.4490051269531,
+    226.3800048828125
+   ]
+  ],
+  "en": "*- Manual of Armor*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    264.3919982910156,
+    150.67259216308594,
+    278.3840026855469
+   ]
+  ],
+  "en": "Armor & Shield Quality",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    277.9129943847656,
+    299.3458251953125,
+    291.8940124511719
+   ],
+   [
+    36.26729965209961,
+    290.9129943847656,
+    299.13531494140625,
+    304.8940124511719
+   ],
+   [
+    36.299198150634766,
+    303.9129943847656,
+    298.7758483886719,
+    317.8940124511719
+   ]
+  ],
+  "en": "The overall quality with which a piece of armor is crafted can have a dramatic impact on how effective it is in combat. The following table details what each quality level does to the profile.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    121.63849639892578,
+    331.010009765625,
+    211.01748657226562,
+    343.0199890136719
+   ]
+  ],
+  "en": "**Armor/Shield Quality**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    421.1109924316406,
+    143.61077880859375,
+    434.3219909667969
+   ],
+   [
+    36.11220169067383,
+    433.9129943847656,
+    299.6936950683594,
+    447.8940124511719
+   ],
+   [
+    36.466400146484375,
+    446.9129943847656,
+    243.7811737060547,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Special Armor Qualities** Certain extra qualities that can be used to enhance existing armor. Often only provided by skilled craftsmen.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    459.9129943847656,
+    280.16937255859375,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Runed (+25% price):** Gains Magic and 1 magic AR.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    481.9360046386719,
+    142.8924102783203,
+    500.2239990234375
+   ]
+  ],
+  "en": "Armor Qualities",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    498.9129943847656,
+    299.43377685546875,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.43072509765625,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    174.71327209472656,
+    538.8939819335938
+   ]
+  ],
+  "en": "Many armor pieces and shields possess special rules, known as {Armor Qualities}, that represent specific effects or certain differences between armor types.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    551.1110229492188,
+    63.82890319824219,
+    564.322021484375
+   ],
+   [
+    35.507198333740234,
+    563.9130249023438,
+    299.58465576171875,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    301.56195068359375,
+    590.8939819335938
+   ],
+   [
+    36.145198822021484,
+    589.9130249023438,
+    283.94219970703125,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Magic** Armor with this quality is magical and provides protection against certain attacks, such as those of incorporeal beings. Shields with this quality can be used to block such attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    616.1110229492188,
+    96.56819915771484,
+    629.322021484375
+   ],
+   [
+    35.507198333740234,
+    628.9130249023438,
+    299.21563720703125,
+    642.8939819335938
+   ],
+   [
+    35.507198333740234,
+    641.9130249023438,
+    299.2584228515625,
+    655.8939819335938
+   ],
+   [
+    36.222198486328125,
+    654.9130249023438,
+    299.84912109375,
+    668.8939819335938
+   ],
+   [
+    36.45539855957031,
+    667.9130249023438,
+    295.9871520996094,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Damaged (X)** A piece of Armor or a shield with this quality has its all of its Armor Ratings (AR, MR, etc) or BR reduced by X. If this would reduce AR or BR to 0, then the item is destroyed. Natural Armor cannot receive this Quality. All instances of this quality stack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.514404296875,
+    52.93600082397461,
+    413.36090087890625,
+    71.51200103759766
+   ]
+  ],
+  "en": "Weight Classes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    69.91300201416016,
+    578.1005859375,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.0187377929688,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    579.0083618164062,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    578.269775390625,
+    122.89399719238281
+   ],
+   [
+    315.4664001464844,
+    121.91300201416016,
+    440.9764404296875,
+    135.8939971923828
+   ]
+  ],
+  "en": "Most armors and shields have a weight class, reflected by one of the qualities below, that represents how heavy and restrictive that armor is. When wearing multiple different types of armor and/or carrying a shield, the character always uses the effects of their heaviest armor piece.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.408203125,
+    148.11099243164062,
+    385.3471984863281,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    571.9161376953125,
+    174.8939971923828
+   ]
+  ],
+  "en": "**(No listed class)** The armor is light enough it imposes no penalties on its user.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0098876953125,
+    187.11099243164062,
+    339.4299011230469,
+    200.32200622558594
+   ],
+   [
+    314.84490966796875,
+    199.91299438476562,
+    579.421630859375,
+    213.8939971923828
+   ],
+   [
+    313.95831298828125,
+    212.91299438476562,
+    561.0380859375,
+    226.8939971923828
+   ]
+  ],
+  "en": "**Light** Light armor imposes a minor penalty on a character’s mobility: The character suffers a -10 penalty to Acrobatics skill tests.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    239.11099243164062,
+    353.35589599609375,
+    252.32200622558594
+   ],
+   [
+    314.8174133300781,
+    251.91299438476562,
+    578.2906494140625,
+    265.8940124511719
+   ],
+   [
+    315.2771911621094,
+    264.9129943847656,
+    578.2950439453125,
+    278.8940124511719
+   ],
+   [
+    314.5852966308594,
+    277.9129943847656,
+    579.8911743164062,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Medium** Medium armor imposes a moderate penalty on a character’s mobility: the character suffers a -10 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9912109375,
+    304.1109924316406,
+    343.33819580078125,
+    317.3219909667969
+   ],
+   [
+    314.9252014160156,
+    316.9129943847656,
+    578.3372192382812,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.2950439453125,
+    343.8940124511719
+   ],
+   [
+    314.5852966308594,
+    342.9129943847656,
+    579.8911743164062,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Heavy** Heavy armor imposes a substantial penalty on a character’s mobility: the character suffers a -20 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 2.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    369.1109924316406,
+    373.452880859375,
+    382.3219909667969
+   ],
+   [
+    315.14520263671875,
+    381.9129943847656,
+    578.208984375,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    578.2950439453125,
+    408.8940124511719
+   ],
+   [
+    314.5852966308594,
+    407.9129943847656,
+    577.1411743164062,
+    421.8940124511719
+   ]
+  ],
+  "en": "**Super-Heavy** Super-Heavy armor imposes a staggering penalty on a character’s mobility: the character suffers a -30 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 3.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.408203125,
+    434.1109924316406,
+    366.09716796875,
+    447.3219909667969
+   ],
+   [
+    315.1122131347656,
+    446.9129943847656,
+    537.4761962890625,
+    460.8940124511719
+   ]
+  ],
+  "en": "**(Crippling)** Character cannot move, and suffers a -40 to all tests.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ }
+]

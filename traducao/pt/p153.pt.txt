@@ -1,0 +1,107 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Força**
+
+@@ 3 celula
+**Profundidade**
+
+@@ 4 celula
+**Preço**
+
+@@ 5 celula
+Onipresente
+
+@@ 6 celula
+Abundante
+
+@@ 7 celula
+Comum
+
+@@ 8 celula
+Incomum
+
+@@ 9 celula
+Raro
+
+@@ 10 celula
+Muito raro
+
+@@ 11 celula
+Extremamente raro
+
+@@ 12 celula
+Lendário
+
+@@ 13 celula
+**GS**
+
+@@ 14 celula
+**Resultado máximo (qualquer escola)**
+
+@@ 15 celula
+2 ingredientes Comuns
+
+@@ 16 celula
+1 ingrediente Incomum
+
+@@ 17 celula
+1 ingrediente Raro
+
+@@ 18 celula
+1 ingrediente Muito Raro
+
+@@ 19 celula
+1 ingrediente Extremamente Raro
+
+@@ 20 celula
+1 ingrediente Lendário
+
+@@ 21 titulo
+Alquimia
+
+@@ 22 par
+Alquimia mistura ingredientes naturais e sobrenaturais para produzir poções imbuídas de efeitos mágicos. Alquimistas aproveitam a magicka armazenada neles para reproduzir muitos efeitos de feitiços ou criar venenos capazes de derrubar inimigos rapidamente.
+
+@@ 23 par
+{Poções} são frascos de uso único feitos com ingredientes alquímicos e capazes de conceder efeitos mágicos. O Capítulo 7 traz uma lista de poções comuns. Poções têm ENC 0.
+
+@@ 24 titulo
+Ingredientes Alquímicos
+
+@@ 25 par
+O poder de uma poção é limitado pela qualidade de seus ingredientes. {Ingredientes Alquímicos} têm três atributos principais: escola, força e profundidade.
+
+@@ 26 par
+A {Escola} determina os tipos de efeito que o ingrediente pode produzir. Cada efeito desejado na poção exige um ingrediente da escola correspondente.
+
+@@ 27 par
+A {Força} mede a magicka armazenada no ingrediente e limita o custo do efeito que ele pode criar. Ingredientes melhores têm mais força e permitem efeitos mais poderosos.
+
+@@ 28 par
+A {Profundidade} mede a complexidade e o poder dos efeitos possíveis. Um efeito criado com o ingrediente não pode ter nível de feitiço acima dessa profundidade.
+
+@@ 29 titulo
+Qualidade dos Ingredientes
+
+@@ 30 par
+Ingredientes melhores têm maior Força e Profundidade. A tabela apresenta os níveis de qualidade, custos e valores correspondentes para ingredientes alquímicos de qualquer tipo.
+
+@@ 31 centro
+**Ingredientes alquímicos (qualquer escola)**
+
+@@ 32 titulo
+Coletando Ingredientes
+
+@@ 33 par
+Qualquer pessoa com noções de Alquimia identifica ingredientes comuns, mas alquimistas experientes sabem onde encontrar os melhores. Para procurá-los, faça um teste de Alquimia a cada 4 horas (no máximo dois testes por dia de tempo livre). Compare os GS com a tabela. Escolha a escola de cada ingrediente coletado.
+
+@@ 34 centro
+**Coleta de ingredientes (qualidade)**
+
+@@ 35 par
+8 ingredientes Onipresentes OU 4 Abundantes OU
+
+@@ 36 par
+É possível reduzir um resultado para uma linha inferior. **Em caso de sucesso crítico na coleta, conte como se tivesse obtido os maiores GS possíveis para seu número-alvo, mais 1** (por exemplo, 8 GS com alvo 74).

@@ -1,0 +1,83 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 centro
+O conjurador escolhe um alvo Invocado, que faz
+
+@@ 6 par
+Romper Vínculo
+
+@@ 7 par
+teste resistido de Vontade contra ele com 30 − 10 × NF ou volta ao plano de origem. Também é efeito de Misticismo. Invoca um Constructo a até 5 m. Ele testa Vontade contra os graus de sucesso da Conjuração. Se o conjurador vencer, ganha Vinculado por 1 rodada; se o Constructo vencer, age livremente, muitas vezes atacando quem o invocou. Sem vínculo, testa Vontade ao fim de cada rodada para permanecer em Mundus. Mantê-lo impõe Bloqueio Mental [Força do Feitiço]. Se a manutenção cessar enquanto está Vinculado, perde Invocado
+
+@@ 8 par
+Invocar Constructo
+
+@@ 9 centro
+e volta ao plano de origem.
+
+@@ 10 par
+Role iniciativa do Constructo, que age no próprio turno. Se restringir o feitiço, seu máximo de PA cai em 1 enquanto Vinculado.
+
+@@ 11 par
+A cada compra, escolha um perfil da tabela abaixo e anote-o na ficha.
+
+@@ 12 par
+*Nota:* a Força do Feitiço consta no perfil da criatura. Invoca um daedra a até 5 m. Ele testa Vontade contra os graus de sucesso da Conjuração. Se o conjurador vencer, ganha Vinculado por 1 rodada; se o daedra vencer, age livremente, muitas vezes atacando quem o invocou. Sem vínculo, testa Vontade ao fim de cada rodada para permanecer em Mundus. Mantê-lo impõe Bloqueio Mental [Força do Feitiço]. Se a manutenção cessar enquanto Vinculado, perde Invocado e
+
+@@ 13 par
+Invocar Daedra
+
+@@ 14 centro
+volta ao plano de origem.
+
+@@ 15 par
+Role iniciativa do daedra, que age no próprio turno. Se restringir o feitiço, seu máximo de PA cai em 1 enquanto Vinculado.
+
+@@ 16 par
+A cada compra, escolha um perfil da tabela abaixo e anote-o na ficha.
+
+@@ 17 par
+*Nota:* a Força do Feitiço consta no perfil da criatura na página seguinte.
+
+@@ 18 centro
+1 × NF
+
+@@ 19 centro
+Manutenção,
+
+@@ 20 centro
+Ver tabela de perfis
+
+@@ 21 centro
+Bloqueio Mental (Força
+
+@@ 22 centro
+Ver tabela
+
+@@ 23 centro
+do Feitiço)
+
+@@ 24 centro
+Manutenção,
+
+@@ 25 centro
+Ver tabela de perfis
+
+@@ 26 centro
+Bloqueio Mental (Força
+
+@@ 27 centro
+Ver tabela
+
+@@ 28 centro
+do Feitiço)

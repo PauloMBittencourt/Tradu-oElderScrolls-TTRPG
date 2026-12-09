@@ -1,0 +1,668 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    52.93600082397461,
+    151.61239624023438,
+    71.51200103759766
+   ]
+  ],
+  "en": "Ayleid Equipment",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    82.39199829101562,
+    132.71751403808594,
+    96.38400268554688
+   ]
+  ],
+  "en": "Welkynd Equipment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    95.91300201416016,
+    299.3611145019531,
+    109.89399719238281
+   ],
+   [
+    36.26729965209961,
+    108.91300201416016,
+    299.4824523925781,
+    122.89399719238281
+   ],
+   [
+    36.24530029296875,
+    121.91300201416016,
+    299.8480224609375,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    299.5654296875,
+    148.8939971923828
+   ],
+   [
+    34.99020004272461,
+    147.91299438476562,
+    299.7956237792969,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    299.8713073730469,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.4307556152344,
+    187.8939971923828
+   ],
+   [
+    36.0077018737793,
+    186.91299438476562,
+    299.2776794433594,
+    200.8939971923828
+   ],
+   [
+    36.24530029296875,
+    199.91299438476562,
+    299.68316650390625,
+    213.8939971923828
+   ],
+   [
+    36.543399810791016,
+    212.91299438476562,
+    250.81015014648438,
+    226.8939971923828
+   ]
+  ],
+  "en": "When forging Moonstone armour or weapons, a character who has the Patterns of the Ayleids talent can imbue the magicka-containing powers of Welkynd Stone into the piece by catalyzing an intact Welkynd Stone or by using 10 Pinches of Welkynd Stone Dust (see Welkynd Stones entry). The character crafts the piece as normal, but limits the Profession[Smithing] test by the character’s choice of Lore or Mysticism. If the test would normally pass for Blacksmithing but fails due to the limiting skill, the armour is created as Moonstone, and is not successfully imbued with the power of the Ayleids.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    238.91299438476562,
+    299.05902099609375,
+    252.8939971923828
+   ],
+   [
+    36.25630187988281,
+    251.91299438476562,
+    301.6722717285156,
+    265.8940124511719
+   ],
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.2515563964844,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    98.72640991210938,
+    291.8940124511719
+   ]
+  ],
+  "en": "If successful, the weapon or armour piece is imbued with the power of Welkynd Stones. It is treated exactly as Moonstone, Though it gains one of the following Armor or Weapon Qualities as appropriate.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.45330047607422,
+    304.1109924316406,
+    144.69317626953125,
+    317.3219909667969
+   ],
+   [
+    35.93619918823242,
+    316.9129943847656,
+    299.77105712890625,
+    330.8940124511719
+   ],
+   [
+    36.24530029296875,
+    329.9129943847656,
+    299.5272216796875,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.1282043457031,
+    356.8940124511719
+   ],
+   [
+    34.99020004272461,
+    355.9129943847656,
+    299.4616394042969,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    132.52830505371094,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Welkynd Armor Quality** If you are targeted by a spell, roll a d10. On a roll of 3 or lower, the spell effect does not resolve and the Magicka spent on the spell is conducted through the powdered and lacquered Welkynd dust woven into the armour and added to the character’s Magicka Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.45330047607422,
+    395.1109924316406,
+    151.64517211914062,
+    408.3219909667969
+   ],
+   [
+    34.95830154418945,
+    407.9129943847656,
+    299.1672058105469,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.2336120605469,
+    434.8940124511719
+   ],
+   [
+    36.416900634765625,
+    433.9129943847656,
+    299.45794677734375,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.8734436035156,
+    460.8940124511719
+   ],
+   [
+    36.26729965209961,
+    459.9129943847656,
+    299.3114929199219,
+    473.8940124511719
+   ],
+   [
+    36.45539855957031,
+    472.9129943847656,
+    299.20355224609375,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    201.98997497558594,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Welkynd Weapon Quality** The weapon also gains the Focus quality, and gains one charge of Starlight. The character can spend a charge of Starlight to gain a +20 bonus to the casting test of a spell while wielding this weapon. The weapon, if left under starlight for at least 4 hours, regains one spent charge. It can only hold up to three charges at a time. Additionally, Welkynd weapons can cast up to 10m of bright light as a Free Action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    511.3919982910156,
+    114.33470916748047,
+    525.3839721679688
+   ]
+  ],
+  "en": "Varla Equipment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    524.9130249023438,
+    299.3473815917969,
+    538.8939819335938
+   ],
+   [
+    36.277198791503906,
+    537.9130249023438,
+    299.03857421875,
+    551.8939819335938
+   ],
+   [
+    36.277198791503906,
+    550.9130249023438,
+    299.61279296875,
+    564.8939819335938
+   ],
+   [
+    35.112300872802734,
+    563.9130249023438,
+    299.2091064453125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.8262023925781,
+    590.8939819335938
+   ],
+   [
+    35.84489822387695,
+    589.9130249023438,
+    299.83941650390625,
+    603.8939819335938
+   ],
+   [
+    36.25630187988281,
+    602.9130249023438,
+    299.30450439453125,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    276.88897705078125,
+    629.8939819335938
+   ]
+  ],
+  "en": "When forging Malachite armour, a character can imbue the magicka-containing powers of a Varla Stone into the piece by catalyzing an intact Varla Stone, or by using 10 Pinches of Varla Stone Dust (see Varla Stones entry). The character crafts the piece as normal, but limits the Blacksmithing test by their Lore and Mysticism skills. If failed, if the test would normally pass for Blacksmithing, the armour is created as Malachite and is not successfully imbued with the power of the Ayleids.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    641.9130249023438,
+    299.05902099609375,
+    655.8939819335938
+   ],
+   [
+    36.25630187988281,
+    654.9130249023438,
+    299.21783447265625,
+    668.8939819335938
+   ],
+   [
+    36.24420166015625,
+    667.9130249023438,
+    200.1089630126953,
+    681.8939819335938
+   ]
+  ],
+  "en": "If successful, the weapon or armour piece is imbued with the power of Varla Stones. It is treated exactly as Malachite, though it gains one of the following properties",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4422912597656,
+    57.111000061035156,
+    406.4232177734375,
+    70.3219985961914
+   ],
+   [
+    314.9361877441406,
+    69.91300201416016,
+    578.771240234375,
+    83.89399719238281
+   ],
+   [
+    315.24530029296875,
+    82.91300201416016,
+    578.527099609375,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.1282348632812,
+    109.89399719238281
+   ],
+   [
+    314.8327941894531,
+    108.91300201416016,
+    578.1827392578125,
+    122.89399719238281
+   ],
+   [
+    314.8174133300781,
+    121.91300201416016,
+    382.86346435546875,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Varla Armor Quality** If you are targeted by a spell, roll a d10. On a roll of 5 or lower, the spell effect does not resolve and the Magicka spent on the spell is conducted through the powdered and lacquered varla dust woven into the armour and added to the character’s Magicka Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4422912597656,
+    148.11099243164062,
+    413.37518310546875,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    577.944580078125,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.2339477539062,
+    187.8939971923828
+   ],
+   [
+    315.4169006347656,
+    186.91299438476562,
+    578.4578247070312,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.8733520507812,
+    213.8939971923828
+   ],
+   [
+    315.2673034667969,
+    212.91299438476562,
+    578.214599609375,
+    226.8939971923828
+   ],
+   [
+    315.4554138183594,
+    225.91299438476562,
+    578.1094360351562,
+    239.8939971923828
+   ],
+   [
+    313.931884765625,
+    238.91299438476562,
+    468.2059020996094,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Varla Weapon Quality** The weapon also gains the Focus quality, and gains two charges of Starlight. The character can spend a charge of Starlight to gain a +30 bonus to the casting test of a spell while wielding this weapon. The weapon, if left under starlight for at least 4 hours, regains one spent charge. It can only hold up to five charges at a time. Additionally, varla weapons can cast up to 15m of bright light as a Free Action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    264.3919982910156,
+    401.2042541503906,
+    278.3840026855469
+   ]
+  ],
+  "en": "Welkynd Lanterns",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    277.9129943847656,
+    578.2464599609375,
+    291.8940124511719
+   ],
+   [
+    315.189208984375,
+    290.9129943847656,
+    578.1387939453125,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.1226196289062,
+    317.8940124511719
+   ],
+   [
+    313.9902038574219,
+    316.9129943847656,
+    580.4710693359375,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    505.80712890625,
+    343.8940124511719
+   ]
+  ],
+  "en": "A Welkynd lantern runs not on oil or candle, but by magicka using a harvested and refined Welkynd crystal. Easily used and operated and requiring only a modest amount of magicka, a Welkynd lantern can cast great light in a staggeringly large radius, or be used to quietly and dimly light an area.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    355.9129943847656,
+    578.131103515625,
+    369.8940124511719
+   ],
+   [
+    315.24420166015625,
+    368.9129943847656,
+    578.9100952148438,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    578.54833984375,
+    395.8940124511719
+   ],
+   [
+    315.24530029296875,
+    394.9129943847656,
+    550.5221557617188,
+    408.8940124511719
+   ]
+  ],
+  "en": "A Welkynd lantern is a light source that weighs 1 ENC. Because it is magical, it stays lit even while underwater, in Oblivion, or anywhere else that might prevent conventional fires from being lit, and also does not give off an odor, sound, or smoke.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    420.9129943847656,
+    578.2999877929688,
+    434.8940124511719
+   ],
+   [
+    315.2771911621094,
+    433.9129943847656,
+    578.2827758789062,
+    447.8940124511719
+   ],
+   [
+    314.9142150878906,
+    446.9129943847656,
+    578.7936401367188,
+    460.8940124511719
+   ],
+   [
+    315.2991943359375,
+    459.9129943847656,
+    578.5633544921875,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    578.21923828125,
+    486.8940124511719
+   ],
+   [
+    315.2991943359375,
+    485.9129943847656,
+    488.1401062011719,
+    499.8940124511719
+   ]
+  ],
+  "en": "As a Secondary Action, a character can light a Welkynd lantern by touching it. Doing so, they can expend up to 10 Magicka Points. Each point of magicka spent allows it to cast bright light for up to 10m × (magicka spent) for 4 hours. The character can touch the lantern to extinguish it, but relighting it will cost the full MP cost again if they chose to do so.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    511.9129943847656,
+    578.7037963867188,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    487.9662170410156,
+    538.8939819335938
+   ]
+  ],
+  "en": "The Welkynd Lantern’s light effect is treated as Spell Level 3 for the purpose of being magically dispelled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    550.3920288085938,
+    392.21746826171875,
+    564.3839721679688
+   ]
+  ],
+  "en": "Welkynd Stones",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    563.9130249023438,
+    578.5579223632812,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.1904907226562,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.0957641601562,
+    603.8939819335938
+   ],
+   [
+    314.5072021484375,
+    602.9130249023438,
+    578.848388671875,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.0770263671875,
+    629.8939819335938
+   ],
+   [
+    315.4664001464844,
+    628.9130249023438,
+    496.3922119140625,
+    642.8939819335938
+   ]
+  ],
+  "en": "Welkynd Stones are aquamarine stones commonly found in ayleid cities, with meteoric iron bases. A character can harness the power of a Welkynd Stone with a Secondary Cast Magic Action, after which the character drains the stone of its power and is restored to full Magicka points. The stone then crumbles away into a Pinch of Welkynd Stone Dust.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

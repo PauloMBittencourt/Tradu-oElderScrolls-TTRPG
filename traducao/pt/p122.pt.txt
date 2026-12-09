@@ -1,0 +1,146 @@
+@@ 1 celula
+**Primeiro Estágio**
+
+@@ 2 celula
+**Segundo Estágio**
+
+@@ 3 celula
+**Terceiro Estágio**
+
+@@ 4 titulo
+Doenças Vampíricas
+
+@@ 5 par
+As Doenças Vampíricas têm muitas formas. Hemofilia Porfírica e Sanguinare Vampiris são as mais comuns; Chaotica Vampiris e Noxiphilic Sanguivoria são cepas mais raras.
+
+@@ 6 par
+Seja qual for a origem, todas progridem até transformar completamente a vítima em vampiro. Também compartilham efeitos: começam com Fadiga e sensibilidade à luz solar, avançam para forte aversão ao sol e incapacidade de saciar a fome por meios normais. Durante a transformação, a vítima costuma sonhar que bebe sangue. Na tabela, “Fr.” significa Fraqueza e “Sol”, Marcado pelo Sol.
+
+@@ 7 par
+- Fr. (Fogo, 3)
+
+@@ 8 centro
+- Fr. (Fogo, 4)
+
+@@ 9 centro
+- Fr. (Fogo, 6)
+
+@@ 10 par
+- Sol (3)
+
+@@ 11 centro
+- Sol (5)
+
+@@ 12 centro
+- Sol (10)
+
+@@ 13 par
+- Ganha 1 nível de
+
+@@ 14 centro
+- Ganha 2 níveis de
+
+@@ 15 centro
+- Comer não sacia
+
+@@ 16 par
+Fadiga
+
+@@ 17 centro
+Fadiga
+
+@@ 18 centro
+a fome
+
+@@ 19 par
+**Portadores:** Vampiros
+
+@@ 20 par
+**Progressão da Doença:** Os efeitos do Primeiro Estágio aparecem após um Descanso Longo ou ao amanhecer seguinte, o que ocorrer primeiro. Depois, o personagem testa Resistência a -10 a cada amanhecer. Se fracassar, a doença avança para o Segundo Estágio.
+
+@@ 21 par
+No Segundo Estágio, continua testando Resistência a cada amanhecer, agora com penalidade de -20. Se fracassar, a doença avança para o Terceiro Estágio.
+
+@@ 22 par
+No Terceiro Estágio, continua testando Resistência a cada amanhecer, agora a -30. Se fracassar, morre dolorosamente quando seu corpo sucumbe à doença. Após 1d4 dias, desperta completamente transformado em vampiro.
+
+@@ 23 par
+A qualquer momento do Terceiro Estágio, o personagem infectado pode escolher se entregar à transformação bebendo o sangue de uma criatura de Alma Negra, geralmente de uma raça senciente, que não tenha o Traço Morto-Vivo nem Imorredouro.
+
+@@ 24 par
+Depois da transformação, os efeitos da doença deixam de valer. A partir daí, o vampirismo não pode ser curado por nenhum meio comum, mundano ou mágico.
+
+@@ 25 titulo
+Maldições
+
+@@ 26 par
+Personagens cujas Doenças Licantropas ou Vampíricas chegam ao fim tornam-se amaldiçoados. Algumas pessoas afetadas veem essas maldições como bênçãos. É uma questão de perspectiva: tanto o vampirismo quanto a licantropia oferecem grandes benefícios junto com suas desvantagens consideráveis.
+
+@@ 27 titulo
+Licantropia
+
+@@ 28 par
+Há muitas formas de licantropia em Tamriel; as mais comuns são lobisomens, ursos-homens e javalis-homens. Quando a Doença Licantropa completa a incubação, o personagem se torna um licantropo da mesma cepa que causou o contágio.
+
+@@ 29 par
+As opções avançadas para personagens licantropos estão no Capítulo 8: Avanços de Elite (página 188).
+
+@@ 30 par
+**A Transformação** Quando o personagem completa a transformação em licantropo, recebe o seguinte:
+
+@@ 31 item
+Marcado pela Prata (2)
+
+@@ 32 item
+Imunidade (Doença)
+
+@@ 33 item
+Doente (+0, Cepa de Licantropia)
+
+@@ 34 item
+Inquieto: O personagem tem dificuldade para dormir. Durante o descanso, recupera apenas metade dos PV, PM e PVg habituais.
+
+@@ 35 par
+Além disso, recebe os seguintes benefícios conforme sua cepa:
+
+@@ 36 par
+**Lobisomem**
+
+@@ 37 item
++5 em Força
+
+@@ 38 item
++5 em Resistência
+
+@@ 39 item
++10 em Agilidade
+
+@@ 40 item
++10 em Percepção
+
+@@ 41 par
+**Javali-Homem**
+
+@@ 42 item
++5 em Força
+
+@@ 43 item
++15 em Resistência
+
+@@ 44 item
++5 em Agilidade
+
+@@ 45 item
++5 em Percepção
+
+@@ 46 item
+**Urso-Homem:** +10 em Força
+
+@@ 47 item
++10 em Resistência
+
+@@ 48 item
++5 em Agilidade
+
+@@ 49 item
++5 em Percepção

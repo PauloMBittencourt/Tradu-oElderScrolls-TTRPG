@@ -1,0 +1,44 @@
+@@ 1 titulo
+Child of the Night Talents
+
+@@ 2 titulo
+Vampiric Domination
+
+@@ 3 par
+*“Do as I command, and you will reap the rewards. Defy me, and I can offer you only pain and suffering.”* **Expert (Personality), Requires the Cyrodilic Bloodline** The vampire’s Vampiric Seduction power now applies a level 7 Charm Spell Effect. Additionally, the target suffers a -20 to the Wp test to resist. The vampire may also select a single target for this ability to affect indefinitely until the vampire releases them at will. Each time the indefinite target of the power is damaged they can re-test their roll to resist.
+
+@@ 4 titulo
+Darkness of the Subconscious
+
+@@ 5 par
+*“Your mind is naked to me! I can taste your fear! You are fertile ground for the seeds of eternal torment!”* **Expert (Willpower), Requires the Aundae Bloodline** The vampire can read the deepest thoughts of any target affected by their “Dark Magic of the Mind” power. Additionally, when they use the power to apply the Frenzied condition, they may choose the target of the frenzied character’s attacks.
+
+@@ 6 titulo
+Savagery of the Grave
+
+@@ 7 par
+*“Draw upon the wrath of the lord of domination and tear their flesh from bone!”* **Expert (Strength), Requires the Quarra Bloodline** The vampire gains the Savage trait. Additionally, they add an additional point of damage for each stamina point spent to Power Attack. Lastly, when making unarmed attacks, they can choose between the Splitting or Slashing weapon qualities.
+
+@@ 8 titulo
+One with the Shadow
+
+@@ 9 par
+*“Blend into the shadows and feast upon sanguine bliss!”* **Expert (Agility), Requires the Berne Bloodline** The vampire’s Embrace of Shadows power can be used even in bright light as long as there is some level of shadow they can hide in. While invisible from the use of this power, their movement makes no sound.
+
+@@ 10 titulo
+Volkihar Necromancy
+
+@@ 11 par
+*“Even the dead must answer to the will of the Volkihar!”* **Expert (Willpower), Requires the Volkihar Bloodline** The vampire may spend 1 SP and 2 AP to reanimate the corpse of a large or smaller creature within 10m for 3 rounds, as if it were affected by a Reanimation spell effect. Doing so imposes Mindlock(1) for as long as the corpse remains animated or until the vampire chooses to end the effect. If the duration would end, the vampire may spend 1 SP and 1 AP to instead maintain it for another 3 rounds. When the effect ends or the reanimated corpse dies, they dissipate into a pile of ash.
+
+@@ 12 titulo
+Supernatural Reflexes
+
+@@ 13 par
+*“You have unlocked the ability to move at such a speed and with such precision that few can act before your fangs are sunken in their throats.”* **Master (Agility)** The vampire improves their Initiative Rating by 2, gains a +10 bonus to all Evade tests, and increases their movement speed by 2.
+
+@@ 14 titulo
+Undead Fortitude
+
+@@ 15 par
+*“You have come to realize that your organs are little more than a relic from older days.”* **Adept (Endurance)** The vampire either gains the Tough (1) trait or increases their existing Tough trait by 1. Additionally, they either gain the Resilient (2) trait or increase their Resilient trait by 2.

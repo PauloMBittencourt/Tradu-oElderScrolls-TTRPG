@@ -1,0 +1,50 @@
+@@ 1 titulo
+Pain Sorcery Talents
+
+@@ 2 titulo
+Power From Pain
+
+@@ 3 par
+*The character has gained the ability to exchange pain for magicka.* **Expert (Willpower, Intelligence)** The character has trained extensively with using the pain and suffering of others, and has developed a way of transforming that into pure magicka. They may now turn every 1 PP they have into 2 MP.
+
+@@ 4 titulo
+Blood Magic
+
+@@ 5 par
+*The character has developed vampiric tendencies and can use their life essence to cast their Flesh Magic spells.* **Master (Willpower)** Experimenting with their own body, and taking a bit of inspiration from more vampiric magic, the caster can now expend HP in place of PP at 1:1 ratio.
+
+@@ 6 titulo
+Red Osmosis
+
+@@ 7 par
+*The character can meditate during a rest and sacrifice their power to heal themselves of their injuries at a faster pace.* **Master (Intelligence)** Meditating on their own wicked deeds while resting, the caster can now convert leftover PP into HP during a long rest at a 2:1 ratio, and 5:1 during a short rest.
+
+@@ 8 titulo
+Dark Inspiration
+
+@@ 9 par
+*Using their dark power, the character can now make themselves appeal more to others.* **Expert (Intelligence)** The character has harnessed the power of pain to boost their mental capacity and charismatic prowess. They may now spend 4 Pain Points for +10 on an Intelligence or Personality test. This can be done multiple times per test.
+
+@@ 10 titulo
+Dark Vigour
+
+@@ 11 par
+*Fueling themselves with the pain they cause upon others, the character can now unnaturally fortify their bodies.* **Expert (Willpower)** Using their flesh magic to boost their own physical prowess the caster may now spend 4 Pain Points for a +10 on an Endurance or Strength test. If this is used on a Combat Style (Str) test, the caster also gains a +1 StB on a successful melee attack.
+
+@@ 12 titulo
+Stuff of Nightmares
+
+@@ 13 par
+*The character has developed the ability to draw more power from frightened enemies.* **Apprentice (Willpower, Intelligence)** Screams of terror and fleeing enemies fan the flames of your power far beyond what they used to. When the Pain Sorcerer gains a Pain Point from a character or creature failing a Panic or Horror test, they instead gain 2 Pain Points.
+
+@@ 14 titulo
+Fires of Oblivion
+
+@@ 15 par
+*The character can now draw more power from ignited enemies.* **Apprentice (Willpower, Intelligence)** Studying fire, the caster has honed their senses to be able to take more power from those under it’s searing embrace.When the Pain Sorcerer gains a Pain Point from a character or creature Burning, they instead gain 2 Pain Points.
+
+@@ 16 titulo
+Morbid Curiosity
+
+@@ 17 par
+*The character has studied the deceased enough to gain more power from those approaching death’s door.* **Apprentice (Willpower, Intelligence)** Harnessing the power of death itself, the caster has unlocked secrets that gain them more power from the slain. When the Pain Sorcerer gains a Pain Point from a character or creature being slain or Wounded, they instead gain 2 Paint Points.

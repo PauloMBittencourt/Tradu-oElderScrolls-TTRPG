@@ -1,0 +1,35 @@
+@@ 1 par
+**Caminhada Sombria (10 minutos)** *Atravessa sombras rumo a uma realidade alternativa.* **Custo:** 100 XP **Dificuldade:** -20, com -20 adicional para enviar outra pessoa. **Efeito:** o alvo é o foco do ritual; seu corpo desaparece daqui e surge em outro mundo. Entre infinitas realidades quase indistinguíveis, é difícil escolher uma. O mago pode descrever o destino pretendido; IC maior permite maior precisão.
+
+@@ 2 par
+Se falhar por graus de falha iguais ou inferiores ao bônus de Vontade, o ritual ainda ocorre: o Mestre reduz o IC efetivo em 1 por grau e determina o resultado, sem revelar o erro ao personagem. Falha maior impede o efeito.
+
+@@ 3 par
+Para retornar, é preciso usar o ritual de novo; IC 4 basta para voltar ao mundo de origem, devido à ligação com ele.
+
+@@ 4 par
+Se o alvo não for o conjurador, deve estar disposto ou indefeso.
+
+@@ 5 titulo
+Talentos
+
+@@ 6 par
+Talentos de Magia das Sombras aprimoram a manipulação das sombras.
+
+@@ 7 titulo
+Congruência Sublime
+
+@@ 8 par
+*A conexão com as sombras melhora.* **Variável (característica regente do avanço de elite)** Aumenta em 1 o valor de Índice de Convergência (X). Pode comprar várias vezes: começa em Novato e sobe um grau a cada compra, até Mestre. Mesmo em Mestre, pode continuar comprando até IC 10.
+
+@@ 9 titulo
+Sentido Sombrio
+
+@@ 10 par
+*O personagem aprende a perceber quando alguém manipula sombras.* **Profissional (Percepção)** Teste Observar para detectar Poderes ou Rituais de Congruência usados a até X quilômetros, sendo X seu IC. Os graus de sucesso indicam a precisão da localização e a compreensão do poder usado.
+
+@@ 11 titulo
+Salvaguardas Harmônicas
+
+@@ 12 par
+*O personagem limita seu poder para proteger-se da Desarmonia.* **Adepto (característica regente do avanço de elite)** Se comprometer até metade do IC máximo, arredondada para cima, não pode provocar Desarmonia.

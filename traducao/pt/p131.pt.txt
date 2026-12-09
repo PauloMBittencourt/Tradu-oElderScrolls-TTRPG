@@ -1,0 +1,95 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 celula
+**Nível:**
+
+@@ 14 celula
+**Custo:**
+
+@@ 15 celula
+**[Força]**
+
+@@ 16 titulo
+Armadura Mágica
+
+@@ 17 par
+*“Um feitiço de proteção geral contra todas as formas de Dano Mágico.”* **Manutenção, Reforçar, Instantâneo**
+
+@@ 18 par
+O conjurador recebe [Força do Feitiço] de Proteção **Mágica** em todos os Locais de Acerto por 1 minuto. Este feitiço só se acumula com armadura física.
+
+@@ 19 titulo
+Escudo Mágico
+
+@@ 20 par
+*“Imagino que você já tenha percebido como a magia pode ser poderosa. Este feitiço serve para quando seu inimigo também perceber.”* **Manutenção, Reforçar, Instantâneo**
+
+@@ 21 par
+Um alvo a até 50 m recebe uma barreira mágica com [Força do Feitiço] PV, que o envolve e protege contra Dano Mágico por 1 rodada. O dano desse tipo recebido pelo alvo reduz primeiro os PV da barreira.
+
+@@ 22 par
+Esses PV pertencem à barreira, não ao alvo, e indicam quanto ela suporta antes de se romper. Se restar algum PV ao fim da duração, a Manutenção não custa PM e restaura todos os PV da barreira. Se ela perder todos os PV, não poderá ser renovada por Manutenção e terá de ser conjurada de novo.
+
+@@ 23 titulo
+Abrir
+
+@@ 24 par
+*“Por que perder tempo com gazuas frágeis quando você pode abrir quase qualquer fechadura com este feitiço?”* **Instantâneo**
+
+@@ 25 par
+O conjurador escolhe uma porta ou recipiente trancado a até 1 metro. Se o limiar de sucessos do Teste Estendido para destrancá-lo for igual ou inferior à [Força do Feitiço], ele se abre imediatamente.
+
+@@ 26 titulo
+Reparar
+
+@@ 27 par
+*“Em quantos ferreiros de vilarejos remotos você confiaria para consertar sua cimitarra de ébano primorosa? Foi o que pensei. Use isto.”* **Manutenção, Instantâneo**
+
+@@ 28 par
+Remove [Força do Feitiço] níveis da qualidade Danificado (X) de uma peça de armadura, escudo ou arma a até 1 m do conjurador.
+
+@@ 29 titulo
+Escudo
+
+@@ 30 par
+*“Mais cedo ou mais tarde, você cometerá um erro. Este feitiço garante que ele lhe custe apenas a dignidade, e não a vida.”* **Manutenção, Reforçar, Instantâneo**
+
+@@ 31 par
+Um alvo a até 50 m recebe uma barreira mágica com [Força do Feitiço] PV, que o envolve e protege contra Dano Físico por 1 rodada. O dano desse tipo recebido pelo alvo reduz primeiro os PV da barreira.
+
+@@ 32 par
+Esses PV pertencem à barreira, não ao alvo, e indicam quanto ela suporta antes de se romper. Se restar algum PV ao fim da duração, a Manutenção não custa PM e restaura todos os PV da barreira. Se ela perder todos os PV, não poderá ser renovada por Manutenção e terá de ser conjurada de novo.

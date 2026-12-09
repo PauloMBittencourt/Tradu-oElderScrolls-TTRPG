@@ -1,0 +1,44 @@
+@@ 1 titulo
+Cantor da Espada
+
+@@ 2 par
+*O personagem é um Cantor da Espada, dedicado ao Shehai Shen She Ru.*
+
+@@ 3 par
+**Custa 1.000 XP para um Redguard ou personagem em treinamento; 1.500 XP para os demais.**
+
+@@ 4 par
+Pode treinar Shehai Shen She Ru, aprender e usar técnicas de Esgrima Aberrante e talentos de Shehai.
+
+@@ 5 titulo
+Shehai Shen She Ru
+
+@@ 6 par
+Shehai Shen She Ru, o “Caminho da Espada Espiritual”, é a culminação da arte do canto da espada dos antigos Redguards de Yokuda. Seus maiores praticantes eram os Ansei, “Santos da Espada”. O caminho tem várias dimensões, cada uma rumo ao título de Ansei.
+
+@@ 7 par
+A primeira é a dedicação à esgrima: estudo intenso e domínio da lâmina. Em jogo, use Shehai Shen She Ru (Força ou Agilidade) como Estilo de Combate [Área] ao empunhar qualquer espada, inclusive adagas e montantes.
+
+@@ 8 par
+A segunda são as técnicas mágicas da lâmina, chamadas Esgrima Aberrante. São proezas impossíveis para guerreiros comuns e exigem muito treino. Podem ser usadas com qualquer espada e sempre requerem Shehai Shen She Ru.
+
+@@ 9 par
+A terceira é o Shehai, a própria espada espiritual: parte da alma do Cantor da Espada tornada material. Quem une o Shehai às técnicas de Esgrima Aberrante torna-se um verdadeiro Ansei. Manifestá-lo também exige a perícia Shehai Shen She Ru.
+
+@@ 10 par
+As seções seguintes tratam da Esgrima Aberrante e da manifestação do Shehai.
+
+@@ 11 titulo
+Perícia: Shehai Shen She Ru (For, Agi, Von)
+
+@@ 12 par
+O centro dessa arte é a dedicação à esgrima, conquistada por estudo intenso e domínio da lâmina.
+
+@@ 13 par
+Use Shehai Shen She Ru (Força ou Agilidade) como Estilo de Combate [Área] ao empunhar qualquer espada, inclusive adagas e montantes.
+
+@@ 14 par
+*“Somos os ansu, os maiores guerreiros entre os homens. Nossas espadas lançaram os Canhotos ao oceano; seu império era quatro vezes maior que o do rei branco. Quando lutamos, nossas lâminas podem matar as próprias leis da natureza. Yokuda é como você a vê porque nossas espadas hira-dirg cortaram o atomos, o incortável.”*
+
+@@ 15 centro
+*— O Ansei Hira-Dirge a Cyrus, o Inquieto*

@@ -1,0 +1,834 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9911994934082,
+    57.111000061035156,
+    158.2880859375,
+    70.3219985961914
+   ],
+   [
+    36.11220169067383,
+    69.91300201416016,
+    299.2949523925781,
+    83.89399719238281
+   ],
+   [
+    36.18920135498047,
+    82.91300201416016,
+    299.0816345214844,
+    96.89399719238281
+   ],
+   [
+    36.40919876098633,
+    96.11100006103516,
+    299.4666442871094,
+    109.3219985961914
+   ],
+   [
+    36.37620162963867,
+    109.11100006103516,
+    299.3209533691406,
+    122.3219985961914
+   ],
+   [
+    36.4994010925293,
+    122.11100006103516,
+    299.509765625,
+    135.32200622558594
+   ],
+   [
+    36.32229995727539,
+    135.11099243164062,
+    301.27960205078125,
+    148.32200622558594
+   ],
+   [
+    36.32229995727539,
+    148.11099243164062,
+    297.75592041015625,
+    161.32200622558594
+   ]
+  ],
+  "en": "**Healing Untreated Wounds** Characters cannot regenerate HP naturally while they have untreated wounds. **In addition to restoring HP, magical healing done while the character is wounded temporarily removes the passive effects and forestalls unconsciousness for a number of rounds equal to the amount healed. If a charac ter ever heals to full HP while they have an untreated wound, they become maimed as the wound has healed improperly.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.68980026245117,
+    174.11099243164062,
+    112.23770904541016,
+    187.32200622558594
+   ],
+   [
+    35.507198333740234,
+    186.91299438476562,
+    299.9053039550781,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    299.0879821777344,
+    213.8939971923828
+   ],
+   [
+    36.0077018737793,
+    212.91299438476562,
+    299.9437255859375,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    299.5071105957031,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.1420593261719,
+    252.8939971923828
+   ],
+   [
+    36.299198150634766,
+    251.91299438476562,
+    239.93995666503906,
+    265.8940124511719
+   ],
+   [
+    36.15620040893555,
+    265.1109924316406,
+    107.32510375976562,
+    278.3219909667969
+   ],
+   [
+    36.0901985168457,
+    277.9129943847656,
+    299.7530517578125,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    299.4521789550781,
+    304.8940124511719
+   ],
+   [
+    36.277198791503906,
+    303.9129943847656,
+    299.2432861328125,
+    317.8940124511719
+   ],
+   [
+    36.0077018737793,
+    316.9129943847656,
+    299.19366455078125,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.223388671875,
+    343.8940124511719
+   ],
+   [
+    36.299198150634766,
+    342.9129943847656,
+    69.84919738769531,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Treating Wounds** A wound can be treated by a successful Profession [Medicine] test, which takes approximately an hour. Once a character’s wound(s) have been treated, they can begin to heal naturally again. Treating a wound related to the Crippled Condition can only be done once per long rest. If this test results in a dramatic failure, the limb immediately becomes Maimed. **Curing Wounds** Once a wound has been treated it can be properly healed. After treatment if a character regenerates HP (by magical or natural means) equal to or in excess of the damage that caused the wound, then the wound and all of its effects are removed. The one exception is that characters cannot heal lost limbs in this fashion.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    364.9360046386719,
+    107.1124038696289,
+    383.2239990234375
+   ]
+  ],
+  "en": "Conditions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    381.9129943847656,
+    299.2543640136719,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    293.8707580566406,
+    408.8940124511719
+   ]
+  ],
+  "en": "Conditions are things that externally affect the character and their capabilities instead of features of the character’s nature.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    420.3919982910156,
+    99.74750518798828,
+    434.3840026855469
+   ]
+  ],
+  "en": "Bleeding (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    433.9129943847656,
+    298.9969787597656,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    300.1770324707031,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    301.3458251953125,
+    473.8940124511719
+   ],
+   [
+    36.543399810791016,
+    472.9129943847656,
+    299.40704345703125,
+    486.8940124511719
+   ],
+   [
+    36.277198791503906,
+    485.9129943847656,
+    233.58200073242188,
+    499.8940124511719
+   ]
+  ],
+  "en": "Reduce Wound Threshold by 1. At the end of the character’s next Turn, they take X damage (bypass AR/resistance); then X is reduced by 1. If the character regains HP from any source, subtract the total HP regained (including HP that would go beyond the character’s maximum HP) from X.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    511.9129943847656,
+    299.94195556640625,
+    525.8939819335938
+   ],
+   [
+    34.550201416015625,
+    524.9130249023438,
+    299.5621643066406,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    276.8009338378906,
+    551.8939819335938
+   ]
+  ],
+  "en": "Bleeding can also be reduced by making a Profession [Medicine] +0 skill test and using a Healer’s Kit. Reduce X by the DoS of the test. The Healer’s Kit is not consumed in the process.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    563.9130249023438,
+    273.29193115234375,
+    577.8939819335938
+   ]
+  ],
+  "en": "If X ever becomes 0, the Bleeding condition is removed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    589.9130249023438,
+    299.8041687011719,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.0784606933594,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    261.7529296875,
+    629.8939819335938
+   ]
+  ],
+  "en": "If the Bleeding(X) condition would be inflicted on a character that already has a Bleeding condition, the value of each is added together and replaces the current Bleeding condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    656.010009765625,
+    215.2327880859375,
+    668.02001953125
+   ],
+   [
+    53.97249984741211,
+    668.8300170898438,
+    255.06056213378906,
+    681.5399780273438
+   ],
+   [
+    54.25630187988281,
+    680.9130249023438,
+    260.838134765625,
+    694.8939819335938
+   ],
+   [
+    54.0077018737793,
+    693.9130249023438,
+    276.5343933105469,
+    707.8939819335938
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If your group is using the optional rule for wounds, replace the text “Reduce Wound Threshold by 1.” with “Characters take a -10 penalty to Shock Tests.”.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    351.84344482421875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Blinded",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    69.91300201416016,
+    576.4940185546875,
+    83.89399719238281
+   ]
+  ],
+  "en": "The character loses all vision and suffers the following penalties:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    82.91300201416016,
+    424.4320983886719,
+    96.89399719238281
+   ]
+  ],
+  "en": "Cannot see anything.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    95.91300201416016,
+    517.4349975585938,
+    109.89399719238281
+   ]
+  ],
+  "en": "Suffers a -30 to tests benefitting from sight.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    108.91300201416016,
+    551.1929931640625,
+    122.89399719238281
+   ]
+  ],
+  "en": "Automatically fail any tests that rely solely on sight.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    134.39199829101562,
+    375.4834899902344,
+    148.38400268554688
+   ]
+  ],
+  "en": "Burning (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    147.91299438476562,
+    578.1563720703125,
+    161.8939971923828
+   ],
+   [
+    315.4664001464844,
+    160.91299438476562,
+    435.8602600097656,
+    174.8939971923828
+   ]
+  ],
+  "en": "The target is engulfed in flames, with the intensity of the fire determined by a number X.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    578.8021240234375,
+    187.8939971923828
+   ],
+   [
+    334.30029296875,
+    186.91299438476562,
+    578.4423828125,
+    200.8939971923828
+   ],
+   [
+    334.1011962890625,
+    199.91299438476562,
+    578.920166015625,
+    213.8939971923828
+   ],
+   [
+    334.1221008300781,
+    212.91299438476562,
+    355.37408447265625,
+    226.8939971923828
+   ]
+  ],
+  "en": "**Start of Turn:** At the end of each of their turns, a burning character suffers a single hit of X fire damage to the appropriate hit location (body is the default). Then increase X by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    578.671142578125,
+    239.8939971923828
+   ],
+   [
+    334.089111328125,
+    238.91299438476562,
+    577.7050170898438,
+    252.8939971923828
+   ],
+   [
+    314.6897888183594,
+    249.71200561523438,
+    569.5894775390625,
+    266.32000732421875
+   ],
+   [
+    315.24420166015625,
+    264.9129943847656,
+    574.5770263671875,
+    278.8940124511719
+   ],
+   [
+    315.4664001464844,
+    277.9129943847656,
+    529.105224609375,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Stacking Burning:** If a second instance of burning is inflicted on a character, simply combine the two X values. **Taking Action:** A burning character must pass a Willpower test with a -20 penalty at the beginning of a Turn in order to attempt any action other than putting out the fire.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    578.512451171875,
+    304.8940124511719
+   ],
+   [
+    334.2618103027344,
+    303.9129943847656,
+    578.7598266601562,
+    317.8940124511719
+   ],
+   [
+    334.3113098144531,
+    316.9129943847656,
+    578.1925048828125,
+    330.8940124511719
+   ],
+   [
+    334.3113098144531,
+    329.9129943847656,
+    578.3944702148438,
+    343.8940124511719
+   ],
+   [
+    332.77679443359375,
+    342.9129943847656,
+    578.800048828125,
+    356.8940124511719
+   ],
+   [
+    334.3883056640625,
+    355.9129943847656,
+    494.9992980957031,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Putting It Out:** A burning character can attempt to extinguish the flames on their Turn by spending an Action Point and making an Strengrh or Agility test with a +20 bonus and a -10 penalty for every point of the X value beyond 1. The burning character becomes prone and, if the test succeeds, loses the burning condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    381.3919982910156,
+    390.7193298339844,
+    395.3840026855469
+   ]
+  ],
+  "en": "Chameleon (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    394.9129943847656,
+    580.4202880859375,
+    408.8940124511719
+   ],
+   [
+    315.14520263671875,
+    407.9129943847656,
+    579.046142578125,
+    421.8940124511719
+   ],
+   [
+    315.25628662109375,
+    420.9129943847656,
+    578.2886962890625,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    511.16302490234375,
+    447.8940124511719
+   ]
+  ],
+  "en": "A character with this condition blends into their environment. Sight based tests to detect this character are made with a -X penalty. Only apply the highest value version of this condition if a character would receive it more than once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    459.3919982910156,
+    406.3409118652344,
+    473.3840026855469
+   ]
+  ],
+  "en": "Crippled Body Part",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    472.9129943847656,
+    578.7810668945312,
+    486.8940124511719
+   ],
+   [
+    315.189208984375,
+    485.9129943847656,
+    578.5321655273438,
+    499.8940124511719
+   ],
+   [
+    315.4664001464844,
+    498.9129943847656,
+    578.7825927734375,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.562255859375,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    578.3092041015625,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    578.1080932617188,
+    551.8939819335938
+   ],
+   [
+    315.2771911621094,
+    550.9130249023438,
+    578.9461669921875,
+    564.8939819335938
+   ],
+   [
+    315.24530029296875,
+    563.9130249023438,
+    428.831298828125,
+    577.8939819335938
+   ]
+  ],
+  "en": "A piece of the character’s body has been rendered temporarily useless. Multiple instances of this condition can affect a character at once as long as each affects a different hit location and/or the body parts associated with that hit location. Any body part that has been crippled suffers all the same penalties as if it had been lost. Use Lost Eye or Lost Ear if the head location has been crippled and the Organ Damage condition if the body location has been crippled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    589.3920288085938,
+    345.8926696777344,
+    603.3839721679688
+   ]
+  ],
+  "en": "Dazed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    602.9130249023438,
+    578.447998046875,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    462.4814147949219,
+    629.8939819335938
+   ]
+  ],
+  "en": "The character gains one less Action Point at the beginning of each round, to a minimum of one.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    641.3920288085938,
+    360.9646911621094,
+    655.3839721679688
+   ]
+  ],
+  "en": "Deafened",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    654.9130249023438,
+    576.3079223632812,
+    668.8939819335938
+   ]
+  ],
+  "en": "The character loses all hearing and suffers the following penalties:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    667.9130249023438,
+    430.28302001953125,
+    681.8939819335938
+   ]
+  ],
+  "en": "Cannot hear anything.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    680.9130249023438,
+    528.7319946289062,
+    694.8939819335938
+   ]
+  ],
+  "en": "Suffers a -30 to tests benefitting from hearing.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    693.9130249023438,
+    562.489990234375,
+    707.8939819335938
+   ]
+  ],
+  "en": "Automatically fail any tests that rely solely on hearing.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ }
+]

@@ -1,0 +1,59 @@
+@@ 1 par
+In most adventures there is conflict, and this conflict is often physical. After all, the world of Nirn can be a dangerous place. Wars, strange monsters, criminals, mercenaries, and any number of other scenarios can all force a party to use violence to accomplish their goals, or simply force the party into dangerous situations. This chapter contains mechanics for resolving combat, as well as other game mechanics to handle the variety of situations the players might encounter during their adventures.
+
+@@ 2 titulo
+A Note on Time
+
+@@ 3 par
+The UESRPG divides time into two categories: narrative time and structured time. {Narrative Time} is meant to be used in any situations that do not demand the time-sensitive resolution of tasks. Functionally this means that almost any non-combat situation will use narrative time. In game terms, narrative time is a period in which the GM can freely advance time at any rate based on the needs of the story and the players. This could mean briefly describing the party’s long journey across a vast desert, or playing out an important conversation minute by minute.
+
+@@ 4 par
+{Structured Time} is used to handle time-sensitive events in which every second counts and the exact order of actions is crucial. Combat almost always takes place in structured time, which is what the rules of this chapter are intended for; though the GM could decide to handle it in narrative time instead.
+
+@@ 5 titulo
+Combat
+
+@@ 6 par
+The largest unit of structured time is called an encounter. An {Encounter} represents an entire sequence of dramatic events that make up a unified “block” of structured time that may be contained within sections of narrative time, or followed up by another encounter. Encounters focused on a particular combat scene are known as Combat Encounters.
+
+@@ 7 par
+Encounters are broken down into {Rounds}: periods of time in which characters take actions, representing roughly six seconds of “real” time. During a round the GM counts down from highest to lowest initiative, giving each character a Turn to act when their initiative step is reached, until every character has had a Turn. During a Turn, the active character spends at least 1 AP to perform an Action and resolves its effects. Sometimes the rules will refer to initiative “steps,” which simply refer to individual initiative values in the order.
+
+@@ 8 titulo
+Effect Durations
+
+@@ 9 par
+Effect durations are measured in rounds and end immediately after the initiative step on which they took effect. For example, if an Orc is stunned for 2 rounds on their Turn, they remainsstunned until right after the end of their Turn 2 rounds later (assuming their Turn takes place at the same initiative “step” as it did originally).
+
+@@ 10 titulo
+Combat Overview
+
+@@ 11 par
+Combat encounters can be resolved by following these steps:
+
+@@ 12 titulo
+Step 1: Determine Surprise
+
+@@ 13 par
+If one or more characters aren’t expecting an attack, or aware of their attacker’s intentions, they have been surprised. The GM should determine which characters count as being surprised for the first round of combat. Surprised characters do not roll 1d6 for initiative; they simply use their Initiative Rating. They also may only take reactions until after their first Turn has passed.
+
+@@ 14 titulo
+Step 2: Set the Scene
+
+@@ 15 par
+Before the characters can begin taking their turns, the GM should outline the parts of the scenario that they are aware of, including the combatants they face, the positions of everyone involved, and the environment they’re fighting in. If the group is using a battle map or grid, this would be the time to set it up!
+
+@@ 16 titulo
+Step 3: Determine Initiative
+
+@@ 17 par
+To determine the order in which characters take their turns during each round of the combat, all characters involved must make an {Initiative Roll.} An Initiative Roll is made by rolling 1d6 and adding the character’s Initiative Rating. Use the character’s Initiative Rating and then Luck bonus (meaning PCs beat NPCs) to break ties, in that order. Further ties can be resolved by contested Luck Rolls or at the GM’s discretion. The GM rolls initiative for any NPCs involved and should roll once for larger groups of similar NPCs. If new combatants enter the picture, simply have them roll and take their place in the order as appropriate.
+
+@@ 18 titulo
+Step 4: Round Start
+
+@@ 19 par
+Starting with the character with the highest initiative, each character takes one Turn. **At the start of the round, all char acters replenish their AP. Then, during each Turn, the active character spends AP to perform combat actions and resolves their effects.** Once their Turn is over, the character with the next highest initiative takes their Turn. This repeats until all characters have taken a Turn.
+
+@@ 20 par
+**Optional Rule: Turn-Based AP Refreshing** For an alternative strategic experience, your group can choose to play with this variant AP Refreshing ruleset. As combat starts, all characters start the first round with their Maximum AP. Then, in all subsequent rounds, characters replenish their AP at the start of their Turn rather than at the start of the round.

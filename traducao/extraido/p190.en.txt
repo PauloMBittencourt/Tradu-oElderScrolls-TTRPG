@@ -1,0 +1,53 @@
+@@ 1 titulo
+Ayleid Equipment
+
+@@ 2 titulo
+Welkynd Equipment
+
+@@ 3 par
+When forging Moonstone armour or weapons, a character who has the Patterns of the Ayleids talent can imbue the magicka-containing powers of Welkynd Stone into the piece by catalyzing an intact Welkynd Stone or by using 10 Pinches of Welkynd Stone Dust (see Welkynd Stones entry). The character crafts the piece as normal, but limits the Profession[Smithing] test by the character’s choice of Lore or Mysticism. If the test would normally pass for Blacksmithing but fails due to the limiting skill, the armour is created as Moonstone, and is not successfully imbued with the power of the Ayleids.
+
+@@ 4 par
+If successful, the weapon or armour piece is imbued with the power of Welkynd Stones. It is treated exactly as Moonstone, Though it gains one of the following Armor or Weapon Qualities as appropriate.
+
+@@ 5 par
+**Welkynd Armor Quality** If you are targeted by a spell, roll a d10. On a roll of 3 or lower, the spell effect does not resolve and the Magicka spent on the spell is conducted through the powdered and lacquered Welkynd dust woven into the armour and added to the character’s Magicka Points.
+
+@@ 6 par
+**Welkynd Weapon Quality** The weapon also gains the Focus quality, and gains one charge of Starlight. The character can spend a charge of Starlight to gain a +20 bonus to the casting test of a spell while wielding this weapon. The weapon, if left under starlight for at least 4 hours, regains one spent charge. It can only hold up to three charges at a time. Additionally, Welkynd weapons can cast up to 10m of bright light as a Free Action.
+
+@@ 7 titulo
+Varla Equipment
+
+@@ 8 par
+When forging Malachite armour, a character can imbue the magicka-containing powers of a Varla Stone into the piece by catalyzing an intact Varla Stone, or by using 10 Pinches of Varla Stone Dust (see Varla Stones entry). The character crafts the piece as normal, but limits the Blacksmithing test by their Lore and Mysticism skills. If failed, if the test would normally pass for Blacksmithing, the armour is created as Malachite and is not successfully imbued with the power of the Ayleids.
+
+@@ 9 par
+If successful, the weapon or armour piece is imbued with the power of Varla Stones. It is treated exactly as Malachite, though it gains one of the following properties
+
+@@ 10 par
+**Varla Armor Quality** If you are targeted by a spell, roll a d10. On a roll of 5 or lower, the spell effect does not resolve and the Magicka spent on the spell is conducted through the powdered and lacquered varla dust woven into the armour and added to the character’s Magicka Points.
+
+@@ 11 par
+**Varla Weapon Quality** The weapon also gains the Focus quality, and gains two charges of Starlight. The character can spend a charge of Starlight to gain a +30 bonus to the casting test of a spell while wielding this weapon. The weapon, if left under starlight for at least 4 hours, regains one spent charge. It can only hold up to five charges at a time. Additionally, varla weapons can cast up to 15m of bright light as a Free Action.
+
+@@ 12 titulo
+Welkynd Lanterns
+
+@@ 13 par
+A Welkynd lantern runs not on oil or candle, but by magicka using a harvested and refined Welkynd crystal. Easily used and operated and requiring only a modest amount of magicka, a Welkynd lantern can cast great light in a staggeringly large radius, or be used to quietly and dimly light an area.
+
+@@ 14 par
+A Welkynd lantern is a light source that weighs 1 ENC. Because it is magical, it stays lit even while underwater, in Oblivion, or anywhere else that might prevent conventional fires from being lit, and also does not give off an odor, sound, or smoke.
+
+@@ 15 par
+As a Secondary Action, a character can light a Welkynd lantern by touching it. Doing so, they can expend up to 10 Magicka Points. Each point of magicka spent allows it to cast bright light for up to 10m × (magicka spent) for 4 hours. The character can touch the lantern to extinguish it, but relighting it will cost the full MP cost again if they chose to do so.
+
+@@ 16 par
+The Welkynd Lantern’s light effect is treated as Spell Level 3 for the purpose of being magically dispelled.
+
+@@ 17 titulo
+Welkynd Stones
+
+@@ 18 par
+Welkynd Stones are aquamarine stones commonly found in ayleid cities, with meteoric iron bases. A character can harness the power of a Welkynd Stone with a Secondary Cast Magic Action, after which the character drains the stone of its power and is restored to full Magicka points. The stone then crumbles away into a Pinch of Welkynd Stone Dust.

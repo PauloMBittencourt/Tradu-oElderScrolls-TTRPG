@@ -1,0 +1,104 @@
+@@ 1 celula
+**Daedra**
+
+@@ 2 celula
+**Level**
+
+@@ 3 celula
+**Cost**
+
+@@ 4 celula
+**Spell Str.**
+
+@@ 5 celula
+Daedrat
+
+@@ 6 celula
+Scamp
+
+@@ 7 celula
+Banekin
+
+@@ 8 celula
+Hell Hound
+
+@@ 9 celula
+Clannfear
+
+@@ 10 celula
+Hunger
+
+@@ 11 celula
+Dremora Churl
+
+@@ 12 celula
+Flame Atronach
+
+@@ 13 celula
+Spider Daedra
+
+@@ 14 celula
+Dremora Caitiff
+
+@@ 15 celula
+Ogrim
+
+@@ 16 celula
+Frost Atronach
+
+@@ 17 celula
+Auroran
+
+@@ 18 celula
+Storm Atronach
+
+@@ 19 celula
+Dremora Kynmarcher
+
+@@ 20 celula
+Winged Twilight
+
+@@ 21 celula
+Aureal (Golden Saint)
+
+@@ 22 celula
+Mazken (Dark Seducer)
+
+@@ 23 celula
+Dremora Lord
+
+@@ 24 celula
+Xivilai
+
+@@ 25 celula
+Daedroth
+
+@@ 26 celula
+**Construct**
+
+@@ 27 celula
+**Level**
+
+@@ 28 celula
+**Cost**
+
+@@ 29 celula
+**Spell Str.**
+
+@@ 30 celula
+Flesh Atronach
+
+@@ 31 celula
+Hulking Flesh Atronach
+
+@@ 32 centro
+**Summoned Creature Profile Tables**
+
+@@ 33 centro
+To find the stats for the Daedra or Construct you want to summon, go to Inhabitants of Tamriel.
+
+@@ 34 centro
+**Summoned Daedra**
+
+@@ 35 centro
+**Summoned Daedra**

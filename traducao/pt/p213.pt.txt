@@ -1,0 +1,20 @@
+@@ 1 titulo
+Força Implacável
+
+@@ 2 par
+*Sua Voz é poder bruto, afastando tudo e todos de seu caminho.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. FUS **Fus: Força** Atordoa por 1 rodada todos numa faixa de 3 m de largura e 15 m de comprimento; conta como ataque à distância em área para esquiva. RO **Ro: Equilíbrio** Como Fus, com duração dobrada e alvos derrubados. D4 **Dah: Empurrar** Como Ro, mas causa 3d6 de dano que ignora armadura e arremessa os alvos 3d4 m para trás.
+
+@@ 3 titulo
+Disparada do Redemoinho
+
+@@ 4 par
+*O Thu’um avança e carrega você à velocidade de uma tempestade.* **Dificuldade:** +0, mais -10 por palavra adicional. WULD **Wuld: Redemoinho** Avance até o dobro de sua Velocidade em metros. N4 **Nah: Fúria** Como Wuld, mas até o dobro dessa distância. KREST **Kest: Tempestade** Como Wuld, mas até quatro vezes a distância.
+
+@@ 5 titulo
+Gritos Lendários
+
+@@ 6 titulo
+Dobrar Vontade
+
+@@ 7 par
+*Sua Voz dobra até as pedras à sua vontade. Animais, pessoas e dragões obedecem.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. GOL **Gol: Terra** Dê uma ordem simples e razoável à própria terra. Não há limite definido; o Mestre deve julgar com cuidado. Exemplos: abrir caminho numa floresta densa, erguer poeira para ocultar a visão ou partir gelo espesso. H4 **Hah: Mente** Como Gol, mas também afeta seres vivos. Quem não é dragão e ouve o Grito testa Vontade +10; em caso de falha, obedece à ordem da melhor maneira possível. DOV **Dov: Dragão** Como Hah, mas o teste sofre -10 e dragões também podem ser afetados.

@@ -1,0 +1,29 @@
+@@ 1 titulo
+Tornar-se Etéreo
+
+@@ 2 par
+*O Thu’um alcança o Vazio e transforma sua forma em algo incapaz de ferir ou ser ferido.* **Dificuldade:** -10, mais -10 por palavra adicional. F2M **Feim: Desvanecer** Por 4 rodadas, ataques, feitiços e outros aspectos do mundo físico não afetam o personagem. Ele se move como se tivesse o traço Incorpóreo e pode encerrar o efeito como Ação Livre. Z3 **Zii: Espírito** Como Feim, por 8 rodadas. GRON **Gron: Unir** Como Feim, por 16 rodadas.
+
+@@ 3 titulo
+Céus Límpidos
+
+@@ 4 par
+*Os ventos cedem ao Thu’um, dispersando névoa e mau tempo.* **Dificuldade:** +0, mais -10 por palavra adicional. LOK **Lok: Céu** Dissipa efeitos ambientais causados por clima ou partículas (névoa, poeira, nuvens, neve e chuva) numa área de vários quilômetros por até 6 horas. V4 **Vah: Primavera** Como Lok, por até 1 dia. K8R **Koor: Verão** Como Lok, por até 1 semana.
+
+@@ 5 titulo
+Curar Doença
+
+@@ 6 par
+*Seu Thu’um alivia e cura os males de alguém.* **Dificuldade:** -10, mais -10 por palavra adicional. KRAS4R **Krasaar: Doença** Cura de todas as doenças comuns um alvo a até 5 m, inclusive o próprio personagem. KOPR4N **Kopraan: Corpo** Como Krasaar, mas também cura doenças mágicas. GOVEY **Govey: Livre** Como Kopraan, mas também remove todos os efeitos aplicados magicamente.
+
+@@ 7 titulo
+Ciclone
+
+@@ 8 par
+*Seu Thu’um cria um ciclone que espalha o caos entre os inimigos.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. VEN **Ven: Vento** Um ciclone centrado no personagem persiste por 5 rodadas. Quem ficar a até 1 m testa Força a cada rodada ou cai. Ataques à distância que cruzem a área, inclusive os seus, sofrem -10. G1R **Gaar: Libertar** Como Ven, com raio de 2 m, dano de 1d8 e qualidade Esmagamento (1) a todos na área por rodada. O teste de Força sofre -10 e os ataques à distância, -20. NOS **Nos: Golpear** Como Gaar, com raio de 50 m, dano de 1d12, Esmagamento (2), teste de Força -20 e ataques à distância -30.
+
+@@ 9 titulo
+Isca
+
+@@ 10 par
+*Um Grito projeta uma imagem para enganar seus inimigos.* **Dificuldade:** +10, mais -10 por palavra adicional. F3K **Fiik: Espelho** Cria uma cópia ilusória do personagem num ponto a até 25 m. Ela reproduz seus movimentos por 1 minuto. LO **Lo: Enganar** Como Fiik, mas dobre alcance ou duração. SAH **Sah: Fantasma** Como Lo, mas o personagem controla a cópia mentalmente e ela fala com sua voz, embora não possa proferir Gritos.

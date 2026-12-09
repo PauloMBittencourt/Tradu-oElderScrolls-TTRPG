@@ -1,0 +1,56 @@
+@@ 1 titulo
+Encantamentos de Conjuração
+
+@@ 2 par
+Esta seção explica como criar e usar encantamentos de conjuração.
+
+@@ 3 par
+**O básico:** São feitiços “armazenados” em um item. **Quem o empunha pode invocar a magia com a Ação Primária Conjurar Magia, lançando o feitiço como se o fizesse pessoalmente, mas sem teste de conjuração.** O feitiço pode ser convencional ou não convencional. Seu custo sai da reserva de energia da alma do item, não da magicka do usuário. **Feitiços com Manutenção podem ser mantidos pagando dessa reserva, mas só um efeito de Manutenção por encantamento pode permanecer ativo de cada vez.**
+
+@@ 4 par
+A {Força do Vínculo} indica a qualidade do encantamento. Quanto maior, mais facilmente o usuário molda o feitiço. Ela é calculada na etapa final de criação.
+
+@@ 5 par
+Ao lançar um feitiço pelo item, o usuário conta como se tivesse passado no teste de conjuração com GS iguais à Força do Vínculo.
+
+@@ 6 par
+**Reserva de Energia da Alma e Recarga:** Cada uso consome energia da {Reserva de Energia da Alma} do item, calculada na etapa final. Se o custo a reduziria abaixo de zero, o encantamento não pode ser usado até ser recarregado. Para recarregar, o personagem precisa ser treinado em Encantamento (sem teste) e possuir uma gema com energia. Após um ritual de 1 minuto, a energia da gema passa para a reserva. O excedente acima do máximo se perde, e a gema é destruída.
+
+@@ 7 par
+**Encantamentos de vários feitiços:** Podem armazenar até três feitiços. São mais difíceis de criar e exigem o talento **Encantador Múltiplo (página 77)**. Ao usar o item, escolha um feitiço e pague seu custo com a reserva de energia da alma.
+
+@@ 8 par
+**Aprendendo efeitos e formas:** O encantador não precisa conhecer o feitiço armazenado. Pode combinar quaisquer efeitos e formas disponíveis para criar feitiços, sem treinamento na escola correspondente. Usar um feitiço acima de seu grau em Encantamento pode ser mais difícil.
+
+@@ 9 par
+**Elo Mental:** Se o efeito tiver este atributo, quem empunha o encantamento paga o custo em PA.
+
+@@ 10 par
+**Encantamentos de Invocar Arma ou Armadura:** Um item invocado não pode ocupar o mesmo espaço do item encantado que o gerou, sob risco de instabilidade quando entra e sai de Oblivion.
+
+@@ 11 par
+Da mesma forma, substituir por outro item vinculado um item encantado que gera um item Vinculado provoca falha em cascata dos encantamentos.
+
+@@ 12 par
+Em termos de regras, se um item invocado coexistir no mesmo local de acerto do item encantado (como peitoral encantado que invoca outro peitoral, ou botas que invocam um peitoral sobre o peitoral que gera um elmo), role 1d100 no início de cada turno. Com 20 ou menos, o personagem sofre imediatamente um ferimento nesse local.
+
+@@ 13 par
+**Material de consulta:** Os efeitos e formas estão no Apêndice. Siga as etapas para imbuir um item com encantamento de conjuração.
+
+@@ 14 titulo
+Etapa 1: Escolher o Item
+
+@@ 15 par
+Escolha o item a encantar. Qualquer item serve, mas alguns têm Nível de Encantamento baixo demais para efeitos poderosos. Itens sem nível indicado têm NE 10.
+
+@@ 16 titulo
+Etapa 2: Escolher a Gema da Alma
+
+@@ 17 par
+Escolha uma gema com energia da alma armazenada. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 18 titulo
+Etapa 3: Escolher os Feitiços
+
+@@ 19 par
+O encantamento pode armazenar feitiços convencionais ou não convencionais. Para os convencionais, escolha na lista deste capítulo. Os não convencionais

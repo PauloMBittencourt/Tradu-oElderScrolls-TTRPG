@@ -1,0 +1,674 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    57.111000061035156,
+    77.94519805908203,
+    70.3219985961914
+   ],
+   [
+    35.9031982421875,
+    69.91300201416016,
+    299.3365783691406,
+    83.89399719238281
+   ],
+   [
+    36.222198486328125,
+    82.91300201416016,
+    301.3665771484375,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.54046630859375,
+    109.89399719238281
+   ],
+   [
+    36.543399810791016,
+    108.91300201416016,
+    299.1589050292969,
+    122.89399719238281
+   ],
+   [
+    36.0077018737793,
+    121.91300201416016,
+    111.9737319946289,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Bonelord** Bonelords require 300 Magicka to raise, and require 2 hours of ritual time. A Bonelord requires at least two humanoid skeletons, and must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 100 drakes worth of supplies.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    147.91299438476562,
+    299.2845764160156,
+    161.8939971923828
+   ],
+   [
+    36.543399810791016,
+    160.91299438476562,
+    299.7931823730469,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.0492858886719,
+    187.8939971923828
+   ],
+   [
+    36.543399810791016,
+    186.91299438476562,
+    299.0033874511719,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    299.5212097167969,
+    213.8939971923828
+   ],
+   [
+    36.24530029296875,
+    212.91299438476562,
+    294.0489807128906,
+    226.8939971923828
+   ]
+  ],
+  "en": "Additionally, the Bonelord requires sacred inscriptions to be scrimshawed into its bones, which requires a +0 Lore test over the course of 6 hours. If this test fails, one of the skeletons is spoiled, and a new one must be used. A Bonelord must be infused with its spells. It cannot cast spells above level 4, and knows up to six from any school that the ritual caster knows.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    238.91299438476562,
+    301.2575378417969,
+    252.8939971923828
+   ],
+   [
+    35.93619918823242,
+    251.91299438476562,
+    299.41015625,
+    265.8940124511719
+   ],
+   [
+    36.416900634765625,
+    264.9129943847656,
+    133.34890747070312,
+    278.8940124511719
+   ]
+  ],
+  "en": "A Bonelord’s binding words must be to guard a specific location. It cannot be issued additional commands that aren’t relevant to guarding that location.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    291.1109924316406,
+    79.1001968383789,
+    304.3219909667969
+   ],
+   [
+    35.9031982421875,
+    303.9129943847656,
+    299.18463134765625,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.2884826660156,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.8306884765625,
+    343.8940124511719
+   ],
+   [
+    36.277198791503906,
+    342.9129943847656,
+    299.00384521484375,
+    356.8940124511719
+   ],
+   [
+    36.0077018737793,
+    355.9129943847656,
+    299.23724365234375,
+    369.8940124511719
+   ],
+   [
+    36.0077018737793,
+    368.9129943847656,
+    301.51470947265625,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    210.4291534423828,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Bonewolf** Bonewolves require 50 Magicka to raise, and require 30 minutes of ritual time. A bonewolf requires a wolf-sized skeleton, though it doesn’t neccessarily need to be a wolf. A large cat, hound, or miscellanious bones lashed together in the general shape of a wolf will do just fine. A bonewolf must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 25 drakes worth of supplies.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    407.9129943847656,
+    301.5442199707031,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.9279479980469,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    299.1243896484375,
+    447.8940124511719
+   ],
+   [
+    36.0077018737793,
+    446.9129943847656,
+    298.7797546386719,
+    460.8940124511719
+   ]
+  ],
+  "en": "A character can raise multiple bonewolves at once as a pack, adding +25 Magicka and requiring a fully prepared skeleton for each additional bonewolf. Every five bonewolves added in this way imposes a -10 on the Necromancy test to perform the ritual.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    473.1109924316406,
+    75.26890563964844,
+    486.3219909667969
+   ],
+   [
+    36.145198822021484,
+    485.9129943847656,
+    299.16510009765625,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    301.44427490234375,
+    512.8939819335938
+   ],
+   [
+    35.507198333740234,
+    511.9129943847656,
+    299.826171875,
+    525.8939819335938
+   ],
+   [
+    36.24530029296875,
+    524.9130249023438,
+    299.2812805175781,
+    538.8939819335938
+   ],
+   [
+    36.0077018737793,
+    537.9130249023438,
+    299.3036804199219,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    265.4159240722656,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Skeleton** Skeletons require 50 Magicka to raise, and require 30 minutes of ritual time, and require a mostly intact humanoid skeleton. A skeleton must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 25 drakes worth of supplies. A skeleton can be armed with weapons and armour, and is proficient in any equipment it is given.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    576.9130249023438,
+    299.91680908203125,
+    590.8939819335938
+   ],
+   [
+    35.81740188598633,
+    589.9130249023438,
+    299.44427490234375,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.1570739746094,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    255.46311950683594,
+    629.8939819335938
+   ]
+  ],
+  "en": "A character can raise multiple skeletons at once, adding +25 Magicka and requiring a fully prepared skeleton for each additional skeleton. Every five skeletons added in this way imposes a -10 on the Necromancy test to perform the ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    642.1110229492188,
+    126.08891296386719,
+    655.322021484375
+   ],
+   [
+    36.145198822021484,
+    654.9130249023438,
+    299.63116455078125,
+    668.8939819335938
+   ],
+   [
+    36.26729965209961,
+    667.9130249023438,
+    299.0453186035156,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.35205078125,
+    694.8939819335938
+   ],
+   [
+    36.24420166015625,
+    693.9130249023438,
+    301.443115234375,
+    707.8939819335938
+   ],
+   [
+    35.507198333740234,
+    706.9130249023438,
+    301.4981994628906,
+    720.8939819335938
+   ],
+   [
+    36.466400146484375,
+    719.9130249023438,
+    229.19406127929688,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Skeleton Champion** Skeletal Champions require 200 Magicka to raise, a mostly intact humanoid skeleton, and 30 minutes of ritual time. It must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 50 drakes worth of supplies. A skeletal champion can be armed with weapons and armour, and is proficient in any equipment it is given.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.097900390625,
+    70.11100006103516,
+    349.8798828125,
+    83.3219985961914
+   ],
+   [
+    314.76239013671875,
+    82.91300201416016,
+    580.4762573242188,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.9947509765625,
+    109.89399719238281
+   ],
+   [
+    315.0076904296875,
+    108.91300201416016,
+    580.6201782226562,
+    122.89399719238281
+   ],
+   [
+    314.89990234375,
+    121.91300201416016,
+    578.2278442382812,
+    135.8939971923828
+   ],
+   [
+    315.0076904296875,
+    134.91299438476562,
+    578.424072265625,
+    148.8939971923828
+   ],
+   [
+    315.54339599609375,
+    147.91299438476562,
+    558.398193359375,
+    161.8939971923828
+   ]
+  ],
+  "en": "**Zombie** Zombies require 25 Magicka to raise, a relatively fresh corpse, and 30 minutes of ritual time. A zombie must be properly wrapped or embalmed, or will decay entirely within a week. Embalming a zombie requires 6 hours of work and 25 drakes worth of embalming supplies. This is, of course, entirely optional should the necromancer decide it is not worth their time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    173.91299438476562,
+    578.6453857421875,
+    187.8939971923828
+   ],
+   [
+    314.8174133300781,
+    186.91299438476562,
+    578.965087890625,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    578.83837890625,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    570.8600463867188,
+    226.8939971923828
+   ]
+  ],
+  "en": "A character can raise multiple zombies at once, adding +10 Magicka and requiring a fresh corpse, embalmed or not, for each additional zombie. Every five zombies added in this way imposes a -10 on the Necromancy test to perform the ritual.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    239.11099243164062,
+    380.3421936035156,
+    252.32200622558594
+   ],
+   [
+    314.9031982421875,
+    251.91299438476562,
+    578.6103515625,
+    265.8940124511719
+   ],
+   [
+    315.2771911621094,
+    264.9129943847656,
+    579.0111694335938,
+    278.8940124511719
+   ],
+   [
+    315.0076904296875,
+    277.9129943847656,
+    580.6201782226562,
+    291.8940124511719
+   ],
+   [
+    314.89990234375,
+    290.9129943847656,
+    578.4577026367188,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.1453247070312,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.5805053710938,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.140380859375,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    346.9043884277344,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Dread Zombie** Dread Zombies require 100 Magicka to raise, and require 30 minutes of ritual time. A Dread Zombie must be properly wrapped or embalmed, or will decay entirely within a week. Embalming a Dread Zombie requires 6 hours of work and 50 drakes worth of embalming supplies. A Dread Zombie must also be imbued with a Mysticism ingredient of at least Uncommon quality, or else it will not infect targets with the Astral Vapours disease.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    364.9360046386719,
+    545.5208740234375,
+    383.2239990234375
+   ]
+  ],
+  "en": "Rite of Necromantic Transcendence",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    381.9129943847656,
+    578.1597290039062,
+    395.8940124511719
+   ],
+   [
+    315.24530029296875,
+    394.9129943847656,
+    578.498046875,
+    408.8940124511719
+   ],
+   [
+    314.85040283203125,
+    407.9129943847656,
+    578.690185546875,
+    421.8940124511719
+   ],
+   [
+    315.24530029296875,
+    420.9129943847656,
+    361.7863464355469,
+    434.8940124511719
+   ]
+  ],
+  "en": "This ritual allows a character to create a black soul gem. This knowledge is rare, and only more experienced students of Necromancy, who have accessed certain profane texts, might know of it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    446.9129943847656,
+    578.3276977539062,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    578.4637451171875,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    578.2726440429688,
+    486.8940124511719
+   ],
+   [
+    314.9252014160156,
+    485.9129943847656,
+    578.7052612304688,
+    499.8940124511719
+   ],
+   [
+    315.0076904296875,
+    498.9129943847656,
+    578.4929809570312,
+    512.8939819335938
+   ],
+   [
+    315.2771911621094,
+    511.9129943847656,
+    578.3447265625,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    577.969970703125,
+    538.8939819335938
+   ],
+   [
+    315.4664001464844,
+    537.9130249023438,
+    578.1465454101562,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.4185791015625,
+    564.8939819335938
+   ],
+   [
+    315.2771911621094,
+    563.9130249023438,
+    436.5401611328125,
+    577.8939819335938
+   ]
+  ],
+  "en": "Creating a black soul gem requires waiting for the coordination of the stars to shine their light on a pre-prepared necromantic altar. This profane starlight is known as the Shade of the Revenant. Preparing the altar requires a Necromancy skill test with a +10 bonus, and takes roughly six hours. The necromancer must then place an empty grand soul gem onto said altar, and perform a five minute incantation, which requires another Necromancy +10 skill test. At the culmination of the incantation, the character must cast some form of Soul Trap magic on the soul gem itself.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    589.9130249023438,
+    578.4878540039062,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    580.5357666015625,
+    616.8939819335938
+   ],
+   [
+    314.9031982421875,
+    615.9130249023438,
+    578.2997436523438,
+    629.8939819335938
+   ],
+   [
+    315.24530029296875,
+    628.9130249023438,
+    578.3270874023438,
+    642.8939819335938
+   ],
+   [
+    315.54339599609375,
+    641.9130249023438,
+    578.29345703125,
+    655.8939819335938
+   ],
+   [
+    315.24420166015625,
+    654.9130249023438,
+    578.5203857421875,
+    668.8939819335938
+   ],
+   [
+    315.0076904296875,
+    667.9130249023438,
+    533.6526489257812,
+    681.8939819335938
+   ]
+  ],
+  "en": "The time at which the Shade of the Revenant occurs is unknown to most, but remains hidden in certain dark necromantic texts. Determining the appropriate timing for the Necromancer’s location requires a Lore skill test made at a -30 penalty, and should only be possible if the character would have been exposed to such texts. If everything is done correctly, the grand soul gem will be transformed into a powerful black soul gem.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

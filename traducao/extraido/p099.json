@@ -1,0 +1,744 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    56.913002014160156,
+    299.1084289550781,
+    70.89399719238281
+   ],
+   [
+    36.222198486328125,
+    69.91300201416016,
+    299.7279357910156,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.1347961425781,
+    96.89399719238281
+   ],
+   [
+    35.507198333740234,
+    95.91300201416016,
+    164.94198608398438,
+    109.89399719238281
+   ]
+  ],
+  "en": "AP and may insert their delayed Turn into the order as a free reaction if the conditions are met. If the delayed Turn is not taken before the character’s next Turn would occur, then the Action Points are lost entirely.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    122.11100006103516,
+    111.45011138916016,
+    135.32200622558594
+   ],
+   [
+    35.74039840698242,
+    134.91299438476562,
+    299.33062744140625,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.3298645019531,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    245.80406188964844,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Defensive Stance** Using this action grants the character +10 on any defensive tests made until their next Turn. Taking this action reduces the character’s Attack limit to 0 until their next Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    182.93600463867188,
+    159.13800048828125,
+    201.2239990234375
+   ]
+  ],
+  "en": "Secondary Actions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    199.91299438476562,
+    299.3861083984375,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    268.7499694824219,
+    226.8939971923828
+   ]
+  ],
+  "en": "The following Secondary Actions are actions that can be taken during a character’s own Turn **or as reactions** for 1 AP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    239.11099243164062,
+    54.42720031738281,
+    252.32200622558594
+   ],
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.5517578125,
+    265.8940124511719
+   ],
+   [
+    36.277198791503906,
+    264.9129943847656,
+    299.81396484375,
+    278.8940124511719
+   ],
+   [
+    36.299198150634766,
+    277.9129943847656,
+    299.3935852050781,
+    291.8940124511719
+   ],
+   [
+    36.277198791503906,
+    290.9129943847656,
+    301.47430419921875,
+    304.8940124511719
+   ],
+   [
+    36.277198791503906,
+    303.9129943847656,
+    299.11114501953125,
+    317.8940124511719
+   ],
+   [
+    33.000301361083984,
+    316.9129943847656,
+    299.39990234375,
+    330.8940124511719
+   ],
+   [
+    36.277198791503906,
+    329.9129943847656,
+    299.4080810546875,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.2174377441406,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    299.3218994140625,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.17437744140625,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    83.37919616699219,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Aim** A character can spend an Action Point to aim, gaining a +10 bonus to their next ranged attack, including spells with the Bolt form. This bonus can stack if the character takes this action multiple consecutive times before the next ranged or bolt attack, but only up to three times for a maximum bonus of +30. The “chain” of aim actions can stretch across rounds. This chain is broken and the bonus lost if the character makes an attack with another weapon or takes any actions or reactions other than to continue aiming or fire the aimed weapon or spell. Once the aimed weapon is fired, the bonuses from this action are reset to +0.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    408.1109924316406,
+    150.99510192871094,
+    421.3219909667969
+   ],
+   [
+    34.95830154418945,
+    420.9129943847656,
+    299.574462890625,
+    434.8940124511719
+   ],
+   [
+    36.543399810791016,
+    433.9129943847656,
+    299.7754211425781,
+    447.8940124511719
+   ],
+   [
+    36.543399810791016,
+    446.9129943847656,
+    213.02626037597656,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Cast Magic (Instant only)** The character casts a spell that they know using the rules for spellcasting found in Chapter 6. This may only be used to cast spells that have the Instant spell attribute.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    473.1109924316406,
+    59.553199768066406,
+    486.3219909667969
+   ],
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.8074951171875,
+    499.8940124511719
+   ],
+   [
+    36.543399810791016,
+    498.9129943847656,
+    299.3240966796875,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.2826843261719,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.3158874511719,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    72.34840393066406,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Dash** The character can use this action in order to move up to their speed. If this is done on their Turn, this movement is added to their base movement for that Turn. This action can be used to allow a character to move several times their speed during a round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9911994934082,
+    564.1110229492188,
+    58.39820098876953,
+    577.322021484375
+   ],
+   [
+    34.95830154418945,
+    576.9130249023438,
+    301.4443054199219,
+    590.8939819335938
+   ],
+   [
+    35.93619918823242,
+    589.9130249023438,
+    299.8833923339844,
+    603.8939819335938
+   ],
+   [
+    36.277198791503906,
+    602.9130249023438,
+    299.0915832519531,
+    616.8939819335938
+   ],
+   [
+    36.277198791503906,
+    615.9130249023438,
+    298.6501159667969,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Hide** The character can use this action to attempt to hide from foes. If anyone might detect them while they do this, they must make a Stealth skill test opposed by the Observe of anyone who might spot them. On success, they gain the Hidden condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.024200439453125,
+    642.1110229492188,
+    172.15908813476562,
+    655.322021484375
+   ],
+   [
+    34.95830154418945,
+    654.9130249023438,
+    301.4117431640625,
+    668.8939819335938
+   ],
+   [
+    34.95830154418945,
+    667.9130249023438,
+    299.1782531738281,
+    681.8939819335938
+   ],
+   [
+    36.466400146484375,
+    680.9130249023438,
+    299.1901550292969,
+    694.8939819335938
+   ],
+   [
+    36.277198791503906,
+    693.9130249023438,
+    298.9894714355469,
+    707.8939819335938
+   ],
+   [
+    36.24420166015625,
+    706.9130249023438,
+    160.83021545410156,
+    720.8939819335938
+   ]
+  ],
+  "en": "**Ready Weapon / Drink Potion** The character may draw, sheath, withdraw, or reload a weapon. This action may also be used to drink a potion, assuming it is accessible to the character, but this costs 2 AP instead. Some missile weapons may require several AP to reload, in which case this action must be extended.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    52.93600082397461,
+    379.5784606933594,
+    71.51200103759766
+   ]
+  ],
+  "en": "Reactions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    69.91300201416016,
+    578.5363159179688,
+    83.89399719238281
+   ],
+   [
+    315.2221984863281,
+    82.91300201416016,
+    578.818603515625,
+    96.89399719238281
+   ],
+   [
+    315.54339599609375,
+    95.91300201416016,
+    579.267333984375,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    569.8480834960938,
+    122.89399719238281
+   ]
+  ],
+  "en": "Reactions can be used at any time during the combat round in response to a threat or event **that a character is aware of** by spending an AP. Reactions can be triggered by other reactions: if this happens, resolve them however makes the most sense.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.55120849609375,
+    135.11099243164062,
+    415.9700927734375,
+    148.32200622558594
+   ],
+   [
+    313.95831298828125,
+    147.91299438476562,
+    578.4368896484375,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    578.4907836914062,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.59130859375,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    578.42724609375,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.8502807617188,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    578.682373046875,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.58154296875,
+    239.8939971923828
+   ],
+   [
+    315.2771911621094,
+    238.91299438476562,
+    460.67303466796875,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Attack of Opportunity** This reaction allows a character to take advantage of an opening to make a melee attack (max 2 attacks per round) against an opponent when they are vulnerable. Attacks of Opportunity are resolved before the action they are being made in reaction to is resolved. Any character may use a reaction to an Attack of Opportunity without interrupting their current action, but they must be able to see their target. An Attack of Opportunity may be triggered by the following:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    578.1887817382812,
+    278.8940124511719
+   ],
+   [
+    334.30029296875,
+    277.9129943847656,
+    577.6419067382812,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Retreat:** When an opponent voluntarily moves out of the character’s melee range without taking the Disengage action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    577.9954833984375,
+    304.8940124511719
+   ],
+   [
+    334.3113098144531,
+    303.9129943847656,
+    578.7022705078125,
+    317.8940124511719
+   ],
+   [
+    334.089111328125,
+    316.9129943847656,
+    529.2490234375,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Approach:** When an opponent moves closer to the character *within* their melee range (such as from 3 meters away to 2 meters away against a 3m range weapon).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    329.9129943847656,
+    579.4085693359375,
+    343.8940124511719
+   ],
+   [
+    334.1221008300781,
+    342.9129943847656,
+    564.451171875,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Spellcast:** When an opponent casts a spell within their melee range (unless the spell counts as a melee attack).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    355.9129943847656,
+    578.8226928710938,
+    369.8940124511719
+   ],
+   [
+    334.089111328125,
+    368.9129943847656,
+    540.5262451171875,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Standing Up:** When a prone character stands up within their melee range without using the Arise action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    578.8161010742188,
+    395.8940124511719
+   ],
+   [
+    333.85260009765625,
+    394.9129943847656,
+    506.19952392578125,
+    408.8940124511719
+   ]
+  ],
+  "en": "**Ranged Attack:** When an opponent makes a ranged attack within the character’s engagement range.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    407.9129943847656,
+    578.2313842773438,
+    421.8940124511719
+   ],
+   [
+    333.85260009765625,
+    420.9129943847656,
+    578.4678344726562,
+    434.8940124511719
+   ],
+   [
+    334.089111328125,
+    433.9129943847656,
+    578.65087890625,
+    447.8940124511719
+   ],
+   [
+    334.14410400390625,
+    446.9129943847656,
+    454.6359558105469,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Ready:** When an opponent readies a weapon, reloads a weapon, or drinks a potion within their melee range. If the opponent does so as a Free Action, it does not allow for an attack of opportunity.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    473.1109924316406,
+    402.154052734375,
+    486.3219909667969
+   ],
+   [
+    313.95831298828125,
+    485.9129943847656,
+    578.894775390625,
+    499.8940124511719
+   ],
+   [
+    315.2771911621094,
+    498.9129943847656,
+    577.663818359375,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Block, Parry, Evade** The character tries to defend against an incoming ranged or melee attack. See the Attacking & Defending section for details.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    525.1110229492188,
+    385.5110778808594,
+    538.322021484375
+   ],
+   [
+    313.95831298828125,
+    537.9130249023438,
+    578.4776000976562,
+    551.8939819335938
+   ],
+   [
+    314.5852966308594,
+    550.9130249023438,
+    578.233642578125,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.1685791015625,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    553.3054809570312,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Counter-Attack** The character attempts to make a standard melee Counter-Attack (still subject to the two attack per round limit) in response to an attack from an opponent they are aware of through the use of their Combat Style skill. See Attacking & Defending.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9652099609375,
+    598.9359741210938,
+    397.80364990234375,
+    617.2239990234375
+   ]
+  ],
+  "en": "Free Actions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    615.9130249023438,
+    578.6382446289062,
+    629.8939819335938
+   ],
+   [
+    315.2221984863281,
+    628.9130249023438,
+    578.1556396484375,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.761474609375,
+    655.8939819335938
+   ],
+   [
+    315.24420166015625,
+    654.9130249023438,
+    578.447265625,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    383.29022216796875,
+    681.8939819335938
+   ]
+  ],
+  "en": "Free actions can be performed at any time during the combat round and cost no Action Points. They include things like talking, signaling, observing one’s surroundings, dropping items, and so forth. Use common sense when deciding what is a Free Action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

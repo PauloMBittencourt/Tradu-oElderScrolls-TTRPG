@@ -1,0 +1,476 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    269.35980224609375,
+    152.16567993164062,
+    292.5798034667969
+   ]
+  ],
+  "en": "Sword-Singer",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    303.9129943847656,
+    291.8996276855469,
+    317.7179870605469
+   ],
+   [
+    35.6963996887207,
+    316.9129943847656,
+    119.25128173828125,
+    330.7179870605469
+   ]
+  ],
+  "en": "*The character is a Sword-Singer: they have devoted themselves to Shehai Shen She Ru.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.309200286865234,
+    343.1109924316406,
+    298.8762512207031,
+    356.3219909667969
+   ]
+  ],
+  "en": "**1000 XP if a Redguard or is being trained, otherwise 1500 XP.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    368.9129943847656,
+    299.14666748046875,
+    382.8940124511719
+   ],
+   [
+    36.543399810791016,
+    381.9129943847656,
+    301.6966857910156,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    140.03030395507812,
+    408.8940124511719
+   ]
+  ],
+  "en": "The character gains the ability to train the Shehai Shen She Ru skill, learn and use Techniques of Aberrant Swordsmanship, and learn Shehai talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    416.9360046386719,
+    167.1396026611328,
+    435.5119934082031
+   ]
+  ],
+  "en": "Shehai Shen She Ru",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    433.9129943847656,
+    299.2113037109375,
+    447.8940124511719
+   ],
+   [
+    36.45539855957031,
+    446.9129943847656,
+    299.67578125,
+    460.8940124511719
+   ],
+   [
+    35.925201416015625,
+    459.9129943847656,
+    299.7419738769531,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    299.1486511230469,
+    486.8940124511719
+   ],
+   [
+    36.145198822021484,
+    485.9129943847656,
+    299.3079833984375,
+    499.8940124511719
+   ],
+   [
+    35.925201416015625,
+    498.9129943847656,
+    238.69915771484375,
+    512.8939819335938
+   ]
+  ],
+  "en": "The Shehai Shen She Ru, or “Way of the Spirit Sword,” is the culmination of the art of sword-singing, practiced by ancient Redguards in Yokuda known as Sword-Singers. The greatest of the Sword-Singers were known as Ansei, or “Saints of the Sword.” There are several dimensions to the Shehai Shen She Ru, each a step on the path to the title of Ansei.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    524.9130249023438,
+    299.8128967285156,
+    538.8939819335938
+   ],
+   [
+    36.543399810791016,
+    537.9130249023438,
+    299.29925537109375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.18572998046875,
+    564.8939819335938
+   ],
+   [
+    36.277198791503906,
+    563.9130249023438,
+    299.2347412109375,
+    577.8939819335938
+   ],
+   [
+    36.543399810791016,
+    576.9130249023438,
+    299.63037109375,
+    590.8939819335938
+   ],
+   [
+    36.145198822021484,
+    589.9130249023438,
+    299.67230224609375,
+    603.8939819335938
+   ],
+   [
+    36.543399810791016,
+    602.9130249023438,
+    298.839599609375,
+    616.8939819335938
+   ]
+  ],
+  "en": "First is a simple devotion to swordsmanship. This is how every sword singer begins their journey: through intense study, and eventual mastery, of the art of the blade. In game terms, this means that characters can utilize the Shehai Shen She Ru skill (with either Strength or Agility) as if it were the Combat Style[Field] skill whenever wielding any type of sword (larger or smaller weapons, such as daggers and greatswords, also count).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    628.9130249023438,
+    299.1217956542969,
+    642.8939819335938
+   ],
+   [
+    36.24530029296875,
+    641.9130249023438,
+    299.1170654296875,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    299.24151611328125,
+    668.8939819335938
+   ],
+   [
+    36.277198791503906,
+    667.9130249023438,
+    299.3418273925781,
+    681.8939819335938
+   ],
+   [
+    36.0077018737793,
+    680.9130249023438,
+    299.80963134765625,
+    694.8939819335938
+   ],
+   [
+    36.24420166015625,
+    693.9130249023438,
+    299.2156982421875,
+    707.8939819335938
+   ],
+   [
+    36.24420166015625,
+    706.9130249023438,
+    299.2101745605469,
+    720.8939819335938
+   ],
+   [
+    36.145198822021484,
+    719.9130249023438,
+    144.12118530273438,
+    733.8939819335938
+   ]
+  ],
+  "en": "Second is the use of special magic techniques of the blade known as Aberrant Swordsmanship. These techniques are feats of swordsmanship that go far beyond the capabilities of a normal man. The Sword-Singer accomplishes this by using a sword in a way that a sword simply cannot be used, an art that obviously takes extensive practice. The sword singer may perform these techniques with any sword, and they all require the use of the Shehai Shen She Ru skill.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    290.9129943847656,
+    577.9872436523438,
+    304.8940124511719
+   ],
+   [
+    315.14520263671875,
+    303.9129943847656,
+    578.9866333007812,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    578.7483520507812,
+    330.8940124511719
+   ],
+   [
+    315.0076904296875,
+    329.9129943847656,
+    578.474609375,
+    343.8940124511719
+   ],
+   [
+    315.14520263671875,
+    342.9129943847656,
+    578.588623046875,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    544.3203125,
+    369.8940124511719
+   ]
+  ],
+  "en": "Third, the culmination of the Way of the Spirit Sword, is the Shehai, the spirit sword itself. The Shehai is a literal spirit sword: a part of the soul of the Sword-Singer made manifest. A character who combines the Shehai with the many techniques of Aberrant Swordsmanhip has become a true Ansei. Manifesting the Shehai also Requires: the use of the Shehai Shen She Ru skill.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    381.9129943847656,
+    578.2302856445312,
+    395.8940124511719
+   ],
+   [
+    315.14520263671875,
+    394.9129943847656,
+    578.5729370117188,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    362.3462219238281,
+    421.8940124511719
+   ]
+  ],
+  "en": "The following sections will deal with the latter two aspects of the Shehai Shen She Ru: Aberrant Swordsmanship, and manifesting the Shehai.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    433.3919982910156,
+    506.7579040527344,
+    447.3840026855469
+   ]
+  ],
+  "en": "Skill: Shehai Shen She Ru (Str, Ag, Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    446.9129943847656,
+    578.3453979492188,
+    460.8940124511719
+   ],
+   [
+    315.54339599609375,
+    459.9129943847656,
+    578.9027709960938,
+    473.8940124511719
+   ],
+   [
+    315.1177062988281,
+    472.9129943847656,
+    578.3167114257812,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    382.57745361328125,
+    499.8940124511719
+   ]
+  ],
+  "en": "The core of the Shehai Shen She Ru is a simple devotion to swordsmanship. This is how every Sword-Singer begins their journey: through intense study, and eventual mastery, of the art of the blade.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    511.9129943847656,
+    578.7586059570312,
+    525.8939819335938
+   ],
+   [
+    315.14520263671875,
+    524.9130249023438,
+    578.4403076171875,
+    538.8939819335938
+   ],
+   [
+    315.0076904296875,
+    537.9130249023438,
+    580.6439208984375,
+    551.8939819335938
+   ],
+   [
+    315.54339599609375,
+    550.9130249023438,
+    505.5662841796875,
+    564.8939819335938
+   ]
+  ],
+  "en": "Characters can utilize the Shehai Shen She Ru skill (with either Strength or Agility) as if it were the Combat Style [Field] skill whenever wielding any type of sword (larger or smaller weapons, such as daggers and greatswords, also count).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    328.91571044921875,
+    590.8300170898438,
+    553.9326171875,
+    603.3800048828125
+   ],
+   [
+    333.15728759765625,
+    603.8300170898438,
+    550.4241943359375,
+    616.3800048828125
+   ],
+   [
+    333.1144104003906,
+    616.8300170898438,
+    556.69140625,
+    629.3800048828125
+   ],
+   [
+    333.15728759765625,
+    629.8300170898438,
+    541.064208984375,
+    642.3800048828125
+   ],
+   [
+    333.15728759765625,
+    642.8300170898438,
+    545.9953002929688,
+    655.3800048828125
+   ],
+   [
+    333.15509033203125,
+    655.8300170898438,
+    429.6438903808594,
+    668.3800048828125
+   ]
+  ],
+  "en": "*“We are the ansu, the greatest warriors that live in men. Our swords sent the Left-Handers into the oceans, whose empire was four times the size of the white king. When we fight, our swords can kill the laws of nature itself. Yokuda is as you see it because our hira-dirg swords can cut the atomos, the uncuttable, and we did.”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    351.0,
+    681.8300170898438,
+    523.738037109375,
+    694.3800048828125
+   ]
+  ],
+  "en": "*-The Hira-Dirge Ansei to Cyrus the Restless*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

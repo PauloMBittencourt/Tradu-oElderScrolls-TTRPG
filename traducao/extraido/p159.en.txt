@@ -1,0 +1,23 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+**Result**
+
+@@ 4 celula
+**Effect**
+
+@@ 5 centro
+**Mysticism Backfire Effects**
+
+@@ 6 par
+**Sight** All characters within a few dozen meters see glimpses of random events. **Magicka Siphon** The caster loses 1d8 magicka, and a random character within 30 meters gains the amount lost. **Forgetful** The next time the caster attempts to cast a spell within 1 minute, they find they have forgotten how to use it and cannot remember it until the duration is up. **Twister** The character perceives time in a non-linear fashion for 1d4 rounds and must make a Perception test to successfully take any actions. **Endless Sight** The caster can see multiple planes of reality and cannot process the information at once. They gain the blinded condition for 1d4 rounds. **Warp** The caster vanishes and reappears at a random location within 300 meters. **Involuntary Chat** The caster is telepathically linked with a random character within 100 meters. They can each hear the other’s thoughts for the next 1d4 minutes. Each must make a Willpower test each round to act during this time, as it is difficult to focus. **Spell Reversal** For the next 1d6 rounds, spells that the caster casts have the opposite of their usual effect. Exactly what this entails is left to the GM’s imagination. **Anti-Magic Zone** Creates a zone of anti-magicka within 25 meters of the caster. All characters within lose all their current magicka, all constant enchantments stop working until they leave the zone, all other enchantments lose all charge, and all potions lose their effects permanently. The zone lasts for 1d4 minutes. **Soul Fire** The caster must make a Willpower test or their soul is destroyed, rent apart by magical forces. This kills them instantly.
+
+@@ 7 centro
+**Restoration Backfire Effects**
+
+@@ 8 par
+**Flinch** All characters within a few dozen meters twitch slightly. **Magicka Leak** The caster loses 2d8 magicka. Who knows where it went? **Blight** Plants around the caster wither and die within 50 meters. **Out of Breath** The caster loses 1d4 SP. **Localized Aging** One of the caster’s limbs, chosen at random, becomes crippled for 1d8 rounds. **Newfound Strength** For the next minute the character gains 50 Strength, but if they do anything except stand still, they must make an Agility test at a -40 penalty. On a failure, the character falls prone as they are unable to control their body **Not Right...** The caster’s characteristics are switched around as their body morphs and warps. Roll 1d10 for each characteristic once. On a six or higher, the characteristic score switches places with the next score that rolls a six or higher. This happens every hour for 1d4 hours, after which the character returns to normal. **Contortions** The caster’s muscles begin to spasm uncontrollably; they are rendered entirely helpless for 1d4 rounds. **Overgrowth** One of the caster’s limbs, chosen at random, begins to grow uncontrollably. The first round it becomes crippled for 1d4 minutes, and the character must make an Endurance test with a -20 penalty. If they fail, the limb is lost the next round as it explodes in a burst of gore, and they take 3d8 damage that ignores all armor and mitigation. After the duration it returns to normal. **Adrenaline** The caster’s vital systems kick into overdrive, and they must make an Endurance test or die within seconds.

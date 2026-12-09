@@ -1,0 +1,119 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Nível:**
+
+@@ 3 celula
+**Custo:**
+
+@@ 4 celula
+**[Força]**
+
+@@ 5 celula
+**Nível:**
+
+@@ 6 celula
+**Nível:**
+
+@@ 7 celula
+**Custo:**
+
+@@ 8 celula
+**[Força]**
+
+@@ 9 celula
+**Nível:**
+
+@@ 10 celula
+**Custo:**
+
+@@ 11 celula
+**[Força]**
+
+@@ 12 celula
+**Nível:**
+
+@@ 13 celula
+**Custo:**
+
+@@ 14 celula
+**[Força]**
+
+@@ 15 celula
+**Nível:**
+
+@@ 16 celula
+**Custo:**
+
+@@ 17 celula
+**[Força]**
+
+@@ 18 titulo
+Retorno
+
+@@ 19 par
+*“Bom para escapar depressa ou apenas facilitar a vida.”* **Instantâneo**
+
+@@ 20 centro
+**Custo:** 16
+
+@@ 21 par
+Transporta instantaneamente o conjurador para uma de suas marcas mágicas criadas por Marca. Não permite viajar entre planos.
+
+@@ 22 titulo
+Refletir
+
+@@ 23 par
+*“Difícil de lançar, mas vale a pena fazer os inimigos provarem da própria magicka.”* **Manutenção, Instantâneo**
+
+@@ 24 par
+Quando o conjurador seria atingido por um feitiço (após a defesa, mas antes dos efeitos), role 1d10. Se o resultado for [Força do Feitiço] ou menos, o feitiço atinge seu conjurador original. Dura 1 rodada.
+
+@@ 25 titulo
+Aprisionar Alma
+
+@@ 26 par
+*“Um feitiço mórbido, mesmo quando usado de modo ‘ético’ em almas brancas. Aprisiona, após a morte, a energia da alma numa gema da alma natural.”* **Manutenção, Direto**
+
+@@ 27 centro
+**Custo:** 16
+
+@@ 28 par
+A alma de um personagem a até 50 m fica ligada a uma gema da alma vazia apropriada, escolhida pelo conjurador e a até 1 m dele (apenas gemas negras comportam as almas de homens, mer e raças bestiais). Se o alvo morrer em até 1 minuto, sua alma é aprisionada e a gema recebe energia igual ao tamanho da alma. Se o feitiço for Refletido, a própria alma do conjurador é aprisionada. Lançá-lo contra alguém involuntário é hostil, mas não conta como Ataque.
+
+@@ 29 titulo
+Absorção de Feitiço
+
+@@ 30 par
+*“Por que desperdiçar magicka quando o inimigo insiste em arremessá-la em você?”* **Manutenção, Instantâneo**
+
+@@ 31 par
+O conjurador recebe o Traço Absorção de Feitiço ([Força do Feitiço]) por 1 rodada.
+
+@@ 32 titulo
+Telecinese
+
+@@ 33 par
+*“Muitas assombrações atribuídas a poltergeists são aprendizes entediados praticando telecinese nos moradores.”* **Manutenção, Instantâneo**
+
+@@ 34 par
+O conjurador recebe o Traço Telecinese ([Força do Feitiço]) por 1 minuto.
+
+@@ 35 titulo
+Romper Vínculo
+
+@@ 36 par
+*O conjurador concentra sua vontade para romper o vínculo de uma criatura invocada que possa ver.* **Direto; Romper Vínculo também é um feitiço de Conjuração**
+
+@@ 37 par
+O conjurador escolhe um alvo a até 50 m com o Traço Invocado. O alvo faz um teste de Vontade resistido pelo do conjurador, com modificador de [Força do Feitiço], ou retorna a seu lugar de origem.
+
+@@ 38 titulo
+Telepatia
+
+@@ 39 par
+*“Há quem acredite que os Dwemer se comunicavam a grandes distâncias por uma conexão telepática rudimentar. O resto de nós precisa fazer isso do jeito difícil.”* **Manutenção, Instantâneo**
+
+@@ 40 par
+O conjurador recebe o Traço Telepatia ([Força do Feitiço]) por 1 minuto.

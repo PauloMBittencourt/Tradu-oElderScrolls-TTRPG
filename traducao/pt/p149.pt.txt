@@ -1,0 +1,41 @@
+@@ 1 par
+No equinócio, coloque o morfolito no recipiente e entoe os ritos do Livro da Lei, do amanhecer ao pôr do sol sem interrupção. Escolha o Príncipe Daédrico que deseja contatar e faça um teste de Misticismo com −20 para verificar se executou os ritos corretamente.
+
+@@ 2 par
+Depois, se o Príncipe julgar o personagem digno, apresente-lhe o morfolito purificado para inscrição. Uma vez inscrito, ele se torna uma Pedra de Sigilo. A inscrição representa um pacto entre ambos, que pode ser invocado mediante o uso posterior da pedra.
+
+@@ 3 par
+Se falhar no teste de Misticismo, o ritual produz uma reação adversa. Role 2d4 + 3 na tabela de reações adversas de Misticismo.
+
+@@ 4 par
+**Usando a pedra:** Se o personagem se comunicar diretamente com o Príncipe que inscreveu a Pedra de Sigilo, poderá invocar o pacto entre eles (a carta de conjuração). Então ativa a pedra carregada com um teste de Misticismo. A pedra atravessa a barreira liminar e abre um portal entre Mundus e o reino de Oblivion do Príncipe. O portal dura no máximo 1 minuto, e o Príncipe decide onde ele se abre em seu reino.
+
+@@ 5 par
+Se falhar no teste de Misticismo, o ritual produz uma reação adversa. Role 2d4 + 3 na tabela de reações adversas de Misticismo.
+
+@@ 6 titulo
+Rito do Movimento
+
+@@ 7 par
+Teleporta o personagem ou várias pessoas a grandes distâncias. Exige criar um círculo mágico com um teste de Misticismo, rolado em segredo pelo Mestre, que anota o resultado. Poucos magos conhecem este ritual.
+
+@@ 8 par
+O rito consiste em 1 hora de invocações e exige um teste de Misticismo com −20, além de 500 magicka pagos de qualquer fonte pelas regras de conjuração ritual. Todos que serão teleportados devem permanecer no círculo. Ao testar, o personagem escolhe um destino que já visitou ou observou por vidência e que consiga visualizar claramente. Se passar, todos no círculo são transportados instantaneamente. Se rolar um número azarado, vão para um local aleatório escolhido pelo Mestre.
+
+@@ 9 par
+O personagem ativo também pode usar as lembranças de outra pessoa no círculo para definir o destino. Essa pessoa testa Vontade, e o teste de Misticismo do personagem ativo sofre −10.
+
+@@ 10 titulo
+Rito de Invocação dos Príncipes
+
+@@ 11 par
+Mestres de Conjuração podem invocar a presença dos próprios Príncipes Daédricos. O ritual exige 6 horas de invocações complexas no Dia de Invocação do Príncipe (abaixo). Ao fim, faça um teste de Conjuração com −30. Em caso de sucesso, o Príncipe ouve o chamado e pode responder se quiser.
+
+@@ 12 par
+Se o rito ocorrer em outro dia, role 1d10. Com 10, o Príncipe atende; com 4–9, nada acontece; com 2–3, fica ofendido e fulmina o conjurador, causando 10d10 de dano mágico; com 1, ouve o chamado, mas provavelmente não gosta de ser incomodado fora de seu dia.
+
+@@ 13 par
+Se o rito ocorrer no Dia de Invocação do Príncipe durante uma tempestade com trovões, Sheogorath aparecerá no lugar dele com resultado 8+ em 1d10.
+
+@@ 14 par
+**Dias de Invocação dos Príncipes:** 1º de Estrela da Manhã — Clavicus Vile; 13 de Estrela da Manhã — Meridia; 2 de Aurora — Sheogorath; 16 de Aurora — Sanguine; 5 de Primeira Semente — Hermaeus Mora; 21 de Primeira Semente — Azura; 9 de Mão da Chuva — Peryite; 9 de Segunda Semente — Namira; 5 de Meio do Ano — Hircine; 10 de Altura do Sol — Vaermina; 8 de Fogo da Lareira — Nocturnal; 8 de Queda do Gelo — Malacath; 13 de Queda do Gelo — Mephala; 2 de Crepúsculo do Sol — Boethiah; 20 de Crepúsculo do Sol — Mehrunes Dagon; 20 de Estrela da Noite — Molag Bal.

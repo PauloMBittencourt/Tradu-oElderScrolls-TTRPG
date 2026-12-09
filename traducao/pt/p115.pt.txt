@@ -1,0 +1,122 @@
+@@ 1 celula
+**Tamanho**
+
+@@ 2 celula
+**Efeitos em Combate**
+
+@@ 3 celula
+Minúsculo
+
+@@ 4 celula
+-30: maiores/à distância
+
+@@ 5 celula
+M. Peq.
+
+@@ 6 celula
+-20: maiores/à distância
+
+@@ 7 celula
+Pequeno
+
+@@ 8 celula
+-10: à distância
+
+@@ 9 celula
+Padrão
+
+@@ 10 celula
+Grande
+
+@@ 11 celula
++10: à distância
+
+@@ 12 celula
+Enorme
+
+@@ 13 celula
++20: menores/à distância
+
+@@ 14 celula
+Imenso
+
+@@ 15 celula
++30: menores/à distância
+
+@@ 16 titulo
+Movimento e Tamanho
+
+@@ 17 par
+**Esta seção traz regras mais detalhadas para movimento e criaturas de tamanho maior.**
+
+@@ 18 titulo
+Movimento
+
+@@ 19 par
+**Durante seu Turno, o personagem pode se mover antes ou depois de agir, ou em ambos os momentos. Numa única rodada, não pode percorrer mais metros do que seu Deslocamento, a menos que use Disparada. Também não pode atravessar um espaço ocupado por uma criatura não aliada.**
+
+@@ 20 titulo
+Limite de Movimento
+
+@@ 21 par
+**O Limite de Movimento do personagem é determinado por seu maior Deslocamento, normalmente o básico. Durante seu Turno, ele pode percorrer um total de metros até esse limite, antes ou depois de qualquer Ação que realizar.**
+
+@@ 22 par
+**Exemplo: o Deslocamento Básico de um personagem é 13 m e seu Deslocamento de Escalada é 7 m, portanto seu Limite de Movimento é 13 m. Depois de se mover 8 m normalmente, ele só pode escalar mais 5 m com o movimento restante, a menos que use Disparada.**
+
+@@ 23 titulo
+Terreno Difícil
+
+@@ 24 par
+**Certos terrenos são mais difíceis de atravessar, como água, florestas e áreas semelhantes. Atravessar Terreno Difícil custa o dobro do movimento normal, a menos que o personagem passe num teste de Atletismo ou Acrobacia antes de se mover.**
+
+@@ 25 titulo
+Deslocamento de Natação e Escalada
+
+@@ 26 par
+**Para se mover escalando ou nadando debaixo d’água, o personagem usa, respectivamente, seu Deslocamento de Escalada ou de Natação. Ambos equivalem à metade de seu Deslocamento Básico, arredondada para baixo, salvo indicação diferente de um Talento ou outra capacidade.**
+
+@@ 27 titulo
+Saltar
+
+@@ 28 par
+**O personagem pode fazer um teste de Acrobacia para saltar por cima de um obstáculo ou alcançá-lo, na horizontal ou na vertical. Conforme o Mestre considerar apropriado, isso pode significar ultrapassá-lo por completo ou apenas saltar o bastante para agarrá-lo com as duas mãos. Se não passar alguns segundos correndo ou se preparando, cerca de uma rodada, sofre -10 no teste.**
+
+@@ 29 par
+**Num salto vertical, cada metro além do primeiro impõe -20 no teste. Num salto horizontal, cada metro além do primeiro impõe -10. Um Fracasso Crítico faz o personagem cair no chão.**
+
+@@ 30 titulo
+Queda
+
+@@ 31 par
+**Uma queda causa 1d10 + [metros caídos além de 2] pontos de dano ao Tronco. Esse dano ignora Proteção. Se cair 2 m ou menos e tiver controle do corpo durante a queda — sem estar amarrado, Paralisado, Inconsciente, surpreso etc. —, o personagem não sofre dano.**
+
+@@ 32 titulo
+Tamanho
+
+@@ 33 par
+**Tamriel abriga criaturas de muitas formas e tamanhos. O tamanho de um personagem o afeta de diversas maneiras importantes. Há sete Categorias de Tamanho.**
+
+@@ 34 item
+**Minúsculo: Reservado às menores criaturas, como coletoras kwama, ratos e camundongos.**
+
+@@ 35 item
+**Muito Pequeno: Inclui criaturas pequenas, como gatos e ratos grandes das cavernas.**
+
+@@ 36 item
+**Pequeno: Inclui desde quadrúpedes como lobos até bípedes pequenos como goblins.**
+
+@@ 37 item
+**Padrão: Personagens próximos do tamanho médio de homens ou mer. Não há efeitos nesta categoria.**
+
+@@ 38 item
+**Grande: Personagens bem maiores que a média, como cavalos e trolls.**
+
+@@ 39 item
+**Enorme: Personagens muito grandes, como gigantes e grandes construtos dwemer.**
+
+@@ 40 item
+**Imenso: Reservado a personagens de tamanho extremo, como dragões.**
+
+@@ 41 centro
+**Efeitos do Tamanho para Acertar**

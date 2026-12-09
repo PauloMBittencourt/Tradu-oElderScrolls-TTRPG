@@ -1,0 +1,35 @@
+@@ 1 titulo
+Frost Breath
+
+@@ 2 par
+*Your breath is winter, your Thu’um a blizzard.* **Attack Difficulty:** +0, -10 for each word beyond the first. FO **Fo : Frost** Character breathes frost, dealing 1d8 frost damage to all targets within a 10m cone in front of them. Counts as a ranged, area of effect attack for the purposes of evasion. KR4 **Krah : Cold** Same as Fo, except deal 2d8 frost damage. D3N **Diin : Freeze** Same as Krah, except deal 4d8 frost damage.
+
+@@ 3 titulo
+Ice Form
+
+@@ 4 par
+*Your Thu’um freezes an opponent solid.* **Attack Difficulty:** -10, -10 for each word beyond the first. LIZ **Liz : Ice** Character encases all targets within a 20m cone in a thin layer of ice. These targets must roll a -10 Strength Test or gain the Paralyzed condition for the next two rounds. Counts as a ranged, area of effect attack for the purposes of evasion. SLEN **Slen : Flesh** Same as Liz, except the Strength Test becomes -20, and the character may choose to double the duration, area, or range. NUS **Nus : Statue** Same as Slen, except the Strength Test difficulty increases to -30 and the character may choose to double the duration, area, or range again (double two or quadruple one).
+
+@@ 5 titulo
+Kyne’s Peace
+
+@@ 6 par
+*The Voice soothes wild beasts, who lose their desire to fight or flee.* **Difficulty:** +10, -10 for each word beyond the first. K1N **Kaan : Kyne** All characters with the Bestial trait within fifty meters are calmed: they will not fight or flee for the next five minutes. DREM **Drem : Peace** Same as Kaan, except the character may choose to double the duration or range. OV **Ov : Trust** Same as Drem, except the Character may choose to double the duration or range again (double both or quadruple one).
+
+@@ 7 titulo
+Lightning Blast
+
+@@ 8 par
+*Your Thu’um calls down the wrath of the sky.* **Attack Difficulty:** +10, -10 for each word beyond the first. Q8 **Qo : Lightning** Target being within thirty meters takes 2d4 shock damage to a random hit location, ignoring 3 AR/MR. RON1Z **Ronaaz : Arrow** Target being within thirty meters takes 3d4 shock damage to a random hit location, ignoring 5 AR/MR. NOS **Nos : Strike** Target being within thirty meters takes 5d4 shock damage to a random hit location, ignoring 7 AR/MR.
+
+@@ 9 titulo
+Marked for Death
+
+@@ 10 par
+*Speak, and let your Voice herald doom.* **Attack Difficulty:** +0, -10 for each word beyond the first. KR3 **Krii : Kill** Target being within twenty five meters of the character loses 1 Stamina Point and applies the Damaged (1) quality to all armor and shields that they currently have equipped. LUN **Lun : Leech** Same as Krii, except the target loses 2 Stamina and the Damaged quality increases to (2). AUS **Aus : Suffer** Same as Krii, except the target loses 3 Stamina and the Damaged quality increases to (4).
+
+@@ 11 titulo
+Regenerate
+
+@@ 12 par
+*Your Thu’um renews your body.* **Difficulty:** -10, -10 for each word beyond the first. UZNAHG1R **Uznahgaar : Unbridled** Character gains the Regeneration (2) trait for five rounds. UNAHZ1L **Unahzaal : Unending** Same as Uznahgaar except the character gains the Regeneration (4) instead. L1S **Laas : Life** Same as Uznahgaar except the character gains the Regeneration (6) instead.

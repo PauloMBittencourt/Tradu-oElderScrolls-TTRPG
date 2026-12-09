@@ -1,0 +1,11 @@
+@@ 1 titulo
+Rasgar Alma
+
+@@ 2 par
+*Seu Thu’um atravessa a carne, estilhaça a alma e comanda os mortos.* **Ataque (segunda e terceira palavras); dificuldade:** -30, mais -10 por palavra adicional. R3 **Rii: Essência** Escolha até tantos alvos a até 25 m quanto seu bônus de Vontade. Se morrerem em 1 minuto, suas almas ficam presas em gemas de alma vazias e adequadas a até 1 m de você. V1Z **Vaaz: Rasgar** Como Rii, mas reduz à metade o máximo de PV dos alvos por 1 minuto. PV atuais acima do novo máximo caem até ele e não retornam ao fim. ZOL **Zol: Zumbi** Como Vaaz, mas cadáveres de alvos mortos durante o efeito se erguem para lutar por você por 5 minutos, usando seus perfis.
+
+@@ 3 titulo
+Palavras de Certeza
+
+@@ 4 par
+*Outro Grito famoso de Bhag, o Saqueador: ao entrelaçar Palavras de Poder em frases comuns, técnica chamada de fala dupla nos Sermões de Vivec, ele convencia até adversários astutos de suas mentiras.* **Sussurro; dificuldade:** -10, mais -20 por palavra adicional. LO **Lo: Engano** Diga uma frase que deseja que o alvo aceite como verdade e faça um teste resistido de Vontade. Se vencer, ele acredita na frase e não faz perguntas que possam pô-la em dúvida. V1Z **Tinvaak: Conversa** Como Lo, mas o alvo sofre -20 no teste resistido. BAHLOK **Bahlok: Compulsão** Como Tinvaak, mas o alvo sofre -40.

@@ -1,0 +1,32 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+**Result**
+
+@@ 4 celula
+**Effect**
+
+@@ 5 celula
+must be retired from play.
+
+@@ 6 centro
+**Destruction Backfire Effects**
+
+@@ 7 par
+**Mysterious Pain** All characters within a few dozen meters feel a strange prickling pain. **Magicka Leak** The caster loses 2d8 magicka. Who knows where it went? **Drained** The caster loses 1 Stamina point. **Energy Burst** A wave of energy issues from the caster, knocking everyone (not including the caster) within 20 meters prone unless they pass a Strength test. **Hoarfrost** In a sudden surge of cold, all non-living matter within 30 meters is covered in ice. Characters moving within the frozen area must make an Agility test or fall prone. **Weary** The caster loses 1d4 Stamina points. **Lightning Rod** Lightning strikes from above, hitting a random target within 10 meters of the caster (they are a viable target too) and dealing 2d8 shock damage to the body location. **Redirected** If the magic that backfired is a spell with a target, it is redirected and resolved against the caster. Otherwise, use the result above. **Power Overwhelming** Caster must make a Willpower test or die instantly as they burn up from force of the power they have summoned. **Boom!** The caster must test Willpower or explode, killing them instantly and dealing 4d10 fire damage to all characters within 2d8 meters.
+
+@@ 8 centro
+**Illusion Backfire Effects**
+
+@@ 9 par
+**Ewww!** The magic does nothing except leave behind a terrible smell in the area. **That Totally Worked** The caster believes that they were successful in casting the spell, but in reality they were not. **Thick Tongue** The caster cannot speak for 1d4 rounds as their tongue feels thick and heavy in their mouth. **Darkness** All lights within 100 meters go out for the next 1d4 rounds. **Bang!** There is a flash of light, and the caster and all characters within 20 meters suffer from the Blinded and Deafened conditions for 1d4 rounds. **Scherioussshly I’am Soobear** The caster loses 2 SP. They feel extremely intoxicated for the next 1d12 minutes. **My Own Worst Enemy** Any character who makes eye contact with the caster will be seen by them as an enemy. **Seeing Double** A double of the caster appears in front of them and seeks to destroy them for 1d6 rounds before vanishing. **Mental Prison** The character is trapped within their own mind for 1d4 days. During this time they are unconscious and helpless. **Just Gone** Caster must make a Willpower test, or their mind becomes a “blank slate.” This character
+
+@@ 10 par
+*“That was only part of it. Magic as we know it today comes from Vanus Galerion. He restructured the schools to be understandable by the masses. He invented the tools of alchemy and enchanting so everyone could concoct whatever they wanted, whatever their skills and purse would allow them to, without fears of magical backfire. Well, eventually he created that.”*
+
+@@ 11 centro
+*Feyfolken*

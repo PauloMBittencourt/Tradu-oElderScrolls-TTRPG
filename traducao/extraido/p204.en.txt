@@ -1,0 +1,77 @@
+@@ 1 titulo
+Shehai Talents
+
+@@ 2 par
+These talents enhance the character’s use of the abilities granted to them by the Way of the Spirit Sword. In order to purchase or use any of these talents, a character must first possess the Sword-Singer elite advance.
+
+@@ 3 titulo
+Aberrant Adept
+
+@@ 4 par
+*The character is able to attempt the myriad techniques of Aberrant Swordsmanship without tiring as easily.* **Expert (Willpower)** The character only ever loses one Stamina Point from failed Technique tests.
+
+@@ 5 titulo
+Ansei of the First Level (Weapon Type)
+
+@@ 6 par
+*The character is able to manifest a barely visible, and relatively weak, spirit sword.* **Adept (Willpower)** The character chooses a weapon type when this talent is purchased (must be some kind of sword). The character may manifest a first level Shehai of the chosen weapon type. The character may only ever purchase this talent once.
+
+@@ 7 titulo
+Ansei of the Second Level (Weapon Type)
+
+@@ 8 par
+*The character is able to manifest a spirit sword.* **Expert (Willpower) Requires Ansei of the First Level(Weapon Type)** The character may manifest a second level Shehai of the weapon type specified by the Ansei of the First Level talent. The character may have up to 2 Shehai (Effect) talents. The character may only ever purchase this talent once.
+
+@@ 9 titulo
+Ansei of the Third Level (Weapon Type)
+
+@@ 10 par
+*The character is able to manifest a powerful spirit sword.* **Master (Willpower) Requires Ansei of the Second Level(Weapon Type)** The character may manifest a third level Shehai of the weapon type specified by the Ansei of the Second Level talent. The character may have up to 3 Shehai (Effect) talents. The character may only ever purchase this talent once.
+
+@@ 11 titulo
+Shehai (Effect)
+
+@@ 12 par
+*The character can manifest a Shehai tuned to their own style.* **Journeyman (Willpower)** When the character purchases this talent, choose one of the following effects. This talent may be purchased multiple times, but not with the same effect.
+
+@@ 13 item
+**Aberrant:** Character gains a +10 bonus to technique tests when using the Shehai.
+
+@@ 14 item
+**Radiant:** The character can, as a Free Action, change the composition of their Shehai. When they do this, hits with the Shehai count as sunlight.
+
+@@ 15 item
+**Burning:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal fire damage.
+
+@@ 16 item
+**Concussive:** Character’s Shehai gains the Concussive quality.
+
+@@ 17 item
+**Electrifying:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal Shock damage.
+
+@@ 18 item
+**Freezing:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal Frost damage.
+
+@@ 19 item
+**Phasing:** Character’s Shehai gains the Shield Splitter quality.
+
+@@ 20 item
+**Tested:** Character’s Shehai uses their WB for the purposes of the Slashing trait.
+
+@@ 21 item
+**Quicksilver:** Character’s Shehai gains the Silvered quality.
+
+@@ 22 item
+**Reach:** The character wielding the Shehai may, as a Secondary Cast Magic action, increase or decrease its Reach by 1m (though it must remain within one meter of its base Reach).
+
+@@ 23 item
+**Soul Rending:** Hits with the character’s Shehai treat all enemy Wound Thresholds as being one lower than normal.
+
+@@ 24 item
+**Tearing:** If the character’s Shehai deals damage after mitigation, the target gains the Bleeding (1) condition.
+
+@@ 25 item
+**Thirsting:** Attacks with the character’s Shehai have the Proven trait.
+
+@@ 26 item
+**Venomous:** The character can, as a Free Action, change the composition of their Shehai. When they do this, hits with the Shehai deal poison damage.

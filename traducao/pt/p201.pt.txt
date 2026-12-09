@@ -1,0 +1,23 @@
+@@ 1 titulo
+A Finta Efêmera
+
+@@ 2 par
+*“Inspire e esqueça a respiração; não poderá recuperá-la até que ele caia. Lute como se estivesse morto: segundo princípio do pneumansu.”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Dificuldade:** +0, com -10 por ativação além da primeira entre Descansos Longos. **Efeito:** Após sofrer um ataque corpo a corpo, à distância ou de feitiço em forma de projétil bem-sucedido, o personagem pode ativar a técnica como Ação Livre antes de declarar uma Reação defensiva. Teste Shehai Shen She Ru na dificuldade indicada. Em caso de sucesso, reduza os graus de sucesso do ataque pelos graus obtidos nesse teste. Se caírem a 0 ou menos, o ataque falha. O personagem ainda pode declarar uma Reação defensiva normalmente.
+
+@@ 3 titulo
+A Interrupção Zero-Sum
+
+@@ 4 par
+*“... Prefiro imaginar que conseguiria. Isso me faria sangrar antes do próprio corte, contornando toda cura; e, o que mais me agrada, significaria que de fato ajudei você.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Dificuldade:** -20 **Efeito:** Antes do teste, escolha um alvo ao alcance corpo a corpo. Em caso de sucesso, faça imediatamente um ataque corpo a corpo comum contra ele como Ação Livre, usando o resultado do teste da técnica no lugar do teste de ataque. Para resolver esse ataque, o alvo não se beneficia de Armadura, Resistência Natural nem Resistências, e a arma ganha a qualidade Mágica.
+
+@@ 5 titulo
+O Canal do Caos
+
+@@ 6 par
+*“Cyrus passou ao Canal do Caos, e Vivec assentiu. ‘Melhor. Sua constituição favorece essa postura. Mas e se eu encantar minha pele para endurecer a cada golpe?’”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** -20 **Efeito:** Ative antes de um ataque corpo a corpo. No próximo ataque corpo a corpo comum bem-sucedido deste turno, escolha o local atingido. Com mais de cinco graus de sucesso, faça imediatamente outro ataque corpo a corpo comum como Ação Livre, automaticamente no local escolhido. O segundo ataque não pode ser defendido nem ganhar Vantagens. Ambos são resolvidos simultaneamente, sem aplicar ao segundo as Vantagens do primeiro. O ataque extra não conta para o limite de ataques por rodada.
+
+@@ 7 titulo
+O Desgaste da Tempestade
+
+@@ 8 par
+*“Cyrus sacou o sabre, segurando-o com a mão esquerda no Desgaste da Tempestade. Vivec se impressionou. ‘Essa postura permite um contra-ataque’, disse. E sorriu: ‘Se você for rápido o bastante.’”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Efeito:** Ative como Ação Livre no início de uma rodada; dura até o fim dela. O personagem sofre -20 nos testes de ataque com Shehai Shen She Ru e ganha +20 nos testes de defesa, inclusive Contra-Ataques, com essa perícia.

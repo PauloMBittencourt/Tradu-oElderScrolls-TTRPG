@@ -1,0 +1,296 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Dam**
+
+@@ 3 celula
+**H**
+
+@@ 4 celula
+**Range**
+
+@@ 5 celula
+**Qualities**
+
+@@ 6 celula
+**ENC**
+
+@@ 7 celula
+**Price**
+
+@@ 8 celula
+Arbalest
+
+@@ 9 celula
+1d12
+
+@@ 10 celula
+2H
+
+@@ 11 celula
+Complex, Reload (4, min 1), Crushing (6)
+
+@@ 12 celula
+Crossbow
+
+@@ 13 celula
+1d10
+
+@@ 14 celula
+2H
+
+@@ 15 celula
+Complex, Reload (2, min 1), Crushing (4)
+
+@@ 16 celula
+Longbow
+
+@@ 17 celula
+1d8
+
+@@ 18 celula
+2H
+
+@@ 19 celula
+Reload (2), Unwieldy
+
+@@ 20 celula
+Shortbow
+
+@@ 21 celula
+1d6
+
+@@ 22 celula
+2H
+
+@@ 23 celula
+Reload (1)
+
+@@ 24 celula
+Throwing Star/Dart
+
+@@ 25 celula
+1d4
+
+@@ 26 celula
+1H
+
+@@ 27 celula
+Thrown, Small
+
+@@ 28 celula
+**Name**
+
+@@ 29 celula
+**Range Mod**
+
+@@ 30 celula
+**EL**
+
+@@ 31 celula
+**ENC**
+
+@@ 32 celula
+**Price Mod**
+
+@@ 33 celula
+Wood
+
+@@ 34 celula
+1.0 x P
+
+@@ 35 celula
+Bonemold
+
+@@ 36 celula
++5m all ranges
+
+@@ 37 celula
+1.5 x P
+
+@@ 38 celula
+Chitin
+
+@@ 39 celula
++5m all ranges
+
+@@ 40 celula
+1.25 x P
+
+@@ 41 celula
+Dwemer
+
+@@ 42 celula
++5m all ranges
+
+@@ 43 celula
+6.0 x P
+
+@@ 44 celula
+Orichalcum
+
+@@ 45 celula
++5m all ranges
+
+@@ 46 celula
+4.0 x P
+
+@@ 47 celula
+Moonstone
+
+@@ 48 celula
++10m all ranges
+
+@@ 49 celula
+5.0 x P
+
+@@ 50 celula
+Daedric
+
+@@ 51 celula
++15m all ranges
+
+@@ 52 celula
+15.0 x P
+
+@@ 53 celula
+Ebony
+
+@@ 54 celula
++15m all ranges
+
+@@ 55 celula
+10.0 x P
+
+@@ 56 celula
+Malachite
+
+@@ 57 celula
++15m all ranges
+
+@@ 58 celula
+7.0 x P
+
+@@ 59 celula
+Dragonbone
+
+@@ 60 celula
++20m all ranges
+
+@@ 61 celula
+30.0 x P
+
+@@ 62 celula
+**Name**
+
+@@ 63 celula
+**Dam Mod**
+
+@@ 64 celula
+**Qualities**
+
+@@ 65 celula
+**EL**
+
+@@ 66 celula
+**10 shots**
+
+@@ 67 celula
+Chitin
+
+@@ 68 celula
+Iron
+
+@@ 69 celula
+Silver
+
+@@ 70 celula
+Silvered
+
+@@ 71 celula
+Steel
+
+@@ 72 celula
+Dwemer
+
+@@ 73 celula
+Magic
+
+@@ 74 celula
+Moonstone
+
+@@ 75 celula
+Magic
+
+@@ 76 celula
+Orichalcum
+
+@@ 77 celula
+Adamantium
+
+@@ 78 celula
+Malachite
+
+@@ 79 celula
+Magic
+
+@@ 80 celula
+Stalhrim
+
+@@ 81 celula
+Magic
+
+@@ 82 celula
+Daedric
+
+@@ 83 celula
+Magic
+
+@@ 84 celula
+Ebony
+
+@@ 85 celula
+Magic
+
+@@ 86 celula
+Dragonbone
+
+@@ 87 celula
+Magic
+
+@@ 88 centro
+**Ranged Weapons**
+
+@@ 89 centro
+**Ranged Weapon Materials**
+
+@@ 90 centro
+**Ammunition Materials**
+
+@@ 91 centro
+**Price per**
+
+@@ 92 par
+**Special Ranged Weapon Qualities** Certain extra qualities that can be used to enhance an existing weapon. Often only provided by skilled craftsmen.
+
+@@ 93 item
+**Spell Focus (100 drakes):** Gains Focus.
+
+@@ 94 par
+**Thrown Ranged Weapons** Ranged weapons with the Thrown quality count as melee weapons for the purposes of determining weapon material.
+
+@@ 95 par
+**Ammunition** Most ranged weapons use ammunition to reload: either arrows (bows) or bolts (crossbows). The material of the ammunition modifies the damage of the weapon on the shot it’s used for. The material of the ammunition can also impart certain qualities to the attack and determines the enchantment level of the ammunition. Ammunition is priced per 10 shots, and each shot is ENC 0 (so 10 shots is ENC 1).
+
+@@ 96 par
+**Bolts have no unique rules associated with them, and their rules are built into the profile of the crossbows above.** Arrows, on the other hand, come in one of two different types, each corresponding with the way that type inflicts damage. There are no cost differences between these types:
+
+@@ 97 par
+**Arrow Types**
+
+@@ 98 item
+**Slashing Arrows:** The shot gains the Slashing quality (uses the firing character’s Strength bonus as normal).
+
+@@ 99 item
+**Splitting Arrows:** The shot gains the Splitting quality (uses the firing character’s Strength bonus as normal).

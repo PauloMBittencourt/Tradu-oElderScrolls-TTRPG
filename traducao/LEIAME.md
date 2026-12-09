@@ -42,6 +42,7 @@ Dependência: `pip install pymupdf`.
 
 - Tabela: faixa de cabeçalho preenchida (altura < 20pt) ou área com 3+ filetes horizontais; também linha com spans muito espaçados.
 - Na p63, o cabeçalho duplo e as linhas altas da tabela de graus recebem limites próprios. A extração dessa página foi refeita e a tradução remapeada; a extração das páginas anteriores permanece igual.
+- Na p114, as tabelas de Pânico e Horror são divididas por linha para que cada efeito caiba em sua faixa. A extração e os ids dessa página foram refeitos.
 - Parágrafo novo: espaço vertical > 3pt, marcador `•`, ou início da linha a mais de 30pt do da anterior (coluna de tabela sem filetes).
 
 ## Armadilhas já resolvidas (não repetir)
@@ -57,8 +58,12 @@ Dependência: `pip install pymupdf`.
 
 ## Estado
 
-- Traduzido: capa (pág. 1), créditos (pág. 3), introdução (págs. 4 a 6), Capítulo 1 (págs. 10 a 23), Capítulo 2 (págs. 24 a 61), Capítulo 3, Perícias (págs. 62 a 70), e Capítulo 4, Talentos e Traços (págs. 71 a 95). Total: 91 de 255 páginas.
+- Texto traduzido: págs. 1, 3 a 6 e 10 a 254, totalizando 250 das 255 páginas. As págs. 2 e 255 não contêm texto. Restam as págs. 7 a 9 do sumário e a conferência visual final das páginas recentes.
 - PNGs das páginas 62 a 70 conferidos visualmente. A tabela da p63 foi corrigida; sua célula de Estilo de Combate usa 81% do tamanho original e continua legível.
 - PNGs das páginas 71 a 95 conferidos visualmente, sem avisos de texto encolhido ou que não coube. Tabela da p72 ajustada e títulos preservados nas págs. 88 a 91.
 - Sumário (págs. 7 a 9): por último, quando os títulos dos capítulos estiverem fechados.
-- Próximo: Capítulo 5, Mecânicas Avançadas (a partir da pág. 96).
+- PNGs do Capítulo 5 conferidos visualmente; tabelas e trechos estreitos ajustados.
+- PNGs das páginas 125 a 166 conferidos visualmente, sem avisos de texto encolhido ou que não coube. As tabelas de reações adversas das páginas 156 a 160 foram divididas por linha durante a aplicação para manter os efeitos alinhados.
+- As páginas 167 a 254 foram traduzidas localmente. As tabelas das páginas 196, 236 e 237 são reconstruídas por linha durante a aplicação.
+- A versão montada e conferida do livro está em `dist/traducao/UESRPG-PT-ate-p166.pdf`. A montagem e conferência das páginas restantes ainda estão em andamento; os PDFs e PNGs em `dist/` ficam fora do Git.
+- Próximo: traduzir o sumário (págs. 7 a 9), conferir a diagramação das páginas 167 a 254 e montar o PDF completo.

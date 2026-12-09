@@ -1,0 +1,89 @@
+@@ 1 celula
+**Level**
+
+@@ 2 celula
+**Ingredients Used**
+
+@@ 3 celula
+**Damage**
+
+@@ 4 celula
+Ubiquitous
+
+@@ 5 celula
+1d4
+
+@@ 6 celula
+Plentiful
+
+@@ 7 celula
+1d6
+
+@@ 8 celula
+Common
+
+@@ 9 celula
+1d8
+
+@@ 10 celula
+Uncommon
+
+@@ 11 celula
+1d10
+
+@@ 12 celula
+Rare
+
+@@ 13 celula
+1d12
+
+@@ 14 celula
+Very Rare
+
+@@ 15 celula
+2d8
+
+@@ 16 celula
+Extremely Rare
+
+@@ 17 celula
+2d10
+
+@@ 18 celula
+Legendary
+
+@@ 19 celula
+2d12
+
+@@ 20 titulo
+Step 5: Finalize Potion
+
+@@ 21 par
+Write down the details of the new potion’s effects somewhere you can reference it, and then add it to your character’s gear list!
+
+@@ 22 par
+**Duration:** If you choose an effect with the upkeep attribute, then the base duration of that effect is multiplied by an amount equal to the strength of the effect’s ingredient divided by the cost of the effect (rounded down to the nearest whole number).
+
+@@ 23 par
+*Example: If the duration of an effect is normally 1 round, and the effect costs 3 magicka at the chosen spell level, then that effect would last for 3 rounds if created using an ingredient with a strength of 10.*
+
+@@ 24 titulo
+Creating Poisons
+
+@@ 25 par
+Alchemists can also create poisons which can be applied to weapons in order to give one’s weapon an extra bite. This requires a single unit of destruction ingredients, 1 hour, and an Alchemy test to create. This test suffers a -10 penalty for each level by which the poison exceeds the character’s Alchemy skill rank. Poisons can be applied to weapons or ammo using the Ready Weapon action and last for 1 minute (10 rounds). Characters who take damage from a poisoned weapon/ammo must make an Endurance test or suffer poison damage that ignores armor.
+
+@@ 26 centro
+**Poisons**
+
+@@ 27 titulo
+Toxins
+
+@@ 28 par
+Creating a poison with non-damaging effects, called a toxin, does not follow the rules for normal poisons. They’re brewed like a normal potion except only spell effects with the toxin attribute can be used when brewing the toxin in question.
+
+@@ 29 par
+However, these more complicated compounds lose their bite much more quickly than their simpler counterparts when applied to weapons or ammo, lasting for 1 minute (10 rounds) or 3 successful hits with the weapon/ammo, whichever comes first.
+
+@@ 30 par
+Characters that take damage from a weapon poisoned with a toxin use Endurance for any characteristic tests required by the toxin’s magical effects.

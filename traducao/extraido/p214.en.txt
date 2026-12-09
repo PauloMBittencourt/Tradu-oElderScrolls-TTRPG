@@ -1,0 +1,23 @@
+@@ 1 titulo
+Call of Valor
+
+@@ 2 par
+*The valiant of Sovngarde hear your Voice, and journey beyond space and time to lend aid.* **Difficulty:** -10, -20 for each word beyond the first. HUN **Hun : Hero** Summons a Hero or Mage of Sovngarde to fight for the character for the rest of the current combat. Must obey the commands of the Summoner. If their Summoner is killed, they are banished back to Sovngarde instantly. Cannot attack Summoner except to defend themself. If the Hero of Sovngarde is slain, they are instead banished back to Sovngarde. The the tongue has one less max AP while the Hero is summoned in Mundus and can be banished at any time. K1L **Kaal : Champion** Same as Hun, but summons a Greater Hero of Sovngarde. Z8R **Zoor : Legend** Same as Kaal, but summons a Legendary Hero of Sovngarde.
+
+@@ 3 titulo
+Dragonrend
+
+@@ 4 par
+*Your Voice lashes out at a dragon’s very soul, forcing the beast to land.* **Attack Difficulty:** -20, -10 for each word beyond the first. J8R **Joor : Mortal** Target Dragon that the character can see or that can hear the character is compelled to land as soon as possible using however much movement and/or AP required to do so. Then, they must stay grounded for one minute. Additionally, they lose 1 Stamina Point. Z4 **Zah : Finite** Same as Joor, except they stay grounded for 5 minutes and lose 2 Stamina Points. FRUL **Frul : Temporary** Same as Zah, except they stay grounded for 10 minutes and lose 3 Stamina Points.
+
+@@ 5 titulo
+Dragon Aspect
+
+@@ 6 par
+*Once a day, take on the mighty aspect of a dragon, delivering colossal blows, with an armored hide, and more powerful shouts.* **Difficulty:** -20, -10 for each word beyond the first. MUL **Mul : Strength** For the duration of five rounds, the character can choose to add the Splitting (4) or Crushing (4) trait to any melee attack they perform, or increase any existing levels of the chosen trait by 4 should the character already have it. **Can only be applied successfully once per Long Rest.** Q4 **Quah : Armor** Same as Mul, except the Character also increases their Wound Threshold by 3 and gains the Natural Toughness (3) trait for the duration. D3V **Diiv : Wyrm** Same as Quah, except the character no longer needs to spend Stamina Points to use shouts, and gain a +10 modifier to all Thu’um tests for the duration.
+
+@@ 7 titulo
+Form Change
+
+@@ 8 par
+*One of two shouts made famous by Bhag the Raider, this Thu’um causes alters the world around the tongue, taking on the characteristics of anyone imaginable.* **Whisper Difficulty:** +0, -20 for each word beyond the first. ZUL **Zul : Voice** Character may perfectly mimic a voice they have heard at least once before, or simply speak with a voice different from their own for WB minutes. KOPR4N **Kopraan : Body** Character may take on the appearance of anyone they have seen at least once, or simply take on a generic form of anything that is roughly humanoid for a number of minutes equal to WB. F3K **Fiik : Copy** Character may take on the effects of both Zul and Kopraan simultaneously, and extends the duration of both Zul and Kopraan to WB*10 minutes.

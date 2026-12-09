@@ -1,0 +1,155 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Upkeep, Potion, Instant
+
+@@ 6 celula
+3 x SL
+
+@@ 7 centro
+**Mysticism Spell Effects**
+
+@@ 8 par
+Choose Characteristic at purchase. Affected target takes a 5 x SL penalty to all tests that rely on the affected Characteristic for one round, and
+
+@@ 9 par
+Absorb
+
+@@ 10 centro
+grants the caster a bonus to tests using the same Characteristic for one
+
+@@ 11 par
+[Characteristic]
+
+@@ 12 par
+round. If this spell is affected by a Reflect spell or effect, it has no net effect. Affected target takes [die] magic damage. Caster regenerates HP equal to half (round up) of the damage dealt (after reduction). If this spell is affected by a Reflect spell or effect, it has no net effect.
+
+@@ 13 par
+Absorb Life
+
+@@ 14 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target must make a Willpower test or lose [die] magicka. Caster regenerates MP equal to the magicka lost. If this spell is affected by a Reflect spell or effect, it has no net effect.
+
+@@ 15 par
+Absorb Magicka
+
+@@ 16 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target gains the ability to see objects/effects of the chosen
+
+@@ 17 par
+Detect [type]
+
+@@ 18 par
+[type] within 10 x SL meters as a faint, shimmering outline even in the dark and through objects, even if blind, for 1 minute. Removes all magical effects of SL level (either potion, spell, or enchant
+
+@@ 19 par
+Dispel
+
+@@ 20 par
+level) or lower from the affected target. Constant enchantments reactivate after 1d4 rounds. Affected target gains the Incorporeal trait for 1 round.
+
+@@ 21 par
+Ethereal Form
+
+@@ 22 par
+*Note: This effect always counts as being Spell Level 5.* Places an invisible, magic mark at the affected target’s current location. The amount of marks a character can keep track of is equal to their Intelligence Bonus.
+
+@@ 23 par
+Mark
+
+@@ 24 par
+*Note: This effect always counts as being Spell Level 2, and can only be used with the Self form.* Instantly transports willing affected target to the location of one of the caster’s magic marks placed with the Mark spell. Cannot be used to
+
+@@ 25 par
+Recall
+
+@@ 26 centro
+travel between planes.
+
+@@ 27 par
+*Note: This effect always counts as being Spell Level 3.* Any time affected target would be hit by a spell (after any defense, but
+
+@@ 28 par
+Reflect
+
+@@ 29 par
+before resolving effects), roll a d10. If the result is a roll of SL or lower, instead resolve the spell against its original caster. Lasts for 1 round.
+
+@@ 30 par
+Affected target within 50m has their soul magically tethered to an appropriate empty soul gem (only black soul gems can hold the souls of men, mer, and the beast races) of the caster’s choice within 1m of
+
+@@ 31 par
+Soul Trap
+
+@@ 32 par
+the caster. If the target dies within 1 minute, then their soul is trapped within the gem and it gains soul energy equal to the size of their soul.
+
+@@ 33 centro
+*Note: This effect always counts as being Spell Level 2.*
+
+@@ 34 par
+Spell Absorption
+
+@@ 35 centro
+Affected target gains the Spell Absorption (SL) trait for 1 round.
+
+@@ 36 centro
+Upkeep
+
+@@ 37 centro
+8 x SL
+
+@@ 38 centro
+Overload (+WB to Dmg),
+
+@@ 39 centro
+3 x SL
+
+@@ 40 centro
+Attack
+
+@@ 41 centro
+3 x SL
+
+@@ 42 centro
+[Life, Magic, Undead, (other)],
+
+@@ 43 centro
+5 x SL
+
+@@ 44 centro
+Upkeep, Potion, Instant
+
+@@ 45 centro
+Potion
+
+@@ 46 centro
+4 x SL
+
+@@ 47 centro
+Upkeep, Potion
+
+@@ 48 centro
+Potion, Instant
+
+@@ 49 centro
+Potion, Instant
+
+@@ 50 centro
+Upkeep, Potion, Instant
+
+@@ 51 centro
+3 x SL
+
+@@ 52 centro
+Upkeep

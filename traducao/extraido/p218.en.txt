@@ -1,0 +1,59 @@
+@@ 1 titulo
+Thu’um Rituals
+
+@@ 2 par
+The Thu’um is an ancient art, having seen many aspects rise and fall through the ages. While the Words of Power are the most well known advantages of the Thu’um, the Nords have discovered many ways to impose their will upon the world with their Voice.
+
+@@ 3 par
+Listed below is a ritual, detailing how the ancient Tongues could channel their Voice in a manner that has mostly become lost to time.
+
+@@ 4 titulo
+The Knotted Tongue (GRON SIK)
+
+@@ 5 par
+*In the ages of old, Tongues would rip out the tongue of their greatest enemies, weave them into rope and imbue them with Speech. This would result in a sinewy rope, known as a “Gron-Sik”, meaning ‘to bind words’, that would contain a part of the Tongue’s own breath, giving it the power to Speak. Breathing life into the rope would give it strength, and the Tongue would tie knots on it to contain the breath within, unbinding a knot to unleash a part of its power. But breathing life into the rope was costly, requiring a part of the Tongue’s breath in order to stay alive.*
+
+@@ 6 par
+The ritual allows the Tongue to imbue a ritually prepared rope of their enemies tongues with a part of their power, allowing them limited use of their Voice, even if otherwise prevented from doing so, like being on the brink of exhaustion or somehow robbed of the ability to speak.
+
+@@ 7 par
+Creating the Rope itself requires no test, but the creator must have the tongues of three powerful and worthy foes, fresh Heartwood from a Spriggan (Extremely Rare Restoration ingredient) for smoking the meat, drying it out while giving it life, and Ice Wraith Essence (Very Rare Restoration / Destruction ingredient) to preserve it from rot.
+
+@@ 8 par
+With the rope created, it must next imbued with one or more words of power from a single non-Legendary shout that the Tongue knows. Choose the desired Word(s) of the Shout and perform the appropriate Thu’um test as if using that shout, but with an added -10 penalty to each word beyond the first. If the test is successful, the raconic runes representing the word(s) of the shout appear on the length of rope, indicating that the ritual was a success. Regardless of the result of the test, all ritual ingredients are consumed except for the tongue itself.
+
+@@ 9 par
+The character then fills out the profile of the Gron-Sik by writing down the following information:
+
+@@ 10 item
+The chosen name for the Gron-Sik (Usually Gron-Sik of ‘shout name’).
+
+@@ 11 item
+The word(s) of the chosen shout imbued in the Gron-Sik.
+
+@@ 12 item
+The amount of DoS scored in the Imbuement, henceforth known as Binding Strength.
+
+@@ 13 item
+The word “Ties” and a blank space in which to note a number.
+
+@@ 14 par
+The Gron-Sik can be activated with the Cast Magic action, spending one if its Ties to power all words of the shout, which automatically counts as having succeeded with a number of DoS equal to its Binding Strength. If a shout requires an Opposed Roll, use the wielders Willpower Bonus.
+
+@@ 15 par
+To power the Gron-Sik, the Tongue must give it a Stamina Point for each Tie desired. This can be done as part of a Long Rest, but as long as the Stamina Points are Tied to the Gron-Sik, it cannot be recovered by any means, neither ordinary or magical.
+
+@@ 16 titulo
+Example
+
+@@ 17 par
+Gron-Sik of Fire Breath (Yol; Binding Strength 2; Ties [2])
+
+@@ 18 par
+The above is a tongue rope that can be activated two times before needing to be recharged, that when used performs the word Yol, the first word of Fire Breath, with 2 automatic DoS.
+
+@@ 19 titulo
+Whose Tongues are Worthy?
+
+@@ 20 par
+What makes a worthy foe is subjective. The best course of action is simply to ask the GM if an opponent would be considered a worthy foe for the purpose of making a Gron-Sik, but as a general rule of Thu’um, a worthy foe is a challenging opponent, often one that has served as a minor antagonist or worse, such as the lieutenants of an enemy army, great monsters such as giants or goblin kings, or most potently: other Tongues.

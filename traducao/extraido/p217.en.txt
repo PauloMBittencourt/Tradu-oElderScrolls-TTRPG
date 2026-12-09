@@ -1,0 +1,203 @@
+@@ 1 celula
+**Char**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiencies**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+Str
+
+@@ 8 celula
+HP
+
+@@ 9 celula
+Combat
+
+@@ 10 celula
+End
+
+@@ 11 celula
+WT
+
+@@ 12 celula
+Magic
+
+@@ 13 celula
+Ag
+
+@@ 14 celula
+MP
+
+@@ 15 celula
+Evade
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+SP
+
+@@ 18 celula
+Observe
+
+@@ 19 celula
+Wp
+
+@@ 20 celula
+IR
+
+@@ 21 celula
+Stealth
+
+@@ 22 celula
+Prc
+
+@@ 23 celula
+AP
+
+@@ 24 celula
+Knowledge
+
+@@ 25 celula
+Prs
+
+@@ 26 celula
+Speed
+
+@@ 27 celula
+13m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Luck
+
+@@ 30 celula
+Size
+
+@@ 31 celula
+Med
+
+@@ 32 celula
+Physical
+
+@@ 33 titulo
+Heroes of Sovngarde
+
+@@ 34 par
+*The heroes of Sovngarde, ancient warrior spirits from the past, can be commanded back to Mundus.* **Hero of Sovngarde, Spirit, Major Solo, 1500 Black Soul**
+
+@@ 35 titulo
+Weapons and Armor
+
+@@ 36 par
+May have one of:
+
+@@ 37 item
+**Ancient Nordic War Axe:** 1d8 Splitting; UW, 2m.
+
+@@ 38 item
+**Ancient Nordic Broadsword:** 1d8 Slashing, 2m.
+
+@@ 39 item
+**Ancient Nordic Longbow:** 1d8, Reload (2), UW, 10/250/350m. [Includes 24 arrows].
+
+@@ 40 item
+**Ancient Nordic Greataxe (2H):** 1d12 Splitting, UW, Shield Splitter, Concussive, 3m. May have any of:
+
+@@ 41 item
+**Partial Ancient Nordic Armour:** AR 3; 1 Frost, Med.
+
+@@ 42 item
+**Full Ancient Nordic Armour:** AR 4; 1 frost, Med.
+
+@@ 43 item
+**Ancient Nordic Shield:** BR 9; (5) 6 vs frost, Med.
+
+@@ 44 titulo
+Special Abilities
+
+@@ 45 item
+**Power Attack (1-3 SP, spend after initial roll):** Add an amount of damage to a melee or ranged attack equal to twice the stamina points spent to a maximum of 3 for +6 damage.
+
+@@ 46 item
+**Power Draw (1 SP):** The Hero of Sovngarde can reduce the reload time of their next shot by 1.
+
+@@ 47 item
+**Dragon Tongue (1 SP):** The Hero of Sovngarde can use a Primary Action to Shout. The Hero knows the first two words of one of the shouts below:
+
+@@ 48 item
+**{Battle Fury (-10 Magic Test)}** All Allies within 25 meters of the Hero of Sovngarde, and the Hero himself, receives a +10 modifier to Combat Style skill tests for four rounds.
+
+@@ 49 item
+**{Fire Breath (-10 Magic Test)}** The Hero breathes fire and flame, dealing 2d8 fire damage to all targets within a 10m cone. Counts as a ranged, area of effect attack
+
+@@ 50 item
+**{Unrelenting Force (-10 Magic Test)}** The Hero shouts with great force, Dazing and knocking prone all targets within a 3m wide, 15m long beam for two rounds. Counts as a ranged, area of effect attack for the purposes of evasion. Counts as as a ranged, area of effect attack.
+
+@@ 51 titulo
+Traits
+
+@@ 52 item
+**From Beyond:** Immune to the effects of disease, fear, toxins, and mind affecting magic.
+
+@@ 53 item
+**Resistance (Frost, 3)**
+
+@@ 54 item
+**Undead:** Does not breathe or eat, immune to disease, poison, non-severed wounds, aging, fatigue, dazed, deaf, and organ damage.
+
+@@ 55 titulo
+Variant: Mage of Sovngarde
+
+@@ 56 item
+**Power Well (20)**
+
+@@ 57 item
+**Spellcaster:** Does not wear armor and knows the following spells:
+
+@@ 58 item
+**Frost 4 (1d10) Ball 3m (10 MP)**
+
+@@ 59 item
+**Frost 3 (1d8) Storm 10m (11 MP)**
+
+@@ 60 item
+**Frost 2 (1d6) Bolt (3 MP)**
+
+@@ 61 item
+**Ward 3 (8) Self (8 MP)**
+
+@@ 62 item
+**Ward 2 (7) Self (5 MP)**
+
+@@ 63 titulo
+Variant: Greater Hero of Sovngarde
+
+@@ 64 par
+Uses either the Hero or the Mage of Sovngarde as a base. Knows all three shouts and they cost 0 SP to use.
+
+@@ 65 item
+**Battle-Born:** Has Combat 90 and Magic 90
+
+@@ 66 item
+**Hardy:** 30 HP, WT 16, SB 6
+
+@@ 67 titulo
+Variant: Legendary Hero of Sovngarde
+
+@@ 68 par
+It is recommended that players collaborate with their GM to develop their own personal Legendary Hero. Both player and GM should work together to design an appropriate hero from the ground up. It’s suggested to make them like a PC, with the roughly the same XP total as the Tongue who commands them.

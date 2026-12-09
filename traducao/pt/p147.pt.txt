@@ -1,0 +1,41 @@
+@@ 1 titulo
+Rituais
+
+@@ 2 par
+A magia ritual combina elementos da conjuração de feitiços, do encantamento e da alquimia em processos prolongados, que exigem preparo e podem produzir efeitos muito poderosos.
+
+@@ 3 par
+Rituais exigem uma fonte de magicka para pagar o custo e um período de preparação. Seu objetivo é ampliar o poder da fonte escolhida. Como o personagem canaliza muita energia, um erro sempre pode ser perigoso.
+
+@@ 4 par
+Cada ritual tem etapas próprias e efeitos mágicos únicos. São formas obscuras de magia, conhecidas por poucos. É preciso aprender cada um separadamente, com seus procedimentos, custos e penalidades por falha.
+
+@@ 5 par
+Como são magias obscuras e especializadas, o Mestre deve limitar quem pode aprendê-las. **Aprender um ritual custa 25 XP e exige uma fonte de aprendizado, como livro ou professor.** Nem todo personagem deve poder aprender qualquer ritual (a critério do Mestre). Os exemplos abaixo são apenas alguns dos existentes; jogadores e Mestre podem criar outros juntos.
+
+@@ 6 titulo
+Conjuração Ritual
+
+@@ 7 par
+Por meio de um ritual, é possível usar fontes alternativas de magicka para alimentar um feitiço particularmente caro.
+
+@@ 8 titulo
+Fonte de Magicka e Foco Ritual
+
+@@ 9 par
+Escolha uma fonte de magicka: reservas próprias, uma unidade de ingredientes alquímicos, uma gema da alma preenchida ou qualquer combinação dessas fontes, em qualquer quantidade. Se vários personagens cooperarem, podem somar suas reservas de magicka para pagar o custo do feitiço.
+
+@@ 10 par
+Cada ritual exige também um foco: um item que concentra e amplia as forças mágicas envolvidas. O Mestre define sua natureza, podendo deixar a escolha a quem executa o ritual. O item deve combinar com o tema do ritual. Pode ser desde um coração humano até uma tatuagem elaborada no corpo do personagem. O limite é a imaginação do grupo.
+
+@@ 11 titulo
+Resolver o Ritual
+
+@@ 12 par
+Pague o custo de magicka com a fonte escolhida. Se forem as reservas do personagem, subtraia como faria para um feitiço. Se for uma gema da alma, subtraia da energia da alma e destrua a gema. Se forem ingredientes alquímicos, subtraia do conjunto de ingredientes e destrua-os.
+
+@@ 13 par
+Se o custo reduzir a magicka da fonte a menos de zero, a conjuração falha automaticamente. Se o personagem passar no teste de conjuração, resolva o feitiço normalmente.
+
+@@ 14 par
+Se falhar no teste, o feitiço não é lançado e o ritual produz uma reação adversa. Role na tabela de reação adversa da escola do feitiço e some 1 ao resultado para cada grau de falha. Veja Contratempos Mágicos (página 156).

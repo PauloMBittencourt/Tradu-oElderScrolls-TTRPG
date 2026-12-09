@@ -1,0 +1,74 @@
+@@ 1 titulo
+Referência para Criar Feitiços
+
+@@ 2 par
+Estas referências ajudam jogadores a criar feitiços próprios. Veja Feitiços Não Convencionais (p. 145) para mais detalhes.
+
+@@ 3 titulo
+Atributos de Feitiços
+
+@@ 4 par
+Muitos feitiços trazem atributos no perfil que alteram ou esclarecem suas regras. Eles valem para todos os tipos de feitiço e são reunidos aqui por conveniência:
+
+@@ 5 item
+**Ataque:** usar o efeito conta para o limite de ataques por rodada e exige Ação Primária de Conjurar Magia.
+
+@@ 6 item
+**Instantâneo:** pode ser conjurado com Ação Secundária no próprio turno ou como Reação fora dele.
+
+@@ 7 item
+**Poção:** permite criar uma poção com este efeito.
+
+@@ 8 item
+**Toxina:** permite criar uma toxina com este efeito.
+
+@@ 9 item
+**Manutenção:** quando termina, o conjurador pode, como Ação Livre, renovar o efeito e a duração pagando o custo original, desde que os requisitos como alcance ainda sejam cumpridos. Repita testes e rolagens exigidos, exceto o teste de conjuração, nos alvos originais. Sem duração indicada, só pode manter se não conjurou outro feitiço desde então. Se tiver Ataque, a manutenção conta para o limite de ataques por rodada.
+
+@@ 10 item
+**Sobrecarga:** se não restringir o feitiço, o conjurador ganha o efeito adicional indicado.
+
+@@ 11 item
+**Reforço:** por padrão, não concede efeito adicional. Com os talentos Guarda do Mago e Defensor Arcano, o personagem recebe bônus no efeito se não restringir o feitiço.
+
+@@ 12 item
+**À distância (alcance):** afeta alvo dentro do alcance indicado.
+
+@@ 13 item
+**Corpo a corpo (alcance):** conta como feitiço corpo a corpo no alcance indicado e não provoca Ataques de Oportunidade.
+
+@@ 14 item
+**Direto:** tem um ou mais alvos; não pode causar dano nem ser defendido por meios comuns.
+
+@@ 15 item
+**Área (alcance, forma):** conta como efeito à distância em área da forma e raio indicados.
+
+@@ 16 item
+**Bloqueio Mental (X):** reduz o máximo de PA do conjurador em X, até zero.
+
+@@ 17 item
+**[Variação]:** cada item indicado corresponde a uma versão distinta, que deve ser aprendida separadamente.
+
+@@ 18 titulo
+Formas de Feitiço
+
+@@ 19 par
+Uma {Forma} determina a “geometria” do feitiço. Alguns cobrem grandes áreas, como a Bola de Fogo; outros afetam apenas o conjurador, como Pessoal. Em geral, há custo básico e um parâmetro Z para o tamanho. **Muitas formas também concedem atributos ao feitiço final.**
+
+@@ 20 titulo
+Pessoal
+
+@@ 21 par
+**Poção; custo:** 1. Afeta o conjurador.
+
+@@ 22 titulo
+Toque
+
+@@ 23 par
+**À distância (1 m); custo:** 1. Afeta um alvo a até 1 m.
+
+@@ 24 titulo
+Projétil
+
+@@ 25 par
+**À distância (100 m); custo:** 2. Afeta um alvo a até 100 m.

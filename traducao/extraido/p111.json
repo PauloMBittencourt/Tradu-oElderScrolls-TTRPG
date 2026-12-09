@@ -1,0 +1,1003 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.72079849243164,
+    190.25987243652344,
+    88.60079193115234,
+    202.26988220214844
+   ]
+  ],
+  "en": "**Levels**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    118.39510345458984,
+    190.25987243652344,
+    145.4051055908203,
+    202.26988220214844
+   ]
+  ],
+  "en": "**Effects**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    53.001800537109375,
+    205.6841278076172,
+    100.11180114746094,
+    218.3941192626953
+   ]
+  ],
+  "en": "Fatigued (1)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    115.65390014648438,
+    205.6841278076172,
+    203.06393432617188,
+    218.3941192626953
+   ]
+  ],
+  "en": "-10 penalty to all tests.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    49.77690124511719,
+    220.9340057373047,
+    103.43690490722656,
+    233.6439971923828
+   ]
+  ],
+  "en": "Exhausted (2)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    115.65390014648438,
+    220.9340057373047,
+    203.06393432617188,
+    233.6439971923828
+   ]
+  ],
+  "en": "-20 penalty to all tests.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    53.70800018310547,
+    236.1840057373047,
+    99.51799011230469,
+    248.8939971923828
+   ]
+  ],
+  "en": "Drained (3)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    115.65390014648438,
+    236.1840057373047,
+    200.56393432617188,
+    248.8939971923828
+   ]
+  ],
+  "en": "-30 penalty to all tests",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    44.84389877319336,
+    251.4338836669922,
+    108.21389770507812,
+    264.1438903808594
+   ]
+  ],
+  "en": "Unconscious (4)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    118.16850280761719,
+    251.4338836669922,
+    226.85848999023438,
+    264.1438903808594
+   ]
+  ],
+  "en": "Characters falls unconscious",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    118.16850280761719,
+    266.6838684082031,
+    173.37852478027344,
+    279.3938903808594
+   ]
+  ],
+  "en": "Character dies",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    56.391998291015625,
+    84.0028076171875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Entangled",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.8052673339844,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    240.66818237304688,
+    96.89399719238281
+   ]
+  ],
+  "en": "The character makes all Combat Style tests with a -20 penalty and their movement speed is halved (round up).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    108.39199829101562,
+    77.27080535888672,
+    122.38400268554688
+   ]
+  ],
+  "en": "Fatigued",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    121.91300201416016,
+    299.3130798339844,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    299.3855895996094,
+    148.8939971923828
+   ],
+   [
+    36.0077018737793,
+    147.91299438476562,
+    299.1716613769531,
+    161.8939971923828
+   ],
+   [
+    36.277198791503906,
+    160.91299438476562,
+    247.37596130371094,
+    174.8939971923828
+   ]
+  ],
+  "en": "When a chracter gains a level of fatigue, they acquire the Fatigued condition. If they gain additional levels of fatigue, the effects worsen. Fatigue is most typically gained when a character falls below 0 SP or spends/loses SP when they are at 0.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    136.50570678710938,
+    175.00999450683594,
+    196.0256805419922,
+    187.02000427246094
+   ]
+  ],
+  "en": "**Fatigue Effects**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    290.39208984375,
+    76.93480682373047,
+    304.38409423828125
+   ]
+  ],
+  "en": "Frenzied",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    303.9130859375,
+    299.47845458984375,
+    317.89410400390625
+   ],
+   [
+    36.45539855957031,
+    316.9130859375,
+    183.44618225097656,
+    330.89410400390625
+   ]
+  ],
+  "en": "The character is flung into an uncontrollable rage. Frenzied characters gain the following rules:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    329.9130859375,
+    299.2983093261719,
+    343.89410400390625
+   ],
+   [
+    55.122100830078125,
+    342.9130859375,
+    298.64141845703125,
+    356.89410400390625
+   ]
+  ],
+  "en": "Must attempt to attack the nearest person or creature in melee combat each Turn if able, using only All Out Attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    355.9130859375,
+    299.7339782714844,
+    369.89410400390625
+   ],
+   [
+    55.122100830078125,
+    368.9130859375,
+    299.8223876953125,
+    382.89410400390625
+   ],
+   [
+    55.31129837036133,
+    381.9130859375,
+    158.49130249023438,
+    395.89410400390625
+   ]
+  ],
+  "en": "If not within range of a potential target, the character must move toward the nearest potential target. They may not attempt to flee the fight.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    394.9130859375,
+    187.9349822998047,
+    408.89410400390625
+   ]
+  ],
+  "en": "Increase WT by 3 and SB by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    422.0101013183594,
+    215.23269653320312,
+    434.02008056640625
+   ],
+   [
+    53.97249984741211,
+    434.830078125,
+    272.3195495605469,
+    447.54010009765625
+   ],
+   [
+    54.276100158691406,
+    447.830078125,
+    195.1051483154297,
+    460.54010009765625
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds, disregard the WT increase in this bullet point.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    472.9130859375,
+    299.7891540527344,
+    486.89410400390625
+   ],
+   [
+    55.31129837036133,
+    485.9130859375,
+    219.7381591796875,
+    499.89410400390625
+   ]
+  ],
+  "en": "Suffer a -20 penalty to all skill tests based on anything except Strength, Agility, or Endurance.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    498.9130859375,
+    289.661865234375,
+    512.8941040039062
+   ]
+  ],
+  "en": "Gain an extra SP, which can exceed their SP maximum.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    511.9131164550781,
+    299.2197265625,
+    525.8941040039062
+   ],
+   [
+    55.101200103759766,
+    524.9131469726562,
+    148.1392059326172,
+    538.8941040039062
+   ]
+  ],
+  "en": "Immune to the effects of the stunned condition, fear, and passive wound effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    550.9131469726562,
+    300.01055908203125,
+    564.8941040039062
+   ],
+   [
+    36.299198150634766,
+    563.9131469726562,
+    299.4441833496094,
+    577.8941040039062
+   ],
+   [
+    36.466400146484375,
+    576.9131469726562,
+    299.45849609375,
+    590.8941040039062
+   ],
+   [
+    36.466400146484375,
+    589.9131469726562,
+    299.3020324707031,
+    603.8941040039062
+   ],
+   [
+    36.24420166015625,
+    602.9131469726562,
+    96.4142074584961,
+    616.8941040039062
+   ]
+  ],
+  "en": "Once the encounter has ended, the character snaps out of their frenzied state and loses 2 SP (this cannot kill them). The character can also test Willpower at a -20 as a Secondary Action during combat to attempt to snap out of frenzy, which ends the condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    628.3921508789062,
+    71.24870300292969,
+    642.3840942382812
+   ]
+  ],
+  "en": "Hidden",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    641.9131469726562,
+    301.2859802246094,
+    655.8941040039062
+   ],
+   [
+    36.11220169067383,
+    654.9131469726562,
+    299.1476745605469,
+    668.8941040039062
+   ],
+   [
+    36.222198486328125,
+    667.9131469726562,
+    301.56304931640625,
+    681.8941040039062
+   ],
+   [
+    36.466400146484375,
+    680.9131469726562,
+    299.3297119140625,
+    694.8941040039062
+   ],
+   [
+    36.24420166015625,
+    693.9131469726562,
+    299.52496337890625,
+    707.8941040039062
+   ],
+   [
+    36.45539855957031,
+    706.9131469726562,
+    298.6528625488281,
+    720.8941040039062
+   ]
+  ],
+  "en": "The character is hidden from enemies and moving stealthily. Characters must spend 2 meters of their movement for the round for each 1 meter that they actually move while hidden, and they cannot Dash. Enemies cannot attempt to defend themselves against the attacks of hidden characters, but attacking causes a character to lose this condition immediately afterwards.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    56.913002014160156,
+    578.4132690429688,
+    70.89399719238281
+   ],
+   [
+    315.4554138183594,
+    69.91300201416016,
+    578.605712890625,
+    83.89399719238281
+   ],
+   [
+    315.2771911621094,
+    82.91300201416016,
+    580.4203491210938,
+    96.89399719238281
+   ],
+   [
+    315.0902099609375,
+    95.91300201416016,
+    578.8310546875,
+    109.89399719238281
+   ],
+   [
+    315.2221984863281,
+    108.91300201416016,
+    577.7347412109375,
+    122.89399719238281
+   ]
+  ],
+  "en": "If a hidden character would enter line of sight of at least one character from whom they have not previously hidden, they must make a Stealth test opposed by that character’s Observe. On success, or if they achieve more degrees of success, they remain hidden. Otherwise that character becomes aware of them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    134.39199829101562,
+    373.2994384765625,
+    148.38400268554688
+   ]
+  ],
+  "en": "Immobilized",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    147.91299438476562,
+    578.1969604492188,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    508.6759338378906,
+    174.8939971923828
+   ]
+  ],
+  "en": "Immobilized characters cannot move. They may still attack and take other actions and can defend themselves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    186.39199829101562,
+    353.7046813964844,
+    200.38400268554688
+   ]
+  ],
+  "en": "Invisible",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    199.91299438476562,
+    578.81689453125,
+    213.8939971923828
+   ],
+   [
+    315.2221984863281,
+    212.91299438476562,
+    578.0551147460938,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.119140625,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    489.6382751464844,
+    252.8939971923828
+   ]
+  ],
+  "en": "Invisible characters cannot be seen. Characters fail all sight related tests related to spotting the Invisible character and attack them at a -30 penalty, assuming they can guess where the character might be in the first place.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    264.3919982910156,
+    386.58355712890625,
+    278.3840026855469
+   ]
+  ],
+  "en": "Lost Body Part",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    277.9129943847656,
+    578.2064208984375,
+    291.8940124511719
+   ],
+   [
+    315.2771911621094,
+    290.9129943847656,
+    578.5052490234375,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.1574096679688,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.1719360351562,
+    330.8940124511719
+   ],
+   [
+    315.4554138183594,
+    329.9129943847656,
+    578.377685546875,
+    343.8940124511719
+   ],
+   [
+    315.2771911621094,
+    342.9129943847656,
+    578.253173828125,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    455.2972412109375,
+    369.8940124511719
+   ]
+  ],
+  "en": "The character loses a part of their body. A character can have multiple instances of this condition at once, each affecting a different body part. If an attack would hit a body part that has been entirely lost, the attack hits the body location instead. This condition applies additional penalties that vary based on the body part. In the case of the head, there is a choice between an ear or an eye (GM’s decision).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0098876953125,
+    382.1109924316406,
+    352.7288818359375,
+    395.3219909667969
+   ],
+   [
+    313.95831298828125,
+    394.9129943847656,
+    578.9526977539062,
+    408.8940124511719
+   ],
+   [
+    315.2673034667969,
+    407.9129943847656,
+    541.4472045898438,
+    421.8940124511719
+   ]
+  ],
+  "en": "**Lost Ear** The character has had their ear removed or destroyed and their hearing damaged. They suffer the following penalties:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    420.9129943847656,
+    575.5140991210938,
+    434.8940124511719
+   ]
+  ],
+  "en": "All tests that rely on hearing are made with a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    433.9129943847656,
+    578.3804931640625,
+    447.8940124511719
+   ],
+   [
+    334.3113098144531,
+    446.9129943847656,
+    418.1302185058594,
+    460.8940124511719
+   ]
+  ],
+  "en": "If both ears are lost, the character gains the deafened condition permanently.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0098876953125,
+    473.1109924316406,
+    352.76190185546875,
+    486.3219909667969
+   ],
+   [
+    313.95831298828125,
+    485.9129943847656,
+    578.2159423828125,
+    499.8940124511719
+   ],
+   [
+    315.24420166015625,
+    498.9129943847656,
+    413.8262634277344,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Lost Eye** The character has had their eye removed or destroyed and suffers the following penalties:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    564.2171020507812,
+    525.8939819335938
+   ]
+  ],
+  "en": "All tests that rely on sight are made with a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    524.9130249023438,
+    578.3805541992188,
+    538.8939819335938
+   ],
+   [
+    334.3113098144531,
+    537.9130249023438,
+    418.1302185058594,
+    551.8939819335938
+   ]
+  ],
+  "en": "If both eyes are lost, the character gains the blinded condition permanently.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0098876953125,
+    564.1110229492188,
+    377.8419189453125,
+    577.322021484375
+   ],
+   [
+    313.95831298828125,
+    576.9130249023438,
+    578.3186645507812,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    539.1272583007812,
+    603.8939819335938
+   ]
+  ],
+  "en": "**Lost Foot/Leg** The character has had their leg severed somewhere between the ankle and the hip and suffers the following penalties.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    602.9130249023438,
+    504.7519226074219,
+    616.8939819335938
+   ]
+  ],
+  "en": "Gain the slowed condition permanently.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    615.9130249023438,
+    577.7891845703125,
+    629.8939819335938
+   ],
+   [
+    331.3555908203125,
+    628.9130249023438,
+    381.50347900390625,
+    642.8939819335938
+   ]
+  ],
+  "en": "All tests that rely on the use of two legs are made with a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 44
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    641.9130249023438,
+    578.3805541992188,
+    655.8939819335938
+   ],
+   [
+    334.1221008300781,
+    654.9130249023438,
+    577.5296630859375,
+    668.8939819335938
+   ]
+  ],
+  "en": "If both legs are lost, gain the Immobilized condition permanently and fail any tests that rely entirely on movement.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 45
+ }
+]

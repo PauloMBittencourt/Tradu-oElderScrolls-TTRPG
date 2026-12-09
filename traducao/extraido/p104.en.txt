@@ -1,0 +1,122 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Damage**
+
+@@ 3 celula
+**Range**
+
+@@ 4 celula
+Tiny
+
+@@ 5 celula
+1d4
+
+@@ 6 celula
+1m (gain Small quality)
+
+@@ 7 celula
+Small
+
+@@ 8 celula
+1d6
+
+@@ 9 celula
+1m
+
+@@ 10 celula
+Medium
+
+@@ 11 celula
+1d8
+
+@@ 12 celula
+2m
+
+@@ 13 celula
+Large
+
+@@ 14 celula
+1d10
+
+@@ 15 celula
+3m
+
+@@ 16 celula
+Huge
+
+@@ 17 celula
+1d12
+
+@@ 18 celula
+4m
+
+@@ 19 celula
+**Type**
+
+@@ 20 celula
+**Damage**
+
+@@ 21 celula
+**Range**
+
+@@ 22 celula
+Punches/Kicks
+
+@@ 23 celula
+1d4
+
+@@ 24 celula
+1m
+
+@@ 25 celula
+Claws
+
+@@ 26 celula
+1d4; Slashing
+
+@@ 27 celula
+1m
+
+@@ 28 titulo
+Improvised Weaponry
+
+@@ 29 par
+In certain cases a character might find themselves forced to fight using improvised weaponry. Attacks with improvised weapons suffer the usual -20 untrained penalty unless the character’s Combat Style includes improvised weapons. The table below provides a set of guidelines for the GM.
+
+@@ 30 centro
+**Improvised Weaponry Guidelines**
+
+@@ 31 par
+The GM should feel free to give certain improvised weapons appropriate weapon qualities based on the type of object.
+
+@@ 32 titulo
+Unarmed Combat
+
+@@ 33 par
+Unarmed combat is when a character fights using their natural weapons. Characters are always capable of attempting to fight in this manner, even if they do not have unarmed combat as part of their Combat Style. Characters attempt a Combat Style test using Strength or Agility with the standard -20 penalty for using an untrained skill, if applicable.
+
+@@ 34 par
+A character’s natural weapons use the profile specified below unless the character has the Natural Weapons (*) trait (which overrides the default profile). If a character has a Combat Style that includes unarmed combat, that skill can be used for attacks with the character’s natural weapons. Natural weapons ignore rules regarding one, two, or hand and a half weapons, and cannot be disarmed. Natural Weapons cannot be enchanted.
+
+@@ 35 centro
+**Default Natural Weapon Profiles**
+
+@@ 36 par
+**Parrying/Counter-Attacking while Unarmed** If an unarmed combatant is facing an opponent with a weapon with a **longer** range and they are within their own engagement range, then they can attempt to parry that weapon’s attacks or Counter-Attack. Otherewise melee attacks cannot be parried or countered by unarmed characters.
+
+@@ 37 par
+**Grappling** In place of making a normal attack a character can choose to attempt to grapple their opponent. This requires a Combat Style test (the style must include unarmed combat) opposed against either a Combat Style (with unarmed), Athletics, or Evade test. On success, the target gains the restrained condition. The target may attempt to escape by using the resist action. On success they break free.
+
+@@ 38 par
+Characters suffer a -30 penalty when attempting to grapple characters of larger size than them, and they cannot grapple characters of two or more sizes larger. While they have an opponent restrained, the character may not move but may take the following actions (each is a primary action that costs 1 AP):
+
+@@ 39 item
+**Takedown:** The character may render their victim, and themself, prone. They suffer no prone penalties in relation to any tests made against their target.
+
+@@ 40 item
+**Move:** The character may move themself and their victim a number of meters up to their Strength bonus in any direction.
+
+@@ 41 item
+**Attack:** The character may make a normal attack against their restrained victim, who cannot defend themself. They must use a weapon with a 1m range or less. If the target is both prone and restrained and the character is armed, this can be a coup de grâce. If the character is unarmed, then they can choose to instead cause the target to lose 1 Stamina point.

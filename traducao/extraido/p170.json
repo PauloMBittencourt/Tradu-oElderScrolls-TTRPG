@@ -1,0 +1,706 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.143001556396484,
+    54.00001525878906,
+    110.99870300292969,
+    76.86001586914062
+   ]
+  ],
+  "en": "Weapons",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    95.91300201416016,
+    299.1839599609375,
+    109.89399719238281
+   ],
+   [
+    36.299198150634766,
+    108.91300201416016,
+    298.97552490234375,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    299.3375244140625,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    299.26171875,
+    148.8939971923828
+   ],
+   [
+    34.99020004272461,
+    147.91299438476562,
+    299.92413330078125,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    118.34711456298828,
+    174.8939971923828
+   ]
+  ],
+  "en": "Conflict and danger are constants in Tamriel, and it is wise for adventurers to arm themselves. Weapons in UESRPG are divided in a number of different ways. First, there are two classes of weapons: melee and ranged. All weapons are defined by a {Weapon Profile}, which contains all the information necessary to use the weapon.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.514400482177734,
+    182.93600463867188,
+    152.10479736328125,
+    201.2239990234375
+   ]
+  ],
+  "en": "Weapon Qualities",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    199.91299438476562,
+    299.948974609375,
+    213.8939971923828
+   ],
+   [
+    36.0901985168457,
+    212.91299438476562,
+    299.8983154296875,
+    226.8939971923828
+   ],
+   [
+    36.0077018737793,
+    225.91299438476562,
+    144.5666961669922,
+    239.8939971923828
+   ]
+  ],
+  "en": "Many weapons possess special rules, known as {Weapon} {Qualities}, that represent factors that set them apart from other weapons in some fashion.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    32.88589859008789,
+    251.39199829101562,
+    110.909912109375,
+    265.3840026855469
+   ]
+  ],
+  "en": "“The Big Three”",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    264.9129943847656,
+    299.84002685546875,
+    278.8940124511719
+   ],
+   [
+    36.0077018737793,
+    277.9129943847656,
+    299.8141784667969,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    299.67669677734375,
+    304.8940124511719
+   ],
+   [
+    36.0077018737793,
+    303.9129943847656,
+    110.8176040649414,
+    317.8940124511719
+   ]
+  ],
+  "en": "Below are the three most important weapon qualities. Most weapons posses one of these qualities, which are critical to their identity. Their effects can stack on instances of themselves or with one another.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    330.1109924316406,
+    95.67720031738281,
+    343.3219909667969
+   ],
+   [
+    34.99020004272461,
+    342.9129943847656,
+    299.8088684082031,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    301.70635986328125,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.42803955078125,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    178.99339294433594,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Crushing (X)** Weapons with this quality can crush metal and bone alike. They deal bonus damage equal to the wielder’s Strength bonus (or X, if another value is given), capped at the AR of the hit location or BR of a shield used to block it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    408.1109924316406,
+    92.95690155029297,
+    421.3219909667969
+   ],
+   [
+    34.99020004272461,
+    420.9129943847656,
+    299.5893249511719,
+    434.8940124511719
+   ],
+   [
+    36.277198791503906,
+    433.9129943847656,
+    299.07769775390625,
+    447.8940124511719
+   ],
+   [
+    36.145198822021484,
+    446.9129943847656,
+    298.9861755371094,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    287.0848388671875,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Splitting (X)** Weapons with this quality can deal savage wounds when properly brought to bear. They deal bonus damage equal to the wielder’s Strength bonus (or X, if another value is given), but only if the initial damage result causes the target to lose 1 or more HP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    486.1109924316406,
+    91.62590026855469,
+    499.3219909667969
+   ],
+   [
+    34.99020004272461,
+    498.9129943847656,
+    298.9517822265625,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.806396484375,
+    525.8939819335938
+   ],
+   [
+    35.832801818847656,
+    524.9130249023438,
+    235.34852600097656,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Slashing (X)** Weapons with this quality tear flesh with ease, dealing bonus damage equal to the wielder’s Strength bonus (or X, if another value is given) against unarmored hit locations.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    550.3920288085938,
+    155.15811157226562,
+    564.3839721679688
+   ]
+  ],
+  "en": "Other Weapon Qualities",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    563.9130249023438,
+    301.4209899902344,
+    577.8939819335938
+   ],
+   [
+    35.93619918823242,
+    576.9130249023438,
+    299.18701171875,
+    590.8939819335938
+   ],
+   [
+    36.25630187988281,
+    589.9130249023438,
+    239.0181427001953,
+    603.8939819335938
+   ]
+  ],
+  "en": "Listed below are many of the other qualities weapons may have. It is important to be familiar with the qualities your weapons possess and how they interact with one another!",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    616.1110229492188,
+    76.9662094116211,
+    629.322021484375
+   ],
+   [
+    35.507198333740234,
+    628.9130249023438,
+    299.6934509277344,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    89.85820770263672,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Complex** A character cannot move on a Turn that they are reloading this weapon.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    668.1110229492188,
+    86.35911560058594,
+    681.322021484375
+   ],
+   [
+    34.95830154418945,
+    680.9130249023438,
+    299.2457580566406,
+    694.8939819335938
+   ],
+   [
+    36.543399810791016,
+    693.9130249023438,
+    299.6410827636719,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    299.25030517578125,
+    720.8939819335938
+   ],
+   [
+    36.24420166015625,
+    719.9130249023438,
+    119.38220977783203,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Concussive** The weapon causes heavy impacts and can send opponents sprawling. When a character triggers the bash Special Action after gaining advantage with this weapon, they gain a +20 bonus to the opposed test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    57.111000061035156,
+    375.56817626953125,
+    70.3219985961914
+   ],
+   [
+    313.9902038574219,
+    69.91300201416016,
+    578.31103515625,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    577.9627685546875,
+    96.89399719238281
+   ],
+   [
+    315.0076904296875,
+    95.91300201416016,
+    578.2155151367188,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.4566650390625,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    441.3702697753906,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Damaged (X)** Weapons with this quality deal X less damage. If this would ever render a character incapable of dealing damage with the weapon, even with the maximum possible roll, then the weapon is destroyed. Natural Weapons cannot receive this Quality. All instances of this quality stack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    148.11099243164062,
+    390.77020263671875,
+    161.32200622558594
+   ],
+   [
+    313.9902038574219,
+    160.91299438476562,
+    578.1882934570312,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    577.4616088867188,
+    187.8939971923828
+   ]
+  ],
+  "en": "**Dueling Weapon** Weapons with this quality add an additional degree of success to successful tests made to parry or Counter-Attack with them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    200.11099243164062,
+    364.8838806152344,
+    213.32200622558594
+   ],
+   [
+    314.5072021484375,
+    212.91299438476562,
+    578.3388671875,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.1454467773438,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    578.8717651367188,
+    252.8939971923828
+   ],
+   [
+    315.4169006347656,
+    251.91299438476562,
+    579.8630981445312,
+    265.8940124511719
+   ],
+   [
+    314.5072021484375,
+    264.9129943847656,
+    578.0447387695312,
+    278.8940124511719
+   ],
+   [
+    315.4664001464844,
+    277.9129943847656,
+    492.9514465332031,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Entangling** Attacks with this weapon cannot be parried or blocked. Instead of dealing damage, a successful attack with this weapon forces the opponent to make a Strength or Agility test. If they fail, they gain the Entangled (page 111) condition. They can spend 1 AP as a Secondary Action to repeat the test, freeing themselves and removing the condition on a success.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    303.9129943847656,
+    578.1027221679688,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    580.5880126953125,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.2433471679688,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    578.1906127929688,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    531.150146484375,
+    369.8940124511719
+   ]
+  ],
+  "en": "If this effect was applied by a melee attack, then should the target character leave the melee range of the Entangling weapon, the character wielding the weapon must choose to either let go of their weapon (maintaining the effect on the target) or keep their weapon (removing the effect from the target).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    382.1109924316406,
+    340.8962097167969,
+    395.3219909667969
+   ],
+   [
+    315.1122131347656,
+    394.9129943847656,
+    578.4226684570312,
+    408.8940124511719
+   ],
+   [
+    315.2991943359375,
+    407.9129943847656,
+    578.3284301757812,
+    421.8940124511719
+   ],
+   [
+    315.24420166015625,
+    420.9129943847656,
+    500.83404541015625,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Focus** Character treats the hand holding the weapon as a free hand for the purposes of casting spells. The weapon does not increase the range of any spell as a result of its reach.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    447.1109924316406,
+    393.6928405761719,
+    460.3219909667969
+   ],
+   [
+    313.95831298828125,
+    459.9129943847656,
+    578.2213745117188,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.5550537109375,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    578.9674072265625,
+    499.8940124511719
+   ],
+   [
+    315.2221984863281,
+    498.9129943847656,
+    580.7156372070312,
+    512.8939819335938
+   ],
+   [
+    315.54339599609375,
+    511.9129943847656,
+    578.47119140625,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    360.2781982421875,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Exploit Weakness** These weapons are small and able to slip into gaps in a target’s defenses. Attacks with this weapon treat full armor as partial armor and partial armor as unarmored (but do not actually reduce the location’s AR). This can be used to trigger effects, such as Slashing, that interact with the level of armor the target is wearing.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    551.1110229492188,
+    335.1872253417969,
+    564.322021484375
+   ],
+   [
+    313.9902038574219,
+    563.9130249023438,
+    578.18896484375,
+    577.8939819335938
+   ],
+   [
+    315.0076904296875,
+    576.9130249023438,
+    578.0399780273438,
+    590.8939819335938
+   ],
+   [
+    315.25628662109375,
+    589.9130249023438,
+    578.2942504882812,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.2702026367188,
+    616.8939819335938
+   ],
+   [
+    315.24420166015625,
+    615.9130249023438,
+    578.0471801757812,
+    629.8939819335938
+   ],
+   [
+    315.4664001464844,
+    628.9130249023438,
+    578.806396484375,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.9672241210938,
+    655.8939819335938
+   ],
+   [
+    315.2673034667969,
+    654.9130249023438,
+    578.9780883789062,
+    668.8939819335938
+   ],
+   [
+    315.2673034667969,
+    667.9130249023438,
+    377.9112548828125,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Flail** Weapons of this type are able to strike unpredictably. These weapons cannot be parried or countered, but cannot be used to parry or Counter-Attack either. If an attacker with this weapon and a defender blocking with a shield both pass their respective tests and the attacker’s degrees of success exceed those of the defender, then the defender does **not** block the attack as they normally would, and the attack is resolved as if the attacker had won. If a character critically fails an attack with a flail they hit themselves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

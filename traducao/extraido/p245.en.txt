@@ -1,0 +1,146 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Jump
+
+@@ 6 celula
+jump SL meters higher or further.
+
+@@ 7 celula
+Levitate
+
+@@ 8 celula
+Affected target gains the Flyer (3 x SL) trait for 1 minute.
+
+@@ 9 celula
+be cast as a reaction if a character falls.
+
+@@ 10 celula
+Water Breathing
+
+@@ 11 celula
+Character can breathe water as if it were air for SL minutes.
+
+@@ 12 celula
+Potion, Upkeep, Instant
+
+@@ 13 celula
+1 x SL
+
+@@ 14 celula
+Water Walking
+
+@@ 15 celula
+Character can walk on water as if it were land for SL minutes.
+
+@@ 16 celula
+Potion, Upkeep, Instant
+
+@@ 17 celula
+1 x SL
+
+@@ 18 par
+Affected target gains a magical barrier with SL HP that envelopes them and protects against [Type] damage for 1 round. Any damage the target takes from this damage type reduces the barrier’s HP first.
+
+@@ 19 par
+[Type] Shield
+
+@@ 20 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again. The next time the affcted target jumps within 1 minute it may
+
+@@ 21 centro
+Affected door or container locks itself. Defeating this lock
+
+@@ 22 par
+Lock
+
+@@ 23 par
+requires an extended Subterfuge test with a success threshold equal to 2 x SL. Affected door or container within 1 meter unlocks itself if the
+
+@@ 24 par
+Open
+
+@@ 25 par
+extended test threshold to unlock it is 2 x SL or lower. Removes SL levels of the Damaged (X) quality from affected
+
+@@ 26 par
+Repair
+
+@@ 27 par
+piece of armor, shield, or weapon. The next time affected target falls within 1 minute it may ignore
+
+@@ 28 par
+Slowfall
+
+@@ 29 centro
+up to the first 2 * SL meters when calculating fall damage. May
+
+@@ 30 par
+May be cast as a reaction to an attack in place of the character’s normal defense and does not provoke Attacks of Opportunity.
+
+@@ 31 par
+Ward
+
+@@ 32 par
+Caster generates a magical ward that acts as a shield for all damage, gaining [5 + SL] Magical and Physical BR. Power Block is incompatible with this shield.
+
+@@ 33 par
+Reinforce, [Fire, Frost, Shock, Poison],
+
+@@ 34 centro
+1 x SL
+
+@@ 35 centro
+Upkeep, Potion, Instant
+
+@@ 36 centro
+Potion, Instant
+
+@@ 37 centro
+SL
+
+@@ 38 centro
+Upkeep, Potion
+
+@@ 39 centro
+6 x SL
+
+@@ 40 centro
+Instant
+
+@@ 41 centro
+3 x SL
+
+@@ 42 centro
+Instant
+
+@@ 43 centro
+3 x SL
+
+@@ 44 centro
+Upkeep, Instant
+
+@@ 45 centro
+3 x SL
+
+@@ 46 centro
+Upkeep, Potion, Instant
+
+@@ 47 centro
+1 x SL
+
+@@ 48 centro
+Instant, Reinforce
+
+@@ 49 centro
+2 x SL

@@ -1,0 +1,77 @@
+@@ 1 titulo
+Talentos Shehai
+
+@@ 2 par
+Estes talentos aprimoram as habilidades concedidas pelo Caminho da Espada Espiritual. Para comprá-los ou usá-los, o personagem precisa do avanço de elite Cantor da Espada.
+
+@@ 3 titulo
+Adepto Aberrante
+
+@@ 4 par
+*O personagem usa as muitas técnicas da Esgrima Aberrante sem se cansar tão facilmente.* **Especialista (Vontade)** Ao falhar em testes de técnica, perde apenas 1 Ponto de Vigor.
+
+@@ 5 titulo
+Ansei do Primeiro Nível (Tipo de Arma)
+
+@@ 6 par
+*O personagem manifesta uma espada espiritual quase invisível e relativamente fraca.* **Adepto (Vontade)** Ao comprar este talento, escolha um tipo de espada. O personagem pode manifestar um Shehai de primeiro nível desse tipo. Só pode comprar este talento uma vez.
+
+@@ 7 titulo
+Ansei do Segundo Nível (Tipo de Arma)
+
+@@ 8 par
+*O personagem manifesta uma espada espiritual.* **Especialista (Vontade); exige Ansei do Primeiro Nível (Tipo de Arma)** Pode manifestar um Shehai de segundo nível do tipo escolhido para o talento anterior e ter até 2 talentos Shehai (Efeito). Só pode comprar este talento uma vez.
+
+@@ 9 titulo
+Ansei do Terceiro Nível (Tipo de Arma)
+
+@@ 10 par
+*O personagem manifesta uma poderosa espada espiritual.* **Mestre (Vontade); exige Ansei do Segundo Nível (Tipo de Arma)** Pode manifestar um Shehai de terceiro nível do tipo escolhido para o talento anterior e ter até 3 talentos Shehai (Efeito). Só pode comprar este talento uma vez.
+
+@@ 11 titulo
+Shehai (Efeito)
+
+@@ 12 par
+*O personagem manifesta um Shehai ajustado a seu estilo.* **Profissional (Vontade)** Ao comprar este talento, escolha um dos efeitos seguintes. Pode comprá-lo várias vezes, mas nunca com o mesmo efeito.
+
+@@ 13 item
+**Aberrante:** +10 nos testes de técnica ao usar o Shehai.
+
+@@ 14 item
+**Radiante:** como Ação Livre, o personagem pode alterar o Shehai para que seus golpes contem como luz solar.
+
+@@ 15 item
+**Ardente:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de fogo.
+
+@@ 16 item
+**Concussivo:** o Shehai ganha a qualidade Concussiva.
+
+@@ 17 item
+**Eletrizante:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de choque.
+
+@@ 18 item
+**Congelante:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de gelo.
+
+@@ 19 item
+**Fásico:** o Shehai ganha a qualidade Quebra-Escudos.
+
+@@ 20 item
+**Testado:** o Shehai usa o bônus de Vontade do personagem para o traço Cortante.
+
+@@ 21 item
+**Prateado:** o Shehai ganha a qualidade Prateada.
+
+@@ 22 item
+**Alcance:** como Ação Secundária de Conjurar Magia, o portador pode aumentar ou reduzir seu Alcance em 1 m, mantendo-o a no máximo 1 m do valor básico.
+
+@@ 23 item
+**Dilacerador de Almas:** golpes com o Shehai tratam todos os limiares de ferimento do inimigo como 1 ponto menores.
+
+@@ 24 item
+**Lacerante:** se o Shehai causar dano após a mitigação, o alvo sofre Sangramento (1).
+
+@@ 25 item
+**Sedento:** ataques com o Shehai têm o traço Comprovada.
+
+@@ 26 item
+**Venenoso:** como Ação Livre, o personagem pode alterar o Shehai para causar dano de veneno.

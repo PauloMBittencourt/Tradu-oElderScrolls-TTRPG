@@ -1,0 +1,95 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str.]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str.]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str.]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str.]**
+
+@@ 13 celula
+**Level:**
+
+@@ 14 celula
+**Cost:**
+
+@@ 15 celula
+**[Spell Str.]**
+
+@@ 16 par
+If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1.
+
+@@ 17 par
+For each time the spell is purchased, pick one spell profile from the table above.
+
+@@ 18 titulo
+Fungal Growth
+
+@@ 19 par
+*“... and the spores invigorated the defenders to fight once more, for the glory of Y’ffre!”* **AoE (5m, Cone), Reinforce, Natural**
+
+@@ 20 par
+A patch of mushroom rapidly grows and spew spores at all targets within a 5m cone, healing [Spell Strength] to all of the Warden chooses within, leaving the rest untouched.
+
+@@ 21 titulo
+Budding Seeds
+
+@@ 22 par
+*“... with the coming of spring, all life new and old would once again be spurred to life!”* **Upkeep, Reinforce, Natural**
+
+@@ 23 par
+Plants burst forth only to fade out of reality moments later around the caster for 1 Round, granting the Regeneration ([Spell Strength]) trait to all targets who the Warden chooses within 10 meters, leaving the rest untouched.
+
+@@ 24 titulo
+Leeching Vines
+
+@@ 25 par
+*“... but not all plants were defenseless against the woodsman, and soon he was felled like the many trees.”* **Overload (+WB to Dmg), Upkeep**
+
+@@ 26 par
+Carnivorous vines sprout from the caster’s body, swiping at anything that dares attack them. The Vines last for one round, have a 3m reach, and have [Spell Strength] AP that it can use to Counter Attack against melee attacks that target the Caster. It uses the Caster’s Willpower Score as the Combat Style Target Number, and can only defend against attacks that the Warden has not already attempted to defend against. A successful Counter Attack inflicts [Spell Level] Poison damage, healing the Caster for half the amount of damage dealt (round up). Counter Attacks made by these vines do not count toward the caster’s Attacks per round.
+
+@@ 27 titulo
+Lotus Flower
+
+@@ 28 par
+*“... who refuses to serve nature, shall serve as sustenance when the earth claims their corpse.”* **Reinforce**
+
+@@ 29 par
+Beautiful blossoms spring forth, wrapping around the melee weapon currently in the Casters hand. For the next [Spell Strength] hits, successfully Inflicting damage with this weapon restores 1 HP to the wielder, in addition to its normal effects. This effect can only be applied once per weapon and expires after a Long Rest.
+
+@@ 30 titulo
+Nature’s Grasp
+
+@@ 31 par
+*”... gardeners are gathered, in more ways than one by their commitment to nurturing nature.”* **Direct, Overload (+10 to Spell Str), Natural**
+
+@@ 32 par
+Successfully casting this spell counts as performing a Disengage action, except the caster is pulled by plants, trees and roots to safety near a chosen ally within [Spell Strength] meters, without having expended any movement.

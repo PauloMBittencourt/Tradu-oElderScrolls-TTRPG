@@ -1,0 +1,95 @@
+@@ 1 celula
+**Item Quality**
+
+@@ 2 celula
+**Profile Changes**
+
+@@ 3 celula
+**Price**
+
+@@ 4 celula
+Inferior
+
+@@ 5 celula
+Weapon gains Primitive quality
+
+@@ 6 celula
+Common
+
+@@ 7 celula
+No change
+
+@@ 8 celula
+Superior
+
+@@ 9 celula
+Weapon gains Proven quality
+
+@@ 10 titulo
+Ranged & Melee Weapons
+
+@@ 11 titulo
+Weapon Attributes
+
+@@ 12 par
+All weapons have most of these attributes associated with them:
+
+@@ 13 item
+**Damage (Dam):** The damage dealt by the weapon. Typically expressed as a die roll to which a value may be added.
+
+@@ 14 item
+**Handedness:** How many hands the weapon requires.
+
+@@ 15 item
+**One Handed:** Weapon can be wielded in one hand.
+
+@@ 16 item
+**Hand and a Half:** Weapon may be used with one or two hands (cannot be dual wielded). When using it in two hands, use the larger damage value (in parenthesis).
+
+@@ 17 item
+**Two Handed:** Weapon requires the use of two hands.
+
+@@ 18 item
+**Reach:** A melee weapon’s range in meters. Represents effective threat range and not merely the length of the weapon. Weapons with a minimum range (such as 2-3m) cannot attack targets below their minimum range.
+
+@@ 19 item
+**Range:** A ranged weapon’s short, medium, and long ranges. **Attacking targets in close range provides a +10 bonus to attack tests with the weapon, while attacking targets at long range imposes a -20 penalty.**
+
+@@ 20 item
+**ENC:** The weapon’s Encumbrance value.
+
+@@ 21 item
+**Qualities:** Any Weapon Qualities the weapon has.
+
+@@ 22 item
+**Price:** The base price of the weapon in Drakes.
+
+@@ 23 titulo
+Weapon Materials
+
+@@ 24 par
+Every weapon is made of something, and the material of a weapon can dramatically improve its effectiveness. **When pick ing a weapon from either the ranged or melee weapon tables, you must pick a material for that weapon as well from the appropriate table below.**
+
+@@ 25 par
+A weapon’s material determines...
+
+@@ 26 item
+**Enchant Level:** The maximum soul energy of any enchantment that can be placed on the weapon.
+
+@@ 27 item
+**Price Modifier:** Modifies the base price of the weapon to determine the final cost (quality modifies this value).
+
+@@ 28 item
+Any **modifiers to damage or range** the weapon receives.
+
+@@ 29 item
+Any **additional qualities** the weapon has.
+
+@@ 30 titulo
+Weapon Quality Level
+
+@@ 31 par
+The overall quality with which a weapon is crafted can have a dramatic impact on how effective it is in combat. The following table details what each quality level does to the weapon profile.
+
+@@ 32 centro
+**Weapon Quality Level**

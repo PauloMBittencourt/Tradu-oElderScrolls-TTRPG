@@ -1,0 +1,113 @@
+@@ 1 celula
+**Criatura Invocada**
+
+@@ 2 celula
+**Nível**
+
+@@ 3 celula
+**Custo**
+
+@@ 4 celula
+**Força do Feitiço**
+
+@@ 5 celula
+Caranguejo-da-lama
+
+@@ 6 celula
+Rato de Caverna
+
+@@ 7 celula
+Peixe Assassino
+
+@@ 8 celula
+Cão
+
+@@ 9 celula
+Horker
+
+@@ 10 celula
+Lobo
+
+@@ 11 celula
+Morcego Gigante
+
+@@ 12 celula
+Cobra Gigante
+
+@@ 13 celula
+Cavalo
+
+@@ 14 celula
+Durzog
+
+@@ 15 celula
+Aranha Gigante
+
+@@ 16 celula
+Leão
+
+@@ 17 celula
+Crocodilo
+
+@@ 18 celula
+Dreugh / Dreugh Terrestre
+
+@@ 19 celula
+Urso
+
+@@ 20 celula
+Ogro
+
+@@ 21 celula
+Troll de Caverna
+
+@@ 22 celula
+Gigante
+
+@@ 23 titulo
+Contos da Caçada Selvagem
+
+@@ 24 par
+*O Guardião conhece contos de monstros indomados, anteriores ao Pacto Verde, e infunde esse poder em seu familiar.* **Mestre (Vontade, Presença); exige Contos de Fraternidade (X)** Um familiar invocado com esse talento pode ganhar a habilidade racial Forma Selvagem dos bosmer: Sem Glamour (p. 38), com efeitos escolhidos na invocação. Seus ataques naturais ganham a qualidade Mágica. Se morrer por ferimentos, o Guardião pode gastar 1 Ponto de Vigor e pagar o custo de invocação para restaurá-lo à saúde plena, uma vez por invocação.
+
+@@ 25 titulo
+Portal Congelado
+
+@@ 26 par
+*O Guardião conta histórias de quem entrou na neve furiosa e nunca voltou.* **Profissional (Vontade, Presença)** Com uma Ação Secundária de Conjurar Magia, teste Conto da Geada +0 e gaste 20 PM para abrir um portal de gelo sob um alvo a até 25 m, transportando-o para o chão a até 3 m do conjurador. Sem local válido, o efeito falha. Em caso de sucesso, faça um teste de Vontade resistido por Esquiva ou Atletismo do alvo, caso ele deseje evitar. Conta como feitiço de 4º nível.
+
+@@ 27 titulo
+Bosque Isolado
+
+@@ 28 par
+*Por Y’ffre, a natureza oferece um refúgio para o Guardião e aliados descansarem com conforto ou segurança.* **Adepto (Vontade, Presença)** Numa pequena área natural, invoque espíritos para um Descanso Curto por 5 PM ou Longo por 15 PM, pagos ao fim. Escolha:
+
+@@ 29 item
+**Conforto:** o grupo dobra os benefícios do descanso na área. Cada personagem pode abrir mão disso para tratar um ferimento à escolha.
+
+@@ 30 item
+**Segurança:** feras com o traço Bestial não perturbam o sono. O grupo conta como se tivesse Sono Leve; quem já possui o talento ganha +20 em Observar para notar ameaças.
+
+@@ 31 titulo
+Feitiços de Conto de Y’ffre
+
+@@ 32 par
+Guardião pode aprender estes feitiços por sua ligação inata com Y’ffre, Senhor da Natureza.
+
+@@ 33 par
+Eles não possuem efeitos individuais associados e não servem para encantamentos, feitiços não convencionais ou alquimia. De resto, seguem as regras de conjuração comuns.
+
+@@ 34 par
+**{Novo atributo de feitiço: Natural}** Só afeta alvos sobre uma superfície capaz de sustentar vida natural, como solo florestal, estrada de terra ou leito de rio.
+
+@@ 35 titulo
+Chamado da Natureza
+
+@@ 36 par
+*“... e eles irromperam, lobos ferozes que derrotaram os caçadores e restauraram a paz!”* **Manutenção, Bloqueio Mental (Força do Feitiço)**
+
+@@ 37 par
+Invoca uma criatura com os traços Invocada e Vinculada, que aparece a até 5 m do conjurador e persiste por 1 rodada.
+
+@@ 38 par
+Mantê-la no mundo impõe Bloqueio Mental [Força do Feitiço] ao conjurador. Role sua iniciativa; ela age no próprio turno. Se o feitiço terminar porque o conjurador deixa de mantê-lo, a criatura perde os traços Invocada e Vinculada e retorna a seu plano.

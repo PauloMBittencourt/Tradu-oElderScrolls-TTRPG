@@ -177,6 +177,27 @@ def pagina(doc, n):
             if r[0] - borda > 15:
                 u["tipo"] = "centro"
         u.pop("col", None)
+    if n == 114:
+        # As tabelas de Medo não têm filetes em todas as linhas. Sem esta
+        # divisão, cada coluna de efeitos vira um único parágrafo sobreposto.
+        partidas = []
+        for u in unidades:
+            if u["en"].startswith("**Startled:"):
+                limites = [88, 115, 143, 182, 221, 271]
+                esperado = 5
+            elif u["en"].startswith("**Momentary Blackout:"):
+                limites = [309, 348, 388, 439, 478, 505, 557, 594]
+                esperado = 7
+            else:
+                partidas.append(u)
+                continue
+            trechos = re.findall(r"\*\*[^*]+:\*\*.*?(?=\s+\*\*[^*]+:\*\*|$)", u["en"])
+            assert len(trechos) == esperado, (n, len(trechos))
+            for i, trecho in enumerate(trechos):
+                rects = [r for r in u["rects"] if limites[i] <= r[1] < limites[i + 1]]
+                assert rects, (n, i)
+                partidas.append(dict(u, rects=rects, en=trecho.strip()))
+        unidades = partidas
     for i, u in enumerate(unidades, 1):
         u["id"] = i
     return unidades

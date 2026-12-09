@@ -1,0 +1,388 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.894500732421875,
+    52.93600082397461,
+    133.8609161376953,
+    71.51200103759766
+   ]
+  ],
+  "en": "Thu’um Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.888301849365234,
+    82.39199829101562,
+    125.64030456542969,
+    96.38400268554688
+   ]
+  ],
+  "en": "Adept of the Voice",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.53419876098633,
+    95.91300201416016,
+    288.2547912597656,
+    109.71800231933594
+   ],
+   [
+    36.47249984741211,
+    109.11100006103516,
+    120.87439727783203,
+    122.3219985961914
+   ],
+   [
+    35.879600524902344,
+    121.91300201416016,
+    300.1453857421875,
+    135.8939971923828
+   ],
+   [
+    37.06639862060547,
+    134.91299438476562,
+    300.31292724609375,
+    148.8939971923828
+   ],
+   [
+    36.92900085449219,
+    147.91299438476562,
+    199.2042694091797,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character has gained substantial control over their Thu’um.* **Adept (Willpower)** The character is allowed to Test Endurance to not spend a Stamina Point for the second word in a shout, but the third word still costs a Stamina Point to use.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    46.22589874267578,
+    173.39199829101562,
+    112.47669982910156,
+    187.38400268554688
+   ]
+  ],
+  "en": "Prudent Voice",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.53409957885742,
+    186.91299438476562,
+    299.9530029296875,
+    200.71800231933594
+   ],
+   [
+    46.02239990234375,
+    199.91299438476562,
+    239.0702362060547,
+    213.71800231933594
+   ],
+   [
+    46.03020095825195,
+    213.11099243164062,
+    133.52310180664062,
+    226.32200622558594
+   ],
+   [
+    45.94540023803711,
+    226.11099243164062,
+    172.3232879638672,
+    239.32200622558594
+   ],
+   [
+    44.879600524902344,
+    238.91299438476562,
+    300.59228515625,
+    252.8939971923828
+   ],
+   [
+    46.16550064086914,
+    251.91299438476562,
+    302.3027648925781,
+    265.8940124511719
+   ],
+   [
+    46.16550064086914,
+    264.9129943847656,
+    300.4654235839844,
+    278.8940124511719
+   ],
+   [
+    44.911399841308594,
+    277.9129943847656,
+    300.17340087890625,
+    291.8940124511719
+   ],
+   [
+    46.3765983581543,
+    290.9129943847656,
+    300.4776916503906,
+    304.8940124511719
+   ],
+   [
+    46.38759994506836,
+    303.9129943847656,
+    300.1107482910156,
+    317.8940124511719
+   ],
+   [
+    46.464599609375,
+    316.9129943847656,
+    293.5542297363281,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character understands the power of restraint, making them capable of using their Voice in more subtle ways.* **Expert (Willpower) Requires: Adept of the Voice** The character can utilize their voice in subtle ways to affect the world around them. By making a simple +0 Thu’um test, the Tongue can affect something that they can see within their Willpower Bonus in meters with any effect that could be caused by one of the words they know, like igniting something easily flammable by using the word for fire, Yol, or cause something small to move by using the word for force, Fus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.911399841308594,
+    342.9129943847656,
+    299.8564453125,
+    356.8940124511719
+   ],
+   [
+    46.338199615478516,
+    355.9129943847656,
+    300.1488952636719,
+    369.8940124511719
+   ],
+   [
+    46.16550064086914,
+    368.9129943847656,
+    255.46023559570312,
+    382.8940124511719
+   ]
+  ],
+  "en": "What is possible this talent is up to the GM, but the effect is generally small and innocuous, though it is still apparent to those nearby that the Tongue is using their Voice.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    325.0686950683594,
+    56.391998291015625,
+    419.5807800292969,
+    70.38400268554688
+   ]
+  ],
+  "en": "Master of the Voice",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    323.5342102050781,
+    69.91300201416016,
+    552.0228881835938,
+    83.71800231933594
+   ],
+   [
+    325.03021240234375,
+    83.11100006103516,
+    413.6341247558594,
+    96.3219985961914
+   ],
+   [
+    324.94549560546875,
+    96.11100006103516,
+    451.32342529296875,
+    109.3219985961914
+   ],
+   [
+    323.8796081542969,
+    108.91300201416016,
+    579.5198974609375,
+    122.89399719238281
+   ],
+   [
+    325.4646911621094,
+    121.91300201416016,
+    579.3218994140625,
+    135.8939971923828
+   ],
+   [
+    324.8211975097656,
+    134.91299438476562,
+    579.3272705078125,
+    148.8939971923828
+   ],
+   [
+    323.9114990234375,
+    147.91299438476562,
+    395.675537109375,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character has gained total control over their Thu’um.* **Master (Willpower) Requires: Adept of the Voice** The character can now use the second word of a shout without spending a Stamina Point. Additionally, they may make a +0 Endurance test to not spend a Stamina Point for the Third Word in a shout.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    324.3680114746094,
+    173.39199829101562,
+    425.4560546875,
+    187.38400268554688
+   ]
+  ],
+  "en": "Voice of the Ancients",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    323.5342102050781,
+    186.91299438476562,
+    582.1151733398438,
+    200.71800231933594
+   ],
+   [
+    325.03350830078125,
+    199.91299438476562,
+    535.1192626953125,
+    213.71800231933594
+   ],
+   [
+    325.03021240234375,
+    213.11099243164062,
+    413.6341247558594,
+    226.32200622558594
+   ],
+   [
+    324.94549560546875,
+    226.11099243164062,
+    455.3934020996094,
+    239.32200622558594
+   ],
+   [
+    323.8796081542969,
+    238.91299438476562,
+    579.031005859375,
+    252.8939971923828
+   ],
+   [
+    325.376708984375,
+    251.91299438476562,
+    579.4052734375,
+    265.8940124511719
+   ],
+   [
+    325.1654968261719,
+    264.9129943847656,
+    579.1160888671875,
+    278.8940124511719
+   ],
+   [
+    325.3876953125,
+    277.9129943847656,
+    579.0931396484375,
+    291.8940124511719
+   ],
+   [
+    322.4320068359375,
+    290.9129943847656,
+    544.7640991210938,
+    304.8940124511719
+   ]
+  ],
+  "en": "*The character’s speech becomes too powerful for mortals to behold, as the world trembles under the power of their Voice.* **Master (Willpower) Requires: Master of the Voice** Through meditating upon the true meaning of speech, the character’s voice has become too powerful for mere mortals. Shouts that inflict damage add the Tongue’s WB to the damage inflicted, and any shout that can be resisted adds a -10 penalty to doing so (after any modifiers chosen).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    324.4284973144531,
+    316.9129943847656,
+    578.9721069335938,
+    330.8940124511719
+   ],
+   [
+    325.1654968261719,
+    329.9129943847656,
+    579.3508911132812,
+    343.8940124511719
+   ],
+   [
+    325.376708984375,
+    342.9129943847656,
+    579.20556640625,
+    356.8940124511719
+   ],
+   [
+    325.376708984375,
+    355.9129943847656,
+    579.1442260742188,
+    369.8940124511719
+   ],
+   [
+    325.1654968261719,
+    368.9129943847656,
+    579.1997680664062,
+    382.8940124511719
+   ],
+   [
+    325.3876953125,
+    381.9129943847656,
+    403.4536437988281,
+    395.8940124511719
+   ]
+  ],
+  "en": "Additionally, the character can speak with their full voice to gain +20 on Intimidation tests made while doing so. In combat, they can use a Secondary Action and 1 SP to force all characters who can hear them clearly to make an Endurance test. Those who fail gain the Dazed condition until the end of their next Turn.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

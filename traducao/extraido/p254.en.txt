@@ -1,0 +1,44 @@
+@@ 1 titulo
+Physical Damage Dice Steps
+
+@@ 2 centro
+**1d4 > 1d6 > 1d8 > 1d10 > 1d12 > 2d8 > 2d10 > 2d12**
+
+@@ 3 titulo
+Supplemental Resources
+
+@@ 4 titulo
+The UESRPG Discord Community
+
+@@ 5 par
+It is highly recommended that GMs and players alike join the UESRPG Discord Community. We often refer to the discord server as a core supplement to this game. There are many active veterans of this system available at all times of day in the server's various chat channels who are happy to answer any questions that arise from reading or play. An invite to the server can be found at discord.gg/HWZVw2qTE5.
+
+@@ 6 titulo
+The UESRPG Subreddit
+
+@@ 7 par
+While the UESRPG Subreddit is not nearly as active as the Discord Community, it can serve as a suitable alternative to those who prefer not to use discord. If the above Discord link is broken, an updated link can usually be found on the subreddit as well. The subreddit can be visited at www.reddit.com/r/UESRPG/.
+
+@@ 8 titulo
+Homebrew Content
+
+@@ 9 par
+A valued community member and contributor to this book, TutorialTuna, has a veritable treasure trove of homebrew content that can be found in his Google Drive by following this link: drive.google.com/drive/folders/1OEyIGpNO5dL7USX7ASp4-Ls195QDge0l.
+
+@@ 10 par
+Additional homebrew content can be found pinned and being discussed in the #homebrew-channel in the discord community.
+
+@@ 11 titulo
+Lore and Inspiration
+
+@@ 12 par
+Outside of resources specific to this system, there are a number of communities that do great work cataloging Elder Scrolls lore and materials.
+
+@@ 13 par
+**The Unofficial Elder Scrolls Pages (UESP)**, a community respected lore wiki community dedicated to scribing lore and other in-game information, can be found at UESP.net.
+
+@@ 14 par
+**The Imperial Library** is a website dedicated to the archival of in-game and out-of-game lore books alike. It also archives non-canon lore posts by both official and respected unofficial sources, great for inspiration when canon lore doesn't quite do the trick. It can be found at imperial-library.info.
+
+@@ 15 par
+**The Elder Scrolls Fandom Wiki**, while often admonished for its somewhat imprecise approach to verifying sources and edits to its articles, is a resource similar to UESP. In the context of TTRPGs, it can be a useful tool for inspiring creativity for many of the very same reasons it does not serve as a reliable source for canon lore. It can be found at elderscrolls.fandom.com.

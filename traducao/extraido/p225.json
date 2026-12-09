@@ -1,0 +1,634 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    57.111000061035156,
+    107.10181427001953,
+    70.3219985961914
+   ],
+   [
+    35.3223991394043,
+    69.91300201416016,
+    140.23989868164062,
+    83.89399719238281
+   ],
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.46978759765625,
+    96.89399719238281
+   ],
+   [
+    36.222198486328125,
+    95.91300201416016,
+    299.2980651855469,
+    109.89399719238281
+   ],
+   [
+    36.26729965209961,
+    108.91300201416016,
+    299.2883605957031,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    299.1805419921875,
+    135.8939971923828
+   ],
+   [
+    36.222198486328125,
+    134.91299438476562,
+    299.8111877441406,
+    148.8939971923828
+   ],
+   [
+    35.259700775146484,
+    147.91299438476562,
+    299.1399230957031,
+    161.8939971923828
+   ],
+   [
+    36.25630187988281,
+    160.91299438476562,
+    104.61031341552734,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Shrouding Mist To Cast:** 1 SP, 5 minutes The vampire calls upon the eternal darkness to cause the surrounding area in a 2 kilometer radius to be consumed by a heavy fog. This imposes a -10 penalty to all Observe tests and any vampire within the area has their Dawn-Cursed trait value reduced by 1 for as long as the fog remains. The fog lasts for 5 hours and cannot be ended early unless affected by a more powerful magic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    187.11099243164062,
+    78.11019897460938,
+    200.32200622558594
+   ],
+   [
+    35.3223991394043,
+    199.91299438476562,
+    172.84275817871094,
+    213.8939971923828
+   ],
+   [
+    34.95830154418945,
+    212.91299438476562,
+    300.203857421875,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    299.6780090332031,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.7513732910156,
+    252.8939971923828
+   ],
+   [
+    35.6083984375,
+    251.91299438476562,
+    299.20684814453125,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.4383239746094,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    298.8453674316406,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Bat Form To Cast:** 1 SP, Secondary Action The Vampire becomes a swarm of bats. They gain the Flyer (10) trait, change their size to Tiny (-20 to hit by larger characters or at range), and reduce their max HP to 5. The effect ends after 3 rounds unless the character spends 1 SP, which refreshes the effect for another 3 rounds. The spell ends immediately and the vampire reverts to their true form if the HP is reduced to 0.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.07590103149414,
+    304.1109924316406,
+    91.70291137695312,
+    317.3219909667969
+   ],
+   [
+    35.3223991394043,
+    316.9129943847656,
+    200.11178588867188,
+    330.8940124511719
+   ],
+   [
+    34.95830154418945,
+    329.9129943847656,
+    299.52935791015625,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.2026062011719,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.2416687011719,
+    369.8940124511719
+   ],
+   [
+    35.832801818847656,
+    368.9129943847656,
+    299.4261474609375,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    163.7473907470703,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Night Cloak To Cast:** 1 SP, Extended Action (2 AP) The vampire summons a swarm of bats which inflicts 1d6 Poison damage to all hostile creatures in a 2m radius at the end of each of the vampire’s next 3 turns, starting on the current turn. The vampire then regains an amount of health equal to the total damage dealt after mitigation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    408.1109924316406,
+    67.87689208984375,
+    421.3219909667969
+   ],
+   [
+    35.932899475097656,
+    421.177001953125,
+    81.28479766845703,
+    434.10198974609375
+   ],
+   [
+    35.3223991394043,
+    433.9129943847656,
+    145.73989868164062,
+    447.8940124511719
+   ],
+   [
+    36.0901985168457,
+    446.9129943847656,
+    299.1959228515625,
+    460.8940124511719
+   ],
+   [
+    36.25630187988281,
+    459.9129943847656,
+    298.9709167480469,
+    473.8940124511719
+   ],
+   [
+    36.543399810791016,
+    472.9129943847656,
+    298.9369812011719,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    299.314697265625,
+    499.8940124511719
+   ],
+   [
+    36.277198791503906,
+    498.9129943847656,
+    241.78904724121094,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Eclipse Legendary To Cast:** 3 SP, 30 minutes Over the course of 30 minutes, the vampire calls upon the powers of domination to eclipse the sun, limiting exposure to its searing light. The surrounding area within 8 km of the vampire is shaded from the sun, and vampires within it are unaffected by their Dawn-Cursed trait for the next 2 hours.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    525.1110229492188,
+    99.10919952392578,
+    538.322021484375
+   ],
+   [
+    35.932899475097656,
+    538.177001953125,
+    81.28479766845703,
+    551.1019897460938
+   ],
+   [
+    35.3223991394043,
+    550.9130249023438,
+    162.9647674560547,
+    564.8939819335938
+   ],
+   [
+    34.95830154418945,
+    563.9130249023438,
+    299.19366455078125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.2511901855469,
+    590.8939819335938
+   ],
+   [
+    36.0901985168457,
+    589.9130249023438,
+    299.1875305175781,
+    603.8939819335938
+   ],
+   [
+    35.832801818847656,
+    602.9130249023438,
+    300.1971435546875,
+    616.8939819335938
+   ],
+   [
+    36.222198486328125,
+    615.9130249023438,
+    299.2262878417969,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    299.4888916015625,
+    642.8939819335938
+   ],
+   [
+    34.99020004272461,
+    641.9130249023438,
+    299.2141418457031,
+    655.8939819335938
+   ],
+   [
+    36.222198486328125,
+    654.9130249023438,
+    214.02394104003906,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Black Shadow Legendary To Cast:** 2 SP, Primary Action The vampire’s shadow becomes disconnected from them while this spell is active. The detached shadow gains the stats of a Gloom Wraith and acts as a summoned creature, doing the vampire’s bidding. The Gloom Wraith stays summoned for 5 rounds, which can be refreshed for 2 SP. It also rolls its own initiative and acts independently in combat. If the Gloom Wraith’s HP is reduced to 0 or becomes unsummoned, it is reattached to the vampire as their shadow.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.7987060546875,
+    55.3129997253418,
+    414.3904113769531,
+    70.9260025024414
+   ],
+   [
+    314.3004150390625,
+    69.91300201416016,
+    578.18701171875,
+    83.71800231933594
+   ],
+   [
+    315.15289306640625,
+    82.91300201416016,
+    350.3638916015625,
+    96.71800231933594
+   ],
+   [
+    314.7403869628906,
+    95.91300201416016,
+    578.4089965820312,
+    109.89399719238281
+   ],
+   [
+    314.9252014160156,
+    108.91300201416016,
+    579.330078125,
+    122.89399719238281
+   ],
+   [
+    315.4664001464844,
+    121.91300201416016,
+    578.3995971679688,
+    135.8939971923828
+   ],
+   [
+    315.54339599609375,
+    134.91299438476562,
+    374.866455078125,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Hemomancy (Wp)** *Blood magic is a profane art known only to the most vile vampiric sorcerers.* Using a Hemomancy spell requires that the vampire pass a Hemomancy skill test. Regardless of the result, the full MP and AP cost is spent. Hemomancy spells cannot benefit from spell restraint.",
+  "tam": 13.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4422912597656,
+    161.11099243164062,
+    384.53314208984375,
+    174.32200622558594
+   ],
+   [
+    314.3223876953125,
+    173.91299438476562,
+    489.59375,
+    187.8939971923828
+   ],
+   [
+    313.95831298828125,
+    186.91299438476562,
+    580.3267211914062,
+    200.8939971923828
+   ],
+   [
+    315.2221984863281,
+    199.91299438476562,
+    578.8372802734375,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    578.0200805664062,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.5863037109375,
+    239.8939971923828
+   ],
+   [
+    315.4664001464844,
+    238.91299438476562,
+    436.2134094238281,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Vampiric Drain To Cast:** 11 MP, Primary Action (Attack) The vampire drains 2d6 magic damage to a target within 4m, restoring their own HP by the amount of damage successfully dealt (after any reduction). If this kills the target, the vampire’s thirst is sated for the day. If this spell is affected by a reflect spell or effect, it has no net effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    265.1109924316406,
+    371.53118896484375,
+    278.3219909667969
+   ],
+   [
+    314.3223876953125,
+    277.9129943847656,
+    489.59375,
+    291.8940124511719
+   ],
+   [
+    313.95831298828125,
+    290.9129943847656,
+    578.3983154296875,
+    304.8940124511719
+   ],
+   [
+    315.14520263671875,
+    303.9129943847656,
+    578.1224365234375,
+    317.8940124511719
+   ],
+   [
+    315.189208984375,
+    316.9129943847656,
+    578.8681030273438,
+    330.8940124511719
+   ],
+   [
+    314.5072021484375,
+    329.9129943847656,
+    416.321044921875,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Blood Grasp To Cast:** 10 MP, Primary Action (Attack) The vampire forces a target within a 15m range to make a -10 Str test. On a failure, the vampire can force the target to move up to 10m closer to them. This forced movement can trigger Attacks of Opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    356.1109924316406,
+    387.7188415527344,
+    369.3219909667969
+   ],
+   [
+    314.3223876953125,
+    368.9129943847656,
+    489.2648010253906,
+    382.8940124511719
+   ],
+   [
+    313.95831298828125,
+    381.9129943847656,
+    578.1697998046875,
+    395.8940124511719
+   ],
+   [
+    315.4664001464844,
+    394.9129943847656,
+    580.4658813476562,
+    408.8940124511719
+   ],
+   [
+    313.95831298828125,
+    407.9129943847656,
+    578.3646850585938,
+    421.8940124511719
+   ],
+   [
+    315.4554138183594,
+    420.9129943847656,
+    578.3617553710938,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    577.7325439453125,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Sanguine Shield To Cast:** 15 MP, Extended Action (2 AP) The vampire creates a sanguine dome with a 3m radius centered on themself, protecting any character encompassed within. The dome has 30 HP and any source of damage targeting a character within it damages the dome instead. The dome has the Sun-Scarred (5) trait and cannot regain health by any means.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    460.1109924316406,
+    387.4580383300781,
+    473.3219909667969
+   ],
+   [
+    314.9328918457031,
+    473.177001953125,
+    360.2847900390625,
+    486.10198974609375
+   ],
+   [
+    314.3223876953125,
+    485.9129943847656,
+    489.2648010253906,
+    499.8940124511719
+   ],
+   [
+    313.95831298828125,
+    498.9129943847656,
+    578.4082641601562,
+    512.8939819335938
+   ],
+   [
+    315.4664001464844,
+    511.9129943847656,
+    578.3861694335938,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    578.2750854492188,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.4409790039062,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.738037109375,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    577.328125,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Crimson Sphere Legendary To Cast:** 20 MP, Extended Action (3 AP) The vampire creates a 2m radius sphere made of blood which envelopes them, restoring 2d8 HP each round that they remain in the sphere. The sphere lasts for 3 rounds, has 50 HP, and takes all damage which targets the sphere or a character within it. If the sphere comes into contact with Sunlight or is dealt damage which counts as sunlight, it is immediately destroyed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    590.1110229492188,
+    392.6280822753906,
+    603.322021484375
+   ],
+   [
+    314.9328918457031,
+    603.177001953125,
+    360.2847900390625,
+    616.1019897460938
+   ],
+   [
+    315.1341857910156,
+    615.9130249023438,
+    439.56463623046875,
+    629.8939819335938
+   ],
+   [
+    313.95831298828125,
+    628.9130249023438,
+    578.3153076171875,
+    642.8939819335938
+   ],
+   [
+    314.6336975097656,
+    641.9130249023438,
+    578.0879516601562,
+    655.8939819335938
+   ],
+   [
+    315.24420166015625,
+    654.9130249023438,
+    579.0904541015625,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    577.9684448242188,
+    681.8939819335938
+   ],
+   [
+    315.24530029296875,
+    680.9130249023438,
+    552.2150268554688,
+    694.8939819335938
+   ]
+  ],
+  "en": "**Consuming Blast Legendary Cost:** 16 MP, Primary Action The vampire launches a bolt of vampiric energy to a point within 20m which explodes in a 3m radius, dealing 2d8 magic damage to those caught in the Area of Effect. The vampire regains HP equal to the damage dealt (after any reduction). If a target is killed as a result, the vampire’s thirst is sated for the day.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

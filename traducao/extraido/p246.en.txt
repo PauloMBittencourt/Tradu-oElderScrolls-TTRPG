@@ -1,0 +1,92 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 centro
+**Conjuration Spell Effects**
+
+@@ 6 par
+When summoning anything in unconventional spellcasting, regardless of spell form only 1 creature/object is summoned per every instance of the effect. For example, a Summon Scamp Ball will only summon 1 scamp unless the Summon Scamp Ball has 2 or more Summon Scamp effects.
+
+@@ 7 par
+A summoned creature will appear at a target point determined by the form of this spell.
+
+@@ 8 item
+Any AoE form: creature is summoned anywhere within that area.
+
+@@ 9 item
+Cloak/Self forms: creature is summoned 5 meters near the caster.
+
+@@ 10 item
+Target/Bolt/Touch: creature is summoned 5 meters near the target or target area the spell is hit
+
+@@ 11 par
+A summoned object will appear on a target character determined by the form of this spell.
+
+@@ 12 item
+Any AoE form: object is summoned on a target of the caster’s choosing within the area of the AoE.
+
+@@ 13 item
+Cloak/Self forms: object is summoned on the caster.
+
+@@ 14 item
+Target/Bolt/Touch: object is summoned on the target of the form.
+
+@@ 15 par
+Summons one of the following sets of Bound Daedric armour (Both Arms; Both Legs, Body; or Head;) that follows the profile determined by its SL. The armour slots this spell summons must be determined when the spell is learned.
+
+@@ 16 par
+This piece of armor magically replaces whatever armor a willing target is currently wearing on that location for one minute. The armor piece counts as one weight class lighter for the purpose of armor penalties, and does not need to be among the target's trained armor classes in its combat style. The armour has the Bound and Summoned traits. SL 2: Inferior Partial Daedric
+
+@@ 17 par
+Conjure [Armor]
+
+@@ 18 par
+SL 3: Inferior Full Daedric SL 4: Partial Daedric SL 5: Full Daedric SL 6: Superior Partial Daedric SL 7: Superior Full Daedric
+
+@@ 19 centro
+*Notes:*
+
+@@ 20 item
+*This effect cannot be used at Spell level 1*
+
+@@ 21 item
+*Adding more than 1 instance of this effect causes the cost of all instances of this effect after the first to be 4 x SL, but only if used in the self form.*
+
+@@ 22 par
+Summons a Bound Daedric weapon or shield of casters choice that follows the profile determined by its [Spell Level]. The weapon type must be determined when the spell is learned. SL 2: Primitive Quality SL 4: Standard SL 6: Proven Quality
+
+@@ 23 par
+This weapon appears in a willing target’s hand(s) for the duration of the spell or until the weapon leaves the target's hands. The target gains a [Spell
+
+@@ 24 par
+Conjure [Weapon]
+
+@@ 25 par
+Strength] weapon (with ammo) with the Bound and Summoned traits of the chosen type for 1 minute. Weapons with the reload quality are not loaded when they are summoned; however, the value of the first Reload action is reduced by 1. If the weapon is not in any of the target's Combat Styles, they count it as being Trained (+0).
+
+@@ 26 centro
+*Notes:*
+
+@@ 27 item
+*This effect can only be used at Spell Levels 2, 4, and 6.*
+
+@@ 28 centro
+Upkeep, Instant
+
+@@ 29 centro
+7 x SL
+
+@@ 30 centro
+Upkeep, Instant
+
+@@ 31 centro
+7 x SL

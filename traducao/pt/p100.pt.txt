@@ -1,0 +1,59 @@
+@@ 1 titulo
+Ações Especiais
+
+@@ 2 par
+As Ações Especiais representam maneiras particulares de participar do combate e **podem ser realizadas como ações do tipo indicado** durante uma rolagem de combate. Se o personagem tiver uma delas em sua lista de Vantagens Especiais (página 69), também poderá usá-la como Vantagem.
+
+@@ 3 titulo
+Levantar-se
+
+@@ 4 par
+**Ação Secundária** O personagem aproveita uma breve abertura para se levantar, removendo a Condição Caído sem dar aos oponentes a oportunidade de realizar um Ataque de Oportunidade.
+
+@@ 5 titulo
+Empurrão
+
+@@ 6 par
+**Ação Principal** O personagem faz um teste de Atletismo ou Estilo de Combate desarmado, ao qual o oponente pode resistir com Atletismo, Estilo de Combate desarmado ou Esquiva. Se vencer, empurra o oponente 1 metro para trás; este perde 1 PA e deve fazer um teste de Acrobacia para não cair. O alvo não pode ser de tamanho maior e deve estar a até 2 metros.
+
+@@ 7 titulo
+Cegar Oponente
+
+@@ 8 par
+**Ação Secundária** O personagem faz um teste de Estilo de Combate, ao qual o oponente pode resistir com Esquiva ou Estilo de Combate, caso esteja usando um escudo. Se o alvo perder, fica Cego por 1 rodada. O personagem precisa ter um meio plausível de cegá-lo, como areia ou pedras para arremessar.
+
+@@ 9 titulo
+Desarmar
+
+@@ 10 par
+**Ação Principal** O personagem faz um teste de Atletismo ou Estilo de Combate desarmado, ao qual o oponente pode resistir com Estilo de Combate desarmado ou Atletismo. Se o alvo perder, o personagem pode tomar a arma dele, caso tenha uma mão livre, ou lançá-la 1d4 metros numa direção aleatória. O alvo não pode ser de tamanho maior e deve estar a até 2 metros. Não é possível desarmar Armas Naturais.
+
+@@ 11 titulo
+Finta
+
+@@ 12 par
+**Ação Principal** O personagem faz um teste de Estilo de Combate ou Enganação resistido por Observação ou Estilo de Combate de um oponente a até 2 metros. Se vencer, seu próximo ataque corpo a corpo contra esse alvo é tratado como se ele estivesse Escondido. O efeito só vale se o ataque ocorrer antes do fim do Turno atual do personagem.
+
+@@ 13 par
+*“As melhores técnicas são transmitidas pelos sobreviventes.”*
+
+@@ 14 centro
+*— Gaiden Shinji*
+
+@@ 15 titulo
+Forçar Movimento
+
+@@ 16 par
+**Ação Principal** O personagem faz um teste de Estilo de Combate, ao qual o oponente pode resistir com Estilo de Combate ou Atletismo. Se vencer, pode deslocar a si mesmo e ao oponente até três metros em qualquer direção, movendo ambos na mesma direção e pela mesma distância enquanto muda a posição da luta. O alvo deve estar no alcance corpo a corpo.
+
+@@ 17 titulo
+Resistir
+
+@@ 18 par
+**Ação Secundária** O personagem faz um teste de Atletismo ou Estilo de Combate desarmado, ao qual o oponente pode resistir com Atletismo ou Estilo de Combate desarmado. Se vencer, pode escapar da Condição Contido, de um Agarrão ou da Condição Cego.
+
+@@ 19 titulo
+Derrubar
+
+@@ 20 par
+**Ação Secundária** O personagem faz um teste de Atletismo ou Estilo de Combate desarmado, ao qual o oponente pode resistir com Atletismo, Estilo de Combate desarmado ou Esquiva. Se vencer, o oponente cai. O alvo não pode ser de tamanho maior e deve estar a até 2 metros.

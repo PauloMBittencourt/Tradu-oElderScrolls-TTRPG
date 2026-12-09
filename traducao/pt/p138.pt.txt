@@ -1,0 +1,137 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 celula
+**Nível:**
+
+@@ 14 celula
+**Custo:**
+
+@@ 15 celula
+**[Força]**
+
+@@ 16 celula
+**Nível:**
+
+@@ 17 celula
+**Custo:**
+
+@@ 18 celula
+**[Força]**
+
+@@ 19 celula
+**Nível:**
+
+@@ 20 celula
+**Custo:**
+
+@@ 21 celula
+**[Força]**
+
+@@ 22 titulo
+Ilusão
+
+@@ 23 par
+A escola de Ilusão afeta a luz e a mente de seres sencientes. Pode alterar a percepção da realidade de um inimigo ou aprimorar a própria percepção do conjurador.
+
+@@ 24 titulo
+Cegar
+
+@@ 25 par
+*“Você não pode acertar o que não consegue ver.”* **Manutenção, Direto**
+
+@@ 26 par
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Cego por 1 rodada.
+
+@@ 27 titulo
+Acalmar
+
+@@ 28 par
+*“Suprime a maioria das emoções intensas. Às vezes é preciso lançar este feitiço em todos os participantes de uma negociação hostil para que conversem com sensatez.”* **Direto**
+
+@@ 29 par
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar calmo por 1 minuto. Enquanto estiver calmo, perde a vontade de lutar e não pode atacar voluntariamente ninguém, a menos que essa pessoa o ataque primeiro, encerrando o efeito.
+
+@@ 30 par
+*Nota: Se um personagem sob este efeito for atingido por Frenesi, Acalmar termina imediatamente.*
+
+@@ 31 titulo
+Camaleão
+
+@@ 32 par
+*“Mais fácil que a invisibilidade completa e bem menos frágil. Permite usar todas as suas capacidades sem abrir mão da furtividade.”* **Manutenção, Instantâneo**
+
+@@ 33 par
+O conjurador recebe a condição Camaleão ([Força do Feitiço]) por 1 minuto.
+
+@@ 34 titulo
+Encantar
+
+@@ 35 par
+*“Embora seu uso em quase qualquer situação social seja, no mínimo, uma gafe e, no máximo, ilegal, continua sendo um dos feitiços de Ilusão mais ensinados.”* **Direto, Instantâneo**
+
+@@ 36 par
+Um personagem a até 50 m se torna receptivo. O próximo personagem que tentar Persuadir ou Enganar o alvo dentro de 1 minuto recebe bônus de [Força do Feitiço].
+
+@@ 37 titulo
+Coragem
+
+@@ 38 par
+*“Alguns detratores dizem que isso é apenas uma leve loucura induzida no conjurador. E não, uma dose de conhaque não substitui uma poção de coragem.”* **Manutenção, Área de Efeito (pulso de 7 m), Instantâneo**
+
+@@ 39 par
+Todos os personagens dispostos a até 7 m do conjurador recebem bônus de [Força do Feitiço] em testes de Medo por 1 minuto. Quem estiver com medo pode testar Vontade com o mesmo bônus para encerrar o efeito. Isso não conta como Ataque.
+
+@@ 40 titulo
+Frenesi
+
+@@ 41 par
+*“Se a situação exigir toda a sutileza de um nórdico bêbado, este feitiço não decepciona.”* **Direto**
+
+@@ 42 par
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou receber a condição Frenético.
+
+@@ 43 par
+*Nota: Se um personagem sob este efeito for atingido por Acalmar, Frenesi termina imediatamente.*
+
+@@ 44 titulo
+Horror
+
+@@ 45 par
+*“Um inimigo assustado demais para lutar deixa de ser uma preocupação.”* **Direto, Ataque**
+
+@@ 46 par
+Um personagem a até 50 m deve fazer um teste de Horror ([Força do Feitiço]).

@@ -1,0 +1,29 @@
+@@ 1 titulo
+Combat Example
+
+@@ 2 par
+This page contains an example of a short combat exchange using the rules discussed thus far:
+
+@@ 3 par
+**The Scene** *Deep in a frozen cave in the northern reaches of Skyrim, a lone hero squares off against a mighty troll. The hero is lightly armored, wielding only a simple broadsword and shield.*
+
+@@ 4 par
+**Round 1** *Both characters roll initiative. The troll rolls an 8, and the hero rolls a 12. Both characters have 3 maximum Action Points.*
+
+@@ 5 par
+*The hero has the first Turn, and moves forward a few meters so that they are within their two meter melee range (determined by their broadsword’s range stat) of the troll. They decide to take the attack action (1 AP), against which the Troll reacts by Counter-Attacking (1 AP). The hero rolls a Combat Style [Nord Champion] test with a +30 bonus (for a TN of 75) due to their rank in the skill. The troll also rolls their own attack test.*
+
+@@ 6 par
+*The hero passes with 4 degrees of success (roll of 43), and the troll passes with 2 degrees of success (roll of 26). No advantage is gained, but the hero is able to land a hit as the two exchange blows (due to rolling higher DoS). They resolve the effects of the hit against the troll’s body (due to the 3 in their roll) and rolls damage. The troll takes a total of 8 damage from the strike.*
+
+@@ 7 par
+*At this point one character has attacked, and the other reacted, so both characters have spent 1 AP. It is still the Hero’s Turn. The hero decides to press the attack, and makes another attack, this time they go all out (2 AP for an All Out Attack, giving them a +20 bonus to their attack) and the troll attempts a Counter-Attack (1 AP). The hero makes a mistake and opens themself up, failing their attack test while the troll still manages to roll 6 degrees of success (roll of 61) on their attack test. Because the hero failed while the troll succeeded, the troll not only lands a blow but gains an advantage. The troll utilizes this advantage to knock the hero to the ground, taking the trip special action and auto-winning the opposed roll to render the hero prone (this costs 1 AP). They then resolve the damage from the hit, and the hero takes 9 damage from the blow.*
+
+@@ 8 par
+*At this point the hero is prone, is out of AP, and their opponent is also out of AP. The round ends, and a new round begins...*
+
+@@ 9 par
+**Round 2** *The hero takes the first Turn, having higher initiative. They use half of their total speed in movement in order to stand up, and the troll takes advantage of this opening to make an attack of opportunity (1 AP). The hero is injured, and so opts to play defensively, raising their shield in an attempt to block the attack (1 AP). The troll passes their attack test with 4 degrees of success, and the hero passes their defense test with only 3, but this is still enough for them to interpose their shield between their body and the blow. The troll rolls damage, and the 8 damage is not enough to overcome the BR of the hero’s shield, so the blow slides off harmlessly...*
+
+@@ 10 par
+*The hero, now standing, presses the attack...*

@@ -1,0 +1,32 @@
+@@ 1 titulo
+Thu’um Talents
+
+@@ 2 titulo
+Adept of the Voice
+
+@@ 3 par
+*The character has gained substantial control over their Thu’um.* **Adept (Willpower)** The character is allowed to Test Endurance to not spend a Stamina Point for the second word in a shout, but the third word still costs a Stamina Point to use.
+
+@@ 4 titulo
+Prudent Voice
+
+@@ 5 par
+*The character understands the power of restraint, making them capable of using their Voice in more subtle ways.* **Expert (Willpower) Requires: Adept of the Voice** The character can utilize their voice in subtle ways to affect the world around them. By making a simple +0 Thu’um test, the Tongue can affect something that they can see within their Willpower Bonus in meters with any effect that could be caused by one of the words they know, like igniting something easily flammable by using the word for fire, Yol, or cause something small to move by using the word for force, Fus.
+
+@@ 6 par
+What is possible this talent is up to the GM, but the effect is generally small and innocuous, though it is still apparent to those nearby that the Tongue is using their Voice.
+
+@@ 7 titulo
+Master of the Voice
+
+@@ 8 par
+*The character has gained total control over their Thu’um.* **Master (Willpower) Requires: Adept of the Voice** The character can now use the second word of a shout without spending a Stamina Point. Additionally, they may make a +0 Endurance test to not spend a Stamina Point for the Third Word in a shout.
+
+@@ 9 titulo
+Voice of the Ancients
+
+@@ 10 par
+*The character’s speech becomes too powerful for mortals to behold, as the world trembles under the power of their Voice.* **Master (Willpower) Requires: Master of the Voice** Through meditating upon the true meaning of speech, the character’s voice has become too powerful for mere mortals. Shouts that inflict damage add the Tongue’s WB to the damage inflicted, and any shout that can be resisted adds a -10 penalty to doing so (after any modifiers chosen).
+
+@@ 11 par
+Additionally, the character can speak with their full voice to gain +20 on Intimidation tests made while doing so. In combat, they can use a Secondary Action and 1 SP to force all characters who can hear them clearly to make an Endurance test. Those who fail gain the Dazed condition until the end of their next Turn.

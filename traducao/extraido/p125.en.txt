@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 6: Magic
+
+@@ 2 centro
+*“The Charm is intensified by the energy you bring to it, by your own skills, just as all spells are. Your imagination*
+
+@@ 3 par
+*and your Willpower are the keys. There is no need for a spell to give you a resistance to air, or a resistance to flowers, and after you cast the Charm, you must forget there is even a need for a spell to give you resistance to fire. Do not confuse what I am saying: resistance is not about ignoring the fire’s reality. You will feel the substance of flame, the texture of it, its hunger, and even the heat of it, but you will know that it will not hurt or injure you.”*
+
+@@ 4 centro
+*Sotha Sil, “2920, Last Year of the First Era”*

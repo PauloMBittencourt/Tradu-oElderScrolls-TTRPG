@@ -1,0 +1,167 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+1d4
+
+@@ 8 celula
+1d6
+
+@@ 9 celula
+1d8
+
+@@ 10 celula
+1d10
+
+@@ 11 celula
+2d6
+
+@@ 12 celula
+2d8
+
+@@ 13 celula
+2d10
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 celula
+1d4
+
+@@ 18 celula
+1d6
+
+@@ 19 celula
+1d8
+
+@@ 20 celula
+1d10
+
+@@ 21 celula
+2d6
+
+@@ 22 celula
+2d8
+
+@@ 23 celula
+2d10
+
+@@ 24 celula
+**Nível:**
+
+@@ 25 celula
+**Custo:**
+
+@@ 26 celula
+**[Força]**
+
+@@ 27 celula
+**Nível:**
+
+@@ 28 celula
+**Custo:**
+
+@@ 29 celula
+**[Força]**
+
+@@ 30 celula
+**Nível:**
+
+@@ 31 celula
+**Nível:**
+
+@@ 32 titulo
+Misticismo
+
+@@ 33 par
+Misticismo é uma escola mais obscura, cujos feitiços manipulam a própria magicka. Seus efeitos incluem vincular ou aprisionar almas e refletir feitiços.
+
+@@ 34 titulo
+Absorver [Característica]
+
+@@ 35 par
+*“Guerreiros e magos dependem de suas especialidades. Enfraqueça-as e torne suas habilidades quase inúteis.”* **À Distância (100 m), [For, Res, Agi, Int, Von, Per, Car], Manutenção**
+
+@@ 36 par
+Lança magia drenante contra um personagem a até 100 m. Por 1 rodada, o alvo sofre penalidade de [Força do Feitiço] em testes da [Característica], e o conjurador recebe bônus igual nesses testes. Se o feitiço for Refletido, seu efeito líquido é nulo.
+
+@@ 37 titulo
+Absorver Vida
+
+@@ 38 par
+*“Várias escolas já reivindicaram este feitiço: Restauração, Necromancia e Misticismo. Guarde-o para quando se sentir vampiresco.”* **Corpo a Corpo (1 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 39 par
+Drena a vida de um personagem a até 1 m, causando [Força do Feitiço] de dano mágico. O conjurador recupera PV iguais à metade do dano causado após reduções (arredonde para cima). Se for Refletido, o efeito líquido é nulo.
+
+@@ 40 titulo
+Absorver Magicka
+
+@@ 41 par
+*“Normalmente, todos acabam perdendo. Mas, encantado em uma arma, é essencial para quem nasceu sob o signo do Atronach.”* **Direto**
+
+@@ 42 par
+Um personagem a até 50 m deve passar em um teste de Vontade ou perder [Força do Feitiço] de magicka. O conjurador recupera PM iguais à perda. Se for Refletido, o efeito líquido é nulo.
+
+@@ 43 titulo
+Detectar [Tipo]
+
+@@ 44 par
+*“A intenção e o uso de um objeto alteram sua assinatura mágica. Assim é possível distinguir uma chave de uma adaga.”* **Manutenção, Instantâneo, [Vida, Mortos-Vivos, Magia, (outros)]**
+
+@@ 45 par
+O conjurador enxerga objetos e efeitos do [Tipo] escolhido a até [Força do Feitiço] metros por 1 minuto. Eles aparecem como contornos tênues e cintilantes, mesmo no escuro, através de objetos ou quando o conjurador está Cego.
+
+@@ 46 titulo
+Dissipar
+
+@@ 47 par
+*“Desfaz efeitos mágicos benéficos e nocivos de todas as escolas.”*
+
+@@ 48 par
+Remove do conjurador todos os efeitos mágicos de qualquer origem cujo nível seja [Força do Feitiço] ou menor. Encantamentos constantes reativam após 1d4 rodadas.
+
+@@ 49 titulo
+Forma Etérea
+
+@@ 50 par
+*“Antes que tenha ideias, os dormitórios femininos do campus são protegidos contra este feitiço. Use-o com responsabilidade, a menos que queira explicar ao Arquimago por que ficou preso em uma parede.”* **Manutenção**
+
+@@ 51 centro
+**Custo:** 11
+
+@@ 52 par
+O conjurador recebe o Traço Incorpóreo por 1 rodada.
+
+@@ 53 titulo
+Marca
+
+@@ 54 par
+*“Como diz o ditado: lar é onde está sua marca!”* **Instantâneo**
+
+@@ 55 centro
+**Custo:** 6
+
+@@ 56 par
+Cria uma marca mágica invisível no local onde o conjurador está. Um personagem pode se teleportar para ela com o feitiço Retorno. O número de marcas que pode manter é igual a seu Bônus de Inteligência.

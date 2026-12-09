@@ -1,0 +1,68 @@
+@@ 1 titulo
+Step 5: Round End
+
+@@ 2 par
+Once all characters have had a Turn, the round is over, regardless of the amount of AP any characters have remaining. Any effects or Conditions that specify a duration of “until the end of the round” end now.
+
+@@ 3 titulo
+Step 6: Encounter Ends
+
+@@ 4 par
+Repeat steps 4 and 5 until the combat is finished or the event that triggered the switch into structured time is resolved.
+
+@@ 5 titulo
+Mapping Combat
+
+@@ 6 par
+This chapter assumes players are using some sort of grid or battle map to track the positions of characters. **For ease of use, each grid square in such a system should represent a square meter.** More details on using a combat grid, or advice for playing the game without one, can be found later in this chapter.
+
+@@ 7 titulo
+Action Types
+
+@@ 8 par
+{Actions} represent all the things that a character can do during an encounter. The maximum number of times that a character can act during a round is determined by their max AP. **All non-free actions cost at least 1 AP unless otherwise stated.**
+
+@@ 9 par
+{Primary Actions} can only be taken during the character’s own Turn. They are dedicated combat actions where the character is the instigator, and a character may take any number. An {extended action} is an Action that requires the use of more than one AP, which can cause it to require more than one Turn.
+
+@@ 10 par
+{Secondary Actions} can only be taken during the character’s own Turn **or** as reactions. They are combat actions that require less dedication from the character and can be taken somewhat reactively to battlefield circumstances. A character may take any number of these.
+
+@@ 11 par
+{Reactions} are actions that are taken to counter or resist other characters’ actions or other events that the character is aware of. Only one reaction attempt is permitted for each threat or event, but any number of reactions may be made per round (provided that the character has Action Points left for that round to spend).
+
+@@ 12 par
+{Special Actions} are a unique class of actions that are often taken when a character has gained Advantage in combat and has included the chosen Special Action in their Combat Style’s Special Advantages (page 69). Otherwise, Special Actions can be either primary/secondary actions or reactions, and they follow all the normal rules for an Action of their type.
+
+@@ 13 par
+{Free Actions} can be taken at any time during the combat round and cost no Action Points to activate; though the GM should keep in mind what is reasonable for a character to achieve in six seconds.
+
+@@ 14 titulo
+Multiple Action Turns
+
+@@ 15 par
+Because characters can take multiple primary or secondary actions on their Turn, it is possible that characters can use up all of their AP to create some interesting action combinations when their Turn arises. **When declaring multiple actions on their Turn, the character must declare them individually, resolving other character’s reactions first before declaring and resolving any more.**
+
+@@ 16 titulo
+Primary Actions
+
+@@ 17 par
+The following primary actions are all actions that can only be taken during a character’s own Turn. Unless otherwise noted, they cost 1 AP.
+
+@@ 18 par
+**Attack** The character can make an attack with a melee or ranged weapon. **A character may make no more than two total attacks in a single round.** When attacking they can use one of three optional variations of this action. A player must declare if their character is choosing one of these variations before the attack test has been made.
+
+@@ 19 item
+**All Out Attack (melee only):** The character makes a melee attack with a +20 bonus by spending an additional AP. This is not an Extended Action.
+
+@@ 20 item
+**Coup de Grâce:** The character makes a killing blow against a helpless target. A helpless target is one who is either unconscious, both restrained *and* prone, or otherwise physically incapable of defending themselves. The GM may rule that certain characters cannot be killed in this way depending on the circumstances. This kills the target outright. For unarmed Coup de Grâce, refer to the Grappling rules.
+
+@@ 21 item
+**Precision Strike:** A character attempting a precision strike is aiming to hit a particular part of their opponent’s body and thus suffers a -20 penalty on the attack test. If successful, the character may choose the hit location of that attack in addition to resolving any other effects the attack would have. **Disengage** The character can use this action to retreat from combat with an enemy. If they move out of an enemy’s engagement range during this Turn then the attack of opportunity reaction or other delayed actions/reactions, may not be taken against them.
+
+@@ 22 par
+**Cast Magic** The character casts a spell that they know using the rules for spellcasting found in Chapter 6: Magic (page 125). **This may be used to cast spells that count as attacks, but a character may make no more than two attacks in a single round.**
+
+@@ 23 par
+**Delay Turn** The character declares a set of circumstances in which they will act. The character then skips their Turn without spending

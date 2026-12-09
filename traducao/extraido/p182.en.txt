@@ -1,0 +1,212 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**ENC**
+
+@@ 3 celula
+**Price**
+
+@@ 4 celula
+Dice
+
+@@ 5 celula
+Game Set
+
+@@ 6 celula
+Deck of Cards
+
+@@ 7 celula
+Tickets to local Event
+
+@@ 8 celula
+Book
+
+@@ 9 celula
+Lute/Harp
+
+@@ 10 celula
+Drum
+
+@@ 11 celula
+Flute
+
+@@ 12 celula
+Horn
+
+@@ 13 celula
+**Type**
+
+@@ 14 celula
+**Price**
+
+@@ 15 celula
+Common Clothes (EL 100)
+
+@@ 16 celula
+Fine Clothes (EL 400)
+
+@@ 17 celula
+Traveler’s Clothes (EL 100)
+
+@@ 18 celula
+Robes (EL 400)
+
+@@ 19 celula
+Gemstone
+
+@@ 20 celula
+Gemstone (Flawless)
+
+@@ 21 celula
+Ring (simple, EL 250)
+
+@@ 22 celula
+Ring (fine, EL 500)
+
+@@ 23 celula
+Ring (jeweled, EL 1000)
+
+@@ 24 celula
+Ring (extravagant, EL 1500)
+
+@@ 25 celula
+Necklace/Amulet (simple, EL 250)
+
+@@ 26 celula
+Necklace/Amulet (fine, EL 500)
+
+@@ 27 celula
+Necklace/Amulet (jeweled, EL 1000)
+
+@@ 28 celula
+Necklace/Amulet (extravagant, EL 1500)
+
+@@ 29 celula
+**Type**
+
+@@ 30 celula
+**Price**
+
+@@ 31 celula
+Cow
+
+@@ 32 celula
+Horse (draft)
+
+@@ 33 celula
+Horse (riding)
+
+@@ 34 celula
+Horse (war)
+
+@@ 35 celula
+Guar
+
+@@ 36 celula
+Guar (war)
+
+@@ 37 celula
+Chicken
+
+@@ 38 celula
+Pig
+
+@@ 39 celula
+Sheep
+
+@@ 40 celula
+Slave
+
+@@ 41 celula
+**Type**
+
+@@ 42 celula
+**Price**
+
+@@ 43 celula
+Hovel/Shack
+
+@@ 44 celula
+Cabin/Cottage
+
+@@ 45 celula
+Apartment
+
+@@ 46 celula
+Small House
+
+@@ 47 celula
+Large House
+
+@@ 48 celula
+Villa/Mansion
+
+@@ 49 celula
+Estate
+
+@@ 50 celula
+Cart (small)
+
+@@ 51 celula
+Cart (large)
+
+@@ 52 celula
+Wagon
+
+@@ 53 celula
+Rowboat
+
+@@ 54 celula
+Sailboat
+
+@@ 55 celula
+Silt Strider
+
+@@ 56 celula
+Ship (small)
+
+@@ 57 celula
+Ship (large)
+
+@@ 58 celula
+Warship (small)
+
+@@ 59 celula
+Warship (large)
+
+@@ 60 titulo
+Entertainment & Recreation
+
+@@ 61 par
+The prices here are for books, games, and other assorted recreational or entertainment items. Most of these have no game effect, though the GM might rule that characters can learn certain things by reading books or by giving them bonuses on tests for referencing them. Superior quality might reflect nicer looking materials, or in the case of books, that the book itself is a rare edition.
+
+@@ 62 centro
+**Entertainment & Recreation**
+
+@@ 63 titulo
+Clothing & Jewelry
+
+@@ 64 par
+As with food, clothing varies drastically across Tamriel. As such the items in this section are meant to be generic and apply regardless of culture. Superior quality clothing or jewelry looks better or is more durable, depending on the item. Clothing items have an ENC of 1 (0 when worn) and jewelry an ENC of 0.
+
+@@ 65 centro
+**Clothing & Jewelry**
+
+@@ 66 titulo
+Livestock & Pets
+
+@@ 67 par
+Livestock is critical to the survival of many communities. The cost to maintain livestock (grazing is usually free, but it is important to have food stockpiled) for a week is roughly a twentieth of the animal’s price.
+
+@@ 68 centro
+**Livestock**
+
+@@ 69 titulo
+Property & Transportation
+
+@@ 70 par
+Some adventurers are not wanderers and own property of their own. For some this takes the form of a small home, while others own and operate entire ships! Maintaining a property or means of transportation costs 1% of its total price every month.
+
+@@ 71 centro
+**Property & Transport**

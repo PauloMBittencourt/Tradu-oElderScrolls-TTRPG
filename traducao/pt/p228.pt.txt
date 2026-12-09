@@ -1,0 +1,47 @@
+@@ 1 titulo
+Poder do Urso
+
+@@ 2 par
+*“Suas garras são sua maior arma. Rasgue a armadura e a carne da presa!”* **Adepto (Qualquer); exige Urso-homem** Num ataque com garras, aplique Danificado (1) ao local atingido se o dado, antes de bônus, mostrar 11; se mostrar 12, Danificado (2). Ganha +1 grau em Instinto Bestial.
+
+@@ 3 titulo
+Chamado do Lobo
+
+@@ 4 par
+*“Semeie medo no coração da presa. Seu uivo paralisará sua coragem!”* **Adepto (Qualquer); exige Lobisomem** Uma vez por dia, gaste 1 PA para uivar na forma bestial. Todos a até 20 m que ouvirem testam Pânico +10. Ganha +1 grau em Instinto Bestial.
+
+@@ 5 titulo
+Dentes e Garras Afiados
+
+@@ 6 par
+*“As armas de sua fera interior ficaram tão afiadas quanto navalhas. Rasgue a presa!”* **Especialista (Força)** Armas Naturais causam +2 de dano na forma bestial, como bônus de material de arma.
+
+@@ 7 titulo
+Instinto Aprimorado
+
+@@ 8 par
+*“Sua união com a fera é admirável, criança. Sua aptidão bestial cresce.”* **Especialista (Qualquer)** Instinto Bestial aumenta em 1 grau.
+
+@@ 9 titulo
+Domínio Bestial
+
+@@ 10 par
+*“Você libertou todo o poder da fera. Rasgue até saciar-se!”* **Mestre (Qualquer)** Instinto Bestial aumenta em 1 grau.
+
+@@ 11 titulo
+Aspecto da Força
+
+@@ 12 par
+*“Abater a presa: um dos três aspectos do Caçador.”* **Mestre (Força); incompatível com Aspecto da Astúcia ou da Tenacidade** Na forma bestial, Ataque Poderoso acrescenta 4 de dano por Ponto de Vigor gasto, até +12. Instinto Bestial aumenta em 1 grau.
+
+@@ 13 titulo
+Aspecto da Astúcia
+
+@@ 14 par
+*“Correr mais e ser mais esperto que a presa: um dos três aspectos do Caçador.”* **Mestre (Agilidade, Percepção); incompatível com Aspecto da Força ou da Tenacidade** Na forma bestial, ganha Sentidos Sobrenaturais (Visão, Audição e Olfato, 30) e dobra o bônus de Agilidade ao calcular Velocidade. Instinto Bestial aumenta em 1 grau.
+
+@@ 15 titulo
+Aspecto da Tenacidade
+
+@@ 16 par
+*“Resistir e desgastar a presa: um dos três aspectos do Caçador.”* **Mestre (Resistência); incompatível com Aspecto da Força ou da Astúcia** Aumenta em 1 a Resistência Natural da forma bestial, ganha Resistência Natural (2) na forma normal e reduz à metade as penalidades de ferimentos passivos. Ao transformar-se, ganha 10 PV atuais. Instinto Bestial aumenta em 1 grau.

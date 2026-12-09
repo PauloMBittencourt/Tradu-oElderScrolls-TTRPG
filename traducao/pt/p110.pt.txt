@@ -1,0 +1,92 @@
+@@ 1 par
+**Cura de Ferimentos Não Tratados** O personagem não recupera PV naturalmente enquanto tiver Ferimentos sem tratamento. **Além de restaurar PV, a cura mágica recebida por um personagem Ferido remove temporariamente os Efeitos Passivos e adia a perda de consciência por um número de rodadas igual aos PV restaurados. Se recuperar todos os PV enquanto ainda tiver um Ferimento sem tratamento, ele fica Mutilado porque o Ferimento cicatrizou de forma inadequada.**
+
+@@ 2 par
+**Tratamento de Ferimentos** Um Ferimento pode ser tratado com um teste bem-sucedido de Ofício [Medicina], que leva cerca de uma hora. Depois que os Ferimentos do personagem forem tratados, ele poderá voltar a se curar naturalmente. Um Ferimento ligado à Condição Membro Aleijado só pode ser tratado uma vez por Descanso Longo. Se o teste resultar em Fracasso Dramático, o membro fica imediatamente Mutilado. **Cura de Ferimentos** Após o tratamento, o Ferimento pode cicatrizar adequadamente. Se o personagem recuperar PV, por meios mágicos ou naturais, em quantidade igual ou superior ao dano que causou o Ferimento, este e todos os seus efeitos desaparecem. A exceção é que membros perdidos não podem ser recuperados dessa forma.
+
+@@ 3 titulo
+Condições
+
+@@ 4 par
+Condições são fatores externos que afetam o personagem e suas capacidades, em vez de características de sua natureza.
+
+@@ 5 titulo
+Sangrando (X)
+
+@@ 6 par
+Reduza o Limiar de Ferimento em 1. Ao fim do próximo Turno do personagem, ele sofre X pontos de dano, que ignoram Proteção e Resistência; depois, X diminui em 1. Se o personagem recuperar PV de qualquer fonte, subtraia de X todos os PV restaurados, inclusive os que ultrapassariam seu máximo.
+
+@@ 7 par
+Sangramento também pode ser reduzido com um teste de Ofício [Medicina] +0 e o uso de um Kit de Curandeiro. Reduza X pelos GS do teste. O kit não é consumido.
+
+@@ 8 par
+Se X chegar a 0, a Condição Sangrando termina.
+
+@@ 9 par
+Se um personagem que já está Sangrando (X) receber novamente essa Condição, some os valores de X e substitua a Condição atual pelo resultado.
+
+@@ 10 par
+**Nota sobre Regra Opcional: Ferimentos Alternativos** Se o grupo usar a regra opcional de Ferimentos, substitua “Reduza o Limiar de Ferimento em 1” por “O personagem sofre -10 em Testes de Choque”.
+
+@@ 11 titulo
+Cego
+
+@@ 12 par
+O personagem perde toda a visão e sofre as seguintes penalidades:
+
+@@ 13 item
+Não consegue ver nada.
+
+@@ 14 item
+Sofre -30 em testes que se beneficiam da visão.
+
+@@ 15 item
+Fracassa automaticamente em testes que dependem apenas da visão.
+
+@@ 16 titulo
+Em Chamas (X)
+
+@@ 17 par
+O alvo está envolto em chamas, cuja intensidade é indicada por X.
+
+@@ 18 item
+**Início do Turno:** Ao fim de cada Turno, o personagem em chamas sofre um único acerto que causa X pontos de Dano de Fogo no Local de Acerto apropriado, por padrão o Tronco. Depois, aumente X em 1.
+
+@@ 19 item
+**Acúmulo de Chamas:** Se o personagem receber outra instância dessa Condição, some os dois valores de X. **Agir:** No início de um Turno, o personagem em chamas deve passar num teste de Vontade com penalidade de -20 para tentar qualquer ação que não seja apagar o fogo.
+
+@@ 20 item
+**Apagar o Fogo:** Em seu Turno, o personagem pode gastar 1 PA e fazer um teste de Força ou Agilidade com bônus de +20 e penalidade de -10 para cada ponto de X acima de 1. Ele fica Caído e, se tiver sucesso, deixa de estar Em Chamas.
+
+@@ 21 titulo
+Camaleão (X)
+
+@@ 22 par
+O personagem se mistura ao ambiente. Testes baseados na visão para detectá-lo sofrem penalidade de -X. Se ele receber essa Condição mais de uma vez, aplique apenas o maior valor.
+
+@@ 23 titulo
+Membro Aleijado
+
+@@ 24 par
+Uma parte do corpo do personagem fica temporariamente inutilizada. Ele pode ter várias instâncias dessa Condição ao mesmo tempo, desde que cada uma afete um Local de Acerto ou parte do corpo diferente. Uma parte aleijada sofre as mesmas penalidades de uma parte perdida. Se o Local de Acerto for a cabeça, use Olho Perdido ou Orelha Perdida; se for o Tronco, use a Condição Dano a Órgão.
+
+@@ 25 titulo
+Zonzo
+
+@@ 26 par
+O personagem recebe 1 PA a menos no início de cada rodada, até o mínimo de 1 PA.
+
+@@ 27 titulo
+Surdo
+
+@@ 28 par
+O personagem perde toda a audição e sofre as seguintes penalidades:
+
+@@ 29 item
+Não consegue ouvir nada.
+
+@@ 30 item
+Sofre -30 em testes que se beneficiam da audição.
+
+@@ 31 item
+Fracassa automaticamente em testes que dependem apenas da audição.

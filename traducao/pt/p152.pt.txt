@@ -1,0 +1,32 @@
+@@ 1 titulo
+Rito da Visão da Alma
+
+@@ 2 par
+Ritual necromântico relativamente simples para sondar a mente de uma alma negra aprisionada em uma gema. É rápido e exige teste de Necromancia com +20 resistido por teste de Vontade do alvo com −10. Em caso de sucesso, o necromante lê a mente da alma; se falhar, não pode repetir o ritual por 7 dias.
+
+@@ 3 titulo
+Rito da Transferência Mortal
+
+@@ 4 par
+Permite prolongar a própria vida por artes necromânticas. Exige o coração recente de um ser com alma Negra (homem, mer ou pessoa bestial). O conhecimento é muito raro e só aparece em textos negros obscuros.
+
+@@ 5 par
+O rito só pode ser feito à noite. Prepare magicamente um altar com teste de Necromancia com +0, rolado em segredo pelo Mestre. Prepare também uma arma com a qualidade Mágica e um cálice ritual de 1.500 drakes, ambos com testes de Necromancia.
+
+@@ 6 par
+Coloque o coração no altar e golpeie-o com a arma preparada. Recolha no cálice cada gota de sangue que ficar na arma. Se beber o sangue em até 5 minutos, sua vida natural se prolonga por 1d100 anos. Se for um lich, apenas deixa de se decompor e mantém aparência viva durante esse período.
+
+@@ 7 par
+Se o teste inicial de Necromancia falhar, o rito dá errado e a vida não é prolongada. Role 1d5 e então essa quantidade de dados de 5 faces; some os resultados. O personagem envelhece esse número de anos (ou se decompõe, se for um lich).
+
+@@ 8 titulo
+Armadilha de Almas
+
+@@ 9 par
+Cria uma rede etérea que atrai almas a quilômetros de distância. Quando seres inteligentes morrem na área, seus últimos pensamentos tornam-se iscas para o desejo da alma de alcançar a vida após a morte. Pouquíssimos conhecem o rito; menos ainda podem executá-lo. Até Príncipes Daédricos negociariam por tal tesouro.
+
+@@ 10 par
+Exige um altar especial com uma Urna das Almas ornamentada, artefato misterioso e inestimável cujo acesso sempre requer grande sacrifício. O rito leva 12 horas e exige teste de Necromancia com −20. Em caso de sucesso, a rede cobre um número de quilômetros igual a 50 vezes os GS. Almas Negras que morrerem na área são presas na urna até serem transferidas para gemas da alma.
+
+@@ 11 par
+Há formas de evitar a armadilha. Em geral, seguir os ensinamentos de uma divindade e cumprir seus sacramentos ajuda a alma a chegar ao destino adequado. Solo consagrado também repele a rede. Por fim, guias espirituais muito habilidosos podem conduzir uma alma perdida, mas isso exige um ritual complexo e grande rapidez.

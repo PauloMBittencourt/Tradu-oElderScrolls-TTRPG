@@ -1,0 +1,74 @@
+@@ 1 titulo
+Attacking & Defending
+
+@@ 2 par
+Combat is resolved as an exchange of blows between two characters. This exchange is simulated by the {Combat Roll}, in which a pair of attack and defense tests are compared.
+
+@@ 3 titulo
+Step 1: Attack
+
+@@ 4 par
+The attacker first chooses their target, weapon, and combat style for the attack before making the attack test and applying any relevant circumstantial modifiers. **Weapons not included in the character’s combat style are made at the standard untrained -20 penalty for all attack and defense tests.**
+
+@@ 5 item
+**Melee Weapon Attacks:** The attacker makes a Combat Style test using either *Strength or Agility* against a target within the range of their weapon.
+
+@@ 6 item
+**Ranged Weapon Attacks:** The attacker makes a Combat Style test using *Agility* against a target within the range of their weapon.
+
+@@ 7 item
+**Cast Magic Attacks:** The attacking caster makes a skill test with the skill corresponding to the school of the spell.
+
+@@ 8 titulo
+Step 2: Defend
+
+@@ 9 par
+The defender then picks their method of defense and combat style before making the defense test. A character must be aware of an attack to defend against it, and must choose to defend before the attacker has rolled.
+
+@@ 10 item
+**Evade:** The defender rolls an Evade test (*Agility*).
+
+@@ 11 item
+**Parry:** Melee weapons or shields may be used to parry melee attacks. The defender makes the Combat Style test using *Strength or Agility*.
+
+@@ 12 item
+**Block:** Shields may be used to block ranged or melee attacks. The defender makes a Combat Style test using *Strength*.
+
+@@ 13 item
+**Counter-Attack:** The characters both attempt to strike the other while parrying their opponent’s blows. The defender also makes a melee attack, using the rules above. Both characters count as “attackers” in step 3.
+
+@@ 14 titulo
+Step 3: Roll Tests & Determine Result
+
+@@ 15 par
+If one character is able to gain a significant advantage over their opponent in melee, they are said to have gained an {Advantage}. Note that if a defender does not try to defend, or cannot do so, they are treated as having automatically failed.
+
+@@ 16 item
+**Both characters fail:** Neither attack nor defense resolves.
+
+@@ 17 item
+**1 character fails:** The winner gains an advantage (if melee).
+
+@@ 18 item
+**Attacker wins:** The attack is successful, the attacker chooses how to utilize their advantage, and resolves it.
+
+@@ 19 item
+**Defender wins:** The defense is successful, the defender chooses how to utilize their advantage and resolves it.
+
+@@ 20 item
+**Both characters pass:** No characters gain an advantage.
+
+@@ 21 item
+**Attack vs. Block:** The defender blocks the attack regardless of attacker degrees of success. Resolve the block using the rules in Step 4 as if the defender won.
+
+@@ 22 item
+**Attack vs. Parry or Evade:** The defense is negated if the attacker has more degrees of success. Resolve the attack.
+
+@@ 23 item
+**Counter-Attack:** Whichever character achieves more degrees of success hits the other. If both characters achieve the same degrees of success, then neither the Attack nor the Counter-Attack resolve.
+
+@@ 24 par
+**Critical Success/Failure** If one character critically succeeded, treat it as if they succeeded with more DoS than their opponent (if their opponent succeeded at all). They also gain an advantage. If one character rolls a critical failure, and their opponent passed, then their opponent counts as having critically succeeded. If one character critically succeeds and the other fails, or one succeeds and one critically fails, then the character who succeeded gains two advantages, which can stack if applicable. If both sides roll a critical success or failure, then no advantage is gained, and neither attack nor defense resolves.
+
+@@ 25 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in this chapter, then an attack resulting in a critical success causes a wound to the hit location of the attack.

@@ -1,0 +1,592 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    52.93600082397461,
+    136.6420135498047,
+    71.51200103759766
+   ]
+  ],
+  "en": "Special Actions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    69.91300201416016,
+    299.16607666015625,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    298.859375,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.724853515625,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    299.1700744628906,
+    122.89399719238281
+   ],
+   [
+    36.15620040893555,
+    121.91300201416016,
+    218.1719970703125,
+    135.8939971923828
+   ]
+  ],
+  "en": "Special actions reflect unique ways that characters can engage in combat, and **can be taken as actions of their listed type** during a combat roll. Alternatively, if a character has one of these special actions in their list of Special Advantages (page 69), it can be used as an advantage instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    147.39199829101562,
+    60.96299743652344,
+    161.38400268554688
+   ]
+  ],
+  "en": "Arise",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    161.11099243164062,
+    115.48380279541016,
+    174.32200622558594
+   ],
+   [
+    35.507198333740234,
+    173.91299438476562,
+    299.6941223144531,
+    187.8939971923828
+   ],
+   [
+    36.18920135498047,
+    186.91299438476562,
+    299.6136779785156,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    271.8399963378906,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Secondary Action** Allows the character to use a momentary opening to roll back up to their feet, removing the prone condition without granting opponents the ability to make an attack of opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    225.39199829101562,
+    59.58469772338867,
+    239.38400268554688
+   ]
+  ],
+  "en": "Bash",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    239.11099243164062,
+    105.19110870361328,
+    252.32200622558594
+   ],
+   [
+    36.11220169067383,
+    251.91299438476562,
+    299.6407775878906,
+    265.8940124511719
+   ],
+   [
+    36.0077018737793,
+    264.9129943847656,
+    299.2196044921875,
+    278.8940124511719
+   ],
+   [
+    36.11220169067383,
+    277.9129943847656,
+    299.1796569824219,
+    291.8940124511719
+   ],
+   [
+    36.24530029296875,
+    290.9129943847656,
+    299.2525634765625,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.8725280761719,
+    317.8940124511719
+   ],
+   [
+    36.543399810791016,
+    316.9129943847656,
+    181.4353790283203,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Primary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics, unarmed Combat Style, or Evade skill. If they win, their opponent is knocked back 1 meter, loses an AP, and must make an Acrobatics test to avoid falling prone. Target character cannot be of larger size and must be within 2 meters.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    342.3919982910156,
+    113.9447021484375,
+    356.3840026855469
+   ]
+  ],
+  "en": "Blind Opponent",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    356.1109924316406,
+    115.48380279541016,
+    369.3219909667969
+   ],
+   [
+    36.11220169067383,
+    368.9129943847656,
+    299.5999755859375,
+    382.8940124511719
+   ],
+   [
+    36.277198791503906,
+    381.9129943847656,
+    299.07208251953125,
+    395.8940124511719
+   ],
+   [
+    36.543399810791016,
+    394.9129943847656,
+    301.2574157714844,
+    408.8940124511719
+   ],
+   [
+    34.95830154418945,
+    407.9129943847656,
+    299.3345947265625,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    257.5179443359375,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Secondary Action** Character makes a Combat Style test which their opponent may oppose with their Evade or Combat Style (if wielding a shield). If the target loses, they become blinded for 1 round. The character must reasonably have access to some way to blind their opponent (thrown sand or rocks, for example).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    446.3919982910156,
+    71.7166976928711,
+    460.3840026855469
+   ]
+  ],
+  "en": "Disarm",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    460.1109924316406,
+    105.19110870361328,
+    473.3219909667969
+   ],
+   [
+    36.11220169067383,
+    472.9129943847656,
+    299.6407775878906,
+    486.8940124511719
+   ],
+   [
+    36.0077018737793,
+    485.9129943847656,
+    299.8098449707031,
+    499.8940124511719
+   ],
+   [
+    36.145198822021484,
+    498.9129943847656,
+    301.6435852050781,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.4336242675781,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.12054443359375,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    299.6392822265625,
+    551.8939819335938
+   ],
+   [
+    36.277198791503906,
+    550.9130249023438,
+    259.45281982421875,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Primary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their unarmed Combat Style or Athletics skill. If the target of the disarm attempt loses, the character may choose to either take the target’s weapon if they have a free hand or fling the target’s weapon 1d4 meters in a random direction. Target cannot be of larger size and must be within 2 meters. Cannot disarm natural weapons.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    576.3920288085938,
+    60.04000473022461,
+    590.3839721679688
+   ]
+  ],
+  "en": "Feint",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    590.1110229492188,
+    105.19110870361328,
+    603.322021484375
+   ],
+   [
+    36.11220169067383,
+    602.9130249023438,
+    299.44012451171875,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.4298095703125,
+    629.8939819335938
+   ],
+   [
+    36.543399810791016,
+    628.9130249023438,
+    299.6523742675781,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    299.51708984375,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    260.1040344238281,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Primary Action** Character attempts a Combat Style or Deceive test against an opponent’s Observe or Combat Style within a 2m range. If successful, they treat their next melee attack against the target as if they were Hidden. This effect only applies if the attack occurs before the end of the character’s current Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    49.91569900512695,
+    681.8300170898438,
+    241.58270263671875,
+    694.3800048828125
+   ]
+  ],
+  "en": "*“The best techniques are passed on by the survivors.”*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    180.0,
+    707.8300170898438,
+    241.11900329589844,
+    720.3800048828125
+   ]
+  ],
+  "en": "*-- Gaiden Shinji*",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    56.391998291015625,
+    397.1308288574219,
+    70.38400268554688
+   ]
+  ],
+  "en": "Force Movement",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    70.11100006103516,
+    384.1910705566406,
+    83.3219985961914
+   ],
+   [
+    315.1122131347656,
+    82.91300201416016,
+    578.766845703125,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    580.5323486328125,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.240478515625,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.6386108398438,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    578.2946166992188,
+    148.8939971923828
+   ],
+   [
+    315.0351867675781,
+    147.91299438476562,
+    530.5363159179688,
+    161.8939971923828
+   ]
+  ],
+  "en": "**Primary Action** Character makes a Combat Style test which their opponent may oppose with their Combat Style or Athletics skill. If they win, they may move themself and their opponent up to three meters in any direction (they must both move in the same direction and the same amount) as the character shifts the location of the fight. Target character must be within melee range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    173.39199829101562,
+    344.9434814453125,
+    187.38400268554688
+   ]
+  ],
+  "en": "Resist",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    187.11099243164062,
+    394.4837646484375,
+    200.32200622558594
+   ],
+   [
+    315.1122131347656,
+    199.91299438476562,
+    578.6408081054688,
+    213.8939971923828
+   ],
+   [
+    315.0076904296875,
+    212.91299438476562,
+    579.033447265625,
+    226.8939971923828
+   ],
+   [
+    315.189208984375,
+    225.91299438476562,
+    578.3585815429688,
+    239.8939971923828
+   ],
+   [
+    315.2221984863281,
+    238.91299438476562,
+    451.4022216796875,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Secondary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics or unarmed Combat Style skill. If they win, they may escape being restrained, grappled, or blinded.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    264.3919982910156,
+    331.7724914550781,
+    278.3840026855469
+   ]
+  ],
+  "en": "Trip",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    278.1109924316406,
+    394.4837646484375,
+    291.3219909667969
+   ],
+   [
+    315.1122131347656,
+    290.9129943847656,
+    578.6408081054688,
+    304.8940124511719
+   ],
+   [
+    315.0076904296875,
+    303.9129943847656,
+    578.2196044921875,
+    317.8940124511719
+   ],
+   [
+    315.1122131347656,
+    316.9129943847656,
+    578.156494140625,
+    330.8940124511719
+   ],
+   [
+    315.25628662109375,
+    329.9129943847656,
+    578.3251342773438,
+    343.8940124511719
+   ],
+   [
+    315.0076904296875,
+    342.9129943847656,
+    387.1897277832031,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Secondary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics, unarmed Combat Style, or Evade skill. If they win, their opponent falls prone. Target character cannot be of larger size and must be within 2 meters.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

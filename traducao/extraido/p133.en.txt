@@ -1,0 +1,86 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Spell Str**
+
+@@ 5 celula
+**Armor Profile**
+
+@@ 6 celula
+Inferior Partial Daedric
+
+@@ 7 celula
+Inferior Full Daedric
+
+@@ 8 celula
+Partial Daedric
+
+@@ 9 celula
+Full Daedric
+
+@@ 10 celula
+Superior Partial Daedric
+
+@@ 11 celula
+Superior Full Daedric
+
+@@ 12 celula
+**Level:**
+
+@@ 13 celula
+**Cost:**
+
+@@ 14 celula
+**[Spell Str]**
+
+@@ 15 celula
+**Spell Str**
+
+@@ 16 celula
+**Weapon Profile**
+
+@@ 17 celula
+Primitive Quality
+
+@@ 18 celula
+Standard
+
+@@ 19 celula
+Proven Quality
+
+@@ 20 titulo
+Conjuration
+
+@@ 21 par
+The school of Conjuration focuses on calling upon otherworldly entities. These entities can manifest in a number of different forms.
+
+@@ 22 titulo
+Conjure [Armor]
+
+@@ 23 par
+*Manifests a set of infernal armour on the caster’s body.* **Upkeep, Instant**
+
+@@ 24 par
+Summons one of the following sets of Bound Daedric armour (Both Arms; Both Legs; Body; or Head) that follows the profile determined by its [Spell Str]. The armour slots this spell summons must be determined when the spell is learned.
+
+@@ 25 par
+This piece of armor magically replaces whatever armor the caster is currently wearing on that location for **one minute**. The armor piece counts as one weight class lighter for the purpose of armor penalties and does not need to be among the caster’s trained armor classes in its combat style. The armour has the Bound and Summoned traits.
+
+@@ 26 titulo
+Conjure [Weapon]
+
+@@ 27 par
+*Invokes a spectral weapon of Daedric origin in one’s hands.* **Upkeep, Instant**
+
+@@ 28 par
+Summons a Bound Daedric weapon or shield of casters choice that follows the profile determined by its [Spell Str]. The weapon type must be determined when the spell is learned.
+
+@@ 29 par
+This weapon appears in the caster’s hand(s) for the duration of the spell or until the weapon leaves the caster’s hands. The caster gains a [Spell Str] weapon (with ammo) with the Bound and Summoned traits of the chosen type for **one minute**. Weapons with the reload quality are not loaded when they are summoned; however, the value of the first Reload action is reduced by 1. If the weapon is not in any of the caster’s Combat Styles, they count it as being Trained (+0).

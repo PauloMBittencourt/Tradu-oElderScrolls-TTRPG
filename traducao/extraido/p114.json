@@ -1,0 +1,438 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    66.97260284423828,
+    294.260009765625,
+    84.21260070800781,
+    306.2699890136719
+   ]
+  ],
+  "en": "**Roll**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    104.1312026977539,
+    294.260009765625,
+    127.56121063232422,
+    306.2699890136719
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    68.38490295410156,
+    73.25988006591797,
+    85.6249008178711,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Roll**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    107.31500244140625,
+    73.25988006591797,
+    130.7449951171875,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    252.00070190429688,
+    58.01000213623047,
+    359.9997253417969,
+    70.0199966430664
+   ]
+  ],
+  "en": "**Combat Panic Test Results**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    107.31500244140625,
+    88.68412780761719,
+    552.8325805664062,
+    101.39412689208984
+   ],
+   [
+    107.31500244140625,
+    100.68412780761719,
+    533.4490966796875,
+    113.39412689208984
+   ]
+  ],
+  "en": "**Startled:** The character is startled by the source of panic. They jump in their boots and pause for a brief moment as they struggle to reassess the situation. They may not make any reactions until the beginning of their next Turn.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    107.31500244140625,
+    115.93400573730469,
+    541.5707397460938,
+    128.6439971923828
+   ],
+   [
+    107.31500244140625,
+    127.93400573730469,
+    434.30303955078125,
+    140.6439971923828
+   ]
+  ],
+  "en": "**Spooked:** The character gets the shakes from the source of their panic. Fretting, nervous, and full of doubt, they suffer a -10 penalty to all tests for the rest of the encounter unless they snap out of it.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    107.31500244140625,
+    143.1840057373047,
+    549.158447265625,
+    155.8939971923828
+   ],
+   [
+    107.31500244140625,
+    155.1840057373047,
+    556.469970703125,
+    167.8939971923828
+   ],
+   [
+    107.31500244140625,
+    167.1840057373047,
+    225.40304565429688,
+    179.8939971923828
+   ]
+  ],
+  "en": "**Frightened:** The character is taken aback, and their teeth clatter in their skull as they inch back from the source of their panic. The character cannot willingly approach the object of their fear, and they suffer a –10 penalty to all tests until the end of the encounter.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    107.31500244140625,
+    182.4338836669922,
+    553.6890869140625,
+    195.1438751220703
+   ],
+   [
+    107.31500244140625,
+    194.4338836669922,
+    544.088134765625,
+    207.1438751220703
+   ],
+   [
+    107.31500244140625,
+    206.4338836669922,
+    460.2900390625,
+    219.1438751220703
+   ]
+  ],
+  "en": "**Lost Composure:** The character loses their nerve and freezes in place. Their will to act is decimated by the stress on their mind from the source of their Panic. The character may take no actions until they snap out of it. After snapping out of it, the character will make all tests at a –10 penalty for the rest of the encounter.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    107.31500244140625,
+    221.6838836669922,
+    553.59814453125,
+    234.3938751220703
+   ],
+   [
+    107.31500244140625,
+    233.6838836669922,
+    553.97900390625,
+    246.3938751220703
+   ],
+   [
+    107.31500244140625,
+    245.6838836669922,
+    554.599365234375,
+    258.3938903808594
+   ],
+   [
+    107.31500244140625,
+    257.6838684082031,
+    404.19195556640625,
+    270.3938903808594
+   ]
+  ],
+  "en": "**Running and Screaming:** The character breaks down with fear and flees. They must immediately flee directly away from the source of their fear as fast as they can, which includes ditching equipment slowing them down. They must do everything in their power to accomplish this and is at a -20 penalty to all tests. Once away from the danger, they must successfully snap out of it to regain control, or the encounter must end.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    248.60580444335938,
+    279.010009765625,
+    363.3948059082031,
+    291.0199890136719
+   ]
+  ],
+  "en": "**Combat Horror Test Results**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.1312026977539,
+    309.6841735839844,
+    528.9150390625,
+    322.3941955566406
+   ],
+   [
+    104.13130187988281,
+    321.6841735839844,
+    550.6962890625,
+    334.3941955566406
+   ],
+   [
+    104.13130187988281,
+    333.6841735839844,
+    307.5382995605469,
+    346.3941955566406
+   ]
+  ],
+  "en": "**Momentary Blackout:** The character is so overcome with horror that their mind fails them for a few precious seconds in the face of this horror. The character drops to the ground unconscious for 1 round and has a -10 penalty to all actions afterwards for the rest of the encounter.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    348.93408203125,
+    543.0159912109375,
+    361.64410400390625
+   ],
+   [
+    104.13130187988281,
+    360.93408203125,
+    546.3053588867188,
+    373.64410400390625
+   ],
+   [
+    104.13130187988281,
+    372.93408203125,
+    556.9345703125,
+    385.64410400390625
+   ]
+  ],
+  "en": "**Uncontrollable Vomiting:** The character’s own body reacts with a gut wrenching sound as the character’s innards empty themselves, and they start vomiting uncontrollably. The character bends over and vomits for 1 round and is considered helpless during this time. Afterwards the character is still nauseous and loses 1 Stamina point immediately.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    388.1839904785156,
+    555.7152099609375,
+    400.8940124511719
+   ],
+   [
+    104.13130187988281,
+    400.1839904785156,
+    540.2454223632812,
+    412.8940124511719
+   ],
+   [
+    104.13130187988281,
+    412.1839904785156,
+    540.08544921875,
+    424.8940124511719
+   ],
+   [
+    104.13130187988281,
+    424.1839904785156,
+    514.594482421875,
+    436.8940124511719
+   ]
+  ],
+  "en": "**Manic Terror:** The Character’s mind cracks like a fragile glass sculpture, and they begin to laugh maniacally. Turning upon the closest nearby friend or foe they start attacking them with whatever weapon they have in their hands at the moment. The character can attempt to snap out of it at the start of their first Turn each round or be knocked unconscious to stop their manic rampage. Afterwards the character loses 1d4 Stamina points immediately.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    439.43389892578125,
+    557.1156616210938,
+    452.1439208984375
+   ],
+   [
+    104.13130187988281,
+    451.43389892578125,
+    555.5162353515625,
+    464.1439208984375
+   ],
+   [
+    104.13130187988281,
+    463.43389892578125,
+    223.080322265625,
+    476.1439208984375
+   ]
+  ],
+  "en": "**Hopeless and Despairing:** The character falls to the ground and cries out in despair and terror while shutting out all other sounds, babbling and mumbling to themselves for comfort for 1d6 rounds. When they regain their senses they immediately lose 1d4 Stamina.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    478.68389892578125,
+    546.9166870117188,
+    491.3939208984375
+   ],
+   [
+    104.13130187988281,
+    490.68389892578125,
+    524.2174072265625,
+    503.3939208984375
+   ]
+  ],
+  "en": "**Blackout:** The character’s mind snaps like a twig, unable to truly process the horror of the situation and collapsing instead. The character goes catatonic for 1d4 hours and cannot be roused by normal means during this time.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    505.9336853027344,
+    524.1566772460938,
+    518.6436767578125
+   ],
+   [
+    104.13130187988281,
+    517.9337158203125,
+    555.527587890625,
+    530.6436767578125
+   ],
+   [
+    104.13130187988281,
+    529.9337158203125,
+    539.5953979492188,
+    542.6436767578125
+   ],
+   [
+    104.13130187988281,
+    541.9337158203125,
+    530.6852416992188,
+    554.6436767578125
+   ]
+  ],
+  "en": "**Mind Break:** The character’s will bends as their mind shatters. They drop to the ground while stuttering and mumbling incomprehensibly for 1d6 rounds. The character’s mind is irrepressibly damaged, and they lose either 1d8 Willpower or Personality (player’s choice) permanently from the harrowing experience. Afterwards, the character cannot attack or approach the source of horror until they snap out of the effect or for the rest of the encounter.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    104.13130187988281,
+    557.1837158203125,
+    547.5454711914062,
+    569.8936767578125
+   ],
+   [
+    104.13130187988281,
+    569.1837158203125,
+    552.6983032226562,
+    581.8936767578125
+   ],
+   [
+    104.13130187988281,
+    581.1837158203125,
+    170.601318359375,
+    593.8936767578125
+   ]
+  ],
+  "en": "**Scared to Death:** The character is so immeasurably overcome with terror and horror that their heart stops beating; they must make an Endurance test or die on the spot. Should they succeed, they instead fall catatonic for 1d4 hours as with Blackout.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

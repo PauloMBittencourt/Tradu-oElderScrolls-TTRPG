@@ -1,0 +1,212 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**RB**
+
+@@ 3 celula
+**(½ do valor básico)**
+
+@@ 4 celula
+**Qualidades**
+
+@@ 5 celula
+**ENC**
+
+@@ 6 celula
+**Nível Enc.**
+
+@@ 7 celula
+**Preço**
+
+@@ 8 celula
+Couro Cru Escudo
+
+@@ 9 celula
+(3) 4 vs gelo
+
+@@ 10 celula
+**Leve**
+
+@@ 11 celula
+Quitina Escudo
+
+@@ 12 celula
+(4) 5 vs fogo
+
+@@ 13 celula
+Couro Escudo
+
+@@ 14 celula
+(4) 5 vs fogo
+
+@@ 15 celula
+**Leve**
+
+@@ 16 celula
+Pele Escudo
+
+@@ 17 celula
+(4) 5 vs gelo
+
+@@ 18 celula
+**Leve**
+
+@@ 19 celula
+Couro de Netch Escudo
+
+@@ 20 celula
+(4) 5 vs choque
+
+@@ 21 celula
+**Leve**
+
+@@ 22 celula
+Osso Moldado Escudo
+
+@@ 23 celula
+**Leve**
+
+@@ 24 celula
+Ferro Escudo
+
+@@ 25 celula
+**Média**
+
+@@ 26 celula
+Pedra da Lua Escudo
+
+@@ 27 celula
+**Leve**
+
+@@ 28 celula
+Mágica
+
+@@ 29 celula
+Dreugh Escudo
+
+@@ 30 celula
+**Média**
+
+@@ 31 celula
+, Mág.
+
+@@ 32 celula
+Aço Escudo
+
+@@ 33 celula
+**Média**
+
+@@ 34 celula
+Dwemer Escudo
+
+@@ 35 celula
+**Média**
+
+@@ 36 celula
+Mágica
+
+@@ 37 celula
+Mithril Escudo
+
+@@ 38 celula
+Mágica
+
+@@ 39 celula
+Oricalco Escudo
+
+@@ 40 celula
+**Média**
+
+@@ 41 celula
+Adamantino Escudo
+
+@@ 42 celula
+**Média**
+
+@@ 43 celula
+Malaquita Escudo
+
+@@ 44 celula
+Mágica
+
+@@ 45 celula
+Escamas de Dragão Escudo
+
+@@ 46 celula
+**Média**
+
+@@ 47 celula
+, Mág.
+
+@@ 48 celula
+Ébano Escudo
+
+@@ 49 celula
+**Pesada**
+
+@@ 50 celula
+Mágica
+
+@@ 51 celula
+Daédrico Escudo
+
+@@ 52 celula
+**Pesada**
+
+@@ 53 celula
+Mágica
+
+@@ 54 celula
+Stalhrim Escudo
+
+@@ 55 celula
+(6) 12 vs gelo
+
+@@ 56 celula
+**Média**
+
+@@ 57 celula
+Mágica
+
+@@ 58 celula
+Osso de Dragão Escudo
+
+@@ 59 celula
+**Pesada**
+
+@@ 60 celula
+Mágica
+
+@@ 61 titulo
+Escudos
+
+@@ 62 par
+Escudos são armas defensivas que protegem contra ataques. Contam como armaduras neste sistema, mas seguem regras próprias.
+
+@@ 63 titulo
+Resistência de Bloqueio
+
+@@ 64 par
+Em vez de RA, um escudo tem {Resistência de Bloqueio} (RB), que combina cobertura e dureza. Ao bloquear, o atacante rola o dano. Se for igual ou inferior à RB, nada acontece. Se superar a RB, o defensor sofre o dano no braço do escudo. **Contra dano mágico, a RB conta pela metade (arredonde para cima), a menos que o escudo tenha RB mágica específica.**
+
+@@ 65 par
+Assim, embora o escudo proteja, bloquear golpes pesados repetidamente drena a energia do defensor, até que ele se canse e não consiga sustentar a defesa.
+
+@@ 66 centro
+**Escudos**
+
+@@ 67 centro
+**RB Mágica**
+
+@@ 68 titulo
+Tipos de Escudo
+
+@@ 69 par
+**Escudo de Corpo:** Qualquer escudo pode ser comprado nessa versão. Fica uma classe de peso acima (até Superpesada), tem ENC +1 e custa 25% mais. Concede +10 em testes para bloquear, mas reduz a Velocidade do usuário em 1.
+
+@@ 70 par
+**Targa:** Qualquer escudo pode ser comprado como targa. Fica uma classe de peso abaixo e custa 25% menos. Sua RB cai pela metade (arredonde para cima). Conta como mão livre apenas para empunhar armas Pequenas ou agarrar.
+
+@@ 71 par
+**Broquel:** Qualquer escudo pode ser comprado como broquel. Fica uma classe de peso abaixo, tem ENC −1 e custa 25% menos. Não pode Bloquear; em vez disso, soma 1 GS a testes bem-sucedidos de Aparar. Se vencer um teste resistido de Aparar, o defensor sempre obtém Vantagem, mas ainda paga o PA se escolher a Ação Especial Vantagem.

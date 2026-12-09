@@ -1,0 +1,41 @@
+@@ 1 par
+On the equinox, the character must place the morpholith in the dish and intone the rites specified in the Book of Law, beginning at dawn and continuing without end until sunset of the same day. They must also choose a Daedric Prince whom they are attempting to contact and make a Mysticism skill test with a -20 penalty to see if they successfully performed the rites.
+
+@@ 2 par
+The character may then present the purified morpholith to the Daedric Prince for their inscription, assuming the Prince deems them worthy. Once inscribed, the morpholith is transformed into a Sigil Stone. Such an inscription represents a contract between the character and the Prince in question, which may be invoked through further use of the Sigil Stone.
+
+@@ 3 par
+If the character fails the Mysticism test, the ritual backfires. Roll 2d4 + 3 on the mysticism backfire effect table.
+
+@@ 4 par
+**Using the Stone** In the future, if character communicates directly with the Daedric Prince who inscribed the Sigil Stone, they may invoke the compact (known as the conjurational charter) between the two of them. The character then activates the charged Sigil Stone (with a Mysticism skill test). This transports the stone through the liminal barrier, opening a portal between Mundus and the Prince’s realm of Oblivion. The portal may only remain open for a short period of time (a minute at most), and it is the Daedric Prince who gets to decide where the portal leads within their realm.
+
+@@ 5 par
+If the character fails the Mysticism test, the ritual backfires. Roll 2d4 + 3 on the mysticism backfire effect table.
+
+@@ 6 titulo
+Rite of Motion
+
+@@ 7 par
+Allows a character to teleport themselves, or several people, over vast distances. The ritual requires a magic circle be created, which requires a Mysticism skill test. The GM should make this test for the character in secret, and note the results. Knowledge of this ritual is uncommon to most mages.
+
+@@ 8 par
+The ritual itself is an hour long incantation, requiring a Mysticism skill test with a -20 penalty. The character must also pay 500 magicka, which can be paid with any magicka source as per the normal rules for ritual spellcasting. Any characters who will be teleported must be within the circle throughout. When the character makes the test, they must choose a target location. This can be anywhere that they have ever been, or scried, as long as they can clearly picture the location in their mind. If they pass the test, any characters within the circle (which can include the character) are instantly transported to that location. If the caster rolls an unlucky number on the test the characters are sent to a random location instead (chosen by the GM).
+
+@@ 9 par
+Alternatively, the active character can utilize the memories of some other character (assuming they are within the circle) to determine the target location. This requires a Willpower test on the part of the character providing the memories and adds a -10 penalty to the active character’s Mysticism test.
+
+@@ 10 titulo
+Rite of Princely Summoning
+
+@@ 11 par
+Masters of Conjuration are able to summon the presence of the Daedric Princes themselves using a technique unknown to most mages. To summon a Daedric Prince’s presence, the caster must perform a ritual containing many complex incantations that takes 6 hours on the Prince in question’s Summoning Day (as shown below). At the conclusion of the ritual, make a Conjuration test at -30. On a success, the Prince hears the caster’s summons and may answer them if they so wish.
+
+@@ 12 par
+If the ritual is done on a day other than the prince’s summoning day, roll a d10. On a 10, the Prince entertains the caster’s summons. On a 4-9, nothing happens. On a 2-3, the Daedric Prince is insulted and smites the caster, dealing 10d10 Magic damage. On a 1, the Prince hears the caster’s summons, though will most likely not be happy being disturbed when it is not their Summoning Day.
+
+@@ 13 par
+Additionally, if the caster is attempting to summon a Daedric Prince on their Summoning Day and it is storming with thunder, on a d10 roll of a 8+ Sheogorath appears instead.
+
+@@ 14 par
+**Prince Summoning Days:** 1st of Morning Star - Clavicus Vile 13th of Morning Star - Meridia 2nd of Sun’s Dawn - Sheogorath 16th of Sun’s Dawn - Sanguine 5th of First Seed - Hermaeus Mora 21st of First Seed - Azura 9th of Rain’s Hand - Peryite 9th of Second Seed - Namira 5th of Mid Year - Hircine 10th of Sun’s Height - Vaermina 8th of Hearthfire - Nocturnal 8th of Frostfall - Malacath 13th of Frostfall - Mephala 2nd of Sun’s Dusk - Boethiah 20th of Sun’s Dusk - Mehrunes Dagon 20th of Evening Star - Molag Bal

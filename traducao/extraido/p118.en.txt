@@ -1,0 +1,101 @@
+@@ 1 titulo
+Frostlimb
+
+@@ 2 par
+*d100: 51-52* A relatively obscure Disease, Frostlimb causes intense sensations of coldness within the victim’s arms and legs, especially their fingers. As a result, fine motor skills are punished greatly, and the effect of Frost damage is greatly magnified.
+
+@@ 3 par
+**Symptoms:**
+
+@@ 4 item
+-10 to all tests that require fine motor skills
+
+@@ 5 item
+Gain Weakness (Frost, 3)
+
+@@ 6 par
+**Carriers:** Trolls, Mammoths, Falmer
+
+@@ 7 titulo
+Greenspore
+
+@@ 8 par
+*d100: 53-55* Carried primarily by slaughterfish, Greenspore is a mind affecting fungus that causes irritability and mild dementia. The spores take root in the victim’s mind but are easily treated in the early stages. Mature Greenspore can cause permanent brain damage.
+
+@@ 9 par
+**Symptoms:**
+
+@@ 10 item
+Drain Personality 15 pts
+
+@@ 11 par
+**Carriers:** Slaughterfish, Zombies
+
+@@ 12 titulo
+Helljoint
+
+@@ 13 par
+*d100: 56-60* Helljoint is a mild inflammatory disease that causes swelling of the joints and mild irritating pain. It is extremely common in northern climates and is easily contracted. Luckily, it is just as easily cured.
+
+@@ 14 par
+**Symptoms:**
+
+@@ 15 item
+Drain Agility 10 pts
+
+@@ 16 par
+**Carriers:** Zombies, Cliff Racers, Wolves
+
+@@ 17 titulo
+The Rattles
+
+@@ 18 par
+*d100: 61-65* The Rattles is a mild disease of subtle nervous ticks. The Rattles cause light finger ticks and forgetfulness. Victims of the Rattles are reported as appearing restless to the point of irritation, though the sufferers of the disease aren’t aware of their ticks unless paying deliberate attention.
+
+@@ 19 par
+**Symptoms:**
+
+@@ 20 item
+-10 to Agility tests that require fine motor skills
+
+@@ 21 item
+Drain Willpower 10 pts
+
+@@ 22 par
+**Carriers:** Cave Rats, Nix-Hounds, Chaurus, Zombies, Skeletons
+
+@@ 23 titulo
+Red Fever
+
+@@ 24 par
+*d100: 66-70* A notorious and common illness, Red Fever often hits during late autumn or through contact with wild wolves or dogs. The fever is short lived but intense, causing intense sweating, fever, vomiting, and often other unpleasant bodily functions. Red Fever is known to put even the mightiest warrior into fits of anguish for its brief, but hellish, duration.
+
+@@ 25 par
+**Symptoms:**
+
+@@ 26 item
+Succeed a -40 Encumbrance test or become completely disabled (but still conscious) by the violent symptoms of the disease for 24 hours
+
+@@ 27 par
+**Carriers:** Wolves, Dogs, Cave Rats
+
+@@ 28 par
+**Additional Effects:** After three days, this disease is automatically cured.
+
+@@ 29 titulo
+Rockjoint
+
+@@ 30 par
+*d100: 71-80* Rockjoint is a pervasive and ubiquitous disease across Tamriel. Every adventurer, noble lord, or peasant farmer has either had Rockjoint or has personally known someone with Rockjoint. Rockjoint swells the knees and elbows with sensitive and painful fluids that bloat and then stiffen and can lead to total immobility if left unchecked.
+
+@@ 31 par
+**Symptoms:**
+
+@@ 32 item
+Drain Agility 20 pts
+
+@@ 33 item
+Reduce StrB by 1
+
+@@ 34 par
+**Carriers:** Guar, Alit, Wolves, Cave Rats, Bears, Horkers, Foxes, Traps, Zombies

@@ -1,0 +1,59 @@
+@@ 1 par
+Na maioria das aventuras há conflitos, e muitas vezes eles são físicos. Afinal, o mundo de Nirn pode ser perigoso. Guerras, monstros estranhos, criminosos, mercenários e inúmeras outras situações podem obrigar um grupo a recorrer à violência para alcançar seus objetivos ou simplesmente colocá-lo em perigo. Este capítulo apresenta as regras para resolver combates e outras mecânicas para lidar com as diversas situações que os jogadores podem encontrar durante suas aventuras.
+
+@@ 2 titulo
+Uma Nota sobre o Tempo
+
+@@ 3 par
+O UESRPG divide o tempo em duas categorias: tempo narrativo e tempo estruturado. O {Tempo Narrativo} é usado quando as tarefas não exigem uma resolução em que cada instante importa. Na prática, isso inclui quase todas as situações fora de combate. Em termos de jogo, é um período durante o qual o Mestre pode avançar o tempo livremente, conforme as necessidades da história e dos jogadores. Ele pode resumir a longa travessia do grupo por um vasto deserto ou acompanhar uma conversa importante minuto a minuto.
+
+@@ 4 par
+O {Tempo Estruturado} é usado em acontecimentos nos quais cada segundo conta e a ordem exata das ações é crucial. O combate quase sempre ocorre em tempo estruturado, para o qual se destinam as regras deste capítulo, embora o Mestre também possa optar por resolvê-lo em tempo narrativo.
+
+@@ 5 titulo
+Combate
+
+@@ 6 par
+A maior unidade de tempo estruturado é o encontro. Um {Encontro} representa uma sequência completa de acontecimentos dramáticos que forma um bloco de tempo estruturado. Ele pode ocorrer entre períodos de tempo narrativo ou ser seguido por outro encontro. Encontros centrados numa cena de combate são chamados de Encontros de Combate.
+
+@@ 7 par
+Os encontros são divididos em {Rodadas}: períodos em que os personagens agem, cada um representando cerca de seis segundos de tempo real. Durante uma rodada, o Mestre percorre a ordem de iniciativa do maior valor ao menor e dá a cada personagem um Turno quando chega sua vez. Em seu Turno, o personagem ativo gasta pelo menos 1 PA para realizar uma Ação e resolve seus efeitos. Às vezes, as regras mencionam “posições” na iniciativa: são apenas os valores individuais nessa ordem.
+
+@@ 8 titulo
+Duração dos Efeitos
+
+@@ 9 par
+A duração dos efeitos é medida em rodadas e termina logo após a posição na iniciativa em que o efeito começou. Por exemplo, se um Orc ficar atordoado por 2 rodadas em seu Turno, permanecerá assim até logo depois do fim de seu Turno duas rodadas mais tarde, supondo que ele ocorra na mesma posição da iniciativa.
+
+@@ 10 titulo
+Resumo do Combate
+
+@@ 11 par
+Os Encontros de Combate podem ser resolvidos seguindo estas etapas:
+
+@@ 12 titulo
+Etapa 1: Determinar a Surpresa
+
+@@ 13 par
+Se um ou mais personagens não esperam um ataque ou desconhecem as intenções do atacante, foram surpreendidos. O Mestre determina quais personagens estão surpresos na primeira rodada de combate. Personagens surpresos não rolam 1d6 para a iniciativa; usam apenas sua Iniciativa. Eles também só podem realizar Reações até o fim de seu primeiro Turno.
+
+@@ 14 titulo
+Etapa 2: Descrever a Cena
+
+@@ 15 par
+Antes de os personagens começarem seus turnos, o Mestre deve descrever o que eles percebem da situação: os combatentes que enfrentam, as posições de todos os envolvidos e o ambiente em que lutam. Se o grupo usa um mapa de batalha ou uma grade, este é o momento de prepará-lo!
+
+@@ 16 titulo
+Etapa 3: Determinar a Iniciativa
+
+@@ 17 par
+Para definir a ordem dos turnos em cada rodada de combate, todos os envolvidos fazem uma {Rolagem de Iniciativa.} Role 1d6 e some a Iniciativa do personagem. Para desempatar, compare primeiro a Iniciativa e depois o Bônus de Sorte; assim, os PJs vencem os PdMs. Outros empates podem ser resolvidos por rolagens resistidas de Sorte ou a critério do Mestre. O Mestre rola a iniciativa dos PdMs e deve fazer uma só rolagem para grupos grandes de PdMs semelhantes. Se novos combatentes entrarem em cena, basta rolar a iniciativa deles e colocá-los na ordem apropriada.
+
+@@ 18 titulo
+Etapa 4: Início da Rodada
+
+@@ 19 par
+Começando pelo personagem com a maior iniciativa, cada um realiza um Turno. **No início da rodada, todos os personagens recuperam seus PA. Durante seu Turno, o personagem ativo gasta PA para realizar ações de combate e resolve seus efeitos.** Quando termina, o personagem seguinte na ordem de iniciativa realiza seu Turno. Isso se repete até que todos tenham agido.
+
+@@ 20 par
+**Regra Opcional: Recuperação de PA por Turno** Para uma experiência estratégica diferente, o grupo pode usar esta variante de recuperação de PA. No início do combate, todos os personagens começam a primeira rodada com seu máximo de PA. Nas rodadas seguintes, cada personagem recupera seus PA no início de seu Turno, em vez de recuperá-los no início da rodada.

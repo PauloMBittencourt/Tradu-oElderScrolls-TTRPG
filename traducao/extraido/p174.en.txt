@@ -1,0 +1,251 @@
+@@ 1 celula
+**Name**
+
+@@ 2 celula
+**Dam Mod**
+
+@@ 3 celula
+**Qualities**
+
+@@ 4 celula
+**ENC**
+
+@@ 5 celula
+**Enchant Lvl**
+
+@@ 6 celula
+**Price Mod**
+
+@@ 7 celula
+Chitin
+
+@@ 8 celula
+0.8 x Price
+
+@@ 9 celula
+Iron
+
+@@ 10 celula
+0.8 x Price
+
+@@ 11 celula
+Silver
+
+@@ 12 celula
+Silvered
+
+@@ 13 celula
+1.3 x Price
+
+@@ 14 celula
+Steel
+
+@@ 15 celula
+1.0 x Price
+
+@@ 16 celula
+Dwemer
+
+@@ 17 celula
+Magic
+
+@@ 18 celula
+6.0 x Price
+
+@@ 19 celula
+Moonstone
+
+@@ 20 celula
+Magic
+
+@@ 21 celula
+5.0 x Price
+
+@@ 22 celula
+Orichalcum
+
+@@ 23 celula
+4.0 x Price
+
+@@ 24 celula
+Adamantium
+
+@@ 25 celula
+8.0 x Price
+
+@@ 26 celula
+Malachite
+
+@@ 27 celula
+Magic
+
+@@ 28 celula
+7.0 x Price
+
+@@ 29 celula
+Stalhrim
+
+@@ 30 celula
+Magic
+
+@@ 31 celula
+12.0 x Price
+
+@@ 32 celula
+Daedric
+
+@@ 33 celula
+Magic
+
+@@ 34 celula
+15.0 x Price
+
+@@ 35 celula
+Ebony
+
+@@ 36 celula
+Magic
+
+@@ 37 celula
+10.0 x Price
+
+@@ 38 celula
+Dragonbone
+
+@@ 39 celula
+Magic
+
+@@ 40 celula
+30.0 x Price
+
+@@ 41 celula
+**Type**
+
+@@ 42 celula
+**Dam**
+
+@@ 43 celula
+**H**
+
+@@ 44 celula
+**Reach/Range**
+
+@@ 45 celula
+**Qualities**
+
+@@ 46 celula
+**ENC**
+
+@@ 47 celula
+**Price**
+
+@@ 48 celula
+Net
+
+@@ 49 celula
+1H
+
+@@ 50 celula
+2m
+
+@@ 51 celula
+Entangling, Thrown (3/4/5)
+
+@@ 52 celula
+Bola
+
+@@ 53 celula
+1H
+
+@@ 54 celula
+Thrown (5/10/15), Snare
+
+@@ 55 celula
+Sling
+
+@@ 56 celula
+1d4
+
+@@ 57 celula
+1H
+
+@@ 58 celula
+**Reload(1), Small, Sling**
+
+@@ 59 celula
+**Name**
+
+@@ 60 celula
+**Dam Mod**
+
+@@ 61 celula
+**Enchant Lvl**
+
+@@ 62 celula
+**Price Mod**
+
+@@ 63 celula
+Cloth
+
+@@ 64 celula
+1.0 x Price
+
+@@ 65 celula
+Hemp
+
+@@ 66 celula
+2.0 x Price
+
+@@ 67 celula
+Leather Straps
+
+@@ 68 celula
+3.0 x Price
+
+@@ 69 celula
+Netch L. Straps
+
+@@ 70 celula
+5.0 x Price
+
+@@ 71 celula
+Silk
+
+@@ 72 celula
+10.0 x Price
+
+@@ 73 celula
+Dreugh Hide
+
+@@ 74 celula
+15.0 x Price
+
+@@ 75 centro
+**Melee Weapon Materials**
+
+@@ 76 centro
+**Utility Weapons**
+
+@@ 77 centro
+**Sling Materials**
+
+@@ 78 centro
+**Special Melee Weapon Materials**
+
+@@ 79 item
+**Wood (0.5 x price, 100 EL):** No modifier for Quarterstaffs and Maces. Halves damage of all other weapons.
+
+@@ 80 item
+**Bone (0.5 x price, 0 EL):** Weapon deals half damage.
+
+@@ 81 par
+**Special Melee Weapon Qualities** Certain extra qualities that can be used to enhance an existing weapon. Often only provided by skilled craftsmen. Price modifiers are based on the final price of the weapon after material modifiers.
+
+@@ 82 item
+**Runed (+20% Price):** Gains Magic.
+
+@@ 83 item
+**Silvered (+30% Price):** Gains Magic, counts as silver for damage purposes.
+
+@@ 84 item
+**Spell Focus (+50% Price):** Gains Focus.

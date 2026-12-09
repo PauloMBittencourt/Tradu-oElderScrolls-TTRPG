@@ -1,0 +1,74 @@
+@@ 1 titulo
+Novo traço: Índice de Convergência (X)
+
+@@ 2 par
+Permite convergir realidades alternativas para mudar o próprio mundo por meio da Magia das Sombras. X, de 1 a 10, mede essa capacidade bruta.
+
+@@ 3 par
+O Índice de Convergência (IC) mede o poder de manipular sombras: quanto maior, mais forte. É representado por Índice de Convergência (X) e determina o uso de Poderes e Rituais de Congruência.
+
+@@ 4 titulo
+Habilidades de Congruência
+
+@@ 5 par
+**Poderes de Congruência** torcem sombras para afetar as forças que as criaram.
+
+@@ 6 par
+**Rituais de Congruência** são semelhantes, mas exigem mais preparação e foco. Nenhum deles consome Magicka.
+
+@@ 7 par
+A Magia das Sombras depende da característica regente definida pelo ritual de iniciação. Com Inteligência, o mago deduz a realidade desejada com tamanha precisão que as sombras obedecem; com Percepção, enxerga as fissuras do universo e retira delas as alternativas desejadas; com Presença, convence as sombras a servi-lo.
+
+@@ 8 titulo
+Usar Habilidades de Congruência
+
+@@ 9 par
+Ao usar um Poder ou Ritual, o mago reserva parte de seu poder bruto para essa habilidade.
+
+@@ 10 par
+Escolha quantos pontos inteiros positivos de IC comprometerá e teste a característica regente do ritual, aplicando os modificadores do poder ou ritual.
+
+@@ 11 par
+Para cada ponto de IC escolhido abaixo de seu máximo, ganhe +10 no teste; para cada ponto acima, sofra -10.
+
+@@ 12 par
+Se usar menos IC que o máximo, o sucesso ativa a habilidade; a falha a impede
+
+@@ 13 par
+e causa Desarmonia Menor. Se usar mais que o máximo, o sucesso ativa a habilidade mas causa Desarmonia Menor; a falha a impede e causa Desarmonia Maior.
+
+@@ 14 par
+Sucesso Crítico evita qualquer desarmonia, independentemente do IC usado. Falha Crítica causa Desarmonia Maior.
+
+@@ 15 par
+Usar a habilidade apenas com pensamento impõe -20 ao teste de Congruência. Usar só uma mão impõe -10. Sem gestos das mãos, o teste sofre -20.
+
+@@ 16 titulo
+Poderes de Congruência
+
+@@ 17 par
+Só podem ser usados depois de aprendidos. Quem tem IC de pelo menos 1 pode aprendê-los pelo XP indicado.
+
+@@ 18 par
+São magia, mas não feitiços para fins de outros efeitos, inclusive traços e talentos. Sua ativação segue regras especiais semelhantes à conjuração em combate:
+
+@@ 19 item
+O teste de ativação também é o teste de ataque; compare seus graus de sucesso com os do defensor.
+
+@@ 20 item
+O Mestre pode aplicar modificadores circunstanciais adequados.
+
+@@ 21 item
+Poderes de Congruência **não** ganham nem usam Vantagens.
+
+@@ 22 item
+Não podem ser aparados nem contra-atacados, apenas bloqueados ou evitados.
+
+@@ 23 item
+Não se beneficiam de habilidades que gastam Pontos de Vigor.
+
+@@ 24 par
+Cada poder tem uma dificuldade básica somada ao modificador por IC comprometido. Às vezes ela depende também da duração escolhida.
+
+@@ 25 par
+Ativar exige a ação indicada e as duas mãos livres. Cada mão ocupada impõe -20 ao teste da característica regente. Talentos que reduzem essa exigência na conjuração também valem aqui.

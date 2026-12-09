@@ -1,0 +1,23 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Resultado**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 centro
+**Reações Adversas de Misticismo**
+
+@@ 6 par
+**Visão:** Todos a algumas dezenas de metros veem flashes de eventos aleatórios. **Sifão de Magicka:** O conjurador perde 1d8 magicka; um personagem aleatório a até 30 m recebe o mesmo valor. **Esquecimento:** Na próxima tentativa de lançar um feitiço em até 1 minuto, descobre que o esqueceu até o fim do período. **Torvelinho:** Percebe o tempo de modo não linear por 1d4 rodadas e precisa passar em Percepção para agir. **Visão Infinita:** Enxerga vários planos da realidade e fica Cego por 1d4 rodadas. **Dobra:** Desaparece e reaparece num ponto aleatório a até 300 m. **Conversa Involuntária:** Liga-se telepaticamente a alguém aleatório a até 100 m. Ambos ouvem os pensamentos um do outro por 1d4 minutos e precisam testar Vontade a cada rodada para agir. **Inversão:** Por 1d6 rodadas, os feitiços do conjurador têm efeitos opostos; o Mestre decide quais. **Zona Antimagia:** Uma área de 25 m surge em volta do conjurador. Todos nela perdem a magicka atual; encantamentos constantes param até sair, outros perdem a carga e poções perdem o efeito para sempre. Dura 1d4 minutos. **Fogo da Alma:** O conjurador testa Vontade ou sua alma é destruída, matando-o instantaneamente.
+
+@@ 7 centro
+**Reações Adversas de Restauração**
+
+@@ 8 par
+**Sobressalto:** Todos a algumas dezenas de metros se contraem levemente. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **Praga:** Plantas a até 50 m murcham e morrem. **Sem Fôlego:** Perde 1d4 PVg. **Envelhecimento Localizado:** Um membro aleatório fica Inutilizado por 1d8 rodadas. **Força Recém-Descoberta:** Recebe 50 de Força por 1 minuto, mas qualquer ação além de ficar parado exige teste de Agilidade com −40; se falhar, cai. **Algo Está Errado...:** Seu corpo se transforma. Role 1d10 para cada Característica; resultados 6+ trocam de valor com o próximo 6+. Repita a cada hora por 1d4 horas, depois o corpo volta ao normal. **Contorções:** Espasmos o deixam indefeso por 1d4 rodadas. **Crescimento Excessivo:** Um membro aleatório cresce sem controle e fica Inutilizado por 1d4 minutos. Teste Resistência com −20; se falhar, no turno seguinte o membro explode e se perde, causando 3d8 de dano que ignora armadura e reduções. Depois da duração, volta ao normal. **Adrenalina:** O conjurador testa Resistência ou morre em segundos.

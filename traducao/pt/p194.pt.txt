@@ -1,0 +1,86 @@
+@@ 1 titulo
+Feitiços de Feitiçaria da Dor
+
+@@ 2 par
+Contam como Ataques e exigem a Ação Primária Conjurar Magia.
+
+@@ 3 titulo
+Endurecer Carne
+
+@@ 4 par
+*Clássico entre os Feiticeiros da Dor, torna a pele do alvo nodosa e escamosa para resistir a lâminas e machados.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe Resistência Natural (BRe) por 1 minuto. Caso contrário, recebe Resistência Natural (1) por 1 minuto.
+
+@@ 5 titulo
+Vínculo Ayleid
+
+@@ 6 par
+*Usado por carcereiros Ayleid, funde as mãos do alvo aos antebraços, inutilizando braços e mãos.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, todos os seus braços ficam Inutilizados por tantos minutos quanto o Bônus de Vontade do conjurador.
+
+@@ 7 par
+Se a rolagem for menor, um braço aleatório fica Inutilizado por 1 rodada devido ao inchaço, mas não se funde ao outro.
+
+@@ 8 titulo
+Mutação
+
+@@ 9 par
+*Feiticeiros Ayleid mudavam a própria forma e a de seus escravos para melhor cumprir tarefas.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe por 1 minuto os Traços de uma das mutações seguintes, à escolha do conjurador:
+
+@@ 10 item
+Anfíbio*
+
+@@ 11 item
+Armas Naturais (Bico, 1d6 Fendente, 1 m), Mandíbulas Fortes
+
+@@ 12 item
+Escalador (Velocidade)
+
+@@ 13 item
+Rastejador*
+
+@@ 14 item
+Visão no Escuro*
+
+@@ 15 item
+Voador (Velocidade)
+
+@@ 16 item
+Do Além
+
+@@ 17 item
+Armas Naturais (Garras [mãos ou pés], 1d6 Cortante, 1 m)
+
+@@ 18 item
+Quadrúpede
+
+@@ 19 item
+Selvagem
+
+@@ 20 item
+Nadador*
+
+@@ 21 item
+Crânio Espesso
+
+@@ 22 item
+Talento Incansável
+
+@@ 23 item
+Feroz (BFo + 1)
+
+@@ 24 item
+Imorredouro
+
+@@ 25 item
+Queda Felina (Talento)*
+
+@@ 26 par
+* Se a rolagem for menor que a Resistência do alvo, escolha apenas um efeito marcado com asterisco.
+
+@@ 27 titulo
+Lâmina de Carne
+
+@@ 28 par
+*A magia transforma o braço escolhido em lâmina de ossos e tendões.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência do alvo, os ossos do antebraço atravessam o pulso e a mão se torna carne dilacerada. O braço não serve a outros fins, mas conta como Espada Larga (1d8) +1 Mágica, com Cortante (BVo do conjurador) por 1 minuto. Use Desarmado ou Espada Larga para atacar e defender.
+
+@@ 29 par
+Se a rolagem for menor, o braço incha e calcifica: fica Inutilizado e recebe Esmagamento (BFo) e Mágica por 1 rodada. Depois volta ao normal; os restos da calcificação contam como ingrediente alquímico Onipresente de Alteração.

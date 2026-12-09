@@ -1,0 +1,622 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.973201751708984,
+    52.93600082397461,
+    132.3012237548828,
+    71.51200103759766
+   ]
+  ],
+  "en": "Thu’um Rituals",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.2431945800781,
+    83.89399719238281
+   ],
+   [
+    36.299198150634766,
+    82.91300201416016,
+    299.5182189941406,
+    96.89399719238281
+   ],
+   [
+    36.24530029296875,
+    95.91300201416016,
+    299.2872314453125,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    298.4760437011719,
+    122.89399719238281
+   ]
+  ],
+  "en": "The Thu’um is an ancient art, having seen many aspects rise and fall through the ages. While the Words of Power are the most well known advantages of the Thu’um, the Nords have discovered many ways to impose their will upon the world with their Voice.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    134.91299438476562,
+    299.0462646484375,
+    148.8939971923828
+   ],
+   [
+    36.45539855957031,
+    147.91299438476562,
+    299.197998046875,
+    161.8939971923828
+   ],
+   [
+    36.24530029296875,
+    160.91299438476562,
+    87.1521987915039,
+    174.8939971923828
+   ]
+  ],
+  "en": "Listed below is a ritual, detailing how the ancient Tongues could channel their Voice in a manner that has mostly become lost to time.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.4281005859375,
+    184.69400024414062,
+    259.6051025390625,
+    200.947998046875
+   ]
+  ],
+  "en": "The Knotted Tongue (GRON SIK)",
+  "tam": 14.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.28390121459961,
+    199.91299438476562,
+    299.0862121582031,
+    213.71800231933594
+   ],
+   [
+    36.11220169067383,
+    212.91299438476562,
+    299.1642761230469,
+    226.71800231933594
+   ],
+   [
+    36.05390167236328,
+    225.91299438476562,
+    299.1548767089844,
+    239.71800231933594
+   ],
+   [
+    35.96590042114258,
+    238.91299438476562,
+    302.1990966796875,
+    252.71800231933594
+   ],
+   [
+    36.08140182495117,
+    251.91299438476562,
+    298.8323669433594,
+    265.7179870605469
+   ],
+   [
+    36.08140182495117,
+    264.9129943847656,
+    298.78009033203125,
+    278.7179870605469
+   ],
+   [
+    36.13090133666992,
+    277.9129943847656,
+    301.739013671875,
+    291.7179870605469
+   ],
+   [
+    35.30039978027344,
+    290.9129943847656,
+    298.9022521972656,
+    304.7179870605469
+   ],
+   [
+    34.61289978027344,
+    303.9129943847656,
+    183.16571044921875,
+    317.7179870605469
+   ]
+  ],
+  "en": "*In the ages of old, Tongues would rip out the tongue of their greatest enemies, weave them into rope and imbue them with Speech. This would result in a sinewy rope, known as a “Gron-Sik”, meaning ‘to bind words’, that would contain a part of the Tongue’s own breath, giving it the power to Speak. Breathing life into the rope would give it strength, and the Tongue would tie knots on it to contain the breath within, unbinding a knot to unleash a part of its power. But breathing life into the rope was costly, requiring a part of the Tongue’s breath in order to stay alive.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    329.9129943847656,
+    299.17608642578125,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.7501220703125,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    299.4979553222656,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    299.36724853515625,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    163.00820922851562,
+    395.8940124511719
+   ]
+  ],
+  "en": "The ritual allows the Tongue to imbue a ritually prepared rope of their enemies tongues with a part of their power, allowing them limited use of their Voice, even if otherwise prevented from doing so, like being on the brink of exhaustion or somehow robbed of the ability to speak.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    407.9129943847656,
+    299.66119384765625,
+    421.8940124511719
+   ],
+   [
+    36.26729965209961,
+    420.9129943847656,
+    299.49066162109375,
+    434.8940124511719
+   ],
+   [
+    35.925201416015625,
+    433.9129943847656,
+    299.4285583496094,
+    447.8940124511719
+   ],
+   [
+    36.466400146484375,
+    446.9129943847656,
+    301.5179443359375,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    299.3866882324219,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    181.8929901123047,
+    486.8940124511719
+   ]
+  ],
+  "en": "Creating the Rope itself requires no test, but the creator must have the tongues of three powerful and worthy foes, fresh Heartwood from a Spriggan (Extremely Rare Restoration ingredient) for smoking the meat, drying it out while giving it life, and Ice Wraith Essence (Very Rare Restoration / Destruction ingredient) to preserve it from rot.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    498.9129943847656,
+    299.15521240234375,
+    512.8939819335938
+   ],
+   [
+    36.0077018737793,
+    511.9129943847656,
+    299.163818359375,
+    525.8939819335938
+   ],
+   [
+    35.410400390625,
+    524.9130249023438,
+    299.249755859375,
+    538.8939819335938
+   ],
+   [
+    36.25630187988281,
+    537.9130249023438,
+    299.8065490722656,
+    551.8939819335938
+   ],
+   [
+    36.0077018737793,
+    550.9130249023438,
+    299.0969543457031,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    300.3152160644531,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    299.201416015625,
+    590.8939819335938
+   ],
+   [
+    36.222198486328125,
+    589.9130249023438,
+    299.4334411621094,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    262.3019104003906,
+    616.8939819335938
+   ]
+  ],
+  "en": "With the rope created, it must next imbued with one or more words of power from a single non-Legendary shout that the Tongue knows. Choose the desired Word(s) of the Shout and perform the appropriate Thu’um test as if using that shout, but with an added -10 penalty to each word beyond the first. If the test is successful, the raconic runes representing the word(s) of the shout appear on the length of rope, indicating that the ritual was a success. Regardless of the result of the test, all ritual ingredients are consumed except for the tongue itself.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    56.913002014160156,
+    543.6351928710938,
+    70.89399719238281
+   ],
+   [
+    315.2771911621094,
+    69.91300201416016,
+    501.06622314453125,
+    83.89399719238281
+   ]
+  ],
+  "en": "The character then fills out the profile of the Gron-Sik by writing down the following information:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    82.91300201416016,
+    574.4600830078125,
+    96.89399719238281
+   ],
+   [
+    331.3389892578125,
+    95.91300201416016,
+    391.5408935546875,
+    109.89399719238281
+   ]
+  ],
+  "en": "The chosen name for the Gron-Sik (Usually Gron-Sik of ‘shout name’).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    108.91300201416016,
+    580.1460571289062,
+    122.89399719238281
+   ]
+  ],
+  "en": "The word(s) of the chosen shout imbued in the Gron-Sik.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    121.91300201416016,
+    561.3257446289062,
+    135.8939971923828
+   ],
+   [
+    333.2991943359375,
+    134.91299438476562,
+    476.0342102050781,
+    148.8939971923828
+   ]
+  ],
+  "en": "The amount of DoS scored in the Imbuement, henceforth known as Binding Strength.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    147.91299438476562,
+    562.5482177734375,
+    161.8939971923828
+   ],
+   [
+    333.24420166015625,
+    160.91299438476562,
+    368.90618896484375,
+    174.8939971923828
+   ]
+  ],
+  "en": "The word “Ties” and a blank space in which to note a number.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    186.91299438476562,
+    580.685791015625,
+    200.8939971923828
+   ],
+   [
+    315.54339599609375,
+    199.91299438476562,
+    578.5029907226562,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    578.4834594726562,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.2664794921875,
+    239.8939971923828
+   ],
+   [
+    314.9252014160156,
+    238.91299438476562,
+    484.6750793457031,
+    252.8939971923828
+   ]
+  ],
+  "en": "The Gron-Sik can be activated with the Cast Magic action, spending one if its Ties to power all words of the shout, which automatically counts as having succeeded with a number of DoS equal to its Binding Strength. If a shout requires an Opposed Roll, use the wielders Willpower Bonus.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    264.9129943847656,
+    578.5552978515625,
+    278.8940124511719
+   ],
+   [
+    315.2991943359375,
+    277.9129943847656,
+    580.49951171875,
+    291.8940124511719
+   ],
+   [
+    315.2771911621094,
+    290.9129943847656,
+    578.6934204101562,
+    304.8940124511719
+   ],
+   [
+    315.4554138183594,
+    303.9129943847656,
+    577.5703125,
+    317.8940124511719
+   ]
+  ],
+  "en": "To power the Gron-Sik, the Tongue must give it a Stamina Point for each Tie desired. This can be done as part of a Long Rest, but as long as the Stamina Points are Tied to the Gron-Sik, it cannot be recovered by any means, neither ordinary or magical.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    329.3919982910156,
+    355.88800048828125,
+    343.3840026855469
+   ]
+  ],
+  "en": "Example",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    342.9129943847656,
+    415.607177734375,
+    356.8940124511719
+   ],
+   [
+    314.5852966308594,
+    355.9129943847656,
+    459.7951965332031,
+    369.8940124511719
+   ]
+  ],
+  "en": "Gron-Sik of Fire Breath (Yol; Binding Strength 2; Ties [2])",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    381.9129943847656,
+    578.288818359375,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    578.0236206054688,
+    408.8940124511719
+   ],
+   [
+    315.0076904296875,
+    407.9129943847656,
+    577.6265869140625,
+    421.8940124511719
+   ]
+  ],
+  "en": "The above is a tongue rope that can be activated two times before needing to be recharged, that when used performs the word Yol, the first word of Fire Breath, with 2 automatic DoS.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    433.3919982910156,
+    453.2843017578125,
+    447.3840026855469
+   ]
+  ],
+  "en": "Whose Tongues are Worthy?",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    446.9129943847656,
+    578.2471313476562,
+    460.8940124511719
+   ],
+   [
+    315.24420166015625,
+    459.9129943847656,
+    578.2852172851562,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.4736938476562,
+    486.8940124511719
+   ],
+   [
+    315.4169006347656,
+    485.9129943847656,
+    580.6688232421875,
+    499.8940124511719
+   ],
+   [
+    315.4664001464844,
+    498.9129943847656,
+    578.4215087890625,
+    512.8939819335938
+   ],
+   [
+    315.4664001464844,
+    511.9129943847656,
+    578.3460693359375,
+    525.8939819335938
+   ],
+   [
+    315.4169006347656,
+    524.9130249023438,
+    551.6608276367188,
+    538.8939819335938
+   ]
+  ],
+  "en": "What makes a worthy foe is subjective. The best course of action is simply to ask the GM if an opponent would be considered a worthy foe for the purpose of making a Gron-Sik, but as a general rule of Thu’um, a worthy foe is a challenging opponent, often one that has served as a minor antagonist or worse, such as the lieutenants of an enemy army, great monsters such as giants or goblin kings, or most potently: other Tongues.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

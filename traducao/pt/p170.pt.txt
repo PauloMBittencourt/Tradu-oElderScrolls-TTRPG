@@ -1,0 +1,59 @@
+@@ 1 titulo
+Armas
+
+@@ 2 par
+Conflitos e perigos são constantes em Tamriel, por isso aventureiros sensatos se armam. Em UESRPG, há armas corpo a corpo e à distância. Cada arma tem um {Perfil de Arma} com as informações necessárias para usá-la.
+
+@@ 3 titulo
+Qualidades das Armas
+
+@@ 4 par
+Muitas armas têm regras especiais, chamadas {Qualidades de Arma}, que representam suas características próprias.
+
+@@ 5 titulo
+“As Três Grandes”
+
+@@ 6 par
+As três qualidades mais importantes aparecem abaixo. A maioria das armas tem uma delas. Seus efeitos se acumulam entre si e com outras instâncias da mesma qualidade.
+
+@@ 7 par
+**Esmagamento (X):** Esmaga metal e ossos. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X, se outro valor for indicado), limitado pela RA do local atingido ou pela RB do escudo que bloqueou o golpe.
+
+@@ 8 par
+**Fendente (X):** Abre ferimentos terríveis. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X), mas só se o dano inicial fizer o alvo perder ao menos 1 PV.
+
+@@ 9 par
+**Cortante (X):** Rasga a carne. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X) contra locais de acerto sem armadura.
+
+@@ 10 titulo
+Outras Qualidades de Arma
+
+@@ 11 par
+As armas podem ter as qualidades abaixo. Conheça as das suas armas e como elas interagem.
+
+@@ 12 par
+**Complexa:** O personagem não pode se mover no turno em que recarrega esta arma.
+
+@@ 13 par
+**Concussiva:** Golpes pesados podem derrubar oponentes. Ao acionar a Ação Especial Golpe com a vantagem obtida usando esta arma, receba +20 no teste resistido.
+
+@@ 14 par
+**Danificada (X):** A arma causa X a menos de dano. Se nem o maior resultado possível permitir causar dano, a arma é destruída. Armas Naturais não podem receber esta qualidade. Instâncias se acumulam.
+
+@@ 15 par
+**Duelo:** Acrescenta 1 GS a testes bem-sucedidos para Aparar ou Contra-Atacar com a arma.
+
+@@ 16 par
+**Enredante:** Ataques não podem ser aparados nem bloqueados. Em vez de dano, um acerto exige que o alvo passe em Força ou Agilidade ou receba Enredado (página 111). Ele pode gastar 1 PA numa Ação Secundária para repetir o teste e se libertar.
+
+@@ 17 par
+Se o efeito vier de ataque corpo a corpo e o alvo sair do alcance da arma, quem a empunha deve soltá-la para manter o efeito ou segurá-la e encerrar o efeito.
+
+@@ 18 par
+**Foco:** A mão que segura a arma conta como livre para lançar feitiços. O alcance da arma não aumenta o de nenhum feitiço.
+
+@@ 19 par
+**Explorar Fraqueza:** A arma é pequena e entra nas brechas das defesas. Trata armadura completa como parcial e parcial como ausência de armadura (sem reduzir a RA real). Isso pode ativar efeitos que dependem do nível de armadura, como Cortante.
+
+@@ 20 par
+**Mangual:** Seus golpes são imprevisíveis. Não pode ser aparado nem contra-atacado, mas também não pode Aparar nem Contra-Atacar. Se atacante e defensor com escudo passarem em seus testes e o atacante tiver mais GS, o escudo **não** bloqueia: resolva o ataque como vitória do atacante. Falha crítica no ataque faz o personagem atingir a si mesmo.

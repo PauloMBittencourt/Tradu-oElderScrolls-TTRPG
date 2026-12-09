@@ -1,0 +1,80 @@
+@@ 1 celula
+**Nível**
+
+@@ 2 celula
+**Nome**
+
+@@ 3 celula
+Novato
+
+@@ 4 celula
+Aprendiz
+
+@@ 5 celula
+Oficial
+
+@@ 6 celula
+Adepto
+
+@@ 7 celula
+Perito
+
+@@ 8 celula
+Mestre
+
+@@ 9 celula
+Grão-Mestre
+
+@@ 10 titulo
+Conjuração de Feitiços
+
+@@ 11 par
+Conjurar é usar as próprias reservas de Magicka para produzir um efeito no mundo. Feitiços podem criar, modificar, destruir ou manipular o mundo e os seres que o habitam.
+
+@@ 12 titulo
+Componentes dos Feitiços
+
+@@ 13 par
+Conjurar exige uma combinação de componentes físicos, geralmente gestos precisos, componentes verbais, como encantamentos ou palavras de poder, e o componente mental de canalizar a Magicka para obter o efeito desejado. O personagem combina esses três elementos para produzir um efeito mágico: isso é conjurar um feitiço.
+
+@@ 14 titulo
+Níveis dos Feitiços
+
+@@ 15 par
+O {Nível do Feitiço} determina quanta Magicka o personagem gasta para conjurá-lo; o custo específico consta da descrição. Feitiços de nível mais alto produzem efeitos mais poderosos. **Cada nível de um feitiço é um feitiço distinto e deve ser aprendido separadamente. Alguns feitiços têm menos de sete níveis.**
+
+@@ 16 centro
+**Níveis e Nomes dos Feitiços**
+
+@@ 17 par
+**Aprender um feitiço leva um número de dias igual a seu nível e geralmente exige estudar um tomo de feitiços ou aprender com um professor.**
+
+@@ 18 titulo
+Escolas de Magia
+
+@@ 19 par
+Cada feitiço pertence a uma ou mais Escolas de Magia. Elas refletem o tipo de efeito produzido e determinam quais perícias são usadas para conjurá-lo.
+
+@@ 20 titulo
+Tipos de Feitiço
+
+@@ 21 par
+Além da escola, todo feitiço pertence a um de dois tipos: Convencional ou Não Convencional.
+
+@@ 22 par
+{Feitiços Convencionais} foram aperfeiçoados por gerações de magos de Tamriel. Pertencem claramente a uma escola e produzem apenas um efeito: padrões e encantamentos simples e confiáveis. **Em termos de jogo, são feitiços prontos entre os quais o jogador pode escolher.**
+
+@@ 23 par
+{Feitiços Não Convencionais} produzem vários efeitos, pertencem a mais de uma escola ou são variações próprias de um efeito comum. São a magia experimental dos aprendizes ousados e mestres eruditos, com grandes riscos e recompensas. **Em termos de jogo, são feitiços personalizados que permitem aos jogadores experimentar com a magia.**
+
+@@ 24 titulo
+Atributos dos Feitiços
+
+@@ 25 par
+Muitos feitiços têm Atributos em seus perfis que modificam ou esclarecem suas regras. Seus efeitos são descritos adiante na seção Feitiços Convencionais.
+
+@@ 26 titulo
+Duração dos Efeitos
+
+@@ 27 par
+A duração dos efeitos é medida em rodadas e termina logo após a posição na iniciativa em que o efeito começou. Por exemplo, se um Orc ficar Atordoado por 2 rodadas em seu Turno, permanecerá assim até logo depois do fim de seu Turno duas rodadas mais tarde, supondo que ocorra na mesma posição da iniciativa.

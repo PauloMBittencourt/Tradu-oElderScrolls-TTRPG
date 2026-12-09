@@ -1,0 +1,128 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+efeito de Conjuração.
+
+@@ 6 celula
+Telecinese
+
+@@ 7 celula
+O alvo ganha Telecinese (NF) por 1 minuto.
+
+@@ 8 celula
+Manutenção, Poção, Instantâneo
+
+@@ 9 celula
+3 × NF
+
+@@ 10 celula
+Telepatia
+
+@@ 11 celula
+O alvo ganha Telepatia (NF) por 1 minuto.
+
+@@ 12 celula
+Manutenção, Poção, Instantâneo
+
+@@ 13 celula
+3 × NF
+
+@@ 14 celula
+**Efeito**
+
+@@ 15 celula
+**Regras**
+
+@@ 16 celula
+**Atributos**
+
+@@ 17 celula
+**Custo**
+
+@@ 18 par
+O conjurador escolhe um alvo Invocado, que testa Vontade contra ele com 30 − 10 × NF
+
+@@ 19 par
+Romper Vínculo
+
+@@ 20 centro
+ou retorna ao plano de origem. Também é
+
+@@ 21 centro
+**Efeitos de Necromancia**
+
+@@ 22 par
+Reanima por 1 minuto um cadáver do tamanho [Força do Feitiço], com seu perfil em vida. Faz teste resistido de Vontade contra o conjurador; se este vencer, ganha Vinculado; caso contrário, age sem vínculo.
+
+@@ 23 par
+Ressurge com PV, Vigor, PA, Magicka e usos limitados completos.
+
+@@ 24 centro
+Um daedra menor anima o corpo, sem consciência,
+
+@@ 25 par
+Reanimar
+
+@@ 26 par
+alma ou lembranças do morto, exceto perícias, talentos, traços e feitiços. Não conserva poderes raciais.
+
+@@ 27 par
+Ao morrer novamente ou terminar o feitiço, vira cinzas e não pode ser reanimado.
+
+@@ 28 par
+*Nota:* o NF define o tamanho: Minúsculo, Miúdo, Pequeno, Padrão, Grande, Enorme, Gigantesco.
+
+@@ 29 par
+Invoca um Fantasma (NF 2) ou Fantasma Antigo (NF 3) em Mundus por 1 rodada. Ambos fazem
+
+@@ 30 par
+Invocar Fantasma
+
+@@ 31 par
+teste resistido de Vontade; se o conjurador vencer, o Fantasma fica Vinculado.
+
+@@ 32 par
+Invoca uma Aparição (NF 4) ou Aparição Sombria (NF 5) em Mundus por 1 rodada. Ambos fazem
+
+@@ 33 par
+Invocar Aparição
+
+@@ 34 par
+teste resistido de Vontade; se o conjurador vencer, ela fica Vinculada.
+
+@@ 35 centro
+1 × NF
+
+@@ 36 centro
+Manutenção, Direto, Bloqueio Mental (1)
+
+@@ 37 centro
+5 × NF
+
+@@ 38 centro
+NF 2 = 12
+
+@@ 39 centro
+Manutenção, Bloqueio Mental (1)
+
+@@ 40 centro
+NF 3 = 19
+
+@@ 41 centro
+NF 4 = 18
+
+@@ 42 centro
+Manutenção, Bloqueio Mental (2)
+
+@@ 43 centro
+NF 5 = 22

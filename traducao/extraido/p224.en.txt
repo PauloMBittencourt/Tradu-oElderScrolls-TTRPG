@@ -1,0 +1,44 @@
+@@ 1 titulo
+Vampiric Secrets
+
+@@ 2 par
+The rules contained within this section represent secrets held by powerful vampires. They cannot be purchased with XP – instead, they must be learned from the few people or tomes who contain this forbidden knowledge.
+
+@@ 3 titulo
+Rituals
+
+@@ 4 par
+**Enthralling Rite** Vampires who practice this rite are able to turn unwilling prey into devout servants through the power of profane blood magic. This ritual requires no components except for a cutting implement and knowledge of the rite itself.
+
+@@ 5 par
+First, the target of the ritual must be restrained in some fashion for the duration of the 10 minute ritual. Then, using a cutting implement of their choice, the vampire must slice themselves, dealing the appropriate damage from the item used to make the cut, which bypasses AR.
+
+@@ 6 par
+Then they must forcefully feed their blood to the target over the course of the remainder of the ritual. For the next ten minutes, the vampire and their potential thrall are locked in a battle of wills as the vampire chants daedric rites of domination and subservience. The two must each make an extended Willpower test, making each individual test simultaneously. The first character to reach 15 DoS wins this battle of wills. If the vampire wins the test, the target of the ritual successfully becomes the vampire’s thrall; otherwise, the target becomes immune to this ritual for 1 week. A vampire can keep a number of thralls in their service equal to their WB.
+
+@@ 7 par
+A vampire thrall willingly and enthusiastically follows the commands of their master. However, for as long as they are enthralled, their Intelligence is halved and the vampire should give them direct and specific instructions lest they misinterpret the intent of their master’s words. A thrall is freed from the will of their master by being targeted by a successful level 4 or higher Dispel effect or through the death of their master.
+
+@@ 8 par
+**Rite of Sanguine Preservation** Vampires proficient in this process can create blood potions to sustain themselves when fresh prey is scarce. Creating a potion of blood requires a clean phial made of pure crystal, a cutting implement, a rare Restoration ingredient, a creature with a black soul as a source for blood, and the knowledge of the procedure itself.
+
+@@ 9 par
+The target must either be helpless or a willing participant for the duration of this 5 minute process. The vampire first must extract the blood from the victim into the crystal phial, dealing the chosen cutting implement’s base damage which bypasses any AR and reduces the target’s Endurance by 10 until after their
+
+@@ 10 par
+next Long Rest. Then, the rare restoration ingredient must be skillfully mixed with the blood by passing an alchemy test as if this were a level 4 potion. See Step 4 for creating potions on page 148. If the test fails, then the blood spoils and the phial must be cleaned before making another attempt. In either case, the used restoration ingredient is consumed. When consumed, the blood within this phial sates the vampire’s thirst for a day.
+
+@@ 11 par
+**Rite of Undeath: Death Hound** Vampires who are proficient in necromancy can uncover the secret of the creation of the Death Hound. This ritual follows the base rules for the Rite of Undeath on page 150, with the following rules for specifically the Death Hound:
+
+@@ 12 par
+Death Hounds require 75 Magicka to raise, and require 30 minutes of ritual time. A Death Hound requires a wolf sized body though it doesn’t necessarily need to be a wolf. A large cat or other hound will work just fine. A Death hound must have its body intact, cannot have died with an unhealed wound, and must be properly prepared. Then, the blood of a vampire must be somehow introduced into the corpse’s body. A character can raise multiple Death Hounds at once as a pack, adding +25 Magicka and requiring a fully prepared corpse for each additional Death Hound. Every five Death Hounds added in this way imposes a -10 on the Necromancy test to perform the ritual.
+
+@@ 13 titulo
+Vampiric Spellcasting
+
+@@ 14 par
+There are two forms of vampiric spellcasting; Nox Arcana and Hemomancy. They do not follow the same rules as standard spellcasting, but are still activated using Cast Magic actions. Only vampires have a connection to the daedric energies required to cast these spells. To learn the skill associated with either requires that the character have the Child of the Night Elite Advance and gain the knowledge from a tome or vampire who has knowledge of them, which grants them the skill at rank 0 (Novice). From there, the skill can be advanced as normal with XP - however, **only one may be advanced to rank 5 (Master)**. Learning a legendary spell from either doctrine requires that the vampire has the associated skill trained to rank 5 (Master).
+
+@@ 15 par
+**Nox Arcana (Wp)** *Commonly called “night magic”, Nox Arcana is an ancient power that few vampires still have in recent generations.* Gaining one of the Nox Arcana spells below requires that the vampire feed on the blood of another vampire and spend 100 XP. Using a Nox Arcana spell requires that the vampire pass a Nox Arcana skill test. Any associated SP cost is not spent on a failure.

@@ -1,0 +1,910 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    57.96179962158203,
+    255.25987243652344,
+    77.73179626464844,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Type**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    99.1708984375,
+    255.25987243652344,
+    142.94088745117188,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Soul Types**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.93499755859375,
+    255.25987243652344,
+    227.4440155029297,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Max. Soul Energy**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    251.30990600585938,
+    255.25987243652344,
+    271.9499206542969,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    58.61149978637695,
+    270.6841125488281,
+    78.04149627685547,
+    283.3941345214844
+   ]
+  ],
+  "en": "Petty",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    108.37079620361328,
+    270.6841125488281,
+    132.72080993652344,
+    283.3941345214844
+   ]
+  ],
+  "en": "White",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    56.72829818725586,
+    285.93408203125,
+    79.95830535888672,
+    298.64410400390625
+   ]
+  ],
+  "en": "Lesser",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    108.37090301513672,
+    285.93408203125,
+    132.72091674804688,
+    298.64410400390625
+   ]
+  ],
+  "en": "White",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    49.27539825439453,
+    301.1839904785156,
+    86.94540405273438,
+    313.8940124511719
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    108.37090301513672,
+    301.1839904785156,
+    132.72091674804688,
+    313.8940124511719
+   ]
+  ],
+  "en": "White",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    53.939998626708984,
+    316.43389892578125,
+    82.73999786376953,
+    329.1439208984375
+   ]
+  ],
+  "en": "Greater",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    108.37090301513672,
+    316.43389892578125,
+    132.72091674804688,
+    329.1439208984375
+   ]
+  ],
+  "en": "White",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    55.63600158691406,
+    331.68377685546875,
+    80.56600952148438,
+    344.393798828125
+   ]
+  ],
+  "en": "Grand",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    108.37090301513672,
+    331.68377685546875,
+    132.72091674804688,
+    344.393798828125
+   ]
+  ],
+  "en": "White",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    57.63560104370117,
+    346.9336853027344,
+    78.89559936523438,
+    359.6437072753906
+   ]
+  ],
+  "en": "Black",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    113.01300048828125,
+    346.9336853027344,
+    128.8730010986328,
+    359.6437072753906
+   ]
+  ],
+  "en": "Any",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    111.814697265625,
+    606.2598876953125,
+    155.5146942138672,
+    618.2698974609375
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    168.32879638671875,
+    606.2598876953125,
+    216.9687957763672,
+    618.2698974609375
+   ]
+  ],
+  "en": "**Rough Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    399.9595947265625,
+    255.25987243652344,
+    443.6596374511719,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    462.1585998535156,
+    255.25987243652344,
+    481.01861572265625,
+    267.2698669433594
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    399.9595947265625,
+    541.2598876953125,
+    443.6596374511719,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 21
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    462.1585998535156,
+    541.2598876953125,
+    481.01861572265625,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.1875,
+    54.00001525878906,
+    143.8404998779297,
+    76.86001586914062
+   ]
+  ],
+  "en": "Arcane Items",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    95.91300201416016,
+    299.7249755859375,
+    109.89399719238281
+   ],
+   [
+    36.0077018737793,
+    108.91300201416016,
+    299.12103271484375,
+    122.89399719238281
+   ],
+   [
+    35.410400390625,
+    121.91300201416016,
+    289.0263366699219,
+    135.8939971923828
+   ]
+  ],
+  "en": "Tamriel is a land of innumerable magical wonders, many of which find their way into the markets and guild halls of average Tamrielic cities. This section contains prices for those items.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    147.39199829101562,
+    88.58319854736328,
+    161.38400268554688
+   ]
+  ],
+  "en": "Soul Gems",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    160.91299438476562,
+    299.52325439453125,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.5522766113281,
+    187.8939971923828
+   ],
+   [
+    36.0077018737793,
+    186.91299438476562,
+    299.4352722167969,
+    200.8939971923828
+   ],
+   [
+    36.45539855957031,
+    199.91299438476562,
+    301.42132568359375,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.42138671875,
+    226.8939971923828
+   ],
+   [
+    36.416900634765625,
+    225.91299438476562,
+    140.48789978027344,
+    239.8939971923828
+   ]
+  ],
+  "en": "Soul gems are gems that can be used to capture the souls of men and beasts. There are a number of different soul gems, each of which has its own maximum soul energy and can only hold certain types of souls. Black souls are the souls of men, mer, and the beast races. All other creatures have white souls. Soul gems have an ENC of 0.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    125.90270233154297,
+    240.00999450683594,
+    206.22169494628906,
+    252.02000427246094
+   ]
+  ],
+  "en": "**Types of Soul Gems**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.112300872802734,
+    368.9129943847656,
+    299.78009033203125,
+    382.8940124511719
+   ],
+   [
+    36.46649932861328,
+    381.9129943847656,
+    299.4530334472656,
+    395.8940124511719
+   ],
+   [
+    36.27730178833008,
+    394.9129943847656,
+    186.10719299316406,
+    408.8940124511719
+   ]
+  ],
+  "en": "Characters can also purchase soul gems that are completely, or only partially, full. The price of filled soul gems can be determined with the following formula:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    116.31430053710938,
+    408.1109924316406,
+    219.72418212890625,
+    421.3219909667969
+   ]
+  ],
+  "en": "**Filled Soul Gem Price:**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    66.65339660644531,
+    420.9129943847656,
+    266.8192443847656,
+    434.8940124511719
+   ]
+  ],
+  "en": "Gem Price + (Gem Price * [% full, as decimal])",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.22010040283203,
+    446.3919982910156,
+    115.04810333251953,
+    460.3840026855469
+   ]
+  ],
+  "en": "Enchanted Items",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.92530059814453,
+    459.9129943847656,
+    299.4302978515625,
+    473.8940124511719
+   ],
+   [
+    36.244300842285156,
+    472.9129943847656,
+    299.4556579589844,
+    486.8940124511719
+   ],
+   [
+    36.267398834228516,
+    485.9129943847656,
+    299.583740234375,
+    499.8940124511719
+   ],
+   [
+    36.244300842285156,
+    498.9129943847656,
+    299.2903747558594,
+    512.8939819335938
+   ],
+   [
+    36.54349899291992,
+    511.9129943847656,
+    299.3885498046875,
+    525.8939819335938
+   ],
+   [
+    36.46649932861328,
+    524.9130249023438,
+    299.1666564941406,
+    538.8939819335938
+   ],
+   [
+    36.25640106201172,
+    537.9130249023438,
+    298.79913330078125,
+    551.8939819335938
+   ],
+   [
+    36.3223991394043,
+    551.1110229492188,
+    298.9205017089844,
+    564.322021484375
+   ],
+   [
+    36.33340072631836,
+    564.1110229492188,
+    268.05712890625,
+    577.322021484375
+   ]
+  ],
+  "en": "Finding an enchanted item for sale can be difficult, and when they are for sale they are often extraordinarily expensive due to how rare skilled enchanters are. Only mages regularly traffic in these items, and they know their true value. The price of the item should incorporate the price of the base item and the strength of the enchantment. The GM should feel free to select from the prices below based on what they feel is appropriate, **but note that these prices are just estimates and are not as accurate as pricing the items using the rules in the next section.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    131.9340057373047,
+    591.010009765625,
+    200.60299682617188,
+    603.02001953125
+   ]
+  ],
+  "en": "**Enchanted Items**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    56.391998291015625,
+    421.94677734375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Enchantment Services",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    69.91300201416016,
+    579.0193481445312,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.3653564453125,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.1292114257812,
+    109.89399719238281
+   ],
+   [
+    315.2991943359375,
+    108.91300201416016,
+    394.3892822265625,
+    122.89399719238281
+   ]
+  ],
+  "en": "Enchanted items can be extremely powerful and extremely expensive. Characters can hire enchanters to create items with enchantments of all types. Their cost is determined by the following formula:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    344.5755920410156,
+    134.91299438476562,
+    545.9510498046875,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Enchanted Item Price:** Soul Gem + Item + Fee",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    160.91299438476562,
+    578.4203491210938,
+    174.8939971923828
+   ],
+   [
+    315.4169006347656,
+    173.91299438476562,
+    578.5269775390625,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.3182983398438,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.1442260742188,
+    213.8939971923828
+   ],
+   [
+    315.54339599609375,
+    212.91299438476562,
+    577.9927368164062,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    526.9260864257812,
+    239.8939971923828
+   ]
+  ],
+  "en": "The formula above assumes the character is paying for the soul gem, the base item, and the enchanting service. If the character is providing either the soul gem, the base item, or both, then ignore that portion of the cost. The fee the enchanter charges should be based on the total spell level of the enchantment. The table below provides a guideline for the GM’s use:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    416.2484130859375,
+    240.00999450683594,
+    474.2374572753906,
+    252.02000427246094
+   ]
+  ],
+  "en": "**Enchanter Fee**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4786071777344,
+    382.8299865722656,
+    572.7466430664062,
+    395.5400085449219
+   ],
+   [
+    315.3750915527344,
+    395.8299865722656,
+    555.0621337890625,
+    408.5400085449219
+   ],
+   [
+    315.3057861328125,
+    408.8299865722656,
+    576.7528686523438,
+    421.5400085449219
+   ],
+   [
+    315.43450927734375,
+    421.8299865722656,
+    431.8845520019531,
+    434.5400085449219
+   ]
+  ],
+  "en": "All of these prices assume a Binding Strength of 3 for the purposes of cast enchantments. Higher/lower binding strengths require more/less skilled enchanters, which increase/decrease the total price by 20% for each step (max 5).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    446.3919982910156,
+    374.06201171875,
+    460.3840026855469
+   ]
+  ],
+  "en": "Spell Scrolls",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 40
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    459.9129943847656,
+    578.3773193359375,
+    473.8940124511719
+   ],
+   [
+    315.2771911621094,
+    472.9129943847656,
+    578.1807250976562,
+    486.8940124511719
+   ],
+   [
+    315.2771911621094,
+    485.9129943847656,
+    578.1676635742188,
+    499.8940124511719
+   ],
+   [
+    315.54339599609375,
+    498.9129943847656,
+    565.5372314453125,
+    512.8939819335938
+   ]
+  ],
+  "en": "Spell scrolls are single use items that have had a particular spell bound to them through the use of enchanting. By reading the magical inscription on the scroll the character can invoke the stored magic without the difficulty of casting it themselves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    422.434814453125,
+    526.010009765625,
+    468.434814453125,
+    538.02001953125
+   ]
+  ],
+  "en": "**Spell Scroll**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4786071777344,
+    668.8300170898438,
+    564.7657470703125,
+    681.5399780273438
+   ],
+   [
+    315.43450927734375,
+    681.8300170898438,
+    552.6625366210938,
+    694.5399780273438
+   ],
+   [
+    315.2760925292969,
+    694.8300170898438,
+    555.2941284179688,
+    707.5399780273438
+   ]
+  ],
+  "en": "All of these prices assume a Binding Strength of 3. Higher/lower binding strengths require more/less skilled enchanters, which increase/decrease the total price by 20% for each step (max 5).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ }
+]

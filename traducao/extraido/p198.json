@@ -1,0 +1,420 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    377.9360046386719,
+    111.93040466308594,
+    396.5119934082031
+   ]
+  ],
+  "en": "Pain Rituals",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    394.9129943847656,
+    299.42572021484375,
+    408.8940124511719
+   ],
+   [
+    36.24530029296875,
+    407.9129943847656,
+    299.2318420410156,
+    421.8940124511719
+   ],
+   [
+    36.277198791503906,
+    420.9129943847656,
+    299.5548400878906,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    75.39320373535156,
+    447.8940124511719
+   ]
+  ],
+  "en": "Rituals involving torture, pain, suffering, and harnessing moonlight. Most revolve in creating a ritually prepared area, and boosting the effectiveness of any Flesh Magic casted within that area.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    459.3919982910156,
+    129.0167236328125,
+    473.3840026855469
+   ]
+  ],
+  "en": "Rite of Desecration",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    473.1109924316406,
+    96.12820434570312,
+    486.3219909667969
+   ],
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.37353515625,
+    499.8940124511719
+   ],
+   [
+    36.25630187988281,
+    498.9129943847656,
+    299.4420166015625,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.0750732421875,
+    525.8939819335938
+   ],
+   [
+    34.93190002441406,
+    524.9130249023438,
+    299.7317199707031,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    299.12548828125,
+    551.8939819335938
+   ],
+   [
+    36.24420166015625,
+    550.9130249023438,
+    299.9261474609375,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.2178649902344,
+    577.8939819335938
+   ],
+   [
+    36.0077018737793,
+    576.9130249023438,
+    299.41741943359375,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    299.1783142089844,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.91986083984375,
+    616.8939819335938
+   ],
+   [
+    36.26729965209961,
+    615.9130249023438,
+    299.6474914550781,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    301.1418762207031,
+    642.8939819335938
+   ],
+   [
+    35.93619918823242,
+    641.9130249023438,
+    299.1980285644531,
+    655.8939819335938
+   ],
+   [
+    36.416900634765625,
+    654.9130249023438,
+    298.96588134765625,
+    668.8939819335938
+   ],
+   [
+    36.222198486328125,
+    667.9130249023438,
+    250.64186096191406,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Cost: 100 XP** This ritual requires a medium sized to large sized room to be prepared with various amounts of different rituals and incantations cast around the room. Preparing this room generally costs 1000 Drakes, takes 1 day, and always requires the Pain Sorcerer to gain a random Corruption Effect from the Corruption Effects table. Depending on the size of the room, it may take a shorter or longer amount of time or Drakes (Up to GM discretion) as well as a -10 Flesh Magic skill test. On failure, repeating this test only requires that the character take the same amount of time to re-prepare the room. Within this sanctum, the Pain Sorcerer has an uncapped amount of Pain Points that are not lost during a Long Rest, but only as long as they reside within the sanctum. If they leave the ritually prepared room, then any Pain Points gained there are kept or if they exceed their maximum, it is reduced to their maximum amount of Pain Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    693.9130249023438,
+    299.8949890136719,
+    707.8939819335938
+   ],
+   [
+    36.277198791503906,
+    706.9130249023438,
+    298.9939270019531,
+    720.8939819335938
+   ],
+   [
+    36.24420166015625,
+    719.9130249023438,
+    165.6580810546875,
+    733.8939819335938
+   ]
+  ],
+  "en": "This Ritual is normally used by Pain Sorcerers to cast the far more powerful Pain Rituals, otherwise, they wouldn’t be able to due to high Pain Point cost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    368.3919982910156,
+    421.4447326660156,
+    382.3840026855469
+   ]
+  ],
+  "en": "Rite of Transformation",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    382.1109924316406,
+    375.1282043457031,
+    395.3219909667969
+   ],
+   [
+    313.95831298828125,
+    394.9129943847656,
+    575.9467163085938,
+    408.8940124511719
+   ],
+   [
+    315.4664001464844,
+    407.9129943847656,
+    575.5494384765625,
+    421.8940124511719
+   ],
+   [
+    315.4554138183594,
+    420.9129943847656,
+    575.283447265625,
+    434.8940124511719
+   ],
+   [
+    315.2221984863281,
+    433.9129943847656,
+    575.5698852539062,
+    447.8940124511719
+   ],
+   [
+    315.4664001464844,
+    446.9129943847656,
+    575.7514038085938,
+    460.8940124511719
+   ],
+   [
+    315.24420166015625,
+    459.9129943847656,
+    575.6803588867188,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    569.2091064453125,
+    486.8940124511719
+   ],
+   [
+    315.54339599609375,
+    485.9129943847656,
+    371.69781494140625,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Cost: 200 XP** This ritual is one of the more basic, but most powerful ritual that a pain sorcerer may undertake. First the character must choose a certain Flesh Magic spell to cast, then cast the ritual. To cast this ritual it costs 100x the Pain Cost of the chosen Flesh Magic spell as well as a -30 Flesh Magic skill test. After successfully casting the chosen spell, the effects of it will become permenant upon the target of the spell. This spell works on most Flesh Magic spells **except**:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    498.9129943847656,
+    380.1681213378906,
+    512.8939819335938
+   ]
+  ],
+  "en": "Fleshmend",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    383.63311767578125,
+    525.8939819335938
+   ]
+  ],
+  "en": "Siphon Life",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    524.9130249023438,
+    387.4721374511719,
+    538.8939819335938
+   ]
+  ],
+  "en": "Hemorrhage",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    537.9130249023438,
+    377.9593811035156,
+    551.8939819335938
+   ]
+  ],
+  "en": "Trollblood",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    563.3920288085938,
+    432.4595031738281,
+    577.3839721679688
+   ]
+  ],
+  "en": "Rite of Superior Sorcery",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    577.1110229492188,
+    375.1282043457031,
+    590.322021484375
+   ],
+   [
+    313.95831298828125,
+    589.9130249023438,
+    577.9669189453125,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.6094360351562,
+    616.8939819335938
+   ],
+   [
+    315.2771911621094,
+    615.9130249023438,
+    578.544677734375,
+    629.8939819335938
+   ],
+   [
+    314.8174133300781,
+    628.9130249023438,
+    578.1416015625,
+    642.8939819335938
+   ],
+   [
+    314.89990234375,
+    641.9130249023438,
+    578.448974609375,
+    655.8939819335938
+   ],
+   [
+    315.24530029296875,
+    654.9130249023438,
+    578.4188232421875,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    537.7390747070312,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Cost: 300 XP** This ritual makes any pain magic spell become more effective and has the potential to negate any negative effects the spell may inflict upon the user. For 50x the Pain Cost of a Flesh Magic spell, the spell does not have to exceed to the target’s Endurance score to get the full effect of the spell, and the spell lasts for twice as long as it normally would. To cast this spell the character must make a -20 Flesh Magic skill test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ }
+]

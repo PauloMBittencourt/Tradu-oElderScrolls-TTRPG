@@ -1,0 +1,185 @@
+@@ 1 celula
+**Car.**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiências**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+For
+
+@@ 8 celula
+PV
+
+@@ 9 celula
+Combate
+
+@@ 10 celula
+Res
+
+@@ 11 celula
+LF
+
+@@ 12 celula
+Mágica
+
+@@ 13 celula
+Agi
+
+@@ 14 celula
+PM
+
+@@ 15 celula
+Esquiva
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+PVg
+
+@@ 18 celula
+Observar
+
+@@ 19 celula
+Von
+
+@@ 20 celula
+RI
+
+@@ 21 celula
+Furtividade
+
+@@ 22 celula
+Per
+
+@@ 23 celula
+PA
+
+@@ 24 celula
+Conhecimento
+
+@@ 25 celula
+Pre
+
+@@ 26 celula
+Velocidade
+
+@@ 27 celula
+15 m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Moral
+
+@@ 30 celula
+Tamanho
+
+@@ 31 celula
+Padrão
+
+@@ 32 celula
+Físico
+
+@@ 33 titulo
+Horror Sombrio
+
+@@ 34 par
+*Seres dos espaços entre realidades, nascidos da interação entre Luz e Escuridão. Suas formas sombrias lembram abominações sobrenaturais de quatro patas.* **Sombra, Fera; Maior**
+
+@@ 35 titulo
+Armas e Armadura
+
+@@ 36 item
+**Tentáculos Penumbrais:** 1d10; Esmagamento ou Cortante, Explorar Fraqueza, Laço, Mágica; Alcance 3 m.
+
+@@ 37 item
+**Tentáculos Agarradores:** —; Enredante, Mágica; Alcance 3 m.
+
+@@ 38 item
+**Resistência Natural (3)**
+
+@@ 39 titulo
+Habilidades Especiais
+
+@@ 40 item
+**Constrição (1 PVg):** se o inimigo estiver Agarrado, faz com que perca 2 Pontos de Vigor.
+
+@@ 41 item
+**Conjurador Sombrio (1 PA):** ativa um Poder de Congruência listado com a ação Conjurar Magia; usa Vontade como característica regente.
+
+@@ 42 titulo
+Traços
+
+@@ 43 item
+**Índice de Convergência (5)**
+
+@@ 44 item
+**Criatura da Escuridão:** nunca causa Desarmonia, não possui Magicka e é imune a Magia das Sombras usada contra ela.
+
+@@ 45 item
+**Visão no Escuro**
+
+@@ 46 item
+**Aterrorizante:** no início do encontro, todos testam Pânico +20.
+
+@@ 47 item
+**Imunidade (Doença, Veneno, Pânico, Horror, Efeitos de Ilusão, Armas Normais)**
+
+@@ 48 item
+**Quadrúpede:** move-se até o dobro de sua Velocidade em Disparada e o triplo ao usar Corrida com Vigor.
+
+@@ 49 item
+**Sentido Sombrio:** testa Observar para detectar usuários de Magia das Sombras a até 5 km.
+
+@@ 50 item
+**Marcado pelo Sol (2):** perde 1 Ponto de Vigor por hora sob luz solar normal; céu nublado reduz essa perda à metade. Precisa passar 1 hora no escuro para remover Fadiga ou recuperar o Vigor perdido assim.
+
+@@ 51 item
+**Implacável:** alvos não podem Desengajar enquanto estiverem a seu alcance.
+
+@@ 52 titulo
+Poderes de Congruência
+
+@@ 53 item
+**Passo Sombrio**
+
+@@ 54 item
+**Armadura Sombria**
+
+@@ 55 item
+**Dreno Sombrio**
+
+@@ 56 item
+**Visão Sombria**
+
+@@ 57 item
+**Arma Sombria**
+
+@@ 58 titulo
+Encontrar Horrores Sombrios
+
+@@ 59 par
+Feras sobrenaturais dos espaços entre realidades, são sombras feitas carne: agressivas e astutas à sua maneira. Não pertencem a Mundus nem a Aurbis e trazem malícia fria ao mundo. Cada uma mistura traços monstruosos numa forma sombria quase incorpórea. Qualquer que seja sua aparência, são abominações capazes de matar magos das sombras experientes.
+
+@@ 60 par
+Não surgem naturalmente em Tamriel. O Mestre deve considerar sua pertinência à campanha; sem ligação com a Magia das Sombras, talvez não devam aparecer. Só entram em Mundus invocados por um mago das sombras ou por acidente causado por ele. São fortes e exigem grupos experientes e bem equipados.
+
+@@ 61 titulo
+Espólio
+
+@@ 62 item
+Ao ser derrotado, o Horror volta ao reino entre realidades e deixa resíduo negro e viscoso. Com um frasco e teste de Alquimia +0, pode-se colher uma dose de Resíduo Sombrio, ingrediente extremamente raro de Misticismo e Ilusão. A falha o contamina e inutiliza.

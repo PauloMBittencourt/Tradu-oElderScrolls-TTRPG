@@ -1,0 +1,98 @@
+@@ 1 celula
+**Bloodline**
+
+@@ 2 celula
+**Str**
+
+@@ 3 celula
+**End**
+
+@@ 4 celula
+**Ag**
+
+@@ 5 celula
+**Wp**
+
+@@ 6 celula
+**Prc**
+
+@@ 7 celula
+**Prs**
+
+@@ 8 celula
+Aundae
+
+@@ 9 celula
+Berne
+
+@@ 10 celula
+Cyrodilic
+
+@@ 11 celula
+Quarra
+
+@@ 12 celula
+Volkihar
+
+@@ 13 titulo
+Vampirism
+
+@@ 14 par
+Characters who complete the transition into Vampirism gain the following traits:
+
+@@ 15 item
+Sun-Scarred (2)
+
+@@ 16 item
+Dawn-Cursed (1)
+
+@@ 17 item
+Dark Sight
+
+@@ 18 item
+Weakness (Fire, 2)
+
+@@ 19 item
+Resist Normal Weapons (2)
+
+@@ 20 item
+Undead
+
+@@ 21 item
+Natural Weapons (Fangs, 1d6 Splitting, Magic)
+
+@@ 22 item
+Diseased (-20, [Strain + Bloodline]) Additionally, the character’s existing Natural Weapons profile gains the Slashing Weapon Quality.
+
+@@ 23 par
+**Bloodlines** All vampires are members of a specific bloodline, the most common being the Aundae, the Quarra, the Berne, Cyrodilic bloodline, and the Volkihar. A vampire’s bloodline is passed on to the vampires they sire through the transmission of their vampiric strain. Vampires gain a set of permanent characteristic increases based on their bloodline as defined in the table below:
+
+@@ 24 par
+They also gain one of the following passive benefits based on their vampiric bloodline:
+
+@@ 25 par
+**Aundae: Arcane Blood** The character gains the Power Well (10) trait.
+
+@@ 26 par
+**Berne: Unseen, Unheard, Unknown** The character gains the Chameleon (-10) trait while in dim light, darkness, or, at GM discretion, a crowded area.
+
+@@ 27 par
+**Cyrodilic: Mortal Mask** The character ignores damage from their Dawn-Cursed trait. Additionally, while in direct sunlight and not sufficiently covered, their max AP is reduced by 1. Observe or Investigate tests to discern their vampiric nature suffer a -50 penalty.
+
+@@ 28 par
+**Quarra: Vigor of the Grave** The character gains +1 Max SP.
+
+@@ 29 par
+**Volkihar: Ice Walker** The character can freely walk through solid ice as if it weren’t there. If they end their Turn within the ice, they are crushed over time, taking 2d8 damage that ignores AR at the end of each of their turns.
+
+@@ 30 par
+**The Thirst** Vampires must feed on a creature with a black soul at least once per day. If they go more than a day without feeding, then they can no longer gain the benefits of a short or long rest and lose the passive benefit from their bloodline until they feed again.
+
+@@ 31 par
+In order to feed on a target creature, the target must be restrained, helpless, enthralled, or otherwise susceptible to the feeding. The vampire makes a standard attack against the target with their Fangs, regaining HP equal to the damage dealt after mitigation. If a point of damage is successfully dealt to the target in this way, the target’s Endurance Characteristic is reduced by 10 until after their next long rest; otherwise, if no damage is successfully dealt, this does not count as a proper feeding for the day.
+
+@@ 32 par
+If the target is helpless or otherwise meets the conditions for a Coup de Grâce, the vampire can spend 2 AP to exsanguinate the target completely, killing them in the process and regaining the target’s remaining HP. After doing so, the vampire loses any remaining AP. This sates the vampire’s thirst for two days.
+
+@@ 33 par
+**Sanguiphage** Vampires sometimes feed on their kin to gain their powers. If a vampire kills another vampire by feeding on them, they gain access to the killed vampire’s bloodline passive ability for the next day.

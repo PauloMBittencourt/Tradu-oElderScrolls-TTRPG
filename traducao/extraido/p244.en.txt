@@ -1,0 +1,122 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 titulo
+Spell Effects
+
+@@ 6 par
+The following pages lists available spell effects. An {Effect} is the rules content of a spell. Most spell effects have a cost determined by a static multiplier times the chosen spell level (SL). **Many also have attributes associated with them: these are imparted to the final spell.**
+
+@@ 7 par
+**Unless otherwise specified, spell effects do not stack with themselves (multiple fortify spells do not stack on top of one another, for example).**
+
+@@ 8 par
+If the character is casting a multi-part spell, then resolve each part of the spell simultaneously (meaning that none of the parts benefit from the effects of any of the other parts).
+
+@@ 9 centro
+**Alteration Spell Effects**
+
+@@ 10 par
+Elemental Armor
+
+@@ 11 centro
+Affected target gains SL AR of the chosen [type] for 1 minute.
+
+@@ 12 par
+Magic Armor
+
+@@ 13 centro
+Affected target gains SL magic AR for 1 minute.
+
+@@ 14 par
+Armor
+
+@@ 15 centro
+Affected target gains SL AR for 1 minute.
+
+@@ 16 par
+Affected target must make a Strength test with a 30 - (10 x SL) modifier or raise its Encumbrance level by one for 1 round.
+
+@@ 17 par
+Burden
+
+@@ 18 par
+This spell effect can stack and each instance of this spell is upkept separately. Affected target lowers its Encumbrance level by one for 1 round and treats its armor as being one weight class lighter (target counts as being trained to wear this type of armor even if they
+
+@@ 19 par
+Feather
+
+@@ 20 centro
+normally would not be).
+
+@@ 21 par
+*Note: This effect always counts as being Spell Level 3.* Affected target gains a magical barrier with SL HP that envelopes them and protects against physical damage for 1 round. Any damage the target takes from this damage type reduces the barrier’s HP first.
+
+@@ 22 par
+Shield
+
+@@ 23 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again. Affected target gains a magical barrier with SL HP that envelopes them and protects against magical damage for 1 round. Any damage the target takes from this damage type reduces the barrier’s HP first.
+
+@@ 24 par
+Magic Shield
+
+@@ 25 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.
+
+@@ 26 par
+[Fire, Frost, Shock, Poison], Upkeep, Potion, Reinforce,
+
+@@ 27 centro
+4 x SL
+
+@@ 28 par
+Instant Upkeep, Potion, Reinforce,
+
+@@ 29 centro
+6 x SL
+
+@@ 30 par
+Instant Upkeep, Potion, Reinforce,
+
+@@ 31 centro
+5 x SL
+
+@@ 32 centro
+Instant
+
+@@ 33 centro
+Upkeep, Toxin
+
+@@ 34 centro
+3 x SL
+
+@@ 35 centro
+Upkeep, Potion, Instant
+
+@@ 36 centro
+Reinforce, Upkeep, Potion,
+
+@@ 37 centro
+2 x SL
+
+@@ 38 centro
+Instant
+
+@@ 39 centro
+Reinforce, Upkeep, Potion,
+
+@@ 40 centro
+2 x SL
+
+@@ 41 centro
+Instant

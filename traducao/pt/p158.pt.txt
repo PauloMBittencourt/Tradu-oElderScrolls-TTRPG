@@ -1,0 +1,29 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Resultado**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 centro
+**Reações Adversas de Necromancia**
+
+@@ 6 par
+**Visões...:** Contornos de fantasmas aparecem, encaram e sussurram, causando um arrepio, antes de sumir. **Morte Demais na Mente:** As almas tocadas pela magia rasgam os pensamentos do conjurador, que perde 2d8 PM. **Decomposição Acelerada:** Cadáveres inanimados a até 10 m perdem carne e músculos; só restam ossos. **Podridão:** Manchas escuras surgem na pele. Por 1d4 rodadas, sofre 1d4 de dano mágico no início do turno. Cura por poção ou feitiço encerra o efeito. **...De Grande Perigo!:** Um Fantasma surge em local aleatório a até 10 m, segue o conjurador e prega peças por 2d6 rodadas. Todos no encontro testam Pânico com −10. Não é hostil, a menos que provocado. **Isso Me Cura... Certo?:** A vida em volta murcha; todos a até 20 m, inclusive o conjurador, sofrem 2d6 de dano mágico.
+
+@@ 7 par
+**Rigor Mortis Tardio:** Todos os mortos-vivos a até 10 m do conjurador e do alvo testam Vontade com −10 ou ficam Paralisados por 2d4 rodadas. **Necromancia em Sua Melhor Forma... Quase:** Cadáveres, ossos e outros materiais necromânticos a até 10 m são reanimados, desvinculados e hostis aos vivos por 1d4 rodadas. O Mestre define o que surge. **Parecem Irritados...:** Mortos vingativos rompem os vínculos e atacam o mestre. Todos os mortos-vivos nas distâncias seguintes recebem os efeitos por 2d4 rodadas:
+
+@@ 8 item
+10 m: Desvinculados
+
+@@ 9 item
+5 m: Frenéticos; atacam apenas os vivos
+
+@@ 10 item
+2 m: Frenéticos; atacam o conjurador. **Um de Nós! Um de Nós!:** O conjurador testa Vontade ou sua vida é drenada e ele vira uma monstruosidade morta-viva com seu próprio perfil, agora um PNJ controlado pelo Mestre.

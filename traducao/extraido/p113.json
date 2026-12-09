@@ -1,0 +1,280 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.95650100708008,
+    463.75982666015625,
+    73.57050323486328,
+    486.9798278808594
+   ]
+  ],
+  "en": "Fear",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    498.9129943847656,
+    299.486083984375,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.2245788574219,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.21014404296875,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    222.3619842529297,
+    551.8939819335938
+   ]
+  ],
+  "en": "When a character is confronted by an excessively frightening event or adversary, they must make a {Fear Test}. There are two types of fear tests: panic and horror tests. If the character fails the test, they succumb to the effects of fear.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.145301818847656,
+    563.9130249023438,
+    299.19036865234375,
+    577.8939819335938
+   ],
+   [
+    36.45539855957031,
+    576.9130249023438,
+    299.2608642578125,
+    590.8939819335938
+   ],
+   [
+    36.277198791503906,
+    589.9130249023438,
+    299.50018310546875,
+    603.8939819335938
+   ],
+   [
+    36.0077018737793,
+    602.9130249023438,
+    128.53860473632812,
+    616.8939819335938
+   ]
+  ],
+  "en": "Your GM may call on you to make a Panic Test when you are confronted by mundane shock or horror. This is represented by the Panic (+/- X) notation, which is simply a Willpower test with a +/- X modifier.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.145301818847656,
+    628.9130249023438,
+    299.2552490234375,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    299.9366760253906,
+    655.8939819335938
+   ],
+   [
+    36.24420166015625,
+    654.9130249023438,
+    299.6622009277344,
+    668.8939819335938
+   ],
+   [
+    36.0077018737793,
+    667.9130249023438,
+    299.5225524902344,
+    681.8939819335938
+   ],
+   [
+    36.25630187988281,
+    680.9130249023438,
+    299.4037780761719,
+    694.8939819335938
+   ],
+   [
+    36.277198791503906,
+    693.9130249023438,
+    127.52111053466797,
+    707.8939819335938
+   ]
+  ],
+  "en": "Your GM may call on you to make a Horror Test when you are confronted by supernatural terrors. This is represented by the Horror (+/- X) notation, which is simply a Willpower test with a +/- X modifier. In general, horror tests with any sort of penalty should be reserved for the most terrifying monsters and mind melting terrors.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    472.3919982910156,
+    372.122802734375,
+    486.3840026855469
+   ]
+  ],
+  "en": "Fear Effects",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    485.9129943847656,
+    578.9034423828125,
+    499.8940124511719
+   ],
+   [
+    315.2221984863281,
+    498.9129943847656,
+    578.1942749023438,
+    512.8939819335938
+   ],
+   [
+    315.24530029296875,
+    511.9129943847656,
+    515.5960693359375,
+    525.8939819335938
+   ],
+   [
+    314.9361877441406,
+    524.9130249023438,
+    578.166259765625,
+    538.8939819335938
+   ],
+   [
+    315.4554138183594,
+    537.9130249023438,
+    578.6981201171875,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.94580078125,
+    564.8939819335938
+   ],
+   [
+    315.24530029296875,
+    563.9130249023438,
+    578.4359741210938,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    367.1103210449219,
+    590.8939819335938
+   ]
+  ],
+  "en": "If in combat a character fails a fear test, they must immediately roll a d100 on the appropriate table on the next page. The effects listed are applied immediately to the character. If in a non-combat situation the character fails a fear test, the character becomes unnerved and suffers a -20 penalty to any tests that requires concentration on their part. This penalty lasts while the character remains in the vicinity of the object of their fear.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    602.9130249023438,
+    578.848388671875,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    579.01025390625,
+    629.8939819335938
+   ],
+   [
+    315.4554138183594,
+    628.9130249023438,
+    578.5413208007812,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    581.728515625,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    531.2282104492188,
+    668.8939819335938
+   ]
+  ],
+  "en": "Characters may be able to shake off some of the effects of fear after the initial shock has worn off. The table below will specify certain cases where a character can make a Willpower test when it is their next Turn to “snap out” of their fear. “Snapping out” of the fear always happens at the end of their Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    680.9130249023438,
+    578.0553588867188,
+    694.8939819335938
+   ],
+   [
+    315.4664001464844,
+    693.9130249023438,
+    578.3331298828125,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.1090087890625,
+    720.8939819335938
+   ],
+   [
+    315.24420166015625,
+    719.9130249023438,
+    382.0252380371094,
+    733.8939819335938
+   ]
+  ],
+  "en": "If this succeeds, then they regain their senses, shrug off the effects, and may act normally from then on. If they fail this test, the effect continues, and they may try again when it is their next Turn.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ }
+]

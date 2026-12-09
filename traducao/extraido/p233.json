@@ -1,0 +1,582 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    57.111000061035156,
+    110.66690826416016,
+    70.3219985961914
+   ],
+   [
+    34.61289978027344,
+    69.91300201416016,
+    298.94293212890625,
+    83.71800231933594
+   ],
+   [
+    36.15729904174805,
+    82.91300201416016,
+    91.05830383300781,
+    96.71800231933594
+   ],
+   [
+    36.13420104980469,
+    95.91300201416016,
+    94.43370056152344,
+    109.89399719238281
+   ],
+   [
+    35.95819854736328,
+    108.91300201416016,
+    136.26669311523438,
+    122.89399719238281
+   ],
+   [
+    36.200199127197266,
+    122.177001953125,
+    112.6270980834961,
+    135.1020050048828
+   ],
+   [
+    35.98789978027344,
+    134.91299438476562,
+    299.4751892089844,
+    148.8939971923828
+   ],
+   [
+    36.0077018737793,
+    147.91299438476562,
+    299.45330810546875,
+    161.8939971923828
+   ],
+   [
+    36.277198791503906,
+    160.91299438476562,
+    299.1765441894531,
+    174.8939971923828
+   ],
+   [
+    36.24530029296875,
+    173.91299438476562,
+    299.4332275390625,
+    187.8939971923828
+   ],
+   [
+    36.277198791503906,
+    186.91299438476562,
+    301.5071105957031,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.1756591796875,
+    213.8939971923828
+   ],
+   [
+    36.543399810791016,
+    212.91299438476562,
+    299.1331787109375,
+    226.8939971923828
+   ],
+   [
+    36.45539855957031,
+    225.91299438476562,
+    138.67730712890625,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Shadow Weapon** *The character bends the shadows to their will, forming a fearsome dark weapon.* **Cost:** 100 XP **Difficulty:** -10 - (5 * X) **Secondary Action Effect:** Character chooses a duration X. Summons a weapon with the type of the caster’s choice, using the Penumbric weapon material specified below to complete the profile. If the weapon leaves the character’s reach, it vanishes. The weapon may be dismissed by the character at will. The item persists for X minutes, or until the character who summoned it is killed. Weapons summoned using this power always count as being part of the character’s combat style.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    251.91299438476562,
+    299.54901123046875,
+    265.8940124511719
+   ],
+   [
+    36.222198486328125,
+    264.9129943847656,
+    299.0635070800781,
+    278.8940124511719
+   ],
+   [
+    36.0077018737793,
+    277.9129943847656,
+    299.81744384765625,
+    291.8940124511719
+   ],
+   [
+    36.277198791503906,
+    290.9129943847656,
+    299.3563232421875,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    288.60504150390625,
+    317.8940124511719
+   ]
+  ],
+  "en": "The penumbric weapon material has a +3 Material Bonus. When resolving Slashing, Splitting, or Crushing with a penumbric weapon the CR of the power is used instead of the character’s Str bonus. The bonus damage granted from these weapon qualities and from the material bonus is resolved as Shadow damage.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    330.1109924316406,
+    149.96878051757812,
+    343.3219909667969
+   ],
+   [
+    34.61289978027344,
+    342.9129943847656,
+    299.15435791015625,
+    356.7179870605469
+   ],
+   [
+    35.98680114746094,
+    355.9129943847656,
+    195.00169372558594,
+    369.7179870605469
+   ],
+   [
+    36.13420104980469,
+    368.9129943847656,
+    88.93370056152344,
+    382.8940124511719
+   ],
+   [
+    35.95819854736328,
+    381.9129943847656,
+    94.27970123291016,
+    395.8940124511719
+   ],
+   [
+    35.95819854736328,
+    395.177001953125,
+    102.794189453125,
+    408.10198974609375
+   ],
+   [
+    35.98789978027344,
+    407.9129943847656,
+    299.1301574707031,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.44427490234375,
+    434.8940124511719
+   ],
+   [
+    36.277198791503906,
+    433.9129943847656,
+    299.1366271972656,
+    447.8940124511719
+   ],
+   [
+    36.25630187988281,
+    446.9129943847656,
+    299.6402282714844,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    139.15029907226562,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Summon Shadow Horror** *The character brings forth a creature that lives in the shadows, born from the myriad forces that shape them.* **Cost:** 75 XP **Difficulty:** +0 **Primary Action Effect:** A Shadow Horror (page 238) appears within five meters of the caster with the Summoned trait. It must obey the commands of the character while it is in this plane. The creature persists for 1 minute, or until the character who summoned it dies, and then vanishes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.84710693359375,
+    499.8940124511719
+   ],
+   [
+    36.24420166015625,
+    498.9129943847656,
+    299.8744201660156,
+    512.8939819335938
+   ],
+   [
+    36.26729965209961,
+    511.9129943847656,
+    299.815185546875,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    300.018798828125,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    299.29925537109375,
+    551.8939819335938
+   ],
+   [
+    36.145198822021484,
+    550.9130249023438,
+    231.62396240234375,
+    564.8939819335938
+   ]
+  ],
+  "en": "The Shadow Horror immediately makes an Opposed Willpower test with the caster. If the caster wins the test, the Shadow Horror has the Bound trait. If the Shadow Horror wins the test, they are not Bound to the caster. During the Opposed Willpower test, the caster gains a 5*CR bonus to the roll. Keeping the Shadow Horror in line imposes Mindlock (3).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    576.9130249023438,
+    299.0564880371094,
+    590.8939819335938
+   ],
+   [
+    36.145198822021484,
+    589.9130249023438,
+    299.01556396484375,
+    603.8939819335938
+   ],
+   [
+    36.45539855957031,
+    602.9130249023438,
+    212.7193603515625,
+    616.8939819335938
+   ]
+  ],
+  "en": "Alternatively, the character can choose to simply unleash the Shadow Horror. In this case, it does not obey the character’s commands and is hostile to all characters.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    57.111000061035156,
+    376.9267272949219,
+    70.3219985961914
+   ],
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.7393188476562,
+    83.71800231933594
+   ],
+   [
+    315.15289306640625,
+    82.91300201416016,
+    439.59368896484375,
+    96.71800231933594
+   ],
+   [
+    315.1341857910156,
+    95.91300201416016,
+    367.9336853027344,
+    109.89399719238281
+   ],
+   [
+    314.95819091796875,
+    108.91300201416016,
+    378.7796936035156,
+    122.89399719238281
+   ],
+   [
+    315.2001953125,
+    122.177001953125,
+    391.6271057128906,
+    135.1020050048828
+   ],
+   [
+    314.9879150390625,
+    134.91299438476562,
+    578.2334594726562,
+    148.8939971923828
+   ],
+   [
+    315.1122131347656,
+    147.91299438476562,
+    578.2835083007812,
+    161.8939971923828
+   ],
+   [
+    315.2771911621094,
+    160.91299438476562,
+    578.4493408203125,
+    174.8939971923828
+   ],
+   [
+    315.54339599609375,
+    173.91299438476562,
+    578.5093994140625,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    424.49847412109375,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Twist Fortune** *The character turns the shadows against their target, and they work subtly to foil their every action.* **Cost:** 50 XP **Difficulty:** +10 **Secondary Action Effect:** The character chooses a single target within (20 times CR) meters. If the target fails the opposed test, they are plagued by misfortune for CR rounds: constantly tripping over themselves, and generally fumbling in everything they do. The exact effects are left to the GM.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    212.39199829101562,
+    408.5981140136719,
+    226.38400268554688
+   ]
+  ],
+  "en": "Congruence Rituals",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    225.91299438476562,
+    578.3641967773438,
+    239.8939971923828
+   ],
+   [
+    315.24530029296875,
+    238.91299438476562,
+    578.9876708984375,
+    252.8939971923828
+   ],
+   [
+    315.2673034667969,
+    251.91299438476562,
+    578.2099609375,
+    265.8940124511719
+   ],
+   [
+    314.9252014160156,
+    264.9129943847656,
+    578.4443359375,
+    278.8940124511719
+   ],
+   [
+    315.25628662109375,
+    277.9129943847656,
+    405.33978271484375,
+    291.8940124511719
+   ]
+  ],
+  "en": "A character can only use Congruence Rituals that they have learned. Any character with a Convergence Rating of one or higher can learn rituals by spending XP. While Congruence Rituals may be magic, they do not count as rituals for the purposes of other effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    303.9129943847656,
+    578.17236328125,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.3372802734375,
+    330.8940124511719
+   ],
+   [
+    315.4554138183594,
+    329.9129943847656,
+    385.7168884277344,
+    343.8940124511719
+   ]
+  ],
+  "en": "Each ritual has a Default Difficulty associated with it. This bonus/penalty is used on top of the character’s bonus when committing CR.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    356.1109924316406,
+    475.1820373535156,
+    369.3219909667969
+   ],
+   [
+    313.6129150390625,
+    368.9129943847656,
+    577.7184448242188,
+    382.7179870605469
+   ],
+   [
+    315.05389404296875,
+    381.9129943847656,
+    578.0169067382812,
+    395.7179870605469
+   ],
+   [
+    315.15289306640625,
+    394.9129943847656,
+    350.5508728027344,
+    408.7179870605469
+   ],
+   [
+    315.1341857910156,
+    407.9129943847656,
+    367.9336853027344,
+    421.8940124511719
+   ],
+   [
+    314.95819091796875,
+    420.9129943847656,
+    376.7996826171875,
+    434.8940124511719
+   ],
+   [
+    314.9879150390625,
+    433.9129943847656,
+    580.4204711914062,
+    447.8940124511719
+   ],
+   [
+    313.95831298828125,
+    446.9129943847656,
+    578.09423828125,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    578.22314453125,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    578.2118530273438,
+    486.8940124511719
+   ],
+   [
+    315.2991943359375,
+    485.9129943847656,
+    578.35009765625,
+    499.8940124511719
+   ],
+   [
+    315.24530029296875,
+    498.9129943847656,
+    578.5881958007812,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.7163696289062,
+    525.8939819335938
+   ],
+   [
+    315.0076904296875,
+    524.9130249023438,
+    578.31591796875,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    578.1411743164062,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    578.24267578125,
+    564.8939819335938
+   ],
+   [
+    315.24420166015625,
+    563.9130249023438,
+    578.9656372070312,
+    577.8939819335938
+   ],
+   [
+    315.4554138183594,
+    576.9130249023438,
+    580.5745849609375,
+    590.8939819335938
+   ],
+   [
+    314.9361877441406,
+    589.9130249023438,
+    580.3840942382812,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    578.72509765625,
+    616.8939819335938
+   ],
+   [
+    315.0076904296875,
+    615.9130249023438,
+    417.54864501953125,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Bind Shadow Weapon (30 Minutes)** *The character bends the shadows to their will, transforming a weapon into a fearsome dark implement and binding it to their shadows.* **Cost:** 75 XP **Difficulty:** -30 **Effect:** The character binds a physical weapon to their shadow. They target a specific physical (not summoned) weapon and either themself or a willing creature, binding the weapon to the target character. When the ritual is completed, the physical form of the weapon slips into the target character’s shadow, no longer existing in its physical form. The target character can now summon and unsummon this weapon as a Free Action at will. While summoned, the weapon has the same profile it had before it was bound to the character including any modifications and enchantments; however, damage from weapon qualities and the material bonus is applied as Shadow damage. A character cannot have more than one weapon bound to them in this way. If the target character already has a weapon bound to them, then that weapon ceases to exist and is replaced by the new weapon from this ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ }
+]

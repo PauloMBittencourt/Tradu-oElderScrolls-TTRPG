@@ -1,0 +1,74 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Price:**
+
+@@ 3 celula
+**[Spell Str.]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Price:**
+
+@@ 6 celula
+**[Spell Str.]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str.]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str.]**
+
+@@ 13 titulo
+Common Potions
+
+@@ 14 par
+This section includes a list of commonly used potions, their effects, and approximate prices for your convenience. The potions on this page all have a single effect: simply pick the desired spell level and use the listed price below in combination with the listed effect strength (which is only listed up to spell level 7) or duration (if the spell does not have a scaling level). Potions have an ENC of 0.
+
+@@ 15 titulo
+Potion of Healing
+
+@@ 16 par
+Character regains [Spell Strength] HP.
+
+@@ 17 titulo
+Potion of Replenishment
+
+@@ 18 par
+Character regains [Spell Strength] MP.
+
+@@ 19 titulo
+Potion of Armor or Potion of Magic Armor
+
+@@ 20 par
+Character gains [Spell Strength] standard or magic AR for 1 minute.
+
+@@ 21 titulo
+Potion of Levitation
+
+@@ 22 par
+The character gains the Flyer ([Spell Strength]) trait for 1 minute.
+
+@@ 23 titulo
+Potion of Rejuvenate
+
+@@ 24 par
+**Spell Level 3, Cost 50 drakes**
+
+@@ 25 par
+The character regains 1 SP **or** removes 1 level of fatigue if they have any.

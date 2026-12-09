@@ -1,0 +1,104 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Tipos de alma**
+
+@@ 3 celula
+**Energ. máx. da alma**
+
+@@ 4 celula
+**Preço**
+
+@@ 5 celula
+Ínfima
+
+@@ 6 celula
+Branca
+
+@@ 7 celula
+Menor
+
+@@ 8 celula
+Branca
+
+@@ 9 celula
+Comum
+
+@@ 10 celula
+Branca
+
+@@ 11 celula
+Maior
+
+@@ 12 celula
+Branca
+
+@@ 13 celula
+Grandiosa
+
+@@ 14 celula
+Branca
+
+@@ 15 celula
+Negra
+
+@@ 16 celula
+Qualquer
+
+@@ 17 titulo
+Encantamento
+
+@@ 18 par
+Encantar é conferir propriedades mágicas a objetos por meio da energia de uma alma aprisionada e de rituais arcanos.
+
+@@ 19 titulo
+Almas e Gemas da Alma
+
+@@ 20 par
+Todo ser em Elder Scrolls tem alma: a essência que anima seu corpo. Há almas negras e brancas. {Almas Negras} são as mais poderosas, de seres superiores como homens e mer. {Almas} {Brancas} pertencem a seres menores, como animais ou Daedra.
+
+@@ 21 par
+Para alimentar um encantamento, primeiro aprisione a alma numa {Gema da Alma}, cristal mágico natural. O feitiço Aprisionar Alma vincula o alvo à gema. Se ele morrer sob esse efeito, a alma é capturada e convertida em energia da alma.
+
+@@ 22 par
+{Energia da Alma} é a magicka da alma disponível para encantamentos. Depois que uma gema recebe qualquer energia, não pode receber mais. **Almas Negras têm sempre 1.500 de energia; usar uma Gema da Alma Negra limita os testes de Encantamento pela perícia Necromancia do encantador.**
+
+@@ 23 par
+Cada tipo de gema tem capacidade máxima e aceita apenas certos tipos de alma. Uma alma não cabe numa gema cuja capacidade seja inferior à energia dela.
+
+@@ 24 centro
+**Tipos de gemas da alma**
+
+@@ 25 titulo
+Nível de Encantamento do Item e do Material
+
+@@ 26 par
+A energia da alma não é o único limite: cada item suporta certa potência. Itens encantáveis têm um {Nível de Encantamento} (NE), a energia máxima da alma que pode ser usada para encantá-los. O excedente se perde ao fim do processo.
+
+@@ 27 par
+Itens sem nível de encantamento indicado têm NE 10. Veja o Capítulo 7.
+
+@@ 28 titulo
+Encantando Armas e Armaduras
+
+@@ 29 par
+Uma arma ou peça de armadura encantada recebe a qualidade Mágica além dos efeitos descritos do encantamento.
+
+@@ 30 titulo
+Usando Equipamento Encantado
+
+@@ 31 par
+Um personagem só pode usar um item encantado por local de acerto (braços e pernas esquerdo e direito, corpo e cabeça), ou um conjunto de roupas ou vestes, um colar e dois anéis, além de um item empunhado (arma ou escudo) em cada mão.
+
+@@ 32 titulo
+Restrição e Atributos de Feitiço
+
+@@ 33 par
+Ao aplicar ou usar efeitos de feitiço em encantamentos, Contenção de Feitiço, Sobrecarga e Reforço não se aplicam.
+
+@@ 34 par
+*“Conhecimento perigoso ainda é conhecimento e, portanto, útil. Pela minha experiência, geralmente é o mais útil.”*
+
+@@ 35 centro
+*Lorde Mago Neloth, Mestre de Sadrith Mora*

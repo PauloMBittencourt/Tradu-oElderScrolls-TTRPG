@@ -1,0 +1,116 @@
+@@ 1 titulo
+Rust Chancre
+
+@@ 2 par
+*d100: 81-82* Rust Chancre is a mild disease that affects the victim’s skin. Blistering, itchy rashes break out in random patches across the victim’s body, often including their face and neck. The crackled rashes are quite off-putting to others and irritating to the sufferer, but ultimately it is not a threatening disease. Rust Chancre often leaves permanent scarring after it is cured.
+
+@@ 3 par
+**Symptoms:**
+
+@@ 4 item
+Drain Willpower 5 pts
+
+@@ 5 item
+Gains the Ugly Character Trait
+
+@@ 6 par
+**Carriers:** Cave Rats, Zombies, Traps
+
+@@ 7 par
+**Additional Effects:** After curing Rust Chancre, the affected character must pass an Endurance test or add the Ugly Character Trait permanently.
+
+@@ 8 titulo
+Shakes
+
+@@ 9 par
+*d100: 83-85* The Shakes are a mild disease contracted from rats. It is comparable to a much less severe form of the Rattles that affect the entire body rather than just the fingers and face.
+
+@@ 10 par
+**Symptoms:**
+
+@@ 11 item
+Drain Agility 5 pts
+
+@@ 12 par
+**Carriers:** Cave Rats
+
+@@ 13 titulo
+Swamp Fever
+
+@@ 14 par
+*d100: 86-90* Swamp Fever is a mild Disease carried typically by mudcrabs and other aquatic and amphibious vermin. Swamp Fever causes a high body temperature and cold sweats, and is highly contagious, but largely non-threatening. The Bitter Coast of Morrowind is notorious for extremely high rates of Swamp Fever.
+
+@@ 15 par
+**Symptoms:**
+
+@@ 16 item
+Drain Strength 10 pts
+
+@@ 17 item
+Drain Endurance 10 pts
+
+@@ 18 item
+Diseased (-30)
+
+@@ 19 par
+**Carriers:** Mudcrabs, Cave Rats, Slaughterfish, Crocodiles, Dreugh, Giant Snakes
+
+@@ 20 par
+**Additional Effects:** After seven days, Swamp Fever is automatically cured.
+
+@@ 21 titulo
+Tunnel Cough
+
+@@ 22 par
+*d100: 91* Tunnel Cough is a largely benign Disease that affects mostly miners and other cave divers and dungeon dwellers. It is characterized by dry, hiccup-like coughs. The coughs are not painful or debilitating but are certainly an inconvenience.
+
+@@ 23 par
+**Symptoms:**
+
+@@ 24 item
+-20 to all stealth tests
+
+@@ 25 par
+**Carriers:** Caused by exposure to ore dust
+
+@@ 26 titulo
+Witbane
+
+@@ 27 par
+*d100: 92-98* Witbane is an acute Disease that affects the victim’s memory and magicka. Its symptoms are largely varied in their exact execution, but minor memory loss and confusion are common across all cases. It is not degenerative.
+
+@@ 28 par
+**Symptoms:**
+
+@@ 29 item
+Drain Intelligence 10 pts
+
+@@ 30 item
+Drain Magicka 10 pts
+
+@@ 31 item
+-10 penalty to Lore tests
+
+@@ 32 par
+**Carriers:** Wolves, Dogs, Cave Rats, Sabre Cats, Zombies, Traps
+
+@@ 33 titulo
+Yellow Tick
+
+@@ 34 par
+*d100: 99-100* Yellow Tick is a parasite that burrows deep into the victim’s skin. It is a relatively mild Disease, but its symptoms include dark, bruised and painfully sensitive and itchy swellings where the ticks bury themselves. The Yellow Tick causes anemia and muscle atrophy as they feed on the victim’s life forces. Yellow Tick is notably contagious during skin contact.
+
+@@ 35 par
+**Symptoms:**
+
+@@ 36 item
+Drain Strength 5 pts
+
+@@ 37 item
+Reduce Speed by 2
+
+@@ 38 item
+Diseased (-20) [skin contact only]
+
+@@ 39 par
+**Carriers:** Bears, Zombies, Kagouti, Wolves, Dogs

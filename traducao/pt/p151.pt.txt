@@ -1,0 +1,44 @@
+@@ 1 par
+**Senhor dos Ossos:** Exige 300 Magicka, 2 horas de ritual e pelo menos dois esqueletos humanoides. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 100 drakes em materiais.
+
+@@ 2 par
+Também são necessárias inscrições sagradas gravadas nos ossos, com 6 horas de trabalho e um teste de Saber com +0. Se falhar, um esqueleto é perdido e deve ser substituído. O Senhor dos Ossos recebe seus feitiços durante o rito. Pode conhecer até seis, de qualquer escola conhecida pelo conjurador, mas nenhum acima do nível 4.
+
+@@ 3 par
+Suas Palavras de Vínculo devem ordenar a proteção de um local específico. Não pode receber outras ordens sem relação com essa guarda.
+
+@@ 4 par
+**Lobo de Ossos:** Exige 50 Magicka, 30 minutos de ritual e um esqueleto do tamanho de um lobo. Pode ser de felino grande, cão ou ossos diversos unidos na forma aproximada de um lobo. Reforce os membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 25 drakes em materiais.
+
+@@ 5 par
+É possível erguer uma matilha de uma vez. Cada lobo adicional exige 25 Magicka e um esqueleto preparado. A cada cinco lobos adicionais, o teste de Necromancia sofre −10.
+
+@@ 6 par
+**Esqueleto:** Exige 50 Magicka, 30 minutos de ritual e um esqueleto humanoide quase inteiro. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 25 drakes em materiais. Ele pode usar armas e armaduras e é proficiente em todo equipamento que receber.
+
+@@ 7 par
+É possível erguer vários esqueletos de uma vez. Cada adicional exige 25 Magicka e um esqueleto preparado. A cada cinco adicionais, o teste de Necromancia sofre −10.
+
+@@ 8 par
+**Campeão Esqueleto:** Exige 200 Magicka, 30 minutos de ritual e um esqueleto humanoide quase inteiro. Reforce seus membros com pontas de metal ou tiras de couro; são 2 horas de trabalho e 50 drakes em materiais. Pode usar armas e armaduras e é proficiente em todo equipamento que receber.
+
+@@ 9 par
+**Zumbi:** Exige 25 Magicka, 30 minutos de ritual e um cadáver relativamente recente. Deve ser enfaixado ou embalsamado para não se decompor completamente em uma semana. Embalsamá-lo leva 6 horas e custa 25 drakes em materiais, mas é opcional se o necromante não quiser perder tempo.
+
+@@ 10 par
+É possível erguer vários zumbis de uma vez. Cada adicional exige 10 Magicka e um cadáver recente, embalsamado ou não. A cada cinco adicionais, o teste de Necromancia sofre −10.
+
+@@ 11 par
+**Zumbi Pavoroso:** Exige 100 Magicka e 30 minutos de ritual. Deve ser enfaixado ou embalsamado para não se decompor em uma semana; isso leva 6 horas e custa 50 drakes. Também deve receber um ingrediente de Misticismo de qualidade ao menos Incomum; sem ele, não transmite a doença Vapores Astrais.
+
+@@ 12 titulo
+Rito da Transcendência Necromântica
+
+@@ 13 par
+Permite criar uma gema da alma negra. O conhecimento é raro e restrito a estudantes experientes de Necromancia com acesso a certos textos profanos.
+
+@@ 14 par
+É preciso esperar que as estrelas iluminem um altar necromântico preparado. Essa luz profana é a Sombra do Retornado. Preparar o altar exige cerca de 6 horas e um teste de Necromancia com +10. Coloque nele uma gema da alma grandiosa vazia e entoe uma invocação de 5 minutos, com outro teste de Necromancia com +10. Ao fim, lance alguma forma de Aprisionar Alma na própria gema.
+
+@@ 15 par
+Poucos sabem quando ocorre a Sombra do Retornado; a informação está escondida em certos textos necromânticos. Descobrir o momento adequado para o local exige um teste de Saber com −30 e acesso prévio a esses textos. Se tudo for feito corretamente, a gema grandiosa vira uma poderosa gema da alma negra.

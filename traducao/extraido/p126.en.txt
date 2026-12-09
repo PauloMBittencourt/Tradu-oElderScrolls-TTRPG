@@ -1,0 +1,47 @@
+@@ 1 par
+Very few can master it, but all are touched by its presence. Magic is the general term used for the focusing of the raw energy that flows from Aetherius into Mundus by way of the sun and stars into various properties and for various purposes. This energy is often referred to as magicka. All magical energy comes from Aetherius, and from its magicka Mundus was created. Magicka comprises every spirit; it is the energy of all living things and can be harnessed in a variety of ways. This chapter contains rules for magic in its most common forms, as well as other aspects of the arcane that may be relevant in the course of the players’ adventure.
+
+@@ 2 par
+The various magic effects are divided into parent {Schools} of magic. Exactly which schools are recognized, and how they’re organized, varies from era to era in Tamriel, but for the sake of simplicity this rulebook will utilize the following schools:
+
+@@ 3 item
+The school of {Alteration} revolves around altering the physical and magical properties of the world. This can be used to augment the self and allies, or hinder enemies.
+
+@@ 4 item
+The school of {Conjuration} focuses on calling upon otherworldly entities. These entities can manifest in a number of different forms.
+
+@@ 5 item
+The school of {Destruction} centers on harming targets in a variety of ways. Either through direct damage or sapping their abilities and defenses.
+
+@@ 6 item
+The school of {Illusion} focuses on affecting light and the minds of sentient targets. Illusion can be used to manipulate an enemy’s perception of reality, or augment one’s own.
+
+@@ 7 item
+The school of {Mysticism} is a more obscure school, and its spells manipulate magicka itself. Mysticism can be used for many effects, including binding and trapping souls, or reflecting spells.
+
+@@ 8 item
+The morally grey school of {Necromancy} is a school studied by outcasts and morally flexible mages. Necromancers are masters of the undead, commanding them to do their bidding.
+
+@@ 9 item
+The school of {Restoration} revolves around augmenting and restoring the abilities and body of a target. It also contains effects that can be used against the undead.
+
+@@ 10 par
+**Note - Schools** The makeup of the schools of magic have varied drastically over the eras. The division portrayed here is the one utilized in The Elder Scrolls III: Morrowind (with the exception of Necromancy). If playing a game in a different era, it is possible to simply “regroup” the spells and effects to reflect the historically correct school-division. Alternatively the group can simply leave things as they are for convenience.
+
+@@ 11 par
+There are a number of ways that any given magical effect can be manifested. The main four methods of using magic (listed below) are the focus of this chapter, as they are the most common means of manipulating magicka.
+
+@@ 12 item
+{Spellcasting} allows characters to draw on their own magicka reserves in order to generate an effect in the physical world. Spell casters cast spells using the skill corresponding to the school of magic that the spell is associated with. Casters either learn spells or create them from ones they already know, though this can be risky.
+
+@@ 13 item
+{Enchanting} involves using the magicka from souls themselves to fuel magic “stored” within an object. Enchanters can use the Enchanting skill to create a number of different items with many possible effects.
+
+@@ 14 item
+{Alchemy} uses the magicka trapped within different things as power to fuel potions with magical effects. Alchemists can use the Alchemy skill to create a variety of potions.
+
+@@ 15 item
+{Ritual Magic} is a form of spellcasting that, while it often requires extensive preparation, can produce potent effects. Thus Ritual Magic uses the six standard spellcasting Skills, though the amount of power involved means that rituals can prove quite dangerous if botched.
+
+@@ 16 par
+Racial and Birthsign powers can be found in Powers in Chapter 2. Other advanced forms of magic exist as well: their rules can be found in Chapter 8: Elite Advances (page 188).

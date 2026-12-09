@@ -1,0 +1,32 @@
+@@ 1 par
+**Shrouding Mist To Cast:** 1 SP, 5 minutes The vampire calls upon the eternal darkness to cause the surrounding area in a 2 kilometer radius to be consumed by a heavy fog. This imposes a -10 penalty to all Observe tests and any vampire within the area has their Dawn-Cursed trait value reduced by 1 for as long as the fog remains. The fog lasts for 5 hours and cannot be ended early unless affected by a more powerful magic.
+
+@@ 2 par
+**Bat Form To Cast:** 1 SP, Secondary Action The Vampire becomes a swarm of bats. They gain the Flyer (10) trait, change their size to Tiny (-20 to hit by larger characters or at range), and reduce their max HP to 5. The effect ends after 3 rounds unless the character spends 1 SP, which refreshes the effect for another 3 rounds. The spell ends immediately and the vampire reverts to their true form if the HP is reduced to 0.
+
+@@ 3 par
+**Night Cloak To Cast:** 1 SP, Extended Action (2 AP) The vampire summons a swarm of bats which inflicts 1d6 Poison damage to all hostile creatures in a 2m radius at the end of each of the vampire’s next 3 turns, starting on the current turn. The vampire then regains an amount of health equal to the total damage dealt after mitigation.
+
+@@ 4 par
+**Eclipse Legendary To Cast:** 3 SP, 30 minutes Over the course of 30 minutes, the vampire calls upon the powers of domination to eclipse the sun, limiting exposure to its searing light. The surrounding area within 8 km of the vampire is shaded from the sun, and vampires within it are unaffected by their Dawn-Cursed trait for the next 2 hours.
+
+@@ 5 par
+**Black Shadow Legendary To Cast:** 2 SP, Primary Action The vampire’s shadow becomes disconnected from them while this spell is active. The detached shadow gains the stats of a Gloom Wraith and acts as a summoned creature, doing the vampire’s bidding. The Gloom Wraith stays summoned for 5 rounds, which can be refreshed for 2 SP. It also rolls its own initiative and acts independently in combat. If the Gloom Wraith’s HP is reduced to 0 or becomes unsummoned, it is reattached to the vampire as their shadow.
+
+@@ 6 par
+**Hemomancy (Wp)** *Blood magic is a profane art known only to the most vile vampiric sorcerers.* Using a Hemomancy spell requires that the vampire pass a Hemomancy skill test. Regardless of the result, the full MP and AP cost is spent. Hemomancy spells cannot benefit from spell restraint.
+
+@@ 7 par
+**Vampiric Drain To Cast:** 11 MP, Primary Action (Attack) The vampire drains 2d6 magic damage to a target within 4m, restoring their own HP by the amount of damage successfully dealt (after any reduction). If this kills the target, the vampire’s thirst is sated for the day. If this spell is affected by a reflect spell or effect, it has no net effect.
+
+@@ 8 par
+**Blood Grasp To Cast:** 10 MP, Primary Action (Attack) The vampire forces a target within a 15m range to make a -10 Str test. On a failure, the vampire can force the target to move up to 10m closer to them. This forced movement can trigger Attacks of Opportunity.
+
+@@ 9 par
+**Sanguine Shield To Cast:** 15 MP, Extended Action (2 AP) The vampire creates a sanguine dome with a 3m radius centered on themself, protecting any character encompassed within. The dome has 30 HP and any source of damage targeting a character within it damages the dome instead. The dome has the Sun-Scarred (5) trait and cannot regain health by any means.
+
+@@ 10 par
+**Crimson Sphere Legendary To Cast:** 20 MP, Extended Action (3 AP) The vampire creates a 2m radius sphere made of blood which envelopes them, restoring 2d8 HP each round that they remain in the sphere. The sphere lasts for 3 rounds, has 50 HP, and takes all damage which targets the sphere or a character within it. If the sphere comes into contact with Sunlight or is dealt damage which counts as sunlight, it is immediately destroyed.
+
+@@ 11 par
+**Consuming Blast Legendary Cost:** 16 MP, Primary Action The vampire launches a bolt of vampiric energy to a point within 20m which explodes in a 3m radius, dealing 2d8 magic damage to those caught in the Area of Effect. The vampire regains HP equal to the damage dealt (after any reduction). If a target is killed as a result, the vampire’s thirst is sated for the day.

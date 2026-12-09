@@ -1,0 +1,32 @@
+@@ 1 par
+Este capítulo mostra caminhos de poder extraordinário e proezas lendárias, pelos quais personagens superam o auge de suas capacidades naturais. Avanços de Elite não são apenas mais um passo na jornada: são saltos rumo ao quase mítico.
+
+@@ 2 par
+Avanços de Elite não são destinados à criação de personagens, salvo em campanhas que comecem com muitos XP. Representam poder e conhecimento além do alcance de aventureiros iniciantes ou intermediários. São opcionais e devem ser introduzidos com cuidado. Mestre e jogadores devem escolher ou criar juntos o avanço adequado ao personagem, à história e ao equilíbrio da campanha.
+
+@@ 3 par
+Alguns Mestres podem permitir a compra direta do Avanço de Elite e de suas habilidades; outros podem preferir apresentá-los naturalmente durante o jogo. Integrar essas oportunidades à história permite que os personagens as descubram e busquem por suas ações e escolhas.
+
+@@ 4 par
+Avanços de Elite são marcos importantes. Descobrir segredos antigos, passar por treinamento rigoroso ou ser escolhido pelos deuses pode ser tão memorável quanto os poderes recebidos.
+
+@@ 5 titulo
+Artífice de Ouro Branco
+
+@@ 6 par
+O personagem conhece a tradição antiga e as forjas estelares dos Ayleidoon. **Custa 250 XP para um Ayleid; 500 XP para os demais.** Pode aprender talentos Ayleid de fabricação. Ao usar uma Pedra Welkynd para recuperar Magicka, pode testar Vontade para esgotá-la sem destruí-la. Ao usar uma Pedra Welkynd ou Varla, pode testar Encantamento com +0; se passar, a pedra perde a energia, mas não é consumida.
+
+@@ 7 titulo
+Talentos
+
+@@ 8 titulo
+Padrões dos Ayleids
+
+@@ 9 par
+**Adepto (Inteligência); requer Adepto em Profissão [Ferraria], Adepto em Saber e Artífice de Ouro Branco.** O personagem conhece os segredos das armas e armaduras Ayleid abençoadas pela luz das estrelas. Pode criar armas e armaduras de Pedra da Lua Welkynd e Malaquita Varla.
+
+@@ 10 titulo
+Segredos Antigos
+
+@@ 11 par
+**Mestre (Inteligência); requer Padrões dos Ayleids.** Descobriu os segredos da luz estelar e, com materiais e momento adequados, pode restaurar ou criar Pedras Welkynd e Varla. Aprende os rituais Sifonar Luz Estelar e Criar Pedra Ayleid.

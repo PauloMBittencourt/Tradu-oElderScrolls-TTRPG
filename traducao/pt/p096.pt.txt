@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 5: Mecânicas Avançadas
+
+@@ 2 centro
+*“Não usamos escudos em nossa cultura. Imagino que isso pareça estranho ao meu rapaz. Em nosso país, se você não quer*
+
+@@ 3 centro
+*ser atingido, sai do caminho.”*
+
+@@ 4 centro
+*Potentado Akaviri Versidue-Shaie, “2920, O Último Ano da Primeira Era”*

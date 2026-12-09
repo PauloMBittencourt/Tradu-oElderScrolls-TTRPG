@@ -1,0 +1,41 @@
+@@ 1 par
+**Impaling** If this weapon is used to make an attack of opportunity against a character who is approaching the wielder, and that attack causes the target to lose HP, the target does not advance and instead halts their movement for the Turn.
+
+@@ 2 par
+**Hand to Hand** This weapon can be used with Unarmed Combat Style and counts as Unarmed for the purposes of resolving damage. Additionally, the wielder can perform actions that require an open hand while wielding these weapons at a -10 penalty.
+
+@@ 3 par
+**Hooked** This weapon has a hook that can be used to trip and yank opponents and their weapons. Attempts to defend against the character’s Disarm, Take Weapon & Trip Special Actions is done at a -10 penalty.
+
+@@ 4 par
+**Magic** Weapons with this quality are able to harm targets that would otherwise resist or be impervious to damage from normal weapons, such as ghosts.
+
+@@ 5 par
+**Mounted** Weapons with this quality can only be used while mounted due to their weight and balance and only if the character moves.
+
+@@ 6 par
+**Primitive** Roll twice and use the lower value for this weapon’s damage.
+
+@@ 7 par
+**Proven** Roll twice and use the higher value for this weapon’s damage.
+
+@@ 8 par
+**Reload (X)** After attacking with this weapon, characters must spend X AP using a Ready Secondary Action in order to reload this weapon before they can attack with it again.
+
+@@ 9 par
+**Shield Splitter** Attacks from this weapon halve the BR of shields used to block them (round up).
+
+@@ 10 par
+**Sling** This weapon does not use conventional ammunition; instead, it uses small rocks and other similarly-sized and shaped objects. Ammunition can be specifically purchased or crafted for this weapon but the material’s damage bonus is not applied.
+
+@@ 11 par
+**Small** This weapon cannot be used to Parry or Counter attacks from 2 handed weapons. Readying it does not cost an AP. The wielder may make a Subterfuge skill test to conceal the weapon. Enemies with normal weapons can make opportunity attacks against characters with this weapon who enter their range.
+
+@@ 12 par
+**Snare** This weapon can be used to perform the Bash and Trip Special Actions while ignoring the 2 meter range limitation. Doing so always uses the attacker’s Combat Style skill against the defender’s Athletics or Evade skill.
+
+@@ 13 par
+**Thrown (X/Y/Z)** This weapon can be thrown as a ranged attack against a target within X/Y/Z meters. Resolve this like a normal ranged attack (though Strength can be a base for the test), dealing the weapon’s normal damage and ignoring Slashing/Crushing/Splitting.
+
+@@ 14 par
+**Unwieldy** Attempts to parry or Counter-Attack using this weapon suffer a -20 penalty.

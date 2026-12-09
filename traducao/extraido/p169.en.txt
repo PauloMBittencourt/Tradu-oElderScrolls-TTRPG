@@ -1,0 +1,77 @@
+@@ 1 celula
+**Circumstance**
+
+@@ 2 celula
+**Availability Mod**
+
+@@ 3 celula
+**Price**
+
+@@ 4 celula
+Illegal ware
+
+@@ 5 celula
+Increased 1 step
+
+@@ 6 celula
+Stolen goods
+
+@@ 7 celula
+Increased 2 steps
+
+@@ 8 titulo
+Location Modifiers
+
+@@ 9 par
+While Tamriel has a flourishing international market due to the many merchant guilds dotting the continent, certain objects must be imported or accessed through more illegitimate means. The following table can provides some guidelines for any such availability and pricing modifiers:
+
+@@ 10 par
+Local wares (Chitin in
+
+@@ 11 centro
+Decreased 1 step
+
+@@ 12 centro
+N/A
+
+@@ 13 par
+Morrowind) Imported from nearby region (Adaman-
+
+@@ 14 centro
+Increased 1 step
+
+@@ 15 par
+tium outside High Rock) Rare/limited import (Dwemer artifacts,
+
+@@ 16 centro
+Increased 2 steps
+
+@@ 17 par
+Dragon remains.)
+
+@@ 18 titulo
+Haggling for a Bargain
+
+@@ 19 par
+Bargaining is a part of everyday life and almost expected amongst professional merchants.
+
+@@ 20 par
+Should a character wish to bargain with a merchant for the price of their wares, roll an opposed Commerce Test against the merchant. For every Degree of Success the character scores above the merchant, a 5% discount is gained. If the merchant wins the Commerce test, increase the price by 5% per Degree of Success instead.
+
+@@ 21 par
+A character can always choose to not accept a bad bargain, but a local market is a living, breathing thing and word travels fast about bad customers. Should a character deny a ‘bargain’ and go elsewhere, the GM can choose to apply a penalty equal to the % of the bargain that was denied.
+
+@@ 22 titulo
+Unscrupulous Traders
+
+@@ 23 par
+Certain merchants can be particularly unscrupulous in their bargaining, either due to holding a monopoly on a certain ware or being a position that allows them to press their hapless victim for an extra fee like a fence giving less for stolen goods, well knowing that the prospective seller has nowhere else to go. When bargaining with such unscrupulous types, the GM can choose to apply a penalty ranging from -10 to -40 to the characters Commerce Test when bargaining for a better price on their goods.
+
+@@ 24 titulo
+Appraising an Item
+
+@@ 25 par
+Not knowing the current market value of certain goods has been the bane of many a haggler. If a character wishes to assert the price of an object of interest before going for the bargain, roll a Commerce Test with a modifier equal to the items rarity (see Availability Modifiers on page 108) to see if they can learn the current rates. On a success, the character gains a +10 bonus to their attempt at haggling.
+
+@@ 26 par
+On a failure however, add a -5 penalty per Degree of Failure to their attempt at haggling, as they have misinterpreted the current trend of the market.

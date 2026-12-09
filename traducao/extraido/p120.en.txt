@@ -1,0 +1,92 @@
+@@ 1 celula
+**Stage One**
+
+@@ 2 celula
+**Stage Two**
+
+@@ 3 celula
+**Stage Three**
+
+@@ 4 titulo
+Magical Diseases
+
+@@ 5 par
+Magical Diseases are like common diseases in that they can be contracted from infected creatures or effects, but they are supernatural or magical in origin. Unlike common diseases, magical diseases are much harder to cure and can cause lasting or even permanent effects on the afflicted character.
+
+@@ 6 par
+The social reaction to magical diseases is often more extreme due to their unusual physical symptoms, which are beyond those of common physical illnesses.
+
+@@ 7 titulo
+Shared Effects of Magical Diseases
+
+@@ 8 par
+All Magical Diseases cause the following effects in their victims:
+
+@@ 9 par
+- Diseased (+0)
+
+@@ 10 centro
+- Diseased (-15)
+
+@@ 11 centro
+- Diseased (-30)
+
+@@ 12 par
+- Social Stigma (1)
+
+@@ 13 centro
+- Social Stigma (2)
+
+@@ 14 centro
+- Social Stigma (3)
+
+@@ 15 par
+Magical Diseases can generally be cured by any effect (commonly, spells or potions) which specifies that it cures magical diseases, unless otherwise stated.
+
+@@ 16 par
+All magical diseases have a Disease Progression section which defines how the disease will progress through its stages.
+
+@@ 17 titulo
+Astral Vapors
+
+@@ 18 par
+Those who suffer from Astral Vapors find themselves weaker to the effects of magic and have their magicka reserves sapped. The Afflicted are often surrounded by magical fungal spores and may suffer from minor hallucinations and a general malaise.
+
+@@ 19 par
+**Symptoms (all 3 stages):**
+
+@@ 20 item
+Weakness (Magic, 3)
+
+@@ 21 item
+Stunted Magicka
+
+@@ 22 item
+Drain Magicka 20 pts
+
+@@ 23 par
+**Carriers:** Dread Zombies
+
+@@ 24 par
+**Disease Progression:** The effects of each subsequent disease stage take hold after the character takes a long rest or at the next dawn; whichever comes first.
+
+@@ 25 titulo
+Blight Diseases
+
+@@ 26 par
+*“The greatest, and most obscure, threat is the Blight, a mysterious weather-like phenomenon emanating from the crater of Dagoth Ur, warping and poisoning creatures in its path, and creating diseased horrors that attack travelers and outlying settlements.” - Berela Andrano*
+
+@@ 27 par
+Blight diseases are native to Morrowind and originate from Dagoth Ur and his Blight storms which he unleashed on Morrowind from deep within Red Mountain in the late second era.
+
+@@ 28 par
+These diseases come in two forms; those which cause the host to waste away, shutting down their internal biology, and those which result in grotesque growths on the subject’s body.
+
+@@ 29 par
+Each blight disease is presented with an entry for its gestation, which is a combination of a duration and a difficulty modifier. After the disease is contracted, the character makes an Endurance test after the duration has passed with the listed modifier. If they fail this test, the disease progresses to the next stage and the duration of the gestation period is reset. On a success, the disease does not progress and the character must retest at the start of the next day.
+
+@@ 30 par
+**Ash Woe Blight** *“Ash Woe Blight is an acute blight disease affecting the victim’s will and thought processes. It may be contracted from corprus beasts or other blighted creatures.”* **Gestation:** 4 days, -10 **Stages:** Stage 1: Lose 10 Willpower and Intelligence Stage 2: Lose 15 Willpower and Intelligence Stage 3: Lose 20 Willpower and Intelligence
+
+@@ 31 par
+**Ash Chancre** *“Ash-Chancre is an acute blight disease affecting the victim’s behavior. It may be contracted from corprus beasts or other blighted creatures.”* **Gestation:** 4 days, -10 **Stages:** Stage 1: Lose 10 Personality Stage 2: Lose 15 Personality Stage 3: Lose 20 Personality, Gain the Frenzied condition until cured

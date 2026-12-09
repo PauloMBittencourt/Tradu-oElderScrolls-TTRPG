@@ -1,0 +1,602 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Dano**
+
+@@ 3 celula
+**Mãos**
+
+@@ 4 celula
+**Alcance**
+
+@@ 5 celula
+**Qualidades**
+
+@@ 6 celula
+**ENC**
+
+@@ 7 celula
+**Preço**
+
+@@ 8 celula
+Montante
+
+@@ 9 celula
+1d12
+
+@@ 10 celula
+2 mãos
+
+@@ 11 celula
+3m
+
+@@ 12 celula
+**Cortante**
+
+@@ 13 celula
+, Concussiva
+
+@@ 14 celula
+Espada Longa
+
+@@ 15 celula
+1d8 (1d10)
+
+@@ 16 celula
+1½ mão
+
+@@ 17 celula
+2m
+
+@@ 18 celula
+**Cortante**
+
+@@ 19 celula
+Espada Larga
+
+@@ 20 celula
+1d8
+
+@@ 21 celula
+1 mão
+
+@@ 22 celula
+2m
+
+@@ 23 celula
+**Cortante**
+
+@@ 24 celula
+Sabre
+
+@@ 25 celula
+1d8
+
+@@ 26 celula
+1 mão
+
+@@ 27 celula
+2m
+
+@@ 28 celula
+**Cortante**
+
+@@ 29 celula
+, Duelo
+
+@@ 30 celula
+Cimitarra
+
+@@ 31 celula
+1d8
+
+@@ 32 celula
+1 mão
+
+@@ 33 celula
+2m
+
+@@ 34 celula
+**Cortante**
+
+@@ 35 celula
+, Concussiva, Desajeitada
+
+@@ 36 celula
+Espada Curta
+
+@@ 37 celula
+1d6
+
+@@ 38 celula
+1 mão
+
+@@ 39 celula
+1m
+
+@@ 40 celula
+**Cortante**
+
+@@ 41 celula
+, Explorar Fraqueza
+
+@@ 42 celula
+Florete
+
+@@ 43 celula
+1d6
+
+@@ 44 celula
+1 mão
+
+@@ 45 celula
+2m
+
+@@ 46 celula
+**Cortante**
+
+@@ 47 celula
+, Duelo, Explorar Fraqueza
+
+@@ 48 celula
+Adaga
+
+@@ 49 celula
+1d4
+
+@@ 50 celula
+1 mão
+
+@@ 51 celula
+1m
+
+@@ 52 celula
+**Cortante**
+
+@@ 53 celula
+, Explorar Fraqueza, Arremesso (5/10/15), Pequena
+
+@@ 54 celula
+Machado Grande
+
+@@ 55 celula
+1d12
+
+@@ 56 celula
+2 mãos
+
+@@ 57 celula
+3m
+
+@@ 58 celula
+**Fendente**
+
+@@ 59 celula
+, Desajeitada, Quebra-Escudos, Concussiva
+
+@@ 60 celula
+Machado de Batalha
+
+@@ 61 celula
+1d8 (1d10)
+
+@@ 62 celula
+1½ mão
+
+@@ 63 celula
+2m
+
+@@ 64 celula
+**Fendente**
+
+@@ 65 celula
+, Desajeitada
+
+@@ 66 celula
+Machado de Guerra
+
+@@ 67 celula
+1d8
+
+@@ 68 celula
+1 mão
+
+@@ 69 celula
+2m
+
+@@ 70 celula
+**Fendente**
+
+@@ 71 celula
+, Desajeitada
+
+@@ 72 celula
+Machado de Mão
+
+@@ 73 celula
+1d6
+
+@@ 74 celula
+1 mão
+
+@@ 75 celula
+1m
+
+@@ 76 celula
+**Fendente**
+
+@@ 77 celula
+, Arremesso (5/10/15), Pequena
+
+@@ 78 celula
+Mangual Grande
+
+@@ 79 celula
+1d12
+
+@@ 80 celula
+2 mãos
+
+@@ 81 celula
+3m
+
+@@ 82 celula
+**Esmag.**
+
+@@ 83 celula
+, Mangual, Quebra-Escudos, Concussiva
+
+@@ 84 celula
+Marreta
+
+@@ 85 celula
+1d12
+
+@@ 86 celula
+2 mãos
+
+@@ 87 celula
+2m
+
+@@ 88 celula
+**Esmag.**
+
+@@ 89 celula
+, Desajeitada, Quebra-Escudos, Concussiva
+
+@@ 90 celula
+Martelo de Guerra
+
+@@ 91 celula
+1d8 (1d10)
+
+@@ 92 celula
+1½ mão
+
+@@ 93 celula
+2m
+
+@@ 94 celula
+**Esmag.**
+
+@@ 95 celula
+, Desajeitada
+
+@@ 96 celula
+Maça
+
+@@ 97 celula
+1d8
+
+@@ 98 celula
+1 mão
+
+@@ 99 celula
+2m
+
+@@ 100 celula
+**Esmag.**
+
+@@ 101 celula
+, Desajeitada
+
+@@ 102 celula
+Mangual
+
+@@ 103 celula
+1d8
+
+@@ 104 celula
+1 mão
+
+@@ 105 celula
+2m
+
+@@ 106 celula
+**Esmag.**
+
+@@ 107 celula
+, Mangual
+
+@@ 108 celula
+Alabarda
+
+@@ 109 celula
+1d12
+
+@@ 110 celula
+2 mãos
+
+@@ 111 celula
+2-3m
+
+@@ 112 celula
+**Fendente**
+
+@@ 113 celula
+, Empaladora, Desajeitada
+
+@@ 114 celula
+Pique
+
+@@ 115 celula
+1d12
+
+@@ 116 celula
+2 mãos
+
+@@ 117 celula
+2-4m
+
+@@ 118 celula
+Empaladora, Desajeitada
+
+@@ 119 celula
+Lança de Montaria
+
+@@ 120 celula
+1d12
+
+@@ 121 celula
+1 mão
+
+@@ 122 celula
+2-3m
+
+@@ 123 celula
+**Fend., Esmag. (3)**
+
+@@ 124 celula
+, Montada, Desajeitada
+
+@@ 125 celula
+Lança
+
+@@ 126 celula
+1d8 (1d10)
+
+@@ 127 celula
+1½ mão
+
+@@ 128 celula
+2-3m
+
+@@ 129 celula
+Empaladora, Desajeitada
+
+@@ 130 celula
+Tridente
+
+@@ 131 celula
+1d6 (1d8)
+
+@@ 132 celula
+1½ mão
+
+@@ 133 celula
+2m
+
+@@ 134 celula
+Empaladora, Desajeitada
+
+@@ 135 celula
+Bordão
+
+@@ 136 celula
+1d6 (1d8)
+
+@@ 137 celula
+1½ mão
+
+@@ 138 celula
+2m
+
+@@ 139 celula
+Concussiva
+
+@@ 140 celula
+Azagaia
+
+@@ 141 celula
+1d8
+
+@@ 142 celula
+1 mão
+
+@@ 143 celula
+2m
+
+@@ 144 celula
+Arremesso (5/15/25), Desajeitada
+
+@@ 145 celula
+Adaga de Aparar
+
+@@ 146 celula
+1d4
+
+@@ 147 celula
+1 mão
+
+@@ 148 celula
+1m
+
+@@ 149 celula
+**Cortante (2)**
+
+@@ 150 celula
+, Explorar Fraqueza, Duelo, Pequena
+
+@@ 151 celula
+**Armas Exóticas**
+
+@@ 152 celula
+Dai-Katana
+
+@@ 153 celula
+1d12
+
+@@ 154 celula
+2 mãos
+
+@@ 155 celula
+3m
+
+@@ 156 celula
+**Cortante**
+
+@@ 157 celula
+, Quebra-Escudos
+
+@@ 158 celula
+Tanto
+
+@@ 159 celula
+1d4
+
+@@ 160 celula
+1 mão
+
+@@ 161 celula
+1m
+
+@@ 162 celula
+**Cortante**
+
+@@ 163 celula
+, Explorar Fraqueza, Duelo, Pequena
+
+@@ 164 celula
+Katana
+
+@@ 165 celula
+1d6 (1d8)
+
+@@ 166 celula
+1½ mão
+
+@@ 167 celula
+2m
+
+@@ 168 celula
+**Cortante**
+
+@@ 169 celula
+, Explorar Fraqueza
+
+@@ 170 celula
+Wakizashi
+
+@@ 171 celula
+1d4 (1d6)
+
+@@ 172 celula
+1½ mão
+
+@@ 173 celula
+1m
+
+@@ 174 celula
+**Cortante**
+
+@@ 175 celula
+, Explorar Fraqueza
+
+@@ 176 celula
+Garras de Guerra
+
+@@ 177 celula
+Usa Arma Natural
+
+@@ 178 celula
+1 mão
+
+@@ 179 celula
+1m
+
+@@ 180 celula
+**Cortante(1)**
+
+@@ 181 celula
+, Explorar Fraqueza, Corpo a Corpo, Pequena
+
+@@ 182 celula
+Cestus
+
+@@ 183 celula
+Usa Arma Natural
+
+@@ 184 celula
+1 mão
+
+@@ 185 celula
+1m
+
+@@ 186 celula
+**Esmag. (1)**
+
+@@ 187 celula
+, Corpo a Corpo, Pequena
+
+@@ 188 celula
+Espada-Gancho
+
+@@ 189 celula
+1d6
+
+@@ 190 celula
+1 mão
+
+@@ 191 celula
+1m
+
+@@ 192 celula
+**Cortante(1)**
+
+@@ 193 celula
+, Duelo, Gancho
+
+@@ 194 celula
+Foice de Gancho
+
+@@ 195 celula
+1d10
+
+@@ 196 celula
+2 mãos
+
+@@ 197 celula
+2-3m
+
+@@ 198 celula
+**Fendente**
+
+@@ 199 celula
+, Gancho, Desajeitada
+
+@@ 200 centro
+**Armas Corpo a Corpo**
+
+@@ 201 par
+Adaga de Soco/

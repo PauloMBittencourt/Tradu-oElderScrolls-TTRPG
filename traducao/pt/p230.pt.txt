@@ -1,0 +1,35 @@
+@@ 1 par
+unidas pelas sombras. Durante o ritual, o personagem registra seu saber no livro como oferenda às sombras, tentando ocultá-lo e decifrar o conhecimento que aparece magicamente em tinta sanguínea escura. Cada sombra esconde o próprio saber e tenta resolver os enigmas e fórmulas das outras.
+
+@@ 2 par
+Ao fim dos sete dias de estudo competitivo, faça um teste resistido de Inteligência contra si mesmo. Se falhar, uma sombra reivindica o livro e ele se perde.
+
+@@ 3 par
+A falha ensina: cada nova tentativa concede +10 cumulativo ao teste do personagem, sem afetar a rolagem do Mestre. Ao vencer, ele toma posse do livro, conclui o rito e, pagando o XP exigido, ganha Mago das Sombras com Inteligência como característica regente.
+
+@@ 4 titulo
+Rito da Visão Penumbral
+
+@@ 5 par
+Para reger a magia com Percepção, encontre o epicentro de um grande conflito, calamidade ou tragédia. Marque permanentemente o corpo com um olho de pó de obsidiana, ao menos do tamanho de um de seus olhos. Leve uma substância que altere ou amplie a percepção. No local, escolha um ponto sereno, ingira o alucinógeno e permaneça ali por sete dias. Verá acontecimentos ligados à tragédia e buscará versões alternativas deles; no lugar de uma traição, por exemplo, poderá testemunhar cooperação contra um inimigo comum. Pode comer e descansar normalmente.
+
+@@ 6 par
+Ao fim, faça um teste resistido de Percepção contra si mesmo. Se falhar, a marca permanece visível, mas o olho desenhado se fecha para sempre. Cada nova tentativa recebe +10 cumulativo apenas no teste do personagem.
+
+@@ 7 par
+Ao vencer, passa a enxergar sombras além de seu mundo sem auxílio alquímico e, pagando o XP, ganha Mago das Sombras com Percepção como característica regente.
+
+@@ 8 titulo
+Rito da Conspiração Sombria
+
+@@ 9 par
+Exige grande força de caráter. Escolha um objeto, pessoa ou criatura de enorme importância pessoal como tributo e prepare um local totalmente isolado com um círculo de espelhos de obsidiana.
+
+@@ 10 par
+Sente-se no centro e sacrifique o tributo. Nos reflexos, vê o mesmo evento, e outros semelhantes, repetir-se quase infinitamente. Por 8 horas, negocia intensamente com suas sombras para decidir qual versão merece o poder.
+
+@@ 11 par
+Ao fim, faça um teste resistido de Presença contra si mesmo. Na falha, os espelhos escurecem e nada é alcançado. Cada nova tentativa recebe +10 cumulativo apenas no teste do personagem.
+
+@@ 12 par
+Em caso de sucesso, cada uma das infinitas sombras cede uma parte ínfima de si, somando grande poder. Pagando o XP, o personagem ganha Mago das Sombras com Presença como característica regente.

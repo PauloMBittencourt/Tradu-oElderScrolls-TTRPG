@@ -1,0 +1,65 @@
+@@ 1 titulo
+A Fera Interior
+
+@@ 2 par
+*“Você cedeu à fera interior e a vê como bênção, não maldição. Isso agrada a Hircine.”* **Exige licantropia. Custa 750 XP sob tutela de um licantropo experiente; caso contrário, 1000 XP.**
+
+@@ 3 par
+O licantropo ganha imediatamente:
+
+@@ 4 item
++10 em testes de Vontade para entrar ou sair da forma bestial
+
+@@ 5 item
+Traço Selvagem na forma bestial
+
+@@ 6 item
++1 grau na perícia Instinto Bestial
+
+@@ 7 par
+Conforme a linhagem, também ganha:
+
+@@ 8 item
+Lobisomem: Sentidos Sobrenaturais (Olfato, 3) na forma normal e (Olfato, 6) na bestial.
+
+@@ 9 item
+Javali-homem: Robusto (3) nas duas formas.
+
+@@ 10 item
+Urso-homem: Cruel (BFo + 2) nas duas formas.
+
+@@ 11 titulo
+Talentos
+
+@@ 12 par
+Quem tem o avanço de elite A Fera Interior pode comprar estes talentos.
+
+@@ 13 titulo
+Banquete Voraz
+
+@@ 14 par
+*“Não desperdice carne alguma de suas presas. Arranque-a dos tendões e parta os ossos pelo tutano!”* **Profissional (Resistência)** Ao alimentar-se, dobra os PV recuperados.
+
+@@ 15 titulo
+Afiado como Minha Lança
+
+@@ 16 par
+*“Seu mestre lhe concede este dom para a caça. Suas garras têm o fio da minha lança.”* **Adepto (Força, Agilidade)** As garras ganham Explorar Fraqueza e Mágica.
+
+@@ 17 titulo
+Emoção da Caçada
+
+@@ 18 par
+*“Persiga, encurrale e golpeie. A morte rápida honra a presa.”* **Adepto (Força, Agilidade)** Uma vez por rodada, use Disparada sem custo de PA para mover-se em direção a um inimigo.
+
+@@ 19 titulo
+Um com a Fera
+
+@@ 20 par
+*“Acolha a fera interior e domine seu outro lado.”* **Especialista (Vontade)** Ganha +10 nos testes para entrar ou sair da forma bestial. Na lua cheia, ao ser forçado a se transformar, ainda pode testar Vontade com -10 para resistir à ferocidade.
+
+@@ 21 titulo
+Pele do Javali
+
+@@ 22 par
+*“Caminhe com minha bênção, fera. Mostre à presa como é inútil resistir.”* **Adepto (Qualquer); exige Javali-homem** Pode repetir uma vez cada teste para resistir a magia, aceitando o novo resultado, nas duas formas. Na forma bestial, ganha Crânio Grosso e +1 grau em Instinto Bestial.

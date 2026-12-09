@@ -1,0 +1,110 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 celula
+**Nível:**
+
+@@ 14 celula
+**Custo:**
+
+@@ 15 celula
+**[Força]**
+
+@@ 16 celula
+**Nível:**
+
+@@ 17 celula
+**Custo:**
+
+@@ 18 celula
+**[Força]**
+
+@@ 19 titulo
+Queda Lenta
+
+@@ 20 par
+*“Talvez você não tenha prestado atenção por onde andava. Talvez tenha se empolgado ao Levitar. Mantenha este feitiço à mão para corrigir o erro antes de se espatifar no chão.”* **Manutenção, Instantâneo**
+
+@@ 21 par
+Na próxima queda dentro de 1 minuto, o conjurador pode ignorar os primeiros [Força do Feitiço] metros ao calcular o dano de queda.
+
+@@ 22 titulo
+Armadura de [Tipo]
+
+@@ 23 par
+*“Se souber de antemão que energias seus inimigos usarão, este feitiço será uma proteção inestimável.”* **Manutenção, Reforçar, Instantâneo, [Fogo, Gelo, Choque, Veneno]**
+
+@@ 24 par
+O conjurador recebe [Força do Feitiço] de Proteção de [Tipo] em todos os Locais de Acerto por 1 minuto. Este feitiço só se acumula com armadura física.
+
+@@ 25 titulo
+Escudo de [Tipo]
+
+@@ 26 par
+*“Combine-o com o feitiço de armadura apropriado e ria daquele Piromante convencido quando sua própria carne assumir as propriedades do fogo que ele usa.”* **Manutenção, Reforçar, Instantâneo, [Fogo, Gelo, Choque, Veneno]**
+
+@@ 27 par
+Um alvo a até 50 m recebe uma barreira mágica com [Força do Feitiço] PV, que o envolve e protege contra Dano de [Tipo] por 1 rodada. O dano desse tipo recebido pelo alvo reduz primeiro os PV da barreira.
+
+@@ 28 par
+Esses PV pertencem à barreira, não ao alvo, e indicam quanto ela suporta antes de se romper. Se restar algum PV ao fim da duração, a Manutenção não custa PM e restaura todos os PV da barreira. Se ela perder todos os PV, não poderá ser renovada por Manutenção e terá de ser conjurada de novo.
+
+@@ 29 titulo
+Respirar na Água
+
+@@ 30 par
+*“Ah, o feitiço que ganhou má fama por causa de ‘Respirar Água’. Teste seu domínio numa bacia da guilda de magos local antes de mergulhar atrás de pérolas no oceano.”* **Manutenção, Instantâneo**
+
+@@ 31 par
+O personagem pode respirar na água como se fosse ar por [Força do Feitiço] minutos.
+
+@@ 32 titulo
+Andar sobre a Água
+
+@@ 33 par
+*“É tão tranquilo caminhar pela superfície do Lago Rumare de manhã cedo, voltando para a universidade.”* **Manutenção, Instantâneo**
+
+@@ 34 par
+O personagem pode andar sobre a água como se fosse terra firme por [Força do Feitiço] minutos.
+
+@@ 35 titulo
+Proteção
+
+@@ 36 par
+*“Mais um método confiável de reduzir a nada todo o esforço de um inimigo para matá-lo.”* **Reforçar, Instantâneo; Proteção também é um feitiço de Restauração**
+
+@@ 37 par
+Pode ser conjurado como Reação a um ataque no lugar da defesa normal do personagem, sem provocar Ataques de Oportunidade. O conjurador cria uma proteção mágica que funciona como escudo contra todo dano, recebendo [Força do Feitiço] de BR Mágico e Físico. Bloqueio Poderoso é incompatível com este escudo.

@@ -1,0 +1,56 @@
+@@ 1 titulo
+Cast Enchantments
+
+@@ 2 par
+This section contains rules for using/creating cast enchantments.
+
+@@ 3 par
+**The Basics** Cast enchantments are spells “stored” within an item. **A charac ter wielding such an item can invoke this magic through the use of the Cast Magic Primary Action, which allows them to cast the stored spell exactly as if they had cast it themselves (but with no casting test).** The spell stored in the item can be either conventional or unconventional. Instead of being paid from the user’s magicka pool, the cost of the spell is drawn from the item’s soul energy pool. **Upkeep spells can be maintained by paying their cost from this pool, but there can only be one upkeep spell effect from a single enchantment at a time.**
+
+@@ 4 par
+A cast enchantment’s {Binding Strength} represents how well the enchantment was woven: stronger enchantments are more responsive to their users, and enable them to more easily shape the spell to their will. The Binding Strength of the enchantment is calculated when the enchantment is finalized in the last step of its creation.
+
+@@ 5 par
+When a spell is cast using a Cast Enchantment, the user counts as having passed the casting test with a number of degrees of success equal to the Binding Strength of the enchantment.
+
+@@ 6 par
+**Soul Energy Pool & Recharging** Cast enchantments do not last forever! Each cast with the item pays its cost in soul energy from the item’s {Soul Energy Pool}, which is calculated when the enchantment is finalized in the last step of its creation. If this would reduce the size of the pool to below zero, then the enchantment can no longer be cast and must be recharged. Recharging an item requires that the character be trained in the Enchant skill (though no test is required), and that they have a soul gem with energy stored within it. A simple minute long ritual is required: on completion the soul energy inside the gem is transferred to the item’s pool. Any energy that would exceed the pool’s maximum size is lost and the gem is destroyed.
+
+@@ 7 par
+**Multi-Spell Enchantments** Characters can create cast enchantments that have more than one spell stored (to a maximum of 3). These enchantments are more difficult to create, and characters **require the Manifold Enchanter (page 77) talent** to attempt it. When used, these function like normal cast enchantments, but the user simply chooses which spell to cast and pays the appropriate soul energy cost from the item’s pool.
+
+@@ 8 par
+**Learning Effects & Forms** A character does not need to know a particular spell in order to imbue an item with it. Enchanters can also use any combination of effects and forms availible during the spell making process, and they do not need to be trained in a particular school to use effects from that school. Note that using a spell with a level above the character’s Enchant skill rank may be more difficult!
+
+@@ 9 par
+**Mindlock** For enchantments with effects with the Mindlock attribute, the AP cost must be paid by the wielder of the enchantment.
+
+@@ 10 par
+**Conjure Weapon/Armor Enchantments** A summoned item of any type cannot take up the same space as the Enchanted item previously did or the character risks the binding magicks becoming unstable as the item phases in and out of oblivion.
+
+@@ 11 par
+Likewise, should one enchanted item that is generating a Bound item be replaced by another bound item, it will provoke the same effect as the item fails spectacularly in a cascade-failure of enchantments.
+
+@@ 12 par
+Mechanically, this means that should a summoned item coexist on the same location as the enchanted item (an enchanted chestpiece conjuring a bound one, or a character with boots conjuring a bound chest plate on top of the chest plate generating a bound helmet), the character must roll a 1d100 at the beginning of every Turn, on a result of 20 or lower, the character takes a wound to that location instantly.
+
+@@ 13 par
+**Reference Materials** A list of effects and forms can be found in the Appendix. Follow these steps to imbue items with cast enchantments:
+
+@@ 14 titulo
+Step 1: Choose Item
+
+@@ 15 par
+First the enchanter must pick an item to enchant. Cast enchantments can be applied to any item, but only some items will have an enchantment level high enough to reasonably support more powerful enchantments. Items without a listed enchantment level have an EL of 10.
+
+@@ 16 titulo
+Step 2: Choose Soul Gem
+
+@@ 17 par
+Next the enchanter must pick the soul gem they will use for the enchantment. This gem must contain stored soul energy. Once a soul gem has been used to create an enchantment, it is destroyed and any excess energy is lost.
+
+@@ 18 titulo
+Step 3: Choose Enchantment Spell(s)
+
+@@ 19 par
+Cast enchantments can be used to store either conventional or unconventional spells. In the case of conventional spells, simply pick from the list in this chapter. Unconventional spells will

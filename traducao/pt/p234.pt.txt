@@ -1,0 +1,29 @@
+@@ 1 par
+**Precognição (30 minutos)** *Vê reflexos do futuro nas forças que moldam as sombras.* **Custo:** 50 XP **Dificuldade:** +0 **Efeito:** visão de seu futuro por 2 × IC segundos, alcançando até IC dias à frente. IC maior dá mais controle sobre o foco, a critério do Mestre.
+
+@@ 2 par
+**Portão Sombrio (1 hora)** *Prende as sombras para proteger algo de olhares e ladrões.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito:** cria um portão impenetrável numa porta, baú, recipiente ou passagem. Dura para sempre; só uma Chave Sombria ou seu criador, com Ação Livre, pode abri-lo. Não se compromete IC neste ritual.
+
+@@ 3 par
+A Chave Sombria é relíquia arcana raríssima e inestimável que atravessa esses portões e pode ter outros usos esotéricos, pois destranca possibilidades nas sombras.
+
+@@ 4 par
+**Duplo Sombrio (8 horas)** *Arranca uma versão alternativa de alguém de outra realidade; ela raramente aprecia isso.* **Custo:** 300 XP **Dificuldade:** -30, com -20 adicional se o alvo for outro personagem. **Efeito:** o alvo deve participar do ritual; o mago pode escolher a si mesmo. Uma versão alternativa surge sem pertences ou equipamento. Quanto maior o IC, mais semelhante à versão local. O Mestre define sua natureza e controla suas ações, salvo se for duplicata quase exata de um personagem jogador e permitir que o jogador controle ambos.
+
+@@ 5 par
+O duplo chega como sombra negra, embora física, e adquire cor e detalhes ao longo de 1 hora. Ao encontrar outra versão de si, o personagem testa Medo com +20 e -5 adicional por IC acima de 4:
+
+@@ 6 par
+quanto mais exata a cópia, mais traumática. O criador que duplica a si próprio dispensa o teste. Se morrer, o duplo retorna ao mundo original no estado em que foi retirado.
+
+@@ 7 par
+**Portal Sombrio (10 horas)** *Abre caminho instantâneo por sombras até lugares distantes.* **Custo:** 75 XP **Dificuldade:** -20, mais -20 se o destino for outro plano ou dimensão. **Efeito:** cria a até 5 m um portal para um lugar já visitado e claramente imaginado.
+
+@@ 8 par
+Quando alguém o atravessa pela primeira vez, o criador testa Inteligência com dificuldade definida pelo Mestre conforme distância, tempo desde a visita, estado mental e outras circunstâncias. Se vencer, todos chegam ao destino desejado; se falhar, o Mestre escolhe outro. O teste recebe +5 por IC.
+
+@@ 9 par
+Cada viajante testa Vontade -20 ou sofre Desarmonia Menor ao sair, somando seus graus de falha à tabela. O portal dura 5 minutos ou até o criador fechá-lo instantaneamente à vontade.
+
+@@ 10 par
+**Perscrutar Sombras (5 minutos)** *Observa através das sombras eventos em outro lugar.* **Custo:** 50 XP **Dificuldade:** -10 **Efeito:** visão do presente por 3 × IC segundos. IC maior melhora controle e detalhes. Para Portal Sombrio, o local visto conta como visitado.

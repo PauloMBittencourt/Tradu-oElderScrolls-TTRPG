@@ -1,0 +1,1012 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    53.97330093383789,
+    112.25988006591797,
+    79.72330474853516,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    112.25988006591797,
+    148.01959228515625,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Location Hit**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    127.68412780761719,
+    115.62059783935547,
+    140.3941192626953
+   ]
+  ],
+  "en": "Body",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    142.9340057373047,
+    133.39060974121094,
+    155.6439971923828
+   ]
+  ],
+  "en": "Right Leg",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    158.1840057373047,
+    127.15059661865234,
+    170.8939971923828
+   ]
+  ],
+  "en": "Left Leg",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    173.4338836669922,
+    136.860595703125,
+    186.1438751220703
+   ]
+  ],
+  "en": "Right Arm",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    188.6838836669922,
+    130.62060546875,
+    201.3938751220703
+   ]
+  ],
+  "en": "Left Arm",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    95.2406005859375,
+    203.93382263183594,
+    116.21060180664062,
+    216.64381408691406
+   ]
+  ],
+  "en": "Head",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    56.391998291015625,
+    213.50082397460938,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 4: Resolve Attack & Advantages",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    69.91300201416016,
+    227.02597045898438,
+    83.89399719238281
+   ]
+  ],
+  "en": "Finally, resolve the attack based on the result.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    166.5,
+    95.91300201416016,
+    230.585205078125,
+    109.89399719238281
+   ]
+  ],
+  "en": "**Attacker Won**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    73.07039642333984,
+    97.01000213623047,
+    129.43040466308594,
+    109.0199966430664
+   ]
+  ],
+  "en": "**Hit Locations**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    165.4582977294922,
+    108.91300201416016,
+    299.29388427734375,
+    122.89399719238281
+   ],
+   [
+    166.96640014648438,
+    121.91300201416016,
+    299.2367248535156,
+    135.8939971923828
+   ],
+   [
+    166.96640014648438,
+    134.91299438476562,
+    299.721435546875,
+    148.8939971923828
+   ],
+   [
+    166.74530029296875,
+    147.91299438476562,
+    299.118896484375,
+    161.8939971923828
+   ],
+   [
+    166.50770568847656,
+    160.91299438476562,
+    299.2267761230469,
+    174.8939971923828
+   ],
+   [
+    166.96640014648438,
+    173.91299438476562,
+    299.41741943359375,
+    187.8939971923828
+   ],
+   [
+    166.08529663085938,
+    186.91299438476562,
+    299.01605224609375,
+    200.8939971923828
+   ],
+   [
+    166.65289306640625,
+    199.91299438476562,
+    298.8290710449219,
+    213.71800231933594
+   ],
+   [
+    166.597900390625,
+    212.91299438476562,
+    248.55780029296875,
+    226.71800231933594
+   ]
+  ],
+  "en": "The attack hits the target and deals damage. If the target’s armor values differ across hit locations, then check to see where it hit using the ones digit of the attack roll or a d10 (count 10 as 0). *(You can often skip this step entirely or delay it until it is necessary).*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    238.91299438476562,
+    298.9151306152344,
+    252.8939971923828
+   ],
+   [
+    36.24420166015625,
+    251.91299438476562,
+    298.7388000488281,
+    265.8940124511719
+   ],
+   [
+    36.4994010925293,
+    264.9129943847656,
+    299.5852966308594,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    299.1771240234375,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    299.8481140136719,
+    304.8940124511719
+   ],
+   [
+    36.277198791503906,
+    303.9129943847656,
+    299.9737548828125,
+    317.8940124511719
+   ],
+   [
+    36.222198486328125,
+    316.9129943847656,
+    299.1515197753906,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    258.7083740234375,
+    343.8940124511719
+   ]
+  ],
+  "en": "Next, resolve any advantage gained from the combat roll (see the next page). **Ranged attackers and spells cannot gain or utilize advantage.** Then roll the damage of the attack and subtract the Armor Rating (AR) of the hit location struck. Reduce the target’s HP by the remaining amount. Some types of AR only mitigate certain types of damage. If the damage dealt after reduction exceeds the target’s Wound Threshold, the attack has also caused a wound. See Physical Health for details.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.06489944458008,
+    357.010009765625,
+    215.23269653320312,
+    369.0199890136719
+   ],
+   [
+    53.97249984741211,
+    369.8299865722656,
+    268.5205078125,
+    382.5400085449219
+   ],
+   [
+    53.91419982910156,
+    381.9129943847656,
+    262.1465759277344,
+    395.8940124511719
+   ],
+   [
+    54.276100158691406,
+    395.8299865722656,
+    274.295166015625,
+    408.5400085449219
+   ],
+   [
+    54.276100158691406,
+    408.8299865722656,
+    271.9241027832031,
+    421.5400085449219
+   ],
+   [
+    54.276100158691406,
+    421.8299865722656,
+    107.27610778808594,
+    434.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in this chapter, then the attack instead causes a Wound if it brings the target to 0 HP or if the attack is a Critical Success and causes the target to take Damage.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    447.1109924316406,
+    99.91110229492188,
+    460.3219909667969
+   ],
+   [
+    35.93619918823242,
+    459.9129943847656,
+    242.27198791503906,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Defender won** If the defender won an advantage, resolve it first:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    472.9129943847656,
+    299.1872253417969,
+    486.8940124511719
+   ],
+   [
+    55.30030059814453,
+    485.9129943847656,
+    301.2893981933594,
+    499.8940124511719
+   ],
+   [
+    53.803199768066406,
+    498.9129943847656,
+    298.6390075683594,
+    512.8939819335938
+   ]
+  ],
+  "en": "**Evade:** If an attack is evaded it is negated entirely. The character may move up to 1 meter in any direction for free. This movement does not provoke Attacks of Opportunity.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    511.9129943847656,
+    264.7561340332031,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Parry:** If an attack is parried it is negated entirely.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    301.3135070800781,
+    538.8939819335938
+   ],
+   [
+    54.78110122680664,
+    537.9130249023438,
+    299.6289978027344,
+    551.8939819335938
+   ],
+   [
+    55.31129837036133,
+    550.9130249023438,
+    299.2473449707031,
+    564.8939819335938
+   ],
+   [
+    55.0890998840332,
+    563.9130249023438,
+    298.8313293457031,
+    577.8939819335938
+   ],
+   [
+    55.35530090332031,
+    577.1110229492188,
+    298.9381103515625,
+    590.322021484375
+   ],
+   [
+    55.1880989074707,
+    590.1110229492188,
+    104.34710693359375,
+    603.322021484375
+   ],
+   [
+    36.145198822021484,
+    602.9130249023438,
+    299.9983215332031,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    212.00221252441406,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Block:** If an attack is blocked, roll the damage of the attack. If the damage exceeds the shield’s Block Rating against that damage type, then the character takes the full damage to their shield arm. Otherwise no damage is taken. **Magic damage treats BR as half (round up) unless there is a magic BR.** Should there be multiple defenders against a single attack, only one defender gains a defensive advantage.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.55120086669922,
+    642.1110229492188,
+    82.4552001953125,
+    655.322021484375
+   ],
+   [
+    36.11220169067383,
+    654.9130249023438,
+    297.3768615722656,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Advantage** Characters with advantage may utilize it in the following ways:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    667.9130249023438,
+    299.4862060546875,
+    681.8939819335938
+   ],
+   [
+    55.31129837036133,
+    680.9130249023438,
+    110.83930206298828,
+    694.8939819335938
+   ]
+  ],
+  "en": "**Precision Strike (attack only):** Choose the hit location of the attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    299.5264892578125,
+    707.8939819335938
+   ],
+   [
+    55.31129837036133,
+    706.9130249023438,
+    299.42327880859375,
+    720.8939819335938
+   ],
+   [
+    55.31129837036133,
+    719.9130249023438,
+    188.01528930664062,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Penetrate Armor (attack only):** Treat full armor as partial and partial as unarmored for the purposes of resolving an attack. This does not affect AR.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    56.913002014160156,
+    578.3067626953125,
+    70.89399719238281
+   ],
+   [
+    334.089111328125,
+    69.91300201416016,
+    577.6299438476562,
+    83.89399719238281
+   ]
+  ],
+  "en": "**Press Advantage (attack only):** Character gains a +10 to their next melee attack against the opponent within 1 round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    82.91300201416016,
+    578.8536987304688,
+    96.89399719238281
+   ],
+   [
+    334.089111328125,
+    95.91300201416016,
+    578.4503784179688,
+    109.89399719238281
+   ],
+   [
+    334.089111328125,
+    108.91300201416016,
+    457.3662109375,
+    122.89399719238281
+   ]
+  ],
+  "en": "**Forceful Impact (attack only):** The character can apply the Damaged(1) quality to one armor piece or shield on the hit location of the attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    121.91300201416016,
+    578.31689453125,
+    135.8939971923828
+   ],
+   [
+    334.089111328125,
+    134.91299438476562,
+    570.8720092773438,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Overextend (block/evade/parry only):** The opponent’s next attack test within 1 round is made at a -10 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    147.91299438476562,
+    578.466796875,
+    161.8939971923828
+   ],
+   [
+    333.24420166015625,
+    160.91299438476562,
+    578.3714599609375,
+    174.8939971923828
+   ],
+   [
+    333.4664001464844,
+    173.91299438476562,
+    578.7092895507812,
+    187.8939971923828
+   ],
+   [
+    332.410400390625,
+    186.91299438476562,
+    356.0494079589844,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Overwhelm:** Your attack or defense engages your opponent’s attention completely. The opponent cannot take attacks of opportunity until the attacking character’s next Turn.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    578.6410522460938,
+    213.8939971923828
+   ],
+   [
+    334.089111328125,
+    212.91299438476562,
+    578.26904296875,
+    226.8939971923828
+   ],
+   [
+    333.35211181640625,
+    225.91299438476562,
+    573.9842529296875,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Special Advantage:** Immediately take a special advantage that is listed in the character’s Combat Style. Ignore the AP cost, **or** automatically win any opposed roll involved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.8103942871094,
+    247.93600463867188,
+    491.4488830566406,
+    266.5119934082031
+   ]
+  ],
+  "en": "Unusual Combat Scenarios",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    264.9129943847656,
+    578.3943481445312,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    377.3722229003906,
+    291.8940124511719
+   ]
+  ],
+  "en": "There are several odd combat scenarios characters may find themselves in.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    303.3919982910156,
+    357.5392761230469,
+    317.3840026855469
+   ]
+  ],
+  "en": "Climbing",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    316.9129943847656,
+    578.2982788085938,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.5294799804688,
+    343.8940124511719
+   ],
+   [
+    315.0076904296875,
+    342.9129943847656,
+    494.0745849609375,
+    356.8940124511719
+   ]
+  ],
+  "en": "A climbing character has all of their combat skill tests limited by their Athletics skill rank. Characters are limited to fighting with a single limb, unless they have extras.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    368.3919982910156,
+    399.2848205566406,
+    382.3840026855469
+   ]
+  ],
+  "en": "Slippery Surfaces",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    381.9129943847656,
+    578.4722900390625,
+    395.8940124511719
+   ],
+   [
+    315.4554138183594,
+    394.9129943847656,
+    578.1697998046875,
+    408.8940124511719
+   ],
+   [
+    315.2673034667969,
+    407.9129943847656,
+    578.5797729492188,
+    421.8940124511719
+   ],
+   [
+    315.24420166015625,
+    420.9129943847656,
+    578.4700317382812,
+    434.8940124511719
+   ],
+   [
+    315.54339599609375,
+    433.9129943847656,
+    547.55224609375,
+    447.8940124511719
+   ]
+  ],
+  "en": "A character fighting on slippery or wobbling surfaces has all combat tests limited by their Acrobatics skill (if they have a higher Combat Style rank, they treat it as their Acrobatics rank instead). If the character fails a combat roll in these circumstances, they must pass an Acrobatics test or fall prone.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    459.3919982910156,
+    365.5191650390625,
+    473.3840026855469
+   ]
+  ],
+  "en": "Swimming",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    472.9129943847656,
+    579.0506591796875,
+    486.8940124511719
+   ],
+   [
+    314.5072021484375,
+    485.9129943847656,
+    578.8648681640625,
+    499.8940124511719
+   ],
+   [
+    315.24420166015625,
+    498.9129943847656,
+    577.7571411132812,
+    512.8939819335938
+   ]
+  ],
+  "en": "A swimming character has their combat tests limited by their Athletics skill (if they have a higher Combat Style rank, they treat it as their Athletics rank instead). Attacks deal half damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    524.3920288085938,
+    412.57550048828125,
+    538.3839721679688
+   ]
+  ],
+  "en": "Holding your Breath",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    537.9130249023438,
+    578.3975219726562,
+    551.8939819335938
+   ],
+   [
+    315.4554138183594,
+    550.9130249023438,
+    491.1011962890625,
+    564.8939819335938
+   ],
+   [
+    313.95831298828125,
+    563.9130249023438,
+    578.2442016601562,
+    577.8939819335938
+   ],
+   [
+    315.24420166015625,
+    576.9130249023438,
+    511.8561096191406,
+    590.8939819335938
+   ],
+   [
+    314.9252014160156,
+    589.9130249023438,
+    578.2459716796875,
+    603.8939819335938
+   ],
+   [
+    315.2673034667969,
+    602.9130249023438,
+    578.8028564453125,
+    616.8939819335938
+   ],
+   [
+    315.2991943359375,
+    615.9130249023438,
+    578.370849609375,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    558.8470458984375,
+    642.8939819335938
+   ]
+  ],
+  "en": "A character can hold their breath for 12 seconds (2 rounds in combat) per Endurance Bonus they have. This duration is doubled if the character does nothing but hold their breath (no action or movement allowed). For every round beyond the character’s Endurance Bonus holding their breath, the character gains a temporary level of fatigue until they die or regain access to fresh air, after which the temporary fatigue is removed at a rate of 1 per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    654.3920288085938,
+    414.0459899902344,
+    668.3839721679688
+   ]
+  ],
+  "en": "Swinging or Jumping",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 38
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    667.9130249023438,
+    578.144287109375,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    578.2335205078125,
+    694.8939819335938
+   ],
+   [
+    315.2673034667969,
+    693.9130249023438,
+    578.5797729492188,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.4521484375,
+    720.8939819335938
+   ],
+   [
+    314.5072021484375,
+    719.9130249023438,
+    577.4716796875,
+    733.8939819335938
+   ]
+  ],
+  "en": "A character swinging or jumping into (or out of) combat has their combat tests limited by their Acrobatics skill (if they have a higher Combat Style rank, they treat it as their Acrobatics rank instead). If the character fails a combat roll they must pass an Acrobatics test or fall prone and suffer appropriate fall damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ }
+]

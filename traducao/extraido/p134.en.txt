@@ -1,0 +1,143 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Summoned Creature**
+
+@@ 5 celula
+**Level**
+
+@@ 6 celula
+**Cost**
+
+@@ 7 celula
+**Spell Strength**
+
+@@ 8 celula
+Flesh Atronach
+
+@@ 9 celula
+Hulking Flesh Atronach
+
+@@ 10 celula
+**Summoned Creature**
+
+@@ 11 celula
+**Level**
+
+@@ 12 celula
+**Cost**
+
+@@ 13 celula
+**Spell Strength**
+
+@@ 14 celula
+Daedrat
+
+@@ 15 celula
+Scamp
+
+@@ 16 celula
+Banekin
+
+@@ 17 celula
+Hell Hound
+
+@@ 18 celula
+Clannfear
+
+@@ 19 celula
+Flame Atronach
+
+@@ 20 celula
+Hunger
+
+@@ 21 celula
+Dremora Churl
+
+@@ 22 celula
+Dremora Caitiff
+
+@@ 23 celula
+Frost Atronach
+
+@@ 24 celula
+Ogrim
+
+@@ 25 celula
+Spider Daedra
+
+@@ 26 celula
+Storm Atronach
+
+@@ 27 celula
+Dremora Kynmarcher
+
+@@ 28 celula
+Auroran
+
+@@ 29 celula
+Winged Twilight
+
+@@ 30 celula
+Aureal (Golden Saint)
+
+@@ 31 celula
+Mazken (Dark Seducer)
+
+@@ 32 celula
+Xivilai
+
+@@ 33 celula
+Dremora Lord
+
+@@ 34 celula
+Daedroth
+
+@@ 35 titulo
+Sunder Binding
+
+@@ 36 par
+*The caster focus their will and attempts to sunder the binding of a conjured creature within sight.* **Direct, Sunder Binding is also a Mysticism spell**
+
+@@ 37 par
+The caster of this spell picks a target within 50m that has the Summoned trait. Target must make an opposed Willpower Test vs the caster with a [Spell Str] modifier or be sent back to the place from whence it came.
+
+@@ 38 titulo
+Summon Construct
+
+@@ 39 par
+*Conjures a Construct from the realms of Oblivion and binds it to the will of the caster for a time.* **Upkeep, Mindlock (Spell Strength)**
+
+@@ 40 par
+Summons a construct with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Construct must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Construct gains the Bound trait and persists for **one round**. If the Construct wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Construct can test Willpower at the end of each round to maintain itself in Mundus.
+
+@@ 41 par
+Keeping the Construct in line imposes [Spell Str] Mindlock on the caster. Roll initiative for the Construct when it’s summoned, as it acts on its own Turn. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and returns to their plane of origin.
+
+@@ 42 par
+If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait. If the Spell is Upkept, summoned creatures do not retest their Willpower test.
+
+@@ 43 par
+For each time the spell is purchased, pick one spell profile from the table above.
+
+@@ 44 titulo
+Summon Daedra
+
+@@ 45 par
+*Conjures a Daedra from the realms of Oblivion and binds it to the will of the caster for a time.* **Upkeep, Mindlock (Spell Strength)**
+
+@@ 46 par
+Summons a Daedra with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Daedra must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Daedra gains the Bound trait and persists for **one round**. If the Daedra wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Daedra can test Willpower at the end of each round to maintain itself in Mundus.
+
+@@ 47 par
+Keeping the Daedra in line imposes [Spell Str] Mindlock on the caster. Roll initiative for the Daedra when it’s summoned, as it acts on its own Turn. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and returns to their plane of origin.
+
+@@ 48 par
+If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait. If the Spell is Upkept, summoned creatures do not retest their Willpower test. For each time the spell is purchased, pick one spell profile from the table above.

@@ -1,0 +1,68 @@
+@@ 1 titulo
+Unconventional Spells
+
+@@ 2 par
+Unlike the “tried and true” conventional spells, unconventional spells are the realm of unique, experimental, and potentially dangerous magic.
+
+@@ 3 par
+{Unconventional Spells} are spells that produce more than a single effect, can be classified as belonging to more than one school, or are simply a unique variation on a standard effect. These spells are considered the realm of over-eager apprentices and learned masters: experimental magic that can bring both great risks and great rewards.
+
+@@ 4 par
+**In game terms unconventional spells are custom spells. There is no list of them, it is the catch all term for the unique spells that can be created from the various magical effects and forms that exist within the system.** This section contains rules for creating and using your own unconventional spells.
+
+@@ 5 par
+**Important Note** The creation and use of Unconventional Spells provides casters with a powerful system to customize their spell arsenal and is integral to the classic Elder Scrolls experience. This system was designed with flexibility and customization as priorities, which leaves it vulnerable to the creation of over-powered spells and spell effect combinations. **Players should always review Unconventional Spells with their GM before they are implemented in play**.
+
+@@ 6 titulo
+Creating a Spell
+
+@@ 7 par
+Creating an unconventional spell is a matter of putting pieces together to make a functioning spell that can be used like any of the premade conventional spells.
+
+@@ 8 par
+**The Basics** The two pieces that players can combine to create spells are called effects and forms.
+
+@@ 9 par
+An {Effect} is the actual content of a spell: the fire effect causes fire damage while the heal effect heals it. A {Form} is the “shape” of the spell. Some spells are cast across wide areas (like a fireball, which uses the “ball” form) while others are cast only on the caster themself (the “self” form).
+
+@@ 10 par
+Creating a spell is a matter of combining effects and forms that are allowed to fit together, setting the parameters of each, and then writing down the combined result so that you can reference it during gameplay.
+
+@@ 11 par
+**Multi-Part Spells** Unconventional spells can also be multi-part spells, which simply means that they contain multiple spells in a single spell. For example a character might create a spell that when cast allows them to both jump further and walk on water, which are two separate effects. These distinct parts are referred to as {Spell Parts}, while the spell containing them is referred to as the {Parent Spell}.
+
+@@ 12 par
+When a character is casting a multi-part spell, they should resolve each part of the spell simultaneously (meaning that none of the parts benefit from the effects of any of the other parts).
+
+@@ 13 par
+**Learning Effects & Forms** A character can use any form when creating an unconventional spell, but may only utilize effects from schools of magic in which they are trained (meaning the skill is novice rank or higher). **Spell Attributes** Spell attributes are “tags” that modify the rules of a spell or clarify how they function in game terms. Effects and forms each have spell attributes associated with them that are combined when the complete spell profile is created.
+
+@@ 14 par
+**Reference Materials** A complete list of effects, forms, and spell attributes can be found in the Spell Making Reference in the Appendix.
+
+@@ 15 par
+To create an unconventional spell, follow these steps:
+
+@@ 16 titulo
+Step 1: Create Spell Parts
+
+@@ 17 par
+First pick the combination(s) of effects and forms that will make up the various part(s) of the spell.
+
+@@ 18 titulo
+Step 2: Determine Spell Parameters
+
+@@ 19 par
+Next, decide on the parameters of each effect/form. Each effect and form have associated parameters (spell level and magnitude) that determine the strength of the effect and the size of the form, respectively.
+
+@@ 20 titulo
+Step 3: Determine Spell Cost
+
+@@ 21 par
+Once the spell parameters are decided, simply “plug in” your chosen values into the effect cost and form cost formulas provided for your chosen effect(s) and form(s). The total cost of all these values added together for each spell part is the total magicka cost of the spell.
+
+@@ 22 titulo
+Step 4: Determine Spell Level & School
+
+@@ 23 par
+The spell level of an unconventional spell is equal to the highest spell level used in one of that spell’s parts. If the parent spell has multiple parts, increase this level by one for each part beyond the first. The school of a spell is the school of its highest level spell part.

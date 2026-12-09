@@ -1,0 +1,53 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+mind is lost forever.
+
+@@ 4 celula
+The character winks out of this reality and re-appears 2d4 minutes later. Where did they go? Nobody knows!
+
+@@ 5 celula
+around!). The character returns with the dazed condition for 1d10 rounds.
+
+@@ 6 celula
+A wild and dangerous Shadow Horror (page 238) pops into existence within 15 meters of the character, and persists for 1
+
+@@ 7 celula
+minute or until it is slain. It detests the character, and will attack them whenever possible.
+
+@@ 8 celula
+to this new reality. What this entails is left to the GM.
+
+@@ 9 celula
+A Sliver of Umbra’Keth (page 239) appears within 30 meters of the character. Its sole purpose is to kill the character or be
+
+@@ 10 celula
+destroyed in the attempt.
+
+@@ 11 celula
+ble shadow realms kills them instantly.
+
+@@ 12 celula
+A Sliver of Umbra’Keth (page 239) appears where the character once was, destroying them instantly as it explodes from
+
+@@ 13 celula
+their shadow. It will attack all characters around it until it is brought down.
+
+@@ 14 titulo
+Major Disharmonies
+
+@@ 15 par
+The character’s shadow begins to scream as visions of uncountable realities flash before the character’s eyes only to be forgotten a moment later. The character must make a Panic (-20) test. Baleful shadows course through the character, inflicting torment upon them. The character must make an Endurance test or gain the stunned condition for DoF rounds. Visions of alternate realities bleed through into this one. The character’s friends and foes appear to them to be terrible monsters of shadow. The effect lasts 1d4 rounds and they must make a Panic test with a -30 penalty. A specter of darkness appears, cursing the character for their hubris, and strikes them down with ice cold tendrils of shadow. They take 1d10 frost damage to a random hit location. The character completely loses control of the shadows around them, and they lash out at their mind. They cannot use any other congruence powers for the next 1d4 hours. The character’s mind is whisked away to another reality, leaving them unconscious. At the beginning of each round they may test Willpower to attempt to return to reality, but if they fail with degrees of failure beyond their Willpower bonus, their
+
+@@ 16 par
+The shadows strike back at the character, and turn their power against them. Redirect the power that caused this Disharmony against the character. If such a thing isn’t possible, the character takes 1d8 damage to a random hit location, bypassing armor, natural toughness, and resistances. Dark beings appear from all shadows within 20 meters, whispering the unfathomable secrets of other realities to anyone unlucky enough to hear them. Everyone affected must make a Horror (+0) test. A random person within 50 meters is suddenly swapped with another version of themselves from an alternate reality. This effect only ends when the intruder is slain, or after five minutes when the original returns (though the double might still be
+
+@@ 17 par
+All characters within 50 meters take 2d6 damage that ignores armor, natural toughness, and resistances as they are assaulted by their own shadows. All shadows within 25 meters reveal their true forms, showing the myriad possibilities of other realities. All characters witnessing this must make a Horror (-20) test. This effect lasts 1d4 rounds, and characters must make the test each round they are exposed until they fail one (though they can close their eyes to avoid it). All shadow magic powers used in the area automatically cause a minor disharmony. The character blinks out of existence for 1 round, returning with none of their belongings, and a broken mess of a body. They take 2d6 damage that ignores armor, and appear to have suffered years of torture. They are mentally and physically scarred by the ordeal. Each character within 100 meters suffers from a distorted perception of reality, as shadows shift and present false visions, or visions of another world, to them. Each round for 2d10 rounds, everyone affected must make a Willpower test or succumb
+
+@@ 18 par
+The character sinks into the darkness of their own shadow until they are completely gone. Once inside whatever alternate reality they have been pulled into, they must make a test using their shadow magic Governing Characteristic with a -50 penalty. On success, they have a chance to find their way back, though this takes time (either play a short session for the player later, or simply rule that they return after 3d10 days, battered and bruised). On failure they are lost forever. The character’s own shadow is destroyed, and the shock from losing their link in the middle of manipulating the innumera

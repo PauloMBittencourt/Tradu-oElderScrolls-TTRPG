@@ -1,0 +1,59 @@
+@@ 1 titulo
+Special Actions
+
+@@ 2 par
+Special actions reflect unique ways that characters can engage in combat, and **can be taken as actions of their listed type** during a combat roll. Alternatively, if a character has one of these special actions in their list of Special Advantages (page 69), it can be used as an advantage instead.
+
+@@ 3 titulo
+Arise
+
+@@ 4 par
+**Secondary Action** Allows the character to use a momentary opening to roll back up to their feet, removing the prone condition without granting opponents the ability to make an attack of opportunity.
+
+@@ 5 titulo
+Bash
+
+@@ 6 par
+**Primary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics, unarmed Combat Style, or Evade skill. If they win, their opponent is knocked back 1 meter, loses an AP, and must make an Acrobatics test to avoid falling prone. Target character cannot be of larger size and must be within 2 meters.
+
+@@ 7 titulo
+Blind Opponent
+
+@@ 8 par
+**Secondary Action** Character makes a Combat Style test which their opponent may oppose with their Evade or Combat Style (if wielding a shield). If the target loses, they become blinded for 1 round. The character must reasonably have access to some way to blind their opponent (thrown sand or rocks, for example).
+
+@@ 9 titulo
+Disarm
+
+@@ 10 par
+**Primary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their unarmed Combat Style or Athletics skill. If the target of the disarm attempt loses, the character may choose to either take the target’s weapon if they have a free hand or fling the target’s weapon 1d4 meters in a random direction. Target cannot be of larger size and must be within 2 meters. Cannot disarm natural weapons.
+
+@@ 11 titulo
+Feint
+
+@@ 12 par
+**Primary Action** Character attempts a Combat Style or Deceive test against an opponent’s Observe or Combat Style within a 2m range. If successful, they treat their next melee attack against the target as if they were Hidden. This effect only applies if the attack occurs before the end of the character’s current Turn.
+
+@@ 13 par
+*“The best techniques are passed on by the survivors.”*
+
+@@ 14 centro
+*-- Gaiden Shinji*
+
+@@ 15 titulo
+Force Movement
+
+@@ 16 par
+**Primary Action** Character makes a Combat Style test which their opponent may oppose with their Combat Style or Athletics skill. If they win, they may move themself and their opponent up to three meters in any direction (they must both move in the same direction and the same amount) as the character shifts the location of the fight. Target character must be within melee range.
+
+@@ 17 titulo
+Resist
+
+@@ 18 par
+**Secondary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics or unarmed Combat Style skill. If they win, they may escape being restrained, grappled, or blinded.
+
+@@ 19 titulo
+Trip
+
+@@ 20 par
+**Secondary Action** Character makes an Athletics or unarmed Combat Style test which their opponent may oppose with their Athletics, unarmed Combat Style, or Evade skill. If they win, their opponent falls prone. Target character cannot be of larger size and must be within 2 meters.

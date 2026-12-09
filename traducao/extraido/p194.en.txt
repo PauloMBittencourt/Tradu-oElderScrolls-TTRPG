@@ -1,0 +1,86 @@
+@@ 1 titulo
+Pain Sorcery Spells
+
+@@ 2 par
+Pain Sorcery Spells count as Attacks and require the use of a Primary Cast Magic Action.
+
+@@ 3 titulo
+Harden Flesh
+
+@@ 4 par
+*A classic spell cast by Pain Sorcerer to toughen themselves or their allies, this spell gnarls and scales the flesh of their target to better withstand the blade and the axe.* **Cost: 100 XP 1 PP per d10** If the result meets or exceeds the target’s Endurance score, they gain the Natural Toughness (EB) trait for 1 minute. If it falls short of the target’s Endurance score, they gain the Natural Toughness (1) trait for 1 minute instead.
+
+@@ 5 titulo
+Ayleid Bondage
+
+@@ 6 par
+*Used by Ayleid slave-wardens to punish or bind prisoners or captives, this spell fuses the target’s hands together at the forearm, making their hands and arms unusable.* **Cost: 125 XP 2 PP per d10** If the result meets or exceeds the target’s Endurance score, both (or all) of the target’s arms are treated as Crippled for a number of minutes equal to the caster’s WB.
+
+@@ 7 par
+If the spell falls short of the target’s Endurance score, one of the target’s arms (randomly determined) is treated as Crippled for 1 round instead due to swelling and bloating, but does not gravitate towards or fuse with the target’s other arm.
+
+@@ 8 titulo
+Mutate
+
+@@ 9 par
+*The Ayleid Pain Sorcerers changed their own forms, and the forms of their slaves to better suit their roles and tasks.* **Cost: 125 XP 2 PP per d10** If Mutate meets or exceeds the target’s Endurance score, the target gains the traits from one of the below Mutations of the caster’s choice for one minute:
+
+@@ 10 item
+Amphibious*
+
+@@ 11 item
+Natural Weapons(Beak, d6 Splitting, 1m), Strong Jaws
+
+@@ 12 item
+Climber (Speed)
+
+@@ 13 item
+Crawler*
+
+@@ 14 item
+Dark Sight*
+
+@@ 15 item
+Flyer (Speed)
+
+@@ 16 item
+From Beyond
+
+@@ 17 item
+Natural Weapons (Talons [hands or feet], d6 Slashing, 1m)
+
+@@ 18 item
+Quadruped
+
+@@ 19 item
+Savage
+
+@@ 20 item
+Swimmer*
+
+@@ 21 item
+Thick Skull
+
+@@ 22 item
+Unrelenting Talent
+
+@@ 23 item
+Vicious (SB + 1)
+
+@@ 24 item
+Undying
+
+@@ 25 item
+Catfall (Talent)*
+
+@@ 26 par
+* If the spell falls short of the target’s Endurance score, only an effect marked with an asterisk can be selected.
+
+@@ 27 titulo
+Flesh Blade
+
+@@ 28 par
+*A common spell used by Ayleid Pain Sorcerers and their cohorts, it causes the target’s chosen arm to morph into a fleshy blade of magically infused bone and sinew.* **Cost: 100 XP 1 PP per d10** If Flesh Blade meets or exceeds the target’s Endurance score, one of the target’s arms transforms into a bony blade as their forearm bones extend and burst from their wrist, leaving their hand a flopping shredded mass of flesh. The arm cannot be used for any normal purposes, but counts as a Broadsword (d8)+1 with the Magical trait, and gains Slashing (Caster’s WB) for one minute, which uses the character’s Unarmed or Broadsword skill for attacks and defence.
+
+@@ 29 par
+If the spell falls short of the target’s Endurance score, the target’s arm instead bloats and calcifies. This arm counts as Crippled and gains the Crushing(SB) and Magical Qualities for one round, after which the arm’s swelling returns to normal and the calcification sloughs off. The remains count as a Ubiquitous Alteration Alchemy ingredient.

@@ -1,0 +1,116 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Nível:**
+
+@@ 9 celula
+**Custo:**
+
+@@ 10 celula
+**[Força]**
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 titulo
+Alteração
+
+@@ 18 par
+A escola de Alteração modifica as propriedades físicas e mágicas do mundo. Pode fortalecer o conjurador e seus aliados ou prejudicar inimigos.
+
+@@ 19 titulo
+Armadura
+
+@@ 20 par
+*“Armaduras físicas comuns são pesadas demais para a maioria dos magos. Este feitiço fortalece magicamente o corpo, equiparando-o até ao aço mais bem forjado.”* **Manutenção, Reforçar, Instantâneo**
+
+@@ 21 par
+O conjurador recebe [Força do Feitiço] de Proteção em todos os Locais de Acerto por 1 minuto. Este feitiço só se acumula com armadura física.
+
+@@ 22 titulo
+Fardo
+
+@@ 23 par
+*“Toda aquela armadura do bandido parece pesada. Agora pesa o dobro. Mais uma prova de que Alteração é a melhor escola de magia.”* **Manutenção, Direto**
+
+@@ 24 par
+Um alvo a até 50 m faz um teste de Força com modificador de [Força do Feitiço], ignorando penalidades de Carga. Se fracassar, seu Nível de Carga aumenta em um por 1 rodada. O feitiço pode se acumular, e cada instância é mantida separadamente.
+
+@@ 25 titulo
+Pluma
+
+@@ 26 par
+*“Todo aquele saque fica pesado. Agora não fica mais. Outra prova de que Alteração é a melhor escola de magia.”* **Manutenção, Instantâneo**
+
+@@ 27 centro
+**Custo:** 11
+
+@@ 28 par
+O conjurador reduz seu Nível de Carga em um por 1 rodada e trata sua armadura como uma categoria de peso mais leve. Conta como treinado para usar esse tipo de armadura.
+
+@@ 29 titulo
+Salto
+
+@@ 30 par
+*“Salte rumo aos céus! Alcance o firmamento! Não esqueça o amuleto de Queda Lenta!”* **Instantâneo**
+
+@@ 31 par
+Na próxima vez que saltar dentro de 1 minuto, o conjurador pode alcançar [Força do Feitiço] metros adicionais de altura ou distância.
+
+@@ 32 centro
+“Não quero falar sobre isso.”
+
+@@ 33 centro
+— Tarhiel
+
+@@ 34 titulo
+Levitar
+
+@@ 35 par
+*“Porque às vezes saltar não basta. Tente não abusar deste feitiço a ponto de fazê-lo ser proibido novamente em todas as províncias civilizadas.”* **Manutenção**
+
+@@ 36 par
+O conjurador recebe o Traço Voador ([Força do Feitiço]) por 1 minuto.
+
+@@ 37 titulo
+Trancar
+
+@@ 38 par
+*“Um feitiço útil, mas muitas vezes esquecido, que sela magicamente uma porta ou recipiente com um simples encantamento.”* **Instantâneo**
+
+@@ 39 par
+O conjurador escolhe uma porta ou recipiente a até 1 metro, que se tranca imediatamente. Abrir essa fechadura exige um Teste Estendido de Subterfúgio com limiar de sucessos igual à [Força do Feitiço].

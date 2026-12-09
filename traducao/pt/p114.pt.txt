@@ -1,0 +1,53 @@
+@@ 1 celula
+**Rolagem**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Rolagem**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 centro
+**Resultados do Teste de Pânico em Combate**
+
+@@ 6 par
+**Sobressalto:** A fonte do Pânico assusta o personagem. Ele dá um salto e hesita por um instante enquanto tenta compreender a situação. Não pode realizar Reações até o início de seu próximo Turno.
+
+@@ 7 par
+**Assustado:** A fonte do Pânico o deixa trêmulo, inquieto e cheio de dúvidas. Sofre -10 em todos os testes pelo resto do Encontro, a menos que se recomponha.
+
+@@ 8 par
+**Amedrontado:** O personagem recua da fonte do Pânico, tremendo de medo. Não pode se aproximar voluntariamente daquilo que teme e sofre -10 em todos os testes até o fim do Encontro.
+
+@@ 9 par
+**Sem Compostura:** O personagem perde a coragem e fica paralisado pelo medo. A tensão mental destrói sua disposição para agir. Não pode realizar Ações até se recompor. Depois disso, ainda sofre -10 em todos os testes pelo resto do Encontro.
+
+@@ 10 par
+**Fugindo e Gritando:** O personagem entra em desespero e foge. Deve fugir imediatamente da fonte do medo o mais rápido possível, largando até equipamentos que o atrasem. Deve fazer tudo ao seu alcance para isso e sofre -20 em todos os testes. Depois de escapar do perigo, só recupera o controle se conseguir se recompor ou quando o Encontro terminar.
+
+@@ 11 centro
+**Resultados do Teste de Horror em Combate**
+
+@@ 12 par
+**Apagão Momentâneo:** O horror domina a mente do personagem por alguns segundos preciosos. Ele cai Inconsciente por 1 rodada e, depois, sofre -10 em todas as Ações pelo resto do Encontro.
+
+@@ 13 par
+**Vômito Incontrolável:** O corpo do personagem reage violentamente, e ele começa a vomitar sem controle. Passa 1 rodada curvado, vomitando, e fica indefeso nesse período. Depois continua enjoado e perde imediatamente 1 PVg.
+
+@@ 14 par
+**Terror Maníaco:** A mente do personagem se rompe, e ele começa a rir sem controle. Volta-se contra a pessoa ou criatura mais próxima, aliada ou inimiga, atacando-a com a arma que estiver segurando. Pode tentar se recompor no início de seu primeiro Turno de cada rodada, ou ser deixado Inconsciente para interromper o acesso. Depois, perde imediatamente 1d4 PVg.
+
+@@ 15 par
+**Desesperança:** O personagem cai no chão e chora de desespero e terror, alheio aos sons ao redor e murmurando para se consolar por 1d6 rodadas. Ao recobrar os sentidos, perde imediatamente 1d4 PVg.
+
+@@ 16 par
+**Apagão:** Incapaz de processar o horror, a mente do personagem cede e ele entra em estado catatônico por 1d4 horas. Não pode ser despertado por meios comuns nesse período.
+
+@@ 17 par
+**Mente Despedaçada:** A vontade do personagem cede quando sua mente se parte. Ele cai no chão, gaguejando e murmurando palavras incompreensíveis por 1d6 rodadas. Sua mente sofre dano irreversível: perde permanentemente 1d8 em Vontade ou Personalidade, à escolha do jogador. Depois, não pode atacar nem se aproximar da fonte do Horror até se recompor ou até o fim do Encontro.
+
+@@ 18 par
+**Morrendo de Medo:** O terror é tão intenso que o coração do personagem para. Ele deve passar num teste de Resistência ou morrer imediatamente. Se tiver sucesso, entra em estado catatônico por 1d4 horas, como em Apagão.

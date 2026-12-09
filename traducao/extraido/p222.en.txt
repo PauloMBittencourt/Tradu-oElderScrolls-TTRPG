@@ -1,0 +1,35 @@
+@@ 1 titulo
+Child of the Night
+
+@@ 2 par
+*The character has embraced their vampiric nature, succumbing to the thirst and accepting their new life as a creature of the night.* **Requires that the character be a vampire Costs 750 XP if taken under a master’s wing, otherwise 1000 XP.** Characters who take this elite advance gain access to the talents and other character options included in this section. They also immediately gain the following traits, overwriting as applicable:
+
+@@ 3 item
+Sun-Scarred (3)
+
+@@ 4 item
+Dawn-Cursed (2)
+
+@@ 5 item
+Resist Normal Weapons (3)
+
+@@ 6 item
+Natural Weapons (Fangs, 1d8 Splitting, Magic)
+
+@@ 7 par
+According to their vampiric bloodline, they also gain access to one of the following Powers which can be activated once per day:
+
+@@ 8 par
+**Cyrodilic: Vampiric Seduction** As a Secondary Action, the vampire can charm a non-hostile target within 10m. The target makes a +0 Wp test to resist the effect. If this test is successful, they become aware that they’ve been affected by some kind of magic. If they fail, they become affected by a level 4 Charm Spell Effect.
+
+@@ 9 par
+**Aundae: Dark Magic of the Mind** The gaze of the Aundae can invoke a primal fear and madness from their enemies. As a Primary Attack Action, the vampire can cause a target within 15m to either make a +0 Horror test. Alternatively, they can cause the target to test Wp, gaining the Frenzied Trait on a failure.
+
+@@ 10 par
+**Quarra: Might of the Grave** As a Secondary Action, the vampire may spend 1 SP to gain +2 to their strength bonus and increase the damage die of their natural weapons by one dice step for 10 minutes.
+
+@@ 11 par
+**Berne: Embrace of Shadows** While in Dim light or Darkness, the vampire may turn invisible until they attack, cast a spell, or come within 3m of a bright light source.
+
+@@ 12 par
+**Volkihar: Freezing Breath** While grappling a target, the vampire may breathe into them as a Primary Attack Action, freezing them from within. The target takes 1d6 Frost damage and must make a +10 Endurance test, becoming Paralyzed on failure. On a success, they are only affected by the Slowed trait for 1 hour. Either effect is ended after 1 hour or until they take any amount of Fire damage.

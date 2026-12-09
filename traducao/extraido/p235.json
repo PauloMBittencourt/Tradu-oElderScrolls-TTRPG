@@ -1,0 +1,470 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    57.111000061035156,
+    158.60379028320312,
+    70.3219985961914
+   ],
+   [
+    34.61289978027344,
+    69.91300201416016,
+    299.0223083496094,
+    83.71800231933594
+   ],
+   [
+    36.05390167236328,
+    82.91300201416016,
+    204.12181091308594,
+    96.71800231933594
+   ],
+   [
+    36.13420104980469,
+    95.91300201416016,
+    94.43370056152344,
+    109.89399719238281
+   ],
+   [
+    35.95819854736328,
+    108.91300201416016,
+    299.9779052734375,
+    122.89399719238281
+   ],
+   [
+    36.45539855957031,
+    121.91300201416016,
+    76.9343032836914,
+    135.8939971923828
+   ],
+   [
+    35.98789978027344,
+    134.91299438476562,
+    299.2943115234375,
+    148.8939971923828
+   ],
+   [
+    36.222198486328125,
+    147.91299438476562,
+    301.35394287109375,
+    161.8939971923828
+   ],
+   [
+    34.95830154418945,
+    160.91299438476562,
+    299.3486022949219,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.3679504394531,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    298.88677978515625,
+    200.8939971923828
+   ],
+   [
+    36.45539855957031,
+    199.91299438476562,
+    299.6854553222656,
+    213.8939971923828
+   ],
+   [
+    36.222198486328125,
+    212.91299438476562,
+    299.6504821777344,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    218.79795837402344,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Shadow Walk (10 Minutes)** *The character walks through the myriad alternate realities that exist within the shadows, entering one of them.* **Cost:** 100 XP **Difficulty:** -20, with an additional -20 penalty to send another character. **Effect:** The character performing the ritual is the focus for this ritual. The target character shadow walks to an alternate reality. Their physical body vanishes from this world, and appears in another. Given the infinite number of possible realities, choosing one specifically is quite rather, as most are indistinguishable. The character using the ritual may specify the nature of the target reality, and the higher the CR of the ritual the more accurately they’re able to choose the reality they enter.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    251.91299438476562,
+    299.8141174316406,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.0592346191406,
+    278.8940124511719
+   ],
+   [
+    36.0901985168457,
+    277.9129943847656,
+    299.357421875,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.205810546875,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.8370361328125,
+    317.8940124511719
+   ],
+   [
+    36.0077018737793,
+    316.9129943847656,
+    299.8717956542969,
+    330.8940124511719
+   ],
+   [
+    36.277198791503906,
+    329.9129943847656,
+    286.0321044921875,
+    343.8940124511719
+   ]
+  ],
+  "en": "If the character fails the test with degrees of failure less than or equal to their Willpower bonus, the ritual still manifests: the GM should adjust the effective CR of the ritual (-1 for each degree of failure) and then determine the effects based on this new CR. The character does not know that they erred in any way. Failure with degrees of failure in excess of their Willpower bonus means the ritual simply does not manifest its effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.6180725097656,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.7052001953125,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.6954650878906,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    98.1753158569336,
+    408.8940124511719
+   ]
+  ],
+  "en": "The only way for a character to return to their original reality is to use this ritual to get back, though a CR of 4 is sufficient to send the character home due to their connection to their original realm.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    420.9129943847656,
+    299.17352294921875,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    246.57513427734375,
+    447.8940124511719
+   ]
+  ],
+  "en": "If this ritual is targeting a character other than the caster, the target character must be either willing or helpless.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    312.97320556640625,
+    52.93600082397461,
+    358.74761962890625,
+    71.51200103759766
+   ]
+  ],
+  "en": "Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    69.91300201416016,
+    578.1296997070312,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    512.5491943359375,
+    96.89399719238281
+   ]
+  ],
+  "en": "Shadow Magic talents improve a character’s ability to manipulate the shadows through the use of shadow magic.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    108.39199829101562,
+    414.8019714355469,
+    122.38400268554688
+   ]
+  ],
+  "en": "Sublime Congruence",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    121.91300201416016,
+    578.0405883789062,
+    135.71800231933594
+   ],
+   [
+    315.1308898925781,
+    134.91299438476562,
+    496.7718505859375,
+    148.71800231933594
+   ],
+   [
+    314.4422912597656,
+    148.11099243164062,
+    441.5143127441406,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    578.6417236328125,
+    174.8939971923828
+   ],
+   [
+    314.5852966308594,
+    173.91299438476562,
+    578.1336059570312,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.49267578125,
+    200.8939971923828
+   ],
+   [
+    315.24530029296875,
+    199.91299438476562,
+    580.4112548828125,
+    213.8939971923828
+   ],
+   [
+    313.95831298828125,
+    212.91299438476562,
+    580.4616088867188,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    520.6397094726562,
+    239.8939971923828
+   ]
+  ],
+  "en": "*The character improves their connection to the shadows around them, manipulating them for their own gain.* **Varies (EA Governing Char.)** The character increases the X value of their Convergence Rating (X) trait by one. The character can purchase this talent more than once. This talent begins at the Novice level, and gains a level each time a character purchases it, to a maximum of Master. This talent can be purchased more than once at the master level, to a maximum Convergence Rating value of ten.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    251.39199829101562,
+    385.1271667480469,
+    265.3840026855469
+   ]
+  ],
+  "en": "Shadow Sense",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    264.9129943847656,
+    578.189208984375,
+    278.7179870605469
+   ],
+   [
+    315.1308898925781,
+    277.9129943847656,
+    578.0418090820312,
+    291.7179870605469
+   ],
+   [
+    315.0132141113281,
+    290.9129943847656,
+    369.35321044921875,
+    304.7179870605469
+   ],
+   [
+    314.815185546875,
+    304.1109924316406,
+    394.6861572265625,
+    317.3219909667969
+   ],
+   [
+    313.95831298828125,
+    316.9129943847656,
+    578.7173461914062,
+    330.8940124511719
+   ],
+   [
+    315.0076904296875,
+    329.9129943847656,
+    578.366455078125,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.1416625976562,
+    356.8940124511719
+   ],
+   [
+    314.9252014160156,
+    355.9129943847656,
+    578.4154663085938,
+    369.8940124511719
+   ],
+   [
+    315.2673034667969,
+    368.9129943847656,
+    578.5291748046875,
+    382.8940124511719
+   ],
+   [
+    315.2771911621094,
+    381.9129943847656,
+    527.6510620117188,
+    395.8940124511719
+   ]
+  ],
+  "en": "*The character has picked up the habit of monitoring the currents of the shadows around them, and is able to detect when they’re being manipulated.* **Journeyman (Prc)** The character can make an Observe skill test in order to detect when other characters use congruence powers or rituals within a number of kilometers equal to the X value of their Convergence Rating (X) trait. On success, their degrees of success determine how accurately they can place the location of the other shadow mage and determine the nature of the power used.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    407.3919982910156,
+    417.6154479980469,
+    421.3840026855469
+   ]
+  ],
+  "en": "Harmonic Safeguards",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    420.9129943847656,
+    577.8084106445312,
+    434.7179870605469
+   ],
+   [
+    315.0791931152344,
+    433.9129943847656,
+    449.37060546875,
+    447.7179870605469
+   ],
+   [
+    314.55120849609375,
+    447.1109924316406,
+    441.7662658691406,
+    460.3219909667969
+   ],
+   [
+    314.9361877441406,
+    459.9129943847656,
+    578.4442138671875,
+    473.8940124511719
+   ],
+   [
+    315.2771911621094,
+    472.9129943847656,
+    578.2100830078125,
+    486.8940124511719
+   ],
+   [
+    315.24420166015625,
+    485.9129943847656,
+    362.4441223144531,
+    499.8940124511719
+   ]
+  ],
+  "en": "*The character is able to fetter their power in such a way as to entirely protect himself from Disharmony.* **Adept (EA Governing Char.)** If the character dedicates less than or equal to half their maximum CR (round up), then they cannot trigger Disharmonies in any way.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ }
+]

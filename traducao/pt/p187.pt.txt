@@ -1,0 +1,47 @@
+@@ 1 celula
+**Qualidade**
+
+@@ 2 celula
+**Vontade**
+
+@@ 3 celula
+Inferior
+
+@@ 4 celula
+<40
+
+@@ 5 celula
+Comum
+
+@@ 6 celula
+Superior
+
+@@ 7 titulo
+Armas e Armaduras Rúnicas
+
+@@ 8 par
+Quem conhece Encantamento pode imbuir armas e armaduras com runas eficazes contra certos inimigos. Faça um teste de Encantamento **durante a fabricação**. Em caso de sucesso, adicione Mágica ao item e, se for armadura, 1 de RA Mágica. Se falhar, o item é criado sem Mágica; não se pode repetir o teste nele.
+
+@@ 9 titulo
+Reparando Armas e Armaduras
+
+@@ 10 par
+Equipamentos podem ser danificados em combate. Para consertar uma arma ou armadura, faça um teste de Profissão [Ferraria], gaste cerca de 1 hora e materiais no valor de 5% do preço do item. Em caso de sucesso, reduza o X da qualidade Danificada (X) pelos GS obtidos.
+
+@@ 11 titulo
+Armas e Armaduras Daédricas
+
+@@ 12 par
+Os Daedra são mestres artesãos. Mortais podem usar técnicas rituais secretas para criar equipamentos Daédricos, que extraem poder de uma alma de Daedra consumida na fabricação. Conhecer os detalhes é difícil. O processo vincula essência Daédrica ao ébano.
+
+@@ 13 par
+Fabricar uma arma ou armadura Daédrica segue em grande parte o processo do equivalente de ébano, mas com −40 no teste de fabricação em vez de −30. O personagem só pode trabalhar à noite e precisa de uma Gema da Alma com a alma de um Daedra.
+
+@@ 14 par
+Na metade do processo, faça um teste de Encantamento com −10. Se falhar, não consegue vincular a alma e só salva a versão de ébano do item. Se passar, a alma se liga e transforma o item em sua forma Daédrica. A Vontade do Daedra limita a qualidade conforme a tabela. Em qualquer caso, a gema é destruída e sua energia se perde.
+
+@@ 15 centro
+**Vontade Exigida do Daedra**
+
+@@ 16 centro
+**Vontade do Daedra**

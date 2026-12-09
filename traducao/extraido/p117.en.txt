@@ -1,0 +1,134 @@
+@@ 1 titulo
+Bone Break Fever
+
+@@ 2 par
+*d100: 16-20* Bone Break Fever is a particularly cruel disease. Carried primarily by rats and bears, the disease aggressively attacks the victim’s bones until they are vulnerable and prone to breakage. Untreated Bone Break Fever often results in crippled or outright severed limbs because of the fragility it causes in its victims.
+
+@@ 3 par
+**Symptoms:**
+
+@@ 4 item
+Drain Strength 10 pts
+
+@@ 5 item
+Drain Endurance 10 pts
+
+@@ 6 item
+-10 to Shock Tests
+
+@@ 7 par
+**Carriers:** Cave Rats, Bears, Wolves
+
+@@ 8 titulo
+Blood Lung
+
+@@ 9 par
+*d100: 21-24* A relatively minor, non life-threatening illness, Blood Lung causes bleeding cysts in the victim’s lungs. They are prone to rupture at inconvenient times or times of physical exertion. While Blood Lung is not severe, and will not typically worsen, it does open the door for other diseases to take root, and can also serve as a vector of infection for others via the coughed up blood.
+
+@@ 10 par
+**Symptoms:**
+
+@@ 11 item
+Drain Endurance 5 pts
+
+@@ 12 item
+Gain 1 level of Fatigue
+
+@@ 13 item
+Every SP used inflicts the Bleeding(1) condition
+
+@@ 14 par
+**Carriers:** Cave Rats, Nix-Hounds
+
+@@ 15 titulo
+Black Heart Blight (Common)
+
+@@ 16 par
+*d100: 25-28* Black Heart Blight, despite being a member of the Blight family of diseases created by Dagoth Ur, is a both a blight and a common disease and is less severe than its cousins. After the ending of the Blight in 3E 427, Black Heart Blight survived after making the jump to undead. It is carried by zombies exclusively after the destruction of Dagoth Ur, but prior to their death it was also carried by the various blighted beasts or Corprus monsters of Morrowind. It is an acute disease that saps the victim’s vitality and endurance. This is the Common Disease version.
+
+@@ 17 par
+**Symptoms:**
+
+@@ 18 item
+Drain Endurance 10 pts
+
+@@ 19 item
++1 Encumbrance Level
+
+@@ 20 par
+**Carriers:** Zombies
+
+@@ 21 titulo
+Chills
+
+@@ 22 par
+*d100: 29-32* The Chills are a punishing infection caused by contact with the undead. Its other symptoms include an overwhelming sensation of cold that is not affected by the warmth of any fire nor the light of the sun. It has lead to the death of many an unfortunate adventurer — lost, alone, and cold in the crypts that dot Tamriel.
+
+@@ 23 par
+**Symptoms:**
+
+@@ 24 item
+Drain Intelligence 20 pts
+
+@@ 25 item
+Drain Willpower 20 pts
+
+@@ 26 item
+Drain Agility 20 pts
+
+@@ 27 item
+All tests suffer a -10 penalty
+
+@@ 28 par
+**Carriers:** Zombies, Bonelord, Bonewalker
+
+@@ 29 titulo
+Collywobbles
+
+@@ 30 par
+*d100: 33-35* Collywobbles’ main symptoms are uncontrollable shaking and chronic ache. The constant shaking and spasming can become debilitating and the strain of the shakes causes muscle soreness.
+
+@@ 31 par
+**Symptoms:**
+
+@@ 32 item
+Drain Agility 10 pts
+
+@@ 33 item
+Drain Endurance 10 pts
+
+@@ 34 item
+Reduce Max AP by 1
+
+@@ 35 par
+**Carriers:** Zombies, Shalks
+
+@@ 36 titulo
+Dampworm
+
+@@ 37 par
+*d100: 36-40* Dampworm is a parasite that infests the victim’s musculature, slithering in between the tissue. It can be felt occasionally moving underneath the skin, which is a revolting and disturbing experience to say the least. Its symptoms include minor twitches and lapses in gross motor skill, as well as uncontrollable sweating.
+
+@@ 38 par
+**Symptoms:** Reduce Speed by 2
+
+@@ 39 par
+**Carriers:** Nix-Hounds, Horses, Falmer
+
+@@ 40 titulo
+The Droops
+
+@@ 41 par
+*d100: 40-50* The Droops are a notorious and serious Common Disease that result in weakened and exhausted muscles. They result in excessive fatigue after virtually any physical exertion.
+
+@@ 42 par
+**Symptoms:**
+
+@@ 43 item
+Drain Strength 5 pts
+
+@@ 44 item
++1 SP cost to all Stamina abilities
+
+@@ 45 par
+**Carriers:** Zombies, Sheep, Kwama

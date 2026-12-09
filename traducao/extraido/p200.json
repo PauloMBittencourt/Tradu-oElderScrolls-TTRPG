@@ -1,0 +1,756 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    52.93600082397461,
+    201.9644012451172,
+    71.51200103759766
+   ]
+  ],
+  "en": "Aberrant Swordsmanship",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.4914245605469,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.1661376953125,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    300.3899230957031,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    301.60968017578125,
+    122.89399719238281
+   ],
+   [
+    36.299198150634766,
+    121.91300201416016,
+    299.5820007324219,
+    135.8939971923828
+   ]
+  ],
+  "en": "The abilities that a student of Aberrant Swordsmanship can learn are known simply as Techniques. Some techniques are passive abilities, while others are active. Using a technique requires: a sword of some kind (either a physical one or a Shehai) and, for active techniques, the use of the Shehai Shen She Ru skill.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    147.91299438476562,
+    299.1197814941406,
+    161.8939971923828
+   ],
+   [
+    36.543399810791016,
+    160.91299438476562,
+    299.44427490234375,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.2782897949219,
+    187.8939971923828
+   ],
+   [
+    36.45539855957031,
+    186.91299438476562,
+    299.89654541015625,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.3099060058594,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    298.7161865234375,
+    226.8939971923828
+   ],
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.2830505371094,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    299.7921142578125,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.3569641113281,
+    265.8940124511719
+   ],
+   [
+    36.24530029296875,
+    264.9129943847656,
+    299.6147766113281,
+    278.8940124511719
+   ],
+   [
+    36.24530029296875,
+    277.9129943847656,
+    299.2015075683594,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.9053955078125,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.51434326171875,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    104.99640655517578,
+    330.8940124511719
+   ]
+  ],
+  "en": "Techniques count as magic, though they are not spells, and should thus be placed in the appropriate section of your character sheet. Characters may learn techniques with XP. Once a character has learned a technique, they may use it whenever they are able. Techniques each require a certain level of proficiency in the Shehai Shen She Ru skill before they may be learned or used. There are two types of techniques: active techniques and passive techniques. Active techniques are specific abilities that call for a skill test when used. Passive techniques simply apply some kind of bonus or effect to the character once they have been learned, though some of them must be activated as Free Actions at the beginning of a Turn or round in order to provide their effect. A character must be wielding some kind of sword in order to benefit.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    342.9129943847656,
+    299.35400390625,
+    356.8940124511719
+   ],
+   [
+    35.925201416015625,
+    355.9129943847656,
+    299.4149475097656,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.8912048339844,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    299.3001403808594,
+    395.8940124511719
+   ],
+   [
+    36.299198150634766,
+    394.9129943847656,
+    299.2135009765625,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    189.5610809326172,
+    421.8940124511719
+   ]
+  ],
+  "en": "During structured time, active techniques may be utilized with a Reaction or a Cast Magic Primary or Secondary Action, depending on the technique in question unless otherwise specified. Any attacks they do win Advantage as normal, and they do not allow for attacks of opportunity. Using an active technique requires that the character follow these steps:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    433.3919982910156,
+    155.62721252441406,
+    447.3840026855469
+   ]
+  ],
+  "en": "Step 1: Choose Technique",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    446.9129943847656,
+    299.7585754394531,
+    460.8940124511719
+   ],
+   [
+    36.277198791503906,
+    459.9129943847656,
+    299.6501770019531,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    299.55010986328125,
+    486.8940124511719
+   ],
+   [
+    36.543399810791016,
+    485.9129943847656,
+    208.20718383789062,
+    499.8940124511719
+   ]
+  ],
+  "en": "First, the Sword-Singer must choose a technique to utilize. They may only choose a technique that they have learned and meet the requirements for. A character must be wielding a sword of some kind in order to utilize techniques.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    511.3919982910156,
+    171.21522521972656,
+    525.3839721679688
+   ]
+  ],
+  "en": "Step 2: Make Technique Test",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    524.9130249023438,
+    300.18914794921875,
+    538.8939819335938
+   ],
+   [
+    36.543399810791016,
+    537.9130249023438,
+    299.0303649902344,
+    551.8939819335938
+   ],
+   [
+    36.543399810791016,
+    550.9130249023438,
+    182.80819702148438,
+    564.8939819335938
+   ]
+  ],
+  "en": "Next, the character makes a Shehai Shen She Ru skill (WP) skill test. This test is modified by the technique’s difficulty as specified in the technique’s profile.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    576.3920288085938,
+    158.92721557617188,
+    590.3839721679688
+   ]
+  ],
+  "en": "Step 3: Resolve Technique",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    589.9130249023438,
+    299.1339111328125,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.56610107421875,
+    616.8939819335938
+   ],
+   [
+    36.299198150634766,
+    615.9130249023438,
+    299.2029113769531,
+    629.8939819335938
+   ],
+   [
+    35.50389862060547,
+    628.9130249023438,
+    299.28814697265625,
+    642.8939819335938
+   ],
+   [
+    36.277198791503906,
+    641.9130249023438,
+    168.02310180664062,
+    655.8939819335938
+   ]
+  ],
+  "en": "If the technique test was successful, apply the effects of the technique as specified in the technique’s profile. If the character failed the technique test, they lose X Stamina Points, where X is equal to the 10s digit of the Technique’s difficulty (to a minimum of 1 Stamina Point).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.4281005859375,
+    54.694000244140625,
+    376.09210205078125,
+    70.947998046875
+   ]
+  ],
+  "en": "Techniques",
+  "tam": 14.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.874755859375,
+    83.89399719238281
+   ],
+   [
+    315.14520263671875,
+    82.91300201416016,
+    578.9127197265625,
+    96.89399719238281
+   ],
+   [
+    315.189208984375,
+    95.91300201416016,
+    578.3414306640625,
+    109.89399719238281
+   ],
+   [
+    315.0076904296875,
+    108.91300201416016,
+    580.32421875,
+    122.89399719238281
+   ],
+   [
+    314.9252014160156,
+    121.91300201416016,
+    578.3273315429688,
+    135.8939971923828
+   ],
+   [
+    315.24420166015625,
+    134.91299438476562,
+    578.3809814453125,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    414.0814208984375,
+    161.8939971923828
+   ]
+  ],
+  "en": "This section gives an overview of each technique of Aberrant Swordsmanship that a character may learn. A character can only use techniques that they meet the requirements for. Characters who meet these requirements may learn techniques with XP. Remember that techniques count as magic, though they are not spells, and should thus be placed in the appropriate section of your character sheet.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    173.39199829101562,
+    402.2112731933594,
+    187.38400268554688
+   ]
+  ],
+  "en": "Thirty-Eight Grips",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    186.91299438476562,
+    429.2864074707031,
+    200.8939971923828
+   ],
+   [
+    315.0242004394531,
+    199.91299438476562,
+    500.6475524902344,
+    213.8939971923828
+   ],
+   [
+    315.15618896484375,
+    212.91299438476562,
+    373.5988464355469,
+    226.8939971923828
+   ],
+   [
+    315.10888671875,
+    225.91299438476562,
+    578.8034057617188,
+    239.8939971923828
+   ],
+   [
+    315.2771911621094,
+    238.91299438476562,
+    578.0294799804688,
+    252.8939971923828
+   ],
+   [
+    315.2771911621094,
+    251.91299438476562,
+    437.8050842285156,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Apprentice) **Cost:** 200 XP **Effect:** At the beginning of a round during combat, the character may choose to have one of the following effects apply until the beginning of the next round:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    577.3824462890625,
+    278.8940124511719
+   ],
+   [
+    334.3113098144531,
+    277.9129943847656,
+    519.1642456054688,
+    291.8940124511719
+   ]
+  ],
+  "en": "The character receives an additional DoS on successful attack tests made with Shehai Shen She Ru.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    577.3824462890625,
+    304.8940124511719
+   ],
+   [
+    334.3113098144531,
+    303.9129943847656,
+    525.005126953125,
+    317.8940124511719
+   ]
+  ],
+  "en": "The character receives an additional DoS on successful defense tests made with Shehai Shen She Ru.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    316.9129943847656,
+    564.0739135742188,
+    330.8940124511719
+   ]
+  ],
+  "en": "Attacks the character makes have the Impaling quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    329.9129943847656,
+    577.3729858398438,
+    343.8940124511719
+   ]
+  ],
+  "en": "Attacks the character makes have the Splitting (2) quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    342.9129943847656,
+    563.2158813476562,
+    356.8940124511719
+   ]
+  ],
+  "en": "Attacks the character makes gain Crushing (2) quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    368.3919982910156,
+    548.8753662109375,
+    382.3840026855469
+   ]
+  ],
+  "en": "The Seven Hundred and Fifty Offensive Positions",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    381.9129943847656,
+    370.8005065917969,
+    395.8940124511719
+   ],
+   [
+    315.0242004394531,
+    394.9129943847656,
+    483.9275817871094,
+    408.8940124511719
+   ],
+   [
+    315.15618896484375,
+    407.9129943847656,
+    373.5988464355469,
+    421.8940124511719
+   ],
+   [
+    315.10888671875,
+    420.9129943847656,
+    578.3724365234375,
+    434.8940124511719
+   ],
+   [
+    315.14520263671875,
+    433.9129943847656,
+    578.3673095703125,
+    447.8940124511719
+   ],
+   [
+    315.4664001464844,
+    446.9129943847656,
+    434.1047668457031,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Type:** Passive **Requires:** Shehai Shen She Ru (Novice) **Cost:** 100 XP **Effect:** The sword-singer treats all attack tests made with Shehai Shen She Ru that ties against a defender as having scored an additional degree of success.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    472.3919982910156,
+    516.724853515625,
+    486.3840026855469
+   ]
+  ],
+  "en": "The Eighteen Hundred Defensive Positions",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    485.9129943847656,
+    370.8005065917969,
+    499.8940124511719
+   ],
+   [
+    315.0242004394531,
+    498.9129943847656,
+    483.9275817871094,
+    512.8939819335938
+   ],
+   [
+    315.15618896484375,
+    511.9129943847656,
+    373.5988464355469,
+    525.8939819335938
+   ],
+   [
+    315.10888671875,
+    524.9130249023438,
+    578.4036865234375,
+    538.8939819335938
+   ],
+   [
+    315.14520263671875,
+    537.9130249023438,
+    578.7844848632812,
+    551.8939819335938
+   ],
+   [
+    315.2991943359375,
+    550.9130249023438,
+    413.48968505859375,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Type:** Passive **Requires:** Shehai Shen She Ru (Novice) **Cost:** 100 XP **Effect:** The sword-singer treats all defense tests made with Shehai Shen She Ru that ties against an attacker as if the opponent failed their test instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    576.3920288085938,
+    478.5084228515625,
+    590.3839721679688
+   ]
+  ],
+  "en": "The Nearly Nine Thousand Moves",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    589.9130249023438,
+    370.8005065917969,
+    603.8939819335938
+   ],
+   [
+    315.0242004394531,
+    602.9130249023438,
+    500.6475524902344,
+    616.8939819335938
+   ],
+   [
+    315.15618896484375,
+    615.9130249023438,
+    373.5988464355469,
+    629.8939819335938
+   ],
+   [
+    315.10888671875,
+    628.9130249023438,
+    578.25439453125,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    578.6976318359375,
+    655.8939819335938
+   ],
+   [
+    314.5852966308594,
+    654.9130249023438,
+    474.5782470703125,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Type:** Passive **Requires:** Shehai Shen She Ru (Apprentice) **Cost:** 200 XP **Effect:** Once per round, if the character fails an attack or defense test made with Shehai Shen She Ru, they may reroll the test (but they must accept the new result).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ }
+]

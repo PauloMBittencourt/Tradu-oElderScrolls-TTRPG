@@ -1,0 +1,682 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    65.93599700927734,
+    128.35240173339844,
+    84.2239990234375
+   ]
+  ],
+  "en": "Casting Spells",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    82.91300201416016,
+    299.68450927734375,
+    96.89399719238281
+   ],
+   [
+    36.543399810791016,
+    95.91300201416016,
+    227.0391387939453,
+    109.89399719238281
+   ]
+  ],
+  "en": "In structured time, characters use the Cast Magic action to cast spells. Follow these steps to resolve spellcasts:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    121.39199829101562,
+    229.06723022460938,
+    135.38400268554688
+   ]
+  ],
+  "en": "Step 1: Caster Declares Spell and Targets",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    134.91299438476562,
+    299.89666748046875,
+    148.8939971923828
+   ],
+   [
+    36.24530029296875,
+    147.91299438476562,
+    301.47845458984375,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    299.5730895996094,
+    174.8939971923828
+   ],
+   [
+    36.45539855957031,
+    173.91299438476562,
+    134.58641052246094,
+    187.8939971923828
+   ]
+  ],
+  "en": "First the caster must choose a spell to cast from among those they know. If the spell has a target (or targets) other than themself, they must choose them now provided they satisfy the spell conditions (range, etc).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    199.39199829101562,
+    128.86721801757812,
+    213.38400268554688
+   ]
+  ],
+  "en": "Step 2: Casting Test",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    212.91299438476562,
+    299.16339111328125,
+    226.8939971923828
+   ],
+   [
+    36.543399810791016,
+    225.91299438476562,
+    301.5390625,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.8307800292969,
+    252.8939971923828
+   ],
+   [
+    36.277198791503906,
+    251.91299438476562,
+    299.8283386230469,
+    265.8940124511719
+   ],
+   [
+    35.84489822387695,
+    264.9129943847656,
+    299.2696533203125,
+    278.8940124511719
+   ],
+   [
+    36.277198791503906,
+    277.9129943847656,
+    299.3141784667969,
+    291.8940124511719
+   ],
+   [
+    36.45539855957031,
+    290.9129943847656,
+    299.53070068359375,
+    304.8940124511719
+   ],
+   [
+    35.84489822387695,
+    303.9129943847656,
+    299.7250671386719,
+    317.8940124511719
+   ],
+   [
+    36.543399810791016,
+    316.9129943847656,
+    134.68429565429688,
+    330.8940124511719
+   ]
+  ],
+  "en": "The caster makes a skill test with the skill corresponding to the school of the spell (the Destruction skill for Destruction spells, and so forth). This test suffers a -10 penalty for each point by which the spell level exceeds the character’s {Spellcasting} {Level} with that spell. Their Spellcasting Level is determined by taking the spell’s school skill level and adding one. If the character is untrained in that school’s skill, the Spellcasting Level in that school is considered zero, and they cannot cast spells from that school.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    343.1109924316406,
+    119.10391235351562,
+    356.3219909667969
+   ],
+   [
+    35.93619918823242,
+    355.9129943847656,
+    298.9538269042969,
+    369.8940124511719
+   ],
+   [
+    36.45539855957031,
+    368.9129943847656,
+    299.58087158203125,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.33197021484375,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    284.18084716796875,
+    408.8940124511719
+   ]
+  ],
+  "en": "**Spell Components** If the character cannot speak they suffer a -20 penalty to the casting test. They suffer an additional -20 penalty to the test if they do not have two free hands, either because they are holding items or because their movement is restricted in some way.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    420.3919982910156,
+    153.55120849609375,
+    434.3840026855469
+   ]
+  ],
+  "en": "Step 3: Resolve the Spell",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    433.9129943847656,
+    299.464599609375,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.7863464355469,
+    460.8940124511719
+   ],
+   [
+    36.493900299072266,
+    459.9129943847656,
+    215.27685546875,
+    473.8940124511719
+   ]
+  ],
+  "en": "Pass or fail, the caster reduces their magicka by the listed cost of the spell. If this would reduce the character’s magicka to below zero, then the spell is not successfully cast.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    485.9129943847656,
+    299.36993408203125,
+    499.8940124511719
+   ],
+   [
+    36.0077018737793,
+    498.9129943847656,
+    299.27923583984375,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.084716796875,
+    525.8939819335938
+   ]
+  ],
+  "en": "If the caster passed the test, resolve the effects of the spell as written. If the character is casting a multi-part spell, then resolve each part of the spell simultaneously (meaning that none of the",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.25628662109375,
+    56.913002014160156,
+    547.7710571289062,
+    70.89399719238281
+   ],
+   [
+    314.55120849609375,
+    70.11100006103516,
+    372.34521484375,
+    83.3219985961914
+   ],
+   [
+    315.14520263671875,
+    82.91300201416016,
+    578.4024047851562,
+    96.89399719238281
+   ],
+   [
+    315.2221984863281,
+    95.91300201416016,
+    578.1326904296875,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    357.9263916015625,
+    122.89399719238281
+   ]
+  ],
+  "en": "parts benefit from the effects of any of the other parts). **Attack Spells** Spells with the attack attribute count as attacks. They are resolved as appropriate for an attack of that type (either ranged or melee):",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    121.91300201416016,
+    577.2928466796875,
+    135.8939971923828
+   ],
+   [
+    334.30029296875,
+    134.91299438476562,
+    574.8230590820312,
+    148.8939971923828
+   ]
+  ],
+  "en": "The casting test for the spell is also the attack test, and the caster’s degrees of success are compared to the defender’s.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    147.91299438476562,
+    578.3407592773438,
+    161.8939971923828
+   ],
+   [
+    334.089111328125,
+    160.91299438476562,
+    480.20001220703125,
+    174.8939971923828
+   ]
+  ],
+  "en": "Spell casting tests **can** suffer from circumstantial modifiers that the GM rules are appropriate.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    530.4690551757812,
+    187.8939971923828
+   ]
+  ],
+  "en": "Spells **cannot** gain or benefit from advantages.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    577.9835815429688,
+    200.8939971923828
+   ]
+  ],
+  "en": "Spells **cannot** be parried or countered, only blocked/evaded.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    578.2669677734375,
+    213.8939971923828
+   ],
+   [
+    334.3113098144531,
+    212.91299438476562,
+    578.6544189453125,
+    226.8939971923828
+   ],
+   [
+    334.0671081542969,
+    225.91299438476562,
+    578.80029296875,
+    239.8939971923828
+   ],
+   [
+    334.1221008300781,
+    238.91299438476562,
+    383.4241027832031,
+    252.8939971923828
+   ]
+  ],
+  "en": "Critical successes cause damaging spells to deal maximum damage. Non-damaging spells double their Magicka cost reduction from Spell Restraint (still subject to the 1 cost minimum).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    251.91299438476562,
+    577.7150268554688,
+    265.8940124511719
+   ]
+  ],
+  "en": "Spells **cannot** benefit from the use of Stamina Point abilities.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    575.0970458984375,
+    278.8940124511719
+   ]
+  ],
+  "en": "Spells with the AoE attribute are resolved as AoE attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    291.1109924316406,
+    381.10888671875,
+    304.3219909667969
+   ],
+   [
+    315.0902099609375,
+    303.9129943847656,
+    578.7628173828125,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    579.1906127929688,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.2066650390625,
+    343.8940124511719
+   ],
+   [
+    315.4554138183594,
+    342.9129943847656,
+    578.12158203125,
+    356.8940124511719
+   ],
+   [
+    315.2771911621094,
+    355.9129943847656,
+    383.34521484375,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Spell Restraint** On a successful spellcast, a mage can use their will to limit excessive use of magicka. This is known as {Spell Restraint} or restrained spellcasting. A character can choose to reduce the cost of a successfully cast spell by their Willpower bonus to a minimum of 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    381.9129943847656,
+    578.685302734375,
+    395.8940124511719
+   ],
+   [
+    315.0076904296875,
+    394.9129943847656,
+    578.3959350585938,
+    408.8940124511719
+   ],
+   [
+    315.0902099609375,
+    407.9129943847656,
+    578.2798461914062,
+    421.8940124511719
+   ],
+   [
+    315.4554138183594,
+    420.9129943847656,
+    577.9320068359375,
+    434.8940124511719
+   ],
+   [
+    315.54339599609375,
+    433.9129943847656,
+    404.00543212890625,
+    447.8940124511719
+   ]
+  ],
+  "en": "While typically this is desirable, sometimes not holding back with a spell can have extra benefits. Some spells have the {Overload} attribute, which will state certain extra effects the character can benefit from if they choose not to restrain the spell when casting it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    460.1109924316406,
+    394.26373291015625,
+    473.3219909667969
+   ],
+   [
+    314.9361877441406,
+    472.9129943847656,
+    578.8580322265625,
+    486.8940124511719
+   ],
+   [
+    315.0076904296875,
+    485.9129943847656,
+    578.3018798828125,
+    499.8940124511719
+   ],
+   [
+    315.54339599609375,
+    498.9129943847656,
+    578.54248046875,
+    512.8939819335938
+   ],
+   [
+    315.54339599609375,
+    511.9129943847656,
+    577.9476928710938,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    578.7735595703125,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    578.3945922851562,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    579.130615234375,
+    564.8939819335938
+   ],
+   [
+    315.54339599609375,
+    563.9130249023438,
+    577.5628662109375,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Magical Backfires** If a character critically fails when casting a spell, or fails normally when casting either an unconventional spell **or** any spell with a spell level above their Spellcasting Level in the corresponding school, then they suffer a Magical Backfire. A Magical Backfire is an uncontrolled, and often harmful, consequence of incorrectly manipulating unfamiliar magic. Find the table corresponding to the backfired spell’s school in the Magical Mishaps (page 156) section, roll a d4, and add the spell level to the result of the roll.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0242004394531,
+    590.1110229492188,
+    463.24810791015625,
+    603.322021484375
+   ],
+   [
+    315.1122131347656,
+    602.9130249023438,
+    580.7021484375,
+    616.8939819335938
+   ],
+   [
+    315.2991943359375,
+    615.9130249023438,
+    578.7184448242188,
+    629.8939819335938
+   ],
+   [
+    315.2771911621094,
+    628.9130249023438,
+    578.7747192382812,
+    642.8939819335938
+   ],
+   [
+    315.54339599609375,
+    641.9130249023438,
+    577.7752075195312,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Resolving Opposing Spell Effects** Certain spell effects can be seen as opposing (Frenzy and Calm, for instance), which can bring some confusion if a target struck by one is then hit by the other. Resolve all such instances by simply assuming that the newer spell effect overrides the old one.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9328918457031,
+    668.1110229492188,
+    578.0254516601562,
+    681.322021484375
+   ],
+   [
+    315.3222961425781,
+    681.1110229492188,
+    578.168701171875,
+    694.322021484375
+   ],
+   [
+    315.5213928222656,
+    694.1110229492188,
+    433.68218994140625,
+    707.322021484375
+   ]
+  ],
+  "en": "**Unless otherwise specified, spell effects do not stack with themselves (multiple fortify spells do not stack on top of one another, for example).**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

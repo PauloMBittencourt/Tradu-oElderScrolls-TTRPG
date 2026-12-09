@@ -1,0 +1,86 @@
+@@ 1 celula
+**Spell Level**
+
+@@ 2 celula
+**Name**
+
+@@ 3 celula
+Novice
+
+@@ 4 celula
+Apprentice
+
+@@ 5 celula
+Journeyman
+
+@@ 6 celula
+Adept
+
+@@ 7 celula
+Expert
+
+@@ 8 celula
+Master
+
+@@ 9 celula
+Grandmaster
+
+@@ 10 titulo
+Conventional Spells
+
+@@ 11 par
+Conventional spells are “tried and true” spells that fall clearly within a single school and produce only a single effect. They are spells that have been refined over generations by the mages of Tamriel: simple, elegant incantations and patterns that produce reliable effects. This section contains rules for using conventional spells and a full list of them.
+
+@@ 12 titulo
+Spell Profiles
+
+@@ 13 par
+Each conventional spell profile listed here includes the following: the name of the spell, its school, its spell level(s)/strength, corresponding magicka costs, spell attributes, and rules for resolving the spell. The Spell Strength of a spell is simply a variable that is used to quantify the strength of the spell in its rules entry, and that is based on the spell level.
+
+@@ 14 centro
+**Spell Levels/Names**
+
+@@ 15 par
+**Unless otherwise specified, spell effects do not stack with themselves.**
+
+@@ 16 titulo
+Spell Attributes
+
+@@ 17 par
+Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The rules for spell attributes apply to all types of spells but are included in this section for convenience:
+
+@@ 18 item
+**Attack:** Using this effect is considered an Attack for the purposes of determining Attacks per round.
+
+@@ 19 item
+**Instant:** This spell can be cast using a Secondary Action, permitting the caster to either cast the spell on their Turn or as a Reaction outside of their Turn.
+
+@@ 20 item
+**Upkeep:** The caster can, as a Free Action, refresh the effect (including any required tests or rolls, not including the casting test, using the original target(s)) and duration of this spell when it ends by paying the original cost that they paid for the spell as long as the requirements for the spell (like range) are still met.
+
+@@ 21 par
+If the spell has no listed duration, then treat the effect as having a 1 round duration for the purposes of upkeep. Additionally, spells with no listed duration cannot be if they have cast a different spell since the original cast of the upkept spell. If a spell has the Attack attribute, then upkeeping the spell counts toward the maximum attacks per round limit.
+
+@@ 22 item
+**Overload:** The caster benefits from an extra effect (as specified) if not restraining this spell.
+
+@@ 23 item
+**Reinforce:** By default, spells with the Reinforce attribute have no extra effects. When a character takes the Mage Guard and the Arcane Defender (page 83) talents, they benefit from a bonus to the spell effect if not restraining the spell.
+
+@@ 24 item
+**Ranged (range):** Spell can affect a target within the listed range.
+
+@@ 25 item
+**Melee (range):** Spell counts as melee with the listed range. Does not provoke attacks of opportunity.
+
+@@ 26 item
+**AoE (range, form):** This spell counts as a ranged, area of effect of the given form/radius. Pulse form AoEs affect the caster.
+
+@@ 27 item
+**Direct:** This spell has a target or targets but is not an attack and cannot be defended against by normal means.
+
+@@ 28 item
+**Mindlock (X):** Reduces the caster’s max AP by X to a minimum of zero.
+
+@@ 29 item
+**[Variation]:** This spell has multiple variations, each corresponding to one of the listed items. Each variation is its own spell that must be learned separately.

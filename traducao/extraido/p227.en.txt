@@ -1,0 +1,65 @@
+@@ 1 titulo
+Beast Within
+
+@@ 2 par
+*“You have given in to the beast who lurks within, seeing it more as a blessing than a curse. This pleases Hircine.”* **Must be a Lycanthrope Costs 750 XP if you’ve been taken under an experienced lycanthrope’s wing, otherwise 1000 XP**
+
+@@ 3 par
+Lycanthropes who take this elite advance immediately gain the following benefits:
+
+@@ 4 item
++10 to Wp tests related to transforming into and out of beast form
+
+@@ 5 item
+Savage trait in beast form
+
+@@ 6 item
+Increase Bestial Intinct Skill by 1
+
+@@ 7 par
+Depending on the character’s lycanthropy strain, they also gain one of the following:
+
+@@ 8 item
+Werewolf: Unnatural Senses (Smell, 3) in normal form, and Unnatural Senses (Smell, 6) in beast form
+
+@@ 9 item
+Wereboar: Tough (3) in both forms
+
+@@ 10 item
+Werebear: Vicious (SB + 2) in both forms
+
+@@ 11 titulo
+Talents
+
+@@ 12 par
+Lycanthropes who take the Beast Within Elite Advance have access to purchase the talents in this section.
+
+@@ 13 titulo
+Gorging Feast
+
+@@ 14 par
+*“Do not allow a single morsel of flesh to go wasted on your kills. Strip the flesh off of their tendons and crack their bones for the marrow!”* **Journeyman (Endurance)** When the lycanthrope feeds, they double the HP gained.
+
+@@ 15 titulo
+As Sharp as My Spear
+
+@@ 16 par
+*“Your master is pleased, I grant you this boon to aid you in your hunt. Your claws are now as sharp as the edge of my spear. Let all who would stand before you feel their edge.”* **Adept (Strength, Agility)** The lycanthrope’s claws gain the Exploit Weakness and Magic Qualities.
+
+@@ 17 titulo
+Thrill of the Chase
+
+@@ 18 par
+*“Run them down, flood them out, and strike them true. Swift must be the kill, so we show our honor to the prey.”* **Adept (Strength, Agility)** Once per round, the lycanthrope can use the Dash action for no AP cost to move toward an enemy.
+
+@@ 19 titulo
+One with the Beast
+
+@@ 20 par
+*“Embrace the beast within you. Work with it, not against it, and gain control over your bestial counterpart!”* **Expert (Willpower)** The lycanthrope gains a +10 bonus to tests associated with transformation into and out of their beast form. Additionally, they can test Wp as normal with a -10 penalty to resist going feral when forced into their beast form during the full moon.
+
+@@ 21 titulo
+Hide of the Boar
+
+@@ 22 par
+*“Walk with my blessing, beast. Show your prey how meaningless their attempts at fighting back truly are.”* **Adept (Any) Must be a Wereboar** The lycanthrope can reroll tests made to resist magic once per test while in both forms. They must use the new result. Additionally, they gain the Thick Skull trait in beast form and increase their Bestial Instinct by 1 skill rank.

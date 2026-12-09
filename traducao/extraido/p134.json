@@ -1,0 +1,1056 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    60.94170379638672,
+    112.25988006591797,
+    84.84169006347656,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Level:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    63.2849006652832,
+    127.86412811279297,
+    84.74491119384766,
+    139.87413024902344
+   ]
+  ],
+  "en": "**Cost:**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    43.664100646972656,
+    143.11399841308594,
+    84.63410949707031,
+    155.12400817871094
+   ]
+  ],
+  "en": "**[Spell Str]**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    57.31050109863281,
+    281.2599182128906,
+    141.72950744628906,
+    293.2698974609375
+   ]
+  ],
+  "en": "**Summoned Creature**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    168.1024932861328,
+    281.2599182128906,
+    189.40249633789062,
+    293.2698974609375
+   ]
+  ],
+  "en": "**Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    201.33859252929688,
+    281.2599182128906,
+    220.19859313964844,
+    293.2698974609375
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    233.60980224609375,
+    281.2599182128906,
+    290.76983642578125,
+    293.2698974609375
+   ]
+  ],
+  "en": "**Spell Strength**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.96260070800781,
+    296.32977294921875,
+    98.27261352539062,
+    309.039794921875
+   ]
+  ],
+  "en": "Flesh Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.96260070800781,
+    311.5796813964844,
+    133.22161865234375,
+    324.2897033691406
+   ]
+  ],
+  "en": "Hulking Flesh Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    336.31048583984375,
+    112.25988006591797,
+    420.7295227050781,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Summoned Creature**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    447.1025085449219,
+    112.25988006591797,
+    468.4025573730469,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    480.3385925292969,
+    112.25988006591797,
+    499.1986083984375,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    512.6098022460938,
+    112.25988006591797,
+    569.7698364257812,
+    124.2698745727539
+   ]
+  ],
+  "en": "**Spell Strength**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0747985839844,
+    127.68412780761719,
+    350.3348083496094,
+    140.3941192626953
+   ]
+  ],
+  "en": "Daedrat",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.1860046386719,
+    142.9340057373047,
+    345.0560302734375,
+    155.6439971923828
+   ]
+  ],
+  "en": "Scamp",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.07489013671875,
+    158.1840057373047,
+    350.8948974609375,
+    170.8939971923828
+   ]
+  ],
+  "en": "Banekin",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.9627990722656,
+    173.4338836669922,
+    366.4427795410156,
+    186.1438751220703
+   ]
+  ],
+  "en": "Hell Hound",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0255126953125,
+    188.6838836669922,
+    357.21551513671875,
+    201.3938751220703
+   ]
+  ],
+  "en": "Clannfear",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.962890625,
+    203.93382263183594,
+    380.8019104003906,
+    216.64381408691406
+   ]
+  ],
+  "en": "Flame Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.962890625,
+    219.18382263183594,
+    348.8328857421875,
+    231.89381408691406
+   ]
+  ],
+  "en": "Hunger",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0751953125,
+    234.43357849121094,
+    379.545166015625,
+    247.14356994628906
+   ]
+  ],
+  "en": "Dremora Churl",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0751953125,
+    249.68357849121094,
+    381.315185546875,
+    262.3935852050781
+   ]
+  ],
+  "en": "Dremora Caitiff",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 22
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.9631042480469,
+    264.9335021972656,
+    376.7021484375,
+    277.6435241699219
+   ]
+  ],
+  "en": "Frost Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 23
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0060119628906,
+    280.1834716796875,
+    345.11602783203125,
+    292.89349365234375
+   ]
+  ],
+  "en": "Ogrim",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 24
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.1864013671875,
+    295.4333801269531,
+    374.53643798828125,
+    308.1434020996094
+   ]
+  ],
+  "en": "Spider Daedra",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 25
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.1864013671875,
+    310.68328857421875,
+    381.25543212890625,
+    323.393310546875
+   ]
+  ],
+  "en": "Storm Atronach",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 26
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0752868652344,
+    325.9331970214844,
+    404.2642822265625,
+    338.6432189941406
+   ]
+  ],
+  "en": "Dremora Kynmarcher",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 27
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.4790954589844,
+    341.1830749511719,
+    350.3791198730469,
+    353.8930969238281
+   ]
+  ],
+  "en": "Auroran",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 28
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.2887878417969,
+    356.4329833984375,
+    383.3587951660156,
+    369.14300537109375
+   ]
+  ],
+  "en": "Winged Twilight",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 29
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.4790954589844,
+    371.6828918457031,
+    403.4781494140625,
+    384.3929138183594
+   ]
+  ],
+  "en": "Aureal (Golden Saint)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 30
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.9773864746094,
+    386.93280029296875,
+    411.2964172363281,
+    399.642822265625
+   ]
+  ],
+  "en": "Mazken (Dark Seducer)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 31
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.7838134765625,
+    402.18280029296875,
+    343.75384521484375,
+    414.892822265625
+   ]
+  ],
+  "en": "Xivilai",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 32
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0752868652344,
+    417.43267822265625,
+    375.18426513671875,
+    430.1427001953125
+   ]
+  ],
+  "en": "Dremora Lord",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 33
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    319.0752868652344,
+    432.6825866699219,
+    356.2452697753906,
+    445.3926086425781
+   ]
+  ],
+  "en": "Daedroth",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 34
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    56.391998291015625,
+    110.5072021484375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Sunder Binding",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 35
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    69.91300201416016,
+    293.4648742675781,
+    83.71800231933594
+   ],
+   [
+    36.11220169067383,
+    82.91300201416016,
+    169.59609985351562,
+    96.71800231933594
+   ],
+   [
+    36.068199157714844,
+    96.11100006103516,
+    252.9530029296875,
+    109.3219985961914
+   ]
+  ],
+  "en": "*The caster focus their will and attempts to sunder the binding of a conjured creature within sight.* **Direct, Sunder Binding is also a Mysticism spell**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    160.91299438476562,
+    299.28900146484375,
+    174.8939971923828
+   ],
+   [
+    36.145198822021484,
+    173.91299438476562,
+    299.77105712890625,
+    187.8939971923828
+   ],
+   [
+    35.832801818847656,
+    186.91299438476562,
+    299.2057189941406,
+    200.8939971923828
+   ],
+   [
+    36.25630187988281,
+    199.91299438476562,
+    152.15121459960938,
+    213.8939971923828
+   ]
+  ],
+  "en": "The caster of this spell picks a target within 50m that has the Summoned trait. Target must make an opposed Willpower Test vs the caster with a [Spell Str] modifier or be sent back to the place from whence it came.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    225.39199829101562,
+    130.4980010986328,
+    239.38400268554688
+   ]
+  ],
+  "en": "Summon Construct",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 38
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.343299865722656,
+    238.91299438476562,
+    299.0782470703125,
+    252.71800231933594
+   ],
+   [
+    36.13090133666992,
+    251.91299438476562,
+    161.61891174316406,
+    265.7179870605469
+   ],
+   [
+    35.932899475097656,
+    265.1109924316406,
+    193.33074951171875,
+    278.3219909667969
+   ]
+  ],
+  "en": "*Conjures a Construct from the realms of Oblivion and binds it to the will of the caster for a time.* **Upkeep, Mindlock (Spell Strength)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    329.9129943847656,
+    299.1441955566406,
+    343.8940124511719
+   ],
+   [
+    36.0077018737793,
+    342.9129943847656,
+    299.4472351074219,
+    356.8940124511719
+   ],
+   [
+    36.277198791503906,
+    355.9129943847656,
+    299.2566223144531,
+    369.8940124511719
+   ],
+   [
+    35.9031982421875,
+    368.9129943847656,
+    299.3942565917969,
+    382.8940124511719
+   ],
+   [
+    36.11220169067383,
+    381.9129943847656,
+    301.4551696777344,
+    395.8940124511719
+   ],
+   [
+    35.93619918823242,
+    394.9129943847656,
+    299.16412353515625,
+    408.8940124511719
+   ],
+   [
+    36.45539855957031,
+    407.9129943847656,
+    299.2462158203125,
+    421.8940124511719
+   ],
+   [
+    36.18920135498047,
+    420.9129943847656,
+    299.18438720703125,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    161.29112243652344,
+    447.8940124511719
+   ]
+  ],
+  "en": "Summons a construct with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Construct must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Construct gains the Bound trait and persists for **one round**. If the Construct wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Construct can test Willpower at the end of each round to maintain itself in Mundus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    459.9129943847656,
+    299.46697998046875,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    301.63861083984375,
+    486.8940124511719
+   ],
+   [
+    36.466400146484375,
+    485.9129943847656,
+    299.78656005859375,
+    499.8940124511719
+   ],
+   [
+    36.45539855957031,
+    498.9129943847656,
+    299.3857421875,
+    512.8939819335938
+   ],
+   [
+    36.26729965209961,
+    511.9129943847656,
+    299.4633483886719,
+    525.8939819335938
+   ],
+   [
+    36.222198486328125,
+    524.9130249023438,
+    167.9471893310547,
+    538.8939819335938
+   ]
+  ],
+  "en": "Keeping the Construct in line imposes [Spell Str] Mindlock on the caster. Roll initiative for the Construct when it’s summoned, as it acts on its own Turn. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and returns to their plane of origin.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    550.9130249023438,
+    300.1236572265625,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    299.1980895996094,
+    577.8939819335938
+   ],
+   [
+    35.74039840698242,
+    576.9130249023438,
+    301.2588195800781,
+    590.8939819335938
+   ]
+  ],
+  "en": "If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait. If the Spell is Upkept, summoned creatures do not retest their Willpower test.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 42
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    602.9130249023438,
+    299.1109619140625,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    102.44110107421875,
+    629.8939819335938
+   ]
+  ],
+  "en": "For each time the spell is purchased, pick one spell profile from the table above.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 43
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    396.59918212890625,
+    70.38400268554688
+   ]
+  ],
+  "en": "Summon Daedra",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 44
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.3432922363281,
+    69.91300201416016,
+    577.91552734375,
+    83.71800231933594
+   ],
+   [
+    315.05389404296875,
+    82.91300201416016,
+    425.63690185546875,
+    96.71800231933594
+   ],
+   [
+    314.9328918457031,
+    96.11100006103516,
+    472.330810546875,
+    109.3219985961914
+   ]
+  ],
+  "en": "*Conjures a Daedra from the realms of Oblivion and binds it to the will of the caster for a time.* **Upkeep, Mindlock (Spell Strength)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 45
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14569091796875,
+    446.9132080078125,
+    578.2119140625,
+    460.89422607421875
+   ],
+   [
+    315.0082092285156,
+    459.9132080078125,
+    578.44775390625,
+    473.89422607421875
+   ],
+   [
+    315.2777099609375,
+    472.9132080078125,
+    578.2817993164062,
+    486.89422607421875
+   ],
+   [
+    314.9036865234375,
+    485.9132080078125,
+    578.394775390625,
+    499.89422607421875
+   ],
+   [
+    314.9036865234375,
+    498.9132080078125,
+    578.6016235351562,
+    512.8942260742188
+   ],
+   [
+    315.24468994140625,
+    511.9132385253906,
+    578.6819458007812,
+    525.8942260742188
+   ],
+   [
+    315.4668884277344,
+    524.9132690429688,
+    578.28466796875,
+    538.8942260742188
+   ],
+   [
+    314.9036865234375,
+    537.9132080078125,
+    578.3508911132812,
+    551.8941650390625
+   ],
+   [
+    315.24468994140625,
+    550.9132080078125,
+    387.9425964355469,
+    564.8941650390625
+   ]
+  ],
+  "en": "Summons a Daedra with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Daedra must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Daedra gains the Bound trait and persists for **one round**. If the Daedra wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Daedra can test Willpower at the end of each round to maintain itself in Mundus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 46
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9256896972656,
+    576.9132080078125,
+    578.42724609375,
+    590.8941650390625
+   ],
+   [
+    315.24468994140625,
+    589.9132080078125,
+    580.4977416992188,
+    603.8941650390625
+   ],
+   [
+    315.4668884277344,
+    602.9132080078125,
+    578.7870483398438,
+    616.8941650390625
+   ],
+   [
+    315.4559020996094,
+    615.9132080078125,
+    578.3875732421875,
+    629.8941650390625
+   ],
+   [
+    315.2677917480469,
+    628.9132080078125,
+    578.4638061523438,
+    642.8941650390625
+   ],
+   [
+    315.2226867675781,
+    641.9132080078125,
+    446.94775390625,
+    655.8941650390625
+   ]
+  ],
+  "en": "Keeping the Daedra in line imposes [Spell Str] Mindlock on the caster. Roll initiative for the Daedra when it’s summoned, as it acts on its own Turn. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and returns to their plane of origin.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 47
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.93670654296875,
+    667.9132080078125,
+    579.1240844726562,
+    681.8941650390625
+   ],
+   [
+    315.24468994140625,
+    680.9132080078125,
+    578.19873046875,
+    694.8941650390625
+   ],
+   [
+    314.74090576171875,
+    693.9132080078125,
+    577.534423828125,
+    707.8941650390625
+   ],
+   [
+    314.9256896972656,
+    706.9132080078125,
+    578.111328125,
+    720.8941650390625
+   ],
+   [
+    315.24468994140625,
+    719.9132080078125,
+    381.4416198730469,
+    733.8941650390625
+   ]
+  ],
+  "en": "If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait. If the Spell is Upkept, summoned creatures do not retest their Willpower test. For each time the spell is purchased, pick one spell profile from the table above.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 48
+ }
+]

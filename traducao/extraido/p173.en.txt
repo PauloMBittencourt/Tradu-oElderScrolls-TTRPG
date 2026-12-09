@@ -1,0 +1,602 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Dam**
+
+@@ 3 celula
+**H**
+
+@@ 4 celula
+**Reach**
+
+@@ 5 celula
+**Qualities**
+
+@@ 6 celula
+**ENC**
+
+@@ 7 celula
+**Price**
+
+@@ 8 celula
+Great Sword
+
+@@ 9 celula
+1d12
+
+@@ 10 celula
+2H
+
+@@ 11 celula
+3m
+
+@@ 12 celula
+**Slashing**
+
+@@ 13 celula
+, Concussive
+
+@@ 14 celula
+Longsword
+
+@@ 15 celula
+1d8 (1d10)
+
+@@ 16 celula
+1.5H
+
+@@ 17 celula
+2m
+
+@@ 18 celula
+**Slashing**
+
+@@ 19 celula
+Broadsword
+
+@@ 20 celula
+1d8
+
+@@ 21 celula
+1H
+
+@@ 22 celula
+2m
+
+@@ 23 celula
+**Slashing**
+
+@@ 24 celula
+Sabre
+
+@@ 25 celula
+1d8
+
+@@ 26 celula
+1H
+
+@@ 27 celula
+2m
+
+@@ 28 celula
+**Slashing**
+
+@@ 29 celula
+, Dueling Weapon
+
+@@ 30 celula
+Scimitar
+
+@@ 31 celula
+1d8
+
+@@ 32 celula
+1H
+
+@@ 33 celula
+2m
+
+@@ 34 celula
+**Slashing**
+
+@@ 35 celula
+, Concussive, Unwieldy
+
+@@ 36 celula
+Shortsword
+
+@@ 37 celula
+1d6
+
+@@ 38 celula
+1H
+
+@@ 39 celula
+1m
+
+@@ 40 celula
+**Slashing**
+
+@@ 41 celula
+, Exploit Weakness
+
+@@ 42 celula
+Rapier
+
+@@ 43 celula
+1d6
+
+@@ 44 celula
+1H
+
+@@ 45 celula
+2m
+
+@@ 46 celula
+**Slashing**
+
+@@ 47 celula
+, Dueling Weapon, Exploit Weakness
+
+@@ 48 celula
+Dagger
+
+@@ 49 celula
+1d4
+
+@@ 50 celula
+1H
+
+@@ 51 celula
+1m
+
+@@ 52 celula
+**Slashing**
+
+@@ 53 celula
+, Exploit Weakness, Thrown (5/10/15), Small
+
+@@ 54 celula
+Great Axe
+
+@@ 55 celula
+1d12
+
+@@ 56 celula
+2H
+
+@@ 57 celula
+3m
+
+@@ 58 celula
+**Splitting**
+
+@@ 59 celula
+, Unwieldy, Shield Splitter, Concussive
+
+@@ 60 celula
+Battle Axe
+
+@@ 61 celula
+1d8 (1d10)
+
+@@ 62 celula
+1.5H
+
+@@ 63 celula
+2m
+
+@@ 64 celula
+**Splitting**
+
+@@ 65 celula
+, Unwieldy
+
+@@ 66 celula
+War Axe
+
+@@ 67 celula
+1d8
+
+@@ 68 celula
+1H
+
+@@ 69 celula
+2m
+
+@@ 70 celula
+**Splitting**
+
+@@ 71 celula
+, Unwieldy
+
+@@ 72 celula
+Hand Axe
+
+@@ 73 celula
+1d6
+
+@@ 74 celula
+1H
+
+@@ 75 celula
+1m
+
+@@ 76 celula
+**Splitting**
+
+@@ 77 celula
+, Thrown (5/10/15), Small
+
+@@ 78 celula
+Great Flail
+
+@@ 79 celula
+1d12
+
+@@ 80 celula
+2H
+
+@@ 81 celula
+3m
+
+@@ 82 celula
+**Crushing**
+
+@@ 83 celula
+, Flail, Shield Splitter, Concussive
+
+@@ 84 celula
+Maul
+
+@@ 85 celula
+1d12
+
+@@ 86 celula
+2H
+
+@@ 87 celula
+2m
+
+@@ 88 celula
+**Crushing**
+
+@@ 89 celula
+, Unwieldy, Shield Splitter, Concussive
+
+@@ 90 celula
+Warhammer
+
+@@ 91 celula
+1d8 (1d10)
+
+@@ 92 celula
+1.5H
+
+@@ 93 celula
+2m
+
+@@ 94 celula
+**Crushing**
+
+@@ 95 celula
+, Unwieldy
+
+@@ 96 celula
+Mace
+
+@@ 97 celula
+1d8
+
+@@ 98 celula
+1H
+
+@@ 99 celula
+2m
+
+@@ 100 celula
+**Crushing**
+
+@@ 101 celula
+, Unwieldy
+
+@@ 102 celula
+Flail
+
+@@ 103 celula
+1d8
+
+@@ 104 celula
+1H
+
+@@ 105 celula
+2m
+
+@@ 106 celula
+**Crushing**
+
+@@ 107 celula
+, Flail
+
+@@ 108 celula
+Halberd
+
+@@ 109 celula
+1d12
+
+@@ 110 celula
+2H
+
+@@ 111 celula
+2-3m
+
+@@ 112 celula
+**Splitting**
+
+@@ 113 celula
+, Impaling, Unwieldy
+
+@@ 114 celula
+Pike
+
+@@ 115 celula
+1d12
+
+@@ 116 celula
+2H
+
+@@ 117 celula
+2-4m
+
+@@ 118 celula
+Impaling, Unwieldy
+
+@@ 119 celula
+Lance
+
+@@ 120 celula
+1d12
+
+@@ 121 celula
+1H
+
+@@ 122 celula
+2-3m
+
+@@ 123 celula
+**Splitting, Crushing (3)**
+
+@@ 124 celula
+, Mounted, Unwieldy
+
+@@ 125 celula
+Spear
+
+@@ 126 celula
+1d8 (1d10)
+
+@@ 127 celula
+1.5H
+
+@@ 128 celula
+2-3m
+
+@@ 129 celula
+Impaling, Unwieldy
+
+@@ 130 celula
+Trident
+
+@@ 131 celula
+1d6 (1d8)
+
+@@ 132 celula
+1.5H
+
+@@ 133 celula
+2m
+
+@@ 134 celula
+Impaling, Unwieldy
+
+@@ 135 celula
+Quarterstaff
+
+@@ 136 celula
+1d6 (1d8)
+
+@@ 137 celula
+1.5H
+
+@@ 138 celula
+2m
+
+@@ 139 celula
+Concussive
+
+@@ 140 celula
+Javelin
+
+@@ 141 celula
+1d8
+
+@@ 142 celula
+1H
+
+@@ 143 celula
+2m
+
+@@ 144 celula
+Thrown (5/15/25), Unwieldy
+
+@@ 145 celula
+Parrying Dagger
+
+@@ 146 celula
+1d4
+
+@@ 147 celula
+1H
+
+@@ 148 celula
+1m
+
+@@ 149 celula
+**Slashing (2)**
+
+@@ 150 celula
+, Exploit Weakness, Dueling Weapon, Small
+
+@@ 151 celula
+**Exotic Weapons**
+
+@@ 152 celula
+Dai-Katana
+
+@@ 153 celula
+1d12
+
+@@ 154 celula
+2H
+
+@@ 155 celula
+3m
+
+@@ 156 celula
+**Slashing**
+
+@@ 157 celula
+, Shield-Splitter
+
+@@ 158 celula
+Tanto
+
+@@ 159 celula
+1d4
+
+@@ 160 celula
+1H
+
+@@ 161 celula
+1m
+
+@@ 162 celula
+**Slashing**
+
+@@ 163 celula
+, Exploit Weakness, Dueling Weapon, Small
+
+@@ 164 celula
+Katana
+
+@@ 165 celula
+1d6 (1d8)
+
+@@ 166 celula
+1.5H
+
+@@ 167 celula
+2m
+
+@@ 168 celula
+**Slashing**
+
+@@ 169 celula
+, Exploit Weakness
+
+@@ 170 celula
+Wakizashi
+
+@@ 171 celula
+1d4 (1d6)
+
+@@ 172 celula
+1.5H
+
+@@ 173 celula
+1m
+
+@@ 174 celula
+**Slashing**
+
+@@ 175 celula
+, Exploit Weakness
+
+@@ 176 celula
+War Talons
+
+@@ 177 celula
+Uses Nat. Weapon
+
+@@ 178 celula
+1H
+
+@@ 179 celula
+1m
+
+@@ 180 celula
+**Slashing(1)**
+
+@@ 181 celula
+, Exploit Weakness, Hand to Hand, Small
+
+@@ 182 celula
+Cestus
+
+@@ 183 celula
+Uses Nat. Weapon
+
+@@ 184 celula
+1H
+
+@@ 185 celula
+1m
+
+@@ 186 celula
+**Crushing(1)**
+
+@@ 187 celula
+, Hand to Hand, Small
+
+@@ 188 celula
+Hook Sword
+
+@@ 189 celula
+1d6
+
+@@ 190 celula
+1H
+
+@@ 191 celula
+1m
+
+@@ 192 celula
+**Slashing(1)**
+
+@@ 193 celula
+, Dueling Weapon, Hooked
+
+@@ 194 celula
+Bill Hook
+
+@@ 195 celula
+1d10
+
+@@ 196 celula
+2H
+
+@@ 197 celula
+2-3m
+
+@@ 198 celula
+**Splitting**
+
+@@ 199 celula
+, Hooked, Unwieldy
+
+@@ 200 centro
+**Melee Weapons**
+
+@@ 201 par
+Punch Dagger/

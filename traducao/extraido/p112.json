@@ -1,0 +1,574 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.56990051269531,
+    57.111000061035156,
+    105.73880004882812,
+    70.3219985961914
+   ],
+   [
+    33.5182991027832,
+    69.91300201416016,
+    297.98834228515625,
+    83.89399719238281
+   ],
+   [
+    34.80419921875,
+    82.91300201416016,
+    296.0893249511719,
+    96.89399719238281
+   ]
+  ],
+  "en": "**Lost Hand/Arm** The character has had their arm severed somewhere between the wrist and the shoulder, and suffers the following penalties:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    40.70330047607422,
+    95.91300201416016,
+    297.726318359375,
+    109.89399719238281
+   ],
+   [
+    53.412601470947266,
+    108.91300201416016,
+    297.1576232910156,
+    122.89399719238281
+   ]
+  ],
+  "en": "Can no longer use two-handed weapons, shields (if the whole arm is missing), or one handed weapons in that arm.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    40.70330047607422,
+    121.91300201416016,
+    297.47601318359375,
+    135.8939971923828
+   ],
+   [
+    53.871299743652344,
+    134.91299438476562,
+    111.21321105957031,
+    148.8939971923828
+   ]
+  ],
+  "en": "All tests that rely on the use of two hands are made with a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    40.70330047607422,
+    147.91299438476562,
+    297.8700256347656,
+    161.8939971923828
+   ],
+   [
+    53.871299743652344,
+    160.91299438476562,
+    297.0707702636719,
+    174.8939971923828
+   ]
+  ],
+  "en": "If both hands are lost, the character cannot wield weapons and automatically fails all tests that rely on the use of hands.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.71620178222656,
+    187.11099243164062,
+    210.1529541015625,
+    200.32200622558594
+   ],
+   [
+    33.5182991027832,
+    199.91299438476562,
+    297.6401672363281,
+    213.8939971923828
+   ],
+   [
+    34.56769943237305,
+    212.91299438476562,
+    298.3367004394531,
+    226.8939971923828
+   ],
+   [
+    34.7052001953125,
+    225.91299438476562,
+    155.6051025390625,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Organ Damage (Lost Body Part: Body)** The character has had their internal organs damaged. Characters with this condition heal damage at half speed and reduce their SP maximum and WT by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    52.624900817871094,
+    253.00999450683594,
+    213.79269409179688,
+    265.0199890136719
+   ],
+   [
+    52.532501220703125,
+    265.8299865722656,
+    273.5105285644531,
+    278.5400085449219
+   ],
+   [
+    52.81629943847656,
+    278.8299865722656,
+    276.3343505859375,
+    291.5400085449219
+   ],
+   [
+    53.06159973144531,
+    291.8299865722656,
+    109.73160552978516,
+    304.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds; instead of reducing WT by 1, increase the passive wound penalty to all tests to -30.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.707401275634766,
+    316.3919982910156,
+    95.81021118164062,
+    330.3840026855469
+   ]
+  ],
+  "en": "Muffled (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.06719970703125,
+    329.9129943847656,
+    297.7400817871094,
+    343.8940124511719
+   ],
+   [
+    34.80419921875,
+    342.9129943847656,
+    298.330078125,
+    356.8940124511719
+   ],
+   [
+    35.02640151977539,
+    355.9129943847656,
+    298.3773193359375,
+    369.8940124511719
+   ],
+   [
+    34.56769943237305,
+    368.9129943847656,
+    173.38658142089844,
+    382.8940124511719
+   ]
+  ],
+  "en": "A character with this condition is harder to hear. Hearing based tests to detect this character are made with a -X penalty. Only apply the highest value version of this condition if a character would receive it more than once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.86470031738281,
+    394.3919982910156,
+    62.24870300292969,
+    408.3840026855469
+   ]
+  ],
+  "en": "Prone",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.5182991027832,
+    407.9129943847656,
+    297.9265441894531,
+    421.8940124511719
+   ],
+   [
+    34.81629943847656,
+    420.9129943847656,
+    298.38128662109375,
+    434.8940124511719
+   ],
+   [
+    35.02640151977539,
+    433.9129943847656,
+    298.18359375,
+    447.8940124511719
+   ],
+   [
+    35.02640151977539,
+    446.9129943847656,
+    297.92010498046875,
+    460.8940124511719
+   ],
+   [
+    35.02640151977539,
+    459.9129943847656,
+    297.7414855957031,
+    473.8940124511719
+   ],
+   [
+    34.56769943237305,
+    472.9129943847656,
+    129.06759643554688,
+    486.8940124511719
+   ]
+  ],
+  "en": "The character is prone, and every 1 meter that they move while prone costs 2 meters of their movement for the round. They also suffer a -20 penalty to all combat related tests and count any full armor they are wearing as partial (to represent that it is easier for characters to take advantage of gaps in their defenses while they are down).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.463199615478516,
+    498.9129943847656,
+    297.9186706542969,
+    512.8939819335938
+   ],
+   [
+    34.80419921875,
+    511.9129943847656,
+    297.5386962890625,
+    525.8939819335938
+   ],
+   [
+    34.7052001953125,
+    524.9130249023438,
+    298.39593505859375,
+    538.8939819335938
+   ],
+   [
+    34.805301666259766,
+    537.9130249023438,
+    297.654052734375,
+    551.8939819335938
+   ],
+   [
+    34.06719970703125,
+    550.9130249023438,
+    86.97720336914062,
+    564.8939819335938
+   ]
+  ],
+  "en": "Dropping prone costs no movement, but standing up requires that a character spend movement equal to half of their base Speed. If the character does not have this much movement left over to use, then they cannot get up unless they take the Arise action.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.86470031738281,
+    576.3920288085938,
+    79.51670837402344,
+    590.3839721679688
+   ]
+  ],
+  "en": "Paralyzed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.5182991027832,
+    589.9130249023438,
+    300.003173828125,
+    603.8939819335938
+   ],
+   [
+    33.5182991027832,
+    602.9130249023438,
+    297.258544921875,
+    616.8939819335938
+   ]
+  ],
+  "en": "The character is frozen, unable to move any part of their body. They may only cast spells that do not require speech or motion.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.86470031738281,
+    628.3920288085938,
+    86.59552001953125,
+    642.3839721679688
+   ]
+  ],
+  "en": "Restrained",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.5182991027832,
+    641.9130249023438,
+    297.7591857910156,
+    655.8939819335938
+   ],
+   [
+    35.01539993286133,
+    654.9130249023438,
+    297.74822998046875,
+    668.8939819335938
+   ],
+   [
+    34.80419921875,
+    667.9130249023438,
+    151.90908813476562,
+    681.8939819335938
+   ]
+  ],
+  "en": "The character is restrained and thus unable to move. They also cannot attack or defend themselves. They may only cast spells that do not require motion.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.7272033691406,
+    56.391998291015625,
+    354.08197021484375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Silenced",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.3774108886719,
+    69.91300201416016,
+    579.2276611328125,
+    83.89399719238281
+   ],
+   [
+    313.8371887207031,
+    82.91300201416016,
+    576.7593383789062,
+    96.89399719238281
+   ],
+   [
+    313.74920654296875,
+    95.91300201416016,
+    578.9597778320312,
+    109.89399719238281
+   ],
+   [
+    313.06719970703125,
+    108.91300201416016,
+    576.7264404296875,
+    122.89399719238281
+   ],
+   [
+    313.80419921875,
+    121.91300201416016,
+    452.8870849609375,
+    135.8939971923828
+   ]
+  ],
+  "en": "Magically silenced characters believe they are making sound, but in reality their words never pass their lips. They suffer the usual -20 penalty for being unable to speak when casting spells. At the start of each round they can roll a Perception test to see if they realize what is happening.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.7272033691406,
+    147.39199829101562,
+    349.0791931152344,
+    161.38400268554688
+   ]
+  ],
+  "en": "Slowed",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.518310546875,
+    160.91299438476562,
+    532.0870971679688,
+    174.8939971923828
+   ]
+  ],
+  "en": "The character’s Speed is reduced by half (round up).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.7272033691406,
+    186.39199829101562,
+    354.1672058105469,
+    200.38400268554688
+   ]
+  ],
+  "en": "Stunned",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.518310546875,
+    199.91299438476562,
+    576.9421997070312,
+    213.8939971923828
+   ],
+   [
+    313.74920654296875,
+    212.91299438476562,
+    577.0202026367188,
+    226.8939971923828
+   ],
+   [
+    313.06719970703125,
+    225.91299438476562,
+    482.88311767578125,
+    239.8939971923828
+   ]
+  ],
+  "en": "The character immediately loses all remaining Action Points upon becoming stunned. Stunned characters do not regain Action Points at the start of each round.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.7239074707031,
+    251.39199829101562,
+    374.8398742675781,
+    265.3840026855469
+   ]
+  ],
+  "en": "Unconscious",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    312.518310546875,
+    264.9129943847656,
+    576.8567504882812,
+    278.8940124511719
+   ],
+   [
+    313.8163146972656,
+    277.9129943847656,
+    577.1015014648438,
+    291.8940124511719
+   ],
+   [
+    314.0263977050781,
+    290.9129943847656,
+    576.2114868164062,
+    304.8940124511719
+   ]
+  ],
+  "en": "The character is knocked out and loses consciousness. They fall prone if the circumstances allow and may not take actions. If a character gains a level of fatigue while unconscious, they die.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

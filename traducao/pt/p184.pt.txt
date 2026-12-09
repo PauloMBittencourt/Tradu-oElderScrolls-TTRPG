@@ -1,0 +1,86 @@
+@@ 1 celula
+**Nível do Feitiço**
+
+@@ 2 celula
+**Custo**
+
+@@ 3 celula
+**Tipo**
+
+@@ 4 celula
+**Força**
+
+@@ 5 celula
+**Profundidade**
+
+@@ 6 celula
+**Preço**
+
+@@ 7 celula
+Onipresente
+
+@@ 8 celula
+Abundante
+
+@@ 9 celula
+Comum
+
+@@ 10 celula
+Incomum
+
+@@ 11 celula
+Raro
+
+@@ 12 celula
+Muito raro
+
+@@ 13 celula
+Extremamente raro
+
+@@ 14 celula
+Lendário
+
+@@ 15 celula
+**Nível/Mod. Duração**
+
+@@ 16 celula
+**Custo**
+
+@@ 17 titulo
+Tomos de Feitiço e Treinamento
+
+@@ 18 par
+Tomos são livros, às vezes pequenos, que ensinam feitiços convencionais. Trazem instruções práticas, história do feitiço, formas alternativas de lançamento, mnemônicos e outras informações para compreender plenamente a magia.
+
+@@ 19 par
+**Aprender um feitiço com um tomo exige tantos dias quanto seu nível, dedicados a estudo e prática.**
+
+@@ 20 centro
+**Tomos de Feitiço**
+
+@@ 21 par
+Também é possível aprender com um professor. Leva um dia a menos (mínimo de 1 hora) que com um tomo. Use os custos acima como preço do treinamento.
+
+@@ 22 titulo
+Ingredientes Alquímicos
+
+@@ 23 par
+Poções usam ingredientes alquímicos. Os melhores têm maior Força e permitem efeitos mais poderosos. A tabela mostra os níveis de qualidade, preços, Força e Profundidade dos ingredientes de qualquer tipo.
+
+@@ 24 centro
+**Ingredientes Alquímicos (qualquer escola)**
+
+@@ 25 titulo
+Serviços de Alquimista
+
+@@ 26 par
+Um personagem pode contratar um alquimista para criar poções ou venenos de qualquer tipo. Calcule o custo assim:
+
+@@ 27 centro
+**Preço da Poção/Veneno:** Ingrediente + Serviço
+
+@@ 28 par
+Defina os efeitos pelas regras normais de Alquimia. A fórmula inclui ingrediente e serviço; ignore o ingrediente se o personagem o fornecer. O pagamento depende do nível total de feitiço da poção. A tabela orienta o Mestre.
+
+@@ 29 centro
+**Pagamento ao Alquimista**

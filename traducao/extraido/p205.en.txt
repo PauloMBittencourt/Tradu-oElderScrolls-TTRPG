@@ -1,0 +1,47 @@
+@@ 1 titulo
+The Shehai
+
+@@ 2 par
+The Shehai, or “Spirit Sword,” is at the same time an integral part of sword-singing, and something separate from it. The Shehai is not needed for the techniques of Aberrant Swordsmanship, but the same process used to shape the world through Aberrant Swordsmanship is used to manifest the Shehai. A sword-singer who can manifest the Shehai is known as an Ansei, or “Saint of the Sword.”
+
+@@ 3 par
+The Shehai itself is an incorporeal weapon, ranging from a barely defined misty shape, to a fantastical sword of pure thought. There are a total of three levels at which a Shehai may be manifested, and the form in which it manifests is shaped by its user.
+
+@@ 4 titulo
+Manifesting the Shehai
+
+@@ 5 par
+In game terms, the Shehai may be manifested in structured time with the use of the Cast Magic Secondary Action and a Shehai Shen She Ru (WP) skill test, the difficulty of which will vary with the desired Shehai level. Characters must have the appropriate talent in order to manifest a Shehai of a given level.
+
+@@ 6 item
+Manifesting a Shehai of the First Level Requires: a Shehai Shen She Ru (WP) skill test with a -10 penalty. Failing the manifestation roll costs the Swordsinger a Stamina Point.
+
+@@ 7 item
+Manifesting a Shehai of the Second Level Requires: a Shehai Shen She Ru (WP) skill test with a -30 penalty. Failing the manifestation roll costs the Swordsinger two Stamina Points.
+
+@@ 8 item
+Manifesting a Shehai of the third Level Requires: a Shehai Shen She Ru (WP) skill test with a -60 penalty. Failing the manifestation roll costs the Swordsinger three Stamina Points. On success, the character manifests the Shehai in an open hand. The weapon type of the manifested Shehai is determined in advance when the character purchases the necessary talent. A Shehai persists until the character dismisses it, or for a number of hours equal to the character’s Willpower bonus minus the level of the Shehai. A Shehai cannot be taken from the character in any way, and it may not be thrown without dissipating, as it is bound by their will. The Shehai is transparent, but is very much capable of interacting with physical objects: it can make attacks, applies all weapon qualities normally, and be defended against normally.
+
+@@ 9 titulo
+Shehai of the First Level
+
+@@ 10 par
+A Shehai of this level may vaguely resemble a certain weapon, but it is very weak. Use the base weapon profile for the chosen weapon type, but add half the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus (round up) to the damage, and give the weapon the Magic and Primitive qualities.
+
+@@ 11 titulo
+Shehai of the Second Level
+
+@@ 12 par
+A Shehai of this level is clearly a weapon, and is quite potent. Use the base weapon profile for the chosen weapon type, but add the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus to the damage of the weapon, and give the weapon the Magic quality.
+
+@@ 13 titulo
+Shehai of the Third Level
+
+@@ 14 par
+A Shehai of this level is a legendary weapon of incredible power. Use the base weapon profile for the chosen weapon type, but add twice the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus to the damage of the weapon, and give the weapon the Magic quality.
+
+@@ 15 par
+*“Our people once were artisans, poets, and scholars, but the ever evolving strife made the way the sword inevitable - the song of the blade through the air, through flesh and bone, its ring against armor: an answer to our prayers.”*
+
+@@ 16 centro
+*-Redguards, Their History, and Their Heroes*

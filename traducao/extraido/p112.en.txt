@@ -1,0 +1,68 @@
+@@ 1 par
+**Lost Hand/Arm** The character has had their arm severed somewhere between the wrist and the shoulder, and suffers the following penalties:
+
+@@ 2 item
+Can no longer use two-handed weapons, shields (if the whole arm is missing), or one handed weapons in that arm.
+
+@@ 3 item
+All tests that rely on the use of two hands are made with a -20 penalty.
+
+@@ 4 item
+If both hands are lost, the character cannot wield weapons and automatically fails all tests that rely on the use of hands.
+
+@@ 5 par
+**Organ Damage (Lost Body Part: Body)** The character has had their internal organs damaged. Characters with this condition heal damage at half speed and reduce their SP maximum and WT by 1.
+
+@@ 6 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds; instead of reducing WT by 1, increase the passive wound penalty to all tests to -30.
+
+@@ 7 titulo
+Muffled (X)
+
+@@ 8 par
+A character with this condition is harder to hear. Hearing based tests to detect this character are made with a -X penalty. Only apply the highest value version of this condition if a character would receive it more than once.
+
+@@ 9 titulo
+Prone
+
+@@ 10 par
+The character is prone, and every 1 meter that they move while prone costs 2 meters of their movement for the round. They also suffer a -20 penalty to all combat related tests and count any full armor they are wearing as partial (to represent that it is easier for characters to take advantage of gaps in their defenses while they are down).
+
+@@ 11 par
+Dropping prone costs no movement, but standing up requires that a character spend movement equal to half of their base Speed. If the character does not have this much movement left over to use, then they cannot get up unless they take the Arise action.
+
+@@ 12 titulo
+Paralyzed
+
+@@ 13 par
+The character is frozen, unable to move any part of their body. They may only cast spells that do not require speech or motion.
+
+@@ 14 titulo
+Restrained
+
+@@ 15 par
+The character is restrained and thus unable to move. They also cannot attack or defend themselves. They may only cast spells that do not require motion.
+
+@@ 16 titulo
+Silenced
+
+@@ 17 par
+Magically silenced characters believe they are making sound, but in reality their words never pass their lips. They suffer the usual -20 penalty for being unable to speak when casting spells. At the start of each round they can roll a Perception test to see if they realize what is happening.
+
+@@ 18 titulo
+Slowed
+
+@@ 19 par
+The character’s Speed is reduced by half (round up).
+
+@@ 20 titulo
+Stunned
+
+@@ 21 par
+The character immediately loses all remaining Action Points upon becoming stunned. Stunned characters do not regain Action Points at the start of each round.
+
+@@ 22 titulo
+Unconscious
+
+@@ 23 par
+The character is knocked out and loses consciousness. They fall prone if the circumstances allow and may not take actions. If a character gains a level of fatigue while unconscious, they die.

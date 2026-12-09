@@ -1,0 +1,368 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.17250061035156,
+    49.75978088378906,
+    190.07330322265625,
+    72.97978210449219
+   ]
+  ],
+  "en": "Child of the Night",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    82.91300201416016,
+    299.01776123046875,
+    96.71800231933594
+   ],
+   [
+    36.13090133666992,
+    95.91300201416016,
+    289.1705322265625,
+    109.71800231933594
+   ],
+   [
+    36.024200439453125,
+    109.11100006103516,
+    215.3010711669922,
+    122.3219985961914
+   ],
+   [
+    36.15620040893555,
+    122.11100006103516,
+    298.71307373046875,
+    135.32200622558594
+   ],
+   [
+    35.309200286865234,
+    135.11099243164062,
+    75.50320434570312,
+    148.32200622558594
+   ],
+   [
+    36.11220169067383,
+    147.91299438476562,
+    298.88848876953125,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    299.2563781738281,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    297.2654113769531,
+    187.8939971923828
+   ]
+  ],
+  "en": "*The character has embraced their vampiric nature, succumbing to the thirst and accepting their new life as a creature of the night.* **Requires that the character be a vampire Costs 750 XP if taken under a master’s wing, otherwise 1000 XP.** Characters who take this elite advance gain access to the talents and other character options included in this section. They also immediately gain the following traits, overwriting as applicable:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    186.91299438476562,
+    121.69300079345703,
+    200.8939971923828
+   ]
+  ],
+  "en": "Sun-Scarred (3)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    199.91299438476562,
+    129.8011016845703,
+    213.8939971923828
+   ]
+  ],
+  "en": "Dawn-Cursed (2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    171.875,
+    226.8939971923828
+   ]
+  ],
+  "en": "Resist Normal Weapons (3)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    225.91299438476562,
+    255.76206970214844,
+    239.8939971923828
+   ]
+  ],
+  "en": "Natural Weapons (Fangs, 1d8 Splitting, Magic)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.254150390625,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    297.324462890625,
+    278.8940124511719
+   ]
+  ],
+  "en": "According to their vampiric bloodline, they also gain access to one of the following Powers which can be activated once per day:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    291.1109924316406,
+    171.55517578125,
+    304.3219909667969
+   ],
+   [
+    35.507198333740234,
+    303.9129943847656,
+    299.50299072265625,
+    317.8940124511719
+   ],
+   [
+    36.24420166015625,
+    316.9129943847656,
+    299.19720458984375,
+    330.8940124511719
+   ],
+   [
+    36.222198486328125,
+    329.9129943847656,
+    298.9981689453125,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.64495849609375,
+    356.8940124511719
+   ],
+   [
+    36.299198150634766,
+    355.9129943847656,
+    298.7754821777344,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Cyrodilic: Vampiric Seduction** As a Secondary Action, the vampire can charm a non-hostile target within 10m. The target makes a +0 Wp test to resist the effect. If this test is successful, they become aware that they’ve been affected by some kind of magic. If they fail, they become affected by a level 4 Charm Spell Effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.55120849609375,
+    57.111000061035156,
+    464.072021484375,
+    70.3219985961914
+   ],
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.5139770507812,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    580.5771484375,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    578.8077392578125,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    578.2606201171875,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    577.6048583984375,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Aundae: Dark Magic of the Mind** The gaze of the Aundae can invoke a primal fear and madness from their enemies. As a Primary Attack Action, the vampire can cause a target within 15m to either make a +0 Horror test. Alternatively, they can cause the target to test Wp, gaining the Frenzied Trait on a failure.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    148.11099243164062,
+    438.2770080566406,
+    161.32200622558594
+   ],
+   [
+    314.5072021484375,
+    160.91299438476562,
+    578.362060546875,
+    174.8939971923828
+   ],
+   [
+    315.4169006347656,
+    173.91299438476562,
+    578.2108154296875,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    577.6126708984375,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Quarra: Might of the Grave** As a Secondary Action, the vampire may spend 1 SP to gain +2 to their strength bonus and increase the damage die of their natural weapons by one dice step for 10 minutes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    213.11099243164062,
+    439.574951171875,
+    226.32200622558594
+   ],
+   [
+    313.9902038574219,
+    225.91299438476562,
+    578.4615478515625,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    577.7364501953125,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Berne: Embrace of Shadows** While in Dim light or Darkness, the vampire may turn invisible until they attack, cast a spell, or come within 3m of a bright light source.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4422912597656,
+    265.1109924316406,
+    428.8741455078125,
+    278.3219909667969
+   ],
+   [
+    313.9902038574219,
+    277.9129943847656,
+    578.4844360351562,
+    291.8940124511719
+   ],
+   [
+    315.4664001464844,
+    290.9129943847656,
+    578.3145141601562,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    578.19189453125,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    578.9803466796875,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.0736694335938,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    577.68408203125,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Volkihar: Freezing Breath** While grappling a target, the vampire may breathe into them as a Primary Attack Action, freezing them from within. The target takes 1d6 Frost damage and must make a +10 Endurance test, becoming Paralyzed on failure. On a success, they are only affected by the Slowed trait for 1 hour. Either effect is ended after 1 hour or until they take any amount of Fire damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ }
+]

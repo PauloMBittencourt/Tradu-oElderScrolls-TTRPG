@@ -1,0 +1,167 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Disintegrate Armor
+
+@@ 6 celula
+Armor piece on affected hit location gains Damaged (SL)
+
+@@ 7 celula
+Attack
+
+@@ 8 celula
+4 x SL
+
+@@ 9 celula
+Disintegrate Weapon
+
+@@ 10 celula
+Weapons held by affected character(s) gain Damaged (SL)
+
+@@ 11 celula
+Attack
+
+@@ 12 celula
+4 x SL
+
+@@ 13 celula
+Elemental Weakness
+
+@@ 14 celula
+Affected target gains Weakness ([type], SL) trait for 1 round.
+
+@@ 15 celula
+Upkeep
+
+@@ 16 celula
+1 x SL
+
+@@ 17 celula
+Weakness to Magic
+
+@@ 18 celula
+Affected target gains Weakness (magic, SL) trait for 1 round.
+
+@@ 19 celula
+Upkeep
+
+@@ 20 celula
+3 x SL
+
+@@ 21 centro
+**Destruction Spell Effects**
+
+@@ 22 centro
+Affected target must make a Willpower test or lose 4 x SL MP.
+
+@@ 23 par
+Drain Magicka
+
+@@ 24 par
+When included in a Toxin, this spell effect is not considered to have the Upkeep Attribute. Affected target must make an Endurance test with a 30 - (10 x SL) modifier or lose 1 SP. When included in a Toxin, this spell effect is
+
+@@ 25 par
+Fatigue
+
+@@ 26 par
+not considered to have the Upkeep Attribute. Affected target takes [die] fire damage.
+
+@@ 27 par
+Fire
+
+@@ 28 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target takes [die] frost damage.
+
+@@ 29 par
+Frost
+
+@@ 30 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target takes [die] shock damage.
+
+@@ 31 par
+Shock
+
+@@ 32 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target takes [die] poison damage.
+
+@@ 33 par
+Poison
+
+@@ 34 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).* Affected target takes [die] fire damage. Damage dealt counts as sunlight.
+
+@@ 35 par
+Sunlight
+
+@@ 36 par
+*Note: The SL determines the size of the die used, starting with a 1d4 and stepping up one size for each SL beyond the first (1d6, 1d8, 1d10, 2d6, 2d8, 2d10).*
+
+@@ 37 centro
+Upkeep, Toxin
+
+@@ 38 centro
+2 x SL
+
+@@ 39 centro
+Toxin, Attack, Upkeep
+
+@@ 40 centro
+2 x SL
+
+@@ 41 centro
+Overload (+WB to Dmg),
+
+@@ 42 centro
+2 x SL
+
+@@ 43 centro
+Attack
+
+@@ 44 centro
+Overload (+WB to Dmg),
+
+@@ 45 centro
+2 x SL
+
+@@ 46 centro
+Attack
+
+@@ 47 centro
+Overload (+WB to Dmg),
+
+@@ 48 centro
+2 x SL
+
+@@ 49 centro
+Attack
+
+@@ 50 centro
+Overload (+WB to Dmg),
+
+@@ 51 centro
+2 x SL
+
+@@ 52 centro
+Attack
+
+@@ 53 centro
+Overload (+WB to Dmg),
+
+@@ 54 centro
+3 x SL
+
+@@ 55 centro
+Attack
+
+@@ 56 centro
+[Fire, Frost, Shock, Poison],

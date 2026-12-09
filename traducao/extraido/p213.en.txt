@@ -1,0 +1,20 @@
+@@ 1 titulo
+Unrelenting Force
+
+@@ 2 par
+*Your Voice is raw power, pushing aside anything - or anyone - who stands in your path.* **Attack Difficulty:** -10, -10 for each word beyond the first. FUS **Fus : Force** Character shouts with great force, Dazing all targets within a 3m wide, 15m long beam for one round. Counts as a ranged, area of effect attack for the purposes of evasion. RO **Ro : Balance** Same as Fus, except the duration is doubled and the targets are knocked prone. D4 **Dah : Push** Same as Ro, except the targets take 3d6 damage that ignores armor and also throws them 3d4 meters backwards.
+
+@@ 3 titulo
+Whirlwind Sprint
+
+@@ 4 par
+*The Thu’um rushes forward, carrying you in its wake with the speed of a tempest.* **Difficulty:** +0, -10 for each word beyond the first. WULD **Wuld : Whirlwind** Character moves forward a number of meters equal to two times their Speed. N4 **Nah : Fury** Same as Wuld, except the character may move up to twice that distance. KREST **Kest : Tempest** Same as Wuld, except the character may move up to four times that distance.
+
+@@ 5 titulo
+Legendary Shouts
+
+@@ 6 titulo
+Bend Will
+
+@@ 7 par
+*Your voice bends the very stones to your will. Animals, people, and even dragons must do your bidding.* **Attack Difficulty:** -20, -10 for each word beyond the first. GOL **Gol : Earth** Character may issue a simple, reasonable command to the earth itself. There is no real limit to what can be done with this Shout, but the GM should be careful about what they allow. Some examples: commanding a dense forest to open a clear path, ordering the very dust of the earth to take flight as a cloud to obscure vision, or splitting very thick ice to allow passage. H4 **Hah : Mind** Character may issue a simple, reasonable command not only to the earth (as with Gol) but to other beings. Any non-Dragon being who hears the shout must make a +10 Willpower test. Failure means they must obey the stated command to the best of their abilities. DOV **Dov : Dragon** Same effects as Hah, except the Willpower Test is made at a -10 modifier and Dragons may now be affected.

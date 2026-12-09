@@ -1,0 +1,32 @@
+@@ 1 titulo
+O Tremor da Espada
+
+@@ 2 par
+*“Vivec girou no ar de pernas cruzadas, sem mover o braço armado. ‘Fa-Nuit-Hen’, nome de um antigo mestre, e Cyrus caiu com oito feridas que ninguém percebeu surgir. Ponta para baixo, fio para a frente, inclinação de 60 graus em relação ao solo.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Mestre) **Custo:** 800 XP **Dificuldade:** -50 **Efeito:** Antes do teste, escolha um alvo a até o dobro do bônus de Vontade do personagem em metros. O Cantor da Espada pode fazer imediatamente um ataque corpo a corpo comum contra ele como Ação Livre, mesmo sem estar engajado. O ataque não pode ser defendido nem provocar outra Reação.
+
+@@ 3 par
+Se o primeiro ataque acertar, faça outro nas mesmas condições, com -20 e sem ganhar Vantagens. Repita enquanto acertar, até um número de ataques extras igual ao bônus de Vontade. A penalidade cumulativa aumenta em -20 a cada ataque (-20, -40, -60 etc.). Nenhum ataque, inclusive o primeiro, ganha Vantagem. Os extras não contam para o limite de ataques por rodada.
+
+@@ 4 titulo
+Postura da Consequência Murada
+
+@@ 5 par
+*“Cyrus apenas assentiu e se ergueu, enfaixado sobre as oito feridas; o gato-do-açúcar sibilou diante do movimento desnecessário. Assustado, o jovem ansu assumiu a postura da Consequência Murada.”* **Tipo:** Ativa (Reação) **Requisito:** Shehai Shen She Ru (Especialista) **Custo:** 200 XP **Dificuldade:** -20 **Efeito:** Ative em Reação a uma técnica Shehai dirigida ao personagem. Em caso de sucesso, ele pode realizar gratuitamente uma Reação defensiva contra um ataque que a técnica normalmente tornaria indefensável. Se ela permitir vários ataques, pode reagir gratuitamente a cada um. Cada defesa bem-sucedida contra essas técnicas também faz o atacante perder imediatamente 1 Ponto de Vigor.
+
+@@ 6 titulo
+Sentido do Tremor da Espada
+
+@@ 7 par
+*“Sabemos de você, Surahoon; os movimentos se multiplicaram naquela manhã nesta praia. É o tremor da espada, que podemos sentir, e só pode significar que encontrou o Ansu-Gurleth.”* **Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** -20 **Efeito:** O personagem ganha o traço Sentidos Sobrenaturais (Técnicas Shehai, X), sendo X seu bônus de Vontade multiplicado por mil.
+
+@@ 8 titulo
+A Pankratosword
+
+@@ 9 par
+*“Mas isto é proibido. Curve os ossos que de outro modo não se dobrariam.”* **Tipo:** Ativa **Requisito:** Shehai Shen She Ru (Mestre) **Efeito:** Não exige teste: quem conhece a técnica pode usá-la. Antes de ativá-la, escolha qualquer alvo, mesmo algo “incortável”, como lugar, objeto, memória ou conceito. Não há limite prático para o alvo. Ao ativar a técnica, o personagem morre e o alvo é destruído. O significado prático disso cabe ao Mestre, considerando a escala indescritível das forças envolvidas.
+
+@@ 10 par
+Normalmente, nenhum efeito permite sobreviver a essa técnica. Ainda assim, circunstâncias míticas adequadas podem torná-lo possível (ver *O Encontro de Espadas de Tiber Septim com Cyrus, o Inquieto*). Em casos excepcionais, o Mestre pode permitir a sobrevivência a um custo enorme.
+
+@@ 11 par
+**Nota importante:** A Pankratosword é o ápice da Esgrima Aberrante: técnica proibida que permite ao Cantor da Espada recorrer à Creatia pura, matéria da criação, e dobrar os próprios Ossos da Terra para alterar a realidade, canalizando essa energia até “cortar o incortável”. Seu uso destruiu Yokuda, antiga terra natal dos Guardas Vermelhos, e desde então a técnica se perdeu. Estas regras servem sobretudo como referência para o Mestre. Ela deve ser tratada com toda a seriedade; se o Mestre ou os jogadores não conheciam o Shehai antes desta seção, devem pesquisar mais antes de usá-la.

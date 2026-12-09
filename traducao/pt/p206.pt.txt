@@ -1,0 +1,77 @@
+@@ 1 titulo
+Voz da Tempestade
+
+@@ 2 par
+*Com talento e treinamento rigoroso, o personagem domina o poder necessário para moldar a realidade com o Thu’um.* **Custa 1000 XP para um nórdico ou alguém treinado; caso contrário, 1500 XP.** O personagem pode treinar a perícia Thu’um, aprender Palavras de Poder e usá-las em Gritos.
+
+@@ 3 par
+O Thu’um, também chamado Voz da Tempestade ou apenas Voz, é uma magia inerente à maioria dos nórdicos e a alguns outros. Usa palavras da língua dos dragões para formar Gritos, equivalentes a feitiços de enorme poder. A palavra significa “grito” na língua dracônica. Os nórdicos creem que Kyne, encarnação do vento e aspecto nórdico de Kynareth, soprou sobre a terra na Garganta do Mundo para criá-los. Por isso consideram voz e respiração sua própria essência, canalizada pelo Thu’um. Seus praticantes são chamados de Línguas.
+
+@@ 4 titulo
+Perícia: Thu’um (Von)
+
+@@ 5 par
+*Especializações exemplares: Linguística, Gritos de Guerra, Saber.* A perícia Thu’um representa o poder da Voz, o conhecimento da língua dracônica e a capacidade de ler e decifrar runas. O Mestre pode exigir um teste para:
+
+@@ 6 item
+Entender ou traduzir runas e inscrições dracônicas.
+
+@@ 7 item
+Escrever em alfabeto dracônico.
+
+@@ 8 item
+Proferir um Grito. Quem conhece dovahzul e possui a perícia Thu’um não precisa de teste para falar, escrever ou entender a língua.
+
+@@ 9 titulo
+Aprender Palavras de Poder
+
+@@ 10 par
+Quem treinou Thu’um pode desbloquear com XP o uso de uma Palavra de Poder que tenha aprendido nas aventuras; o Mestre controla quais palavras ficam disponíveis.
+
+@@ 11 par
+O custo representa o tempo para compreender a palavra e praticar seu uso num Grito. Sem ajuda, é 200 XP multiplicados pelo nível da palavra: 200 XP pela primeira, 400 XP pela segunda etc. Com um guia, professor ou texto antigo, o custo cai pela metade.
+
+@@ 12 titulo
+Usar o Thu’um
+
+@@ 13 par
+É preciso ter Thu’um treinado e conhecer uma Palavra de Poder. As palavras compõem Gritos, semelhantes a feitiços.
+
+@@ 14 par
+Gritos usam a Ação Primária de Conjurar Magia, mas não provocam Ataques de Oportunidade.
+
+@@ 15 par
+O Thu’um exige mais que pronunciar palavras: é preciso concentração e poder. Cada Grito tem três palavras. A primeira já produz um efeito; cada palavra adicional aumenta o poder, mas exige mais perícia e energia.
+
+@@ 16 par
+**Após usar um Grito, o personagem não pode repeti-lo por um número de rodadas igual ao de palavras usadas.**
+
+@@ 17 titulo
+Proferir Gritos
+
+@@ 18 par
+Em tempo estruturado, use a ação Conjurar Magia e siga estas etapas:
+
+@@ 19 titulo
+Etapa 1: escolher Grito e alvo
+
+@@ 20 par
+Declare o Grito, o número de palavras e, quando aplicável, o alvo. Só é possível usá-lo se conhecer sua primeira palavra; para usar as demais, também é preciso conhecê-las.
+
+@@ 21 titulo
+Etapa 2: testar Thu’um
+
+@@ 22 par
+Faça um teste de Thu’um com a dificuldade do Grito escolhido. Em caso de sucesso, o Grito se manifesta; em caso de falha, nada ocorre. Em ambos os casos, prossiga à etapa 3.
+
+@@ 23 titulo
+Etapa 3: gastar Vigor
+
+@@ 24 par
+Gritar consome energia. Gaste 1 Ponto de Vigor por palavra além da primeira. Se o teste falhar, perca 1 Ponto de Vigor, independentemente do número de palavras.
+
+@@ 25 titulo
+Etapa 4: aplicar efeitos
+
+@@ 26 par
+Em caso de sucesso, aplique ao alvo os efeitos descritos no Grito para o número de palavras usado.

@@ -1,0 +1,68 @@
+@@ 1 par
+**Mão/Braço Perdido** O braço do personagem foi amputado entre o pulso e o ombro. Ele sofre as seguintes penalidades:
+
+@@ 2 item
+Não pode mais usar armas de duas mãos, escudos se perdeu o braço inteiro, nem armas de uma mão nesse braço.
+
+@@ 3 item
+Sofre -20 em todos os testes que exigem o uso das duas mãos.
+
+@@ 4 item
+Se perder as duas mãos, não pode empunhar armas e fracassa automaticamente em todos os testes que exigem o uso das mãos.
+
+@@ 5 par
+**Dano a Órgão (Membro Perdido: Tronco)** Os órgãos internos do personagem foram danificados. Ele cura dano à metade da velocidade normal e reduz em 1 seu máximo de PVg e seu LF.
+
+@@ 6 par
+**Nota sobre Regra Opcional: Ferimentos Alternativos** Se usar as regras de Ferimentos Alternativos, em vez de reduzir o LF em 1, aumente para -30 a penalidade dos Efeitos Passivos do Ferimento em todos os testes.
+
+@@ 7 titulo
+Abafado (X)
+
+@@ 8 par
+É mais difícil ouvir o personagem. Testes baseados na audição para detectá-lo sofrem penalidade de -X. Se ele receber essa Condição mais de uma vez, aplique apenas o maior valor.
+
+@@ 9 titulo
+Caído
+
+@@ 10 par
+O personagem está Caído, e cada metro que percorre nessa posição consome 2 metros de seu movimento na rodada. Também sofre -20 em todos os testes relacionados ao combate e conta qualquer armadura completa que esteja usando como parcial, pois fica mais fácil explorar as aberturas em suas defesas.
+
+@@ 11 par
+Deixar-se cair não custa movimento, mas levantar-se exige gastar movimento igual à metade do Deslocamento básico. Se não tiver movimento suficiente, o personagem só poderá se levantar com a ação Levantar-se.
+
+@@ 12 titulo
+Paralisado
+
+@@ 13 par
+O personagem não consegue mover nenhuma parte do corpo. Só pode conjurar feitiços que não exijam fala nem movimento.
+
+@@ 14 titulo
+Contido
+
+@@ 15 par
+O personagem está Contido e não pode se mover, Atacar nem Defender-se. Só pode conjurar feitiços que não exijam movimento.
+
+@@ 16 titulo
+Silenciado
+
+@@ 17 par
+O personagem Silenciado por magia acredita estar produzindo sons, mas suas palavras não saem de sua boca. Sofre a penalidade habitual de -20 por não poder falar ao conjurar feitiços. No início de cada rodada, pode fazer um teste de Percepção para perceber o que está acontecendo.
+
+@@ 18 titulo
+Lento
+
+@@ 19 par
+O Deslocamento do personagem é reduzido pela metade, arredondando para cima.
+
+@@ 20 titulo
+Atordoado
+
+@@ 21 par
+Ao ficar Atordoado, o personagem perde imediatamente todos os PA restantes. Enquanto permanecer Atordoado, não recupera PA no início de cada rodada.
+
+@@ 22 titulo
+Inconsciente
+
+@@ 23 par
+O personagem desmaia e perde a consciência. Se as circunstâncias permitirem, cai, e não pode realizar Ações. Se ganhar um nível de Fadiga enquanto estiver Inconsciente, morre.

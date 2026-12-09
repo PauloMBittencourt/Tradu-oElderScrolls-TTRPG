@@ -1,0 +1,554 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    236.88002014160156,
+    150.6689910888672,
+    259.7400207519531
+   ]
+  ],
+  "en": "Pain Sorcerer",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    277.9129943847656,
+    302.0359802246094,
+    291.7179870605469
+   ],
+   [
+    36.11220169067383,
+    290.9129943847656,
+    298.79052734375,
+    304.7179870605469
+   ],
+   [
+    36.11220169067383,
+    303.9129943847656,
+    302.1823425292969,
+    317.7179870605469
+   ],
+   [
+    36.11220169067383,
+    316.9129943847656,
+    161.40000915527344,
+    330.7179870605469
+   ]
+  ],
+  "en": "*The Ayleids were a very cruel race, and their love of pain and torture, as well as their worship of Daedra led them to create a very sick and twisted magic based on manipulating the flesh of their enemies, and even sometimes themselves.*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.074798583984375,
+    356.8299865722656,
+    258.69287109375,
+    369.5400085449219
+   ],
+   [
+    54.570899963378906,
+    369.8299865722656,
+    247.1289520263672,
+    382.5400085449219
+   ]
+  ],
+  "en": "Disclaimer: The rules for this elite advance play with some heavy themes of torture and pain in general.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    407.9129943847656,
+    299.1551513671875,
+    421.8940124511719
+   ],
+   [
+    36.299198150634766,
+    420.9129943847656,
+    213.98214721679688,
+    434.8940124511719
+   ]
+  ],
+  "en": "The character is studied in the arts of dark flesh-magic, and is fuelled by the pain and torment of others.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.309200286865234,
+    447.1109924316406,
+    298.9111022949219,
+    460.3219909667969
+   ]
+  ],
+  "en": "**1000 XP if an Ayleid or is being trained, otherwise 1500XP.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    472.9129943847656,
+    299.2235412597656,
+    486.8940124511719
+   ],
+   [
+    36.466400146484375,
+    485.9129943847656,
+    299.43048095703125,
+    499.8940124511719
+   ],
+   [
+    36.510398864746094,
+    498.9129943847656,
+    299.2120361328125,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    299.7073974609375,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    267.2397155761719,
+    538.8939819335938
+   ],
+   [
+    35.507198333740234,
+    537.9130249023438,
+    299.66009521484375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    301.6304016113281,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    299.2839050292969,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.4587707519531,
+    590.8939819335938
+   ],
+   [
+    35.91419982910156,
+    589.9130249023438,
+    194.01499938964844,
+    603.8939819335938
+   ]
+  ],
+  "en": "The character has access to the Flesh Magic skill, and generates a {Pain Point (PP)} any time a **living creature or character capable of experiencing pain** within their Perception in metres is slain, Wounded, Burning, Bleeding, or fails a Fear or Horror test, or otherwise suffers excruciating pain and torture. An event that causes multiple of these effects to a single target only grants a single Pain Point. For a target to considered eligible, they must be living and sentient. The Flesh Shaper can store a number of Pain Points equal to half their Willpower score. All Pain Points are lost after a Long Rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    615.3920288085938,
+    195.65199279785156,
+    629.3839721679688
+   ]
+  ],
+  "en": "New Skill: Flesh Magic (Int, Wp)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    628.9130249023438,
+    301.4731750488281,
+    642.8939819335938
+   ],
+   [
+    36.416900634765625,
+    641.9130249023438,
+    299.1553039550781,
+    655.8939819335938
+   ],
+   [
+    36.299198150634766,
+    654.9130249023438,
+    299.9020080566406,
+    668.8939819335938
+   ],
+   [
+    36.277198791503906,
+    667.9130249023438,
+    200.15406799316406,
+    681.8939819335938
+   ]
+  ],
+  "en": "Wielded by ancient Ayleid sorcerers, Flesh Magic is used to twist, gnarl, warp, and change the living form. Fueled by agonies and foul murder, Flesh Magic is potent, cruel, and terrible. The GM may ask you to test Flesh Magic when:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    680.9130249023438,
+    174.65798950195312,
+    694.8939819335938
+   ]
+  ],
+  "en": "Casting a Flesh Magic Spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    245.27685546875,
+    707.8939819335938
+   ]
+  ],
+  "en": "Identifying the effects of a Flesh Magic Spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    706.9130249023438,
+    191.78500366210938,
+    720.8939819335938
+   ]
+  ],
+  "en": "Performing Flesh Magic Rituals.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1499938964844,
+    234.93600463867188,
+    439.1004333496094,
+    253.51199340820312
+   ]
+  ],
+  "en": "Ayleid Flesh Magic",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.7403869628906,
+    251.91299438476562,
+    577.9423217773438,
+    265.8940124511719
+   ],
+   [
+    314.5852966308594,
+    264.9129943847656,
+    580.3335571289062,
+    278.8940124511719
+   ],
+   [
+    313.95831298828125,
+    277.9129943847656,
+    578.0960693359375,
+    291.8940124511719
+   ],
+   [
+    314.8174133300781,
+    290.9129943847656,
+    578.1156005859375,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.4419555664062,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    577.6543579101562,
+    330.8940124511719
+   ]
+  ],
+  "en": "Unlike conventional magic, Flesh Magic is fuelled by Pain Points (PP), which are gained from the Pain Sorcerer Elite Advance. The caster should declare their target or targets and test the Flesh Magic Skill to successfully cast the spell. If failed, the caster loses a number of Pain Points equal to the number of targets selected and the base cost of the spell, and gains +1 {Corruption Score}.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    342.9129943847656,
+    578.2387084960938,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.3593139648438,
+    369.8940124511719
+   ],
+   [
+    315.54339599609375,
+    368.9129943847656,
+    578.6273193359375,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    578.0679931640625,
+    395.8940124511719
+   ],
+   [
+    315.5104064941406,
+    395.1109924316406,
+    577.722900390625,
+    408.3219909667969
+   ],
+   [
+    315.3222961425781,
+    407.9129943847656,
+    578.241943359375,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    577.8692016601562,
+    434.8940124511719
+   ],
+   [
+    315.4993896484375,
+    433.9129943847656,
+    578.1904907226562,
+    447.8940124511719
+   ],
+   [
+    314.9142150878906,
+    446.9129943847656,
+    404.48614501953125,
+    460.8940124511719
+   ]
+  ],
+  "en": "If successful, the caster then chooses how many Pain Points to invest in the spell. Pain Points “purchase” one additional spell d10. Additionally, the caster can pay one Pain Point per additional target beyond the first. **The caster then rolls all d10s and applies the effects based on whether or not the total exceeds the target(s)’ Endurance score.** After the effects of a Flesh Magic spell wear off, **the target immediately loses a Stamina Point**. Flesh Magic spells have a range of the user’s Perception in meters.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1882019042969,
+    472.9129943847656,
+    577.9771118164062,
+    486.7179870605469
+   ],
+   [
+    314.2839050292969,
+    485.9129943847656,
+    578.02197265625,
+    499.7179870605469
+   ],
+   [
+    315.1011962890625,
+    498.9129943847656,
+    578.0560302734375,
+    512.718017578125
+   ],
+   [
+    314.6964111328125,
+    511.9129943847656,
+    577.9066772460938,
+    525.718017578125
+   ],
+   [
+    315.10888671875,
+    524.9130249023438,
+    577.9034423828125,
+    538.718017578125
+   ],
+   [
+    315.1011962890625,
+    537.9130249023438,
+    578.1826782226562,
+    551.718017578125
+   ],
+   [
+    314.9867858886719,
+    550.9130249023438,
+    577.9307861328125,
+    564.718017578125
+   ]
+  ],
+  "en": "*Example: A pain sorcerer with a +30 in Flesh Magic casts Harden Flesh on himself, and commits 4 Pain Points to it. They successfully cast, and now must roll 4 d10, one for every PP spent. The Pain Sorcerer has an Endurance score of 31, and therefore on their 4d10 roll must meet or beat 31. They roll their 4d10 pool and the total comes out to 28. Just shy! Instead of gaining Natural Toughness 3 for 1 minute, they instead gain Natural Toughness (1) for 1 minute.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    576.3920288085938,
+    368.29010009765625,
+    590.3839721679688
+   ]
+  ],
+  "en": "Corruption",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    589.9130249023438,
+    578.2178344726562,
+    603.8939819335938
+   ],
+   [
+    314.9031982421875,
+    602.9130249023438,
+    578.144287109375,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    553.31689453125,
+    629.8939819335938
+   ]
+  ],
+  "en": "Each time a character’s Corruption Score exceeds their Endurance Bonus, they must roll a d20 on the table in Corruption Effects on page 196 and reset their Corruption Score back to 0.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    641.9130249023438,
+    580.4675903320312,
+    655.8939819335938
+   ],
+   [
+    315.4664001464844,
+    654.9130249023438,
+    577.985107421875,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    578.279052734375,
+    681.8939819335938
+   ],
+   [
+    315.54339599609375,
+    680.9130249023438,
+    580.5816040039062,
+    694.8939819335938
+   ],
+   [
+    315.24420166015625,
+    693.9130249023438,
+    578.2781982421875,
+    707.8939819335938
+   ],
+   [
+    315.25628662109375,
+    706.9130249023438,
+    578.1813354492188,
+    720.8939819335938
+   ],
+   [
+    315.2991943359375,
+    719.9130249023438,
+    518.9500122070312,
+    733.8939819335938
+   ]
+  ],
+  "en": "Corruption Effects represent malignancies, addiction to pain, and pathos that develop in the character absent the indulgences of agony. Whenever the character has less total Pain Points stored than they have total number of Corruptions Effects, they suffer their Corruption Effects. Corruption Effects are permanent. This means that a character immediately suffers from their Corruption Effects after a Long Rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

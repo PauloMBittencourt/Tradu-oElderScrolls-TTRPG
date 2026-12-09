@@ -1,0 +1,140 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 celula
+**Nível:**
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 celula
+**Nível:**
+
+@@ 18 celula
+**Custo:**
+
+@@ 19 celula
+**[Força]**
+
+@@ 20 celula
+**Nível:**
+
+@@ 21 celula
+**Custo:**
+
+@@ 22 celula
+**[Força]**
+
+@@ 23 titulo
+Fortalecer [Característica]
+
+@@ 24 par
+*“O aprimoramento mágico é quase tão antigo quanto o estudo da magia. Hoje o aplicamos às características principais.”* **Manutenção, [Força, Resistência, Agilidade, Inteligência, Vontade, Percepção, Personalidade]**
+
+@@ 25 par
+O conjurador aumenta a [Característica] em [Força do Feitiço] por 1 rodada. Isso afeta todos os atributos derivados dela.
+
+@@ 26 titulo
+Curar Aliado
+
+@@ 27 par
+*“Para quando você quer ajudar alguém, mas essa pessoa está lá longe!”* **Direto, Instantâneo**
+
+@@ 28 par
+Um personagem a até 50 m recupera [Força do Feitiço] PV.
+
+@@ 29 titulo
+Toque de Cura
+
+@@ 30 par
+*“Em geral, um alcance menor produz um feitiço mais eficiente. Restauração não é exceção.”* **Direto, Instantâneo**
+
+@@ 31 par
+Um personagem a até 1 m recupera [Força do Feitiço] PV.
+
+@@ 32 titulo
+Cura
+
+@@ 33 par
+*“O feitiço emblemático da escola de Restauração.”* **Instantâneo**
+
+@@ 34 par
+O conjurador recupera [Força do Feitiço] PV.
+
+@@ 35 titulo
+Rejuvenescer
+
+@@ 36 par
+*“Alivia as dores e o cansaço de um corpo exausto.”* **Direto, Instantâneo**
+
+@@ 37 centro
+**Custo:**
+
+@@ 38 par
+Um personagem a até 1 m recupera 1 PVg **ou** remove 1 nível de fadiga, se tiver algum.
+
+@@ 39 titulo
+Reabastecer
+
+@@ 40 par
+*“Não é eficiente, mas às vezes eles precisam mais do que você.”* **Direto, Instantâneo**
+
+@@ 41 par
+Um personagem a até 1 m recupera [Força do Feitiço] PM ou [Custo de Conjuração] PM, o que for menor.
+
+@@ 42 titulo
+Resistência a [Tipo]
+
+@@ 43 par
+*“Você nem imagina quantos jovens invocadores nos procuram pedindo proteção contra fogo.”* **Manutenção, Instantâneo, [Fogo, Gelo, Choque, Veneno]**
+
+@@ 44 par
+O conjurador recebe o Traço Resistência ([Tipo], [Força do Feitiço]) por 1 rodada.
+
+@@ 45 titulo
+Resistência à Magia
+
+@@ 46 par
+*“Resistência geral custa mais magicka que a especializada, mas às vezes convém estar preparado para tudo.”* **Manutenção, Instantâneo**
+
+@@ 47 par
+O conjurador recebe o Traço Resistência (**magia**, [Força do Feitiço]) por 1 rodada.

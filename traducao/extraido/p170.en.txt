@@ -1,0 +1,59 @@
+@@ 1 titulo
+Weapons
+
+@@ 2 par
+Conflict and danger are constants in Tamriel, and it is wise for adventurers to arm themselves. Weapons in UESRPG are divided in a number of different ways. First, there are two classes of weapons: melee and ranged. All weapons are defined by a {Weapon Profile}, which contains all the information necessary to use the weapon.
+
+@@ 3 titulo
+Weapon Qualities
+
+@@ 4 par
+Many weapons possess special rules, known as {Weapon} {Qualities}, that represent factors that set them apart from other weapons in some fashion.
+
+@@ 5 titulo
+“The Big Three”
+
+@@ 6 par
+Below are the three most important weapon qualities. Most weapons posses one of these qualities, which are critical to their identity. Their effects can stack on instances of themselves or with one another.
+
+@@ 7 par
+**Crushing (X)** Weapons with this quality can crush metal and bone alike. They deal bonus damage equal to the wielder’s Strength bonus (or X, if another value is given), capped at the AR of the hit location or BR of a shield used to block it.
+
+@@ 8 par
+**Splitting (X)** Weapons with this quality can deal savage wounds when properly brought to bear. They deal bonus damage equal to the wielder’s Strength bonus (or X, if another value is given), but only if the initial damage result causes the target to lose 1 or more HP.
+
+@@ 9 par
+**Slashing (X)** Weapons with this quality tear flesh with ease, dealing bonus damage equal to the wielder’s Strength bonus (or X, if another value is given) against unarmored hit locations.
+
+@@ 10 titulo
+Other Weapon Qualities
+
+@@ 11 par
+Listed below are many of the other qualities weapons may have. It is important to be familiar with the qualities your weapons possess and how they interact with one another!
+
+@@ 12 par
+**Complex** A character cannot move on a Turn that they are reloading this weapon.
+
+@@ 13 par
+**Concussive** The weapon causes heavy impacts and can send opponents sprawling. When a character triggers the bash Special Action after gaining advantage with this weapon, they gain a +20 bonus to the opposed test.
+
+@@ 14 par
+**Damaged (X)** Weapons with this quality deal X less damage. If this would ever render a character incapable of dealing damage with the weapon, even with the maximum possible roll, then the weapon is destroyed. Natural Weapons cannot receive this Quality. All instances of this quality stack.
+
+@@ 15 par
+**Dueling Weapon** Weapons with this quality add an additional degree of success to successful tests made to parry or Counter-Attack with them.
+
+@@ 16 par
+**Entangling** Attacks with this weapon cannot be parried or blocked. Instead of dealing damage, a successful attack with this weapon forces the opponent to make a Strength or Agility test. If they fail, they gain the Entangled (page 111) condition. They can spend 1 AP as a Secondary Action to repeat the test, freeing themselves and removing the condition on a success.
+
+@@ 17 par
+If this effect was applied by a melee attack, then should the target character leave the melee range of the Entangling weapon, the character wielding the weapon must choose to either let go of their weapon (maintaining the effect on the target) or keep their weapon (removing the effect from the target).
+
+@@ 18 par
+**Focus** Character treats the hand holding the weapon as a free hand for the purposes of casting spells. The weapon does not increase the range of any spell as a result of its reach.
+
+@@ 19 par
+**Exploit Weakness** These weapons are small and able to slip into gaps in a target’s defenses. Attacks with this weapon treat full armor as partial armor and partial armor as unarmored (but do not actually reduce the location’s AR). This can be used to trigger effects, such as Slashing, that interact with the level of armor the target is wearing.
+
+@@ 20 par
+**Flail** Weapons of this type are able to strike unpredictably. These weapons cannot be parried or countered, but cannot be used to parry or Counter-Attack either. If an attacker with this weapon and a defender blocking with a shield both pass their respective tests and the attacker’s degrees of success exceed those of the defender, then the defender does **not** block the attack as they normally would, and the attack is resolved as if the attacker had won. If a character critically fails an attack with a flail they hit themselves.

@@ -1,0 +1,122 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Dano**
+
+@@ 3 celula
+**Alcance**
+
+@@ 4 celula
+Muito Pequena
+
+@@ 5 celula
+1d4
+
+@@ 6 celula
+1 m (ganha a qualidade Pequena)
+
+@@ 7 celula
+Pequena
+
+@@ 8 celula
+1d6
+
+@@ 9 celula
+1 m
+
+@@ 10 celula
+Média
+
+@@ 11 celula
+1d8
+
+@@ 12 celula
+2 m
+
+@@ 13 celula
+Grande
+
+@@ 14 celula
+1d10
+
+@@ 15 celula
+3 m
+
+@@ 16 celula
+Enorme
+
+@@ 17 celula
+1d12
+
+@@ 18 celula
+4 m
+
+@@ 19 celula
+**Tipo**
+
+@@ 20 celula
+**Dano**
+
+@@ 21 celula
+**Alcance**
+
+@@ 22 celula
+Socos/Chutes
+
+@@ 23 celula
+1d4
+
+@@ 24 celula
+1 m
+
+@@ 25 celula
+Garras
+
+@@ 26 celula
+1d4; Cortante
+
+@@ 27 celula
+1 m
+
+@@ 28 titulo
+Armas Improvisadas
+
+@@ 29 par
+Em certas situações, o personagem pode ser obrigado a lutar com uma arma improvisada. Ataques com essas armas sofrem a penalidade habitual de -20 por destreinamento, a menos que o Estilo de Combate do personagem inclua armas improvisadas. A tabela abaixo traz orientações para o Mestre.
+
+@@ 30 centro
+**Orientações para Armas Improvisadas**
+
+@@ 31 par
+O Mestre pode atribuir a certas armas improvisadas qualidades apropriadas ao tipo de objeto.
+
+@@ 32 titulo
+Combate Desarmado
+
+@@ 33 par
+No combate desarmado, o personagem luta com suas Armas Naturais. Qualquer personagem pode tentar lutar dessa maneira, mesmo que combate desarmado não faça parte de seu Estilo de Combate. Ele faz um teste de Estilo de Combate usando Força ou Agilidade e, quando aplicável, sofre a penalidade padrão de -20 por usar uma perícia na qual não é treinado.
+
+@@ 34 par
+As Armas Naturais usam o perfil abaixo, a menos que o personagem tenha o Traço Armas Naturais (*), que substitui o perfil padrão. Se combate desarmado fizer parte de seu Estilo de Combate, ele poderá usar essa perícia nos ataques com Armas Naturais. Armas Naturais ignoram as regras para armas de uma mão, duas mãos ou mão e meia, não podem ser desarmadas nem encantadas.
+
+@@ 35 centro
+**Perfis Padrão de Armas Naturais**
+
+@@ 36 par
+**Aparar/Contra-Atacar Desarmado** Se um combatente desarmado enfrentar um oponente com arma de alcance **maior** e estiver dentro de seu próprio alcance de engajamento, poderá tentar Aparar os ataques dessa arma ou Contra-Atacar. Fora disso, personagens desarmados não podem Aparar nem Contra-Atacar ataques corpo a corpo.
+
+@@ 37 par
+**Agarrão** Em vez de um ataque normal, o personagem pode tentar agarrar o oponente. Para isso, faz um teste de Estilo de Combate, que deve incluir combate desarmado, resistido por Estilo de Combate desarmado, Atletismo ou Esquiva. Se vencer, o alvo recebe a Condição Contido. O alvo pode tentar escapar usando a ação Resistir; se tiver sucesso, se liberta.
+
+@@ 38 par
+O personagem sofre penalidade de -30 ao tentar agarrar alguém de tamanho maior e não pode agarrar alguém duas ou mais categorias de tamanho acima da sua. Enquanto mantiver o oponente Contido, não poderá se mover, mas poderá realizar as ações abaixo. Cada uma é uma Ação Principal que custa 1 PA:
+
+@@ 39 item
+**Imobilizar:** O personagem derruba a vítima e a si mesmo. Ele não sofre penalidades por estar Caído nos testes contra esse alvo.
+
+@@ 40 item
+**Mover:** O personagem pode mover a si mesmo e a vítima até um número de metros igual a seu Bônus de Força, em qualquer direção.
+
+@@ 41 item
+**Atacar:** O personagem pode fazer um ataque normal contra a vítima Contida, que não pode se defender. Deve usar uma arma de alcance de até 1 metro. Se o alvo estiver Caído e Contido e o personagem estiver armado, pode ser um Golpe de Misericórdia. Se estiver desarmado, pode fazer o alvo perder 1 PVg.

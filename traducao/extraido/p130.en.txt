@@ -1,0 +1,116 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Level:**
+
+@@ 9 celula
+**Cost:**
+
+@@ 10 celula
+**[Spell Str]**
+
+@@ 11 celula
+**Level:**
+
+@@ 12 celula
+**Cost:**
+
+@@ 13 celula
+**[Spell Str]**
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 titulo
+Alteration
+
+@@ 18 par
+The school of Alteration revolves around altering the physical and magical properties of the world. This can be used to augment the self and allies or hinder enemies.
+
+@@ 19 titulo
+Armor
+
+@@ 20 par
+*“Normal physical armor is far too bulky for most mages. This spell magically reinforces one’s being to be on par with even the most well forged steel.”* **Upkeep, Reinforce, Instant**
+
+@@ 21 par
+Caster gains [Spell Strength] AR to all hit locations for 1 minute. This spell only stacks with physical armor.
+
+@@ 22 titulo
+Burden
+
+@@ 23 par
+*“All that armor that bandit is wearing looks pretty heavy. And now it’s twice as heavy. Proof that Alteration is the best school of magic.”* **Upkeep, Direct**
+
+@@ 24 par
+Target character within 50m must make a Strength test (ignore encumbrance penalties) with a [Spell Strength] modifier or raise their Encumbrance level by one for 1 round. This spell can stack and each instance of this spell is upkept separately.
+
+@@ 25 titulo
+Feather
+
+@@ 26 par
+*“All that loot gets pretty heavy. And now it’s not. Even further proof that Alteration is the best school of magic.”* **Upkeep, Instant**
+
+@@ 27 centro
+**Cost:** 11
+
+@@ 28 par
+Caster lowers their Encumbrance level by one for 1 round and treats their armor as being one weight class lighter (character counts as being trained to wear this type of armor).
+
+@@ 29 titulo
+Jump
+
+@@ 30 par
+*“Leap towards the heavens! Bound for the sky! Remember to pack your slowfall amulet!”* **Instant**
+
+@@ 31 par
+The next time the caster jumps within 1 minute they may jump [Spell Strength] meters higher or further.
+
+@@ 32 centro
+“I don’t want to talk about it.”
+
+@@ 33 centro
+- Tarhiel
+
+@@ 34 titulo
+Levitate
+
+@@ 35 par
+*“Because sometimes just jumping does not cover it. Try not to abuse this and get it banned in every civilized province again.”* **Upkeep**
+
+@@ 36 par
+The caster gains the Flyer ([Spell Strength]) trait for 1 minute.
+
+@@ 37 titulo
+Lock
+
+@@ 38 par
+*“A useful but often overlooked spell, allowing one to magically seal a door or container with a simple incantation.”* **Instant**
+
+@@ 39 par
+The caster chooses a door or container within 1 meter, which immediately locks itself. Defeating this lock requires an extended Subterfuge test with a success threshold of [Spell Strength].

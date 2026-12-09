@@ -1,0 +1,194 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+1d4
+
+@@ 5 celula
+1d6
+
+@@ 6 celula
+1d8
+
+@@ 7 celula
+1d10
+
+@@ 8 celula
+2d6
+
+@@ 9 celula
+2d8
+
+@@ 10 celula
+2d10
+
+@@ 11 celula
+**Level:**
+
+@@ 12 celula
+**Cost:**
+
+@@ 13 celula
+**[Spell Str]**
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 celula
+**Level:**
+
+@@ 18 celula
+**Cost:**
+
+@@ 19 celula
+**[Spell Str]**
+
+@@ 20 celula
+**Level:**
+
+@@ 21 celula
+**Cost:**
+
+@@ 22 celula
+**[Spell Str]**
+
+@@ 23 celula
+**Level:**
+
+@@ 24 celula
+**Cost:**
+
+@@ 25 celula
+**[Spell Str]**
+
+@@ 26 celula
+1d4
+
+@@ 27 celula
+1d6
+
+@@ 28 celula
+1d8
+
+@@ 29 celula
+1d10
+
+@@ 30 celula
+2d6
+
+@@ 31 celula
+2d8
+
+@@ 32 celula
+2d10
+
+@@ 33 celula
+**Level:**
+
+@@ 34 celula
+**Cost:**
+
+@@ 35 celula
+**[Spell Str]**
+
+@@ 36 celula
+1d4
+
+@@ 37 celula
+1d6
+
+@@ 38 celula
+1d8
+
+@@ 39 celula
+1d10
+
+@@ 40 celula
+2d6
+
+@@ 41 celula
+2d8
+
+@@ 42 celula
+2d10
+
+@@ 43 titulo
+Destruction
+
+@@ 44 par
+The school of Destruction focuses on harming targets in a variety of ways, either through direct damage or sapping their abilities and defenses.
+
+@@ 45 titulo
+Chain Lightning
+
+@@ 46 par
+*“The satisfaction of popping your enemies’ heads off with a well-placed chain lightning is a feeling that is quite difficult to capture.”* **Ranged (50m), Attack, Overload (+WB to Dmg)**
+
+@@ 47 par
+Fires a bolt of lightning at target character within 50m. Deals [Spell Strength] shock damage. The bolt then jumps to another target of the caster’s choice within 10m and deals damage (use the first roll). Repeat this for a third and final target.
+
+@@ 48 titulo
+Disintegrate Armor
+
+@@ 49 par
+*“Nevermind the danger! The embarrassment alone of suddenly finding oneself denuded in the middle of battle can cause even the most stalwart opponent to reconsider and flee.”* **Ranged (100m), Attack**
+
+@@ 50 par
+Fires a bolt of energy at target character within 100m. Instead of dealing damage, this attack applies the Damaged ([Spell Strength]) quality to the piece of armor on the location it hits (or shield, if it is blocked by a shield).
+
+@@ 51 titulo
+Disintegrate Weapon
+
+@@ 52 par
+*“That’s a nice weapon you have there. It would be a shame if something happened to it.”* **Ranged (100m), Attack**
+
+@@ 53 par
+Fires a bolt of energy at target character within 100m. Instead of dealing damage, this attack applies the Damaged ([Spell Strength]) quality to weapons the character is wielding.
+
+@@ 54 titulo
+Drain Magicka
+
+@@ 55 par
+*“A waste of good magicka. Drains the target of their precious energies, rendering them nothing more than a man in a dress.***” Upkeep, Direct**
+
+@@ 56 par
+Target character within 50m must make a Willpower test or lose [Spell Strength] MP.
+
+@@ 57 titulo
+Fatigue
+
+@@ 58 par
+*“If for some reason you do not want to kill your target, you might opt to reduce their combat effectiveness in the hopes of getting them to surrender.***” Direct, Attack, Upkeep**
+
+@@ 59 par
+Target character within 50m must make an Endurance test with a [Spell Strength] modifier or lose 1 SP.
+
+@@ 60 titulo
+Poisonbloom
+
+@@ 61 par
+*“A vile spell by most standards. Magicka derived poisons are an excruciating way to go.”* **AoE (2m, sphere)****, Attack, Overload (+WB to Dmg)**
+
+@@ 62 par
+Target point within 100m explodes with poison gas. Deals [Spell Strength] poison damage to all targets caught within 2m.
+
+@@ 63 titulo
+Sunbeam
+
+@@ 64 par
+*“When you are dealing with a den full of vampires, accept no substitutes.”* **AoE (30m, beam)****, Attack, Overload (+WB to Dmg)**
+
+@@ 65 par
+Deals [Spell Strength] fire damage to all targets within a 1m wide line 30m in a chosen direction. Damage dealt counts as sunlight.

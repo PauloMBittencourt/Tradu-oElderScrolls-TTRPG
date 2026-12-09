@@ -1,0 +1,29 @@
+@@ 1 titulo
+A Faca dos Dedos
+
+@@ 2 par
+*“A Faca dos Dedos serve como cinco, protegendo seus pontos cardeais e sua teoria central; cinco estocadas separadas por microssegundos, como batucar na mesa, entediado, à espera do pão matinal.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Especialista) **Custo:** 500 XP **Dificuldade:** -20 **Efeito:** Antes do teste, escolha um alvo ao alcance corpo a corpo. Em caso de sucesso, faça um ataque corpo a corpo comum como Ação Livre, usando o teste da técnica como teste de ataque. Role o dano cinco vezes e use o maior resultado. Isso não se acumula com a qualidade de arma Comprovada nem com o traço Selvagem. O alvo não pode atacar o personagem até o início do próximo turno deste.
+
+@@ 3 titulo
+O Olhar da Confusão
+
+@@ 4 par
+*“Pinte olhos falsos por todo o rosto e esconda os verdadeiros entre eles; o adversário já não saberá para onde você olha.”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Efeito:** Ative no início de uma rodada; dura até o fim dela. Outros personagens devem passar num teste de Percepção ou Observar +0 para realizar uma Reação defensiva contra os ataques do Cantor da Espada.
+
+@@ 5 titulo
+A Ameaça dos Espelhos
+
+@@ 6 par
+*“Com o Atleta da Matemática, você poderia surgir em vários lugares durante um único duelo, ilustre e seguro.”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Efeito:** Ative no início de uma rodada; dura até o fim dela. A cada ataque ou Reação contra o Cantor da Espada, outros personagens devem primeiro passar num teste de Percepção ou Observar com -20. Quando o efeito termina, o Cantor da Espada perde 1 Ponto de Vigor.
+
+@@ 7 titulo
+O Cisne Vetorial
+
+@@ 8 par
+*“Braço estendido, joelho ao chão, carvão nos dentes para esconder o sorriso.”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** Variável **Efeito:** Ative como Ação Livre antes de um ataque corpo a corpo comum e escolha a penalidade do teste. O alvo do próximo ataque corpo a corpo bem-sucedido não pode reagir a ele, a menos que passe num teste de Percepção ou Observar com penalidade igual à escolhida.
+
+@@ 9 titulo
+O Raspador de Ossos
+
+@@ 10 par
+*“Guarda baixa, por cima, firme. Golpeie a 80 gramas, em qualquer grau menos este.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Dificuldade:** -10 por X **Efeito:** Escolha um alvo ao alcance corpo a corpo e a penalidade do teste. Em caso de sucesso, faça imediatamente um ataque corpo a corpo contra ele como Ação Livre com Shehai Shen She Ru. Escolha livremente o local atingido. Para resolver o ataque, reduza o limiar de ferimento do alvo em X.

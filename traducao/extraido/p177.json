@@ -1,0 +1,442 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.514400482177734,
+    377.9360046386719,
+    119.37039947509766,
+    396.5119934082031
+   ]
+  ],
+  "en": "Worn Armor",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    394.9129943847656,
+    299.1712341308594,
+    408.8940124511719
+   ],
+   [
+    36.25630187988281,
+    407.9129943847656,
+    167.11119079589844,
+    421.8940124511719
+   ]
+  ],
+  "en": "Worn armor encompasses anything that a character wears to protect their body from harm.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    433.3919982910156,
+    180.4698028564453,
+    447.3840026855469
+   ]
+  ],
+  "en": "Armor Rating & Hit Locations",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    446.9129943847656,
+    299.4225158691406,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    299.8252258300781,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    297.73101806640625,
+    486.8940124511719
+   ],
+   [
+    36.277198791503906,
+    485.9129943847656,
+    207.37997436523438,
+    499.8940124511719
+   ]
+  ],
+  "en": "A given piece of armor protects a single hit location on a character’s body. The standard uniform of the Imperial Legionaire, for example, is a steel breastplate (body), helmet (head), pauldrons/ bracers (arms), and greaves/boots (legs).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    511.9129943847656,
+    299.5780944824219,
+    525.8939819335938
+   ],
+   [
+    36.277198791503906,
+    524.9130249023438,
+    299.14984130859375,
+    538.8939819335938
+   ],
+   [
+    36.4994010925293,
+    538.1110229492188,
+    298.64691162109375,
+    551.322021484375
+   ],
+   [
+    36.37620162963867,
+    550.9130249023438,
+    299.2288818359375,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    289.9041442871094,
+    577.8939819335938
+   ]
+  ],
+  "en": "A piece of armor’s {Armor Rating} (AR) is a measure of how much protection it offers to that hit location: **any physical attacks that strike that hit location have their damage reduced by its AR.** Some armors also have additional AR values that protect against other damage types (such as magic AR).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    589.3920288085938,
+    106.26300048828125,
+    603.3839721679688
+   ]
+  ],
+  "en": "Armor Classes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    602.9130249023438,
+    300.0166320800781,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.2373962402344,
+    629.8939819335938
+   ],
+   [
+    36.45539855957031,
+    628.9130249023438,
+    164.5701904296875,
+    642.8939819335938
+   ]
+  ],
+  "en": "Instead of trying to keep track of the myriad styles of armor that exist, all armor in the UESRPG is divided into one of two classes: partial and full armor.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    654.9130249023438,
+    299.92095947265625,
+    668.8939819335938
+   ],
+   [
+    36.45539855957031,
+    667.9130249023438,
+    299.81488037109375,
+    681.8939819335938
+   ],
+   [
+    36.466400146484375,
+    680.9130249023438,
+    294.9190673828125,
+    694.8939819335938
+   ]
+  ],
+  "en": "{Partial Armor} is any piece of armor that does not entirely cover the hit location it is protecting. As a result it typically offers lower protection than full armor but weighs much less.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    381.9129943847656,
+    578.1578979492188,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    578.2252197265625,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    535.2739868164062,
+    421.8940124511719
+   ],
+   [
+    313.95831298828125,
+    420.9129943847656,
+    578.2928466796875,
+    434.8940124511719
+   ],
+   [
+    315.189208984375,
+    433.9129943847656,
+    577.9862670898438,
+    447.8940124511719
+   ],
+   [
+    315.4554138183594,
+    446.9129943847656,
+    578.2742919921875,
+    460.8940124511719
+   ],
+   [
+    315.24420166015625,
+    459.9129943847656,
+    577.6939086914062,
+    473.8940124511719
+   ],
+   [
+    315.4993896484375,
+    472.9129943847656,
+    578.8109741210938,
+    486.8940124511719
+   ],
+   [
+    315.25628662109375,
+    485.9129943847656,
+    511.1861267089844,
+    499.8940124511719
+   ]
+  ],
+  "en": "{Full Armor} is any piece of armor that almost entirely covers the hit location it is protecting. As a result it typically offers improved protection at the cost of increased weight. The combination of an armor’s class and material are what make up its complete profile. It is these combinations that characters choose from when picking armor. Unlike the weapon tables on the previous pages, **the armor tables on the next page have already factored in the effects of an armor’s material.** Simply pick the one you want, and you’re ready to go!",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.1881103515625,
+    511.9129943847656,
+    577.9498901367188,
+    525.718017578125
+   ],
+   [
+    315.1011047363281,
+    524.9130249023438,
+    578.1329345703125,
+    538.718017578125
+   ],
+   [
+    315.1122131347656,
+    537.9130249023438,
+    577.89013671875,
+    551.718017578125
+   ],
+   [
+    315.1122131347656,
+    550.9130249023438,
+    577.9153442382812,
+    564.718017578125
+   ]
+  ],
+  "en": "*Example: The Imperial Legion armor described above would be classified as partial steel armor given its material and level of coverage whereas a suit of plate armor would be classified as full steel armor instead. These classes were designed to be somewhat abstract.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9668884277344,
+    576.3920288085938,
+    398.31768798828125,
+    590.3839721679688
+   ]
+  ],
+  "en": "Armor Attributes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5071105957031,
+    589.9130249023438,
+    565.9991455078125,
+    603.8939819335938
+   ]
+  ],
+  "en": "All armor pieces have these attributes associated with them:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    602.9130249023438,
+    577.7766723632812,
+    616.8939819335938
+   ],
+   [
+    334.0889892578125,
+    615.9130249023438,
+    461.71990966796875,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Armor Rating (AR):** Any ARs the armor piece grants to the hit location that it covers.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    628.9130249023438,
+    528.1282958984375,
+    642.8939819335938
+   ]
+  ],
+  "en": "**Qualities:** Any armor qualities the armor has.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    641.9130249023438,
+    580.5570068359375,
+    655.8939819335938
+   ],
+   [
+    333.74468994140625,
+    654.9130249023438,
+    578.1355590820312,
+    668.8939819335938
+   ],
+   [
+    334.3882141113281,
+    667.9130249023438,
+    368.92822265625,
+    681.8939819335938
+   ]
+  ],
+  "en": "**ENC:** The Encumbrance value for a given piece of armor. ENC is halved when armor is worn (but not for carried shields).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    680.9130249023438,
+    578.8467407226562,
+    694.8939819335938
+   ],
+   [
+    334.3111877441406,
+    693.9130249023438,
+    565.8578491210938,
+    707.8939819335938
+   ]
+  ],
+  "en": "**Enchant Level (EL):** The maximum soul energy of any enchantment that can be placed on the piece of armor.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1431884765625,
+    706.9130249023438,
+    578.486572265625,
+    720.8939819335938
+   ],
+   [
+    334.0889892578125,
+    719.9130249023438,
+    565.77099609375,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Price:** The price of the armor piece in Drakes both for an individual piece (for one hit location) and the full suit.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

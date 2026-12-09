@@ -1,0 +1,893 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    52.17359924316406,
+    177.25987243652344,
+    77.9236068725586,
+    189.26988220214844
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    174.66720581054688,
+    177.25987243652344,
+    198.09719848632812,
+    189.26988220214844
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    322.3122863769531,
+    164.25987243652344,
+    347.8039245605469,
+    176.26988220214844
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    450.75469970703125,
+    164.25987243652344,
+    474.1847229003906,
+    176.26988220214844
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    326.5736083984375,
+    476.260009765625,
+    352.3236389160156,
+    488.2699890136719
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    453.6672058105469,
+    476.260009765625,
+    477.09722900390625,
+    488.2699890136719
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    491.6841735839844,
+    520.1542358398438,
+    504.3941955566406
+   ]
+  ],
+  "en": "Character’s eyes turn blue for 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    506.9341125488281,
+    545.7133178710938,
+    519.6441040039062
+   ]
+  ],
+  "en": "Character’s breath is minty fresh for 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    522.1840209960938,
+    521.9954223632812,
+    534.8939819335938
+   ]
+  ],
+  "en": "Character gains a strange scar at random.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    537.4338989257812,
+    492.0633544921875,
+    550.1438598632812
+   ]
+  ],
+  "en": "Character is invisible to themself.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    552.6838989257812,
+    527.2943115234375,
+    565.3938598632812
+   ]
+  ],
+  "en": "Character’s hair turns green for 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    567.933837890625,
+    560.1434326171875,
+    580.643798828125
+   ]
+  ],
+  "en": "Character’s skin turns transparent for 1d5 minutes.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    583.1837158203125,
+    515.4843139648438,
+    595.8936767578125
+   ]
+  ],
+  "en": "Character’s breath stinks for 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    598.4336547851562,
+    546.0452880859375,
+    611.1436157226562
+   ]
+  ],
+  "en": "Character smells smoke for the next 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    613.6835327148438,
+    533.0043334960938,
+    626.3934936523438
+   ]
+  ],
+  "en": "Character sweats profusely for 1d5 minutes.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    628.9334106445312,
+    505.4732971191406,
+    641.6433715820312
+   ]
+  ],
+  "en": "Character becomes extremely thirsty.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    644.1832885742188,
+    553.5933227539062,
+    656.8932495117188
+   ]
+  ],
+  "en": "Character begins to itch all over for 1d5 minutes.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    659.4332275390625,
+    523.6533813476562,
+    672.1431884765625
+   ]
+  ],
+  "en": "Character experiences a strange aftertaste.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    674.68310546875,
+    538.6742553710938,
+    687.39306640625
+   ]
+  ],
+  "en": "Character’s voice grows deeper for 1d5 hours.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    689.9330444335938,
+    549.4442749023438,
+    702.6430053710938
+   ]
+  ],
+  "en": "Character smells great for the next 1d5 minutes.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.5852966308594,
+    705.1829223632812,
+    549.472412109375,
+    717.8928833007812
+   ]
+  ],
+  "en": "Character’s hair grows rapidly for the next week.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    65.93599700927734,
+    170.74679565429688,
+    84.2239990234375
+   ]
+  ],
+  "en": "Alchemical Backfires",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    82.91300201416016,
+    299.3795166015625,
+    96.89399719238281
+   ],
+   [
+    36.277198791503906,
+    95.91300201416016,
+    299.03857421875,
+    109.89399719238281
+   ],
+   [
+    36.510398864746094,
+    108.91300201416016,
+    299.4203796386719,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.3038330078125,
+    135.8939971923828
+   ],
+   [
+    36.222198486328125,
+    134.91299438476562,
+    298.8124694824219,
+    148.8939971923828
+   ]
+  ],
+  "en": "Backfire effects for potions are divided into two types: creation backfires and potion backfires. **By default you should roll a d4 on the appropriate table to determine the effect.** You will typically be called to add the level of the backfiring effect to this result. The exact amount will be specified in the relevant section.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    115.62570190429688,
+    162.00999450683594,
+    216.72471618652344,
+    174.02000427246094
+   ]
+  ],
+  "en": "**Creation Backfire Effects**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    89.3822021484375,
+    192.6841278076172,
+    282.9515686035156,
+    205.3941192626953
+   ],
+   [
+    89.73090362548828,
+    204.6841278076172,
+    278.5289611816406,
+    217.3941192626953
+   ],
+   [
+    89.51529693603516,
+    216.6841278076172,
+    145.72430419921875,
+    229.3941192626953
+   ],
+   [
+    89.3822021484375,
+    231.9340057373047,
+    274.92962646484375,
+    244.6439971923828
+   ],
+   [
+    89.59449768066406,
+    243.9340057373047,
+    272.0035095214844,
+    256.6440124511719
+   ],
+   [
+    88.42849731445312,
+    255.9340057373047,
+    209.3665008544922,
+    268.6440124511719
+   ],
+   [
+    89.385498046875,
+    271.1839904785156,
+    267.51416015625,
+    283.8940124511719
+   ],
+   [
+    89.73090362548828,
+    283.1839904785156,
+    267.46087646484375,
+    295.8940124511719
+   ],
+   [
+    89.56590270996094,
+    295.1839904785156,
+    142.1759033203125,
+    307.8940124511719
+   ],
+   [
+    88.87840270996094,
+    310.43389892578125,
+    277.02783203125,
+    323.1439208984375
+   ],
+   [
+    89.41629791259766,
+    322.43389892578125,
+    261.22430419921875,
+    335.1439208984375
+   ],
+   [
+    89.43609619140625,
+    334.43389892578125,
+    278.36614990234375,
+    347.1439208984375
+   ],
+   [
+    89.52519989013672,
+    346.43389892578125,
+    269.5642395019531,
+    359.1439208984375
+   ],
+   [
+    89.51529693603516,
+    358.43389892578125,
+    243.3033905029297,
+    371.1439208984375
+   ],
+   [
+    88.94770050048828,
+    373.68377685546875,
+    271.9273986816406,
+    386.393798828125
+   ],
+   [
+    89.73090362548828,
+    385.68377685546875,
+    273.8388977050781,
+    398.393798828125
+   ],
+   [
+    86.435302734375,
+    400.9336853027344,
+    279.1730651855469,
+    413.6437072753906
+   ],
+   [
+    89.22270202636719,
+    412.9336853027344,
+    271.3027648925781,
+    425.6437072753906
+   ],
+   [
+    89.56590270996094,
+    424.9336853027344,
+    280.7439880371094,
+    437.6437072753906
+   ],
+   [
+    89.6615982055664,
+    436.9336853027344,
+    226.85067749023438,
+    449.6437072753906
+   ],
+   [
+    89.385498046875,
+    452.18359375,
+    280.16400146484375,
+    464.89361572265625
+   ],
+   [
+    89.6615982055664,
+    464.18359375,
+    261.2796325683594,
+    476.89361572265625
+   ],
+   [
+    89.59449768066406,
+    476.18359375,
+    273.9244689941406,
+    488.89361572265625
+   ],
+   [
+    89.43609619140625,
+    488.18359375,
+    269.0641784667969,
+    500.89361572265625
+   ],
+   [
+    89.43609619140625,
+    500.18359375,
+    278.7461242675781,
+    512.8936157226562
+   ],
+   [
+    88.82559967041016,
+    512.1836547851562,
+    151.18560791015625,
+    524.8936157226562
+   ],
+   [
+    89.3656997680664,
+    527.4335327148438,
+    281.0751647949219,
+    540.1434936523438
+   ],
+   [
+    89.6615982055664,
+    539.4335327148438,
+    277.9386291503906,
+    552.1434936523438
+   ],
+   [
+    89.55599975585938,
+    551.4335327148438,
+    281.5460205078125,
+    564.1434936523438
+   ],
+   [
+    89.53510284423828,
+    563.4335327148438,
+    284.5750732421875,
+    576.1434936523438
+   ],
+   [
+    89.56590270996094,
+    575.4335327148438,
+    263.36395263671875,
+    588.1434936523438
+   ],
+   [
+    88.87840270996094,
+    590.6834106445312,
+    257.8277282714844,
+    603.3933715820312
+   ],
+   [
+    89.59449768066406,
+    602.6834106445312,
+    276.5335388183594,
+    615.3933715820312
+   ],
+   [
+    89.43609619140625,
+    614.6834106445312,
+    285.6260681152344,
+    627.3933715820312
+   ],
+   [
+    89.56590270996094,
+    626.6834106445312,
+    193.39491271972656,
+    639.3933715820312
+   ],
+   [
+    89.3656997680664,
+    641.9332885742188,
+    265.1733703613281,
+    654.6432495117188
+   ],
+   [
+    89.53510284423828,
+    653.9332885742188,
+    275.51416015625,
+    666.6432495117188
+   ],
+   [
+    89.43609619140625,
+    665.9332885742188,
+    253.55409240722656,
+    678.6432495117188
+   ]
+  ],
+  "en": "**Nothing!** The potion seems to be fizzling with no sign of stopping but is otherwise fine and can be used normally. **Nothing!** The potion is created, and apart from being thick, brown, and smelly, it appears fine. The potion counts as backfired. **Poof!** The potion suddenly erupts into a semi- solid pillar of foam, making a huge mess. The potion is lost. **Whoops!** The potion has congealed into a solid, rubbery mass and has potentially ruined the tools used to make it. The potion is lost, and the character must make a Luck test or the toolset used to make it is completely destroyed. **Yuck!** The potion smells awful and seems to be slightly chunky. The potion counts as backfired. ***Fizz*** The potions begins boiling uncontrollably, filling the air with terrible smelling fumes. The potion is lost, and everyone in the area must pass a Willpower test or begin vomiting. **Poison!** The potion begins giving off toxic fumes and is now obviously poison. Everyone who breathes the fumes takes 1d8 poison damage to the body (ignores armor). Anyone who drinks the potion takes 3d8 poison damage to the body (ignores armor). **It Burns!** The potion has turned to a boiling acid and burned through its container onto whatever lies below. The character must pass an Agility test or take 1d6 damage to a random hit location. The potion and the tools used to create it are lost. **Wh-What?** The potion has turned black, is bubbling uncontrollably, and is giving off steam in a way that sounds like inhuman screaming. The potion counts as backfired. **Boom!** The potion explodes, dealing 2d8 fire damage to anyone within 5 meters. The potion, tools, and a fair amount of hair are all lost.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    422.8475036621094,
+    70.38400268554688
+   ]
+  ],
+  "en": "Potion Backfire Effects",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    69.91300201416016,
+    577.9111938476562,
+    83.89399719238281
+   ],
+   [
+    315.2771911621094,
+    82.91300201416016,
+    578.4714965820312,
+    96.89399719238281
+   ],
+   [
+    314.5852966308594,
+    95.91300201416016,
+    580.544677734375,
+    109.89399719238281
+   ],
+   [
+    314.8174133300781,
+    108.91300201416016,
+    578.4070434570312,
+    122.89399719238281
+   ],
+   [
+    313.931884765625,
+    121.91300201416016,
+    579.2631225585938,
+    135.8939971923828
+   ]
+  ],
+  "en": "Some results on the above table indicate that the potion itself has backfired. This means that the potion has gained some additional (typically negative) effect beyond what the alchemist intended. Mark the potion as “backfired” on the character’s sheet and roll 1d10 on the potion backfire table below when it is consumed:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    398.906005859375,
+    149.00999450683594,
+    491.6050109863281,
+    161.02000427246094
+   ]
+  ],
+  "en": "**Potion Backfire Effects**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    356.327392578125,
+    179.6841278076172,
+    563.4364624023438,
+    192.3941192626953
+   ],
+   [
+    356.6969909667969,
+    191.6841278076172,
+    568.885986328125,
+    204.3941192626953
+   ],
+   [
+    356.4847106933594,
+    206.9340057373047,
+    465.2740173339844,
+    219.6439971923828
+   ],
+   [
+    356.0502014160156,
+    222.1840057373047,
+    551.3099365234375,
+    234.8939971923828
+   ],
+   [
+    356.5386047363281,
+    234.1840057373047,
+    555.9056396484375,
+    246.8939971923828
+   ],
+   [
+    356.5386047363281,
+    246.1840057373047,
+    541.695556640625,
+    258.8940124511719
+   ],
+   [
+    356.518798828125,
+    258.1839904785156,
+    497.84674072265625,
+    270.8940124511719
+   ],
+   [
+    356.4880065917969,
+    273.43389892578125,
+    561.4374389648438,
+    286.1439208984375
+   ],
+   [
+    356.5386047363281,
+    285.43389892578125,
+    567.1165771484375,
+    298.1439208984375
+   ],
+   [
+    356.5386047363281,
+    297.43389892578125,
+    475.7886047363281,
+    310.1439208984375
+   ],
+   [
+    356.46820068359375,
+    312.68389892578125,
+    557.3875732421875,
+    325.3939208984375
+   ],
+   [
+    356.5386047363281,
+    324.68389892578125,
+    546.7185668945312,
+    337.3939208984375
+   ],
+   [
+    356.76409912109375,
+    336.68389892578125,
+    560.0512084960938,
+    349.3939208984375
+   ],
+   [
+    356.46820068359375,
+    351.9336853027344,
+    567.147705078125,
+    364.6437072753906
+   ],
+   [
+    356.6969909667969,
+    363.9336853027344,
+    559.6770629882812,
+    376.6437072753906
+   ],
+   [
+    356.6376037597656,
+    375.9336853027344,
+    525.007568359375,
+    388.6437072753906
+   ],
+   [
+    356.4880065917969,
+    391.1836853027344,
+    552.7474365234375,
+    403.8937072753906
+   ],
+   [
+    356.5386047363281,
+    403.1836853027344,
+    541.3056640625,
+    415.8937072753906
+   ],
+   [
+    356.4241943359375,
+    418.43359375,
+    572.9703979492188,
+    431.14361572265625
+   ],
+   [
+    356.5386047363281,
+    430.43359375,
+    557.2586059570312,
+    443.14361572265625
+   ],
+   [
+    356.76409912109375,
+    442.43359375,
+    505.1241149902344,
+    455.14361572265625
+   ]
+  ],
+  "en": "**Could be Worse!** Roll 2d8 on the minor effects table below and apply the result along with the normal ones. **Nothing!** Nothing happens. **Yuck!** The potion applies its effects as usual, but it tastes terrible! The character must pass a Willpower test with a -20 penalty or vomit uncontrollably, rendering them helpless for 1 round. **Poison!** When a character consumes the potion they take 2d10 poison damage to the body (ignores armor) in addition to the usual effects. **I can’t See!** When a character consumes the potion, they gain the blinded condition for 1d5 hours in addition to the usual effects as their vision goes dark. **It Burns!** When a character consumes the potion they burst into flames, gaining the burning (1) condition on the body in addition to the usual effects. **Paralysis!** When a character consumes the potion, they are also instantly paralyzed for 1d5 rounds. **Lethal Poison!** When a character consumes the potion, they take 3d8 poison damage to the body (ignoring armor) in addition to the usual effects.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    417.468994140625,
+    461.0101013183594,
+    473.0689697265625,
+    473.02008056640625
+   ]
+  ],
+  "en": "**Minor Effects**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ }
+]

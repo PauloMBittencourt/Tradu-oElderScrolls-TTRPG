@@ -1,0 +1,538 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    385.4200134277344,
+    159.7934112548828,
+    408.6400146484375
+   ]
+  ],
+  "en": "Shadow Magic",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    420.9129943847656,
+    298.960693359375,
+    434.7179870605469
+   ],
+   [
+    35.6963996887207,
+    433.9129943847656,
+    98.53939819335938,
+    447.7179870605469
+   ],
+   [
+    35.68980026245117,
+    447.1109924316406,
+    298.9951171875,
+    460.3219909667969
+   ],
+   [
+    36.4994010925293,
+    460.1109924316406,
+    75.21940612792969,
+    473.3219909667969
+   ],
+   [
+    35.507198333740234,
+    472.9129943847656,
+    299.1948547363281,
+    486.8940124511719
+   ],
+   [
+    36.466400146484375,
+    485.9129943847656,
+    299.70513916015625,
+    499.8940124511719
+   ],
+   [
+    36.543399810791016,
+    498.9129943847656,
+    299.5313415527344,
+    512.8939819335938
+   ],
+   [
+    36.25630187988281,
+    511.9129943847656,
+    221.45994567871094,
+    525.8939819335938
+   ]
+  ],
+  "en": "*The character has learned the secrets of the shadows and may wield Shadow Magic.* **400 XP, and must complete a rite which grants the elite advance.** An obscure but powerful form of magic, Shadow Magic was discovered by Azra Nightwielder: the first mage to realize that shadow was not simply an absence of light, but a reflection of possible worlds created by forces in conflict.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    537.9130249023438,
+    299.8041687011719,
+    551.8939819335938
+   ],
+   [
+    36.24420166015625,
+    550.9130249023438,
+    299.65826416015625,
+    564.8939819335938
+   ],
+   [
+    36.45539855957031,
+    563.9130249023438,
+    298.9342346191406,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.1213073730469,
+    590.8939819335938
+   ],
+   [
+    35.925201416015625,
+    589.9130249023438,
+    205.1689453125,
+    603.8939819335938
+   ]
+  ],
+  "en": "Shadow Magic involves the manipulation of shadows in order to affect the forces creating it. Shadow mages can potentially change the past, present, and future in this way. Shadow Magic is most common around the border of Hammerfell, Skyrim and High Rock, and is rarely seen elsewhere.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    611.9359741210938,
+    209.48240661621094,
+    630.5120239257812
+   ]
+  ],
+  "en": "Becoming a Shadow Mage",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    628.9130249023438,
+    299.25836181640625,
+    642.8939819335938
+   ],
+   [
+    36.11220169067383,
+    641.9130249023438,
+    301.4971008300781,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    299.6224060058594,
+    668.8939819335938
+   ],
+   [
+    36.466400146484375,
+    667.9130249023438,
+    299.17724609375,
+    681.8939819335938
+   ],
+   [
+    36.117698669433594,
+    680.9130249023438,
+    299.1937255859375,
+    694.8939819335938
+   ],
+   [
+    36.24420166015625,
+    693.9130249023438,
+    299.3492431640625,
+    707.8939819335938
+   ],
+   [
+    36.0077018737793,
+    706.9130249023438,
+    299.4985046386719,
+    720.8939819335938
+   ],
+   [
+    36.24530029296875,
+    719.9130249023438,
+    115.69719696044922,
+    733.8939819335938
+   ]
+  ],
+  "en": "In order to purchase any Shadow Magic talents, have a Convergence Rating, or utilize Congruence Powers or Rituals, a character must have the Shadow Mage elite advance. Becoming a Shadow Mage is a difficult and grueling endeavor, but once this journey is completed, the character gains access to possibilities that exist beyond the ordinary understanding of magic—to wield the power of shadows and transcend the boundaries of light and darkness.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    56.913002014160156,
+    578.4449462890625,
+    70.89399719238281
+   ],
+   [
+    315.2221984863281,
+    69.91300201416016,
+    578.9637451171875,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.8385009765625,
+    96.89399719238281
+   ],
+   [
+    315.0076904296875,
+    95.91300201416016,
+    579.2927856445312,
+    109.89399719238281
+   ],
+   [
+    314.9361877441406,
+    108.91300201416016,
+    578.6723022460938,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.5762329101562,
+    135.8939971923828
+   ],
+   [
+    315.24420166015625,
+    134.91299438476562,
+    578.3163452148438,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    578.134521484375,
+    161.8939971923828
+   ],
+   [
+    315.4169006347656,
+    160.91299438476562,
+    578.037841796875,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.1632080078125,
+    187.8939971923828
+   ],
+   [
+    315.2221984863281,
+    186.91299438476562,
+    578.616455078125,
+    200.8939971923828
+   ],
+   [
+    315.2991943359375,
+    199.91299438476562,
+    502.3730773925781,
+    213.8939971923828
+   ]
+  ],
+  "en": "The path to becoming a Shadow Mage requires completing a ritual that binds the character to the shadows. This ritual not only opens their soul to shadow magic but also shapes the way they wield it, tying their power to one of three governing attributes: Intelligence, Perception, or Personality. These attributes reflect the unique approach and philosophy the character adopts in their mastery of shadow magic. These rituals are extremely rare and difficult to find. They are not common knowledge, and are generally only known to those who have undertaken the rituals themselves. Once found, learning and comprehending these rituals requires that the character pass a -20 lore test which, if failed, can be reattempted the following day.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    225.91299438476562,
+    578.68212890625,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    578.447021484375,
+    252.8939971923828
+   ],
+   [
+    315.0076904296875,
+    251.91299438476562,
+    578.4667358398438,
+    265.8940124511719
+   ],
+   [
+    315.54339599609375,
+    264.9129943847656,
+    578.3971557617188,
+    278.8940124511719
+   ],
+   [
+    315.4664001464844,
+    277.9129943847656,
+    578.0907592773438,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    578.3148193359375,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    577.4691772460938,
+    317.8940124511719
+   ],
+   [
+    315.0902099609375,
+    316.9129943847656,
+    578.1552124023438,
+    330.8940124511719
+   ],
+   [
+    315.1122131347656,
+    329.9129943847656,
+    439.6036682128906,
+    343.8940124511719
+   ]
+  ],
+  "en": "Each of these rituals asks the character to make a test against themselves. This is achieved by the player making their own test while the GM makes a test using the same target number in secret. The two results are compared and resolved as a normal opposed test, and the opposed test is rerolled in the case of a tie. This test represents the struggle between the character and their alternate selves to complete the goal of the specific ritual. Once a ritual is successfully completed, the character gains the Convergence Rating (1) trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    355.3919982910156,
+    457.2193298339844,
+    369.3840026855469
+   ]
+  ],
+  "en": "The Rite of Secret Knowledge",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    368.9129943847656,
+    578.8043212890625,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    578.6712646484375,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    578.3484497070312,
+    408.8940124511719
+   ],
+   [
+    315.54339599609375,
+    407.9129943847656,
+    580.6422729492188,
+    421.8940124511719
+   ],
+   [
+    314.9031982421875,
+    420.9129943847656,
+    578.8076171875,
+    434.8940124511719
+   ],
+   [
+    315.189208984375,
+    433.9129943847656,
+    452.54962158203125,
+    447.8940124511719
+   ]
+  ],
+  "en": "The Rite of Secret Knowledge demands both intellectual rigor and a willingness to endure isolation from a prospective shadow mage. They must withdraw from all distractions, entering a state of solitary contemplation for one uninterrupted week. During this time, they create a unique book—a vessel for their understanding of shadow magic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    459.9129943847656,
+    578.3931884765625,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    580.519287109375,
+    486.8940124511719
+   ],
+   [
+    315.25628662109375,
+    485.9129943847656,
+    578.3930053710938,
+    499.8940124511719
+   ],
+   [
+    315.2771911621094,
+    498.9129943847656,
+    578.4036254882812,
+    512.8939819335938
+   ],
+   [
+    315.54339599609375,
+    511.9129943847656,
+    578.1455078125,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    578.1884155273438,
+    538.8939819335938
+   ],
+   [
+    315.4554138183594,
+    537.9130249023438,
+    578.4130249023438,
+    551.8939819335938
+   ],
+   [
+    315.4554138183594,
+    550.9130249023438,
+    578.2070922851562,
+    564.8939819335938
+   ],
+   [
+    315.4554138183594,
+    563.9130249023438,
+    578.1904907226562,
+    577.8939819335938
+   ],
+   [
+    315.2673034667969,
+    576.9130249023438,
+    578.0526123046875,
+    590.8939819335938
+   ],
+   [
+    315.2673034667969,
+    589.9130249023438,
+    578.1883544921875,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    578.5468139648438,
+    616.8939819335938
+   ],
+   [
+    315.54339599609375,
+    615.9130249023438,
+    578.1454467773438,
+    629.8939819335938
+   ],
+   [
+    315.0351867675781,
+    628.9130249023438,
+    578.130126953125,
+    642.8939819335938
+   ],
+   [
+    315.2771911621094,
+    641.9130249023438,
+    564.6044921875,
+    655.8939819335938
+   ]
+  ],
+  "en": "In order to begin this ritual, the character must craft an obsidian tome with meticulous care. Doing so requires the use of paper, polished obsidian for the cover, and the hair of a creature with a black soul to bind the pages to the cover. Then, the prospective shadow mage must mix a small amount of their own blood into a pot of ink, a process that deals 1 damage to the character, to create the ink required to continue with this ritual. The material costs for these items are difficult to calculate, as some of these components are not commonly available and may need to be harvested or found out in the world. However, once these items have been acquired, binding the pages onto the cover to create the book is not complex, but it is rather time-consuming. From start to finish, the process takes 8 hours of active work for the first time. For any subsequent times the character crafts this book, the duration required to complete this task is halved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    667.9130249023438,
+    578.4403686523438,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    578.3775024414062,
+    694.8939819335938
+   ],
+   [
+    315.2771911621094,
+    693.9130249023438,
+    578.12255859375,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.6510620117188,
+    720.8939819335938
+   ],
+   [
+    315.24530029296875,
+    719.9130249023438,
+    578.1664428710938,
+    733.8939819335938
+   ]
+  ],
+  "en": "Contrary to the process of bookbinding, conducting the ritual itself is far from straightforward. While the prospective shadow mage crafts their book, so do their shadows in an unknowable number. As such, the book is not a static creation – it is a conduit linking the character to alternate versions of their prospective",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

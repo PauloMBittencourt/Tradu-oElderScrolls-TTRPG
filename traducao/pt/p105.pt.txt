@@ -1,0 +1,65 @@
+@@ 1 celula
+**Modificador**
+
+@@ 2 celula
+**Exemplos Comuns**
+
+@@ 3 celula
+Desvantagem Menor (-10)
+
+@@ 4 celula
+Atirar com vento fraco
+
+@@ 5 celula
+Desvantagem (-20)
+
+@@ 6 celula
+Atirar com vento moderado; alvo caído
+
+@@ 7 celula
+Desvantagem Maior (-30)
+
+@@ 8 celula
+Vento forte ou pouca visibilidade
+
+@@ 9 titulo
+Combate à Distância
+
+@@ 10 par
+Combate à distância é qualquer combate travado de longe, com armas que precisam ser disparadas, arremessadas ou lançadas contra o alvo. As armas à distância que um personagem pode usar constam de suas perícias Estilo de Combate.
+
+@@ 11 par
+Os ataques à distância são resolvidos de modo semelhante aos ataques corpo a corpo, mas não podem ser Aparados nem Contra-Atacados. **Atacantes à distância não podem obter nem usar Vantagens.** As armas à distância têm atributos próprios que as distinguem das armas corpo a corpo:
+
+@@ 12 par
+O {Alcance} das armas à distância é definido por três números, em vez de apenas um: as distâncias máximas de alcance curto, efetivo e longo. Ataques contra alvos no alcance curto recebem +10 no teste de ataque; ataques no alcance longo sofrem -20.
+
+@@ 13 par
+A {Recarga} indica quantos PA são necessários para recarregar uma arma que usa munição. Para isso, usa-se a ação Sacar Arma.
+
+@@ 14 titulo
+Modificadores Circunstanciais do Combate à Distância
+
+@@ 15 par
+Como em qualquer teste, a dificuldade dos testes de combate à distância deve refletir o ambiente e as circunstâncias. O Mestre pode classificar as condições desfavoráveis numa escala simples; em geral, a penalidade não deve passar de -30. A tabela abaixo apresenta a escala e alguns exemplos.
+
+@@ 16 centro
+**Modificadores Circunstanciais do Combate à Distância**
+
+@@ 17 titulo
+Atirar Montado
+
+@@ 18 par
+Um personagem pode usar armas à distância enquanto estiver montado, mas seu Estilo de Combate é limitado pela perícia Montaria de quem controla a montaria. Se seu Grau em Estilo de Combate for maior que seu Grau em Montaria, use o Grau em Montaria.
+
+@@ 19 titulo
+Ataques de Área
+
+@@ 20 par
+Alguns ataques à distância, geralmente feitiços, afetam uma área. Ataques de Área que causam dano só podem ser defendidos com Esquiva ou Bloqueio, e apenas se o personagem perceber o ataque.
+
+@@ 21 par
+Com um Bloqueio bem-sucedido, o personagem reduz o dano recebido pela metade, arredondando para cima, antes de resolver os efeitos. Com uma Esquiva bem-sucedida, pode se mover 1 metro em qualquer direção, como de costume, sem provocar Ataques de Oportunidade. Se isso o levar para fora da área de efeito, não será afetado.
+
+@@ 22 par
+Os Ataques de Área são resolvidos contra o Tronco.

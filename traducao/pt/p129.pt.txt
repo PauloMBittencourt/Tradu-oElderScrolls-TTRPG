@@ -1,0 +1,86 @@
+@@ 1 celula
+**Nível**
+
+@@ 2 celula
+**Nome**
+
+@@ 3 celula
+Novato
+
+@@ 4 celula
+Aprendiz
+
+@@ 5 celula
+Oficial
+
+@@ 6 celula
+Adepto
+
+@@ 7 celula
+Perito
+
+@@ 8 celula
+Mestre
+
+@@ 9 celula
+Grão-Mestre
+
+@@ 10 titulo
+Feitiços Convencionais
+
+@@ 11 par
+Feitiços Convencionais são fórmulas comprovadas, claramente ligadas a uma só escola e capazes de produzir um único efeito. Foram aperfeiçoados por gerações de magos de Tamriel: encantamentos e padrões simples e elegantes, de resultados confiáveis. Esta seção apresenta suas regras e uma lista completa.
+
+@@ 12 titulo
+Perfis dos Feitiços
+
+@@ 13 par
+Cada perfil de Feitiço Convencional inclui nome, escola, níveis e Força do Feitiço, custos de Magicka correspondentes, Atributos e regras para resolver o efeito. A Força do Feitiço é uma variável que quantifica sua potência na descrição e se baseia no Nível do Feitiço.
+
+@@ 14 centro
+**Níveis e Nomes dos Feitiços**
+
+@@ 15 par
+**Salvo indicação em contrário, efeitos de um feitiço não se acumulam consigo mesmos.**
+
+@@ 16 titulo
+Atributos dos Feitiços
+
+@@ 17 par
+Muitos feitiços têm Atributos em seus perfis que modificam ou esclarecem seu funcionamento. As regras abaixo valem para todos os tipos de feitiço e estão aqui por conveniência:
+
+@@ 18 item
+**Ataque:** Usar este efeito conta como Atacar para o limite de ataques por rodada.
+
+@@ 19 item
+**Instantâneo:** Pode ser conjurado como Ação Secundária, no próprio Turno ou como Reação fora dele.
+
+@@ 20 item
+**Manutenção:** Quando o efeito termina, o conjurador pode usar uma Ação Livre para renovar seus efeitos, testes e rolagens exigidos, exceto o teste de conjuração, sobre os alvos originais, e sua duração. Para isso, paga o custo original do feitiço, desde que seus requisitos, como alcance, ainda sejam atendidos.
+
+@@ 21 par
+Se o feitiço não indicar duração, trate-a como 1 rodada para fins de Manutenção. Um feitiço sem duração indicada também não pode ser mantido se o conjurador tiver lançado outro desde a conjuração original. Se tiver o Atributo Ataque, mantê-lo conta para o limite máximo de ataques por rodada.
+
+@@ 22 item
+**Sobrecarga:** O conjurador recebe um efeito extra, conforme a descrição, se não contiver o feitiço.
+
+@@ 23 item
+**Reforçar:** Por padrão, este Atributo não tem efeito adicional. Com os Talentos Guarda Mágica e Defensor Arcano (página 83), o personagem recebe um bônus no efeito se não contiver o feitiço.
+
+@@ 24 item
+**À Distância (alcance):** O feitiço pode afetar um alvo dentro do alcance indicado.
+
+@@ 25 item
+**Corpo a Corpo (alcance):** O feitiço conta como corpo a corpo, com o alcance indicado, e não provoca Ataques de Oportunidade.
+
+@@ 26 item
+**Área de Efeito (alcance, forma):** Conta como ataque à distância que afeta uma área da forma e raio indicados. Áreas de Efeito em Pulso também afetam o conjurador.
+
+@@ 27 item
+**Direto:** O feitiço tem um ou mais alvos, mas não é um ataque e não pode ser defendido pelos meios normais.
+
+@@ 28 item
+**Elo Mental (X):** Reduz o máximo de PA do conjurador em X, até o mínimo de zero.
+
+@@ 29 item
+**[Variação]:** O feitiço tem várias Variações, cada uma correspondente a um dos itens listados. Cada Variação é um feitiço distinto que deve ser aprendido separadamente.

@@ -1,0 +1,212 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**BR**
+
+@@ 3 celula
+**(1/2 value base)**
+
+@@ 4 celula
+**Qualities**
+
+@@ 5 celula
+**ENC**
+
+@@ 6 celula
+**Enchant Lvl**
+
+@@ 7 celula
+**Price**
+
+@@ 8 celula
+Hide Shield
+
+@@ 9 celula
+(3) 4 vs frost
+
+@@ 10 celula
+**Light**
+
+@@ 11 celula
+Chitin Shield
+
+@@ 12 celula
+(4) 5 vs fire
+
+@@ 13 celula
+Leather Shield
+
+@@ 14 celula
+(4) 5 vs fire
+
+@@ 15 celula
+**Light**
+
+@@ 16 celula
+Fur Shield
+
+@@ 17 celula
+(4) 5 vs frost
+
+@@ 18 celula
+**Light**
+
+@@ 19 celula
+Netch Leather Shield
+
+@@ 20 celula
+(4) 5 vs shock
+
+@@ 21 celula
+**Light**
+
+@@ 22 celula
+Bonemold Shield
+
+@@ 23 celula
+**Light**
+
+@@ 24 celula
+Iron Shield
+
+@@ 25 celula
+**Medium**
+
+@@ 26 celula
+Moonstone Shield
+
+@@ 27 celula
+**Light**
+
+@@ 28 celula
+Magic
+
+@@ 29 celula
+Dreugh Shield
+
+@@ 30 celula
+**Medium**
+
+@@ 31 celula
+, Magic
+
+@@ 32 celula
+Steel Shield
+
+@@ 33 celula
+**Medium**
+
+@@ 34 celula
+Dwemer Shield
+
+@@ 35 celula
+**Medium**
+
+@@ 36 celula
+Magic
+
+@@ 37 celula
+Mithril Shield
+
+@@ 38 celula
+Magic
+
+@@ 39 celula
+Orichalcum Shield
+
+@@ 40 celula
+**Medium**
+
+@@ 41 celula
+Adamantium Shield
+
+@@ 42 celula
+**Medium**
+
+@@ 43 celula
+Malachite Shield
+
+@@ 44 celula
+Magic
+
+@@ 45 celula
+Dragonscale Shield
+
+@@ 46 celula
+**Medium**
+
+@@ 47 celula
+, Magic
+
+@@ 48 celula
+Ebony Shield
+
+@@ 49 celula
+**Heavy**
+
+@@ 50 celula
+Magic
+
+@@ 51 celula
+Daedric Shield
+
+@@ 52 celula
+**Heavy**
+
+@@ 53 celula
+Magic
+
+@@ 54 celula
+Stalhrim Shield
+
+@@ 55 celula
+(6) 12 vs frost
+
+@@ 56 celula
+**Medium**
+
+@@ 57 celula
+Magic
+
+@@ 58 celula
+Dragonbone Shield
+
+@@ 59 celula
+**Heavy**
+
+@@ 60 celula
+Magic
+
+@@ 61 titulo
+Shields
+
+@@ 62 par
+Shields are defensive weapons used to protect their wielders from enemy attack. They are considered a type of armor in this system but do not follow the normal rules for armor.
+
+@@ 63 titulo
+Block Rating
+
+@@ 64 par
+Instead of an AR, shields have a {Block Rating} (BR), which reflects a combination of the shield’s coverage and toughness. If a character blocks an attack with a shield, then the attacker rolls damage with the attacking weapon. If the damage result is less than or equal to the shield’s BR, nothing happens. If the damage result exceeds the shield’s BR, then the character takes that damage on their shield arm. **Shields count their BR as being half as much (round up) against attacks that deal magic damage unless they have a unique BR listed for magical attacks.**
+
+@@ 65 par
+This reflects the way that, while a shield can protect its user from harm, using a shield to block repeated heavy hits can quickly drain a defender’s energy even if they are still able to avoid direct harm. Eventually they will find themselves tiring and unable to maintain their defense.
+
+@@ 66 centro
+**Shields**
+
+@@ 67 centro
+**Magic BR**
+
+@@ 68 titulo
+Shield Types
+
+@@ 69 par
+**Tower Shield** All shields can be purchased as a tower shield instead. Tower shields are 1 weight class heavier (to a maximum of super-heavy) than a normal shield of their type, have 1 higher ENC, and cost 25% more. Tower shields grant the wielder a +10 bonus to tests made to block attacks, but carrying one reduces a character’s Speed by 1.
+
+@@ 70 par
+**Targe** All shields can be purchased as a targe instead. Targes are 1 weight class lower than normal shields of their type and cost 25% less. Targes halve their BR (rounding up) and count as a free hand, but only for wielding Small weapons or when grappling.
+
+@@ 71 par
+**Buckler** All shields can be purchased as a buckler instead. Bucklers are 1 weight class lower than a normal shield of their type, have 1 lower ENC, and cost 25% less. Bucklers can not block. Instead, they add an extra degree of success to all successful Parry tests. Additionally, when the defender wins an opposed Parry test they always gain Advantage, but they must pay the AP cost if picking the Special Action Advantage.

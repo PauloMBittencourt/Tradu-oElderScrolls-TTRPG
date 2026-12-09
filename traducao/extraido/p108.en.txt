@@ -1,0 +1,116 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Location Hit**
+
+@@ 3 celula
+Body
+
+@@ 4 celula
+Right Leg
+
+@@ 5 celula
+Left Leg
+
+@@ 6 celula
+Right Arm
+
+@@ 7 celula
+Left Arm
+
+@@ 8 celula
+Head
+
+@@ 9 celula
+**Sub-Type**
+
+@@ 10 celula
+**Armor Type**
+
+@@ 11 celula
+(Any)
+
+@@ 12 celula
+Magic AR
+
+@@ 13 celula
+Magic
+
+@@ 14 celula
+Magic AR
+
+@@ 15 celula
+Fire
+
+@@ 16 celula
+Fire AR
+
+@@ 17 celula
+Frost
+
+@@ 18 celula
+Frost AR
+
+@@ 19 celula
+Shock
+
+@@ 20 celula
+Shock AR
+
+@@ 21 celula
+Poison
+
+@@ 22 celula
+Poison AR
+
+@@ 23 celula
+Shadow
+
+@@ 24 titulo
+Physical Health
+
+@@ 25 par
+During the course of the players’ adventures, it is very likely that they will suffer injury of some kind. The following sections explain how to handle damage, fatigue, wounds, and death.
+
+@@ 26 titulo
+Damage & Hit Locations
+
+@@ 27 par
+Damage represents the ability of an attack to harm a character. Attacks against a character always strike a particular hit location, and the damage of that attack is reduced by the Armor Rating (AR) of that hit location. The Hit Location of an attack is usually determined by the 1s digit of the attack roll, but can also be determined by rolling 1d10 (counting 10 as 0). The characters Health Points (HP) are then reduced by the remaining amount.
+
+@@ 28 centro
+**Hit Locations**
+
+@@ 29 titulo
+Damage Types
+
+@@ 30 par
+The above rules hold true for all physical attacks and physical armor. However, some attacks and effects can deal other types of damage that can only be resisted with certain types of armor. Broadly, damage can be divided into two overall types:
+
+@@ 31 par
+**Physical Damage** Physical damage represents physical cuts, jabs, and blows that harm a character through force of impact or blood loss (or both). All normal weapons deal physical damage, and physical damage is reduced by normal AR.
+
+@@ 32 par
+**Magic Damage** Magic damage represents damage dealt by magical or elemental forces, such as burns from a fire ball spell. Poison is included in this category, though it is not always magical. There are sub-types of magic damage, each reduced by a corresponding armor type (and also reduced by generic magic AR).
+
+@@ 33 centro
+**Magic Damage Types**
+
+@@ 34 par
+**Resolving Magic Damage vs Specific Damage** When resolving specific damage types against resistance or weakness traits, the more specific value for the trait takes precedence.
+
+@@ 35 par
+*For example: Jefe (pronounced “Geoff”) of the imperial guard is fending off a horde of zombies as they fall upon the city gates. Zombies have Resistance (Magic, 1) and Weakness (Fire, 3). Jefe successfully casts Fire Bolt and rolls 5 for damage. When the spell affects the zombie, the Weakness (Fire, 3) trait is applied to the damage without applying the resistance to magic resulting in a total of 8 fire damage being applied.*
+
+@@ 36 titulo
+Death
+
+@@ 37 par
+If a character is reduced to 0 Health Points remaining, then they fall unconscious. A character who is unconscious at 0 HP must pass an Endurance test at the end of each of their turns. If they fail a number of tests in excess of their Luck bonus while unconscious, then they die. Taking damage at least once causes the character to fail the next test. If an effect would {Stabilize} them (this can be done with a Survival or Profession [Medicine] skill test and a healer’s kit) or bring them above 0 HP, then they stop testing.
+
+@@ 38 par
+*“You’re not gonna kill me!”*
+
+@@ 39 centro
+*Lokir of Rorikstead, moments before death*

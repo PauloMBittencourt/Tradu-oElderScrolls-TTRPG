@@ -1,0 +1,32 @@
+@@ 1 titulo
+Running Smooth Combat Encounters
+
+@@ 2 par
+This page provides some visual examples to help players understand how they might utilize battle grids and other tools to make combat run as smoothly as possible.
+
+@@ 3 titulo
+Using a Grid
+
+@@ 4 par
+The creators of the UESRPG highly recommend the use of a battle map or grid when running combat encounters. A grid helps players to understand their own situation, assists the GM in keeping track of the big picture, and makes understanding the consequences of combat ranges much easier.
+
+@@ 5 par
+The easiest way to use the UESRPG with a grid is to assume that each grid square represents a square meter. Two characters cannot share the same grid square, though characters can be allowed to pass through another character’s square if both parties are willing. The system also functions just fine on a hex grid.
+
+@@ 6 par
+If you are using an online grid or map system that supports auras (as displayed in the example pictures) then using auras can be a good way to help players visualize their weapon ranges.
+
+@@ 7 titulo
+Tracking Initiative & AP
+
+@@ 8 par
+One of the trickiest parts of running combat can be tracking how much AP a given character has remaining for the round. We advise GMs track this by simply tallying next to each character (PCs and NPCs) name on an initiative ordered list/table each time that character takes an action or reaction. This allows the GM to easily see who can still react and who has AP left with which to take a Turn.
+
+@@ 9 titulo
+Visual Examples
+
+@@ 10 par
+Above, the red mercenary wields a 2m range weapon (yellow aura) outside the 2m range (green aura) of the blue mercenary. They then move into the edge of their opponent’s range. Both mercenaries can attack the other at this range.
+
+@@ 11 par
+Below, the red mercenary wields a 1m range weapon at the edge of the 3m range of the blue mercenary. Stepping any closer triggers an opportunity attack from the blue mercenary, but doing so is necessary for them to enter melee range (right).

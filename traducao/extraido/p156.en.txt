@@ -1,0 +1,38 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+**Result**
+
+@@ 4 celula
+**Effect**
+
+@@ 5 titulo
+Magical Mishaps
+
+@@ 6 par
+Magic has the potential to be dangerous not only to its target, but to its user as well. When a magical process {Backfires} on the one directing the process, refer to the next section to determine what happens. Alchemical backfires work differently and are handled later. The GM is free to invent their own backfire effects.
+
+@@ 7 titulo
+Spell Backfire Tables
+
+@@ 8 par
+Backfire effects are divided by the school of magic of the effect that backfired. **By default you should roll a d4 on the appro priate table to determine the effect.** You will typically be called to add the spell level of the backfiring spell to this result. The exact amount will be specified in the relevant section.
+
+@@ 9 centro
+**Alteration Backfire Effects**
+
+@@ 10 par
+**Breeze** A light wind whips up within a few dozen meters of the caster. **Magicka Leak** The caster loses 2d8 magicka. Who knows where it went? **Swap** The caster and another random character within 30 meters switch places instantly. **Crushing Weight** All characters within 30 meters (including the caster) feel weighed down. They suffer a -10 penalty to all tests for 1d4 rounds. **Lurch** The world seems to stretch for a few seconds before hurling people and objects to new locations. Each character within 10 meters (including the caster) is thrown 2d10 meters in a random horizontal direction. **Slip and Slide** The area within 20 meters of the caster becomes an extreme low friction zone for 1d4 rounds. Characters in the zone must make an Agility test each round to not fall prone. **Chronological Disturbance** For the next 1d4 minutes, all spells cast by the caster take effect 1d4 rounds after they are cast. A Perception test is required to notice the sudden appearance of a spell or else characters cannot react to them. **Uncontrollable Levitation** The caster suddenly hovers towards the sky. They levitate 1d12 meters above the ground and floats there for 1d4 rounds before falling. They are at a -20 penalty to all actions as they spin uncontrollably. **Gravity Unbound** All characters, the caster included, within 10 meters of the caster fall upwards 3d8 meters before falling down again. **Force** The caster must test Willpower or be killed instantly as incredible forces tear them apart.
+
+@@ 11 centro
+**Conjuration Backfire Effects**
+
+@@ 12 par
+**Otherworldly Voice** All characters within a few dozen meters of the caster hear strange voices whispering. **Magicka Leak** The caster loses 2d8 magicka. Who knows where it went? **What’s That?** An item of alien origin falls through a hole in reality nearby. The item can be any item of the GM’s choosing, but it appears to be made of strange, otherworldly material. Whatever it is, it doesn’t agree with Mundus and only survives 1d4 rounds before vanishing. **Unbound** If the spell would have summoned or bound an entity of some kind, it works but they enter the world without the Bound trait or quality (as appropriate), meaning they are free to do as they wish.
+
+@@ 13 par
+If this does not apply, use the result below. **Backlash** The entity the caster is attempting to contact mentally lashes out against them. They lose 3d10 magicka. **Mental Visitor** A strange entity slips into the mind of the caster unbidden. It remains there for 1d6 rounds, impeding their actions. They are at a -10 to all tests while it is present. **Suddenly Scamps!** There is a flash of light and 2d6 Scamps appear from a rift in reality. They instantly scatter, intent on causing as much mischief as possible. **Rift** A strange rift opens in reality at a random point within 10 meters of the caster. Gravity shifts, slowly pulling all characters within 2d8 meters towards the rift as if they were falling. Hanging onto a nearby object or the ground requires a successful Strength test. The rift persists for 1d4 rounds. Those who pass through are sent... somewhere else... **Schloop!** The character must make a Willpower test or be sucked into another realm with a sudden squelching sound, never to be seen again.

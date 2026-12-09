@@ -1,0 +1,65 @@
+@@ 1 titulo
+Ferimentos
+
+@@ 2 par
+{Ferimentos} representam lesões graves provocadas por ataques mais danosos, e não apenas cortes e contusões leves. Se um personagem sofrer, num único ataque, dano superior ao seu Limiar de Ferimento (LF), incluindo encantamentos e venenos, ele recebe um Ferimento. **Registre o dano e o Local de Acerto** e siga estas etapas:
+
+@@ 3 titulo
+Efeitos de Choque
+
+@@ 4 par
+Primeiro, o personagem faz um teste especial de Resistência chamado {Teste de Choque}, que representa sua reação aos efeitos iniciais.
+
+@@ 5 item
+Se o Ferimento atingir o **Tronco**, o personagem perde 1 PA. Se não tiver PA restante, começa a próxima rodada com 1 PA a menos. Se fracassar no Teste de Choque, também recebe a Condição Dano a Órgão.
+
+@@ 6 item
+Se o Ferimento atingir um **membro**, o personagem recebe a Condição Membro Aleijado; golpes na cabeça, em vez disso, deixam-no Atordoado por 1 rodada. Se fracassar no Teste de Choque, também recebe a Condição Membro Perdido; no caso da cabeça, perde uma orelha ou um olho. Se o Ferimento foi causado por Dano Mágico, aplica-se ainda o seguinte:
+
+@@ 7 item
+Se o ataque incluir Dano de **Fogo**, o personagem também deve passar num teste de Força ou Agilidade ou receber a Condição Em Chamas (1).
+
+@@ 8 item
+Se o ataque incluir Dano de **Magia**, **Gelo** ou **Veneno**, o personagem também perde 1 PVg.
+
+@@ 9 item
+Se o ataque incluir Dano de **Choque**, o personagem também perde PM iguais ao dano sofrido.
+
+@@ 10 item
+Se o ataque incluir **vários tipos de Dano Mágico**, o tipo que mais contribuiu para o dano determina esse efeito. Em caso de empate, o atacante escolhe qual efeito aplicar.
+
+@@ 11 par
+**Nota sobre Regra Opcional: Recuperação de PA por Turno** Se usar a regra alternativa de recuperação de PA, troque “começa a próxima rodada com 1 PA a menos”, no efeito de Choque no Tronco, por “começa seu próximo Turno com 1 PA a menos”.
+
+@@ 12 titulo
+Efeitos Passivos
+
+@@ 13 par
+Depois de resolver o Teste de Choque, o personagem sofre -20 em todos os testes e -2 nas futuras Rolagens de Iniciativa até que o Ferimento esteja totalmente curado. Ele tem 30 segundos, ou 5 rodadas, antes de cair a 0 PV pela perda de sangue. Esses efeitos podem ser removidos com primeiros socorros — um teste de Sobrevivência ou Ofício [Medicina] que leva 1 Turno e requer um kit de curandeiro ou outros suprimentos — ou adiados com cura mágica (veja abaixo).
+
+@@ 14 par
+**Regra Opcional: Ferimentos Alternativos** Se o grupo prefere menos registros e uma experiência mais tolerante, pode usar esta regra no lugar das regras padrão de Ferimentos: em vez de receber um Ferimento ao sofrer dano superior ao LF, o personagem o recebe quando sofre dano de um ataque com Sucesso Crítico ou quando um ataque o reduz a 0 PV.
+
+@@ 15 titulo
+Cura
+
+@@ 16 par
+Os personagens podem curar dano e Ferimentos de duas maneiras: por cura natural ou mágica.
+
+@@ 17 titulo
+Recuperando PV
+
+@@ 18 par
+Tanto a cura mágica quanto a natural podem restaurar PV perdidos.
+
+@@ 19 par
+**Cura Mágica** A cura mágica sempre indica quantos PV perdidos restaura. Isso acontece instantaneamente, salvo indicação em contrário.
+
+@@ 20 par
+**Cura Natural** Ao fazer um Descanso Longo, o personagem recupera naturalmente PV perdidos iguais a seu Bônus de Resistência, desde que não tenha Ferimentos sem tratamento. Esse valor dobra se ele não fizer nada extenuante e se dedicar inteiramente à própria recuperação, ou se outra pessoa cuidar dele.
+
+@@ 21 titulo
+Curando Ferimentos
+
+@@ 22 par
+Um Ferimento só começa a cicatrizar após ser tratado. Se não receber tratamento em até BRe dias, o personagem fica {Mutilado}: partes aleijadas pelo Ferimento permanecem assim e contam como perdidas.

@@ -1,0 +1,766 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    56.391998291015625,
+    140.8007049560547,
+    70.38400268554688
+   ]
+  ],
+  "en": "Dark Welkynd Stones",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    69.91300201416016,
+    298.9532775878906,
+    83.89399719238281
+   ],
+   [
+    36.45539855957031,
+    82.91300201416016,
+    299.8577575683594,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    280.91827392578125,
+    109.89399719238281
+   ]
+  ],
+  "en": "Small crystals of black-light, an inversion of their aqueous-blue cousins, Dark Welkynd Stones are imbued with sorcerous power and are left suspended by magic to act as simple sentinels.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    121.91300201416016,
+    299.8397216796875,
+    135.8939971923828
+   ],
+   [
+    36.0077018737793,
+    134.91299438476562,
+    299.6123962402344,
+    148.8939971923828
+   ],
+   [
+    35.507198333740234,
+    147.91299438476562,
+    299.80401611328125,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    299.4608459472656,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.81732177734375,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.8876953125,
+    200.8939971923828
+   ],
+   [
+    36.45539855957031,
+    199.91299438476562,
+    299.15032958984375,
+    213.8939971923828
+   ],
+   [
+    35.9031982421875,
+    212.91299438476562,
+    298.9755859375,
+    226.8939971923828
+   ],
+   [
+    36.543399810791016,
+    225.91299438476562,
+    299.4214172363281,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    112.0903091430664,
+    252.8939971923828
+   ]
+  ],
+  "en": "A character with an inert Dark Welkynd Stone can power it with a successful -20 Mysticism test as a Cast Magic Secondary Action. While activated, the Dark Welkynd Stone will float about a meter off the ground and can be moved by pushing or carrying it around. The character can then nominate either targets to be attacked or targets to be ignored. The character can then cast a Destruction spell up to spell level 2 into the Dark Welkynd Stone causing the crystal to imbued with this spell. A Dark Welkynd Stone can only be imbued with 1 spell at any given time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.4950256347656,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    299.4188537597656,
+    291.8940124511719
+   ],
+   [
+    34.93190002441406,
+    290.9129943847656,
+    299.02716064453125,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.2247314453125,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.19598388671875,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.8481750488281,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.3372497558594,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    301.4998779296875,
+    369.8940124511719
+   ]
+  ],
+  "en": "The Dark Welkynd Stone will, once per round, cast this spell as a Bolt at the nearest eligible target (always succeeds with 1 DoS) until the character passes a +20 Mysticism test as a Cast Magic Secondary Action to make it stop, or it runs out of Magicka. The character must manually charge it with their own Magicka as an Action, transferring as much of their own available Magicka into it as they wish as a +0 Mysticism test. The Dark Welkynd Stone holds up to 100 Magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    381.3919982910156,
+    94.9906997680664,
+    395.3840026855469
+   ]
+  ],
+  "en": "Varla Stones",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.112300872802734,
+    394.9129943847656,
+    299.3836975097656,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    299.4441223144531,
+    421.8940124511719
+   ],
+   [
+    36.299198150634766,
+    420.9129943847656,
+    299.2541198730469,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    231.54698181152344,
+    447.8940124511719
+   ]
+  ],
+  "en": "Varla Stones are white, luminescent stones created from enchanted shards of meteoric glass. They are quite rare, even for ayleid ruins, as they have been mostly picked clean due to their powerful ability to recharge magic items.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    459.9129943847656,
+    299.5837707519531,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    299.30963134765625,
+    486.8940124511719
+   ],
+   [
+    35.93619918823242,
+    485.9129943847656,
+    299.6502685546875,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.17822265625,
+    512.8939819335938
+   ],
+   [
+    36.543399810791016,
+    511.9129943847656,
+    289.30902099609375,
+    525.8939819335938
+   ]
+  ],
+  "en": "A character can harness the power of a Varla Stone by using a Secondary Cast Magic Action and choosing an Enchanted Item, after which the character drains the stone of its power and restores up to 1000 of the chosen item’s Soul Energy. The stone then crumbles away into a Pinch of Varla Stone Dust.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    533.9359741210938,
+    163.5944061279297,
+    552.5120239257812
+   ]
+  ],
+  "en": "Imbuing Equipment",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    550.9130249023438,
+    299.1327819824219,
+    564.8939819335938
+   ],
+   [
+    36.45539855957031,
+    563.9130249023438,
+    299.2389221191406,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    300.0047607421875,
+    590.8939819335938
+   ],
+   [
+    35.81740188598633,
+    589.9130249023438,
+    301.5884704589844,
+    603.8939819335938
+   ],
+   [
+    36.18920135498047,
+    602.9130249023438,
+    299.136474609375,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    249.2591552734375,
+    629.8939819335938
+   ]
+  ],
+  "en": "When forging equipment with Moonstone or Malachite, a character possessing the Patterns of the Ayleids talent can imbue it with the magicka-containing powers of Ayleid Stones. For Moonstone equipment, use Welkynd Stones, and for Malachite, use Varla Stones. This is achieved by catalyzing an intact stone or using 10 Pinches of the respective Stone’s Dust.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    641.9130249023438,
+    299.2823486328125,
+    655.8939819335938
+   ],
+   [
+    35.91419982910156,
+    654.9130249023438,
+    300.0291748046875,
+    668.8939819335938
+   ],
+   [
+    35.81740188598633,
+    667.9130249023438,
+    299.1331787109375,
+    681.8939819335938
+   ],
+   [
+    36.0077018737793,
+    680.9130249023438,
+    299.43426513671875,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    299.01226806640625,
+    707.8939819335938
+   ],
+   [
+    36.25630187988281,
+    706.9130249023438,
+    299.259765625,
+    720.8939819335938
+   ],
+   [
+    36.0077018737793,
+    719.9130249023438,
+    285.85833740234375,
+    733.8939819335938
+   ]
+  ],
+  "en": "The crafting process follows the normal procedure, but the Profession[Smithing] test is limited by the character’s Lore or Mysticism skills. Should the test fail due to these limiting skills while it would normally pass for Blacksmithing, the item is created as standard Moonstone or Malachite without the Ayleidic powers. On a success, the item gains one of the appropriate weapon or armor qualities for the type (Varla or Welkynd).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1499938964844,
+    52.93600082397461,
+    404.45245361328125,
+    71.51200103759766
+   ]
+  ],
+  "en": "Ayleid Rituals",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.8154296875,
+    83.89399719238281
+   ],
+   [
+    315.4169006347656,
+    82.91300201416016,
+    578.1650390625,
+    96.89399719238281
+   ],
+   [
+    315.2221984863281,
+    95.91300201416016,
+    578.0955810546875,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    493.9712219238281,
+    122.89399719238281
+   ]
+  ],
+  "en": "The creation of Welkynd and Varla stones was a secret closely guarded by the Ayleid people. With time and very meticulous research, few individuals outside the Ayleids have uncovered the secret rituals known to fabricate them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    134.39199829101562,
+    422.0621032714844,
+    148.38400268554688
+   ]
+  ],
+  "en": "Create Welkynd Stone",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    147.91299438476562,
+    578.4443359375,
+    161.8939971923828
+   ],
+   [
+    315.2771911621094,
+    160.91299438476562,
+    578.2727661132812,
+    174.8939971923828
+   ],
+   [
+    315.0076904296875,
+    173.91299438476562,
+    578.292724609375,
+    187.8939971923828
+   ],
+   [
+    312.5107116699219,
+    186.91299438476562,
+    578.7273559570312,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.3226318359375,
+    213.8939971923828
+   ],
+   [
+    315.54339599609375,
+    212.91299438476562,
+    578.33154296875,
+    226.8939971923828
+   ],
+   [
+    315.2991943359375,
+    225.91299438476562,
+    578.3845825195312,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    577.7393188476562,
+    252.8939971923828
+   ]
+  ],
+  "en": "To create a Welkynd stone, the character must accrue approximately 150 drakes worth of materials and any valuable gemstone with exception of a Diamond. Then the character may make a -10 Profession[Smithing] test followed by a -10 Enchanting test to create the stone. If the gemstone used to make the Welkynd stone is one of those listed below, activating it grants one of the following effects **until the character’s next long rest** in addition to the standard effect. These effects do not stack with themselves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    251.91299438476562,
+    541.0955200195312,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Amethyst:** Character gains Resistance (Magic, 2)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    540.0250244140625,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Emerald:** Character increases their SP max by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    277.9129943847656,
+    577.7958374023438,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Garnet:** Character increases their Wound Threshold by 1.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    529.6666870117188,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Ruby:** Character increases their max HP by 3.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    303.9129943847656,
+    519.9954833984375,
+    317.8940124511719
+   ],
+   [
+    314.9361877441406,
+    316.9129943847656,
+    578.109619140625,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.58544921875,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    414.4158630371094,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Saphhire:** Character gains Power Well (10). If any of these gemstones happen to be flawless, both of the tests made to create the stone become -30, and the effects of each stone are doubled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    368.3919982910156,
+    403.6793518066406,
+    382.3840026855469
+   ]
+  ],
+  "en": "Create Varla Stone",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    381.9129943847656,
+    578.74462890625,
+    395.8940124511719
+   ],
+   [
+    314.6336975097656,
+    394.9129943847656,
+    578.3212280273438,
+    408.8940124511719
+   ],
+   [
+    315.4554138183594,
+    407.9129943847656,
+    578.7935791015625,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    578.176513671875,
+    434.8940124511719
+   ],
+   [
+    315.2991943359375,
+    433.9129943847656,
+    578.2366333007812,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    578.4447021484375,
+    460.8940124511719
+   ],
+   [
+    315.54339599609375,
+    459.9129943847656,
+    578.1683349609375,
+    473.8940124511719
+   ],
+   [
+    315.2771911621094,
+    472.9129943847656,
+    435.0101318359375,
+    486.8940124511719
+   ]
+  ],
+  "en": "To create a Varla stone, the character must accrue approximately 250 drakes worth of materials and a diamond gemstone. Then the character must make a +0 Profession [Smithing] test followed by a +0 Enchanting test to create the stone. Once created, this stone functions the same as any other Varla stone. If the Diamond is flawless, then the tests become -20 and the resulting Varla stone can be used to fully recharge an enchanted item 3 times before it crumbles into dust.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    498.3919982910156,
+    392.9859924316406,
+    512.3839721679688
+   ]
+  ],
+  "en": "Siphon Starlight",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    511.9129943847656,
+    578.2443237304688,
+    525.8939819335938
+   ],
+   [
+    315.2221984863281,
+    524.9130249023438,
+    578.026611328125,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.9039916992188,
+    551.8939819335938
+   ],
+   [
+    315.2771911621094,
+    550.9130249023438,
+    578.693359375,
+    564.8939819335938
+   ],
+   [
+    315.54339599609375,
+    563.9130249023438,
+    578.39599609375,
+    577.8939819335938
+   ],
+   [
+    315.24420166015625,
+    576.9130249023438,
+    578.3876342773438,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.1718139648438,
+    603.8939819335938
+   ],
+   [
+    315.54339599609375,
+    602.9130249023438,
+    578.8435668945312,
+    616.8939819335938
+   ],
+   [
+    315.24420166015625,
+    615.9130249023438,
+    578.1663208007812,
+    629.8939819335938
+   ],
+   [
+    315.189208984375,
+    628.9130249023438,
+    578.4291381835938,
+    642.8939819335938
+   ],
+   [
+    315.2991943359375,
+    641.9130249023438,
+    405.256103515625,
+    655.8939819335938
+   ]
+  ],
+  "en": "This ritual allows a character to draw energy from the stars to recharge Welkynd and Varla stones, either newly crafted or those that have lost their charge. To perform this ritual, the character must first prepare a designated area outdoors under the night sky using materials costing approximately 100 drakes. Following this, they undertake a Lore test with a -20 penalty to initiate the ritual. Once the test is successful, the character places the stone at the center of this ritually prepared area. The stone must then be left undisturbed overnight. By morning, if the ritual is uninterrupted, the stone will have regained its charge and will function as intended.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

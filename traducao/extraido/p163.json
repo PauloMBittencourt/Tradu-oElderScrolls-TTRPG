@@ -1,0 +1,328 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.24420166015625,
+    56.913002014160156,
+    299.2623291015625,
+    70.89399719238281
+   ],
+   [
+    36.466400146484375,
+    69.91300201416016,
+    299.8681335449219,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.0898132324219,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    99.09820556640625,
+    109.89399719238281
+   ]
+  ],
+  "en": "need to be built using the effects and forms provided in the appendix as normal (though the enchanter does not actually need to spend the time or money to create the spell, and no test is needed).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    121.91300201416016,
+    299.3963317871094,
+    135.8939971923828
+   ],
+   [
+    36.45539855957031,
+    134.91299438476562,
+    298.92626953125,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.1717529296875,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    238.5913543701172,
+    174.8939971923828
+   ]
+  ],
+  "en": "Once the enchanter has chosen the spell they will use for the cast enchantment, note its spell level and casting cost for the next step. If the enchanter is imbuing multiple spells into the cast enchantment, note the details for each one.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    186.39199829101562,
+    187.4512176513672,
+    200.38400268554688
+   ]
+  ],
+  "en": "Step 4: Create the Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    199.91299438476562,
+    301.2911682128906,
+    213.8939971923828
+   ],
+   [
+    34.95830154418945,
+    212.91299438476562,
+    299.18853759765625,
+    226.8939971923828
+   ],
+   [
+    36.45539855957031,
+    225.91299438476562,
+    264.2081604003906,
+    239.8939971923828
+   ]
+  ],
+  "en": "Now the enchanter can attempt to create the enchantment. This requires a ritual that lasts approximately eight hours and consumes materials worth approximately 100 drakes.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    252.11099243164062,
+    299.12957763671875,
+    265.3219909667969
+   ],
+   [
+    36.33330154418945,
+    265.1109924316406,
+    298.76519775390625,
+    278.3219909667969
+   ],
+   [
+    36.32229995727539,
+    277.9129943847656,
+    299.8330993652344,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.2084655761719,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    201.67318725585938,
+    317.8940124511719
+   ]
+  ],
+  "en": "**The enchanter then makes an enchant skill test with a -10 penalty for each level by which the chosen spell level exceeds their enchant skill rank (if applicable).** Test again for any additional spells being added, if necessary. Failing a test means that spell is not successfully enchanted.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.2056884765625,
+    57.83000183105469,
+    402.89471435546875,
+    70.54000091552734
+   ],
+   [
+    332.9725036621094,
+    70.83000183105469,
+    517.8926391601562,
+    83.54000091552734
+   ],
+   [
+    333.0627136230469,
+    83.83000183105469,
+    539.6207885742188,
+    96.54000091552734
+   ],
+   [
+    333.2760925292969,
+    96.83000183105469,
+    553.9141845703125,
+    109.54000091552734
+   ],
+   [
+    333.3266906738281,
+    109.83000183105469,
+    549.0947265625,
+    122.54000091552734
+   ],
+   [
+    333.3652038574219,
+    122.83000183105469,
+    559.9131469726562,
+    135.5399932861328
+   ],
+   [
+    333.5015869140625,
+    135.8300018310547,
+    480.6306457519531,
+    148.5399932861328
+   ]
+  ],
+  "en": "**Important Note:** It’s easy to miss, but calculating penalties for an Enchanting test is distinct from that of a Spellcasting test. Here, there is no concept of a Spellcasting Level; so, for example, a Novice (0) level enchanter attempting to create an enchantment with a level 1 spell effect will suffer a -10 penalty to their Enchanting test.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    160.39199829101562,
+    452.1831970214844,
+    174.38400268554688
+   ]
+  ],
+  "en": "Step 5: Finalize Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    173.91299438476562,
+    578.2705688476562,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    578.5581665039062,
+    200.8939971923828
+   ],
+   [
+    315.54339599609375,
+    199.91299438476562,
+    578.6282348632812,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    496.2712097167969,
+    226.8939971923828
+   ]
+  ],
+  "en": "Regardless of the outcome of the tests, the soul gem is destroyed and its energy is lost. If the enchanter passes a test, then they successfully create the enchanted item. Write down the following details somewhere you can reference them:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    579.0700073242188,
+    239.8939971923828
+   ],
+   [
+    334.3113098144531,
+    238.91299438476562,
+    577.2772216796875,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Spells:** Add the details of any spells included in the cast enchantment, including their cost, spell level, and effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    251.91299438476562,
+    578.4904174804688,
+    265.8940124511719
+   ],
+   [
+    334.1221008300781,
+    264.9129943847656,
+    578.2247924804688,
+    278.8940124511719
+   ],
+   [
+    334.30029296875,
+    277.9129943847656,
+    569.6871948242188,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Binding Strength:** The binding strength of the enchantment is equal to the DoS of the Enchanting test or, on a critical success, the maximum achievable DoS plus one.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    578.65087890625,
+    304.8940124511719
+   ],
+   [
+    334.3113098144531,
+    303.9129943847656,
+    577.631103515625,
+    317.8940124511719
+   ]
+  ],
+  "en": "**Soul Energy Pool Max:** The item’s soul energy pool max is equal to the soul energy in the gem, capped at the item’s EL.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

@@ -1,0 +1,704 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.514400482177734,
+    52.93600082397461,
+    144.48880004882812,
+    71.51200103759766
+   ]
+  ],
+  "en": "Vampiric Secrets",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.99517822265625,
+    83.89399719238281
+   ],
+   [
+    36.25630187988281,
+    82.91300201416016,
+    301.36767578125,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.45367431640625,
+    109.89399719238281
+   ],
+   [
+    36.24420166015625,
+    108.91300201416016,
+    146.9691162109375,
+    122.89399719238281
+   ]
+  ],
+  "en": "The rules contained within this section represent secrets held by powerful vampires. They cannot be purchased with XP – instead, they must be learned from the few people or tomes who contain this forbidden knowledge.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    134.39199829101562,
+    69.15950012207031,
+    148.38400268554688
+   ]
+  ],
+  "en": "Rituals",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.86470031738281,
+    147.21200561523438,
+    115.36470031738281,
+    161.62399291992188
+   ],
+   [
+    35.112300872802734,
+    160.91299438476562,
+    299.80633544921875,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    301.29742431640625,
+    187.8939971923828
+   ],
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.44427490234375,
+    200.8939971923828
+   ],
+   [
+    36.277198791503906,
+    199.91299438476562,
+    194.15797424316406,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Enthralling Rite** Vampires who practice this rite are able to turn unwilling prey into devout servants through the power of profane blood magic. This ritual requires no components except for a cutting implement and knowledge of the rite itself.",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    225.91299438476562,
+    299.41595458984375,
+    239.8939971923828
+   ],
+   [
+    36.299198150634766,
+    238.91299438476562,
+    299.4962158203125,
+    252.8939971923828
+   ],
+   [
+    36.24420166015625,
+    251.91299438476562,
+    301.5311279296875,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    298.9446105957031,
+    278.8940124511719
+   ],
+   [
+    36.24420166015625,
+    277.9129943847656,
+    154.0531005859375,
+    291.8940124511719
+   ]
+  ],
+  "en": "First, the target of the ritual must be restrained in some fashion for the duration of the 10 minute ritual. Then, using a cutting implement of their choice, the vampire must slice themselves, dealing the appropriate damage from the item used to make the cut, which bypasses AR.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    303.9129943847656,
+    299.1761169433594,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    301.48931884765625,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.5379943847656,
+    343.8940124511719
+   ],
+   [
+    36.0077018737793,
+    342.9129943847656,
+    299.43902587890625,
+    356.8940124511719
+   ],
+   [
+    36.543399810791016,
+    355.9129943847656,
+    301.4769287109375,
+    369.8940124511719
+   ],
+   [
+    36.277198791503906,
+    368.9129943847656,
+    299.7931823730469,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.2707214355469,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.1650390625,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.7821960449219,
+    421.8940124511719
+   ],
+   [
+    34.93190002441406,
+    420.9129943847656,
+    299.12872314453125,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    115.31879425048828,
+    447.8940124511719
+   ]
+  ],
+  "en": "Then they must forcefully feed their blood to the target over the course of the remainder of the ritual. For the next ten minutes, the vampire and their potential thrall are locked in a battle of wills as the vampire chants daedric rites of domination and subservience. The two must each make an extended Willpower test, making each individual test simultaneously. The first character to reach 15 DoS wins this battle of wills. If the vampire wins the test, the target of the ritual successfully becomes the vampire’s thrall; otherwise, the target becomes immune to this ritual for 1 week. A vampire can keep a number of thralls in their service equal to their WB.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    459.9129943847656,
+    299.44427490234375,
+    473.8940124511719
+   ],
+   [
+    36.277198791503906,
+    472.9129943847656,
+    301.4003601074219,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    299.3410949707031,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.6504821777344,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.83837890625,
+    525.8939819335938
+   ],
+   [
+    36.277198791503906,
+    524.9130249023438,
+    299.2636413574219,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    215.9335479736328,
+    551.8939819335938
+   ]
+  ],
+  "en": "A vampire thrall willingly and enthusiastically follows the commands of their master. However, for as long as they are enthralled, their Intelligence is halved and the vampire should give them direct and specific instructions lest they misinterpret the intent of their master’s words. A thrall is freed from the will of their master by being targeted by a successful level 4 or higher Dispel effect or through the death of their master.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9119987487793,
+    563.2119750976562,
+    180.91757202148438,
+    577.6240234375
+   ],
+   [
+    35.112300872802734,
+    576.9130249023438,
+    299.2651672363281,
+    590.8939819335938
+   ],
+   [
+    36.543399810791016,
+    589.9130249023438,
+    299.4521789550781,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.5313415527344,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.1526184082031,
+    629.8939819335938
+   ],
+   [
+    36.277198791503906,
+    628.9130249023438,
+    299.0209045410156,
+    642.8939819335938
+   ],
+   [
+    36.25630187988281,
+    641.9130249023438,
+    103.855712890625,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Rite of Sanguine Preservation** Vampires proficient in this process can create blood potions to sustain themselves when fresh prey is scarce. Creating a potion of blood requires a clean phial made of pure crystal, a cutting implement, a rare Restoration ingredient, a creature with a black soul as a source for blood, and the knowledge of the procedure itself.",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    667.9130249023438,
+    300.0357360839844,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.6480407714844,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    299.72601318359375,
+    707.8939819335938
+   ],
+   [
+    36.24420166015625,
+    706.9130249023438,
+    299.6737976074219,
+    720.8939819335938
+   ],
+   [
+    35.507198333740234,
+    719.9130249023438,
+    299.8269958496094,
+    733.8939819335938
+   ]
+  ],
+  "en": "The target must either be helpless or a willing participant for the duration of this 5 minute process. The vampire first must extract the blood from the victim into the crystal phial, dealing the chosen cutting implement’s base damage which bypasses any AR and reduces the target’s Endurance by 10 until after their",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.24420166015625,
+    56.913002014160156,
+    578.1926879882812,
+    70.89399719238281
+   ],
+   [
+    315.54339599609375,
+    69.91300201416016,
+    577.92138671875,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.4524536132812,
+    96.89399719238281
+   ],
+   [
+    315.25628662109375,
+    95.91300201416016,
+    578.363037109375,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    580.5202026367188,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    502.22564697265625,
+    135.8939971923828
+   ],
+   [
+    313.9902038574219,
+    134.91299438476562,
+    578.311279296875,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    378.8397216796875,
+    161.8939971923828
+   ]
+  ],
+  "en": "next Long Rest. Then, the rare restoration ingredient must be skillfully mixed with the blood by passing an alchemy test as if this were a level 4 potion. See Step 4 for creating potions on page 148. If the test fails, then the blood spoils and the phial must be cleaned before making another attempt. In either case, the used restoration ingredient is consumed. When consumed, the blood within this phial sates the vampire’s thirst for a day.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9119873046875,
+    173.21200561523438,
+    467.46685791015625,
+    187.62399291992188
+   ],
+   [
+    314.1123046875,
+    186.91299438476562,
+    578.125,
+    200.8939971923828
+   ],
+   [
+    315.54339599609375,
+    199.91299438476562,
+    578.1793823242188,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.18603515625,
+    226.8939971923828
+   ],
+   [
+    315.2991943359375,
+    225.91299438476562,
+    522.18408203125,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Rite of Undeath: Death Hound** Vampires who are proficient in necromancy can uncover the secret of the creation of the Death Hound. This ritual follows the base rules for the Rite of Undeath on page 150, with the following rules for specifically the Death Hound:",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    251.91299438476562,
+    578.5933837890625,
+    265.8940124511719
+   ],
+   [
+    315.2771911621094,
+    264.9129943847656,
+    578.4680786132812,
+    278.8940124511719
+   ],
+   [
+    315.2771911621094,
+    277.9129943847656,
+    578.708740234375,
+    291.8940124511719
+   ],
+   [
+    315.4664001464844,
+    290.9129943847656,
+    578.1574096679688,
+    304.8940124511719
+   ],
+   [
+    315.24420166015625,
+    303.9129943847656,
+    578.4315185546875,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.6908569335938,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    512.966064453125,
+    343.8940124511719
+   ],
+   [
+    314.5072021484375,
+    342.9129943847656,
+    580.5203857421875,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    578.8284301757812,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.3540649414062,
+    382.8940124511719
+   ],
+   [
+    315.24420166015625,
+    381.9129943847656,
+    578.3521728515625,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    356.65374755859375,
+    408.8940124511719
+   ]
+  ],
+  "en": "Death Hounds require 75 Magicka to raise, and require 30 minutes of ritual time. A Death Hound requires a wolf sized body though it doesn’t necessarily need to be a wolf. A large cat or other hound will work just fine. A Death hound must have its body intact, cannot have died with an unhealed wound, and must be properly prepared. Then, the blood of a vampire must be somehow introduced into the corpse’s body. A character can raise multiple Death Hounds at once as a pack, adding +25 Magicka and requiring a fully prepared corpse for each additional Death Hound. Every five Death Hounds added in this way imposes a -10 on the Necromancy test to perform the ritual.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    420.3919982910156,
+    416.4574890136719,
+    434.3840026855469
+   ]
+  ],
+  "en": "Vampiric Spellcasting",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    433.9129943847656,
+    578.24462890625,
+    447.8940124511719
+   ],
+   [
+    314.9252014160156,
+    446.9129943847656,
+    578.3536376953125,
+    460.8940124511719
+   ],
+   [
+    315.54339599609375,
+    459.9129943847656,
+    580.377197265625,
+    473.8940124511719
+   ],
+   [
+    315.0902099609375,
+    472.9129943847656,
+    578.3987426757812,
+    486.8940124511719
+   ],
+   [
+    315.2221984863281,
+    485.9129943847656,
+    432.5702819824219,
+    499.8940124511719
+   ],
+   [
+    314.410400390625,
+    498.9129943847656,
+    578.4468383789062,
+    512.8939819335938
+   ],
+   [
+    315.4664001464844,
+    511.9129943847656,
+    578.14453125,
+    525.8939819335938
+   ],
+   [
+    315.24530029296875,
+    524.9130249023438,
+    580.521484375,
+    538.8939819335938
+   ],
+   [
+    315.0076904296875,
+    537.9130249023438,
+    578.2984008789062,
+    551.8939819335938
+   ],
+   [
+    315.54339599609375,
+    550.9130249023438,
+    577.9701538085938,
+    564.8939819335938
+   ],
+   [
+    315.3211975097656,
+    563.9130249023438,
+    474.20318603515625,
+    577.8939819335938
+   ],
+   [
+    314.84490966796875,
+    576.9130249023438,
+    578.6539916992188,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    577.703369140625,
+    603.8939819335938
+   ]
+  ],
+  "en": "There are two forms of vampiric spellcasting; Nox Arcana and Hemomancy. They do not follow the same rules as standard spellcasting, but are still activated using Cast Magic actions. Only vampires have a connection to the daedric energies required to cast these spells. To learn the skill associated with either requires that the character have the Child of the Night Elite Advance and gain the knowledge from a tome or vampire who has knowledge of them, which grants them the skill at rank 0 (Novice). From there, the skill can be advanced as normal with XP - however, **only one may be advanced to rank 5 (Master)**. Learning a legendary spell from either doctrine requires that the vampire has the associated skill trained to rank 5 (Master).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.90869140625,
+    614.31298828125,
+    408.55938720703125,
+    629.926025390625
+   ],
+   [
+    314.3432922363281,
+    628.9130249023438,
+    577.793212890625,
+    642.718017578125
+   ],
+   [
+    315.1308898925781,
+    641.9130249023438,
+    512.8646240234375,
+    655.718017578125
+   ],
+   [
+    315.0902099609375,
+    654.9130249023438,
+    578.199462890625,
+    668.8939819335938
+   ],
+   [
+    314.8327941894531,
+    667.9130249023438,
+    577.774658203125,
+    681.8939819335938
+   ],
+   [
+    314.7403869628906,
+    680.9130249023438,
+    578.5855712890625,
+    694.8939819335938
+   ],
+   [
+    314.5072021484375,
+    693.9130249023438,
+    577.4298706054688,
+    707.8939819335938
+   ]
+  ],
+  "en": "**Nox Arcana (Wp)** *Commonly called “night magic”, Nox Arcana is an ancient power that few vampires still have in recent generations.* Gaining one of the Nox Arcana spells below requires that the vampire feed on the blood of another vampire and spend 100 XP. Using a Nox Arcana spell requires that the vampire pass a Nox Arcana skill test. Any associated SP cost is not spent on a failure.",
+  "tam": 13.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

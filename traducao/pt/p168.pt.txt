@@ -1,0 +1,113 @@
+@@ 1 celula
+**Disponibilidade**
+
+@@ 2 celula
+**Modificador**
+
+@@ 3 celula
+Extremamente Raro
+
+@@ 4 celula
+Raro
+
+@@ 5 celula
+Escasso
+
+@@ 6 celula
+Incomum
+
+@@ 7 celula
+Médio
+
+@@ 8 celula
+Comum
+
+@@ 9 celula
+Frequente
+
+@@ 10 celula
+Abundante
+
+@@ 11 celula
+Onipresente
+
+@@ 12 celula
+**Qualidade**
+
+@@ 13 celula
+**Disponibilidade**
+
+@@ 14 celula
+**Preço**
+
+@@ 15 celula
+Inferior
+
+@@ 16 celula
+2 graus mais comum
+
+@@ 17 celula
+Comum
+
+@@ 18 celula
+Sem alteração
+
+@@ 19 celula
+Superior
+
+@@ 20 celula
+2 graus mais raro
+
+@@ 21 par
+Todos os dias, incontáveis mercadorias circulam pelos mercados de Tamriel. Suas economias prósperas ligam o continente pelo comércio e produzem bens e serviços de que os personagens podem precisar ou que podem encontrar em suas aventuras. Este capítulo aborda a economia do cenário e os itens que jogadores usam ou compram.
+
+@@ 22 titulo
+Moeda
+
+@@ 23 par
+Durante o Império Septim e após ele, a principal moeda de Tamriel é o septim, uma peça de ouro do tamanho aproximado de uma moeda comum. Recebe o nome da dinastia imperial e traz a imagem de Tiber Septim e de Akatosh. Na frente, lê-se “O Império é a Lei. A Lei é Sagrada”; no verso, “Louvados sejam Akatosh e todos os Divinos”. Moedas provinciais podem ser convertidas em septims. Numa campanha anterior ao Império Septim, use outro nome, como “remans”. Como não sabemos exatamente a política monetária imperial, assumimos que existem várias denominações de moeda. Em jogo, isso significa:
+
+@@ 24 item
+Este capítulo usa o termo mais neutro **drakes**. “Ouro” também serve, embora nem toda moeda precise conter ouro.
+
+@@ 25 item
+Moedas não têm peso em jogo, a menos que o Mestre julgue impossível ignorar a quantidade carregada. É uma simplificação.
+
+@@ 26 item
+Não é preciso registrar cada tipo de moeda. Assuma que os personagens podem carregar o dinheiro que tiverem em denominações de valores maiores.
+
+@@ 27 item
+Assuma também que há moedas suficientes de cada denominação para pagar valores exatos e receber troco.
+
+@@ 28 par
+Em resumo, anote apenas quantos drakes o personagem tem. Assim, jogadores e Mestre gastam menos tempo fazendo contas.
+
+@@ 29 par
+Se o grupo gostar desse detalhe, use 1 drake como valor da moeda menor e aumente as denominações em múltiplos de dez.
+
+@@ 30 titulo
+Preços e Aquisição
+
+@@ 31 par
+O preço de um item varia conforme a região, a facilidade de encontrá-lo e sua qualidade. **Deixamos a raridade da maioria dos itens desta seção a critério do Mestre.** As orientações seguintes ajudam a definir preços adequados ao jogo.
+
+@@ 32 par
+**Arredondamento:** Se um preço resultar em fração, arredonde para o inteiro acima.
+
+@@ 33 titulo
+Modificadores de Disponibilidade e Custo
+
+@@ 34 par
+Para encontrar um item à venda, faça um teste de Comércio ou Investigação. A dificuldade depende do item procurado; o Mestre deve usar bom senso e conhecimento do cenário. A tabela oferece orientações.
+
+@@ 35 centro
+**Modificadores de Disponibilidade**
+
+@@ 36 titulo
+Nível de Qualidade do Item
+
+@@ 37 par
+A qualidade varia conforme a fabricação e as características do item, alterando preço e disponibilidade. A maioria tem três níveis: Inferior, Comum e Superior. O efeito concreto, se houver, aparece nas seções de armas (página 174) e qualidade de armaduras e escudos (página 176).
+
+@@ 38 centro
+**Nível de Qualidade do Item**

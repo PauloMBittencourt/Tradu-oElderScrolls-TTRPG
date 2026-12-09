@@ -1,0 +1,23 @@
+@@ 1 titulo
+Medo
+
+@@ 2 par
+Quando confrontado por um acontecimento ou adversário extremamente assustador, o personagem deve fazer um {Teste de Medo}. Há dois tipos: Testes de Pânico e de Horror. Se fracassar, ele sucumbe aos efeitos do medo.
+
+@@ 3 par
+O Mestre pode exigir um Teste de Pânico quando o personagem enfrentar um choque ou horror comum. A notação Pânico (+/- X) indica um teste de Vontade com modificador de +/- X.
+
+@@ 4 par
+O Mestre pode exigir um Teste de Horror quando o personagem enfrentar terrores sobrenaturais. A notação Horror (+/- X) indica um teste de Vontade com modificador de +/- X. Em geral, Testes de Horror com penalidade devem ser reservados aos monstros mais aterrorizantes e aos horrores capazes de abalar a mente.
+
+@@ 5 titulo
+Efeitos do Medo
+
+@@ 6 par
+Se fracassar num Teste de Medo em combate, o personagem deve rolar imediatamente um d100 na tabela apropriada da página seguinte. Os efeitos indicados são aplicados de imediato. Fora de combate, um fracasso deixa o personagem perturbado, impondo -20 em testes que exijam concentração enquanto ele permanecer perto da fonte de seu medo.
+
+@@ 7 par
+Depois do choque inicial, o personagem pode superar alguns efeitos do medo. A tabela indica os casos em que ele pode fazer um teste de Vontade em seu próximo Turno para se recompor. Isso sempre acontece ao fim do Turno.
+
+@@ 8 par
+Se tiver sucesso, recobra os sentidos, supera o efeito e volta a agir normalmente. Se fracassar, o efeito continua, e ele pode tentar de novo em seu próximo Turno.

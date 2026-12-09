@@ -1,0 +1,134 @@
+@@ 1 celula
+**Níveis**
+
+@@ 2 celula
+**Efeitos**
+
+@@ 3 celula
+Fatigado (1)
+
+@@ 4 celula
+-10 em todos os testes.
+
+@@ 5 celula
+Exausto (2)
+
+@@ 6 celula
+-20 em todos os testes.
+
+@@ 7 celula
+Esgotado (3)
+
+@@ 8 celula
+-30 em todos os testes.
+
+@@ 9 celula
+Inconsciente (4)
+
+@@ 10 celula
+O personagem cai Inconsciente.
+
+@@ 11 celula
+O personagem morre.
+
+@@ 12 titulo
+Enredado
+
+@@ 13 par
+O personagem sofre -20 em todos os testes de Estilo de Combate e tem seu Deslocamento reduzido pela metade, arredondando para cima.
+
+@@ 14 titulo
+Fatigado
+
+@@ 15 par
+Quando ganha um nível de Fadiga, o personagem recebe a Condição Fatigado. Níveis adicionais agravam os efeitos. Em geral, ele ganha Fadiga quando seus PVg ficam abaixo de 0 ou quando gasta ou perde PVg estando com 0.
+
+@@ 16 centro
+**Efeitos da Fadiga**
+
+@@ 17 titulo
+Frenético
+
+@@ 18 par
+O personagem é tomado por uma fúria incontrolável. Enquanto estiver Frenético, aplicam-se as seguintes regras:
+
+@@ 19 item
+Em cada Turno, se puder, ataca corpo a corpo o alvo mais próximo, apenas com Ataques Totais.
+
+@@ 20 item
+Se não houver alvo ao alcance, aproxima-se do mais próximo. Não pode fugir.
+
+@@ 21 item
+Aumenta seu LF em 3 e seu BFo em 1.
+
+@@ 22 par
+**Nota sobre Regra Opcional: Ferimentos Alternativos** Se usar as regras de Ferimentos Alternativos, ignore o aumento de LF acima.
+
+@@ 23 item
+Sofre -20 em todos os testes de perícias baseados em Características que não sejam Força, Agilidade ou Resistência.
+
+@@ 24 item
+Ganha 1 PVg adicional, que pode ultrapassar seu máximo de PVg.
+
+@@ 25 item
+É imune aos efeitos da Condição Atordoado, do medo e dos Efeitos Passivos de Ferimentos.
+
+@@ 26 par
+Quando o Encontro termina, o personagem sai do frenesi e perde 2 PVg, o que não pode matá-lo. Durante o combate, também pode tentar sair do frenesi com um teste de Vontade a -20 como Ação Secundária, encerrando a Condição se tiver sucesso.
+
+@@ 27 titulo
+Escondido
+
+@@ 28 par
+O personagem está oculto dos inimigos e se move furtivamente. Enquanto estiver Escondido, cada metro que percorrer consome 2 metros de seu movimento na rodada, e ele não pode usar Disparada. Os inimigos não podem se defender de seus ataques, mas ele perde esta Condição imediatamente após atacar.
+
+@@ 29 par
+Se um personagem Escondido entrar na linha de visão de alguém de quem ainda não havia se escondido, deve fazer um teste de Furtividade resistido pela Observação dessa pessoa. Se tiver sucesso ou obtiver mais Graus de Sucesso, continuará Escondido. Caso contrário, ela perceberá sua presença.
+
+@@ 30 titulo
+Imobilizado
+
+@@ 31 par
+O personagem Imobilizado não pode se mover, mas ainda pode Atacar, Defender-se e realizar outras Ações.
+
+@@ 32 titulo
+Invisível
+
+@@ 33 par
+O personagem Invisível não pode ser visto. Outros personagens fracassam em testes baseados na visão para encontrá-lo e sofrem -30 ao atacá-lo, desde que consigam ao menos deduzir sua posição.
+
+@@ 34 titulo
+Membro Perdido
+
+@@ 35 par
+O personagem perdeu uma parte do corpo. Pode ter várias instâncias dessa Condição, cada uma afetando uma parte diferente. Se um ataque atingir uma parte totalmente perdida, atinge o Tronco em seu lugar. A Condição impõe penalidades adicionais conforme a parte perdida. No caso da cabeça, o Mestre decide se foi uma orelha ou um olho.
+
+@@ 36 par
+**Orelha Perdida** Uma orelha do personagem foi removida ou destruída, prejudicando sua audição. Ele sofre as seguintes penalidades:
+
+@@ 37 item
+Sofre -20 em todos os testes que dependem da audição.
+
+@@ 38 item
+Se perder as duas orelhas, recebe permanentemente a Condição Surdo.
+
+@@ 39 par
+**Olho Perdido** Um olho do personagem foi removido ou destruído. Ele sofre as seguintes penalidades:
+
+@@ 40 item
+Sofre -20 em todos os testes que dependem da visão.
+
+@@ 41 item
+Se perder os dois olhos, recebe permanentemente a Condição Cego.
+
+@@ 42 par
+**Pé/Perna Perdido** A perna do personagem foi amputada entre o tornozelo e o quadril. Ele sofre as seguintes penalidades:
+
+@@ 43 item
+Recebe permanentemente a Condição Lento.
+
+@@ 44 item
+Sofre -20 em todos os testes que exigem o uso das duas pernas.
+
+@@ 45 item
+Se perder as duas pernas, recebe permanentemente a Condição Imobilizado e fracassa em todos os testes que dependem inteiramente de movimento.

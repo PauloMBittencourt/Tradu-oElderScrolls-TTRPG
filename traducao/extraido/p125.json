@@ -1,0 +1,84 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    180.435302734375,
+    59.1541748046875,
+    433.70123291015625,
+    102.0281753540039
+   ]
+  ],
+  "en": "Chapter 6: Magic",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    108.00057220458984,
+    121.91300201416016,
+    542.6051025390625,
+    135.71800231933594
+   ]
+  ],
+  "en": "*“The Charm is intensified by the energy you bring to it, by your own skills, just as all spells are. Your imagination*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    72.11219787597656,
+    134.91299438476562,
+    541.5103149414062,
+    148.71800231933594
+   ],
+   [
+    72.11219787597656,
+    147.91299438476562,
+    541.8229370117188,
+    161.71800231933594
+   ],
+   [
+    72.05390167236328,
+    160.91299438476562,
+    545.0745849609375,
+    174.71800231933594
+   ],
+   [
+    72.0792007446289,
+    173.91299438476562,
+    426.9393615722656,
+    187.71800231933594
+   ]
+  ],
+  "en": "*and your Willpower are the keys. There is no need for a spell to give you a resistance to air, or a resistance to flowers, and after you cast the Charm, you must forget there is even a need for a spell to give you resistance to fire. Do not confuse what I am saying: resistance is not about ignoring the fire’s reality. You will feel the substance of flame, the texture of it, its hunger, and even the heat of it, but you will know that it will not hurt or injure you.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    218.408203125,
+    199.91299438476562,
+    394.43804931640625,
+    213.71800231933594
+   ]
+  ],
+  "en": "*Sotha Sil, “2920, Last Year of the First Era”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

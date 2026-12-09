@@ -1,0 +1,26 @@
+@@ 1 titulo
+Earthen March
+
+@@ 2 par
+*Invented by Hoag Merkiller and used during the invasion of Morrowind, this Thu’um causes the Earth itself to rise up and heal your companions.* **Difficulty:** -20, -20 for each word beyond the first. GOL **Gol : Earth** A number of targets up to the character’s WB is healed 1d6 hp as dirt springs from the ground and covers up any injuries. GRON **Gron : Bond** Same as Gol, except the character can choose to either increase the healing to 2d6, or double the number of targets. In addition, the shout removes any non-permanent shock effects from wounds taken. 4V **Aav : Unity** Same as Gron, except the character can choose to add an additional die to the amount healed, or double the number of targets again. Additionally, the shout can be used to remove permanent wound effects from wounds taken (even in prior battles), but the new earthen body-parts comes with a cost in the form one or more of the conditions listed below.
+
+@@ 3 item
+**Earthen Ears:** The character removes the Lost Ear condition, and the Deafened condition, but loses 5 Perception as all sounds are distant and muffled to the character.
+
+@@ 4 item
+**Earthen Eyes:** The character removes the Lost Eye condition, and the Blinded condition, but loses 5 Perception as the strange blurry vision is never quite in focus.
+
+@@ 5 item
+**Earthen Foot/Leg:** The character removes the Lost Foot/ Leg condition, and the Immobilized condition if both were lost, but retain the Slowed Condition as the replacement seems firmly attached to the ground.
+
+@@ 6 item
+**Earthen Hand/Arm:** The character removes the Lost Hand/Arm condition but suffers a -5 Strength as it is slightly numb and slow.
+
+@@ 7 item
+**Earthen Entrails:** The character removes the Organ Damage condition, but must choose whether their SP maximum or WT stays reduced by 1 as no matter how well it functions, the body just never fully recovers.
+
+@@ 8 titulo
+Songs of Destiny
+
+@@ 9 par
+*Made famous by Barfok the Maid of Planes during the invasion of Morrowind, this shout allows a Tongue to decide the outcome of events around them by forcing their will upon mundus by constantly “singing” it in the Voice, forcing the very fates to obey.* **{Thu’um Chant:}** This Shout is unique and is a literal song that must be repeated and continuously sung to keep reality bent to the Tongue’s will. It uses the same testing functions of normal Shouts, but costs triple the usual Stamina Points. Additionally, while a character is singing the Songs of Destiny Shout, they cannot use any other Shouts or speak normally and have their maximum AP reduced by 1. If the character stops singing the Song for any reason, its effects end immediately. **Difficulty:** -20, -20 for each word beyond the first. PRODAH **Prodah : Unavoidable Fate** Before rolling the Thu’um test, the character must state an event that will come to pass, like “Today, we will taste victory against the Dunmeri”. If successful, an area around the Tongue equal to the Tongue’s Willpower in meters is bent to their will. While in this effected area, all those who would oppose the fate prophesied by the Tongue suffer a -10 penalty to all tests, and all those who seek to fulfill this prophecy gain a +10 bonus to all tests. This includes any tests that attempt to effect something inside the area of effect, even if the source of the effect is not in that same area. D4N **Daan : Prophecy** Same as Prodah, except the penalty and bonus to tests both become 20. Additionally, those within the area of effect who oppose the prophecy treat any skill check roll they make that is equal to one of the Tongue’s Lucky Numbers as a Critical Failure. Likewise, anyone seeking to fulfill the prophecy treats any skill check roll they make that is equal to one of the Tongue’s Lucky Numbers as a Critical Success. M3R4D **Miiraad : Choice** Same as Daan, except the penalty and bonus both become 30. Additionally, those within area of effect who oppose the prophecy treat any skill check roll they make that is equal to one of the Tongue’s Lucky **or** Unlucky Numbers as a Critical Failure. Likewise, anyone seeking to fulfill the prophecy treats any skill check roll they make that is equal to one of the Tongue’s Lucky **or** Unlucky Numbers as a Critical Success. Lastly, the Tongue’s grasp on destiny becomes so strong that anyone opposing the prophecy loses the ability to Burn Luck for any reason other than to avoid death, and anyone seeking to fulfill the prophecy reduces the permanent reduction of the Luck characteristic by 1 (to a minimum of 1) when burning Luck.

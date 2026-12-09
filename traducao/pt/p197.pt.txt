@@ -1,0 +1,50 @@
+@@ 1 titulo
+Talentos da Feitiçaria da Dor
+
+@@ 2 titulo
+Poder da Dor
+
+@@ 3 par
+*Transforma dor em magicka.* **Perito (Vontade, Inteligência)** Depois de treinar com o sofrimento alheio, o personagem pode converter cada 1 PD em 2 PM.
+
+@@ 4 titulo
+Magia de Sangue
+
+@@ 5 par
+*Usa a própria essência vital para lançar Magia da Carne.* **Mestre (Vontade)** Após experimentos no próprio corpo e inspiração em magia vampiresca, pode gastar PV no lugar de PD, na proporção de 1:1.
+
+@@ 6 titulo
+Osmose Vermelha
+
+@@ 7 par
+*Medita durante o descanso e sacrifica poder para curar ferimentos mais depressa.* **Mestre (Inteligência)** Pode converter PD restantes em PV na proporção 2:1 durante Descanso Longo ou 5:1 durante Descanso Curto.
+
+@@ 8 titulo
+Inspiração Sombria
+
+@@ 9 par
+*O poder sombrio torna o personagem mais persuasivo.* **Perito (Inteligência)** Gaste 4 PD para receber +10 num teste de Inteligência ou Personalidade. Pode repetir o gasto no mesmo teste.
+
+@@ 10 titulo
+Vigor Sombrio
+
+@@ 11 par
+*A dor alheia fortalece seu corpo de modo sobrenatural.* **Perito (Vontade)** Gaste 4 PD para receber +10 em Resistência ou Força. Se usar em Estilo de Combate (Força), um ataque corpo a corpo bem-sucedido também recebe +1 no bônus de Vigor.
+
+@@ 12 titulo
+Matéria de Pesadelos
+
+@@ 13 par
+*Inimigos amedrontados fornecem mais poder.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura que falhou em Pânico ou Horror, receba 2 PD em vez de 1.
+
+@@ 14 titulo
+Fogueiras de Oblivion
+
+@@ 15 par
+*Inimigos em chamas fornecem mais poder.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura Queimando, receba 2 PD em vez de 1.
+
+@@ 16 titulo
+Curiosidade Mórbida
+
+@@ 17 par
+*O estudo dos mortos revela poder quando outros chegam à beira da morte.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura morta ou Ferida, receba 2 PD em vez de 1.

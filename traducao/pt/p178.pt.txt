@@ -1,0 +1,569 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**RA**
+
+@@ 3 celula
+**RA Mágica**
+
+@@ 4 celula
+**Qualidades**
+
+@@ 5 celula
+**ENC/Peça (Traje)**
+
+@@ 6 celula
+**NE**
+
+@@ 7 celula
+**Preço/Local (Traje)**
+
+@@ 8 celula
+Parcial Quitina
+
+@@ 9 celula
+1 fogo
+
+@@ 10 celula
+30 memb. / 60 corpo (210)
+
+@@ 11 celula
+Parcial Couro
+
+@@ 12 celula
+1 fogo
+
+@@ 13 celula
+**Leve**
+
+@@ 14 celula
+25 memb. / 50 corpo (175)
+
+@@ 15 celula
+Parcial Pele
+
+@@ 16 celula
+1 gelo
+
+@@ 17 celula
+**Leve**
+
+@@ 18 celula
+20 memb. / 40 corpo (140)
+
+@@ 19 celula
+Parcial Couro de Netch
+
+@@ 20 celula
+1 choque
+
+@@ 21 celula
+**Leve**
+
+@@ 22 celula
+30 memb. / 60 corpo (210)
+
+@@ 23 celula
+Parcial Osso
+
+@@ 24 celula
+**Média**
+
+@@ 25 celula
+25 memb. / 50 corpo (175)
+
+@@ 26 celula
+Parcial Osso Moldado
+
+@@ 27 celula
+**Leve**
+
+@@ 28 celula
+50 memb. / 100 corpo (350)
+
+@@ 29 celula
+Parcial Ferro
+
+@@ 30 celula
+**Média**
+
+@@ 31 celula
+50 memb. / 100 corpo (350)
+
+@@ 32 celula
+Parcial Pedra da Lua
+
+@@ 33 celula
+1 magia
+
+@@ 34 celula
+**Leve**
+
+@@ 35 celula
+Mágica
+
+@@ 36 celula
+90 memb. / 180 corpo (630)
+
+@@ 37 celula
+Parcial Couro de Dreugh
+
+@@ 38 celula
+1 magia
+
+@@ 39 celula
+**Média**
+
+@@ 40 celula
+, Mág.
+
+@@ 41 celula
+100 memb. / 200 corpo (700)
+
+@@ 42 celula
+Parcial Aço
+
+@@ 43 celula
+**Média**
+
+@@ 44 celula
+75 memb. / 150 corpo (525)
+
+@@ 45 celula
+Parcial Mithril
+
+@@ 46 celula
+1 magia
+
+@@ 47 celula
+Mágica
+
+@@ 48 celula
+300 memb. / 600 corpo (2100)
+
+@@ 49 celula
+Parcial Dwemer
+
+@@ 50 celula
+1 magia
+
+@@ 51 celula
+**Média**
+
+@@ 52 celula
+Mágica
+
+@@ 53 celula
+150 memb. / 300 corpo (1050)
+
+@@ 54 celula
+Parcial Oricalco
+
+@@ 55 celula
+**Média**
+
+@@ 56 celula
+100 memb. / 200 corpo (700)
+
+@@ 57 celula
+Parcial Adamantino
+
+@@ 58 celula
+2 magia
+
+@@ 59 celula
+**Média**
+
+@@ 60 celula
+500 memb. / 1000 corpo (3500)
+
+@@ 61 celula
+Parcial Escamas de Dragão
+
+@@ 62 celula
+2 magia
+
+@@ 63 celula
+**Leve**
+
+@@ 64 celula
+, Mág.
+
+@@ 65 celula
+2500 memb. / 5000 corpo (17500)
+
+@@ 66 celula
+Parcial Malaquita
+
+@@ 67 celula
+2 magia
+
+@@ 68 celula
+Mágica
+
+@@ 69 celula
+750 memb. / 1500 corpo (5250)
+
+@@ 70 celula
+Parcial Ébano
+
+@@ 71 celula
+3 magia
+
+@@ 72 celula
+**Pesada**
+
+@@ 73 celula
+Mágica
+
+@@ 74 celula
+1500 memb. / 3000 corpo (10500)
+
+@@ 75 celula
+Parcial Stalhrim
+
+@@ 76 celula
+6 gelo
+
+@@ 77 celula
+**Média**
+
+@@ 78 celula
+Mágica
+
+@@ 79 celula
+2000 memb. / 4000 corpo (14000)
+
+@@ 80 celula
+Parcial Daédrico
+
+@@ 81 celula
+6 magia
+
+@@ 82 celula
+**Pesada**
+
+@@ 83 celula
+Mágica
+
+@@ 84 celula
+3000 memb. / 6000 corpo (21000)
+
+@@ 85 celula
+Parcial Osso de Dragão
+
+@@ 86 celula
+7 magia
+
+@@ 87 celula
+**Pesada**
+
+@@ 88 celula
+Mágica
+
+@@ 89 celula
+5000 memb. / 10000 corpo (35000)
+
+@@ 90 celula
+**Tipo**
+
+@@ 91 celula
+**RA**
+
+@@ 92 celula
+**RA Mágica**
+
+@@ 93 celula
+**Qualidades**
+
+@@ 94 celula
+**ENC/Peça (Traje)**
+
+@@ 95 celula
+**NE**
+
+@@ 96 celula
+**Preço/Local (Traje)**
+
+@@ 97 celula
+Completa Acolchoada
+
+@@ 98 celula
+**Média**
+
+@@ 99 celula
+20 memb. / 40 corpo (140)
+
+@@ 100 celula
+Completa Couro Cru
+
+@@ 101 celula
+2 gelo
+
+@@ 102 celula
+**Média**
+
+@@ 103 celula
+30 memb. / 60 corpo (210)
+
+@@ 104 celula
+Completa Quitina
+
+@@ 105 celula
+1 fogo
+
+@@ 106 celula
+**Leve**
+
+@@ 107 celula
+60 memb. / 120 corpo (420)
+
+@@ 108 celula
+Completa Couro
+
+@@ 109 celula
+1 fogo
+
+@@ 110 celula
+**Média**
+
+@@ 111 celula
+50 memb. / 100 corpo (350)
+
+@@ 112 celula
+Completa Couro de Netch
+
+@@ 113 celula
+1 choque
+
+@@ 114 celula
+**Média**
+
+@@ 115 celula
+60 memb. / 120 corpo (420)
+
+@@ 116 celula
+Completa Pele
+
+@@ 117 celula
+1 gelo
+
+@@ 118 celula
+**Média**
+
+@@ 119 celula
+40 memb. / 80 corpo (280)
+
+@@ 120 celula
+Completa Osso
+
+@@ 121 celula
+**Pesada**
+
+@@ 122 celula
+50 memb. / 100 corpo (350)
+
+@@ 123 celula
+Completa Osso Moldado
+
+@@ 124 celula
+**Média**
+
+@@ 125 celula
+100 memb. / 200 corpo (700)
+
+@@ 126 celula
+Completa Ferro
+
+@@ 127 celula
+**Pesada**
+
+@@ 128 celula
+100 memb. / 200 corpo (700)
+
+@@ 129 celula
+Completa Pedra da Lua
+
+@@ 130 celula
+2 magia
+
+@@ 131 celula
+**Média**
+
+@@ 132 celula
+Mágica
+
+@@ 133 celula
+180 memb. / 360 corpo (1260)
+
+@@ 134 celula
+Completa Couro de Dreugh
+
+@@ 135 celula
+2 magia
+
+@@ 136 celula
+**Pesada**
+
+@@ 137 celula
+Mágica
+
+@@ 138 celula
+200 memb. / 400 corpo (1400)
+
+@@ 139 celula
+Completa Aço
+
+@@ 140 celula
+**Pesada**
+
+@@ 141 celula
+150 memb. / 300 corpo (1050)
+
+@@ 142 celula
+Completa Mithril
+
+@@ 143 celula
+2 magia
+
+@@ 144 celula
+**Leve**
+
+@@ 145 celula
+Mágica
+
+@@ 146 celula
+600 memb. / 1200 corpo (4200)
+
+@@ 147 celula
+Completa Dwemer
+
+@@ 148 celula
+2 magia
+
+@@ 149 celula
+**Pesada**
+
+@@ 150 celula
+Mágica
+
+@@ 151 celula
+300 memb. / 600 corpo (2100)
+
+@@ 152 celula
+Completa Oricalco
+
+@@ 153 celula
+**Pesada**
+
+@@ 154 celula
+200 memb. / 400 corpo (1400)
+
+@@ 155 celula
+Completa Adamantino
+
+@@ 156 celula
+3 magia
+
+@@ 157 celula
+**Pesada**
+
+@@ 158 celula
+1000 memb. / 2000 corpo (7000)
+
+@@ 159 celula
+Completa Malaquita
+
+@@ 160 celula
+3 magia
+
+@@ 161 celula
+**Leve**
+
+@@ 162 celula
+Mágica
+
+@@ 163 celula
+1500 memb. / 3000 corpo (10500)
+
+@@ 164 celula
+Completa Escamas de Dragão
+
+@@ 165 celula
+5 magia
+
+@@ 166 celula
+**Média**
+
+@@ 167 celula
+, Mág.
+
+@@ 168 celula
+5000 memb. / 10000 corpo (35000)
+
+@@ 169 celula
+Completa Ébano
+
+@@ 170 celula
+4 magia
+
+@@ 171 celula
+**Superpesada**
+
+@@ 172 celula
+Mágica
+
+@@ 173 celula
+3000 memb. / 6000 corpo (21000)
+
+@@ 174 celula
+Completa Stalhrim
+
+@@ 175 celula
+8 gelo
+
+@@ 176 celula
+**Pesada**
+
+@@ 177 celula
+Mágica
+
+@@ 178 celula
+4000 memb. / 8000 corpo (28000)
+
+@@ 179 celula
+Completa Daédrico
+
+@@ 180 celula
+8 magia
+
+@@ 181 celula
+**Superpesada**
+
+@@ 182 celula
+Mágica
+
+@@ 183 celula
+6000 memb. / 12000 corpo (42000)
+
+@@ 184 celula
+Completa Osso de Dragão
+
+@@ 185 celula
+9 magia
+
+@@ 186 celula
+**Superpesada**
+
+@@ 187 celula
+Mágica
+
+@@ 188 celula
+10000 memb. / 20000 corpo (70000)
+
+@@ 189 centro
+**Tipos de Armadura Parcial**
+
+@@ 190 centro
+**Tipos de Armadura Completa**

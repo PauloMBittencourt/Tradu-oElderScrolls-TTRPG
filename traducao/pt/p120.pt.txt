@@ -1,0 +1,92 @@
+@@ 1 celula
+**Primeiro Estágio**
+
+@@ 2 celula
+**Segundo Estágio**
+
+@@ 3 celula
+**Terceiro Estágio**
+
+@@ 4 titulo
+Doenças Mágicas
+
+@@ 5 par
+Assim como as Doenças Comuns, as Doenças Mágicas podem ser contraídas de criaturas ou efeitos infectados, mas têm origem sobrenatural ou mágica. São muito mais difíceis de curar e podem deixar efeitos duradouros ou permanentes.
+
+@@ 6 par
+A reação social às Doenças Mágicas costuma ser mais intensa por causa de seus sintomas físicos incomuns, diferentes dos de doenças comuns.
+
+@@ 7 titulo
+Efeitos Compartilhados das Doenças Mágicas
+
+@@ 8 par
+Todas as Doenças Mágicas causam os seguintes efeitos:
+
+@@ 9 par
+- Doente (+0)
+
+@@ 10 centro
+- Doente (-15)
+
+@@ 11 centro
+- Doente (-30)
+
+@@ 12 par
+- Estigma Social (1)
+
+@@ 13 centro
+- Estigma Social (2)
+
+@@ 14 centro
+- Estigma Social (3)
+
+@@ 15 par
+Em geral, as Doenças Mágicas podem ser curadas por qualquer efeito, normalmente feitiço ou poção, que especifique curar Doenças Mágicas, salvo indicação em contrário.
+
+@@ 16 par
+Toda Doença Mágica tem uma seção de Progressão que descreve como avança por seus estágios.
+
+@@ 17 titulo
+Vapores Astrais
+
+@@ 18 par
+Quem sofre de Vapores Astrais fica mais vulnerável à magia e perde parte de sua reserva de Magicka. Os infectados muitas vezes são cercados por esporos fúngicos mágicos e podem ter leves alucinações e mal-estar geral.
+
+@@ 19 par
+**Sintomas (todos os 3 estágios):**
+
+@@ 20 item
+Fraqueza (Magia, 3)
+
+@@ 21 item
+Magicka Atrofiada
+
+@@ 22 item
+Drena 20 Pontos de Magicka
+
+@@ 23 par
+**Portadores:** Zumbis Temíveis
+
+@@ 24 par
+**Progressão da Doença:** Os efeitos de cada estágio seguinte aparecem após um Descanso Longo ou ao amanhecer seguinte, o que ocorrer primeiro.
+
+@@ 25 titulo
+Doenças de Praga
+
+@@ 26 par
+*“A maior e mais obscura ameaça é a Praga, um fenômeno misterioso semelhante ao clima que emana da cratera de Dagoth Ur, deforma e envenena criaturas por onde passa e cria horrores doentes que atacam viajantes e povoados afastados.” — Berela Andrano*
+
+@@ 27 par
+As Doenças de Praga são próprias de Ventálva. Surgiram de Dagoth Ur e das tempestades de praga que ele lançou sobre a região das profundezas da Montanha Vermelha no fim da Segunda Era.
+
+@@ 28 par
+Há duas formas: uma consome o hospedeiro, paralisando suas funções internas; a outra provoca crescimentos grotescos no corpo da vítima.
+
+@@ 29 par
+Cada Doença de Praga traz um período de incubação, com duração e modificador de dificuldade. Depois de contrair a doença, o personagem faz um teste de Resistência com o modificador indicado quando a duração termina. Se fracassar, a doença avança para o estágio seguinte e um novo período de incubação começa. Se tiver sucesso, ela não avança, mas o teste se repete no início do dia seguinte.
+
+@@ 30 par
+**Praga da Aflição das Cinzas** *“A Praga da Aflição das Cinzas é aguda e afeta a vontade e os pensamentos da vítima. Pode ser contraída de feras com Corprus ou de outras criaturas infectadas pela praga.”* **Incubação:** 4 dias, -10 **Estágios:** Estágio 1: perde 10 em Vontade e Inteligência. Estágio 2: perde 15 em Vontade e Inteligência. Estágio 3: perde 20 em Vontade e Inteligência.
+
+@@ 31 par
+**Úlcera das Cinzas** *“A Úlcera das Cinzas é uma doença de praga aguda que afeta o comportamento da vítima. Pode ser contraída de feras com Corprus ou de outras criaturas infectadas pela praga.”* **Incubação:** 4 dias, -10 **Estágios:** Estágio 1: perde 10 em Personalidade. Estágio 2: perde 15 em Personalidade. Estágio 3: perde 20 em Personalidade e recebe a Condição Frenético até ser curado.

@@ -1,0 +1,614 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.543399810791016,
+    56.913002014160156,
+    299.04718017578125,
+    70.89399719238281
+   ],
+   [
+    36.466400146484375,
+    69.91300201416016,
+    299.167236328125,
+    83.89399719238281
+   ],
+   [
+    36.277198791503906,
+    82.91300201416016,
+    299.3200988769531,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.45135498046875,
+    109.89399719238281
+   ],
+   [
+    36.416900634765625,
+    108.91300201416016,
+    301.44976806640625,
+    122.89399719238281
+   ],
+   [
+    35.899898529052734,
+    121.91300201416016,
+    299.3120422363281,
+    135.8939971923828
+   ],
+   [
+    36.543399810791016,
+    134.91299438476562,
+    299.4067077636719,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    163.76608276367188,
+    161.8939971923828
+   ]
+  ],
+  "en": "selves linked by the shadows. Over the course of this ritual’s duration, the character must scribe their knowledge into the book - an offering to their shadows - while obfuscating it and attempting to glean additional knowledge from the dark sanguine ink that appears magically on the obsidian tome’s pages. Each shadow attempts to obfuscate their own knowledge while solving the riddles and overly-complex formulas entered into these pages by their alternates.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    173.91299438476562,
+    301.5231018066406,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.6831970214844,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    299.5390930175781,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    199.50503540039062,
+    226.8939971923828
+   ]
+  ],
+  "en": "At the culmination of seven gruelling days of competitive study, the character must make an Opposed Intelligence test against themselves. If the character fails, the book is claimed by a shadow and is lost by the character completely.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    238.91299438476562,
+    299.1800842285156,
+    252.8939971923828
+   ],
+   [
+    36.543399810791016,
+    251.91299438476562,
+    299.4103088378906,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    301.5055847167969,
+    278.8940124511719
+   ],
+   [
+    36.0901985168457,
+    277.9129943847656,
+    299.212890625,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.5698547363281,
+    304.8940124511719
+   ],
+   [
+    36.45539855957031,
+    303.9129943847656,
+    299.4377746582031,
+    317.8940124511719
+   ],
+   [
+    35.81740188598633,
+    316.9129943847656,
+    299.4603271484375,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    214.90505981445312,
+    343.8940124511719
+   ]
+  ],
+  "en": "Failure is not without its lessons, however; the prospective shadow mage gains a cumulative +10 bonus (only applied to the player’s character) to the opposed test of their next attempt. Once the character succeeds, they triumph over their alternates and can finally claim the book for themselves. By doing so, they complete the Rite of Secret Knowledge and gain the Shadow Magic Elite Advance using Intelligence as its governing characteristic once they spend the required XP.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    355.3919982910156,
+    156.32748413085938,
+    369.3840026855469
+   ]
+  ],
+  "en": "Rite of Penumbric Insight",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    368.9129943847656,
+    299.1786193847656,
+    382.8940124511719
+   ],
+   [
+    36.543399810791016,
+    381.9129943847656,
+    299.5798034667969,
+    395.8940124511719
+   ],
+   [
+    36.416900634765625,
+    394.9129943847656,
+    299.6045837402344,
+    408.8940124511719
+   ],
+   [
+    36.45539855957031,
+    407.9129943847656,
+    299.1760559082031,
+    421.8940124511719
+   ],
+   [
+    36.45539855957031,
+    420.9129943847656,
+    299.43927001953125,
+    434.8940124511719
+   ],
+   [
+    36.24420166015625,
+    433.9129943847656,
+    301.4476623535156,
+    447.8940124511719
+   ],
+   [
+    34.95830154418945,
+    446.9129943847656,
+    301.28271484375,
+    460.8940124511719
+   ],
+   [
+    34.95830154418945,
+    459.9129943847656,
+    299.5511169433594,
+    473.8940124511719
+   ],
+   [
+    36.543399810791016,
+    472.9129943847656,
+    298.62823486328125,
+    486.8940124511719
+   ],
+   [
+    36.0901985168457,
+    485.9129943847656,
+    299.4629211425781,
+    499.8940124511719
+   ],
+   [
+    36.24530029296875,
+    498.9129943847656,
+    299.7994689941406,
+    512.8939819335938
+   ],
+   [
+    36.45539855957031,
+    511.9129943847656,
+    301.4952697753906,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    299.451171875,
+    538.8939819335938
+   ],
+   [
+    36.466400146484375,
+    537.9130249023438,
+    298.9035949707031,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.39141845703125,
+    564.8939819335938
+   ],
+   [
+    36.0077018737793,
+    563.9130249023438,
+    299.1606750488281,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    299.2412414550781,
+    590.8939819335938
+   ],
+   [
+    36.0077018737793,
+    589.9130249023438,
+    299.69183349609375,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.3027648925781,
+    616.8939819335938
+   ],
+   [
+    36.45539855957031,
+    615.9130249023438,
+    299.2783203125,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    124.83160400390625,
+    642.8939819335938
+   ]
+  ],
+  "en": "Prospective Shadow Mages seeking to wield the power of the shadows through the use of their Perception must find a site of great conflict. This place must be the epicenter of some great calamity, turmoil, or tragedy. Before they begin this ritual, the character must ritually prepare their body by receiving a permanent marking of an eye with obsidian dust as the main material. This eye must be at least the size of the character’s own eyes. They must also come prepared with some sort of mind-altering substance which would alter or expand their perception of reality. Once the prospective Shadow Mage arrives at their chosen location with the required materials for this ritual, they must choose a serene location at the site, imbibe the hallucinogen, and remain within the chosen location for the next 7 harrowing days. Over the course of this duration, the character will witness occurrences surrounding and leading up to the event associated with this site. The character must peer into and beyond these occurrences with the aid of the hallucinogen, attempting to witness alternate versions thereof. For example, at the site of a betrayal, the character might witness cooperation against a common foe instead. During this time, the character eats and takes rests as normal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    56.913002014160156,
+    578.7052612304688,
+    70.89399719238281
+   ],
+   [
+    315.2771911621094,
+    69.91300201416016,
+    580.3864135742188,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.3399047851562,
+    96.89399719238281
+   ],
+   [
+    315.54339599609375,
+    95.91300201416016,
+    578.1895141601562,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.97119140625,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    578.442626953125,
+    135.8939971923828
+   ],
+   [
+    315.2771911621094,
+    134.91299438476562,
+    578.1332397460938,
+    148.8939971923828
+   ],
+   [
+    315.4664001464844,
+    147.91299438476562,
+    457.2378845214844,
+    161.8939971923828
+   ]
+  ],
+  "en": "At the culmination of this seven day ritual, the character must make an opposed Perception test against themselves. On a failure, the marking of the eye which the character used for this ritual is still visible, but permanently closes. However, failure improves the character’s ability to peer into the shadows of this place. They can begin the next attempt at this ritual with a cumulative +10 bonus (which only applies to the player character’s test) for the opposed test on the next attempt.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    173.91299438476562,
+    578.7713623046875,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.7946166992188,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    578.1024169921875,
+    213.8939971923828
+   ],
+   [
+    314.89990234375,
+    212.91299438476562,
+    578.2747802734375,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    454.08074951171875,
+    239.8939971923828
+   ]
+  ],
+  "en": "Once they succeed, the character has gained the ability to peer into the shadows beyond those of their own realm without alchemical assistance. As a result, they gain the Shadow Magic Elite Advance using Perception as its governing characteristic once they spend the required XP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    251.39199829101562,
+    429.927490234375,
+    265.3840026855469
+   ]
+  ],
+  "en": "Rite of Dark Conspiracy",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    264.9129943847656,
+    578.1375122070312,
+    278.8940124511719
+   ],
+   [
+    315.14520263671875,
+    277.9129943847656,
+    578.6701049804688,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    580.4862670898438,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    580.5053100585938,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    578.7389526367188,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    551.7674560546875,
+    343.8940124511719
+   ]
+  ],
+  "en": "The Rite of Dark Conspiracy asks much of the prospective Shadow Mage’s force of character. Completing it requires that the character choose and bring with them an object, character, or creature of great importance to them as a tribute. Additionally, they must prepare the ritual space, which must be a place of total isolation, by setting up a circle of obsidian mirrors.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    355.9129943847656,
+    578.7161254882812,
+    369.8940124511719
+   ],
+   [
+    315.24420166015625,
+    368.9129943847656,
+    578.4258422851562,
+    382.8940124511719
+   ],
+   [
+    315.24420166015625,
+    381.9129943847656,
+    580.3817749023438,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    578.3204345703125,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    580.4762573242188,
+    421.8940124511719
+   ],
+   [
+    315.24420166015625,
+    420.9129943847656,
+    578.0931396484375,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.3544311523438,
+    447.8940124511719
+   ],
+   [
+    315.2221984863281,
+    446.9129943847656,
+    340.6212158203125,
+    460.8940124511719
+   ]
+  ],
+  "en": "When the character is ready to begin the ritual, they must sit at the center of this circle and perform a sacrifice of their chosen tribute. Deep within the reflections of the obsidian mirrors, the character witnesses the same and similar events occurring nearly infinitely before them. Then, over the course of 8 hours, the character and their shadows enter into intense negotiations to determine which of them deserves the power granted by this ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    472.9129943847656,
+    577.9935913085938,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    580.5459594726562,
+    499.8940124511719
+   ],
+   [
+    315.24420166015625,
+    498.9129943847656,
+    578.4443359375,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.1531372070312,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    578.2727661132812,
+    538.8939819335938
+   ],
+   [
+    315.4169006347656,
+    537.9130249023438,
+    578.3192138671875,
+    551.8939819335938
+   ],
+   [
+    315.25628662109375,
+    550.9130249023438,
+    577.7594604492188,
+    564.8939819335938
+   ]
+  ],
+  "en": "At the culmination of this 8 hours, the character must make an opposed Personality test against themselves. On a failure, the mirrors fade to black, returning the character to total isolation without having achieved their goal. However, this failure improves the character’s ability to reason with themselves, which grants them a cumulative +10 bonus (which only applies to the player character’s test) for the opposed test on their next attempt.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    576.9130249023438,
+    578.4415283203125,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.4790649414062,
+    603.8939819335938
+   ],
+   [
+    315.54339599609375,
+    602.9130249023438,
+    578.146484375,
+    616.8939819335938
+   ],
+   [
+    315.14520263671875,
+    615.9130249023438,
+    578.4981689453125,
+    629.8939819335938
+   ],
+   [
+    315.1122131347656,
+    628.9130249023438,
+    514.968017578125,
+    642.8939819335938
+   ]
+  ],
+  "en": "On a success, each of the infinite shadows that participated in this ritual grants them an inconsequential portion of themselves, combining to great effect. This grants the character the Shadow Magic Elite Advance with Personality as their Governing Characteristic once they spend the required XP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ }
+]

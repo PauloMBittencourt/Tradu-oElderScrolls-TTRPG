@@ -1,0 +1,44 @@
+@@ 1 par
+**Bonelord** Bonelords require 300 Magicka to raise, and require 2 hours of ritual time. A Bonelord requires at least two humanoid skeletons, and must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 100 drakes worth of supplies.
+
+@@ 2 par
+Additionally, the Bonelord requires sacred inscriptions to be scrimshawed into its bones, which requires a +0 Lore test over the course of 6 hours. If this test fails, one of the skeletons is spoiled, and a new one must be used. A Bonelord must be infused with its spells. It cannot cast spells above level 4, and knows up to six from any school that the ritual caster knows.
+
+@@ 3 par
+A Bonelord’s binding words must be to guard a specific location. It cannot be issued additional commands that aren’t relevant to guarding that location.
+
+@@ 4 par
+**Bonewolf** Bonewolves require 50 Magicka to raise, and require 30 minutes of ritual time. A bonewolf requires a wolf-sized skeleton, though it doesn’t neccessarily need to be a wolf. A large cat, hound, or miscellanious bones lashed together in the general shape of a wolf will do just fine. A bonewolf must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 25 drakes worth of supplies.
+
+@@ 5 par
+A character can raise multiple bonewolves at once as a pack, adding +25 Magicka and requiring a fully prepared skeleton for each additional bonewolf. Every five bonewolves added in this way imposes a -10 on the Necromancy test to perform the ritual.
+
+@@ 6 par
+**Skeleton** Skeletons require 50 Magicka to raise, and require 30 minutes of ritual time, and require a mostly intact humanoid skeleton. A skeleton must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 25 drakes worth of supplies. A skeleton can be armed with weapons and armour, and is proficient in any equipment it is given.
+
+@@ 7 par
+A character can raise multiple skeletons at once, adding +25 Magicka and requiring a fully prepared skeleton for each additional skeleton. Every five skeletons added in this way imposes a -10 on the Necromancy test to perform the ritual.
+
+@@ 8 par
+**Skeleton Champion** Skeletal Champions require 200 Magicka to raise, a mostly intact humanoid skeleton, and 30 minutes of ritual time. It must have its limbs reinforced with metal spikes or leather straps, which takes 2 hours to do, and requires 50 drakes worth of supplies. A skeletal champion can be armed with weapons and armour, and is proficient in any equipment it is given.
+
+@@ 9 par
+**Zombie** Zombies require 25 Magicka to raise, a relatively fresh corpse, and 30 minutes of ritual time. A zombie must be properly wrapped or embalmed, or will decay entirely within a week. Embalming a zombie requires 6 hours of work and 25 drakes worth of embalming supplies. This is, of course, entirely optional should the necromancer decide it is not worth their time.
+
+@@ 10 par
+A character can raise multiple zombies at once, adding +10 Magicka and requiring a fresh corpse, embalmed or not, for each additional zombie. Every five zombies added in this way imposes a -10 on the Necromancy test to perform the ritual.
+
+@@ 11 par
+**Dread Zombie** Dread Zombies require 100 Magicka to raise, and require 30 minutes of ritual time. A Dread Zombie must be properly wrapped or embalmed, or will decay entirely within a week. Embalming a Dread Zombie requires 6 hours of work and 50 drakes worth of embalming supplies. A Dread Zombie must also be imbued with a Mysticism ingredient of at least Uncommon quality, or else it will not infect targets with the Astral Vapours disease.
+
+@@ 12 titulo
+Rite of Necromantic Transcendence
+
+@@ 13 par
+This ritual allows a character to create a black soul gem. This knowledge is rare, and only more experienced students of Necromancy, who have accessed certain profane texts, might know of it.
+
+@@ 14 par
+Creating a black soul gem requires waiting for the coordination of the stars to shine their light on a pre-prepared necromantic altar. This profane starlight is known as the Shade of the Revenant. Preparing the altar requires a Necromancy skill test with a +10 bonus, and takes roughly six hours. The necromancer must then place an empty grand soul gem onto said altar, and perform a five minute incantation, which requires another Necromancy +10 skill test. At the culmination of the incantation, the character must cast some form of Soul Trap magic on the soul gem itself.
+
+@@ 15 par
+The time at which the Shade of the Revenant occurs is unknown to most, but remains hidden in certain dark necromantic texts. Determining the appropriate timing for the Necromancer’s location requires a Lore skill test made at a -30 penalty, and should only be possible if the character would have been exposed to such texts. If everything is done correctly, the grand soul gem will be transformed into a powerful black soul gem.

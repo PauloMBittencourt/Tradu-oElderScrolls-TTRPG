@@ -1,0 +1,125 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+1d4
+
+@@ 5 celula
+1d6
+
+@@ 6 celula
+1d8
+
+@@ 7 celula
+1d10
+
+@@ 8 celula
+2d6
+
+@@ 9 celula
+2d8
+
+@@ 10 celula
+2d10
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+1d4
+
+@@ 15 celula
+1d6
+
+@@ 16 celula
+1d8
+
+@@ 17 celula
+1d10
+
+@@ 18 celula
+2d6
+
+@@ 19 celula
+2d8
+
+@@ 20 celula
+2d10
+
+@@ 21 celula
+**Nível:**
+
+@@ 22 celula
+**Custo:**
+
+@@ 23 celula
+**[Força]**
+
+@@ 24 celula
+**Nível:**
+
+@@ 25 celula
+**Custo:**
+
+@@ 26 celula
+**[Força]**
+
+@@ 27 titulo
+Runa de [Tipo]
+
+@@ 28 par
+*“Se você gosta de tática, uma runa mágica bem posicionada pode render muito mais tempo e magicka quando planejada com cuidado.”* **[Fogo, Gelo, Choque], Sobrecarga (+BVo no Dano)**
+
+@@ 29 par
+Cria uma runa mágica que ocupa 1 metro quadrado de uma superfície a até 1 m. Após 1 rodada, a runa se torna quase invisível (−20 em testes baseados na visão para encontrá-la). O conjurador escolhe uma ou mais condições para detoná-la. A runa persiste indefinidamente.
+
+@@ 30 item
+**Proximidade:** A runa detona quando um personagem chega à distância definida pelo conjurador.
+
+@@ 31 item
+**Tempo:** A runa detona após um período definido.
+
+@@ 32 item
+**Manual:** O conjurador pode detoná-la de qualquer distância com a ação Conjurar Magia.
+
+@@ 33 par
+Quando detona, a runa libera energia elemental e causa [Força do Feitiço] de dano de [Tipo] a todos os alvos a até 3 m. Conta como ataque de área de efeito e pode ser esquivada, mas apenas por quem souber da existência da runa.
+
+@@ 34 titulo
+Tempestade de [Tipo]
+
+@@ 35 par
+*“Para quando dano colateral não for problema.”* **Área de Efeito (esfera de 7 m), Ataque, Manutenção, [Fogo, Gelo, Choque]**
+
+@@ 36 par
+Um ponto a até 100 m explode em energia elemental e causa [Força do Feitiço] de dano de [Tipo] aos alvos a até 7 m. A área permanece por 1 rodada e causa o mesmo dano a quem a atravessa (ou termina o turno nela, se já estava lá). Manter o feitiço renova o efeito e a duração, mas não desloca a tempestade.
+
+@@ 37 titulo
+Fraqueza a [Tipo]
+
+@@ 38 par
+*“Uma Bola de Fogo já dói; e se você quiser que doa ainda mais?”* **Manutenção, [Fogo, Gelo, Choque, Veneno], Direto**
+
+@@ 39 par
+Um personagem a até 50 m recebe o Traço Fraqueza ([Tipo], [Força do Feitiço]) por 1 rodada.
+
+@@ 40 titulo
+Fraqueza à Magia
+
+@@ 41 par
+*“Para causar o máximo de sofrimento.”* **Manutenção, Direto**
+
+@@ 42 par
+Um personagem a até 50 m recebe o Traço Fraqueza (Magia, [Força do Feitiço]) por 1 rodada.

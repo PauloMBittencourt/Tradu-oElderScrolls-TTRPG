@@ -1,0 +1,212 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**ENC**
+
+@@ 3 celula
+**Preço**
+
+@@ 4 celula
+Dados
+
+@@ 5 celula
+Jogo
+
+@@ 6 celula
+Baralho
+
+@@ 7 celula
+Ingresso para evento local
+
+@@ 8 celula
+Livro
+
+@@ 9 celula
+Alaúde/Harpa
+
+@@ 10 celula
+Tambor
+
+@@ 11 celula
+Flauta
+
+@@ 12 celula
+Trompa
+
+@@ 13 celula
+**Tipo**
+
+@@ 14 celula
+**Preço**
+
+@@ 15 celula
+Roupas comuns (NE 100)
+
+@@ 16 celula
+Roupas finas (NE 400)
+
+@@ 17 celula
+Roupas de viajante (NE 100)
+
+@@ 18 celula
+Vestes (NE 400)
+
+@@ 19 celula
+Gema
+
+@@ 20 celula
+Gema (Perfeita)
+
+@@ 21 celula
+Anel (simples, NE 250)
+
+@@ 22 celula
+Anel (fino, NE 500)
+
+@@ 23 celula
+Anel (com joias, NE 1000)
+
+@@ 24 celula
+Anel (extravagante, NE 1500)
+
+@@ 25 celula
+Colar/Amuleto (simples, NE 250)
+
+@@ 26 celula
+Colar/Amuleto (fino, NE 500)
+
+@@ 27 celula
+Colar/Amuleto (com joias, NE 1000)
+
+@@ 28 celula
+Colar/Amuleto (extravagante, NE 1500)
+
+@@ 29 celula
+**Tipo**
+
+@@ 30 celula
+**Preço**
+
+@@ 31 celula
+Vaca
+
+@@ 32 celula
+Cavalo (de carga)
+
+@@ 33 celula
+Cavalo (de montaria)
+
+@@ 34 celula
+Cavalo (de guerra)
+
+@@ 35 celula
+Guar
+
+@@ 36 celula
+Guar (de guerra)
+
+@@ 37 celula
+Galinha
+
+@@ 38 celula
+Porco
+
+@@ 39 celula
+Ovelha
+
+@@ 40 celula
+Escravo
+
+@@ 41 celula
+**Tipo**
+
+@@ 42 celula
+**Preço**
+
+@@ 43 celula
+Casebre/Barraco
+
+@@ 44 celula
+Cabana/Chalé
+
+@@ 45 celula
+Apartamento
+
+@@ 46 celula
+Casa pequena
+
+@@ 47 celula
+Casa grande
+
+@@ 48 celula
+Vila/Mansão
+
+@@ 49 celula
+Propriedade
+
+@@ 50 celula
+Carroça pequena
+
+@@ 51 celula
+Carroça grande
+
+@@ 52 celula
+Vagão
+
+@@ 53 celula
+Barco a Remo
+
+@@ 54 celula
+Veleiro
+
+@@ 55 celula
+Silt Strider
+
+@@ 56 celula
+Navio pequeno
+
+@@ 57 celula
+Navio grande
+
+@@ 58 celula
+Navio de guerra pequeno
+
+@@ 59 celula
+Navio de guerra grande
+
+@@ 60 titulo
+Entretenimento e Recreação
+
+@@ 61 par
+A tabela traz livros, jogos e outros itens de lazer. A maioria não tem efeito de jogo, mas o Mestre pode permitir aprendizado com livros ou bônus em testes ao consultá-los. Qualidade Superior pode indicar materiais mais bonitos ou, no caso de livros, uma edição rara.
+
+@@ 62 centro
+**Entretenimento e Recreação**
+
+@@ 63 titulo
+Roupas e Joias
+
+@@ 64 par
+Como a comida, as roupas variam muito entre culturas de Tamriel. Os itens da tabela são genéricos. Roupas e joias Superiores têm aparência melhor ou são mais duráveis. Roupas têm ENC 1 (zero quando vestidas); joias têm ENC 0.
+
+@@ 65 centro
+**Roupas e Joias**
+
+@@ 66 titulo
+Animais de Criação e de Estimação
+
+@@ 67 par
+Animais de criação são essenciais para muitas comunidades. Mantê-los por uma semana custa aproximadamente um vigésimo de seu preço; pasto costuma ser gratuito, mas é preciso estocar alimento.
+
+@@ 68 centro
+**Animais de Criação**
+
+@@ 69 titulo
+Propriedade e Transporte
+
+@@ 70 par
+Nem todo aventureiro vive viajando: alguns têm casa, outros operam navios. Manter uma propriedade ou meio de transporte custa 1% de seu preço total por mês.
+
+@@ 71 centro
+**Propriedade e Transporte**

@@ -1,0 +1,140 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Level:**
+
+@@ 3 celula
+**Cost:**
+
+@@ 4 celula
+**[Spell Str]**
+
+@@ 5 celula
+**Level:**
+
+@@ 6 celula
+**Cost:**
+
+@@ 7 celula
+**[Spell Str]**
+
+@@ 8 celula
+**Level:**
+
+@@ 9 celula
+**Cost:**
+
+@@ 10 celula
+**[Spell Str]**
+
+@@ 11 celula
+**Level:**
+
+@@ 12 celula
+**Cost:**
+
+@@ 13 celula
+**[Spell Str]**
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 celula
+**Level:**
+
+@@ 18 celula
+**Cost:**
+
+@@ 19 celula
+**[Spell Str]**
+
+@@ 20 celula
+**Level:**
+
+@@ 21 celula
+**Cost:**
+
+@@ 22 celula
+**[Spell Str]**
+
+@@ 23 titulo
+Invisibility
+
+@@ 24 par
+*“The iconic spell of the Illusion school is remarkably fragile as almost any vigorous activity will break the spell and leave you exposed.”* **Upkeep**
+
+@@ 25 centro
+**Cost:** 13
+
+@@ 26 par
+Caster gains the Invisible condition for 1 round. They lose this condition if they attack or cast another spell during this time.
+
+@@ 27 titulo
+Light
+
+@@ 28 par
+*“One of the simplest cantrips an Illusion apprentice will master. A fuel-free light source on command is an under-appreciated convenience.”* **Upkeep, Instant**
+
+@@ 29 par
+Creates a light orbiting the caster that illuminates an area within [Spell Strength] meters for 1 minute.
+
+@@ 30 titulo
+Muffle
+
+@@ 31 par
+*“Commonly found as an enchantment on the gear of less than reputable individuals. Makes one harder to hear in almost all regards.”* **Upkeep, Instant**
+
+@@ 32 par
+Caster gains the Muffled ([Spell Strength]) condition for 1 minute.
+
+@@ 33 titulo
+Night Eye
+
+@@ 34 par
+*“Why waste the magicka on casting an expensive and fragile invisibility spell when a mundane patch of darkness and the use of this spell allow for much of the same benefits?”* **Upkeep, Instant**
+
+@@ 35 par
+Caster gains the ability to see in the dark up to [Spell Strength] meters away for 1 minute.
+
+@@ 36 titulo
+Panic
+
+@@ 37 par
+*“A slightly less drastic version of the horror spell. Only induces mild to severe panic as opposed to outright life threatening fear.”* **Direct**
+
+@@ 38 par
+Target character within 50m must make a Panic ([Spell Strength]) test.
+
+@@ 39 titulo
+Paralyze
+
+@@ 40 par
+*“A real fight ender if you can get it to land. This spell is taxing to cast, but well worth it.”* **Upkeep, Direct**
+
+@@ 41 par
+Target character within 50m must make a Willpower test with a [Spell Strength] modifier or be Paralyzed for 1 round.
+
+@@ 42 titulo
+Sanctuary
+
+@@ 43 par
+*“Unlike the brutish methods of Alteration, this spell takes the path of least resistance and subtly alters the actions of those around you to simply decrease your chance of getting hit in the first place.”* **Upkeep, Instant**
+
+@@ 44 par
+Caster gains [Spell Strength] additional degrees of success on successful defense tests for 1 round. They can also move 1 meter further than normal to avoid AoE attacks on a successful evade test.
+
+@@ 45 titulo
+Silence
+
+@@ 46 par
+*“As amusing as this is to cast on long-winded individuals, its ability to cause even an experienced mage to trip up casting at least one spell is not to be underestimated.”* **Upkeep, Direct**
+
+@@ 47 par
+Target character within 50m must make a Willpower test with a [Spell Strength] modifier or be Silenced for 1 round.

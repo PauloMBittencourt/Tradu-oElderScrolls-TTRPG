@@ -1,0 +1,625 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.82709884643555,
+    645.2598876953125,
+    93.40711212158203,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Item Quality**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    101.64769744873047,
+    645.2598876953125,
+    166.0677032470703,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Profile Changes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    267.5378112792969,
+    645.2598876953125,
+    288.1778259277344,
+    657.2698974609375
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.59389877319336,
+    660.6841430664062,
+    70.03389739990234,
+    673.3941040039062
+   ]
+  ],
+  "en": "Inferior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    100.71050262451172,
+    660.6841430664062,
+    221.75958251953125,
+    673.3941040039062
+   ]
+  ],
+  "en": "Weapon gains Primitive quality",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.64670181274414,
+    675.9341430664062,
+    78.31670379638672,
+    688.6441040039062
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    101.56410217285156,
+    675.9341430664062,
+    143.31411743164062,
+    688.6441040039062
+   ]
+  ],
+  "en": "No change",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    40.80730056762695,
+    691.1840209960938,
+    73.67729949951172,
+    703.8939819335938
+   ]
+  ],
+  "en": "Superior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    100.71050262451172,
+    691.1840209960938,
+    212.9995574951172,
+    703.8939819335938
+   ]
+  ],
+  "en": "Weapon gains Proven quality",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    52.93600082397461,
+    210.6328125,
+    71.51200103759766
+   ]
+  ],
+  "en": "Ranged & Melee Weapons",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    82.39199829101562,
+    127.22151184082031,
+    96.38400268554688
+   ]
+  ],
+  "en": "Weapon Attributes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    95.91300201416016,
+    297.67578125,
+    109.89399719238281
+   ]
+  ],
+  "en": "All weapons have most of these attributes associated with them:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    108.91300201416016,
+    299.85748291015625,
+    122.89399719238281
+   ],
+   [
+    55.31129837036133,
+    121.91300201416016,
+    281.7330627441406,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Damage (Dam):** The damage dealt by the weapon. Typically expressed as a die roll to which a value may be added.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    134.91299438476562,
+    280.7066955566406,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Handedness:** How many hands the weapon requires.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    60.1432991027832,
+    147.91299438476562,
+    296.4541320800781,
+    161.8939971923828
+   ]
+  ],
+  "en": "**One Handed:** Weapon can be wielded in one hand.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    60.1432991027832,
+    160.91299438476562,
+    299.78021240234375,
+    174.8939971923828
+   ],
+   [
+    73.08910369873047,
+    173.91299438476562,
+    299.38848876953125,
+    187.8939971923828
+   ],
+   [
+    73.08910369873047,
+    186.91299438476562,
+    298.447265625,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Hand and a Half:** Weapon may be used with one or two hands (cannot be dual wielded). When using it in two hands, use the larger damage value (in parenthesis).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    60.1432991027832,
+    199.91299438476562,
+    298.3780822753906,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Two Handed:** Weapon requires the use of two hands.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    299.468505859375,
+    226.8939971923828
+   ],
+   [
+    55.0890998840332,
+    225.91299438476562,
+    301.2010192871094,
+    239.8939971923828
+   ],
+   [
+    53.83509826660156,
+    238.91299438476562,
+    299.64459228515625,
+    252.8939971923828
+   ],
+   [
+    55.31129837036133,
+    251.91299438476562,
+    235.9081573486328,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Reach:** A melee weapon’s range in meters. Represents effective threat range and not merely the length of the weapon. Weapons with a minimum range (such as 2-3m) cannot attack targets below their minimum range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    264.9129943847656,
+    301.26763916015625,
+    278.8940124511719
+   ],
+   [
+    54.39609909057617,
+    278.1109924316406,
+    298.8504333496094,
+    291.3219909667969
+   ],
+   [
+    55.167198181152344,
+    291.1109924316406,
+    298.81732177734375,
+    304.3219909667969
+   ],
+   [
+    55.34429931640625,
+    304.1109924316406,
+    215.84202575683594,
+    317.3219909667969
+   ]
+  ],
+  "en": "**Range:** A ranged weapon’s short, medium, and long ranges. **Attacking targets in close range provides a +10 bonus to attack tests with the weapon, while attacking targets at long range imposes a -20 penalty.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    227.8171844482422,
+    330.8940124511719
+   ]
+  ],
+  "en": "**ENC:** The weapon’s Encumbrance value.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    329.9129943847656,
+    268.5643615722656,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Qualities:** Any Weapon Qualities the weapon has.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    342.9129943847656,
+    252.83335876464844,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Price:** The base price of the weapon in Drakes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    368.3919982910156,
+    124.34151458740234,
+    382.3840026855469
+   ]
+  ],
+  "en": "Weapon Materials",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    381.9129943847656,
+    299.3764343261719,
+    395.8940124511719
+   ],
+   [
+    36.0077018737793,
+    394.9129943847656,
+    299.5115966796875,
+    408.8940124511719
+   ],
+   [
+    36.37620162963867,
+    408.1109924316406,
+    301.3076477050781,
+    421.3219909667969
+   ],
+   [
+    36.073699951171875,
+    421.1109924316406,
+    298.7756652832031,
+    434.3219909667969
+   ],
+   [
+    36.4994010925293,
+    434.1109924316406,
+    147.67530822753906,
+    447.3219909667969
+   ]
+  ],
+  "en": "Every weapon is made of something, and the material of a weapon can dramatically improve its effectiveness. **When pick ing a weapon from either the ranged or melee weapon tables, you must pick a material for that weapon as well from the appropriate table below.**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    459.9129943847656,
+    177.02108764648438,
+    473.8940124511719
+   ]
+  ],
+  "en": "A weapon’s material determines...",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    472.9129943847656,
+    299.55328369140625,
+    486.8940124511719
+   ],
+   [
+    55.122100830078125,
+    485.9129943847656,
+    224.92684936523438,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Enchant Level:** The maximum soul energy of any enchantment that can be placed on the weapon.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    498.9129943847656,
+    299.29534912109375,
+    512.8939819335938
+   ],
+   [
+    55.31129837036133,
+    511.9129943847656,
+    281.42388916015625,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Price Modifier:** Modifies the base price of the weapon to determine the final cost (quality modifies this value).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    297.6572265625,
+    538.8939819335938
+   ]
+  ],
+  "en": "Any **modifiers to damage or range** the weapon receives.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    232.2533721923828,
+    551.8939819335938
+   ]
+  ],
+  "en": "Any **additional qualities** the weapon has.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    563.3920288085938,
+    142.5203094482422,
+    577.3839721679688
+   ]
+  ],
+  "en": "Weapon Quality Level",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    576.9130249023438,
+    299.2871398925781,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    299.5689697265625,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    298.6374816894531,
+    616.8939819335938
+   ]
+  ],
+  "en": "The overall quality with which a weapon is crafted can have a dramatic impact on how effective it is in combat. The following table details what each quality level does to the weapon profile.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    120.73629760742188,
+    630.010009765625,
+    211.4852752685547,
+    642.02001953125
+   ]
+  ],
+  "en": "**Weapon Quality Level**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ }
+]

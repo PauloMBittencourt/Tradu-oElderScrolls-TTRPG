@@ -1,0 +1,38 @@
+@@ 1 titulo
+Rito da Visão
+
+@@ 2 par
+Permite projetar a visão por grandes distâncias e até através do tempo. Exige uma Pedra de Vidência (artefato raríssimo) ou o sacrifício de um animal ou pessoa viva. Poucos além de estudantes avançados de Misticismo o conhecem. Só pode ser realizado à noite, com a pedra exposta ao luar. Dez minutos antes da meia-noite, o personagem começa as invocações e faz um teste de Misticismo com −10. Durante esse tempo, concentra-se na pessoa, lugar, evento ou objeto que deseja observar. A vidência só alcança coisas em Mundus.
+
+@@ 3 par
+Em vez da pedra, o personagem pode matar um animal ou pessoa e ler suas entranhas ao luar, pouco antes da meia-noite. O teste de Misticismo continua necessário e sofre −20 adicionais se a vítima tiver alma Branca. Em caso de sucesso, à meia-noite começam as visões do alvo, na pedra ou na mente do personagem enquanto lê as entranhas. O Mestre define sua natureza: podem mostrar passado, presente ou futuro. Quanto mais GS no teste, mais informações são obtidas.
+
+@@ 4 titulo
+Rito da Inscrição Textual
+
+@@ 5 par
+Imbui um texto com runas mágicas ativadas quando alguém o lê. Empregada pela Hegemonia Direnni para proteger escritos, a técnica ainda ajuda muitos magos a guardar segredos de olhos curiosos.
+
+@@ 6 par
+O ritual exige várias horas para inscrever runas em páginas numa ordem precisa. Crie um único componente mágico como se fosse um feitiço não convencional, obrigatoriamente com a forma Toque. Calcule custo, efeitos e dificuldade, então faça um teste da perícia da escola escolhida no nível do feitiço, com penalidade adicional de −10. Se passar, o feitiço fica ligado ao texto. A próxima pessoa que o ler sem saber evitar a armadilha o ativará: a magia será lançada automaticamente do livro contra ela, sem possibilidade de esquiva ou outra defesa.
+
+@@ 7 titulo
+Rito da Não Vida
+
+@@ 8 par
+Exige cadáveres, esqueletos ou corpos recentes. Não se pode usar um cadáver sepultado conforme os ritos de Arkay, prática comum para afastar a Necromancia. O rito é conhecido entre necromantes, mas amplamente proibido pelos povos de Tamriel.
+
+@@ 9 par
+O morto-vivo criado por estes ritos permanece em Mundus até ser destruído ou banido. Ao criá-lo, o necromante lhe dá uma ordem simples: suas Palavras de Vínculo. Ele fica vinculado a essa tarefa acima de todas as outras. Como Ação Secundária, o necromante pode fazer um teste de Necromancia com +20 para dar outra ordem; o morto-vivo a cumpre e depois retoma a tarefa original. Ele conta como um Capanga.
+
+@@ 10 par
+Os ritos profanos de animação dos mortos são descritos aqui. Cada criatura exige componentes e experiência próprios e conta como ritual separado para aprendizado. Todos exigem um teste de Necromancia (Inteligência) com +20. Em caso de falha, os mortos se erguem como retornados sem controle e atacam imediatamente o necromante.
+
+@@ 11 par
+Um necromante pode restaurar todos os PV de um de seus mortos-vivos com um ritual simples de 30 minutos e materiais no valor de 1 drake por PV recuperado.
+
+@@ 12 par
+**Andarilho dos Ossos:** Erguê-lo custa 100 Magicka e 30 minutos de ritual. Exige um cadáver humanoide recente e mais um esqueleto humanoide. Os ossos deste devem ser quebrados e implantados no cadáver em 4 horas; depois, lave o corpo com óleos e unguentos sagrados, o que leva cerca de 1 hora e custa 100 drakes em materiais.
+
+@@ 13 par
+O Andarilho dos Ossos precisa receber as magias que poderá lançar. Antes da reanimação, ao fim do ritual, lance nele um feitiço Paralisar de nível 5 ou superior. Sem isso, não poderá usar Toque Paralisante nem Drenar.

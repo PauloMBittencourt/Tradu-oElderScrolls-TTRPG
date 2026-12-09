@@ -1,0 +1,892 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    57.111000061035156,
+    105.34180450439453,
+    70.3219985961914
+   ],
+   [
+    35.84489822387695,
+    69.91300201416016,
+    299.4672546386719,
+    83.89399719238281
+   ],
+   [
+    35.6083984375,
+    82.91300201416016,
+    298.9725036621094,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.53009033203125,
+    109.89399719238281
+   ],
+   [
+    36.416900634765625,
+    108.91300201416016,
+    297.48760986328125,
+    122.89399719238281
+   ]
+  ],
+  "en": "**The Beast Form** Lycanthropes may transform into their beast form by spending 3 AP as an extended Primary Action. When they do, they drop all of their gear. Any worn armor at the time of transformation gains the Damaged (1) quality. Then, they gain the following:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    121.91300201416016,
+    299.7963562011719,
+    135.8939971923828
+   ],
+   [
+    54.24420166015625,
+    134.91299438476562,
+    299.16021728515625,
+    148.8939971923828
+   ],
+   [
+    54.24420166015625,
+    147.91299438476562,
+    142.44219970703125,
+    161.8939971923828
+   ]
+  ],
+  "en": "Restore up to their max SP plus an additional 2 SP over their max. SP in excess of their SP max is lost when the transformation ends.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    160.91299438476562,
+    231.97787475585938,
+    174.8939971923828
+   ]
+  ],
+  "en": "Increase max HP (not current HP) by 10.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    173.91299438476562,
+    242.05384826660156,
+    187.8939971923828
+   ]
+  ],
+  "en": "Double the lycanthrope’s Silver-Scarred trait",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    186.91299438476562,
+    121.79309844970703,
+    200.8939971923828
+   ]
+  ],
+  "en": "Dark Sight trait",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    199.91299438476562,
+    124.62010955810547,
+    213.8939971923828
+   ]
+  ],
+  "en": "Quadruped trait",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    124.99410247802734,
+    226.8939971923828
+   ]
+  ],
+  "en": "Strong Jaws trait",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    225.91299438476562,
+    202.10189819335938,
+    239.8939971923828
+   ]
+  ],
+  "en": "Penalties from jumping are halved.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.4455871582031,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    93.74120330810547,
+    278.8940124511719
+   ]
+  ],
+  "en": "Additionally, they gain the following according to their lycanthropy strain:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.17720031738281,
+    291.177001953125,
+    76.51519775390625,
+    304.10198974609375
+   ]
+  ],
+  "en": "**Werewolf**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    303.9129943847656,
+    223.7861785888672,
+    317.8940124511719
+   ]
+  ],
+  "en": "Natural Weapons (Fangs, 1d8 Splitting)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    229.4841766357422,
+    330.8940124511719
+   ]
+  ],
+  "en": "Natural Weapons (Claws, 1d10 Slashing)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    329.9129943847656,
+    149.51531982421875,
+    343.8940124511719
+   ]
+  ],
+  "en": "Natural Toughness (3)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    342.9129943847656,
+    299.5738525390625,
+    356.8940124511719
+   ],
+   [
+    54.0077018737793,
+    355.9129943847656,
+    301.25897216796875,
+    369.8940124511719
+   ],
+   [
+    54.45539855957031,
+    368.9129943847656,
+    299.0001525878906,
+    382.8940124511719
+   ],
+   [
+    54.18920135498047,
+    381.9129943847656,
+    169.1381072998047,
+    395.8940124511719
+   ]
+  ],
+  "en": "Latch On (1 SP): If the werewolf successfully bites a target which results in a grapple, it latches on with all its strength, counting the bitten Hit Location as Crippled. This lasts until the grapple is broken.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.17720031738281,
+    408.177001953125,
+    76.91120147705078,
+    421.10198974609375
+   ]
+  ],
+  "en": "**Wereboar**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    420.9129943847656,
+    222.35618591308594,
+    434.8940124511719
+   ]
+  ],
+  "en": "Natural Weapons (Tusks, 1d8 Slashing)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    433.9129943847656,
+    229.4841766357422,
+    447.8940124511719
+   ]
+  ],
+  "en": "Natural Weapons (Claws, 1d10 Slashing)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    446.9129943847656,
+    149.51531982421875,
+    460.8940124511719
+   ]
+  ],
+  "en": "Natural Toughness (5)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    459.9129943847656,
+    299.7239685058594,
+    473.8940124511719
+   ],
+   [
+    54.0077018737793,
+    472.9129943847656,
+    299.68170166015625,
+    486.8940124511719
+   ],
+   [
+    54.24420166015625,
+    485.9129943847656,
+    226.65818786621094,
+    499.8940124511719
+   ]
+  ],
+  "en": "Gore (1 SP): As part of a successfully damaging attack with their tusks, the wereboar can spend a Stamina Point to immediately deal a bonus SB damage.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.17720031738281,
+    512.177001953125,
+    75.99819946289062,
+    525.1019897460938
+   ]
+  ],
+  "en": "**Werebear**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    283.4710693359375,
+    538.8939819335938
+   ]
+  ],
+  "en": "Natural Weapons (Fangs, 1d10 Splitting or Crushing)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    283.6690673828125,
+    551.8939819335938
+   ]
+  ],
+  "en": "Natural Weapons (Claws, 1d12 Slashing or Crushing)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    550.9130249023438,
+    149.51531982421875,
+    564.8939819335938
+   ]
+  ],
+  "en": "Natural Toughness (4)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    563.9130249023438,
+    299.21429443359375,
+    577.8939819335938
+   ],
+   [
+    54.466400146484375,
+    576.9130249023438,
+    299.2979736328125,
+    590.8939819335938
+   ],
+   [
+    54.24420166015625,
+    589.9130249023438,
+    299.2936706542969,
+    603.8939819335938
+   ],
+   [
+    54.0077018737793,
+    602.9130249023438,
+    299.4385070800781,
+    616.8939819335938
+   ],
+   [
+    54.466400146484375,
+    615.9130249023438,
+    273.8800048828125,
+    629.8939819335938
+   ]
+  ],
+  "en": "Maul (1 AP + 2 SP): The bear performs a melee attack as a Primary Action that deals 2d8 Crushing damage to a target creature within 1 meter. Additionally, all creatures within reach that are Medium or smaller must succeed on an Acrobatics or Athletics test or be knocked prone.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.84490966796875,
+    56.913002014160156,
+    474.07989501953125,
+    70.89399719238281
+   ]
+  ],
+  "en": "Lastly, they gain a new skill at rank 0:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.95819091796875,
+    83.177001953125,
+    439.4001159667969,
+    96.10199737548828
+   ],
+   [
+    313.95831298828125,
+    95.91300201416016,
+    578.2464599609375,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.73095703125,
+    122.89399719238281
+   ],
+   [
+    315.2771911621094,
+    121.91300201416016,
+    578.1293334960938,
+    135.8939971923828
+   ],
+   [
+    315.25628662109375,
+    134.91299438476562,
+    580.6829223632812,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    578.5289306640625,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    572.8731079101562,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Bestial Instinct (Str, Ag, Prc)** This skill represents the lycanthrope’s instinctual abilities while in beast form. Unlike other skills, ranks in this skill can only be increased through the purchase of talents and cannot be purchased directly. Only while they are in their beast form, the lycanthrope can choose to test this skill instead of any of the following, using the appropriate governing characteristic:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    173.91299438476562,
+    434.740234375,
+    187.8939971923828
+   ]
+  ],
+  "en": "Unarmed Combat Style",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    186.91299438476562,
+    358.923828125,
+    200.8939971923828
+   ]
+  ],
+  "en": "Evade",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    368.01312255859375,
+    213.8939971923828
+   ]
+  ],
+  "en": "Survival",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    212.91299438476562,
+    363.0411376953125,
+    226.8939971923828
+   ]
+  ],
+  "en": "Stealth",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    225.91299438476562,
+    370.4111328125,
+    239.8939971923828
+   ]
+  ],
+  "en": "Athletics",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    238.91299438476562,
+    377.5061340332031,
+    252.8939971923828
+   ]
+  ],
+  "en": "Acrobatics",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    251.91299438476562,
+    371.0843505859375,
+    265.8940124511719
+   ]
+  ],
+  "en": "Navigate",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    368.9150695800781,
+    278.8940124511719
+   ]
+  ],
+  "en": "Observe",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.6897888183594,
+    291.1109924316406,
+    442.0675354003906,
+    304.3219909667969
+   ],
+   [
+    314.5072021484375,
+    303.9129943847656,
+    578.3963623046875,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    579.0045166015625,
+    330.8940124511719
+   ],
+   [
+    315.25628662109375,
+    329.9129943847656,
+    580.3662109375,
+    343.8940124511719
+   ],
+   [
+    315.0902099609375,
+    342.9129943847656,
+    578.9546508789062,
+    356.8940124511719
+   ],
+   [
+    315.4554138183594,
+    355.9129943847656,
+    486.14129638671875,
+    369.8940124511719
+   ]
+  ],
+  "en": "**Transformation and Feeding** A Lycanthrope can choose to transform into their Beast Form once per day. If they do, they make a Willpower test with a -5 penalty for each day since they have had a Sufficient Feeding. On a failure, they become feral and are hostile to all nearby creatures until they have sufficiently fed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    381.9129943847656,
+    578.4559936523438,
+    395.8940124511719
+   ],
+   [
+    315.54339599609375,
+    394.9129943847656,
+    578.121337890625,
+    408.8940124511719
+   ],
+   [
+    315.4664001464844,
+    407.9129943847656,
+    578.3452758789062,
+    421.8940124511719
+   ],
+   [
+    315.2771911621094,
+    420.9129943847656,
+    578.5407104492188,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    381.4092712402344,
+    447.8940124511719
+   ]
+  ],
+  "en": "A Sufficient Feeding requires that the lycanthrope either consume the equivalent of at least two standard-sized living creatures or the heart of a creature with a black soul; both of which must have been killed by the lycanthrope during the current transformation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    459.9129943847656,
+    578.3536987304688,
+    473.8940124511719
+   ],
+   [
+    315.14520263671875,
+    472.9129943847656,
+    577.9782104492188,
+    486.8940124511719
+   ],
+   [
+    315.24530029296875,
+    485.9129943847656,
+    578.3093872070312,
+    499.8940124511719
+   ],
+   [
+    315.4554138183594,
+    498.9129943847656,
+    578.2836303710938,
+    512.8939819335938
+   ],
+   [
+    315.2221984863281,
+    511.9129943847656,
+    578.2177124023438,
+    525.8939819335938
+   ],
+   [
+    314.9252014160156,
+    524.9130249023438,
+    577.9535522460938,
+    538.8939819335938
+   ],
+   [
+    315.4664001464844,
+    537.9130249023438,
+    578.158447265625,
+    551.8939819335938
+   ],
+   [
+    315.4664001464844,
+    550.9130249023438,
+    367.77142333984375,
+    564.8939819335938
+   ]
+  ],
+  "en": "Consuming the corpse of a creature requires an extended Secondary Action with 2 AP. Once the feeding is complete, the lycanthrope regains an amount of HP equal to the consumed creature’s Endurance Bonus. Consuming the heart of a creature requires 3 AP as an extended Secondary Action and restores HP equal to two times the creature’s Endurance Bonus. This does not count as a Sufficient Feeding unless the creature has a black soul.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    576.9130249023438,
+    578.5302124023438,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    579.2245483398438,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.76708984375,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.051513671875,
+    629.8939819335938
+   ],
+   [
+    315.24530029296875,
+    628.9130249023438,
+    580.4562377929688,
+    642.8939819335938
+   ],
+   [
+    313.95831298828125,
+    641.9130249023438,
+    577.3805541992188,
+    655.8939819335938
+   ],
+   [
+    315.0902099609375,
+    654.9130249023438,
+    578.203369140625,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    578.7943725585938,
+    681.8939819335938
+   ],
+   [
+    315.4664001464844,
+    680.9130249023438,
+    578.1796264648438,
+    694.8939819335938
+   ],
+   [
+    315.24420166015625,
+    693.9130249023438,
+    381.4092712402344,
+    707.8939819335938
+   ]
+  ],
+  "en": "A single transformation lasts 6 hours. The lycanthrope can attempt to end their transformation early by spending 3 AP and passing a Willpower test. This test gains a -10 penalty for each attempt after the first and an additional -10 penalty if the lycanthrope has not sufficiently fed during this transformation. This test cannot be attempted if the lycanthrope is currently feral. On a full moon, the lycanthrope is forced to transform regardless of whether they’ve used their transformation for the day. They automatically fail their transformation Willpower test for this transformation.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ }
+]

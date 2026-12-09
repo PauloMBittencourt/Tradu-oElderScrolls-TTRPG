@@ -1,0 +1,95 @@
+@@ 1 celula
+**Total Spell Level(s)**
+
+@@ 2 celula
+**Minimum Soul Energy**
+
+@@ 3 celula
+1/min
+
+@@ 4 celula
+1/hr
+
+@@ 5 celula
+1/day
+
+@@ 6 celula
+1/wk
+
+@@ 7 celula
+1/mth
+
+@@ 8 celula
+1/yr
+
+@@ 9 celula
+never
+
+@@ 10 titulo
+Constant Enchantments
+
+@@ 11 par
+This section contains rules for creating and using constant enchantments.
+
+@@ 12 par
+**The Basics** Constant enchantments are passive enchantments that can be applied to any sort of item, and that constantly affect the wearer or wielder of that item. **In game terms, constant enchantments apply their effects to the character wearing/wielding them at the start of each round (regardless of their normal duration)**. If the effect is dispelled, it returns to full functionality after 1d4 rounds. Constant enchantments do not need to be recharged like cast enchantments and have no soul energy pool. The wearer or wielder of a constant enchantment can willingly disable or re-enable its effects at any time.
+
+@@ 13 par
+**Learning Effects & Forms** A character may attempt to create a constant enchantment using any effect from any school as long as that effect has the Upkeep Attribute and a listed duration. It is not dependent on their knowledge of any spells.
+
+@@ 14 par
+**Multi Effect Enchantments** Characters can create constant enchantments that have more than one effect (to a maximum of 3).These enchantments are more difficult to create, and characters **require the Manifold Enchanter (page 77)** talent to attempt it.
+
+@@ 15 par
+**Reference Materials** A complete list of effects can be found in the Appendix.
+
+@@ 16 titulo
+Step 1: Choose Item
+
+@@ 17 par
+First the enchanter must pick an item to enchant. Constant enchantments can be applied to any item, but only some items will have an enchantment level high enough to reasonably support more powerful enchantments. Items without a listed enchantment level have an EL of 10.
+
+@@ 18 titulo
+Step 2: Choose Soul Gem
+
+@@ 19 par
+Next the enchanter must pick the soul gem they will use for the enchantment. This gem must contain stored soul energy. Once a soul gem has been used to create an enchantment, it is destroyed and any excess energy is lost.
+
+@@ 20 titulo
+Step 3: Choose Constant Effect(s)
+
+@@ 21 par
+Constant enchantments are not created using the normal spell making rules. Instead, the enchanter simply picks the effect(s) they want and compares the combined spell level(s) of their chosen effects to the table below.
+
+@@ 22 centro
+**Soul Energy and Enchant Levels**
+
+@@ 23 par
+**The chosen effects must have the upkeep attribute, and must have a specific listed duration.**
+
+@@ 24 par
+**The Become Ethereal effect or any effects from the Conjuration or Necromancy cannot be chosen.**
+
+@@ 25 par
+If the soul gem has enough energy to power the enchantment, then they can attempt to create it; otherwise it is impossible as the enchantment cannot sustain itself on so little energy.
+
+@@ 26 titulo
+Step 4: Create the Enchantment
+
+@@ 27 par
+Now the enchanter can attempt to create the enchantment. This requires a ritual that lasts approximately eight hours and consumes materials worth approximately 100 drakes.
+
+@@ 28 par
+The enchanter then makes an enchant skill test with a -10 penalty for each level by which the **total** level of the chosen effect(s) exceeds their enchant skill rank (if applicable).
+
+@@ 29 titulo
+Step 5: Finalize Enchantment
+
+@@ 30 par
+Regardless of the outcome of the tests, the soul gem is destroyed and its energy is lost. If the enchanter passes a test, then they successfully create the enchanted item. Be sure to write down the effect(s) of the enchantment for reference.
+
+@@ 31 par
+**Optional Rule - Cursed Constant Enchantments** Some groups may like the idea of Cursed Enchantments. If you’re using this optional rule, then the following Spell Effect can also be added to an enchantment: **Name:** Curse **Rules:** This enchantment cannot be disabled by its wearer. To remove the enchanted item, the wearer can test Willpower immediately after equipping it, removing the item on a success. After the initial equipping, the SL determines the frequency at which the test can be retried:
+
+@@ 32 centro
+This effect can only be applied to Constant Enchantments.

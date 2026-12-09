@@ -1,0 +1,672 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    273.9360046386719,
+    184.53236389160156,
+    292.5119934082031
+   ]
+  ],
+  "en": "Attacking & Defending",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    290.9129943847656,
+    299.417724609375,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.3744201660156,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    238.26905822753906,
+    330.8940124511719
+   ]
+  ],
+  "en": "Combat is resolved as an exchange of blows between two characters. This exchange is simulated by the {Combat Roll}, in which a pair of attack and defense tests are compared.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    342.3919982910156,
+    100.36720275878906,
+    356.3840026855469
+   ]
+  ],
+  "en": "Step 1: Attack",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    355.9129943847656,
+    298.919189453125,
+    369.8940124511719
+   ],
+   [
+    36.299198150634766,
+    368.9129943847656,
+    299.5245361328125,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    298.7193298339844,
+    395.8940124511719
+   ],
+   [
+    36.510398864746094,
+    395.1109924316406,
+    298.9486083984375,
+    408.3219909667969
+   ],
+   [
+    33.43370056152344,
+    408.1109924316406,
+    224.16268920898438,
+    421.3219909667969
+   ]
+  ],
+  "en": "The attacker first chooses their target, weapon, and combat style for the attack before making the attack test and applying any relevant circumstantial modifiers. **Weapons not included in the character’s combat style are made at the standard untrained -20 penalty for all attack and defense tests.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    420.9129943847656,
+    299.8164367675781,
+    434.8940124511719
+   ],
+   [
+    54.9901008605957,
+    433.9129943847656,
+    299.6447448730469,
+    447.8940124511719
+   ],
+   [
+    54.85260009765625,
+    446.9129943847656,
+    196.71737670898438,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Melee Weapon Attacks:** The attacker makes a Combat Style test using either *Strength or Agility* against a target within the range of their weapon.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    459.9129943847656,
+    299.7143249511719,
+    473.8940124511719
+   ],
+   [
+    54.9901008605957,
+    472.9129943847656,
+    299.58905029296875,
+    486.8940124511719
+   ],
+   [
+    55.0890998840332,
+    485.9129943847656,
+    115.90701293945312,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Ranged Weapon Attacks:** The attacker makes a Combat Style test using *Agility* against a target within the range of their weapon.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    498.9129943847656,
+    299.49847412109375,
+    512.8939819335938
+   ],
+   [
+    55.0890998840332,
+    511.9129943847656,
+    301.3999328613281,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Cast Magic Attacks:** The attacking caster makes a skill test with the skill corresponding to the school of the spell.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    537.3920288085938,
+    105.56321716308594,
+    551.3839721679688
+   ]
+  ],
+  "en": "Step 2: Defend",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    550.9130249023438,
+    299.814453125,
+    564.8939819335938
+   ],
+   [
+    36.543399810791016,
+    563.9130249023438,
+    299.0822448730469,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    299.1081237792969,
+    590.8939819335938
+   ],
+   [
+    36.277198791503906,
+    589.9130249023438,
+    161.04908752441406,
+    603.8939819335938
+   ]
+  ],
+  "en": "The defender then picks their method of defense and combat style before making the defense test. A character must be aware of an attack to defend against it, and must choose to defend before the attacker has rolled.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    602.9130249023438,
+    263.46661376953125,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Evade:** The defender rolls an Evade test (*Agility*).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    615.9130249023438,
+    299.7594299316406,
+    629.8939819335938
+   ],
+   [
+    55.122100830078125,
+    628.9130249023438,
+    299.7071228027344,
+    642.8939819335938
+   ],
+   [
+    55.03409957885742,
+    641.9130249023438,
+    156.98080444335938,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Parry:** Melee weapons or shields may be used to parry melee attacks. The defender makes the Combat Style test using *Strength or Agility*.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    654.9130249023438,
+    301.4312438964844,
+    668.8939819335938
+   ],
+   [
+    53.803199768066406,
+    667.9130249023438,
+    288.4193115234375,
+    681.8939819335938
+   ]
+  ],
+  "en": "**Block:** Shields may be used to block ranged or melee attacks. The defender makes a Combat Style test using *Strength*.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    680.9130249023438,
+    299.4089050292969,
+    694.8939819335938
+   ],
+   [
+    55.31129837036133,
+    693.9130249023438,
+    299.6246032714844,
+    707.8939819335938
+   ],
+   [
+    55.31129837036133,
+    706.9130249023438,
+    299.4130554199219,
+    720.8939819335938
+   ],
+   [
+    55.30030059814453,
+    719.9130249023438,
+    224.6760711669922,
+    733.8939819335938
+   ]
+  ],
+  "en": "**Counter-Attack:** The characters both attempt to strike the other while parrying their opponent’s blows. The defender also makes a melee attack, using the rules above. Both characters count as “attackers” in step 3.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    495.3232727050781,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 3: Roll Tests & Determine Result",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    69.91300201416016,
+    578.9126586914062,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    580.3904418945312,
+    96.89399719238281
+   ],
+   [
+    314.85040283203125,
+    95.91300201416016,
+    580.6171264648438,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    513.5511474609375,
+    122.89399719238281
+   ]
+  ],
+  "en": "If one character is able to gain a significant advantage over their opponent in melee, they are said to have gained an {Advantage}. Note that if a defender does not try to defend, or cannot do so, they are treated as having automatically failed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    121.91300201416016,
+    576.3271484375,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Both characters fail:** Neither attack nor defense resolves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    134.91299438476562,
+    577.736083984375,
+    148.8939971923828
+   ]
+  ],
+  "en": "**1 character fails:** The winner gains an advantage (if melee).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    339.143310546875,
+    147.91299438476562,
+    578.3932495117188,
+    161.8939971923828
+   ],
+   [
+    352.30029296875,
+    160.91299438476562,
+    577.6135864257812,
+    174.8939971923828
+   ]
+  ],
+  "en": "**Attacker wins:** The attack is successful, the attacker chooses how to utilize their advantage, and resolves it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    339.143310546875,
+    173.91299438476562,
+    578.8712768554688,
+    187.8939971923828
+   ],
+   [
+    352.30029296875,
+    186.91299438476562,
+    577.6343383789062,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Defender wins:** The defense is successful, the defender chooses how to utilize their advantage and resolves it.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    570.3980102539062,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Both characters pass:** No characters gain an advantage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    339.143310546875,
+    212.91299438476562,
+    578.2583618164062,
+    226.8939971923828
+   ],
+   [
+    352.0671081542969,
+    225.91299438476562,
+    578.0918579101562,
+    239.8939971923828
+   ],
+   [
+    352.1221008300781,
+    238.91299438476562,
+    577.6221313476562,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Attack vs. Block:** The defender blocks the attack regardless of attacker degrees of success. Resolve the block using the rules in Step 4 as if the defender won.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    339.143310546875,
+    251.91299438476562,
+    577.6951904296875,
+    265.8940124511719
+   ],
+   [
+    352.3113098144531,
+    264.9129943847656,
+    577.7815551757812,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Attack vs. Parry or Evade:** The defense is negated if the attacker has more degrees of success. Resolve the attack.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    339.143310546875,
+    277.9129943847656,
+    578.3922729492188,
+    291.8940124511719
+   ],
+   [
+    352.3113098144531,
+    290.9129943847656,
+    578.2669067382812,
+    304.8940124511719
+   ],
+   [
+    352.3113098144531,
+    303.9129943847656,
+    578.1897583007812,
+    317.8940124511719
+   ],
+   [
+    351.35211181640625,
+    316.9129943847656,
+    516.5149536132812,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Counter-Attack:** Whichever character achieves more degrees of success hits the other. If both characters achieve the same degrees of success, then neither the Attack nor the Counter-Attack resolve.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    343.1109924316406,
+    419.6869812011719,
+    356.3219909667969
+   ],
+   [
+    314.9361877441406,
+    355.9129943847656,
+    578.30712890625,
+    369.8940124511719
+   ],
+   [
+    315.0076904296875,
+    368.9129943847656,
+    578.4754028320312,
+    382.8940124511719
+   ],
+   [
+    315.4554138183594,
+    381.9129943847656,
+    578.3453369140625,
+    395.8940124511719
+   ],
+   [
+    315.4664001464844,
+    394.9129943847656,
+    578.57861328125,
+    408.8940124511719
+   ],
+   [
+    315.4554138183594,
+    407.9129943847656,
+    578.7666625976562,
+    421.8940124511719
+   ],
+   [
+    315.54339599609375,
+    420.9129943847656,
+    578.7734375,
+    434.8940124511719
+   ],
+   [
+    315.2991943359375,
+    433.9129943847656,
+    580.2848510742188,
+    447.8940124511719
+   ],
+   [
+    315.0076904296875,
+    446.9129943847656,
+    577.993408203125,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    578.8162841796875,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    384.2593078613281,
+    486.8940124511719
+   ]
+  ],
+  "en": "**Critical Success/Failure** If one character critically succeeded, treat it as if they succeeded with more DoS than their opponent (if their opponent succeeded at all). They also gain an advantage. If one character rolls a critical failure, and their opponent passed, then their opponent counts as having critically succeeded. If one character critically succeeds and the other fails, or one succeeds and one critically fails, then the character who succeeded gains two advantages, which can stack if applicable. If both sides roll a critical success or failure, then no advantage is gained, and neither attack nor defense resolves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0649108886719,
+    500.010009765625,
+    494.2326965332031,
+    512.02001953125
+   ],
+   [
+    332.9725036621094,
+    512.8300170898438,
+    547.5205078125,
+    525.5399780273438
+   ],
+   [
+    332.9142150878906,
+    524.9130249023438,
+    538.2565307617188,
+    538.8939819335938
+   ],
+   [
+    333.25628662109375,
+    538.8300170898438,
+    544.2164916992188,
+    551.5399780273438
+   ],
+   [
+    333.39599609375,
+    551.8300170898438,
+    417.4960021972656,
+    564.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in this chapter, then an attack resulting in a critical success causes a wound to the hit location of the attack.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ }
+]

@@ -1,0 +1,646 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    56.391998291015625,
+    124.03931427001953,
+    70.38400268554688
+   ]
+  ],
+  "en": "The Sword Tremor",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    69.91300201416016,
+    295.31292724609375,
+    83.71800231933594
+   ],
+   [
+    35.98680114746094,
+    82.91300201416016,
+    280.62786865234375,
+    96.71800231933594
+   ],
+   [
+    36.01319885253906,
+    95.91300201416016,
+    294.80029296875,
+    109.71800231933594
+   ],
+   [
+    36.01319885253906,
+    108.91300201416016,
+    288.71734619140625,
+    122.71800231933594
+   ],
+   [
+    36.05390167236328,
+    121.91300201416016,
+    127.3252944946289,
+    135.71800231933594
+   ],
+   [
+    35.68980026245117,
+    134.91299438476562,
+    163.83724975585938,
+    148.8939971923828
+   ],
+   [
+    36.024200439453125,
+    147.91299438476562,
+    204.42149353027344,
+    161.8939971923828
+   ],
+   [
+    36.15620040893555,
+    160.91299438476562,
+    94.59879302978516,
+    174.8939971923828
+   ],
+   [
+    36.068199157714844,
+    173.91299438476562,
+    99.43318939208984,
+    187.8939971923828
+   ],
+   [
+    36.1088981628418,
+    186.91299438476562,
+    299.8009033203125,
+    200.8939971923828
+   ],
+   [
+    36.0077018737793,
+    199.91299438476562,
+    301.5198669433594,
+    213.8939971923828
+   ],
+   [
+    34.95830154418945,
+    212.91299438476562,
+    299.27294921875,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    299.6304626464844,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.25604248046875,
+    252.8939971923828
+   ],
+   [
+    36.24420166015625,
+    251.91299438476562,
+    298.8533020019531,
+    265.8940124511719
+   ]
+  ],
+  "en": "*“Vivec spun in midair cross-legged, never moving their swordarm from it’s initial position. “Fa-Nuit-Hen,” the name of an old master, and Cyrus fell from eight wounds that appeared without mortal notice. Point down, blade edge forward, 60 degrees rise- wise from the ground.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Master) **Cost:** 800 XP **Difficulty:** -50 **Effect:** Before the technique test, the character chooses a target within a number of meters equal to twice their Willpower bonus. The Sword-Singer may immediately make a standard melee attack against that target as a Free Action (even if they are not engaged in melee). The attack may not be defended against, and no characters can make any other type of reaction to this attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    277.9129943847656,
+    299.5448913574219,
+    291.8940124511719
+   ],
+   [
+    36.299198150634766,
+    290.9129943847656,
+    299.5035400390625,
+    304.8940124511719
+   ],
+   [
+    36.416900634765625,
+    303.9129943847656,
+    299.1950988769531,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    299.4660339355469,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.1569519042969,
+    343.8940124511719
+   ],
+   [
+    34.99020004272461,
+    342.9129943847656,
+    299.4950256347656,
+    356.8940124511719
+   ],
+   [
+    33.51070022583008,
+    355.9129943847656,
+    298.8932189941406,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    299.3413391113281,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    296.3644714355469,
+    395.8940124511719
+   ]
+  ],
+  "en": "If the initial attack is successful, the character may make another free attack with the same conditions, although this attack cannot gain advantages and is made at a -20 penalty. These bonus attacks can be repeated (each successful one prompting another) up to a maximum number of bonus attacks equal to the swordsinger’s Willpower bonus. Each attack receives an additional, stacking -20 penalty (-20, then -40, then -60, and so forth). None of these attacks, including the first, can win Advantage. These bonus attacks do not count against the maximum attacks per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.44670104980469,
+    407.3919982910156,
+    171.57351684570312,
+    421.3840026855469
+   ]
+  ],
+  "en": "Walled Consequence Stance",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    420.9129943847656,
+    301.993408203125,
+    434.7179870605469
+   ],
+   [
+    36.11220169067383,
+    433.9129943847656,
+    298.8999938964844,
+    447.7179870605469
+   ],
+   [
+    36.15290069580078,
+    446.9129943847656,
+    268.73248291015625,
+    460.7179870605469
+   ],
+   [
+    35.68980026245117,
+    459.9129943847656,
+    136.31089782714844,
+    473.8940124511719
+   ],
+   [
+    36.024200439453125,
+    472.9129943847656,
+    203.29949951171875,
+    486.8940124511719
+   ],
+   [
+    36.15620040893555,
+    485.9129943847656,
+    94.59879302978516,
+    499.8940124511719
+   ],
+   [
+    36.068199157714844,
+    498.9129943847656,
+    99.43318939208984,
+    512.8939819335938
+   ],
+   [
+    36.1088981628418,
+    511.9129943847656,
+    299.7620544433594,
+    525.8939819335938
+   ],
+   [
+    36.45539855957031,
+    524.9130249023438,
+    299.5250244140625,
+    538.8939819335938
+   ],
+   [
+    36.543399810791016,
+    537.9130249023438,
+    299.20025634765625,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.22918701171875,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.2294616699219,
+    577.8939819335938
+   ],
+   [
+    36.145198822021484,
+    576.9130249023438,
+    301.5521240234375,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    299.3520812988281,
+    603.8939819335938
+   ],
+   [
+    36.299198150634766,
+    602.9130249023438,
+    299.16729736328125,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.9886779785156,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    202.27049255371094,
+    642.8939819335938
+   ]
+  ],
+  "en": "*“Cyrus merely nodded and lifted up, bandaged across his eight wounds, and the sugarcat hissed at the needless movement. Startled by the sound, the young ansu took a Walled Consequence stance.”* **Type:** Active (Reaction) **Requires:** Shehai Shen She Ru (Expert) **Cost:** 200 XP **Difficulty:** -20 **Effect:** This technique may be activated as a reaction to another character’s use of a Shehai technique directed at the character. On success, the character may attempt a defensive reaction for free against an attack that would otherwise be impossible to defend against as a result of that technique. If the opponent’s Shehai Shen She Ru technique allows them to make multiple attacks, the swordsinger can make a defensive reaction to each of them for free. Additionally, every successful defensive reaction made against an enemy Shehai user’s techniques forces the attacker to immediately lose one Stamina Point.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    414.5391540527344,
+    70.38400268554688
+   ]
+  ],
+  "en": "Sword Tremor Sense",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    69.91300201416016,
+    577.5718383789062,
+    83.71800231933594
+   ],
+   [
+    315.0132141113281,
+    82.91300201416016,
+    581.0261840820312,
+    96.71800231933594
+   ],
+   [
+    315.1122131347656,
+    95.91300201416016,
+    556.9317626953125,
+    109.71800231933594
+   ],
+   [
+    314.6897888183594,
+    108.91300201416016,
+    370.8005065917969,
+    122.89399719238281
+   ],
+   [
+    315.0242004394531,
+    121.91300201416016,
+    506.41156005859375,
+    135.8939971923828
+   ],
+   [
+    315.15618896484375,
+    134.91299438476562,
+    373.5988464355469,
+    148.8939971923828
+   ],
+   [
+    315.0682067871094,
+    147.91299438476562,
+    378.4331970214844,
+    161.8939971923828
+   ],
+   [
+    315.10888671875,
+    160.91299438476562,
+    578.39111328125,
+    174.8939971923828
+   ],
+   [
+    314.410400390625,
+    173.91299438476562,
+    577.9840698242188,
+    187.8939971923828
+   ],
+   [
+    315.2771911621094,
+    186.91299438476562,
+    435.2696533203125,
+    200.8939971923828
+   ]
+  ],
+  "en": "*“We know of you, Surahoon, and motions were multiplied the other morning on this beach, which is sword tremor, which we can feel, and that can only mean you encountered the Ansu-Gurleth.”* **Type:** Passive **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** -20 **Effect:** The character gains the Unnatural Senses (Shehai Techniques, X) trait, where X is the character’s Willpower bonus multiplied by one thousand.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    212.39199829101562,
+    405.5484619140625,
+    226.38400268554688
+   ]
+  ],
+  "en": "The Pankratosword",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    225.91299438476562,
+    573.0919799804688,
+    239.71800231933594
+   ],
+   [
+    314.6897888183594,
+    238.91299438476562,
+    368.1715087890625,
+    252.8939971923828
+   ],
+   [
+    315.0242004394531,
+    251.91299438476562,
+    483.4216003417969,
+    265.8940124511719
+   ],
+   [
+    315.10888671875,
+    264.9129943847656,
+    578.117431640625,
+    278.8940124511719
+   ],
+   [
+    315.4554138183594,
+    277.9129943847656,
+    578.2770385742188,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    578.0422973632812,
+    304.8940124511719
+   ],
+   [
+    315.2771911621094,
+    303.9129943847656,
+    580.520263671875,
+    317.8940124511719
+   ],
+   [
+    315.4554138183594,
+    316.9129943847656,
+    578.6187133789062,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.3797607421875,
+    343.8940124511719
+   ],
+   [
+    315.4664001464844,
+    342.9129943847656,
+    578.833984375,
+    356.8940124511719
+   ],
+   [
+    315.0076904296875,
+    355.9129943847656,
+    578.3338623046875,
+    369.8940124511719
+   ],
+   [
+    315.24530029296875,
+    368.9129943847656,
+    578.2525634765625,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    407.81146240234375,
+    395.8940124511719
+   ]
+  ],
+  "en": "*“But this is forbidden. Arc the bones that otherwise cannot bend.”* **Type:** Active **Requires:** Shehai Shen She Ru (Master) **Effect:** The Pankratosword does not require a test to use: if the character has learned the technique, they may use it. Before the technique is activated, the character chooses any target. This may be something “uncuttable,” such as a place, thing, memory, concept, and so forth. There are no practical limits to what may be targeted with the Pankratosword. When the technique is activated the character dies and the target is destroyed. Exactly what this means in practical terms is left to the GM, who should keep in mind that the powers at work in any use of this technique are indescribably vast.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    407.9129943847656,
+    578.2247924804688,
+    421.8940124511719
+   ],
+   [
+    315.24420166015625,
+    420.9129943847656,
+    578.2003784179688,
+    434.8940124511719
+   ],
+   [
+    315.4554138183594,
+    433.9129943847656,
+    578.4323120117188,
+    447.8940124511719
+   ],
+   [
+    315.1122131347656,
+    446.9129943847656,
+    580.4961547851562,
+    460.8940124511719
+   ],
+   [
+    315.4664001464844,
+    459.9129943847656,
+    485.1878662109375,
+    473.8940124511719
+   ]
+  ],
+  "en": "Typically, no effect can allow a character to survive the use of this technique. However it is not impossible given the right mythic circumstances (see the text Tiber Septim’s Sword-Meeting with Cyrus the Restless). The GM can, in certain exceptional cases, allow a character to survive at great cost.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.04620361328125,
+    485.9129943847656,
+    560.4826049804688,
+    499.8940124511719
+   ],
+   [
+    332.5072021484375,
+    498.9129943847656,
+    560.17431640625,
+    512.8939819335938
+   ],
+   [
+    333.24420166015625,
+    511.9129943847656,
+    562.4116821289062,
+    525.8939819335938
+   ],
+   [
+    333.24420166015625,
+    524.9130249023438,
+    560.918701171875,
+    538.8939819335938
+   ],
+   [
+    333.24420166015625,
+    537.9130249023438,
+    560.8760986328125,
+    551.8939819335938
+   ],
+   [
+    333.2221984863281,
+    550.9130249023438,
+    560.1257934570312,
+    564.8939819335938
+   ],
+   [
+    333.4554138183594,
+    563.9130249023438,
+    560.440673828125,
+    577.8939819335938
+   ],
+   [
+    333.2771911621094,
+    576.9130249023438,
+    560.1338500976562,
+    590.8939819335938
+   ],
+   [
+    333.24420166015625,
+    589.9130249023438,
+    560.4262084960938,
+    603.8939819335938
+   ],
+   [
+    333.2673034667969,
+    602.9130249023438,
+    560.8755493164062,
+    616.8939819335938
+   ],
+   [
+    333.24420166015625,
+    615.9130249023438,
+    560.3186645507812,
+    629.8939819335938
+   ],
+   [
+    333.4169006347656,
+    628.9130249023438,
+    560.229736328125,
+    642.8939819335938
+   ],
+   [
+    333.24420166015625,
+    641.9130249023438,
+    560.8453369140625,
+    655.8939819335938
+   ],
+   [
+    333.24420166015625,
+    654.9130249023438,
+    560.4002075195312,
+    668.8939819335938
+   ],
+   [
+    333.2771911621094,
+    667.9130249023438,
+    560.6424560546875,
+    681.8939819335938
+   ],
+   [
+    333.54339599609375,
+    680.9130249023438,
+    559.4977416992188,
+    694.8939819335938
+   ]
+  ],
+  "en": "**Important Note:** The Pankratosword is the pinnacle of Aberrant Swordsmanship: it is a forbidden technique that allows a Sword-Singer to draw on pure Creatia, the material of creation. It allows the Sword-Singer to bend the Earth-Bones themselves in order to alter reality, channeling pure energy through themselves as a catalyst, ultimately enabling them to “cut the uncuttable.” This technique is forbidden because its use resulted in the destruction of Yokuda, the ancient Redguard homeland, and it has been lost ever since. Rules for the pankratosword are provided here primarily as a guide and reference for the GM. The Pankratosword is not something that should be treated lightly. If either the GM or the players were not familiar with Shehai before reading this section of this supplement, then they shouldn’t be using it without first doing further research.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

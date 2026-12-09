@@ -1,0 +1,56 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+around the character.
+
+@@ 4 celula
+For the briefest of moments, all shadows within 50 meters disappear completely, only to return a few seconds later.
+
+@@ 5 celula
+A shadow bends around the character, coiling around them like a snake, for 1d4 minutes.
+
+@@ 6 celula
+All people within 50 meters feel a shiver run down their spine.
+
+@@ 7 celula
+another reality. The trade is completely random, and left to the GM to determine.
+
+@@ 8 celula
+All people within line of sight of the character have a trivial memory torn from them forever.
+
+@@ 9 celula
+Food and plants within 25 meters begin to rapidly rot away.
+
+@@ 10 celula
+All lights within 50 meters go out, smothered by shadows.
+
+@@ 11 celula
+plunging the area into total darkness.
+
+@@ 12 celula
+Mirrors and windows within 25 meters of the character show strange, rippling visions of alternate worlds.
+
+@@ 13 celula
+through from beyond the veil of shadows.
+
+@@ 14 celula
+The character causes a major disharmony: roll on the major-disharmony table (adding the CR of the power).
+
+@@ 15 titulo
+Minor Disharmonies
+
+@@ 16 centro
+For the next 10 minutes, all characters seem to see figures, resembling people, lurking in the shadows in the area
+
+@@ 17 par
+All animals within 100 meters take on a sinister look and begin to behave erratically for 1d4 minutes as shadows flock to them. A single random object within 2d10 meters of the character disappears only to be replaced with something from
+
+@@ 18 centro
+For a brief moment (one round), it seems to everyone within 30 meters of the character that night has fallen,
+
+@@ 19 par
+Everyone in sight, including the character, feels a terrible pain in their chest. They gain the stunned condition for 1 round. The character’s features take on a dark appearance, as the shadows contort their visage into that of a monster. They gain the Frightening (-10) trait until the end of the next round. The character vanishes, only to reappear moments later (at the end of the next round) from within a random shadow within 50 meters of their starting position. Everyone within sight, including the character, loses a Stamina point and notices that their bodies seem to be casting more shadows than they should for the next minute. Shadows begin to bleed from the walls and well up from the ground within 15 meters of the character. If there are paintings or statues of people, they appear to be crying shadows. All who witness this must make a Panic test. The shadows lash out against the disharmony, and all people within sight of the character, including the character himself, must pass an Agility test or be knocked prone. Smothering shadows fill the air, cloaking the area within 30 meters in total darkness for 1d4 rounds. The character is thrown 1d10 meters into the air in a random direction by tendrils of shadow. Shadowing apparitions fill the air within 15 meters of the character, wailing as if tormented. All people witnessing this must make a Panic test with a -10 penalty. Pitch black rifts open in the air within 10 meters of the character, lifting everyone into the air and threatening to swallow them into whatever dark dimension they lead to, only to vanish seconds later. Everyone affected falls 1d10 meters. Shadows contort violently around the character, releasing a deafening shriek that can be heard up to a kilometer away. This shriek shatters glass, and forces everyone to make an Endurance test or become deafened for 1d10 rounds. The character’s own shadow grabs them and thrashes them around violently for 1d4 rounds, they must make an Endurance test or lose 1d4 Stamina Points. For a split second the world changes appearance, and everyone within 50 meters gets a glimpse of the countless terrifying realities that lie beyond the veil of shadows. All affected characters must make a Panic test with a -20 penalty. All light sources, magical or otherwise, within 50 meters go out. No light can penetrate the area within 15 meters of the character for 1d10 rounds. All characters within 20 meters, excluding the character, gain the Frenzied condition as their alternate selves bleed

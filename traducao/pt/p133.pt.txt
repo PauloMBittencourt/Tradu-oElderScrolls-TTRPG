@@ -1,0 +1,86 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Força**
+
+@@ 5 celula
+**Perfil de Armadura**
+
+@@ 6 celula
+Daédrica Parcial Inferior
+
+@@ 7 celula
+Daédrica Completa Inferior
+
+@@ 8 celula
+Daédrica Parcial
+
+@@ 9 celula
+Daédrica Completa
+
+@@ 10 celula
+Daédrica Parcial Superior
+
+@@ 11 celula
+Daédrica Completa Superior
+
+@@ 12 celula
+**Nível:**
+
+@@ 13 celula
+**Custo:**
+
+@@ 14 celula
+**[Força]**
+
+@@ 15 celula
+**Força**
+
+@@ 16 celula
+**Perfil de Arma**
+
+@@ 17 celula
+Qualidade Primitiva
+
+@@ 18 celula
+Padrão
+
+@@ 19 celula
+Qualidade Confiável
+
+@@ 20 titulo
+Conjuração
+
+@@ 21 par
+A escola de Conjuração invoca entidades de outros mundos, que podem se manifestar de várias formas.
+
+@@ 22 titulo
+Conjurar [Armadura]
+
+@@ 23 par
+*Manifesta uma armadura infernal no corpo do conjurador.* **Manutenção, Instantâneo**
+
+@@ 24 par
+Invoca um dos seguintes conjuntos de Armadura Daédrica Vinculada — Ambos os Braços, Ambas as Pernas, Tronco ou Cabeça — conforme o perfil determinado pela [Força do Feitiço]. Os espaços de armadura invocados são definidos quando o feitiço é aprendido.
+
+@@ 25 par
+Essa peça substitui magicamente qualquer armadura que o conjurador esteja usando no mesmo local por **um minuto**. Conta como uma categoria de peso mais leve para as penalidades de armadura e não precisa estar entre as classes de armadura nas quais o conjurador é treinado por seu Estilo de Combate. A armadura recebe os Traços Vinculado e Invocado.
+
+@@ 26 titulo
+Conjurar [Arma]
+
+@@ 27 par
+*Invoca nas mãos do conjurador uma arma espectral de origem daédrica.* **Manutenção, Instantâneo**
+
+@@ 28 par
+Invoca uma arma ou escudo Daédrico Vinculado, à escolha do conjurador, conforme o perfil determinado pela [Força do Feitiço]. O tipo de arma é definido quando o feitiço é aprendido.
+
+@@ 29 par
+A arma aparece nas mãos do conjurador até o fim do feitiço ou até que ele a solte. Ele recebe uma arma de [Força do Feitiço] do tipo escolhido, com munição e os Traços Vinculado e Invocado, por **um minuto**. Armas com a qualidade Recarga surgem descarregadas, mas o custo da primeira ação de Recarga diminui em 1. Se a arma não constar de nenhum de seus Estilos de Combate, ele conta como Treinado (+0) com ela.

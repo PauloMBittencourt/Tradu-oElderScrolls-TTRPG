@@ -1,0 +1,104 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Soul Types**
+
+@@ 3 celula
+**Max. Soul Energy**
+
+@@ 4 celula
+**Price**
+
+@@ 5 celula
+Petty
+
+@@ 6 celula
+White
+
+@@ 7 celula
+Lesser
+
+@@ 8 celula
+White
+
+@@ 9 celula
+Common
+
+@@ 10 celula
+White
+
+@@ 11 celula
+Greater
+
+@@ 12 celula
+White
+
+@@ 13 celula
+Grand
+
+@@ 14 celula
+White
+
+@@ 15 celula
+Black
+
+@@ 16 celula
+Any
+
+@@ 17 titulo
+Enchanting
+
+@@ 18 par
+Enchanting is the act of endowing objects with magical properties through the use of the trapped energy of a soul with a number of arcane rituals.
+
+@@ 19 titulo
+Souls & Soul Gems
+
+@@ 20 par
+Every being in the Elder Scrolls has a soul. The soul of a being is their essence: it animates their physical being. There are two types of souls: black and white souls. {Black Souls} are the more powerful souls of higher beings, such as men or mer. {White} {Souls} are the souls of lesser beings, such as animals or Daedra.
+
+@@ 21 par
+Powering an enchantment with a soul first requires that the soul be trapped within a {Soul Gem}, a naturally occurring magical crystal. This is accomplished through the use of the Soul Trap spell, which binds the target to a soul gem. If the target dies while under this effect, their soul is captured within the soul gem and converted to soul energy.
+
+@@ 22 par
+{Soul Energy} reflects the amount of magicka stored within the soul that can be used for enchanting. Once a soul gem has been filled with any amount of soul energy, it cannot have any more added to it. **Black souls always have a soul energy of 1500, and using a Black Soul Gem in an enchantment limits any associated Enchanting tests by the enchanter’s Necromancy Skill.**
+
+@@ 23 par
+There are a number of different soul gems, each of which has its own maximum soul energy and can only hold certain types of souls. A soul may not be trapped within a soul gem whose maximum soul energy is less than the soul energy of that soul.
+
+@@ 24 centro
+**Types of Soul Gems**
+
+@@ 25 titulo
+Item & Material Enchantment Level
+
+@@ 26 par
+The soul energy stored within a soul gem is not the only limiting factor on the strength of an enchantment: different items can all support enchantments of different strengths. Enchantable items have an assigned {Enchantment Level} (EL), or the maximum soul energy that may be used to enchant that item. Any excess is simply ignored and lost at the end of the process.
+
+@@ 27 par
+Treat all items without a listed enchantment level as having an EL of 10. See Chapter 7 for details.
+
+@@ 28 titulo
+Enchanting Weapons and Armor
+
+@@ 29 par
+Any weapon or piece of armor that is enchanted gains the Magic Quality in addition to the listed effect of any enchantment added to it.
+
+@@ 30 titulo
+Wearing Enchanted Gear
+
+@@ 31 par
+Any single character can only wear 1 enchanted item per hit location (left/right arm, left/right leg, body, head) or 1 set of clothes/robes, 1 necklace and 2 rings, and one wielded item (weapon/shield) in each of their hands.
+
+@@ 32 titulo
+Spell Restraint and Spell Attributes
+
+@@ 33 par
+When applying or using spell effects on enchantments, Spell Restraint, Overload, and Reinforce do not apply.
+
+@@ 34 par
+*“Dangerous knowledge is still knowledge and therefore useful. Usually turns out to be the most useful, in my experience.”*
+
+@@ 35 centro
+*Mage Lord Neloth, Master of Sadrith Mora*

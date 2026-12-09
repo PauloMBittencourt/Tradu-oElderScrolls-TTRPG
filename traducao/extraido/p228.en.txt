@@ -1,0 +1,47 @@
+@@ 1 titulo
+Might of the Bear
+
+@@ 2 par
+*“Your claws are your greatest weapon. Tear their armor apart and upon their flesh!”* **Adept (Any) Must be a Werebear** When the werebear makes an attack with their claws, they apply Damaged (1) to the hit location if the die result (before bonuses) is 11, or Damaged (2) if the die result is 12. Additionally, their Bestial Instinct is increased by 1 skill rank.
+
+@@ 3 titulo
+Call of the Wolf
+
+@@ 4 par
+*“Strike fear into the hearts and minds of your prey. Use my gift of the call to freeze their hearts with terror!”* **Adept (Any) Must be a Werewolf** Once per day, the lycanthrope can spend 1 AP to howl in their beast form. All who hear their howl within 20m must make a +10 panic test. Additionally, their Bestial Instinct is increased by 1 skill rank.
+
+@@ 5 titulo
+Sharpened Tooth and Claw
+
+@@ 6 par
+*“The weapons of your inner beast have become honed and razor sharp. Use them to tear into the flesh of your prey!”* **Expert (Strength)** The lycanthrope’s Natural Weapons gain +2 damage in beast form. This functions like weapon material damage bonuses.
+
+@@ 7 titulo
+Enhanced Instinct
+
+@@ 8 par
+*“Your allegiance to your inner beast is admirable, child. Your bestial prowess ever increases.”* **Expert (Any)** The lycanthrope’s Bestial Instinct is increased by 1 skill rank.
+
+@@ 9 titulo
+Bestial Dominance
+
+@@ 10 par
+*“You have fully unleashed the prowess of the beast within. Now rip and tear, until you have had your fill!”* **Master (Any)** The lycanthrope’s Bestial Instinct is increased by 1 skill rank.
+
+@@ 11 titulo
+Aspect of Strength
+
+@@ 12 par
+*“The ability to cut down your prey; one of the three aspects of the Hunter.”* **Master (Strength) Cannot have Aspect of Guile or Aspect of Tenacity** When the lycanthrope uses power attack while in beast form, they add 4 damage for each Stamina Point spent to a maximum of 12. Additionally, their Bestial Instinct skill rank is increased by 1.
+
+@@ 13 titulo
+Aspect of Guile
+
+@@ 14 par
+*“The ability to outrun and outsmart your prey; one of the three aspects of the Hunter.”* **Master (Agility, Perception) Cannot have Aspect of Strength or Aspect of Tenacity** The lycanthrope gains the Unnatural Senses (Sight, Hearing, and Smell, 30) trait while in beast form. Additionally, they double their Agility Bonus for the purposes of calculating their speed while in beast form. Lastly, their Bestial Instinct is increased by 1 skill rank.
+
+@@ 15 titulo
+Aspect of Tenacity
+
+@@ 16 par
+*“The ability to outlast and wear down your prey; one of the three aspects of the hunter.”* **Master (Endurance) Cannot have Aspect of Strength or Aspect of Guile** The lycanthrope Increases the Natural Toughness gained from their beast form by 1, they gain Natural Toughness (2) when not in beast form, and the penalties from passive wound effects are halved. They also increase their current HP by 10 when they transform into their beast form. Lastly, their Bestial Instinct is increased by 1 skill rank.

@@ -1,0 +1,116 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Location Hit**
+
+@@ 3 celula
+Body
+
+@@ 4 celula
+Right Leg
+
+@@ 5 celula
+Left Leg
+
+@@ 6 celula
+Right Arm
+
+@@ 7 celula
+Left Arm
+
+@@ 8 celula
+Head
+
+@@ 9 titulo
+Step 4: Resolve Attack & Advantages
+
+@@ 10 par
+Finally, resolve the attack based on the result.
+
+@@ 11 centro
+**Attacker Won**
+
+@@ 12 centro
+**Hit Locations**
+
+@@ 13 par
+The attack hits the target and deals damage. If the target’s armor values differ across hit locations, then check to see where it hit using the ones digit of the attack roll or a d10 (count 10 as 0). *(You can often skip this step entirely or delay it until it is necessary).*
+
+@@ 14 par
+Next, resolve any advantage gained from the combat roll (see the next page). **Ranged attackers and spells cannot gain or utilize advantage.** Then roll the damage of the attack and subtract the Armor Rating (AR) of the hit location struck. Reduce the target’s HP by the remaining amount. Some types of AR only mitigate certain types of damage. If the damage dealt after reduction exceeds the target’s Wound Threshold, the attack has also caused a wound. See Physical Health for details.
+
+@@ 15 par
+**Optional Rule Note: Alternate Wounds** If you’re using the rules for Alternate Wounds found in Physical Health later in this chapter, then the attack instead causes a Wound if it brings the target to 0 HP or if the attack is a Critical Success and causes the target to take Damage.
+
+@@ 16 par
+**Defender won** If the defender won an advantage, resolve it first:
+
+@@ 17 item
+**Evade:** If an attack is evaded it is negated entirely. The character may move up to 1 meter in any direction for free. This movement does not provoke Attacks of Opportunity.
+
+@@ 18 item
+**Parry:** If an attack is parried it is negated entirely.
+
+@@ 19 item
+**Block:** If an attack is blocked, roll the damage of the attack. If the damage exceeds the shield’s Block Rating against that damage type, then the character takes the full damage to their shield arm. Otherwise no damage is taken. **Magic damage treats BR as half (round up) unless there is a magic BR.** Should there be multiple defenders against a single attack, only one defender gains a defensive advantage.
+
+@@ 20 par
+**Advantage** Characters with advantage may utilize it in the following ways:
+
+@@ 21 item
+**Precision Strike (attack only):** Choose the hit location of the attack.
+
+@@ 22 item
+**Penetrate Armor (attack only):** Treat full armor as partial and partial as unarmored for the purposes of resolving an attack. This does not affect AR.
+
+@@ 23 item
+**Press Advantage (attack only):** Character gains a +10 to their next melee attack against the opponent within 1 round.
+
+@@ 24 item
+**Forceful Impact (attack only):** The character can apply the Damaged(1) quality to one armor piece or shield on the hit location of the attack.
+
+@@ 25 item
+**Overextend (block/evade/parry only):** The opponent’s next attack test within 1 round is made at a -10 penalty.
+
+@@ 26 item
+**Overwhelm:** Your attack or defense engages your opponent’s attention completely. The opponent cannot take attacks of opportunity until the attacking character’s next Turn.
+
+@@ 27 item
+**Special Advantage:** Immediately take a special advantage that is listed in the character’s Combat Style. Ignore the AP cost, **or** automatically win any opposed roll involved.
+
+@@ 28 titulo
+Unusual Combat Scenarios
+
+@@ 29 par
+There are several odd combat scenarios characters may find themselves in.
+
+@@ 30 titulo
+Climbing
+
+@@ 31 par
+A climbing character has all of their combat skill tests limited by their Athletics skill rank. Characters are limited to fighting with a single limb, unless they have extras.
+
+@@ 32 titulo
+Slippery Surfaces
+
+@@ 33 par
+A character fighting on slippery or wobbling surfaces has all combat tests limited by their Acrobatics skill (if they have a higher Combat Style rank, they treat it as their Acrobatics rank instead). If the character fails a combat roll in these circumstances, they must pass an Acrobatics test or fall prone.
+
+@@ 34 titulo
+Swimming
+
+@@ 35 par
+A swimming character has their combat tests limited by their Athletics skill (if they have a higher Combat Style rank, they treat it as their Athletics rank instead). Attacks deal half damage.
+
+@@ 36 titulo
+Holding your Breath
+
+@@ 37 par
+A character can hold their breath for 12 seconds (2 rounds in combat) per Endurance Bonus they have. This duration is doubled if the character does nothing but hold their breath (no action or movement allowed). For every round beyond the character’s Endurance Bonus holding their breath, the character gains a temporary level of fatigue until they die or regain access to fresh air, after which the temporary fatigue is removed at a rate of 1 per round.
+
+@@ 38 titulo
+Swinging or Jumping
+
+@@ 39 par
+A character swinging or jumping into (or out of) combat has their combat tests limited by their Acrobatics skill (if they have a higher Combat Style rank, they treat it as their Acrobatics rank instead). If the character fails a combat roll they must pass an Acrobatics test or fall prone and suffer appropriate fall damage.

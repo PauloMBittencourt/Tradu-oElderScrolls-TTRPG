@@ -1,0 +1,35 @@
+@@ 1 titulo
+Gritos
+
+@@ 2 par
+Esta seção traz alguns Gritos que usuários da Voz podem aprender. A arte é muito mais poderosa e flexível que qualquer lista; jogadores e Mestre podem criar outros Gritos ou permitir usos criativos de Thu’um.
+
+@@ 3 par
+Os efeitos descritos para cada palavra pressupõem a sequência completa até ela, e não apenas a palavra isolada. Por simplicidade, os textos citam cada palavra.
+
+@@ 4 par
+Todos os Gritos são audíveis num raio de 50 m ou no raio afetado, prevalecendo o maior.
+
+@@ 5 par
+Com a palavra-chave **Sussurro**, a Língua pode restringir a audição a 1 m.
+
+@@ 6 par
+A palavra-chave **Ataque** indica que o Grito conta para o limite de ataques por rodada.
+
+@@ 7 titulo
+Aliança Animal
+
+@@ 8 par
+*Um pedido de ajuda às feras selvagens, que vêm lutar por você.* **Dificuldade:** -10, mais -10 por palavra após a primeira. R1N **Raan: Animal** Todas as criaturas com o traço Bestial a até 25 m lutam pelo personagem por 1 minuto. Entendem e obedecem ordens simples. M7 **Mir: Aliança** Como Raan, mas escolha dobrar o alcance ou a duração. T4 **Tah: Matilha** Como Mir, mas dobre alcance ou duração mais uma vez; pode quadruplicar um ou dobrar ambos.
+
+@@ 9 titulo
+Sussurro da Aura
+
+@@ 10 par
+*Sua Voz não grita: sussurra e revela as criaturas ao redor.* **Sussurro; dificuldade:** +0, mais -10 por palavra após a primeira. L1S **Laas: Vida** Ganha Sentidos Sobrenaturais (Criaturas, 25) por 4 rodadas. Y4 **Yah: Buscar** Como Laas, mas dobre o alcance ou a duração. N7 **Nir: Caçar** Como Yah, mas faça essa escolha novamente; pode quadruplicar um ou dobrar ambos.
+
+@@ 11 titulo
+Fúria de Batalha
+
+@@ 12 par
+*Seu Thu’um encanta as armas dos aliados próximos, acelerando seus ataques.* **Dificuldade:** +0, mais -10 por palavra após a primeira. MID **Mid: Leal** Você e seus aliados a até 25 m recebem +5 em testes de Estilo de Combate por 4 rodadas. VUR **Vur: Valor** Como Mid, mas dobre o bônus ou a duração. SH4N **Shaan: Inspirar** Como Vur, mas faça essa escolha novamente; pode quadruplicar um ou dobrar ambos.

@@ -1,0 +1,251 @@
+@@ 1 celula
+**Nome**
+
+@@ 2 celula
+**Mod. Dano**
+
+@@ 3 celula
+**Qualidades**
+
+@@ 4 celula
+**ENC**
+
+@@ 5 celula
+**Nível Enc.**
+
+@@ 6 celula
+**Mod. Preço**
+
+@@ 7 celula
+Quitina
+
+@@ 8 celula
+0,8 × Preço
+
+@@ 9 celula
+Ferro
+
+@@ 10 celula
+0,8 × Preço
+
+@@ 11 celula
+Prata
+
+@@ 12 celula
+Prateada
+
+@@ 13 celula
+1,3 × Preço
+
+@@ 14 celula
+Aço
+
+@@ 15 celula
+1,0 × Preço
+
+@@ 16 celula
+Dwemer
+
+@@ 17 celula
+Mágica
+
+@@ 18 celula
+6,0 × Preço
+
+@@ 19 celula
+Pedra da Lua
+
+@@ 20 celula
+Mágica
+
+@@ 21 celula
+5,0 × Preço
+
+@@ 22 celula
+Oricalco
+
+@@ 23 celula
+4,0 × Preço
+
+@@ 24 celula
+Adamantino
+
+@@ 25 celula
+8,0 × Preço
+
+@@ 26 celula
+Malaquita
+
+@@ 27 celula
+Mágica
+
+@@ 28 celula
+7,0 × Preço
+
+@@ 29 celula
+Stalhrim
+
+@@ 30 celula
+Mágica
+
+@@ 31 celula
+12,0 × Preço
+
+@@ 32 celula
+Daédrico
+
+@@ 33 celula
+Mágica
+
+@@ 34 celula
+15,0 × Preço
+
+@@ 35 celula
+Ébano
+
+@@ 36 celula
+Mágica
+
+@@ 37 celula
+10,0 × Preço
+
+@@ 38 celula
+Osso de Dragão
+
+@@ 39 celula
+Mágica
+
+@@ 40 celula
+30,0 × Preço
+
+@@ 41 celula
+**Tipo**
+
+@@ 42 celula
+**Dano**
+
+@@ 43 celula
+**Mãos**
+
+@@ 44 celula
+**Alcance/Alcance**
+
+@@ 45 celula
+**Qualidades**
+
+@@ 46 celula
+**ENC**
+
+@@ 47 celula
+**Preço**
+
+@@ 48 celula
+Rede
+
+@@ 49 celula
+1 mão
+
+@@ 50 celula
+2m
+
+@@ 51 celula
+Enredante, Arremesso (3/4/5)
+
+@@ 52 celula
+Boleadeira
+
+@@ 53 celula
+1 mão
+
+@@ 54 celula
+Arremesso (5/10/15), Laço
+
+@@ 55 celula
+Funda
+
+@@ 56 celula
+1d4
+
+@@ 57 celula
+1 mão
+
+@@ 58 celula
+**Recarga(1), Pequena, Funda**
+
+@@ 59 celula
+**Nome**
+
+@@ 60 celula
+**Mod. Dano**
+
+@@ 61 celula
+**Nível Enc.**
+
+@@ 62 celula
+**Mod. Preço**
+
+@@ 63 celula
+Tecido
+
+@@ 64 celula
+1,0 × Preço
+
+@@ 65 celula
+Cânhamo
+
+@@ 66 celula
+2,0 × Preço
+
+@@ 67 celula
+Tiras de Couro
+
+@@ 68 celula
+3,0 × Preço
+
+@@ 69 celula
+Tiras de Netch
+
+@@ 70 celula
+5,0 × Preço
+
+@@ 71 celula
+Seda
+
+@@ 72 celula
+10,0 × Preço
+
+@@ 73 celula
+Couro de Dreugh
+
+@@ 74 celula
+15,0 × Preço
+
+@@ 75 centro
+**Materiais de Armas Corpo a Corpo**
+
+@@ 76 centro
+**Armas Utilitárias**
+
+@@ 77 centro
+**Materiais de Funda**
+
+@@ 78 centro
+**Materiais Especiais de Armas Corpo a Corpo**
+
+@@ 79 item
+**Madeira (0,5 × preço; NE 100):** Não altera Bordões nem Maças. Reduz pela metade o dano das demais armas.
+
+@@ 80 item
+**Osso (0,5 × preço; NE 0):** A arma causa metade do dano.
+
+@@ 81 par
+**Qualidades Especiais de Armas Corpo a Corpo:** Qualidades adicionais para aprimorar armas, geralmente oferecidas apenas por artesãos habilidosos. Os modificadores se aplicam ao preço final após o ajuste pelo material.
+
+@@ 82 item
+**Rúnica (+20% no preço):** Recebe Mágica.
+
+@@ 83 item
+**Prateada (+30% no preço):** Recebe Mágica e conta como prata para causar dano.
+
+@@ 84 item
+**Foco de Feitiço (+50% no preço):** Recebe Foco.

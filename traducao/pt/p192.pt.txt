@@ -1,0 +1,74 @@
+@@ 1 titulo
+Lichdom
+
+@@ 2 par
+*Liches são necromantes que abraçaram a não vida. Usam um Filactério para transferir a alma para fora do corpo e ligá-la novamente no momento da morte, tornando-se mortos-vivos imortais. Resistentes a vários elementos, também canalizam mais magicka em feitiços.*
+
+@@ 3 par
+O personagem concluiu o Rito da Não Vida e tornou-se um lich.
+
+@@ 4 par
+**Requer 500 XP e a conclusão do Rito da Não Vida.**
+
+@@ 5 titulo
+O Rito da Não Vida
+
+@@ 6 par
+*Este ritual pode ser comprado antes do Avanço de Elite Lichdom, pois é um de seus pré-requisitos.*
+
+@@ 7 par
+Lichdom é alcançado pelo Rito da Não Vida, conhecido por poucos. Descobrir seus detalhes já é difícil. Se encontrar o segredo, por exemplo no proibido Tomo da Não Vida, o personagem poderá realizá-lo pelas etapas seguintes.
+
+@@ 8 par
+É preciso encantar o próprio cadáver com a própria alma. O processo leva cerca de duas semanas e tem três etapas: rituais menores ligam a alma a um receptáculo temporário, o Filactério; o personagem permanece próximo dele por dias enquanto a transferência se completa;
+
+@@ 9 par
+e um último ritual termina exatamente quando a transferência se conclui. Nesse instante o personagem morre, e a alma é ligada de volta ao corpo, concedendo Lichdom completo.
+
+@@ 10 par
+Em jogo, a primeira etapa é uma semana de rituais para preparar o Filactério e o corpo, exigindo um único teste de Necromancia com −20, rolado em segredo pelo Mestre. Os detalhes variam conforme a fonte do conhecimento, mas sempre incluem componentes macabros definidos pelo Mestre.
+
+@@ 11 par
+Escolha um objeto para ser o Filactério. Depois dos ritos preparatórios, o personagem fica ligado a ele. Se o objeto se afastar mais de 3 m enquanto durar o vínculo,
+
+@@ 12 par
+o personagem morre imediatamente e sua alma é destruída.
+
+@@ 13 par
+Na segunda etapa, permaneça ligado ao Filactério por uma semana. A terceira ocorre no último dia e exige várias horas e um teste de Necromancia com −30. Quando a transferência se completa, o personagem morre e sua alma volta ao corpo. Torna-se lich e deixa de ter vínculo com o Filactério. Aplique os efeitos correspondentes.
+
+@@ 14 par
+Se qualquer teste falhar ou o ritual for interrompido, o lich morre imediatamente e sua alma é destruída.
+
+@@ 15 par
+Sem preservar o corpo pelo Rito da Transferência Mortal, ao atingir sua idade natural de morte, o corpo do lich morre, embora o espírito permaneça. Ele se decompõe em cerca de 1 mês, tem Personalidade reduzida a 5 e recebe o Traço Esquelético.
+
+@@ 16 titulo
+Traços do Lich
+
+@@ 17 item
+**Visão no Escuro**
+
+@@ 18 item
+**Imune a Gelo.**
+
+@@ 19 item
+**Resistência (Choque, Armas Comuns, 3).**
+
+@@ 20 item
+**Reserva de Poder (25)**
+
+@@ 21 item
+**Garras Esqueléticas:** 1d8 Cortante, Alcance 1 m.
+
+@@ 22 item
+**Morto-Vivo:** Não come, respira nem precisa de órgãos. É imune a doenças, veneno, efeitos passivos de ferimentos, envelhecimento, Fadiga, Atordoado, Surdez e Dano a Órgãos. Não pode realizar ações que causem fadiga.
+
+@@ 23 titulo
+Habilidades Especiais
+
+@@ 24 titulo
+Cerimônia Sombria
+
+@@ 25 par
+**Custo: 1 PVg + [15 × cadáver] Magicka.** Como Ação Primária Conjurar Magia, o lich ergue até seu Bônus de Vontade em cadáveres próximos por 1 minuto, com perfis de Zumbi. Atacam os vivos próximos, sem vínculo com o lich, mas também sem hostilidade contra ele. Isto não é um feitiço :)

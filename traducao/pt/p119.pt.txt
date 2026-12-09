@@ -1,0 +1,116 @@
+@@ 1 titulo
+Úlcera Ferruginosa
+
+@@ 2 par
+*d100: 81–82* A Úlcera Ferruginosa é uma doença leve que afeta a pele. Erupções com bolhas e coceira surgem em partes aleatórias do corpo, muitas vezes no rosto e no pescoço. As lesões rachadas desagradam aos outros e irritam a vítima, mas a doença não é perigosa. Após a cura, frequentemente deixa cicatrizes permanentes.
+
+@@ 3 par
+**Sintomas:**
+
+@@ 4 item
+Drena 5 pontos de Vontade
+
+@@ 5 item
+Recebe o Traço de Personagem Feio
+
+@@ 6 par
+**Portadores:** Ratos das Cavernas, Zumbis, Armadilhas
+
+@@ 7 par
+**Efeito Adicional:** Após a cura, o personagem deve passar num teste de Resistência ou receber permanentemente o Traço de Personagem Feio.
+
+@@ 8 titulo
+Tremedeira Leve
+
+@@ 9 par
+*d100: 83–85* A Tremedeira Leve é transmitida por ratos. Assemelha-se a uma forma muito mais branda dos Tremores, mas afeta o corpo inteiro, não apenas os dedos e o rosto.
+
+@@ 10 par
+**Sintomas:**
+
+@@ 11 item
+Drena 5 pontos de Agilidade
+
+@@ 12 par
+**Portadores:** Ratos das Cavernas
+
+@@ 13 titulo
+Febre do Pântano
+
+@@ 14 par
+*d100: 86–90* A Febre do Pântano é uma doença leve, geralmente transmitida por caranguejos da lama e outros animais aquáticos ou anfíbios. Causa temperatura corporal alta e suores frios; é muito contagiosa, mas pouco perigosa. A Costa Amarga de Ventálva é conhecida pela alta incidência da doença.
+
+@@ 15 par
+**Sintomas:**
+
+@@ 16 item
+Drena 10 pontos de Força
+
+@@ 17 item
+Drena 10 pontos de Resistência
+
+@@ 18 item
+Doente (-30)
+
+@@ 19 par
+**Portadores:** Caranguejos da Lama, Ratos das Cavernas, Peixes-Assassinos, Crocodilos, Dreugh, Serpentes Gigantes
+
+@@ 20 par
+**Efeito Adicional:** Após sete dias, a doença é curada automaticamente.
+
+@@ 21 titulo
+Tosse dos Túneis
+
+@@ 22 par
+*d100: 91* A Tosse dos Túneis é uma doença em geral inofensiva que afeta sobretudo mineiros e pessoas que exploram cavernas e masmorras. Caracteriza-se por tosses secas semelhantes a soluços. Não são dolorosas nem debilitantes, mas certamente incômodas.
+
+@@ 23 par
+**Sintomas:**
+
+@@ 24 item
+-20 em todos os testes de Furtividade
+
+@@ 25 par
+**Portadores:** Causada pela exposição à poeira de minério
+
+@@ 26 titulo
+Perda de Raciocínio
+
+@@ 27 par
+*d100: 92–98* A Perda de Raciocínio é uma doença aguda que afeta a memória e a Magicka. Seus sintomas variam bastante, mas pequenas perdas de memória e confusão são comuns a todos os casos. A doença não é degenerativa.
+
+@@ 28 par
+**Sintomas:**
+
+@@ 29 item
+Drena 10 pontos de Inteligência
+
+@@ 30 item
+Drena 10 Pontos de Magicka
+
+@@ 31 item
+-10 em testes de Conhecimento
+
+@@ 32 par
+**Portadores:** Lobos, Cães, Ratos, Tigres-Sabre, Zumbis, Armadilhas
+
+@@ 33 titulo
+Carrapato Amarelo
+
+@@ 34 par
+*d100: 99–100* O Carrapato Amarelo se enterra profundamente na pele da vítima. Embora a doença seja relativamente leve, causa inchaços escuros, doloridos, sensíveis e com coceira onde os parasitas se alojam. Ao se alimentar da força vital da vítima, provoca anemia e atrofia muscular. O contato de pele pode transmitir a doença.
+
+@@ 35 par
+**Sintomas:**
+
+@@ 36 item
+Drena 5 pontos de Força
+
+@@ 37 item
+Reduz o Deslocamento em 2
+
+@@ 38 item
+Doente (-20) [somente por contato de pele]
+
+@@ 39 par
+**Portadores:** Ursos, Zumbis, Kagouti, Lobos, Cães

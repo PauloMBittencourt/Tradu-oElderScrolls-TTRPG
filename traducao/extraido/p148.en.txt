@@ -1,0 +1,47 @@
+@@ 1 titulo
+Rite of Conjuring
+
+@@ 2 par
+The Rite of Conjuring creates a magic circle that is able to hold a Daedric being in place, at the mercy of the whims of the caster. Creating the magic circle requires 1000 drakes worth of mystic incense, candles, and paints and 5 hours of work. The test to create the circle properly is a -30 Lore test, limited by Conjuration. This roll should be made in secret by the GM. The character can choose to test Observe limited by Lore to see if their circle is perfect or imperfect before proceeding. An imperfect circle cannot be fixed, and must be started over, including a new set of supplies and a new test.
+
+@@ 3 par
+After creating the circle, the character can summon a Daedra exactly as normal using the Summoning spell into the circle. After summoning the Daedra, the conjurer and the Daedra must test Opposed Willpower over an Extended test that takes place over a minute. The Daedra cannot leave the magic circle or otherwise affect the world beyond the circle. If the Conjurer achieves 10 DoS before the Daedra, it is successfully Bound to both Mundus and the Conjurer’s will. The Daedra functions exactly the same as a regular summoned Daedra, including imposing the regular Mindlock trait, but it no longer costs Magicka Points to maintain the summoned creature’s presence and loses the Summoned trait, and if it dies, its body remains in Mundus. If the Daedra wins the Opposed Willpower, the Conjurer can choose to retry the test, but must pay the Magicka to keep the Daedra in Mundus for another minute.
+
+@@ 4 par
+If the circle is imperfect the Daedra is summoned unbound, cannot be subjugated, and is free to cross the threshold and murder the conjurer and everyone in the immediate area.
+
+@@ 5 par
+Additionally, the caster may choose to conjure a bound Daedric weapon instead of creature. To do so, create the circle as normal and place an ebony item in it. Make the Conjuration test as normal, as well as spend either a Daedra heart or soul gem filled with the soul of a Daedra.
+
+@@ 6 par
+If successful, the ebony item is transformed into a Daedric item of the same type. If the Daedra in which the heart or soul energy came from was 500 or lower, the weapon is of Inferior quality, if it was 501-1000, it is of standard quality, and if it was 1001-1500, it is of Superior quality.
+
+@@ 7 titulo
+Rite of the Creation of Flesh
+
+@@ 8 par
+Powerful mages, often necromancers, know the ritual to use flesh and the essence of Daedra to form a Flesh Atronach bound to their will.
+
+@@ 9 par
+To do so requires 6 hours of work correctly filling a circle with Osseous Marrow, Dermis Membrane, Essence of Breath and Blood Liqueur. These special ingredients can rarely be bought, and must instead be found. They can be harvested from slain Daedra by making a -20 Alchemy test limited by Lore, though a single Daedra can only usually supply one of these at a time.
+
+@@ 10 par
+Once the ingredients are harvested and placed in the circle, as well as the 6 hours have passed, make a +0 Conjuration or Necromancy test. On a success, the Flesh Atronach raises from the circle with the Bound trait. The atronach has no weaponry when raised, so you must affix it yourself. Your GM should handle how you may find or create the atronach’s weaponry, either by finding a smith to do it or something else.
+
+@@ 11 par
+If the character wishes to create a Hulking Flesh Atronach it instead requires two of each ingredient but follows the same ritual process.
+
+@@ 12 titulo
+Rite of Focus
+
+@@ 13 par
+Allows a character to turn a weapon into a magical “focus” through which Magicka can be channeled. This requires an hour of ritual preparation followed by a five minute ritual and an Enchant test made at a +0 bonus. The character must also pay 200 magicka from any source using the rules for ritual spellcasting. On success, weapon gains the Focus quality.
+
+@@ 14 titulo
+Rite of Morpholithic Inscription
+
+@@ 15 par
+Allows a character to create a Sigil Stone. This requires a rare Daedric morpholith: a variety of soul gem found only in Oblivion. This ritual is guarded knowledge known only to the most experienced masters of Conjuration and Mysticism. The character must first prepare a chamber sealed against all daylight and disturbances, roofed and walled with white stone, and floored with black tiles. All surfaces within the chamber must be ritually purified with a solution of void salts (an expensive alchemical ingredient [mysticism]).
+
+@@ 16 par
+A foursquare table must be placed in the center of a room with a dish to receive the morpholith. Four censers shall be prepared with incense compounded from gorvix (an expensive alchemical ingredient [mysticism]) and harrada (an expensive alchemical ingredient [conjuration]).

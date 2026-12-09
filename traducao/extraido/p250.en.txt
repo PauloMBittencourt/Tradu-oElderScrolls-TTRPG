@@ -1,0 +1,221 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Willpower test with the same bonus to snap out of the effects.
+
+@@ 6 celula
+Panic
+
+@@ 7 celula
+Affected target must make a Panic (30 - (10 x SL)) test.
+
+@@ 8 celula
+2 x SL
+
+@@ 9 celula
+Horror
+
+@@ 10 celula
+Affected target must make a Horror (30 - (10 x SL)) test.
+
+@@ 11 celula
+Attack
+
+@@ 12 celula
+8 x SL
+
+@@ 13 centro
+**Illusion Spell Effects**
+
+@@ 14 centro
+Affected target must make a Willpower test with a 30 - (10 x SL)
+
+@@ 15 par
+Blind
+
+@@ 16 par
+modifier or be Blinded for 1 round. Affected target must make a Willpower test with a 30 - (10 x SL) modifier or be calmed for 1 minute.
+
+@@ 17 centro
+A calmed character loses the will to fight. While calmed, they cannot
+
+@@ 18 par
+Calm
+
+@@ 19 par
+willingly attack any character unless that character attacks them first, at which point they snap out of the effect.
+
+@@ 20 par
+If a character while under this spell’s effect is struck by a Frenzy effect, then this spell effect is immediately nullified
+
+@@ 21 par
+Chameleon
+
+@@ 22 centro
+Affected target gains the Chameleon (-5 x SL) condition for 1 minute.
+
+@@ 23 centro
+Affected target becomes receptive to others, and the next character to
+
+@@ 24 par
+Charm
+
+@@ 25 par
+attempt a Persuade or Deceive test on them within 1 minute receives a +5 x SL bonus. Willing affected target receives a +5 x SL bonus to any Fear tests
+
+@@ 26 par
+Courage
+
+@@ 27 centro
+within 1 minute. Targets under the effects of fear can make a
+
+@@ 28 par
+Affected target must make a Willpower test with a 30 - (10 x SL) modifier or gain the Frenzied condition.
+
+@@ 29 par
+Frenzy
+
+@@ 30 par
+If a character while under this spell’s effect is struck by a Calm effect, then this spell effect is immediately nullified. Affected target gains the Invisible condition for 1 round. They lose this condition if they attack or cast another spell during this time.
+
+@@ 31 par
+Invisibility
+
+@@ 32 par
+*Note: This effect always counts as being Spell Level 5.* Creates a light orbiting affected target that illuminates an area within
+
+@@ 33 par
+Light
+
+@@ 34 centro
+10 x SL meters for 1 minute.
+
+@@ 35 par
+Muffle
+
+@@ 36 centro
+Affected target gains the Muffled (-5 x SL) condition for 1 minute.
+
+@@ 37 centro
+Affected target gains the ability to see in the dark up to 10 x SL meters
+
+@@ 38 par
+Night Eye
+
+@@ 39 par
+for 1 minute. Affected target must make a Willpower test with a 30 - (10 x SL)
+
+@@ 40 par
+Paralyze
+
+@@ 41 par
+modifier or be Paralyzed for 1 round. Affected target gains SL additional degrees of success on successful
+
+@@ 42 par
+Sanctuary
+
+@@ 43 par
+defense tests for 1 round. They can also move 1 meter further than normal to avoid AoE attacks on successful evade tests. Affected target must make a Willpower test with a 30 - (10 x SL)
+
+@@ 44 par
+Silence
+
+@@ 45 centro
+modifier or be Silenced for 1 round.
+
+@@ 46 centro
+Upkeep, Toxin
+
+@@ 47 centro
+3 x SL
+
+@@ 48 centro
+Toxin
+
+@@ 49 centro
+3 x SL
+
+@@ 50 centro
+Upkeep, Potion,
+
+@@ 51 centro
+3 x SL
+
+@@ 52 centro
+Instant
+
+@@ 53 centro
+Upkeep, Toxin,
+
+@@ 54 centro
+2 x SL
+
+@@ 55 centro
+Instant
+
+@@ 56 centro
+Upkeep, Instant
+
+@@ 57 centro
+2 x SL
+
+@@ 58 centro
+Toxin
+
+@@ 59 centro
+4 x SL
+
+@@ 60 centro
+Upkeep, Potion
+
+@@ 61 centro
+Upkeep, Potion,
+
+@@ 62 centro
+1 x SL
+
+@@ 63 par
+Instant Upkeep, Potion,
+
+@@ 64 centro
+3 x SL
+
+@@ 65 par
+Instant Upkeep, Potion,
+
+@@ 66 centro
+3 x SL
+
+@@ 67 centro
+Instant
+
+@@ 68 centro
+Upkeep, Toxin
+
+@@ 69 centro
+7 x SL
+
+@@ 70 centro
+Upkeep, Potion,
+
+@@ 71 centro
+7 x SL
+
+@@ 72 centro
+Instant
+
+@@ 73 centro
+Upkeep, Toxin
+
+@@ 74 centro
+3 x SL

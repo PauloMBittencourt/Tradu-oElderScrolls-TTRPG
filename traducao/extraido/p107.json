@@ -1,0 +1,322 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    65.93599700927734,
+    279.2647705078125,
+    84.2239990234375
+   ]
+  ],
+  "en": "Running Smooth Combat Encounters",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.44427490234375,
+    96.89399719238281
+   ],
+   [
+    36.543399810791016,
+    95.91300201416016,
+    299.09466552734375,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    214.0580291748047,
+    122.89399719238281
+   ]
+  ],
+  "en": "This page provides some visual examples to help players understand how they might utilize battle grids and other tools to make combat run as smoothly as possible.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.16389846801758,
+    134.39199829101562,
+    96.69190216064453,
+    148.38400268554688
+   ]
+  ],
+  "en": "Using a Grid",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    147.91299438476562,
+    299.263916015625,
+    161.8939971923828
+   ],
+   [
+    36.277198791503906,
+    160.91299438476562,
+    299.2519836425781,
+    174.8939971923828
+   ],
+   [
+    36.26729965209961,
+    173.91299438476562,
+    299.8861999511719,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.5281066894531,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    239.68698120117188,
+    213.8939971923828
+   ]
+  ],
+  "en": "The creators of the UESRPG highly recommend the use of a battle map or grid when running combat encounters. A grid helps players to understand their own situation, assists the GM in keeping track of the big picture, and makes understanding the consequences of combat ranges much easier.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.118408203125,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    299.3332824707031,
+    252.8939971923828
+   ],
+   [
+    36.45539855957031,
+    251.91299438476562,
+    299.3603210449219,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.1939392089844,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    292.4473571777344,
+    291.8940124511719
+   ]
+  ],
+  "en": "The easiest way to use the UESRPG with a grid is to assume that each grid square represents a square meter. Two characters cannot share the same grid square, though characters can be allowed to pass through another character’s square if both parties are willing. The system also functions just fine on a hex grid.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    303.9129943847656,
+    299.17877197265625,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.4146423339844,
+    330.8940124511719
+   ],
+   [
+    36.45539855957031,
+    329.9129943847656,
+    298.7552795410156,
+    343.8940124511719
+   ]
+  ],
+  "en": "If you are using an online grid or map system that supports auras (as displayed in the example pictures) then using auras can be a good way to help players visualize their weapon ranges.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    355.3919982910156,
+    145.3045196533203,
+    369.3840026855469
+   ]
+  ],
+  "en": "Tracking Initiative & AP",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    368.9129943847656,
+    299.2913513183594,
+    382.8940124511719
+   ],
+   [
+    36.26729965209961,
+    381.9129943847656,
+    299.0735168457031,
+    395.8940124511719
+   ],
+   [
+    36.466400146484375,
+    394.9129943847656,
+    299.87310791015625,
+    408.8940124511719
+   ],
+   [
+    35.58530044555664,
+    407.9129943847656,
+    299.3641357421875,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.1771545410156,
+    434.8940124511719
+   ],
+   [
+    36.0901985168457,
+    433.9129943847656,
+    299.3807067871094,
+    447.8940124511719
+   ],
+   [
+    36.0077018737793,
+    446.9129943847656,
+    126.61361694335938,
+    460.8940124511719
+   ]
+  ],
+  "en": "One of the trickiest parts of running combat can be tracking how much AP a given character has remaining for the round. We advise GMs track this by simply tallying next to each character (PCs and NPCs) name on an initiative ordered list/table each time that character takes an action or reaction. This allows the GM to easily see who can still react and who has AP left with which to take a Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.4466857910156,
+    342.3919982910156,
+    391.4014587402344,
+    356.3840026855469
+   ]
+  ],
+  "en": "Visual Examples",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    355.9129943847656,
+    578.366943359375,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    580.3783569335938,
+    382.8940124511719
+   ],
+   [
+    313.95831298828125,
+    381.9129943847656,
+    578.3863525390625,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    509.37225341796875,
+    408.8940124511719
+   ]
+  ],
+  "en": "Above, the red mercenary wields a 2m range weapon (yellow aura) outside the 2m range (green aura) of the blue mercenary. They then move into the edge of their opponent’s range. Both mercenaries can attack the other at this range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    420.9129943847656,
+    578.24755859375,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    578.792236328125,
+    447.8940124511719
+   ],
+   [
+    315.4554138183594,
+    446.9129943847656,
+    580.4994506835938,
+    460.8940124511719
+   ],
+   [
+    315.2771911621094,
+    459.9129943847656,
+    577.8988647460938,
+    473.8940124511719
+   ]
+  ],
+  "en": "Below, the red mercenary wields a 1m range weapon at the edge of the 3m range of the blue mercenary. Stepping any closer triggers an opportunity attack from the blue mercenary, but doing so is necessary for them to enter melee range (right).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

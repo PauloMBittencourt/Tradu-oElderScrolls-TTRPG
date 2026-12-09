@@ -1,0 +1,80 @@
+@@ 1 celula
+**Modifier**
+
+@@ 2 celula
+**Common Examples**
+
+@@ 3 celula
+Minor Disadvantage (-10)
+
+@@ 4 celula
+Fighting in poor visibility.
+
+@@ 5 celula
+Disadvantage (-20)
+
+@@ 6 celula
+Fighting from lower ground or prone.
+
+@@ 7 celula
+Major Disadvantage (-30)
+
+@@ 8 celula
+Fighting blind.
+
+@@ 9 titulo
+Melee Combat
+
+@@ 10 par
+Melee combat is any combat that happens within several meters, where participants fight either with wielded or natural weapons. The melee weapons a character can use are listed as part of their Combat Style skills.
+
+@@ 11 titulo
+Melee Combat Circumstance Modifiers
+
+@@ 12 par
+Like all tests, tests made in melee combat should always be subject to difficulty based on the environment or circumstances in which the combat is happening. Disadvantageous circumstances can be rated in a simple scale by the GM and should not usually be worse than -30. The table below provides the scale and some examples.
+
+@@ 13 centro
+**Melee Combat Circumstance Modifiers**
+
+@@ 14 titulo
+Mounted Combat
+
+@@ 15 par
+Mounted combat functions like normal combat, but with a few key differences:
+
+@@ 16 item
+Mounted characters can evade ranged attacks but only while moving. They cannot evade melee attacks (except those from other mounted characters), though their mount can.
+
+@@ 17 item
+Mounted characters may parry or Counter-Attack in response to attacks against their mount.
+
+@@ 18 item
+Mounted characters use their mount’s Speed.
+
+@@ 19 item
+The GM may rule that ranged attacks that miss the character or their mount hit the other target instead.
+
+@@ 20 titulo
+Multiple Opponents
+
+@@ 21 par
+Facing multiple opponents can be dangerous. While a character suffers no direct penalties for doing so, they can soon become swamped and run out of action points with which to defend themself. Remember that once all their AP for a round have been expended the character is treated as having failed their defense roll against any subsequent attacks, meaning they quickly becomes vulnerable to the others.
+
+@@ 22 titulo
+Dual Wielding
+
+@@ 23 par
+Some characters fight with two one handed weapons at once as a part of their Combat Style and may choose to attack, parry, or Counter-Attack with either one.
+
+@@ 24 titulo
+Cover
+
+@@ 25 par
+Cover is used by characters to obstruct attacks against them, either in ranged or close combat. This occurs by either physically blocking a blow or by obscuring the exact location of the target.
+
+@@ 26 par
+If the character is incapable of seeing their target, they simply cannot attack them unless they have another way of knowing that they are there. Otherwise they suffer a circumstance penalty to attack targets who are trying to use cover that their attack cannot penetrate based on the GM’s judgment of the level of the cover.
+
+@@ 27 par
+If the target is protected by cover that the attack can penetrate with relative ease, the attacker suffers no penalty to hit but rolls twice and chooses the lower value for damage.

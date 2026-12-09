@@ -1,0 +1,72 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    51.92919921875,
+    59.42578125,
+    565.193115234375,
+    102.2997817993164
+   ]
+  ],
+  "en": "Chapter 7: Economics & Equipment",
+  "tam": 34.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    108.00370025634766,
+    121.91300201416016,
+    523.8611450195312,
+    135.71800231933594
+   ]
+  ],
+  "en": "*“So many people simply buy the items they need at the price they are given. It’s a very sad state of affairs,*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    72.05460357666016,
+    134.91299438476562,
+    523.3507690429688,
+    148.71800231933594
+   ],
+   [
+    72.07990264892578,
+    147.91299438476562,
+    256.8490905761719,
+    161.71800231933594
+   ]
+  ],
+  "en": "*when the game is really open to all, you don’t need an invitation. And it is a game, the game of bargaining, to be played seriously and, I hasten to add, politely.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    264.1565856933594,
+    173.91299438476562,
+    344.74151611328125,
+    187.71800231933594
+   ]
+  ],
+  "en": "*“The Buying Game”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

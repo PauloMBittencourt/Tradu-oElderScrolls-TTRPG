@@ -1,0 +1,721 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    114.54879760742188,
+    307.2599182128906,
+    158.4387969970703,
+    319.2698974609375
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.96470642089844,
+    307.2599182128906,
+    190.83470153808594,
+    319.2698974609375
+   ]
+  ],
+  "en": "**Name**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.8843994140625,
+    322.6841735839844,
+    196.46441650390625,
+    335.3941955566406
+   ]
+  ],
+  "en": "Novice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.22109985351562,
+    337.93408203125,
+    211.0011444091797,
+    350.64410400390625
+   ]
+  ],
+  "en": "Apprentice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.6204071044922,
+    353.1839904785156,
+    213.82040405273438,
+    365.8940124511719
+   ]
+  ],
+  "en": "Journeyman",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.22109985351562,
+    368.43389892578125,
+    189.5211181640625,
+    381.1439208984375
+   ]
+  ],
+  "en": "Adept",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.80520629882812,
+    383.68377685546875,
+    194.90524291992188,
+    396.393798828125
+   ]
+  ],
+  "en": "Expert",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.7194061279297,
+    398.9336853027344,
+    195.83941650390625,
+    411.6437072753906
+   ]
+  ],
+  "en": "Master",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.7480010986328,
+    414.18359375,
+    217.16799926757812,
+    426.89361572265625
+   ]
+  ],
+  "en": "Grandmaster",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.17250061035156,
+    54.00001525878906,
+    203.20059204101562,
+    76.86001586914062
+   ]
+  ],
+  "en": "Conventional Spells",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    95.91300201416016,
+    300.11175537109375,
+    109.89399719238281
+   ],
+   [
+    36.0077018737793,
+    108.91300201416016,
+    298.9877624511719,
+    122.89399719238281
+   ],
+   [
+    36.543399810791016,
+    121.91300201416016,
+    299.5710144042969,
+    135.8939971923828
+   ],
+   [
+    35.410400390625,
+    134.91299438476562,
+    299.0652770996094,
+    148.8939971923828
+   ],
+   [
+    36.222198486328125,
+    147.91299438476562,
+    299.5200500488281,
+    161.8939971923828
+   ],
+   [
+    36.543399810791016,
+    160.91299438476562,
+    155.8494110107422,
+    174.8939971923828
+   ]
+  ],
+  "en": "Conventional spells are “tried and true” spells that fall clearly within a single school and produce only a single effect. They are spells that have been refined over generations by the mages of Tamriel: simple, elegant incantations and patterns that produce reliable effects. This section contains rules for using conventional spells and a full list of them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    186.39199829101562,
+    98.22761535644531,
+    200.38400268554688
+   ]
+  ],
+  "en": "Spell Profiles",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    199.91299438476562,
+    299.34417724609375,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    301.5190734863281,
+    226.8939971923828
+   ],
+   [
+    36.45539855957031,
+    225.91299438476562,
+    299.63165283203125,
+    239.8939971923828
+   ],
+   [
+    36.222198486328125,
+    238.91299438476562,
+    299.369873046875,
+    252.8939971923828
+   ],
+   [
+    35.832801818847656,
+    251.91299438476562,
+    299.19476318359375,
+    265.8940124511719
+   ],
+   [
+    36.222198486328125,
+    264.9129943847656,
+    232.4929656982422,
+    278.8940124511719
+   ]
+  ],
+  "en": "Each conventional spell profile listed here includes the following: the name of the spell, its school, its spell level(s)/strength, corresponding magicka costs, spell attributes, and rules for resolving the spell. The Spell Strength of a spell is simply a variable that is used to quantify the strength of the spell in its rules entry, and that is based on the spell level.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.44630432128906,
+    292.010009765625,
+    205.57528686523438,
+    304.0199890136719
+   ]
+  ],
+  "en": "**Spell Levels/Names**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.932899475097656,
+    434.1109924316406,
+    299.0258483886719,
+    447.3219909667969
+   ],
+   [
+    36.32229995727539,
+    447.1109924316406,
+    87.10930633544922,
+    460.3219909667969
+   ]
+  ],
+  "en": "**Unless otherwise specified, spell effects do not stack with themselves.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    65.93599700927734,
+    418.4117126464844,
+    84.2239990234375
+   ]
+  ],
+  "en": "Spell Attributes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    82.91300201416016,
+    578.6524658203125,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    578.2801513671875,
+    109.89399719238281
+   ],
+   [
+    315.2991943359375,
+    108.91300201416016,
+    578.2874145507812,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    446.8910827636719,
+    135.8939971923828
+   ]
+  ],
+  "en": "Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The rules for spell attributes apply to all types of spells but are included in this section for convenience:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    134.91299438476562,
+    578.304443359375,
+    148.8939971923828
+   ],
+   [
+    333.25628662109375,
+    147.91299438476562,
+    518.405029296875,
+    161.8939971923828
+   ]
+  ],
+  "en": "**Attack:** Using this effect is considered an Attack for the purposes of determining Attacks per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    160.91299438476562,
+    580.6005859375,
+    174.8939971923828
+   ],
+   [
+    333.25628662109375,
+    173.91299438476562,
+    578.4541625976562,
+    187.8939971923828
+   ],
+   [
+    333.4664001464844,
+    186.91299438476562,
+    493.8882751464844,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Instant:** This spell can be cast using a Secondary Action, permitting the caster to either cast the spell on their Turn or as a Reaction outside of their Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.21038818359375,
+    199.91299438476562,
+    578.37255859375,
+    213.8939971923828
+   ],
+   [
+    333.24420166015625,
+    212.91299438476562,
+    578.6549072265625,
+    226.8939971923828
+   ],
+   [
+    333.24420166015625,
+    225.91299438476562,
+    579.0521240234375,
+    239.8939971923828
+   ],
+   [
+    333.4664001464844,
+    238.91299438476562,
+    577.9781494140625,
+    252.8939971923828
+   ],
+   [
+    333.4664001464844,
+    251.91299438476562,
+    578.2415161132812,
+    265.8940124511719
+   ],
+   [
+    333.2221984863281,
+    264.9129943847656,
+    580.5003662109375,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Upkeep:** The caster can, as a Free Action, refresh the effect (including any required tests or rolls, not including the casting test, using the original target(s)) and duration of this spell when it ends by paying the original cost that they paid for the spell as long as the requirements for the spell (like range) are still met.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    332.9361877441406,
+    290.9129943847656,
+    578.1167602539062,
+    304.8940124511719
+   ],
+   [
+    333.2673034667969,
+    303.9129943847656,
+    580.5146484375,
+    317.8940124511719
+   ],
+   [
+    332.5072021484375,
+    316.9129943847656,
+    578.7129516601562,
+    330.8940124511719
+   ],
+   [
+    333.24420166015625,
+    329.9129943847656,
+    578.7526245117188,
+    343.8940124511719
+   ],
+   [
+    333.24420166015625,
+    342.9129943847656,
+    578.5885009765625,
+    356.8940124511719
+   ],
+   [
+    333.189208984375,
+    355.9129943847656,
+    578.1394653320312,
+    369.8940124511719
+   ],
+   [
+    333.25628662109375,
+    368.9129943847656,
+    401.4342956542969,
+    382.8940124511719
+   ]
+  ],
+  "en": "If the spell has no listed duration, then treat the effect as having a 1 round duration for the purposes of upkeep. Additionally, spells with no listed duration cannot be if they have cast a different spell since the original cast of the upkept spell. If a spell has the Attack attribute, then upkeeping the spell counts toward the maximum attacks per round limit.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    578.6005249023438,
+    395.8940124511719
+   ],
+   [
+    334.089111328125,
+    394.9129943847656,
+    472.5230407714844,
+    408.8940124511719
+   ]
+  ],
+  "en": "**Overload:** The caster benefits from an extra effect (as specified) if not restraining this spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    407.9129943847656,
+    578.2140502929688,
+    421.8940124511719
+   ],
+   [
+    334.1122131347656,
+    420.9129943847656,
+    578.1948852539062,
+    434.8940124511719
+   ],
+   [
+    333.9350891113281,
+    433.9129943847656,
+    578.8722534179688,
+    447.8940124511719
+   ],
+   [
+    334.1221008300781,
+    446.9129943847656,
+    578.506591796875,
+    460.8940124511719
+   ],
+   [
+    334.089111328125,
+    459.9129943847656,
+    371.9071350097656,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Reinforce:** By default, spells with the Reinforce attribute have no extra effects. When a character takes the Mage Guard and the Arcane Defender (page 83) talents, they benefit from a bonus to the spell effect if not restraining the spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    472.9129943847656,
+    578.3329467773438,
+    486.8940124511719
+   ],
+   [
+    334.0671081542969,
+    485.9129943847656,
+    359.9501037597656,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Ranged (range):** Spell can affect a target within the listed range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    498.9129943847656,
+    580.4929809570312,
+    512.8939819335938
+   ],
+   [
+    333.74810791015625,
+    511.9129943847656,
+    508.3600158691406,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Melee (range):** Spell counts as melee with the listed range. Does not provoke attacks of opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    524.9130249023438,
+    578.1393432617188,
+    538.8939819335938
+   ],
+   [
+    334.3113098144531,
+    537.9130249023438,
+    578.6307983398438,
+    551.8939819335938
+   ],
+   [
+    334.089111328125,
+    550.9130249023438,
+    376.109130859375,
+    564.8939819335938
+   ]
+  ],
+  "en": "**AoE (range, form):** This spell counts as a ranged, area of effect of the given form/radius. Pulse form AoEs affect the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    563.9130249023438,
+    578.8992309570312,
+    577.8939819335938
+   ],
+   [
+    334.3113098144531,
+    576.9130249023438,
+    546.884033203125,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Direct:** This spell has a target or targets but is not an attack and cannot be defended against by normal means.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    589.9130249023438,
+    578.1922607421875,
+    603.8939819335938
+   ],
+   [
+    333.2771911621094,
+    602.9130249023438,
+    413.037109375,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Mindlock (X):** Reduces the caster’s max AP by X to a minimum of zero.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    615.9130249023438,
+    578.2111206054688,
+    629.8939819335938
+   ],
+   [
+    334.0671081542969,
+    628.9130249023438,
+    578.2056274414062,
+    642.8939819335938
+   ],
+   [
+    334.3113098144531,
+    641.9130249023438,
+    512.6741943359375,
+    655.8939819335938
+   ]
+  ],
+  "en": "**[Variation]:** This spell has multiple variations, each corresponding to one of the listed items. Each variation is its own spell that must be learned separately.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ }
+]

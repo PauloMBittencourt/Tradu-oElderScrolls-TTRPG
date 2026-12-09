@@ -1,0 +1,808 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    360.9017028808594,
+    151.25987243652344,
+    380.6717224121094,
+    163.26988220214844
+   ]
+  ],
+  "en": "**Type**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    429.247314453125,
+    151.25987243652344,
+    463.9973449707031,
+    163.26988220214844
+   ]
+  ],
+  "en": "**Strength**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    488.17181396484375,
+    151.25987243652344,
+    514.371826171875,
+    163.26988220214844
+   ]
+  ],
+  "en": "**Depth**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    537.71240234375,
+    151.25987243652344,
+    558.3524169921875,
+    163.26988220214844
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.0740051269531,
+    166.6841278076172,
+    370.9840087890625,
+    179.3941192626953
+   ]
+  ],
+  "en": "Ubiquitous",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.2532958984375,
+    181.9340057373047,
+    360.4932861328125,
+    194.6439971923828
+   ]
+  ],
+  "en": "Plentiful",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.19281005859375,
+    197.1840057373047,
+    364.8627624511719,
+    209.8939971923828
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.0740051269531,
+    212.4338836669922,
+    374.13397216796875,
+    225.1438751220703
+   ]
+  ],
+  "en": "Uncommon",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.1300964355469,
+    227.6838836669922,
+    344.80010986328125,
+    240.3938751220703
+   ]
+  ],
+  "en": "Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    326.5768127441406,
+    242.93382263183594,
+    364.3458251953125,
+    255.64381408691406
+   ]
+  ],
+  "en": "Very Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.2301940917969,
+    258.1838073730469,
+    386.42919921875,
+    270.8938293457031
+   ]
+  ],
+  "en": "Extremely Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    327.1795959472656,
+    273.4336853027344,
+    367.34857177734375,
+    286.1437072753906
+   ]
+  ],
+  "en": "Legendary",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    363.70880126953125,
+    450.2601013183594,
+    381.7388000488281,
+    462.27008056640625
+   ]
+  ],
+  "en": "**DoS**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    406.93341064453125,
+    450.2601013183594,
+    530.0033569335938,
+    462.27008056640625
+   ]
+  ],
+  "en": "**Maximum Result (any school)**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    399.3174133300781,
+    489.3299865722656,
+    490.3063659667969,
+    502.0400085449219
+   ]
+  ],
+  "en": "2 Common Ingredients",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    398.7002868652344,
+    504.5798645019531,
+    499.0792541503906,
+    517.2898559570312
+   ]
+  ],
+  "en": "1 Uncommon Ingredients",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    398.7002868652344,
+    519.8297729492188,
+    468.9602966308594,
+    532.5397338867188
+   ]
+  ],
+  "en": "1 Rare Ingredient",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    398.7002868652344,
+    535.0797119140625,
+    486.4093017578125,
+    547.7896728515625
+   ]
+  ],
+  "en": "1 Very Rare Ingredient",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    398.7002868652344,
+    550.3296508789062,
+    510.4892883300781,
+    563.0396118164062
+   ]
+  ],
+  "en": "1 Extremely Rare Ingredient",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    398.7002868652344,
+    565.5795288085938,
+    488.9592590332031,
+    578.2894897460938
+   ]
+  ],
+  "en": "1 Legendary Ingredient",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.1875,
+    54.00001525878906,
+    104.32540130615234,
+    76.86001586914062
+   ]
+  ],
+  "en": "Alchemy",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    95.91300201416016,
+    299.4264221191406,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.9028015136719,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    299.1877746582031,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    299.3844909667969,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.7601623535156,
+    161.8939971923828
+   ],
+   [
+    36.25630187988281,
+    160.91299438476562,
+    261.228271484375,
+    174.8939971923828
+   ]
+  ],
+  "en": "Alchemy is the mixing of ingredients, natural and unnatural, in a way that produces a potion magically infused with a particular effect. Alchemists take advantage of magicka stored within the ingredients in order to create potions that can replicate many of the same effects that can be achieved via spellcasting, or deadly poisons to quickly bring their enemies to their knees.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    186.91299438476562,
+    301.3789978027344,
+    200.8939971923828
+   ],
+   [
+    36.45539855957031,
+    199.91299438476562,
+    299.7942810058594,
+    213.8939971923828
+   ],
+   [
+    36.277198791503906,
+    212.91299438476562,
+    299.44427490234375,
+    226.8939971923828
+   ],
+   [
+    35.832801818847656,
+    225.91299438476562,
+    235.8103790283203,
+    239.8939971923828
+   ]
+  ],
+  "en": "{Potions} are one-use vials of alchemically prepared mixtures, created from alchemical ingredients, that can grant particular magical effects to characters. A list of common potions is provided in Chapter 7. Potions have an ENC of 0.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.150001525878906,
+    247.93600463867188,
+    183.8028106689453,
+    266.2239990234375
+   ]
+  ],
+  "en": "Alchemical Ingredients",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.4405517578125,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    299.9259948730469,
+    291.8940124511719
+   ],
+   [
+    36.26729965209961,
+    290.9129943847656,
+    298.7388610839844,
+    304.8940124511719
+   ]
+  ],
+  "en": "The potential power of any potion is limited by the strength of the ingredients used to create it. {Alchemical Ingredients} have three primary attributes: their school, strength, and depth.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    316.9129943847656,
+    299.31121826171875,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.3517761230469,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.44805908203125,
+    356.8940124511719
+   ],
+   [
+    36.543399810791016,
+    355.9129943847656,
+    195.0753936767578,
+    369.8940124511719
+   ]
+  ],
+  "en": "The {School} of an ingredient determines which types of effects it can be used to produce. For each effect a character wishes to include within a potion they must use an ingredient corresponding to the school of that effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    381.9129943847656,
+    299.3404846191406,
+    395.8940124511719
+   ],
+   [
+    36.277198791503906,
+    394.9129943847656,
+    299.2093200683594,
+    408.8940124511719
+   ],
+   [
+    36.45539855957031,
+    407.9129943847656,
+    299.15985107421875,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.2655334472656,
+    434.8940124511719
+   ],
+   [
+    35.832801818847656,
+    433.9129943847656,
+    266.8184509277344,
+    447.8940124511719
+   ]
+  ],
+  "en": "The {Strength} of an ingredient determines the amount of stored magicka within it. The cost of the effect an alchemist wishes to create with those ingredients is limited by the strength of those ingredients. Higher quality ingredients have higher strength values, allowing for more powerful effects to be stored.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    459.9129943847656,
+    299.1717529296875,
+    473.8940124511719
+   ],
+   [
+    36.25630187988281,
+    472.9129943847656,
+    299.21173095703125,
+    486.8940124511719
+   ],
+   [
+    36.24420166015625,
+    485.9129943847656,
+    280.42987060546875,
+    499.8940124511719
+   ]
+  ],
+  "en": "The {Depth} of an ingredient determines the complexity and power of effects it can be used to produce. Effects created with this ingredient may not have a spell level above this value.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    402.25555419921875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Ingredient Quality",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    69.91300201416016,
+    580.6935424804688,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.31396484375,
+    96.89399719238281
+   ],
+   [
+    314.8327941894531,
+    95.91300201416016,
+    578.9766235351562,
+    109.89399719238281
+   ],
+   [
+    315.4169006347656,
+    108.91300201416016,
+    576.5570678710938,
+    122.89399719238281
+   ]
+  ],
+  "en": "Higher quality ingredients have higher Strength and Depth, allowing for more powerful effects. The following table lists the various quality levels and costs of alchemical ingredients of any given type and their corresponding strength and depth values:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    365.0357971191406,
+    135.11099243164062,
+    526.0746459960938,
+    148.32200622558594
+   ]
+  ],
+  "en": "**Alchemical Ingredients (any school)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    290.3922119140625,
+    418.81011962890625,
+    304.38421630859375
+   ]
+  ],
+  "en": "Gathering Ingredients",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 32
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    303.9132080078125,
+    578.9829711914062,
+    317.89422607421875
+   ],
+   [
+    315.24420166015625,
+    316.9132080078125,
+    578.3796997070312,
+    330.89422607421875
+   ],
+   [
+    315.24530029296875,
+    329.9132080078125,
+    578.4503784179688,
+    343.89422607421875
+   ],
+   [
+    315.2991943359375,
+    342.9132080078125,
+    578.7237548828125,
+    356.89422607421875
+   ],
+   [
+    315.54339599609375,
+    355.9132080078125,
+    578.3436279296875,
+    369.89422607421875
+   ],
+   [
+    315.4664001464844,
+    368.9132080078125,
+    578.260986328125,
+    382.89422607421875
+   ],
+   [
+    315.24420166015625,
+    381.9132080078125,
+    578.82861328125,
+    395.89422607421875
+   ],
+   [
+    315.24420166015625,
+    394.9132080078125,
+    578.5316162109375,
+    408.89422607421875
+   ],
+   [
+    315.24420166015625,
+    407.9132080078125,
+    436.7040710449219,
+    421.89422607421875
+   ]
+  ],
+  "en": "Anyone with a cursory knowledge of Alchemy can identify the most common ingredients, but more skilled alchemists know where to look for higher quality ingredients. To search for ingredients of any type, a character must make an Alchemy skill test for every four hours they spend searching (a maximum of 2 tests per day of downtime spent gathering). Compare their degrees of success to the table below to determine what they find. Characters may choose any school they wish for any ingredients that they gather.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    375.9143981933594,
+    434.1112060546875,
+    515.689208984375,
+    447.32220458984375
+   ]
+  ],
+  "en": "**Ingredient Gathering (Quality)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    399.5340881347656,
+    465.3299865722656,
+    516.2330932617188,
+    478.0400085449219
+   ],
+   [
+    399.09521484375,
+    477.3299865722656,
+    502.5542297363281,
+    490.0400085449219
+   ]
+  ],
+  "en": "8 Ubiquitious Ingredients OR 4 Plentiful Ingredients OR",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5071105957031,
+    589.9132080078125,
+    578.7704467773438,
+    603.8941650390625
+   ],
+   [
+    315.22210693359375,
+    602.9132080078125,
+    577.9811401367188,
+    616.8941650390625
+   ],
+   [
+    315.3760986328125,
+    616.1112060546875,
+    578.5320434570312,
+    629.3222045898438
+   ],
+   [
+    315.4827880859375,
+    628.9132080078125,
+    578.8074951171875,
+    642.8941650390625
+   ],
+   [
+    315.46630859375,
+    641.9132080078125,
+    443.5272521972656,
+    655.8941650390625
+   ]
+  ],
+  "en": "A character may also choose to “downgrade” a result to a lower roll. **If a character rolls a critical success when gathering ingredients, they count as having rolled the highest possi ble degrees of success for their target number plus one** (for example, 8 DoS for a TN 74).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ }
+]

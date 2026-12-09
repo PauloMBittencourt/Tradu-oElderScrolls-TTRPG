@@ -1,0 +1,672 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.514400482177734,
+    52.93600082397461,
+    88.7704086303711,
+    71.51200103759766
+   ]
+  ],
+  "en": "Wounds",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    69.91300201416016,
+    299.44879150390625,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.5926818847656,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    298.12030029296875,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.4700927734375,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.21942138671875,
+    135.8939971923828
+   ],
+   [
+    36.46419906616211,
+    134.91299438476562,
+    176.91159057617188,
+    148.8939971923828
+   ]
+  ],
+  "en": "{Wounds} represent devestating injuries caused by more damaging attacks, and not just simple cuts and bruises. If a character ever takes damage from a single attack (including enchantments and/ or poisons) in excess of their Wound Threshold (WT), then they take a wound. **Record the amount of damage and hit location**, then follow these steps:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    160.39199829101562,
+    101.30200958251953,
+    174.38400268554688
+   ]
+  ],
+  "en": "Shock Effects",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    173.91299438476562,
+    299.5487976074219,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.2284851074219,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    141.16441345214844,
+    213.8939971923828
+   ]
+  ],
+  "en": "First, the character must make a special Endurance test known as a {Shock Test}, which represents how well the character fares against the initial effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    299.3795471191406,
+    226.8939971923828
+   ],
+   [
+    54.75910186767578,
+    225.91299438476562,
+    299.7340087890625,
+    239.8939971923828
+   ],
+   [
+    55.067100524902344,
+    238.91299438476562,
+    299.677734375,
+    252.8939971923828
+   ],
+   [
+    55.31129837036133,
+    251.91299438476562,
+    221.8402557373047,
+    265.8940124511719
+   ]
+  ],
+  "en": "If the wound is to the **body**, the character loses an Action Point. If they have none remaining, they begin the next round with one less. If they fail the shock test then they also suffer the crippled body condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    264.9129943847656,
+    299.29119873046875,
+    278.8940124511719
+   ],
+   [
+    55.0901985168457,
+    277.9129943847656,
+    301.3084716796875,
+    291.8940124511719
+   ],
+   [
+    54.78110122680664,
+    290.9129943847656,
+    299.0760192871094,
+    304.8940124511719
+   ],
+   [
+    55.30030059814453,
+    303.9129943847656,
+    238.91004943847656,
+    317.8940124511719
+   ],
+   [
+    35.93619918823242,
+    316.9129943847656,
+    297.510498046875,
+    330.8940124511719
+   ]
+  ],
+  "en": "If the wound is to a **limb**, the character suffers the crippled limb condition (blows to the head instead stun for 1 round). If they fail the shock test, then they also suffer the lost limb condition (lost ear or lost eye for the head). If the wound was caused by magic damage, the following applies:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    329.9129943847656,
+    301.4477233886719,
+    343.8940124511719
+   ],
+   [
+    55.0890998840332,
+    342.9129943847656,
+    299.876708984375,
+    356.8940124511719
+   ],
+   [
+    55.26179885864258,
+    355.9129943847656,
+    189.26377868652344,
+    369.8940124511719
+   ]
+  ],
+  "en": "If the wound is by an attack which includes **fire** damage, the character also must pass a Strength or Agility test or gain the Burning (1) condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    368.9129943847656,
+    301.4549865722656,
+    382.8940124511719
+   ],
+   [
+    55.31129837036133,
+    381.9129943847656,
+    298.63983154296875,
+    395.8940124511719
+   ]
+  ],
+  "en": "If the wound is from an attack which includes **magic**, **frost**, or **poison** damage, the character also loses a Stamina point.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    394.9129943847656,
+    299.4563903808594,
+    408.8940124511719
+   ],
+   [
+    55.31129837036133,
+    407.9129943847656,
+    298.9776916503906,
+    421.8940124511719
+   ],
+   [
+    55.0890998840332,
+    420.9129943847656,
+    144.04611206054688,
+    434.8940124511719
+   ]
+  ],
+  "en": "If the wound is from an attack which includes **shock** damage, the character also loses Magicka points equal to the damage inflicted.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.14339828491211,
+    433.9129943847656,
+    298.8351135253906,
+    447.8940124511719
+   ],
+   [
+    54.343299865722656,
+    446.9129943847656,
+    299.6927490234375,
+    460.8940124511719
+   ],
+   [
+    54.46649932861328,
+    459.9129943847656,
+    299.80029296875,
+    473.8940124511719
+   ],
+   [
+    54.455501556396484,
+    472.9129943847656,
+    186.34548950195312,
+    486.8940124511719
+   ]
+  ],
+  "en": "If the wound is from an attack which includes **multiple magic damage types**, the type that contributed the most damage determines this effect. In case of a tie, the attacker chooses which effect is applied.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.064998626708984,
+    500.010009765625,
+    248.58209228515625,
+    512.02001953125
+   ],
+   [
+    53.972599029541016,
+    512.8300170898438,
+    259.73968505859375,
+    525.5399780273438
+   ],
+   [
+    54.30590057373047,
+    525.8300170898438,
+    257.8429260253906,
+    538.5399780273438
+   ],
+   [
+    54.434600830078125,
+    538.8300170898438,
+    270.7626647949219,
+    551.5399780273438
+   ],
+   [
+    54.27619934082031,
+    551.8300170898438,
+    149.9051971435547,
+    564.5399780273438
+   ]
+  ],
+  "en": "**Optional Rule Note: Turn Based AP Refreshing** If you’re using the alternate ruleset for AP refreshing, modify the text in the body Shock Effect from “they begin the next round with one less” to “they begin their next Turn with one less”.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3047981262207,
+    589.3920288085938,
+    106.05960845947266,
+    603.3839721679688
+   ]
+  ],
+  "en": "Passive Effects",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507301330566406,
+    602.9130249023438,
+    299.4595642089844,
+    616.8939819335938
+   ],
+   [
+    36.244300842285156,
+    615.9130249023438,
+    299.20367431640625,
+    629.8939819335938
+   ],
+   [
+    36.29930114746094,
+    628.9130249023438,
+    299.81640625,
+    642.8939819335938
+   ],
+   [
+    36.46649932861328,
+    641.9130249023438,
+    299.1593933105469,
+    655.8939819335938
+   ],
+   [
+    36.27730178833008,
+    654.9130249023438,
+    299.7041320800781,
+    668.8939819335938
+   ],
+   [
+    36.27730178833008,
+    667.9130249023438,
+    299.8217468261719,
+    681.8939819335938
+   ],
+   [
+    36.46649932861328,
+    680.9130249023438,
+    291.05816650390625,
+    694.8939819335938
+   ]
+  ],
+  "en": "After the shock test has been resolved, the character suffers a -20 to all tests and a -2 to future initiative rolls until the wound is fully healed. The character has 30 seconds (5 rounds) before they drop to 0 HP through blood loss. These effects can be removed by first aid (a Survival or Profession [Medicine] skill test must be performed, which takes 1 Turn and requires a healer’s kit or other supplies), or delayed with magical healing (see below).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0649108886719,
+    266.010009765625,
+    472.0630798339844,
+    278.0199890136719
+   ],
+   [
+    332.9725036621094,
+    278.8299865722656,
+    528.5895385742188,
+    291.5400085449219
+   ],
+   [
+    333.3266906738281,
+    291.8299865722656,
+    551.9248046875,
+    304.5400085449219
+   ],
+   [
+    333.5708923339844,
+    304.8299865722656,
+    440.539306640625,
+    317.5400085449219
+   ],
+   [
+    332.9725036621094,
+    317.8299865722656,
+    543.2205810546875,
+    330.5400085449219
+   ],
+   [
+    333.3750915527344,
+    330.8299865722656,
+    554.4732666015625,
+    343.5400085449219
+   ],
+   [
+    333.5015869140625,
+    343.8299865722656,
+    556.1806640625,
+    356.5400085449219
+   ],
+   [
+    333.5015869140625,
+    356.8299865722656,
+    497.8896179199219,
+    369.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule: Alternate Wounds** If your group prefers less bookkeeping and a more forgiving experience, you can use this rule instead of the standard rules for Wounds: Instead of a character taking a Wound when they take damage in excess of their WT, they take a wound if they ever take damage from a critical success on an attack or if an attack reduces them to 0 Health Points.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    390.9360046386719,
+    364.65203857421875,
+    409.2239990234375
+   ]
+  ],
+  "en": "Healing",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    407.9129943847656,
+    578.4501342773438,
+    421.8940124511719
+   ],
+   [
+    315.0076904296875,
+    420.9129943847656,
+    578.428955078125,
+    434.8940124511719
+   ],
+   [
+    315.2771911621094,
+    433.9129943847656,
+    379.4512023925781,
+    447.8940124511719
+   ]
+  ],
+  "en": "There are two means by which characters can heal damage and wounds which have been dealt to them: natural healing, and magic healing.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    459.3919982910156,
+    380.2715148925781,
+    473.3840026855469
+   ]
+  ],
+  "en": "Restoring HP",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    472.9129943847656,
+    560.1010131835938,
+    486.8940124511719
+   ]
+  ],
+  "en": "Both magical and natural healing can restore missing HP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    499.1109924316406,
+    389.0838928222656,
+    512.322021484375
+   ],
+   [
+    314.8174133300781,
+    511.9129943847656,
+    579.0924682617188,
+    525.8939819335938
+   ],
+   [
+    315.24420166015625,
+    524.9130249023438,
+    580.1602172851562,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Magical Healing** Magical healing will always specify an amount of missing HP that it restores, and this happens instantly unless otherwise noted.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0758972167969,
+    551.1110229492188,
+    387.71881103515625,
+    564.322021484375
+   ],
+   [
+    315.1122131347656,
+    563.9130249023438,
+    578.5659790039062,
+    577.8939819335938
+   ],
+   [
+    315.24420166015625,
+    576.9130249023438,
+    578.5745239257812,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    578.5853271484375,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    578.2291259765625,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.3776245117188,
+    629.8939819335938
+   ],
+   [
+    315.2991943359375,
+    628.9130249023438,
+    358.5622253417969,
+    642.8939819335938
+   ]
+  ],
+  "en": "**Natural Healing** Characters naturally regenerate a number of missing HP equal to their Endurance bonus each time they take a long rest as long as they have no untreated wounds. This amount is doubled if the character is not doing anything strenuous and is focused entirely on healing themselves (or if another person is caring for them).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    654.3920288085938,
+    394.60064697265625,
+    668.3839721679688
+   ]
+  ],
+  "en": "Healing Wounds",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    667.9130249023438,
+    577.9816284179688,
+    681.8939819335938
+   ],
+   [
+    315.2771911621094,
+    680.9130249023438,
+    578.9462890625,
+    694.8939819335938
+   ],
+   [
+    315.4664001464844,
+    693.9130249023438,
+    578.4507446289062,
+    707.8939819335938
+   ],
+   [
+    315.24420166015625,
+    706.9130249023438,
+    578.3193969726562,
+    720.8939819335938
+   ],
+   [
+    315.2771911621094,
+    719.9130249023438,
+    544.8031616210938,
+    733.8939819335938
+   ]
+  ],
+  "en": "In order for a character to begin to heal wounds, those wounds must be treated first. If a wound is not treated within a number of days equal to the character’s Endurance bonus, the character becomes {Maimed}: any body parts crippled by the wound become crippled permanently and count as being lost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ }
+]

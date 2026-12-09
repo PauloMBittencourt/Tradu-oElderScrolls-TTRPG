@@ -1,0 +1,44 @@
+@@ 1 titulo
+Segredos Vampíricos
+
+@@ 2 par
+Estas regras representam segredos de vampiros poderosos. Não podem ser compradas com XP: é preciso aprendê-las com raros conhecedores ou tomos proibidos.
+
+@@ 3 titulo
+Rituais
+
+@@ 4 par
+**Rito da Subjugação** Por magia profana do sangue, o vampiro transforma presas involuntárias em servos devotos. Só exige um instrumento de corte e conhecimento do rito.
+
+@@ 5 par
+O alvo deve permanecer contido durante os 10 minutos do ritual. O vampiro se corta com o instrumento escolhido e sofre seu dano normal, ignorando RA.
+
+@@ 6 par
+Depois, obriga o alvo a ingerir seu sangue enquanto entoa ritos daédricos de dominação. Ambos fazem testes estendidos e simultâneos de Vontade; vence quem alcançar primeiro 15 graus de sucesso. Se o vampiro vencer, o alvo se torna servo; caso contrário, fica imune ao rito por 1 semana. O vampiro pode manter tantos servos quanto seu bônus de Vontade.
+
+@@ 7 par
+O servo obedece voluntária e entusiasticamente, mas sua Inteligência cai à metade. Ordens devem ser diretas e específicas para evitar interpretações erradas. Dissipar de nível 4 ou superior, ou a morte do mestre, o liberta.
+
+@@ 8 par
+**Rito da Preservação Sanguínea** Cria poções de sangue para períodos sem presas frescas. Exige frasco limpo de cristal puro, instrumento de corte, ingrediente raro de Restauração, criatura de alma negra como fonte de sangue e conhecimento do procedimento.
+
+@@ 9 par
+O alvo deve estar indefeso ou participar voluntariamente durante os 5 minutos. O vampiro extrai sangue para o frasco, causando o dano básico do instrumento, sem RA, e reduzindo a Resistência do alvo em 10 até depois do próximo
+
+@@ 10 par
+Descanso Longo. Misture o ingrediente ao sangue com um teste de Alquimia como para poção de nível 4 (etapa 4, p. 148). Em caso de falha, o sangue estraga e o frasco precisa ser limpo; o ingrediente é consumido em qualquer caso. Ao beber, o vampiro sacia a sede por 1 dia.
+
+@@ 11 par
+**Rito da Não Vida: Cão da Morte** Necromantes vampíricos podem descobrir como criá-lo. Siga as regras básicas do Rito da Não Vida (p. 150), com estas alterações:
+
+@@ 12 par
+Erguer um Cão da Morte custa 75 PM e 30 minutos. Exige cadáver intacto, bem preparado, do tamanho de um lobo, sem ferimento não curado; pode ser um felino grande ou outro canídeo. Sangue vampírico deve ser introduzido no corpo. Para criar uma matilha, acrescente 25 PM e um cadáver preparado por cão extra; a cada cinco cães adicionais, o teste de Necromancia sofre -10.
+
+@@ 13 titulo
+Conjuração Vampírica
+
+@@ 14 par
+Há duas formas: Nox Arcana e Hemomancia. Usam ações de Conjurar Magia, mas seguem regras próprias e exigem energias daédricas acessíveis só a vampiros. Aprender uma perícia requer o avanço de elite Filho da Noite e ensino por tomo ou vampiro conhecedor, que a concede no grau 0 (Novato). Depois, pode avançar com XP, porém **apenas uma pode chegar ao grau 5 (Mestre)**. Feitiços lendários exigem grau 5 na perícia correspondente.
+
+@@ 15 par
+**Nox Arcana (Von)** *A “magia noturna” é um poder antigo hoje conhecido por poucos vampiros.* Aprender cada feitiço abaixo exige beber sangue de outro vampiro e gastar 100 XP. Conjurar exige sucesso em Nox Arcana; o custo de Vigor só é pago em caso de sucesso.

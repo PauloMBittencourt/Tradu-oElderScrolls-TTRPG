@@ -1,0 +1,95 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Custo:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 celula
+**Nível:**
+
+@@ 14 celula
+**Custo:**
+
+@@ 15 celula
+**[Força]**
+
+@@ 16 par
+Se este feitiço for restringido, o máximo de PA da criatura invocada diminui em 1.
+
+@@ 17 par
+A cada compra do feitiço, escolha um perfil da tabela acima.
+
+@@ 18 titulo
+Crescimento Fúngico
+
+@@ 19 par
+*“... e os esporos revigoraram os defensores a lutar outra vez, pela glória de Y’ffre!”* **Área (cone de 5 m), Reforço, Natural**
+
+@@ 20 par
+Cogumelos crescem rapidamente e lançam esporos num cone de 5 m, curando [Força do Feitiço] em todos os alvos escolhidos pelo Guardião na área, sem afetar os demais.
+
+@@ 21 titulo
+Sementes Brotando
+
+@@ 22 par
+*“... com a primavera, a vida nova e antiga voltaria a florescer!”* **Manutenção, Reforço, Natural**
+
+@@ 23 par
+Plantas surgem e desaparecem ao redor do conjurador por 1 rodada. Alvos escolhidos a até 10 m ganham Regeneração ([Força do Feitiço]); os demais não são afetados.
+
+@@ 24 titulo
+Vinhas Sugadoras
+
+@@ 25 par
+*“... mas nem todas as plantas eram indefesas contra o lenhador, que logo caiu como tantas árvores.”* **Sobrecarga (+BVo ao dano), Manutenção**
+
+@@ 26 par
+Vinhas carnívoras surgem do corpo do conjurador por 1 rodada. Têm alcance de 3 m e [Força do Feitiço] PA para Contra-Atacar ataques corpo a corpo contra ele. Usam sua Vontade como valor-alvo de Estilo de Combate e só defendem ataques contra os quais ele ainda não reagiu. O Contra-Ataque bem-sucedido causa [Nível do Feitiço] de dano de veneno e cura metade do dano causado, arredondada para cima. Não conta para o limite de ataques por rodada.
+
+@@ 27 titulo
+Flor de Lótus
+
+@@ 28 par
+*“... quem se recusa a servir à natureza servirá de alimento quando a terra reclamar seu corpo.”* **Reforço**
+
+@@ 29 par
+Flores envolvem a arma corpo a corpo que o conjurador empunha. Nos próximos [Força do Feitiço] golpes que causarem dano, ela restaura 1 PV ao portador além de seus efeitos normais. Só pode aplicar uma vez por arma; expira após um Descanso Longo.
+
+@@ 30 titulo
+Abraço da Natureza
+
+@@ 31 par
+*“... os jardineiros são reunidos, em mais de um sentido, pela dedicação ao cultivo da natureza.”* **Direto, Sobrecarga (+10 à Força do Feitiço), Natural**
+
+@@ 32 par
+Conjurar com sucesso conta como Desengajar, mas plantas, árvores e raízes puxam o conjurador para perto de um aliado escolhido a até [Força do Feitiço] metros, sem gastar movimento.

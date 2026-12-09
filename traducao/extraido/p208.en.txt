@@ -1,0 +1,35 @@
+@@ 1 titulo
+Shouts
+
+@@ 2 par
+This section contains a number of shouts that characters with the Voice may learn. Keep in mind that these are just some of the ways that the Voice may be used, and no single list can capture the true power and flexibility of this ancient art. Players and GMs are encouraged to work together to create their own shouts as they see fit, or to allow characters to utilize the Thu’um skill in more creative ways.
+
+@@ 3 par
+The effects listed here are for the full sequence of words leading up to the “chosen” word, not just that word alone, though for simplicity’s sake we will refer to the individual words and not the whole phrase.
+
+@@ 4 par
+All shouts are audible within a 50m radius or the affected radius, whichever is larger.
+
+@@ 5 par
+If the shout is marked with the **Whisper** keyword, the Tongue may choose to make the shout only audible within 1m instead.
+
+@@ 6 par
+The **Attack** keyword indicates that using the shout counts toward the maximum number of attacks per round.
+
+@@ 7 titulo
+Animal Allegiance
+
+@@ 8 par
+*A shout for help from the beasts of the wild, who come to fight in your defense.* **Difficulty:** -10, -10 for each word beyond the first. R1N **Raan : Animal** Causes all creatures with the Bestial trait within 25 meters to come fighting for the character for one minute. During this time the character may speak simple commands to the animals and they will understand and obey. M7 **Mir : Alliance** Same as Raan, except the character may choose to either double the range or duration. T4 **Tah : Pack** Same as Mir, except the Character may choose to either double the range or duration (they can either quadruple one, or double both) an additional time.
+
+@@ 9 titulo
+Aura Whisper
+
+@@ 10 par
+*Your Voice is not a Shout, but a whisper, revealing any and all creatures in your vicinity.* **Whisper Difficulty:** +0, -10 for each word beyond the first. L1S **Laas : Life** Character gains the Unnatural Senses (Creatures, 25) Trait for four rounds. Y4 **Yah : Seek** Same as Laas, except the character may choose to either double the range or duration. N7 **Nir : Hunt** Same as Yah, except the Character may choose to either double the range or duration (they can either quadruple one, or double both) an additional time.
+
+@@ 11 titulo
+Battle Fury
+
+@@ 12 par
+*Your Thu’um enchants your nearby allies’ weapons, allowing them to attack faster.* **Difficulty:** +0, -10 for each word beyond the first. MID **Mid : Loyal** All Allies within 25 meters of the character, and the character themselves, receive a +5 modifier to Combat Style skill tests for four rounds. VUR **Vur : Valor** Same as Mid, except the character may choose to either double the modifier or duration. SH4N **Shaan : Inspire** Same as Vur, except the Character may choose to either double the modifier or duration (they can either quadruple one, or double both) an additional time.

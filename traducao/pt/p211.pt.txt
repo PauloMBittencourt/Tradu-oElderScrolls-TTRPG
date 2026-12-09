@@ -1,0 +1,35 @@
+@@ 1 titulo
+Sopro de Gelo
+
+@@ 2 par
+*Sua respiração é o inverno; seu Thu’um, uma nevasca.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. FO **Fo: Geada** Causa 1d8 de dano de gelo a todos num cone de 10 m; conta como ataque à distância em área para esquiva. KR4 **Krah: Frio** Como Fo, com 2d8. D3N **Diin: Congelar** Como Fo, com 4d8.
+
+@@ 3 titulo
+Forma de Gelo
+
+@@ 4 par
+*Seu Thu’um congela completamente um adversário.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. LIZ **Liz: Gelo** Todos num cone de 20 m são cobertos por gelo fino e testam Força -10 ou ficam Paralisados por 2 rodadas. Conta como ataque à distância em área para esquiva. SLEN **Slen: Carne** Como Liz, mas teste -20; dobre duração, área ou alcance. NUS **Nus: Estátua** Como Slen, mas teste -30; dobre mais uma vez um desses fatores, ou dois deles.
+
+@@ 5 titulo
+Paz de Kyne
+
+@@ 6 par
+*A Voz acalma as feras e dissipa a vontade de lutar ou fugir.* **Dificuldade:** +10, mais -10 por palavra adicional. K1N **Kaan: Kyne** Todos com o traço Bestial a até 50 m ficam calmos e não lutam nem fogem por 5 minutos. DREM **Drem: Paz** Como Kaan, mas dobre duração ou alcance. OV **Ov: Confiança** Como Drem, mas repita a escolha: quadruplicar um ou dobrar ambos.
+
+@@ 7 titulo
+Rajada de Raios
+
+@@ 8 par
+*Seu Thu’um invoca a ira dos céus.* **Ataque; dificuldade:** +10, mais -10 por palavra adicional. Q8 **Qo: Raio** Um alvo a até 30 m sofre 2d4 de dano de choque num local aleatório, ignorando 3 RA/RM. RON1Z **Ronaaz: Flecha** Sofre 3d4, ignorando 5 RA/RM. NOS **Nos: Golpear** Sofre 5d4, ignorando 7 RA/RM.
+
+@@ 9 titulo
+Marcado para Morrer
+
+@@ 10 par
+*Fale, e deixe a Voz anunciar a ruína.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. KR3 **Krii: Matar** Um alvo a até 25 m perde 1 Ponto de Vigor; sua armadura e escudos equipados ganham Danificado (1). LUN **Lun: Sugador** Como Krii, mas perde 2 Pontos de Vigor e sofre Danificado (2). AUS **Aus: Sofrer** Como Krii, mas perde 3 Pontos de Vigor e sofre Danificado (4).
+
+@@ 11 titulo
+Regenerar
+
+@@ 12 par
+*Seu Thu’um renova seu corpo.* **Dificuldade:** -10, mais -10 por palavra adicional. UZNAHG1R **Uznahgaar: Desenfreado** Ganha Regeneração (2) por 5 rodadas. UNAHZ1L **Unahzaal: Interminável** Como Uznahgaar, mas Regeneração (4). L1S **Laas: Vida** Como Uznahgaar, mas Regeneração (6).

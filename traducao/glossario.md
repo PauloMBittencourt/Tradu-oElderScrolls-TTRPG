@@ -35,6 +35,7 @@ Regras:
 | Linguistics | Línguas |
 | Initiative Rating (IR) | Iniciativa (IN) |
 | Size Category | Categoria de Tamanho |
+| Puny / Tiny / Small / Standard / Large / Huge / Enormous (tamanho) | Minúsculo / Muito Pequeno / Pequeno / Padrão / Grande / Enorme / Imenso |
 | Speed | Deslocamento |
 | Carry Rating (CR) | Capacidade de Carga (CC) |
 | Action Points (AP) | Pontos de Ação (PA) |
@@ -118,6 +119,13 @@ Regras:
 
 | Original | Português |
 |---|---|
+| Narrative Time / Structured Time | Tempo Narrativo / Tempo Estruturado |
+| Encounter / Combat Encounter | Encontro / Encontro de Combate |
+| Initiative Roll | Rolagem de Iniciativa |
+| Combat Roll | Rolagem de Combate |
+| Extended Action | Ação Estendida |
+| Coup de Grâce / Precision Strike | Golpe de Misericórdia / Golpe Preciso |
+| Instant / Bolt (atributos de feitiço) | Instantâneo / Projétil |
 | Round / Turn | Rodada / Turno |
 | Surprise | Surpresa |
 | Primary / Secondary Action | Ação Principal / Secundária |
@@ -157,6 +165,7 @@ Regras:
 | Burning (X) | Em Chamas (X) |
 | Chameleon (X) | Camaleão (X) |
 | Crippled Body Part | Membro Aleijado |
+| Maimed | Mutilado |
 | Dazed | Zonzo |
 | Deafened | Surdo |
 | Entangled | Enredado |
@@ -357,3 +366,47 @@ Regras:
 | Skeletal / Summoned / Thick Skull / Telekinesis / Terrifying / Undead / Undying / Unnatural Senses | Esquelético / Invocado / Crânio Espesso / Telecinese / Aterrorizante / Morto-Vivo / Imorredouro / Sentidos Sobrenaturais |
 | Proven / Primitive / Magic (weapon qualities) | Confiável / Primitiva / Mágica |
 | Reflect / Chameleon Skin / Empowered by Starlight | Refletir / Pele de Camaleão / Fortalecido pela Luz das Estrelas |
+
+## Mecânicas Avançadas (Cap. 5)
+
+| Original | Português |
+|---|---|
+| Movement Budget / Difficult Terrain | Limite de Movimento / Terreno Difícil |
+| Fear Test / Panic Test / Horror Test | Teste de Medo / de Pânico / de Horror |
+| Diseased / Social Stigma / Maimed | Doente / Estigma Social / Mutilado |
+| Lycanthropy / Beast Form / Bestial Instinct | Licantropia / Forma Bestial / Instinto Bestial |
+| Werewolf / Wereboar / Werebear | Lobisomem / Javali-Homem / Urso-Homem |
+| Sufficient Feeding / Black Soul | Alimentação Suficiente / Alma Negra |
+| Bone Break Fever / Blood Lung / Black Heart Blight | Febre Quebra-Ossos / Pulmão Sangrento / Praga do Coração Negro |
+| Chills / Collywobbles / Dampworm / The Droops | Calafrios / Tremedeira / Verme Úmido / Fraqueza Muscular |
+| Frostlimb / Greenspore / Helljoint / The Rattles | Membros Gélidos / Esporos Verdes / Articulações Infernais / Tremores |
+| Red Fever / Rockjoint / Rust Chancre / Shakes | Febre Vermelha / Articulações Pétreas / Úlcera Ferruginosa / Tremedeira Leve |
+| Swamp Fever / Tunnel Cough / Witbane / Yellow Tick | Febre do Pântano / Tosse dos Túneis / Perda de Raciocínio / Carrapato Amarelo |
+| Astral Vapors / Ash Woe Blight / Ash Chancre | Vapores Astrais / Praga da Aflição das Cinzas / Úlcera das Cinzas |
+| Black-Heart Blight / Chanthrax Blight | Praga do Coração Negro / Praga de Chanthrax |
+| Fr. / Sol (em tabela da p122) | Fraqueza / Marcado pelo Sol |
+
+## Magia (Cap. 6)
+
+| Original | Português |
+|---|---|
+| School of Magic / Spell Strength / Spell Attribute | Escola de Magia / Força do Feitiço / Atributo do Feitiço |
+| Spellcasting / Enchanting / Alchemy / Ritual Magic | Conjuração de Feitiços / Encantamento / Alquimia / Magia Ritual |
+| Conventional / Unconventional Spell | Feitiço Convencional / Não Convencional |
+| Spell Restraint / Overload / Upkeep / Reinforce / Mindlock | Contenção de Feitiço / Sobrecarga / Manutenção / Reforçar / Elo Mental |
+| Armor / Burden / Feather / Jump / Levitate / Lock | Armadura / Fardo / Pluma / Salto / Levitar / Trancar |
+| Magic Armor / Magic Shield / Open / Repair / Shield | Armadura Mágica / Escudo Mágico / Abrir / Reparar / Escudo |
+| Slowfall / Water Breathing / Water Walking / Ward | Queda Lenta / Respirar na Água / Andar sobre a Água / Proteção |
+| Conjure [Armor] / Conjure [Weapon] / Sunder Binding | Conjurar [Armadura] / Conjurar [Arma] / Romper Vínculo |
+| Summon Construct / Summon Daedra | Invocar Construto / Invocar Daedra |
+| [Spell Str] (em tabelas estreitas) | [Força] (Força do Feitiço) |
+| Chain Lightning / Drain Magicka / Sunbeam | Relâmpago em Cadeia / Drenar Magicka / Raio Solar |
+| [Type] Ball / Bite / Bolt / Cloak / Cone / Rune / Storm | Bola / Mordida / Projétil / Manto / Cone / Runa / Tempestade de [Tipo] |
+| Blind / Calm / Frenzy / Sanctuary / Silence | Cegar / Acalmar / Frenesi / Santuário / Silêncio |
+| Recall / Soul Trap / Spell Absorption / Telekinesis | Retorno / Aprisionar Alma / Absorção de Feitiço / Telecinese |
+| Reanimation / Summon Ghost / Summon Wraith | Reanimação / Invocar Fantasma / Invocar Aparição |
+| Heal Ally / Replenish / Turn Undead | Curar Aliado / Reabastecer / Expulsar Mortos-Vivos |
+| Effect / Form / Spell Part / Parent Spell | Efeito / Forma / Parte do Feitiço / Feitiço Principal |
+| Backfire / Binding Strength / Soul Energy Pool | Reação Adversa / Força do Vínculo / Reserva de Energia da Alma |
+| Enchantment Level / Cast / Strike / Constant Enchantment | Nível de Encantamento (NE) / Encantamento de Conjuração / de Golpe / Constante |
+| Manifold Enchanter / Spell Scroll | Encantador Múltiplo / Pergaminho de Feitiço |

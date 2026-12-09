@@ -1,0 +1,29 @@
+@@ 1 par
+**Shadow Weapon** *The character bends the shadows to their will, forming a fearsome dark weapon.* **Cost:** 100 XP **Difficulty:** -10 - (5 * X) **Secondary Action Effect:** Character chooses a duration X. Summons a weapon with the type of the caster’s choice, using the Penumbric weapon material specified below to complete the profile. If the weapon leaves the character’s reach, it vanishes. The weapon may be dismissed by the character at will. The item persists for X minutes, or until the character who summoned it is killed. Weapons summoned using this power always count as being part of the character’s combat style.
+
+@@ 2 par
+The penumbric weapon material has a +3 Material Bonus. When resolving Slashing, Splitting, or Crushing with a penumbric weapon the CR of the power is used instead of the character’s Str bonus. The bonus damage granted from these weapon qualities and from the material bonus is resolved as Shadow damage.
+
+@@ 3 par
+**Summon Shadow Horror** *The character brings forth a creature that lives in the shadows, born from the myriad forces that shape them.* **Cost:** 75 XP **Difficulty:** +0 **Primary Action Effect:** A Shadow Horror (page 238) appears within five meters of the caster with the Summoned trait. It must obey the commands of the character while it is in this plane. The creature persists for 1 minute, or until the character who summoned it dies, and then vanishes.
+
+@@ 4 par
+The Shadow Horror immediately makes an Opposed Willpower test with the caster. If the caster wins the test, the Shadow Horror has the Bound trait. If the Shadow Horror wins the test, they are not Bound to the caster. During the Opposed Willpower test, the caster gains a 5*CR bonus to the roll. Keeping the Shadow Horror in line imposes Mindlock (3).
+
+@@ 5 par
+Alternatively, the character can choose to simply unleash the Shadow Horror. In this case, it does not obey the character’s commands and is hostile to all characters.
+
+@@ 6 par
+**Twist Fortune** *The character turns the shadows against their target, and they work subtly to foil their every action.* **Cost:** 50 XP **Difficulty:** +10 **Secondary Action Effect:** The character chooses a single target within (20 times CR) meters. If the target fails the opposed test, they are plagued by misfortune for CR rounds: constantly tripping over themselves, and generally fumbling in everything they do. The exact effects are left to the GM.
+
+@@ 7 titulo
+Congruence Rituals
+
+@@ 8 par
+A character can only use Congruence Rituals that they have learned. Any character with a Convergence Rating of one or higher can learn rituals by spending XP. While Congruence Rituals may be magic, they do not count as rituals for the purposes of other effects.
+
+@@ 9 par
+Each ritual has a Default Difficulty associated with it. This bonus/penalty is used on top of the character’s bonus when committing CR.
+
+@@ 10 par
+**Bind Shadow Weapon (30 Minutes)** *The character bends the shadows to their will, transforming a weapon into a fearsome dark implement and binding it to their shadows.* **Cost:** 75 XP **Difficulty:** -30 **Effect:** The character binds a physical weapon to their shadow. They target a specific physical (not summoned) weapon and either themself or a willing creature, binding the weapon to the target character. When the ritual is completed, the physical form of the weapon slips into the target character’s shadow, no longer existing in its physical form. The target character can now summon and unsummon this weapon as a Free Action at will. While summoned, the weapon has the same profile it had before it was bound to the character including any modifications and enchantments; however, damage from weapon qualities and the material bonus is applied as Shadow damage. A character cannot have more than one weapon bound to them in this way. If the target character already has a weapon bound to them, then that weapon ceases to exist and is replaced by the new weapon from this ritual.

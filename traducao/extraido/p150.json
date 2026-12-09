@@ -1,0 +1,630 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    65.93599700927734,
+    117.49040222167969,
+    84.2239990234375
+   ]
+  ],
+  "en": "Rite of Sight",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    82.91300201416016,
+    299.33563232421875,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.181884765625,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.30535888671875,
+    122.89399719238281
+   ],
+   [
+    36.222198486328125,
+    121.91300201416016,
+    301.23333740234375,
+    135.8939971923828
+   ],
+   [
+    34.95830154418945,
+    134.91299438476562,
+    299.2607727050781,
+    148.8939971923828
+   ],
+   [
+    36.277198791503906,
+    147.91299438476562,
+    299.59515380859375,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    299.397216796875,
+    174.8939971923828
+   ],
+   [
+    36.222198486328125,
+    173.91299438476562,
+    299.18817138671875,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    301.52069091796875,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.05548095703125,
+    213.8939971923828
+   ],
+   [
+    36.0077018737793,
+    212.91299438476562,
+    105.06460571289062,
+    226.8939971923828
+   ]
+  ],
+  "en": "Allows a character to cast their vision great distances, even across time. Requires the use of either a Scrying Stone (exceedingly rare artifacts), or a live animal/person to sacrifice. Knowledge of this ritual is uncommon outside advanced students of Mysticism. This ritual can only be performed at night and requires the stone be exposed to moonlight. The character must perform a set of incantations beginning ten minutes prior to midnight, which requires a Mysticism skill test with a -10 penalty. During this time the character must mentally focus on the person, place, event, or thing they wish to scry. Characters can only scry things within Mundus.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    238.91299438476562,
+    301.5190734863281,
+    252.8939971923828
+   ],
+   [
+    36.24420166015625,
+    251.91299438476562,
+    299.19708251953125,
+    265.8940124511719
+   ],
+   [
+    36.117698669433594,
+    264.9129943847656,
+    299.6004943847656,
+    278.8940124511719
+   ],
+   [
+    36.222198486328125,
+    277.9129943847656,
+    299.70648193359375,
+    291.8940124511719
+   ],
+   [
+    36.24420166015625,
+    290.9129943847656,
+    301.3187561035156,
+    304.8940124511719
+   ],
+   [
+    35.899898529052734,
+    303.9129943847656,
+    299.2033386230469,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    299.1353454589844,
+    330.8940124511719
+   ],
+   [
+    35.832801818847656,
+    329.9129943847656,
+    299.7997741699219,
+    343.8940124511719
+   ],
+   [
+    36.222198486328125,
+    342.9129943847656,
+    299.6350402832031,
+    356.8940124511719
+   ],
+   [
+    36.24420166015625,
+    355.9129943847656,
+    299.1540222167969,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    301.53338623046875,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    223.119873046875,
+    395.8940124511719
+   ]
+  ],
+  "en": "Alternatively, the character can do away with a Scyring Stone, instead killing a live animal or person and reading their entrails just before midnight under the light of the moon. This still requires the Mysticism test, but it is at an additional -20 penalty if the victim has a White soul (animals, beasts, and so forth). Either way, on success when the clock strikes midnight the character begins to receive visions of the desired target. These visions appear either in the stone, or mentally as the character reads the entrails of their victim. The nature of the visions is left to the GM. They can be visions of the past, present, or future of the target. The more degrees of success achieved on the test, the more information the character receives.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    403.9360046386719,
+    203.11279296875,
+    422.2239990234375
+   ]
+  ],
+  "en": "Rite of Textual Inscription",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    420.9129943847656,
+    299.95904541015625,
+    434.8940124511719
+   ],
+   [
+    36.0077018737793,
+    433.9129943847656,
+    299.26434326171875,
+    447.8940124511719
+   ],
+   [
+    35.925201416015625,
+    446.9129943847656,
+    299.7930908203125,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    298.35101318359375,
+    473.8940124511719
+   ]
+  ],
+  "en": "Allows a character to imbue a text with magic runes that trigger when the text is read. First employed frequently by the Direnni Hegemony to protect their writings, this technique is used by a number of mages to keep their secrets safe from prying eyes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    485.9129943847656,
+    299.19134521484375,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    299.14202880859375,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.6633605957031,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    299.6402587890625,
+    538.8939819335938
+   ],
+   [
+    36.18920135498047,
+    537.9130249023438,
+    299.1986083984375,
+    551.8939819335938
+   ],
+   [
+    36.466400146484375,
+    550.9130249023438,
+    299.62567138671875,
+    564.8939819335938
+   ],
+   [
+    36.277198791503906,
+    563.9130249023438,
+    299.5511474609375,
+    577.8939819335938
+   ],
+   [
+    36.277198791503906,
+    576.9130249023438,
+    301.4100646972656,
+    590.8939819335938
+   ],
+   [
+    36.0901985168457,
+    589.9130249023438,
+    299.2830505371094,
+    603.8939819335938
+   ],
+   [
+    36.18920135498047,
+    602.9130249023438,
+    299.30914306640625,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.33526611328125,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    299.2945861816406,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    196.99929809570312,
+    655.8939819335938
+   ]
+  ],
+  "en": "This ritual requires several hours of inscription, in which runes are written on a number of pages in a precise order to achieve the desired effect. The character creates a single magic component as if they were creating a non-standard spell, except they must use the Touch form when doing so. Once the cost, effects, and difficulty of the spell have been calculated the character must make a test with the appropriate skill for the chosen school of magic at the level of the spell plus an additional -10 penalty. On success, the spell is bound to the text. The next person unfortunate enough to read the book without being informed of how to avoid the trap will trigger it, and the magic will automatically cast from the book onto them: it may not be evaded or otherwise defended against.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    65.93599700927734,
+    418.970458984375,
+    84.2239990234375
+   ]
+  ],
+  "en": "Rite of Undeath",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    82.91300201416016,
+    580.6510009765625,
+    96.89399719238281
+   ],
+   [
+    314.5072021484375,
+    95.91300201416016,
+    579.0758666992188,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    578.6614379882812,
+    122.89399719238281
+   ],
+   [
+    314.85040283203125,
+    121.91300201416016,
+    578.2823486328125,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    577.9561157226562,
+    148.8939971923828
+   ],
+   [
+    315.25628662109375,
+    147.91299438476562,
+    395.7323303222656,
+    161.8939971923828
+   ]
+  ],
+  "en": "This ritual requires corpses, either skeletons or fresh corpses. A corpse cannot be used if it was buried using the proper burial rites of Arkay (a common practice used to ward against Necromancy in some regions). This ritual is fairly common amongst Necromancers, but widely forbidden by the various peoples of Tamriel.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    173.91299438476562,
+    579.0389404296875,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.4658203125,
+    200.8939971923828
+   ],
+   [
+    315.4554138183594,
+    199.91299438476562,
+    578.18359375,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.3646850585938,
+    226.8939971923828
+   ],
+   [
+    315.4554138183594,
+    225.91299438476562,
+    578.4566650390625,
+    239.8939971923828
+   ],
+   [
+    315.4664001464844,
+    238.91299438476562,
+    578.7526245117188,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    578.324951171875,
+    265.8940124511719
+   ],
+   [
+    315.4664001464844,
+    264.9129943847656,
+    578.2431640625,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    578.4622802734375,
+    291.8940124511719
+   ],
+   [
+    315.189208984375,
+    290.9129943847656,
+    492.9030456542969,
+    304.8940124511719
+   ]
+  ],
+  "en": "An undead creature raised using these Rites exists permanently in Mundus until destroyed or otherwise vanquished. When created, the necromancer must issue a single, simple order to the undead. These are its Binding Words, and the undead is considered to the bound to this task to the exception of all others. The necromancer can make a +20 Necromancy test as a Secondary Action to command their undead with a new order, which the undead will attempt to fulfill before resuming the duties of their Binding Words. An undead creature created using these rituals counts as a Henchman.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    316.9129943847656,
+    580.450927734375,
+    330.8940124511719
+   ],
+   [
+    314.9031982421875,
+    329.9129943847656,
+    578.1082763671875,
+    343.8940124511719
+   ],
+   [
+    315.24530029296875,
+    342.9129943847656,
+    578.1829833984375,
+    356.8940124511719
+   ],
+   [
+    315.2221984863281,
+    355.9129943847656,
+    578.3430786132812,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    578.3618774414062,
+    382.8940124511719
+   ],
+   [
+    315.24420166015625,
+    381.9129943847656,
+    578.7877807617188,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    388.22808837890625,
+    408.8940124511719
+   ]
+  ],
+  "en": "The profane rituals of animating the dead are detailed here. Different undead creatures require different components and levels of expertise. Each of these creatures is considered a separate ritual for the purposes of learning the rituals. All of these rituals are a +20 Necromancy (Intelligence) test that, if failed, raises the undead as uncontrolled revenants who immediately attack the necromancer.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    420.9129943847656,
+    578.3939819335938,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    578.568115234375,
+    447.8940124511719
+   ],
+   [
+    315.4664001464844,
+    446.9129943847656,
+    445.65142822265625,
+    460.8940124511719
+   ]
+  ],
+  "en": "A Necromancer can repair any of their undead to full HP with a simple 30 minute ritual using supplies worth a number of drakes equal to the HP healed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.04620361328125,
+    473.1109924316406,
+    368.4291687011719,
+    486.3219909667969
+   ],
+   [
+    314.9031982421875,
+    485.9129943847656,
+    578.435791015625,
+    499.8940124511719
+   ],
+   [
+    315.189208984375,
+    498.9129943847656,
+    578.2129516601562,
+    512.8939819335938
+   ],
+   [
+    315.4554138183594,
+    511.9129943847656,
+    578.0658569335938,
+    525.8939819335938
+   ],
+   [
+    315.2771911621094,
+    524.9130249023438,
+    578.4620971679688,
+    538.8939819335938
+   ],
+   [
+    315.4664001464844,
+    537.9130249023438,
+    578.1822509765625,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.3551635742188,
+    564.8939819335938
+   ],
+   [
+    315.2221984863281,
+    563.9130249023438,
+    475.7342834472656,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Bonewalker** Bonewalkers require 100 Magicka to raise, and require 30 minutes of ritual time. A bonewalker requires a fresh humanoid corpse, and an additional humanoid skeleton. The skeleton’s bones must be broken and embedded into the bonewalker in a process that takes 4 hours, and the body must be washed in sacred oils and ointments, which takes about an hour and requires supplies that cost 100 drakes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    589.9130249023438,
+    580.638671875,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    579.0668334960938,
+    616.8939819335938
+   ],
+   [
+    314.9031982421875,
+    615.9130249023438,
+    578.2333984375,
+    629.8939819335938
+   ],
+   [
+    315.2771911621094,
+    628.9130249023438,
+    578.448486328125,
+    642.8939819335938
+   ],
+   [
+    315.2221984863281,
+    641.9130249023438,
+    578.3780517578125,
+    655.8939819335938
+   ],
+   [
+    314.9142150878906,
+    654.9130249023438,
+    550.1460571289062,
+    668.8939819335938
+   ]
+  ],
+  "en": "A bonewalker must be imbued with the sorceries it can cast, and as a result must be charged with Paralzying magics. A Bonewalker requires a Spell Level 5 or higher Paralyze spell to be cast upon it before it is reanimated, at the end of the raising ritual. If a Paralyze spell is not cast upon it, it cannot use it’s Paralyzing Touch ability, nor can it use its Drain ability.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ }
+]

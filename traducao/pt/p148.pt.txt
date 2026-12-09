@@ -1,0 +1,47 @@
+@@ 1 titulo
+Rito da Conjuração
+
+@@ 2 par
+Este rito cria um círculo mágico capaz de prender um ser Daédrico à mercê do conjurador. O círculo exige incenso místico, velas e tintas no valor de 1.000 drakes e 5 horas de trabalho. Criá-lo corretamente requer um teste de Saber com −30, limitado por Conjuração, rolado em segredo pelo Mestre. Antes de prosseguir, o personagem pode testar Observar, limitado por Saber, para descobrir se o círculo está perfeito. Um círculo imperfeito deve ser refeito desde o início, com novos materiais e teste.
+
+@@ 3 par
+Depois, o personagem pode invocar um Daedra no círculo normalmente com o feitiço Invocação. Conjurador e Daedra fazem um teste estendido e resistido de Vontade durante 1 minuto. O Daedra não pode sair do círculo nem afetar o mundo além dele. Se o conjurador alcançar 10 GS antes do Daedra, ele fica Vinculado a Mundus e à vontade do conjurador. Funciona como um Daedra invocado comum, inclusive com Elo Mental, mas não custa PM para permanecer em Mundus, perde o Traço Invocado e deixa o corpo para trás se morrer. Se o Daedra vencer, o conjurador pode tentar novamente, pagando a magicka necessária para mantê-lo por mais 1 minuto.
+
+@@ 4 par
+Se o círculo for imperfeito, o Daedra surge desvinculado, não pode ser subjugado e fica livre para cruzar a borda e matar o conjurador e todos por perto.
+
+@@ 5 par
+O conjurador também pode criar uma arma Daédrica vinculada em vez de uma criatura. Crie o círculo, coloque nele um item de ébano, faça o teste de Conjuração e gaste um coração de Daedra ou uma gema da alma com a alma de um Daedra.
+
+@@ 6 par
+Em caso de sucesso, o item de ébano vira um item Daédrico do mesmo tipo. Se a energia da alma ou do coração do Daedra for até 500, a arma tem qualidade Inferior; de 501 a 1.000, Padrão; de 1.001 a 1.500, Superior.
+
+@@ 7 titulo
+Rito da Criação de Carne
+
+@@ 8 par
+Magos poderosos, muitas vezes necromantes, conhecem o ritual que transforma carne e essência de Daedra num Atronach de Carne vinculado à sua vontade.
+
+@@ 9 par
+O rito exige 6 horas para preencher corretamente um círculo com Medula Óssea, Membrana Dérmica, Essência da Respiração e Licor de Sangue. Esses ingredientes especiais raramente são vendidos e precisam ser encontrados. Podem ser extraídos de Daedra mortos com um teste de Alquimia com −20, limitado por Saber; um Daedra geralmente fornece apenas um deles.
+
+@@ 10 par
+Com os ingredientes no círculo e as 6 horas concluídas, faça um teste de Conjuração ou Necromancia com +0. Em caso de sucesso, o Atronach de Carne se ergue com o Traço Vinculado. Ele surge desarmado; será preciso equipá-lo. O Mestre decide como obter ou criar suas armas, por exemplo contratando um ferreiro.
+
+@@ 11 par
+Para criar um Atronach de Carne Colossal, use duas unidades de cada ingrediente; o restante do rito é igual.
+
+@@ 12 titulo
+Rito do Foco
+
+@@ 13 par
+Transforma uma arma em um “foco” mágico para canalizar magicka. Exige 1 hora de preparo, um ritual de 5 minutos e um teste de Encantamento com +0. O personagem também paga 200 magicka de qualquer fonte, pelas regras de conjuração ritual. Em caso de sucesso, a arma recebe a qualidade Foco.
+
+@@ 14 titulo
+Rito da Inscrição Morfolítica
+
+@@ 15 par
+Permite criar uma Pedra de Sigilo. Exige um morfolito Daédrico raro, uma variedade de gema da alma encontrada apenas em Oblivion. O ritual é conhecido só pelos mestres mais experientes de Conjuração e Misticismo. Primeiro, prepare uma câmara protegida da luz do dia e de interrupções, com teto e paredes de pedra branca e piso de ladrilhos negros. Purifique ritualmente todas as superfícies com uma solução de sais do vazio (ingrediente alquímico caro [Misticismo]).
+
+@@ 16 par
+Coloque uma mesa quadrada no centro da câmara com um recipiente para o morfolito. Prepare quatro incensários com incenso de gorvix (ingrediente alquímico caro [Misticismo]) e harrada (ingrediente alquímico caro [Conjuração]).

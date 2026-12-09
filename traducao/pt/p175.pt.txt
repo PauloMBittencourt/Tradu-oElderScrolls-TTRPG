@@ -1,0 +1,296 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Dano**
+
+@@ 3 celula
+**Mãos**
+
+@@ 4 celula
+**Alcance**
+
+@@ 5 celula
+**Qualidades**
+
+@@ 6 celula
+**ENC**
+
+@@ 7 celula
+**Preço**
+
+@@ 8 celula
+Arbalesta
+
+@@ 9 celula
+1d12
+
+@@ 10 celula
+2 mãos
+
+@@ 11 celula
+Complexa, Recarga (4, min 1), Esmagamento (6)
+
+@@ 12 celula
+Besta
+
+@@ 13 celula
+1d10
+
+@@ 14 celula
+2 mãos
+
+@@ 15 celula
+Complexa, Recarga (2, min 1), Esmagamento (4)
+
+@@ 16 celula
+Arco Longo
+
+@@ 17 celula
+1d8
+
+@@ 18 celula
+2 mãos
+
+@@ 19 celula
+Recarga (2), Desajeitada
+
+@@ 20 celula
+Arco Curto
+
+@@ 21 celula
+1d6
+
+@@ 22 celula
+2 mãos
+
+@@ 23 celula
+Recarga (1)
+
+@@ 24 celula
+Estrela/Dardo de Arremesso
+
+@@ 25 celula
+1d4
+
+@@ 26 celula
+1 mão
+
+@@ 27 celula
+Arremesso, Pequena
+
+@@ 28 celula
+**Nome**
+
+@@ 29 celula
+**Alcance Mod**
+
+@@ 30 celula
+**NE**
+
+@@ 31 celula
+**ENC**
+
+@@ 32 celula
+**Mod. Preço**
+
+@@ 33 celula
+Madeira
+
+@@ 34 celula
+1,0 × P
+
+@@ 35 celula
+Osso Moldado
+
+@@ 36 celula
++5 m todos alc.
+
+@@ 37 celula
+1,5 × P
+
+@@ 38 celula
+Quitina
+
+@@ 39 celula
++5 m todos alc.
+
+@@ 40 celula
+1,25 × P
+
+@@ 41 celula
+Dwemer
+
+@@ 42 celula
++5 m todos alc.
+
+@@ 43 celula
+6,0 × P
+
+@@ 44 celula
+Oricalco
+
+@@ 45 celula
++5 m todos alc.
+
+@@ 46 celula
+4,0 × P
+
+@@ 47 celula
+Pedra da Lua
+
+@@ 48 celula
++10 m todos alc.
+
+@@ 49 celula
+5,0 × P
+
+@@ 50 celula
+Daédrico
+
+@@ 51 celula
++15 m all ranges
+
+@@ 52 celula
+15,0 × P
+
+@@ 53 celula
+Ébano
+
+@@ 54 celula
++15 m all ranges
+
+@@ 55 celula
+10,0 × P
+
+@@ 56 celula
+Malaquita
+
+@@ 57 celula
++15 m all ranges
+
+@@ 58 celula
+7,0 × P
+
+@@ 59 celula
+Osso de Dragão
+
+@@ 60 celula
++20 m todos alc.
+
+@@ 61 celula
+30,0 × P
+
+@@ 62 celula
+**Nome**
+
+@@ 63 celula
+**Mod. Dano**
+
+@@ 64 celula
+**Qualidades**
+
+@@ 65 celula
+**NE**
+
+@@ 66 celula
+**10 disparos**
+
+@@ 67 celula
+Quitina
+
+@@ 68 celula
+Ferro
+
+@@ 69 celula
+Prata
+
+@@ 70 celula
+Prateada
+
+@@ 71 celula
+Aço
+
+@@ 72 celula
+Dwemer
+
+@@ 73 celula
+Mágica
+
+@@ 74 celula
+Pedra da Lua
+
+@@ 75 celula
+Mágica
+
+@@ 76 celula
+Oricalco
+
+@@ 77 celula
+Adamantino
+
+@@ 78 celula
+Malaquita
+
+@@ 79 celula
+Mágica
+
+@@ 80 celula
+Stalhrim
+
+@@ 81 celula
+Mágica
+
+@@ 82 celula
+Daédrico
+
+@@ 83 celula
+Mágica
+
+@@ 84 celula
+Ébano
+
+@@ 85 celula
+Mágica
+
+@@ 86 celula
+Osso de Dragão
+
+@@ 87 celula
+Mágica
+
+@@ 88 centro
+**Armas à Distância**
+
+@@ 89 centro
+**Materiais de Armas à Distância**
+
+@@ 90 centro
+**Materiais de Munição**
+
+@@ 91 centro
+**Preço por**
+
+@@ 92 par
+**Qualidades Especiais de Armas à Distância:** Qualidades adicionais para aprimorar armas, geralmente oferecidas apenas por artesãos habilidosos.
+
+@@ 93 item
+**Foco de Feitiço (100 drakes):** Recebe Foco.
+
+@@ 94 par
+**Armas de Arremesso:** Para determinar o material, armas à distância com a qualidade Arremesso contam como armas corpo a corpo.
+
+@@ 95 par
+**Munição:** A maioria das armas à distância usa flechas (arcos) ou virotes (bestas). O material da munição altera o dano do disparo, pode conferir qualidades ao ataque e determina o NE da munição. O preço é por 10 disparos; cada disparo tem ENC 0 (dez têm ENC 1).
+
+@@ 96 par
+**Virotes não têm regras próprias; elas já estão no perfil das bestas acima.** Flechas têm dois tipos, conforme o modo de causar dano, sem diferença de preço:
+
+@@ 97 par
+**Tipos de Flecha**
+
+@@ 98 item
+**Flechas Cortantes:** O disparo recebe Cortante e usa normalmente o Bônus de Força de quem atira.
+
+@@ 99 item
+**Flechas Fendentes:** O disparo recebe Fendente e usa normalmente o Bônus de Força de quem atira.

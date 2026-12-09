@@ -1,0 +1,544 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    65.93599700927734,
+    143.0084228515625,
+    84.2239990234375
+   ]
+  ],
+  "en": "Creating Potions",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.6889343261719,
+    96.89399719238281
+   ],
+   [
+    36.45539855957031,
+    95.91300201416016,
+    299.4203186035156,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    162.00579833984375,
+    122.89399719238281
+   ]
+  ],
+  "en": "This section contains the rules for creating potions. Alchemy can only be performed if one has an Alchemy Lab, which can be found in Tools (page 181).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    135.11099243164062,
+    82.04490661621094,
+    148.32200622558594
+   ],
+   [
+    35.74039840698242,
+    147.91299438476562,
+    299.2877502441406,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    299.3385925292969,
+    174.8939971923828
+   ],
+   [
+    36.25630187988281,
+    173.91299438476562,
+    299.4689025878906,
+    187.8939971923828
+   ],
+   [
+    36.0077018737793,
+    186.91299438476562,
+    255.04733276367188,
+    200.8939971923828
+   ]
+  ],
+  "en": "**The Basics** Unlike spells, potions do not have forms. Creating a potion is simply a matter of choosing the desired effects, setting the parameters of that effect to determine a final cost, and then writing down the effects of the potion for reference.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    213.11099243164062,
+    126.48382568359375,
+    226.32200622558594
+   ],
+   [
+    36.11220169067383,
+    225.91299438476562,
+    299.5708312988281,
+    239.8939971923828
+   ],
+   [
+    36.45539855957031,
+    238.91299438476562,
+    299.28326416015625,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.1810607910156,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    166.16517639160156,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Multi Effect Potions** Characters can create potions that impart multiple effects when consumed. Creating these sorts of potions can prove more difficult for the character but is not much more complicated than creating a normal potion.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0098991394043,
+    291.1109924316406,
+    108.70891571044922,
+    304.3219909667969
+   ],
+   [
+    35.507198333740234,
+    303.9129943847656,
+    299.2767639160156,
+    317.8940124511719
+   ],
+   [
+    36.25630187988281,
+    316.9129943847656,
+    299.1131896972656,
+    330.8940124511719
+   ],
+   [
+    36.45539855957031,
+    329.9129943847656,
+    258.104248046875,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Learning Effects** A character can use any effect from any school when creating potions, but attempting to use effects of a higher level than the character’s rank in the Alchemy skill can be difficult.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.024200439453125,
+    356.1109924316406,
+    124.22111511230469,
+    369.3219909667969
+   ],
+   [
+    35.507198333740234,
+    368.9129943847656,
+    271.78497314453125,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Reference Materials** A complete list of effects can be found in the Appendix.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    440.3380432128906,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 1: Choose Ingredients",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    69.91300201416016,
+    580.4322509765625,
+    83.89399719238281
+   ],
+   [
+    314.89990234375,
+    82.91300201416016,
+    578.1705322265625,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    578.031982421875,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    577.5243530273438,
+    122.89399719238281
+   ]
+  ],
+  "en": "First, decide on which ingredients you will use for the potion. Each ingredient included allows for a single effect to be added to the potion, and no more than three ingredients (and thus three effects, **which must be unique**) can be used in a single potion.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    134.39199829101562,
+    526.197998046875,
+    148.38400268554688
+   ]
+  ],
+  "en": "Step 2: Pick Effects & Determine Parameters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    147.91299438476562,
+    559.5468139648438,
+    161.8939971923828
+   ],
+   [
+    315.25628662109375,
+    160.91299438476562,
+    569.4962768554688,
+    174.8939971923828
+   ],
+   [
+    315.3222961425781,
+    174.11099243164062,
+    464.0203552246094,
+    187.32200622558594
+   ]
+  ],
+  "en": "Next, pick the effect(s) (maximum 3) that the potion will produce, and decide on their parameters. **Only effects with the potion attribute may be used.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    199.91299438476562,
+    578.1453857421875,
+    213.8939971923828
+   ],
+   [
+    315.54339599609375,
+    212.91299438476562,
+    578.4317626953125,
+    226.8939971923828
+   ],
+   [
+    315.25628662109375,
+    225.91299438476562,
+    578.4300537109375,
+    239.8939971923828
+   ],
+   [
+    315.2991943359375,
+    238.91299438476562,
+    578.5052490234375,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    580.4400024414062,
+    265.8940124511719
+   ],
+   [
+    313.95831298828125,
+    264.9129943847656,
+    578.16748046875,
+    278.8940124511719
+   ],
+   [
+    315.4554138183594,
+    277.9129943847656,
+    393.3904113769531,
+    291.8940124511719
+   ]
+  ],
+  "en": "The school(s) from which effects are chosen are limited to the school and number of ingredients used in the potion (for example, one destruction and one alteration ingredient would allow for one destruction and one alteration effect). Each effect has an associated value, called spell level, that determines its strength. The chosen spell level may not be higher than the depth of the chosen ingredient.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    303.3919982910156,
+    453.6472473144531,
+    317.3840026855469
+   ]
+  ],
+  "en": "Step 3: Determine Spell Cost",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    316.9129943847656,
+    577.9892578125,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.1290893554688,
+    343.8940124511719
+   ],
+   [
+    315.4554138183594,
+    342.9129943847656,
+    578.6085815429688,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.6410522460938,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    434.0893249511719,
+    382.8940124511719
+   ]
+  ],
+  "en": "Next, simply “plug in” your chosen spell level values to the effect cost formula provided for your chosen effect(s). If the cost of an effect is higher than the strength of the corresponding ingredient, then you must reduce the spell level of that effect or use a stronger ingredient.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    394.3919982910156,
+    414.8032531738281,
+    408.3840026855469
+   ]
+  ],
+  "en": "Step 4: Create Potion",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    407.9129943847656,
+    580.456298828125,
+    421.8940124511719
+   ],
+   [
+    314.2508850097656,
+    421.1109924316406,
+    577.9547729492188,
+    434.3219909667969
+   ],
+   [
+    315.33331298828125,
+    434.1109924316406,
+    578.0794067382812,
+    447.3219909667969
+   ],
+   [
+    315.3761901855469,
+    447.1109924316406,
+    578.0029907226562,
+    460.3219909667969
+   ],
+   [
+    315.0846862792969,
+    459.9129943847656,
+    578.8248901367188,
+    473.8940124511719
+   ],
+   [
+    315.4664001464844,
+    472.9129943847656,
+    578.3336181640625,
+    486.8940124511719
+   ],
+   [
+    315.2221984863281,
+    485.9129943847656,
+    577.4737548828125,
+    499.8940124511719
+   ]
+  ],
+  "en": "To create a potion a character must pass an Alchemy skill test. **This test suffers a -10 penalty for each level by which the potion’s highest spell level effect exceeds the Alchemy skill rank of the character and an additional -10 for potions with more than one effect.** Creating a potion takes a number of hours equal to the total of the spell levels of its effects, and requires a set of alchemical tools. Ingredients are lost on failure.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.2056884765625,
+    512.8300170898438,
+    402.89471435546875,
+    525.5399780273438
+   ],
+   [
+    332.9725036621094,
+    525.8300170898438,
+    554.45263671875,
+    538.5399780273438
+   ],
+   [
+    333.2760925292969,
+    538.8300170898438,
+    556.723388671875,
+    551.5399780273438
+   ],
+   [
+    333.2760925292969,
+    551.8300170898438,
+    546.5140380859375,
+    564.5399780273438
+   ],
+   [
+    333.14190673828125,
+    564.8300170898438,
+    549.929931640625,
+    577.5399780273438
+   ],
+   [
+    333.13970947265625,
+    577.8300170898438,
+    553.7587890625,
+    590.5399780273438
+   ],
+   [
+    332.4786071777344,
+    590.8300170898438,
+    384.8686218261719,
+    603.5399780273438
+   ]
+  ],
+  "en": "**Important Note:** It’s easy to miss, but calculating penalties for an Alchemy test is distinct from that of a Spellcasting test. Here, there is no concept of a Spellcasting Level; so, for example, a Novice (0) level alchemist attempting to create a potion with a level 1 spell effect will suffer a -10 penalty to their Alchemy test.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    615.9130249023438,
+    578.2777099609375,
+    629.8939819335938
+   ],
+   [
+    315.4554138183594,
+    628.9130249023438,
+    578.4542236328125,
+    642.8939819335938
+   ],
+   [
+    315.4664001464844,
+    641.9130249023438,
+    578.54541015625,
+    655.8939819335938
+   ],
+   [
+    315.2771911621094,
+    654.9130249023438,
+    578.1543579101562,
+    668.8939819335938
+   ],
+   [
+    315.2673034667969,
+    667.9130249023438,
+    543.3161010742188,
+    681.8939819335938
+   ]
+  ],
+  "en": "If a character critically fails this test, or fails normally when creating a potion that either includes multiple effects **or** an effect with a level above their Alchemy skill rank, the potion backfires. Roll a d4 on the creation backfire table and add the highest spell level included in the potion to the result.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

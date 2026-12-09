@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 7: Economia e Equipamento
+
+@@ 2 centro
+*“Muita gente simplesmente compra o que precisa pelo preço oferecido. É uma situação lamentável,
+
+@@ 3 par
+pois o jogo está aberto a todos e não exige convite. E é um jogo, o jogo da barganha, que deve ser levado a sério e, faço questão de acrescentar, com educação.”*
+
+@@ 4 centro
+*“O Jogo da Compra”*

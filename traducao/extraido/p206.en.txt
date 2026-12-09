@@ -1,0 +1,77 @@
+@@ 1 titulo
+Storm Voice
+
+@@ 2 par
+*The character, through talent and rigorous training, possesses the skill and power neccessary to wield the reality shaping powers of the Thu’um.* **Costs 1000 XP if a Nord or being trained, otherwise 1500 XP.** The character gains the ability to train the Thu’um skill, learn Words of Power, and use them in Shouts.
+
+@@ 3 par
+The Thu’um, also called the Storm Voice or simply the Voice, is a form of magic inherent in most Nords and some others which uses the words of the language of the Dragons to form “Shouts”, the equivalent of spells, of immense power. The word actually means “shout” in the Dragon language. The Nords believe that Kyne, the embodiment of the wind who is viewed as the Nordic aspect of Kynareth, breathed onto the land at the Throat of the World to form them. As such, the Nords believe that their voice and breath is their very essence, and that channeling this life essence is how the Thu’um operates. Those who can wield this power are called Tongues by the Nords.
+
+@@ 4 titulo
+Skill: Thu’um (Wp)
+
+@@ 5 par
+*Example Specializations: Linguistics, War-Shouts, Lore* The Thu’um skill reflects a character’s potency of using their Voice, as well as their knowledge of the dragon tongue and their ability to read and decipher draconic runes. Your GM may ask you to test Thu’um when:
+
+@@ 6 item
+Attempting to understand or translate draconic runes and markings.
+
+@@ 7 item
+Attempting to write in draconic script.
+
+@@ 8 item
+Attempting to Shout. Characters who have Dovahzul as a language alongside the Thu’um skill need not make a thu’um test to speak, write or understand it.
+
+@@ 9 titulo
+Learning Words of Power
+
+@@ 10 par
+Characters with the Thu’um skill trained may unlock the ability to use a given word of power with XP assuming that they have somehow learned the word of power during their adventures (meaning that the GM has control over which words the character may access at any given time).
+
+@@ 11 par
+This represents the time spent to come to understand the nature of the word, and the practice required to be able to utilize it in a Shout. Learning a given word of power without aid of some kind costs 200 XP times the level of the Word (for example, the first word in a Shout would be 200 XP, the second 400 XP, etc.). Characters who have access to a guide (a teacher, an ancient text, or some other aid) during this process halve the cost.
+
+@@ 12 titulo
+Using the Thu’um
+
+@@ 13 par
+Using the Thu’um requires two things: the character must be trained in the Thu’um skill, and have knowledge of a Word of Power. Words of power make up Shouts, which are similar to spells.
+
+@@ 14 par
+Characters may use Shouts with the Cast Magic Primary Action. It is important to note, however, that using a Shout as a Cast Magic action does not provoke an Attack of Opportunity.
+
+@@ 15 par
+Additionally, there’s more to using the Thu’um than just saying a few words: Shouting requires concentration and power. Each Shout has three words, and while speaking the first word is sufficient to produce an effect, each additional word adds more power to the Shout (but also requires more skill and energy to use).
+
+@@ 16 par
+**Once a character uses a Shout, they may not use that Shout again until after a number of rounds equal to the number of words used in the Shout.**
+
+@@ 17 titulo
+Shouting
+
+@@ 18 par
+In structured time, shouts are utilized with the Cast Magic action. The following steps detail exactly how to use shouts:
+
+@@ 19 titulo
+Step 1: Choose Shout and Target
+
+@@ 20 par
+First, the character must declare the shout being used (specifically the number of words), and the target of the shout (if applicable). A character may only use a shout if they know the first word of that shout, and they may only use further words if they know those as well.
+
+@@ 21 titulo
+Step 2: Make Thu’um Test
+
+@@ 22 par
+Next, the caster makes a Thu’um skill test, the difficulty of which is determined by the shout the character has chosen. If the character passes the test, they successfully manifest the shout. If they fail, nothing happens. Either way, proceed to step 3.
+
+@@ 23 titulo
+Step 3: Spend Stamina
+
+@@ 24 par
+Attempting a shout takes a lot of energy, and the character is left drained afterwards. Characters who attempt a shout must spend one Stamina Point for each word used in the shout beyond the first. If a character fails a Shout, regardless of the number of words in the Shout, they lose one Stamina Point.
+
+@@ 25 titulo
+Step 4: Apply Effects
+
+@@ 26 par
+If the Thu’um test was successful, apply the effects of the shout to the target as specified in the shout profile, and based on the number of words the character used.

@@ -1,0 +1,32 @@
+@@ 1 par
+**Névoa Envolvente — Conjuração:** 1 PVg, 5 minutos. Escuridão eterna cria neblina densa num raio de 2 km. Testes de Observar sofrem -10 e vampiros na área reduzem em 1 Amaldiçoado pela Aurora. Dura 5 horas; só magia mais forte pode encerrá-la antes.
+
+@@ 2 par
+**Forma de Morcegos — Conjuração:** 1 PVg, Ação Secundária. Torna-se enxame de morcegos, ganha Voador (10), tamanho Minúsculo (-20 para ser atingido por maiores ou à distância) e máximo de 5 PV. Dura 3 rodadas; 1 PVg renova por mais 3. Ao cair a 0 PV, retorna imediatamente à forma original.
+
+@@ 3 par
+**Manto Noturno — Conjuração:** 1 PVg, Ação Estendida (2 PA). Invoca morcegos que causam 1d6 de dano de veneno a criaturas hostis num raio de 2 m ao fim de cada um dos próximos 3 turnos, incluindo o atual. Recupera PV iguais ao dano total após mitigação.
+
+@@ 4 par
+**Eclipse (Lendário) — Conjuração:** 3 PVg, 30 minutos. Invoca poderes de dominação para eclipsar o sol num raio de 8 km. Durante as próximas 2 horas, vampiros ali não sofrem Amaldiçoado pela Aurora.
+
+@@ 5 par
+**Sombra Negra (Lendário) — Conjuração:** 2 PVg, Ação Primária. A sombra se desprende e assume o perfil de Aparição Sombria, como criatura invocada obediente. Permanece 5 rodadas; 2 PVg renovam o efeito. Rola iniciativa e age por conta própria. A 0 PV ou ao ser dispensada, volta a ser a sombra do vampiro.
+
+@@ 6 par
+**Hemomancia (Von)** *Magia do sangue, arte profana dos mais vis feiticeiros vampíricos.* Exige teste de Hemomancia e consome todos os PM e PA, mesmo em caso de falha. Não se beneficia de restrição de feitiços.
+
+@@ 7 par
+**Dreno Vampírico — Conjuração:** 11 PM, Ação Primária (Ataque). Drena 2d6 de dano mágico de um alvo a até 4 m e restaura PV iguais ao dano causado após mitigação. Se matar, sacia a sede por 1 dia. Refletido, não produz efeito líquido.
+
+@@ 8 par
+**Agarre de Sangue — Conjuração:** 10 PM, Ação Primária (Ataque). Alvo a até 15 m testa Força -10. Se falhar, o vampiro o puxa até 10 m para perto; isso pode provocar Ataques de Oportunidade.
+
+@@ 9 par
+**Escudo Sanguíneo — Conjuração:** 15 PM, Ação Estendida (2 PA). Cria domo de raio 3 m com 30 PV. Dano dirigido aos protegidos atinge o domo. Ele tem Marcado pelo Sol (5) e não pode recuperar PV.
+
+@@ 10 par
+**Esfera Carmesim (Lendário) — Conjuração:** 20 PM, Ação Estendida (3 PA). Esfera de sangue de raio 2 m envolve o vampiro, restaurando 2d8 PV por rodada. Dura 3 rodadas, tem 50 PV e absorve dano dirigido a ela ou a quem está dentro. Luz solar ou dano equivalente a destrói imediatamente.
+
+@@ 11 par
+**Rajada Consumidora (Lendário) — Custo:** 16 PM, Ação Primária. Projétil de energia vampírica explode num ponto a até 20 m, raio 3 m, causando 2d8 de dano mágico na área. O vampiro recupera PV iguais ao dano após mitigação. Se matar um alvo, sacia a sede por 1 dia.

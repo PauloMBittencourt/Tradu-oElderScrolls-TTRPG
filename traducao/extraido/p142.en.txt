@@ -1,0 +1,155 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+Puny
+
+@@ 5 celula
+Tiny
+
+@@ 6 celula
+Small
+
+@@ 7 celula
+Std.
+
+@@ 8 celula
+Lrg.
+
+@@ 9 celula
+Huge
+
+@@ 10 celula
+Mass.
+
+@@ 11 celula
+**Level:**
+
+@@ 12 celula
+**Cost:**
+
+@@ 13 celula
+**[Spell Str]**
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 celula
+**Level:**
+
+@@ 18 celula
+**Cost:**
+
+@@ 19 celula
+**[Spell Str]**
+
+@@ 20 celula
+**Level:**
+
+@@ 21 celula
+**Level:**
+
+@@ 22 celula
+**Cost:**
+
+@@ 23 celula
+**[Spell Str]**
+
+@@ 24 titulo
+Necromancy
+
+@@ 25 par
+Necromancy is the dark art of death magic, and of raising the dead and creating undead monstrosities. Necromancy is fuelled by black magicks and feeds on the living, and serves as an enticing shortcut to power for the less scrupulous mages that roam Tamriel.
+
+@@ 26 titulo
+Reanimation
+
+@@ 27 par
+*A common spell amongst Necromancers, Reanimation spells allow a Necromancer to temporarily imbue a corpse with false life to serve them.* **Upkeep, Direct, Mindlock (1)**
+
+@@ 28 par
+*(Std. is Standard, Lrg. is Large, Mass. is Massive)*
+
+@@ 29 par
+Target corpse of [Spell Strength] size is reanimated for one minute, using the profile it had in life. The target must immediately test an Opposed Willpower with the caster. If the caster wins the test, the target also has the Bound trait. If the target wins the test, they are reanimated but are not Bound to the caster.
+
+@@ 30 par
+The target is reanimated with full HP, Stamina Points, Action Points, Magicka, and any uses of limited use abilities.
+
+@@ 31 par
+The spell imbues the body with the spirit of a lesser daedra, and has no shred of the character’s consciousness, soul, or any knowledge of their past life except for skills, talents, traits, and spells. They do not retain powers gained from their race.
+
+@@ 32 par
+After the reanimated creature dies again or if the spell ends (due to unpaid upkeep or any other reason), the reanimated creature turns to a pile of ash and cannot be reanimated.
+
+@@ 33 titulo
+Summon Ghost
+
+@@ 34 par
+*A simple incantation to bind a spirit to the necromancer’s will* **Upkeep, Mindlock (1)**
+
+@@ 35 par
+*(Spell Strength 1 summons a Ghost, and 2 summons an Ancient Ghost)*
+
+@@ 36 par
+The caster summons a Ghost or an Ancient Ghost into Mundus for one round. The caster and the Ghost must immediately roll an Opposed Willpower test; if the caster succeeds, the Ghost has the Bound trait for the duration.
+
+@@ 37 titulo
+Summon Wraith
+
+@@ 38 par
+*A simple incantation to bind a spirit to the necromancer’s will* **Upkeep, Mindlock (2)**
+
+@@ 39 par
+*(Spell Strength 1 summons a Wraith, and 2 summons a Gloom Wraith)*
+
+@@ 40 par
+The caster summons a Wraith or a Gloom Wraith into Mundus for one round. The caster and the Wraith must immediately roll an Opposed Willpower test; if the caster succeeds, the Wraith has the Bound trait for the duration.
+
+@@ 41 titulo
+Restoration
+
+@@ 42 par
+The school of Restoration revolves around augmenting and restoring the abilities and body of a target. It also contains effects that can be used specifically against the Undead.
+
+@@ 43 titulo
+Cure Disease
+
+@@ 44 par
+*“Disease can be a taxing event while adventuring. Stop disease in its tracks and continue on wherever you go.”* **Instant**
+
+@@ 45 par
+Caster removes the Diseased [Spell Strength] Condition from self. [Spell Strength] 1 = Common, [Spell Strength] 2 = Magical.
+
+@@ 46 titulo
+Cure Paralysis
+
+@@ 47 par
+*“Paradoxically, early versions of this spell were self cast only. Which raises the question of how one casts it when it’s most needed.”* **Direct, Instant**
+
+@@ 48 centro
+**Cost:** 9
+
+@@ 49 par
+Removes the Paralyzed condition from target character within 1 meter.
+
+@@ 50 titulo
+Curing Touch
+
+@@ 51 par
+*“Some diseases require a more hands-on approach. Purge infections and ensure everyone is healthy and pure.“* **Direct, Instant**
+
+@@ 52 par
+Removes the Diseased [Spell Strength] Condition from target character within 1 meter. [Spell Strength] 1 = Common, [Spell Strength] 2 = Magical.

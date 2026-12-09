@@ -1,0 +1,68 @@
+@@ 1 titulo
+Guardião
+
+@@ 2 par
+*O personagem se tornou Guardião ao dedicar-se à vontade de Y’ffre.* **Custa 750 XP para um bosmer ou alguém treinado; caso contrário, 1000 XP.** Pode treinar Conto de Y’ffre e Conto da Geada, além de aprender e usar seus feitiços e talentos.
+
+@@ 3 titulo
+Os Contos de Y’ffre
+
+@@ 4 par
+O personagem pode treinar as perícias Conto de Y’ffre e Conto da Geada e aprender seus feitiços e talentos.
+
+@@ 5 titulo
+Perícia: Conto de Y’ffre (Vontade, Presença)
+
+@@ 6 par
+*Especializações exemplares: ursos, corredores de penhasco, familiar.* Por meio de pactos com animais e plantas, o Guardião narra o calor e a compaixão da natureza, seu crescimento e sua ira. O Mestre pode pedir um teste de Conto de Y’ffre ao:
+
+@@ 7 item
+Transmitir uma intenção a um animal.
+
+@@ 8 item
+Avaliar o estado da natureza ao redor.
+
+@@ 9 item
+Usar feitiços ou talentos do Conto de Y’ffre.
+
+@@ 10 titulo
+Perícia: Conto da Geada (Vontade, Presença)
+
+@@ 11 par
+*Especializações exemplares: as escolas de origem dos feitiços.* O conto do Guardião encarna a fúria do inverno: geada, nevasca e decadência. Conto da Geada, usando Vontade ou Presença, pode substituir a perícia da escola mágica adequada ao conjurar ou comprar feitiços convencionais com o atributo [Gelo] ou que causem dano de gelo.
+
+@@ 12 par
+Talentos que afetam o feitiço original continuam funcionando como se ele fosse conjurado com a escola original.
+
+@@ 13 titulo
+Talentos de Guardião
+
+@@ 14 par
+Estes talentos aprimoram as habilidades concedidas pelo Conto. Para comprá-los ou usá-los, é preciso ter o avanço de elite Guardião.
+
+@@ 15 titulo
+Conto das Línguas
+
+@@ 16 par
+*O Guardião conhece os antigos contos das línguas secretas dos pássaros e das palavras dos lobos.* **Aprendiz (Vontade, Presença)** Por 5 pontos de Magicka, usa a habilidade racial Língua das Feras dos bosmer por tantos minutos quanto seu bônus de Presença. Um bosmer pode pagar o mesmo custo para dispensar o teste de Percepção ao falar com animais desconhecidos, antes ou depois do teste.
+
+@@ 17 titulo
+Contos de Parentesco
+
+@@ 18 par
+*O Guardião conhece as histórias secretas das criaturas de Y’ffre e se torna parte delas.* **Profissional (Vontade, Presença); exige Conto das Línguas** Uma criatura da lista do feitiço Chamado da Natureza, suficientemente acalmada com Profissão [Treinamento Animal] ou Língua das Feras, pode ser alvo de ritual durante um Descanso Longo. O ritual consome ingredientes de 50 drakes e 30 PM para pactuar com espíritos das feras sagradas de Y’ffre.
+
+@@ 19 par
+Ao fim, Guardião e criatura fazem um teste resistido de Vontade. O Guardião pode gastar mais 30 PM para ganhar 1 grau de sucesso, repetindo isso quantas vezes puder. Se vencer, aprende Chamado da Natureza (X), sendo X o tipo da criatura.
+
+@@ 20 titulo
+Contos de Fraternidade (X)
+
+@@ 21 par
+*O Guardião conhece contos de humanos, mer e povos-fera que fizeram amizade com as feras mais ferozes de Y’ffre.* **Especialista (Vontade, Presença); exige Contos de Parentesco** Ao comprar este talento, escolha um tipo de criatura (X) com que tenha pacto. Ao invocá-la, pode reduzir temporariamente seu máximo de Magicka pelo custo do feitiço por tantos dias quanto seu bônus de Presença. Ela permanece como familiar enquanto essa redução durar.
+
+@@ 22 par
+Se o familiar morrer antes do fim, o máximo de Magicka é restaurado. Apenas um familiar pode ficar invocado por vez.
+
+@@ 23 par
+*Pode comprar este talento várias vezes, uma para cada tipo de criatura (X).*

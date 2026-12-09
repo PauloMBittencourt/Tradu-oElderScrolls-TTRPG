@@ -1,0 +1,23 @@
+@@ 1 par
+**Blink** *The character reaches into the shadows, using them to speed their journey through their currents.* **Cost:** 100 XP **Difficulty:** +0 **Secondary Action Effect:** The character vanishes and reappears at a target location within up to (CR*5) meters of their starting location. The character must be able to see their target location.
+
+@@ 2 par
+**Foreboding** *The character is connected to the shadows around them, allowing them to see danger coming.* **Cost:** 75 XP **Difficulty:** -20 **Secondary Action Effect:** When the character uses this power, the next successful attack made against them has its DoS reduced by the CR committed when this power was used. If this would reduce the attacker’s degrees of success to zero or lower, the attacker counts as having failed the attack test. This effect lasts until the character’s next long rest.
+
+@@ 3 par
+**Vanish** *The character hides themselves in the shadows.* **Cost:** 50 XP **Difficulty:** +10 **Secondary Action Effect:** The character gains the Invisible condition for a number of rounds equal to the CR of the power. The condition is lost if the character attacks, casts a spell, or activates a power.
+
+@@ 4 par
+**Mirror Image** *The character twists the shadows around them, presenting multiple images of themselves to others.* **Cost:** 100 XP **Difficulty:** +10 - (10 * X) **Primary Action Effect:** The character creates an illusory duplicate of themselves. The duplicate emerges from within the character, persists for X minutes, and may be controlled as a Free Action, though it moves as normal. It may not move more than CR kilometers away from the character and cannot attack targets or interact physically with objects or the environment. Other characters must pass a Perception test with a -5 penalty for each CR in order to determine which of the two images is real (they must only make this test when first encountering the duplicate and the original together). The character can see through the duplicate’s eyes, hear through its ears, and speak using its mouth.
+
+@@ 5 par
+**Shadow Armor** *The character cloaks themselves with the myriad possibilities of the shadow, making it more difficult to land a substantial hit on them.* **Cost:** 75 XP **Difficulty:** -10 - (5*X) **Secondary Action Effect:** The character chooses a duration X. During this time, attack tests made against the character suffer a -5*CR penalty. This effect lasts for X rounds.
+
+@@ 6 par
+**Shadow Drain** *The character uses translocation techniques to siphon essence from the target into themselves.* **Cost:** 75 XP **Difficulty:** +0 - (5 * X) **Primary Action, Attack Effect:** Character chooses a range X. Target character within up to (X * 5) meters takes 2 * CR Shadow damage instantly, and the character heals for the same amount.
+
+@@ 7 par
+**Shadow Meld** *The character merges themselves with pieces of themselves from another reality, enhancing some of their abilities.* **Cost:** 75 XP **Difficulty:** -20 **Primary Action Effect:** The character increases a chosen characteristic score by X, where X is five times the CR of the power. This effect lasts for 1 round.
+
+@@ 8 par
+**Shadow Sight** *The character opens their eyes to the secrets of the shadows around them, augmenting their perception.* **Cost:** 50 XP **Difficulty:** +20 - (5 * X) **Secondary Action Effect:** The character chooses a duration of X minutes. They can see through shadows, effectively meaning they can see through solid objects for the duration. They also gain the Unnatural Senses (Life, Y) trait where Y is equal to the CR of the power times 10 until the duration ends.

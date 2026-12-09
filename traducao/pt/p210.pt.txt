@@ -1,0 +1,35 @@
+@@ 1 titulo
+Desarmar
+
+@@ 2 par
+*O Grito desafia o aço e arranca a arma das mãos do inimigo.* **Dificuldade:** +0, mais -10 por palavra adicional. ZUN **Zun: Arma** Escolha uma direção. Todos num cone de 15 m testam Agilidade ou largam armas e escudos. H1L **Haal: Mão** Como Zun, mas dobre o alcance ou imponha -10 ao teste. V3K **Viik: Derrota** Como Haal, mas repita a escolha: quadruplicar um efeito ou dobrar ambos.
+
+@@ 3 titulo
+Pavor
+
+@@ 4 par
+*Os fracos temem o Thu’um e fogem aterrorizados.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. F1S **Faas: Medo** Personagens a até 15 m testam Pânico +0. RU **Ru: Correr** Como Faas, mas dobre o alcance ou imponha -20 ao teste. M1R **Maar: Terror** Como Ru, mas aplique ambos os aumentos ou um deles duas vezes. Alternativamente, abra mão de ambos para exigir um teste de Horror +0.
+
+@@ 5 titulo
+Drenar Vitalidade
+
+@@ 6 par
+*Extraia as energias mágicas e vitais de um adversário indefeso.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. G1N **Gaan: Vigor** Um alvo a até 25 m perde 1 Ponto de Vigor, que o personagem recupera. L4 **Lah: Magicka** Como Gaan, mas também transfere até 20 pontos de Magicka. H1S **Haas: Saúde** Como Lah, mas causa 1d10 de dano mágico não mitigado por armadura, e cura o personagem pelo dano causado.
+
+@@ 7 titulo
+Fúria Elemental
+
+@@ 8 par
+*O Thu’um infunde seus braços com a velocidade do vento.* **Dificuldade:** +0, mais -20 por palavra adicional. SU **Su: Ar** Por 5 rodadas, defesas contra seus ataques corpo a corpo sofrem -10. GR4 **Grah: Batalha** Como Su, mas dobre a duração ou a penalidade. DUN **Dun: Graça** Como Grah, mas dobre a penalidade e ganhe mais uma Ação de Ataque além das duas habituais. Se já puder atacar três vezes por rodada, ganhe +1 PA durante o efeito.
+
+@@ 9 titulo
+Sopro de Fogo
+
+@@ 10 par
+*Inspire ar e expire chamas. Contemple o Thu’um como inferno.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. YOL **Yol: Fogo** Causa 1d8 de dano de fogo a todos num cone de 10 m; conta como ataque à distância em área para esquiva. T8R **Toor: Inferno** Como Yol, com 2d8 de dano. SHUL **Shul: Sol** Como Yol, com 4d8.
+
+@@ 11 titulo
+Rasgar Carne
+
+@@ 12 par
+*Seu Thu’um rasga a carne de outro e derrama seu sangue sobre a terra.* **Ataque; dificuldade:** +10, mais -10 por palavra adicional. SOS1L **Sosaal: Sangrar** Um alvo a até 25 m sofre 1d8 de dano Cortante que ignora armadura e Sangramento (1). KOPR1N **Kopraan: Corpo** Causa 1d10 e Sangramento (2). S4QUON **Sahquon: Carmesim** Causa 1d12 e Sangramento (3).

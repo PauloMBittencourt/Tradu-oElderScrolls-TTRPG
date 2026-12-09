@@ -1,0 +1,128 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Tipos de alma**
+
+@@ 3 celula
+**Energ. máx. da alma**
+
+@@ 4 celula
+**Preço**
+
+@@ 5 celula
+Ínfima
+
+@@ 6 celula
+Branca
+
+@@ 7 celula
+Menor
+
+@@ 8 celula
+Branca
+
+@@ 9 celula
+Comum
+
+@@ 10 celula
+Branca
+
+@@ 11 celula
+Maior
+
+@@ 12 celula
+Branca
+
+@@ 13 celula
+Grandiosa
+
+@@ 14 celula
+Branca
+
+@@ 15 celula
+Negra
+
+@@ 16 celula
+Qualquer
+
+@@ 17 celula
+**Nível do Feitiço**
+
+@@ 18 celula
+**Custo estimado**
+
+@@ 19 celula
+**Nível do Feitiço**
+
+@@ 20 celula
+**Custo**
+
+@@ 21 celula
+**Nível do Feitiço**
+
+@@ 22 celula
+**Custo**
+
+@@ 23 titulo
+Itens Arcanos
+
+@@ 24 par
+Tamriel possui maravilhas mágicas incontáveis, muitas à venda nos mercados e salões de guildas de suas cidades. Esta seção traz seus preços.
+
+@@ 25 titulo
+Gemas da Alma
+
+@@ 26 par
+Gemas da alma capturam almas de homens e criaturas. Cada tipo tem capacidade máxima e aceita certos tipos de alma. Homens, mer e raças bestiais têm Almas Negras; as demais criaturas, Almas Brancas. Gemas da alma têm ENC 0.
+
+@@ 27 centro
+**Tipos de Gemas da Alma**
+
+@@ 28 par
+Também é possível comprar gemas cheias ou parcialmente preenchidas. Seu preço segue a fórmula:
+
+@@ 29 centro
+**Preço da Gema Preenchida:**
+
+@@ 30 centro
+Preço da gema × (1 + fração preenchida)
+
+@@ 31 titulo
+Itens Encantados
+
+@@ 32 par
+Itens encantados são difíceis de encontrar e costumam ser caros, pois encantadores habilidosos são raros. Magos negociam esses itens e conhecem seu valor. O preço deve incluir o item básico e a força do encantamento. O Mestre pode escolher um valor abaixo, **mas são apenas estimativas; as regras da próxima seção dão preços mais precisos.**
+
+@@ 33 centro
+**Itens Encantados**
+
+@@ 34 titulo
+Serviços de Encantamento
+
+@@ 35 par
+Itens encantados podem ser muito poderosos e caros. Um personagem pode contratar um encantador para criar qualquer tipo de encantamento. Calcule o custo assim:
+
+@@ 36 centro
+**Preço do Item Encantado:** Gema da Alma + Item + Serviço
+
+@@ 37 par
+A fórmula pressupõe pagamento pela gema, item básico e serviço. Ignore o componente fornecido pelo personagem, caso haja algum. O pagamento ao encantador depende do nível total de feitiço do encantamento. A tabela orienta o Mestre.
+
+@@ 38 centro
+**Pagamento ao Encantador**
+
+@@ 39 par
+Os preços pressupõem Força do Vínculo 3 nos encantamentos de conjuração. Cada grau acima ou abaixo exige encantador mais ou menos habilidoso e altera o preço total em 20% (máximo 5).
+
+@@ 40 titulo
+Pergaminhos de Feitiço
+
+@@ 41 par
+Pergaminhos são itens de uso único com um feitiço vinculado por Encantamento. Ler sua inscrição mágica permite invocá-lo sem a dificuldade de lançá-lo pessoalmente.
+
+@@ 42 centro
+**Pergaminho de Feitiço**
+
+@@ 43 par
+Os preços pressupõem Força do Vínculo 3. Cada grau acima ou abaixo exige encantador mais ou menos habilidoso e altera o preço total em 20% (máximo 5).

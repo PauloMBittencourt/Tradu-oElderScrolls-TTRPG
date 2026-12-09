@@ -1,0 +1,128 @@
+@@ 1 celula
+**Qualidade**
+
+@@ 2 celula
+**Dificuldade**
+
+@@ 3 celula
+Inferior
+
+@@ 4 celula
+Comum
+
+@@ 5 celula
+Superior
+
+@@ 6 celula
+**Material**
+
+@@ 7 celula
+**Dificuldade**
+
+@@ 8 celula
+**Material**
+
+@@ 9 celula
+**Dificuldade**
+
+@@ 10 celula
+Adamantino
+
+@@ 11 celula
+Couro
+
+@@ 12 celula
+Osso Moldado
+
+@@ 13 celula
+Malaquita
+
+@@ 14 celula
+Osso
+
+@@ 15 celula
+Mithril
+
+@@ 16 celula
+Quitina
+
+@@ 17 celula
+Pedra da Lua
+
+@@ 18 celula
+Escamas de Dragão
+
+@@ 19 celula
+Oricalco
+
+@@ 20 celula
+Couro de Dreugh
+
+@@ 21 celula
+Acolchoada
+
+@@ 22 celula
+Dwemer
+
+@@ 23 celula
+Prata
+
+@@ 24 celula
+Ébano
+
+@@ 25 celula
+Stalhrim
+
+@@ 26 celula
+Pele
+
+@@ 27 celula
+Aço
+
+@@ 28 celula
+Ferro
+
+@@ 29 celula
+Madeira
+
+@@ 30 titulo
+Fabricação
+
+@@ 31 par
+Os itens deste capítulo não surgem sozinhos: alguém precisa obter materiais e fabricá-los. Esta seção explica como criar itens de vários tipos.
+
+@@ 32 titulo
+Etapa 1: Escolher o Item
+
+@@ 33 par
+Escolha o item a criar. Alguns itens, como os que só existem na natureza, não podem ser fabricados; o Mestre decide. Escolha também a qualidade, se aplicável, para estimar seu valor de mercado a partir do preço básico.
+
+@@ 34 titulo
+Etapa 2: Reunir Matérias-Primas
+
+@@ 35 par
+Reúna os materiais necessários, que variam conforme o item. **Como regra geral, comprar todas as matérias-primas custa cerca de um terço do preço normal do item.**
+
+@@ 36 titulo
+Etapa 3: Definir a Dificuldade
+
+@@ 37 par
+Defina a dificuldade do teste de fabricação. Para a maioria dos itens, ela depende da qualidade, com ajustes a critério do Mestre. Para armas e armaduras, o material também modifica o teste. Consulte as tabelas.
+
+@@ 38 centro
+**Dificuldade de Fabricação**
+
+@@ 39 centro
+**Dificuldade do Material (Ferraria)**
+
+@@ 40 centro
+Osso de Dragão/
+
+@@ 41 titulo
+Etapa 4: Fazer o Teste de Fabricação
+
+@@ 42 par
+Faça o teste com a dificuldade definida. Armas e armaduras usam Profissão [Ferraria]; outros itens usam a variante apropriada de Profissão [Área]. Falha não produz item; sucesso crítico reduz o tempo pela metade.
+
+@@ 43 par
+É preciso ter as ferramentas adequadas. Ferraria também exige uma forja e suas instalações. A fabricação pode levar de horas a dias ou mais. Durante esse período, o personagem se dedica ao trabalho. O Mestre define a duração conforme a complexidade do item.

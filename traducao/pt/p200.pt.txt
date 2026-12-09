@@ -1,0 +1,74 @@
+@@ 1 titulo
+Esgrima Aberrante
+
+@@ 2 par
+As habilidades que um estudante de Esgrima Aberrante pode aprender são chamadas de técnicas. Algumas são passivas e outras, ativas. Para usar uma técnica, é preciso uma espada de qualquer tipo, física ou Shehai. As técnicas ativas também exigem a perícia Shehai Shen She Ru.
+
+@@ 3 par
+As técnicas são consideradas magia, embora não sejam feitiços, e devem constar na seção apropriada da ficha. Podem ser aprendidas com XP e usadas sempre que possível. Cada uma exige um grau mínimo de proficiência em Shehai Shen She Ru. Técnicas ativas exigem um teste de perícia; as passivas concedem bônus ou efeitos após serem aprendidas, embora algumas precisem ser ativadas com uma Ação Livre no início de um turno ou rodada. É necessário empunhar uma espada para receber seus benefícios.
+
+@@ 4 par
+Em tempo estruturado, técnicas ativas são usadas como Reação ou Ação Primária ou Secundária de Conjurar Magia, conforme sua descrição. Seus ataques obtêm Vantagem normalmente e não provocam ataques de oportunidade. Siga estas etapas:
+
+@@ 5 titulo
+Etapa 1: escolher a técnica
+
+@@ 6 par
+O Cantor da Espada escolhe uma técnica que conheça e cujos requisitos cumpra. Deve empunhar uma espada para usá-la.
+
+@@ 7 titulo
+Etapa 2: testar a técnica
+
+@@ 8 par
+Faça um teste de Shehai Shen She Ru (Von), modificado pela dificuldade indicada na descrição da técnica.
+
+@@ 9 titulo
+Etapa 3: resolver a técnica
+
+@@ 10 par
+Em caso de sucesso, aplique o efeito descrito. Em caso de falha, o personagem perde X Pontos de Vigor, sendo X a dezena da dificuldade da técnica, com mínimo de 1 Ponto de Vigor.
+
+@@ 11 titulo
+Técnicas
+
+@@ 12 par
+Esta seção apresenta as técnicas de Esgrima Aberrante. Um personagem só pode aprender com XP e usar técnicas cujos requisitos cumpra. Elas contam como magia, mas não como feitiços, e devem ser registradas na seção apropriada da ficha.
+
+@@ 13 titulo
+Trinta e Oito Empunhaduras
+
+@@ 14 par
+**Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Efeito:** No início de uma rodada de combate, escolha um dos efeitos abaixo, válido até o início da próxima rodada:
+
+@@ 15 item
+O personagem ganha +1 grau de sucesso em testes de ataque bem-sucedidos com Shehai Shen She Ru.
+
+@@ 16 item
+O personagem ganha +1 grau de sucesso em testes de defesa bem-sucedidos com Shehai Shen She Ru.
+
+@@ 17 item
+Seus ataques ganham a qualidade Empaladora.
+
+@@ 18 item
+Seus ataques ganham a qualidade Fendente (2).
+
+@@ 19 item
+Seus ataques ganham a qualidade Esmagamento (2).
+
+@@ 20 titulo
+As Setecentas e Cinquenta Posições Ofensivas
+
+@@ 21 par
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Novato) **Custo:** 100 XP **Efeito:** Em testes de ataque com Shehai Shen She Ru, um empate com o defensor conta como um grau de sucesso adicional.
+
+@@ 22 titulo
+As Mil e Oitocentas Posições Defensivas
+
+@@ 23 par
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Novato) **Custo:** 100 XP **Efeito:** Em testes de defesa com Shehai Shen She Ru, um empate com o atacante conta como falha no teste do oponente.
+
+@@ 24 titulo
+Os Quase Nove Mil Movimentos
+
+@@ 25 par
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Efeito:** Uma vez por rodada, ao falhar num teste de ataque ou defesa com Shehai Shen She Ru, o personagem pode repetir o teste, aceitando o novo resultado.

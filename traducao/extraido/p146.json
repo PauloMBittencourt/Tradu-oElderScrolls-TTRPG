@@ -1,0 +1,126 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    56.391998291015625,
+    129.04600524902344,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 5: Create Spell",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    69.91300201416016,
+    299.4654846191406,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    298.83856201171875,
+    96.89399719238281
+   ],
+   [
+    36.32229995727539,
+    96.11100006103516,
+    298.898193359375,
+    109.3219985961914
+   ],
+   [
+    36.37620162963867,
+    109.11100006103516,
+    299.284912109375,
+    122.3219985961914
+   ],
+   [
+    36.32229995727539,
+    122.11100006103516,
+    299.1122741699219,
+    135.32200622558594
+   ],
+   [
+    36.34320068359375,
+    134.91299438476562,
+    299.1808776855469,
+    148.8939971923828
+   ],
+   [
+    36.18920135498047,
+    147.91299438476562,
+    299.6600646972656,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    261.3668518066406,
+    174.8939971923828
+   ]
+  ],
+  "en": "To create a spell a character must pass an extended skill test using that spell’s school. **The success threshold for the creation test is three times the spell’s level, and each test the character makes represents a day of experimentation and study. For each test the character makes they must also consume experimental materials worth approximately 25 drakes.** This represents the unpredictable nature of magical experimentation and the fact that creating a spell requires both time and resources.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    413.783203125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 6: Finalize Spell",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    69.91300201416016,
+    578.2708740234375,
+    83.89399719238281
+   ],
+   [
+    315.2221984863281,
+    82.91300201416016,
+    578.0615234375,
+    96.89399719238281
+   ],
+   [
+    315.25628662109375,
+    95.91300201416016,
+    578.19091796875,
+    109.89399719238281
+   ],
+   [
+    315.2771911621094,
+    108.91300201416016,
+    477.8011169433594,
+    122.89399719238281
+   ]
+  ],
+  "en": "Write down the details of the new spell somewhere you can reference it, including its cost, level, attributes, and various parts. Add this spell to your character’s list of known spells, and be sure to give it an appropriate name!",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ }
+]

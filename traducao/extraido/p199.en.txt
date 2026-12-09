@@ -1,0 +1,44 @@
+@@ 1 titulo
+Sword-Singer
+
+@@ 2 par
+*The character is a Sword-Singer: they have devoted themselves to Shehai Shen She Ru.*
+
+@@ 3 par
+**1000 XP if a Redguard or is being trained, otherwise 1500 XP.**
+
+@@ 4 par
+The character gains the ability to train the Shehai Shen She Ru skill, learn and use Techniques of Aberrant Swordsmanship, and learn Shehai talents.
+
+@@ 5 titulo
+Shehai Shen She Ru
+
+@@ 6 par
+The Shehai Shen She Ru, or “Way of the Spirit Sword,” is the culmination of the art of sword-singing, practiced by ancient Redguards in Yokuda known as Sword-Singers. The greatest of the Sword-Singers were known as Ansei, or “Saints of the Sword.” There are several dimensions to the Shehai Shen She Ru, each a step on the path to the title of Ansei.
+
+@@ 7 par
+First is a simple devotion to swordsmanship. This is how every sword singer begins their journey: through intense study, and eventual mastery, of the art of the blade. In game terms, this means that characters can utilize the Shehai Shen She Ru skill (with either Strength or Agility) as if it were the Combat Style[Field] skill whenever wielding any type of sword (larger or smaller weapons, such as daggers and greatswords, also count).
+
+@@ 8 par
+Second is the use of special magic techniques of the blade known as Aberrant Swordsmanship. These techniques are feats of swordsmanship that go far beyond the capabilities of a normal man. The Sword-Singer accomplishes this by using a sword in a way that a sword simply cannot be used, an art that obviously takes extensive practice. The sword singer may perform these techniques with any sword, and they all require the use of the Shehai Shen She Ru skill.
+
+@@ 9 par
+Third, the culmination of the Way of the Spirit Sword, is the Shehai, the spirit sword itself. The Shehai is a literal spirit sword: a part of the soul of the Sword-Singer made manifest. A character who combines the Shehai with the many techniques of Aberrant Swordsmanhip has become a true Ansei. Manifesting the Shehai also Requires: the use of the Shehai Shen She Ru skill.
+
+@@ 10 par
+The following sections will deal with the latter two aspects of the Shehai Shen She Ru: Aberrant Swordsmanship, and manifesting the Shehai.
+
+@@ 11 titulo
+Skill: Shehai Shen She Ru (Str, Ag, Wp)
+
+@@ 12 par
+The core of the Shehai Shen She Ru is a simple devotion to swordsmanship. This is how every Sword-Singer begins their journey: through intense study, and eventual mastery, of the art of the blade.
+
+@@ 13 par
+Characters can utilize the Shehai Shen She Ru skill (with either Strength or Agility) as if it were the Combat Style [Field] skill whenever wielding any type of sword (larger or smaller weapons, such as daggers and greatswords, also count).
+
+@@ 14 par
+*“We are the ansu, the greatest warriors that live in men. Our swords sent the Left-Handers into the oceans, whose empire was four times the size of the white king. When we fight, our swords can kill the laws of nature itself. Yokuda is as you see it because our hira-dirg swords can cut the atomos, the uncuttable, and we did.”*
+
+@@ 15 centro
+*-The Hira-Dirge Ansei to Cyrus the Restless*

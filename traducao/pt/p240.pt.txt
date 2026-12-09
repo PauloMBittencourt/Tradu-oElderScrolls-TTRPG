@@ -1,0 +1,14 @@
+@@ 1 titulo
+Encontrar um Fragmento de Umbra’Keth
+
+@@ 2 par
+Umbra’Keth foi um horror sobrenatural gerado em Aurbis pelo sofrimento coletivo da Guerra de Bend’r-mahk, na Terceira Era. Era alto, bípede, tentacular e tinha tromba semelhante à de um mamute. Chamava-se Sombra do Conflito. Um herói lembrado como Alma do Conflito o derrotou com os lendários Dentes Estelares. Seus objetivos permanecem desconhecidos, mas sua influência cobriu regiões de Martelo Caído, Orlacéu e Alta Rocha.
+
+@@ 3 par
+Destruído, dividiu-se em Fragmentos que retêm parte do imenso poder original. Eles assombram os reinos entre realidades e caçam magos das sombras poderosos. Só dragões são mais letais neste sistema. O Mestre deve usá-los com cautela: cabem quando uma Desarmonia Maior adequada ocorrer ou como adversário final da campanha, pois podem dizimar aventureiros poderosos.
+
+@@ 4 titulo
+Espólio
+
+@@ 5 item
+Ao ser derrotado, o Fragmento volta ao reino entre realidades e deixa resíduo negro viscoso. Com um frasco e teste de Alquimia +0, pode-se colher o resíduo e formar um Fio do Conflito, ingrediente lendário de Misticismo e Ilusão. A falha o contamina e inutiliza.

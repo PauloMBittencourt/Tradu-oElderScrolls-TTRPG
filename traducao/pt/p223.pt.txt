@@ -1,0 +1,44 @@
+@@ 1 titulo
+Talentos do Filho da Noite
+
+@@ 2 titulo
+Dominação Vampírica
+
+@@ 3 par
+*“Obedeça e será recompensado. Desafie-me e conhecerá dor e sofrimento.”* **Especialista (Presença); exige linhagem cyrodílica** Sedução Vampírica passa a aplicar Encanto de nível 7 e impõe -20 no teste de Vontade para resistir. Pode manter um alvo afetado indefinidamente, até libertá-lo. A cada vez que sofrer dano, esse alvo pode repetir o teste de resistência.
+
+@@ 4 titulo
+Escuridão do Subconsciente
+
+@@ 5 par
+*“Sua mente está nua para mim! Sinto seu medo! Nela germinarão sementes de tormento eterno!”* **Especialista (Vontade); exige linhagem Aundae** Lê os pensamentos mais profundos de quem for afetado por Magia Sombria da Mente. Se aplicar Frenético, pode escolher o alvo dos ataques dessa criatura.
+
+@@ 6 titulo
+Selvageria da Sepultura
+
+@@ 7 par
+*“Invoque a ira do senhor da dominação e arranque-lhes a carne dos ossos!”* **Especialista (Força); exige linhagem Quarra** Ganha o traço Selvagem. Acrescenta +1 de dano por Ponto de Vigor gasto em Ataque Poderoso. Em ataques desarmados, escolhe a qualidade Fendente ou Cortante.
+
+@@ 8 titulo
+Um com a Sombra
+
+@@ 9 par
+*“Misture-se às sombras e banqueteie-se com êxtase sanguíneo!”* **Especialista (Agilidade); exige linhagem Berne** Abraço das Sombras funciona mesmo sob luz forte, desde que haja alguma sombra onde se esconder. Enquanto Invisível por esse poder, move-se sem som.
+
+@@ 10 titulo
+Necromancia Volkihar
+
+@@ 11 par
+*“Até os mortos obedecem à vontade dos Volkihar!”* **Especialista (Vontade); exige linhagem Volkihar** Gaste 1 Ponto de Vigor e 2 PA para reanimar por 3 rodadas um cadáver Grande ou menor a até 10 m, como pelo efeito Reanimação. Isso impõe Bloqueio Mental (1) enquanto durar. Antes de terminar, pode gastar 1 Ponto de Vigor e 1 PA para renovar por 3 rodadas. Ao fim ou se morrer, o cadáver vira cinzas.
+
+@@ 12 titulo
+Reflexos Sobrenaturais
+
+@@ 13 par
+*“Você se move tão rápido e precisamente que poucos agem antes de suas presas alcançarem a garganta deles.”* **Mestre (Agilidade)** Aumenta o Índice de Iniciativa em 2, ganha +10 em Esquiva e aumenta a Velocidade em 2.
+
+@@ 14 titulo
+Fortitude Morta-viva
+
+@@ 15 par
+*“Seus órgãos são pouco mais que relíquias de tempos passados.”* **Adepto (Resistência)** Ganha Robusto (1) ou aumenta o traço existente em 1; ganha Resiliente (2) ou aumenta o existente em 2.

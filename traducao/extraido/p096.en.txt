@@ -1,0 +1,11 @@
+@@ 1 titulo
+Chapter 5: Advanced Mechanics
+
+@@ 2 centro
+*“We don’t have shields in our culture. It seems strange to my boy, I imagine. In our country, if you don’t*
+
+@@ 3 centro
+*want to get hit, you move out of the way.”*
+
+@@ 4 centro
+*Akaviri Potentate Versidue-Shaie, “2920, The Last Year of the First Era”*

@@ -1,0 +1,700 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.143001556396484,
+    49.75978088378906,
+    102.75269317626953,
+    72.97978210449219
+   ]
+  ],
+  "en": "Warden",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    82.91300201416016,
+    298.9124450683594,
+    96.71800231933594
+   ],
+   [
+    36.13090133666992,
+    95.91300201416016,
+    103.14730834960938,
+    109.71800231933594
+   ],
+   [
+    36.15620040893555,
+    109.11100006103516,
+    298.6676940917969,
+    122.3219985961914
+   ],
+   [
+    34.95830154418945,
+    121.91300201416016,
+    299.4269104003906,
+    135.8939971923828
+   ],
+   [
+    36.543399810791016,
+    134.91299438476562,
+    234.02963256835938,
+    148.8939971923828
+   ]
+  ],
+  "en": "*The character has become a Warden after devoting themselves to the will of Y’ffre.* **Costs 750 XP if a Bosmer or being trained, otherwise 1000 XP.** The character gains the ability to train Conte Y’ffre & Frostfall skills, learn and use Warden Spells and Talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.973201751708984,
+    156.93600463867188,
+    152.00997924804688,
+    175.51199340820312
+   ]
+  ],
+  "en": "The Tales of Y’ffre",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.4269104003906,
+    187.8939971923828
+   ],
+   [
+    36.543399810791016,
+    186.91299438476562,
+    234.02963256835938,
+    200.8939971923828
+   ]
+  ],
+  "en": "The character gains the ability to train Conte Y’ffre & Frostfall skills, learn and use Warden Spells and Talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.10559844970703,
+    210.69400024414062,
+    279.0,
+    226.947998046875
+   ]
+  ],
+  "en": "Skill: Conte Y’ffre (Willpower, Personality)",
+  "tam": 14.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    225.91299438476562,
+    252.5284423828125,
+    239.71800231933594
+   ],
+   [
+    36.145198822021484,
+    238.91299438476562,
+    299.2928771972656,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.7832946777344,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    155.5820770263672,
+    278.8940124511719
+   ],
+   [
+    35.145301818847656,
+    277.9129943847656,
+    242.6294403076172,
+    291.8940124511719
+   ]
+  ],
+  "en": "*Example Specializations: Bears, Cliff Racers, Familiar* Striking pacts with beasts and plants alike, the Warden tells tales of nature’s warmth and compassion, its capacity for growth, or the wrath of nature scorned. Your GM may ask you to test Conte Y’ffre when:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    290.9129943847656,
+    256.14483642578125,
+    304.8940124511719
+   ]
+  ],
+  "en": "Attempting to convey your intent to an animal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    303.9129943847656,
+    275.36077880859375,
+    317.8940124511719
+   ]
+  ],
+  "en": "Attempting to gauge the state of nature around you.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    256.3758544921875,
+    330.8940124511719
+   ]
+  ],
+  "en": "Attempting to use Conte Y’ffre spells or talents.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.10559844970703,
+    340.6940002441406,
+    294.3719787597656,
+    356.947998046875
+   ]
+  ],
+  "en": "Skill: Conte Frostfall (Willpower, Personality)",
+  "tam": 14.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    355.9129943847656,
+    247.5069122314453,
+    369.7179870605469
+   ],
+   [
+    35.899898529052734,
+    368.9129943847656,
+    299.4032287597656,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    299.260498046875,
+    395.8940124511719
+   ],
+   [
+    36.45539855957031,
+    394.9129943847656,
+    300.09674072265625,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    299.9169006347656,
+    421.8940124511719
+   ],
+   [
+    36.25630187988281,
+    420.9129943847656,
+    299.78326416015625,
+    434.8940124511719
+   ],
+   [
+    36.0077018737793,
+    433.9129943847656,
+    172.93348693847656,
+    447.8940124511719
+   ]
+  ],
+  "en": "*Example Specializations: Same as Spell origin schools* Embodying the Frostfall, the Wardens tale unleashes the wrath of harsh winter; frost, blizzards and decay upon foes. Characters can utilize the Conte Frostfall (using Willpower or Personality) as if it were the relevant Magic School skill when casting or purchasing Conventional Spells with the [Frost] Attribute, or which deals Frost based damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    459.9129943847656,
+    299.5401611328125,
+    473.8940124511719
+   ],
+   [
+    36.24420166015625,
+    472.9129943847656,
+    185.77593994140625,
+    486.8940124511719
+   ]
+  ],
+  "en": "Any talent that can affect the original spell still functions as if it was cast with the original School.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.514400482177734,
+    494.9360046386719,
+    135.94642639160156,
+    513.5120239257812
+   ]
+  ],
+  "en": "Warden Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    511.9129943847656,
+    299.4376525878906,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.1661071777344,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    298.7642822265625,
+    551.8939819335938
+   ]
+  ],
+  "en": "These talents enhances the character’s use of the abilities granted to them by the Conte. In order to purchase or use any of these talents, a character must first possess the Warden Elite Advance.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    563.3920288085938,
+    107.49251556396484,
+    577.3839721679688
+   ]
+  ],
+  "en": "Tale of Tongues",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    576.9130249023438,
+    299.32891845703125,
+    590.718017578125
+   ],
+   [
+    36.11220169067383,
+    589.9130249023438,
+    118.67160034179688,
+    603.718017578125
+   ],
+   [
+    35.55120086669922,
+    603.1110229492188,
+    197.02017211914062,
+    616.322021484375
+   ],
+   [
+    35.9031982421875,
+    615.9130249023438,
+    299.1362609863281,
+    629.8939819335938
+   ],
+   [
+    35.925201416015625,
+    628.9130249023438,
+    299.2640686035156,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.1551208496094,
+    655.8939819335938
+   ],
+   [
+    36.24420166015625,
+    654.9130249023438,
+    299.842529296875,
+    668.8939819335938
+   ],
+   [
+    36.0077018737793,
+    667.9130249023438,
+    299.17572021484375,
+    681.8939819335938
+   ],
+   [
+    36.0077018737793,
+    680.9130249023438,
+    150.70799255371094,
+    694.8939819335938
+   ]
+  ],
+  "en": "*The Warden knows the ancient tales of the secret tongues of birds and words of wolves.* **Apprentice (Willpower, Personality)** By spending 5 Magicka, the Character can use the Beast Tongue Racial Ability of the Bosmer for a number of minutes equal to their Prs Bonus. If the character is a Bosmer they can use this talent at the same cost to ignore the Perception test to speak with unfamiliar animals entirely. The talent can be used this way before or after the test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    322.78448486328125,
+    56.391998291015625,
+    397.0164794921875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Tales of Kinship",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    69.91300201416016,
+    578.0592041015625,
+    83.71800231933594
+   ],
+   [
+    324.05389404296875,
+    82.91300201416016,
+    496.8397216796875,
+    96.71800231933594
+   ],
+   [
+    323.815185546875,
+    96.11100006103516,
+    491.52001953125,
+    109.3219985961914
+   ],
+   [
+    324.0242004394531,
+    109.11100006103516,
+    440.6451110839844,
+    122.3219985961914
+   ],
+   [
+    323.5072021484375,
+    121.91300201416016,
+    578.268310546875,
+    135.8939971923828
+   ],
+   [
+    324.2771911621094,
+    134.91299438476562,
+    578.3119506835938,
+    148.8939971923828
+   ],
+   [
+    323.410400390625,
+    147.91299438476562,
+    578.76904296875,
+    161.8939971923828
+   ],
+   [
+    324.24420166015625,
+    160.91299438476562,
+    578.32275390625,
+    174.8939971923828
+   ],
+   [
+    324.2221984863281,
+    173.91299438476562,
+    578.3687133789062,
+    187.8939971923828
+   ],
+   [
+    323.8174133300781,
+    186.91299438476562,
+    578.14306640625,
+    200.8939971923828
+   ],
+   [
+    324.54339599609375,
+    199.91299438476562,
+    380.7204284667969,
+    213.8939971923828
+   ]
+  ],
+  "en": "*The Warden knows the secret stories of Y’ffre’s creatures, and can weave themselves to become a part of them.* **Journeyman (Willpower, Personality) Requires: Tale of Tongues** Any creature from the list in the Call of Nature spell that has been sufficiently calmed by the use of the Profession[Animal Training] skill or through the use of Beast Tongue can, over the course of a Long Rest, become the target of a ritual. This ritual requires 50 drakes worth of ritual ingredients and 30 Magicka Points to strike a bargain with the spirits of Yffre’s sacred beasts.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    323.5072021484375,
+    225.91299438476562,
+    578.7579956054688,
+    239.8939971923828
+   ],
+   [
+    324.2771911621094,
+    238.91299438476562,
+    578.2916259765625,
+    252.8939971923828
+   ],
+   [
+    324.4664001464844,
+    251.91299438476562,
+    577.9627685546875,
+    265.8940124511719
+   ],
+   [
+    324.4664001464844,
+    264.9129943847656,
+    578.1925659179688,
+    278.8940124511719
+   ],
+   [
+    322.9902038574219,
+    277.9129943847656,
+    578.5855712890625,
+    291.8940124511719
+   ],
+   [
+    323.85040283203125,
+    290.9129943847656,
+    546.9932250976562,
+    304.8940124511719
+   ]
+  ],
+  "en": "At the conclusion of the ritual, the Warden and the target make an Opposed Willpower test. The Warden may spend an additional 30 Magicka Points to gain an additional Degree of Success on their test as many times as they are able. If the Warden wins this opposed test they can learn the Call of Nature(X) spell, where X is the target’s creature type.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    322.78448486328125,
+    316.3919982910156,
+    444.6661682128906,
+    330.3840026855469
+   ]
+  ],
+  "en": "Tales of Brotherhood (X)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    329.9129943847656,
+    578.0172729492188,
+    343.7179870605469
+   ],
+   [
+    324.1308898925781,
+    342.9129943847656,
+    491.8236389160156,
+    356.7179870605469
+   ],
+   [
+    324.10888671875,
+    356.1109924316406,
+    466.5467529296875,
+    369.3219909667969
+   ],
+   [
+    324.0242004394531,
+    369.1109924316406,
+    443.8680725097656,
+    382.3219909667969
+   ],
+   [
+    322.95831298828125,
+    381.9129943847656,
+    578.4454345703125,
+    395.8940124511719
+   ],
+   [
+    324.2771911621094,
+    394.9129943847656,
+    578.3121948242188,
+    408.8940124511719
+   ],
+   [
+    324.24420166015625,
+    407.9129943847656,
+    578.2335205078125,
+    421.8940124511719
+   ],
+   [
+    324.2673034667969,
+    420.9129943847656,
+    578.4457397460938,
+    434.8940124511719
+   ],
+   [
+    324.24420166015625,
+    433.9129943847656,
+    578.5819091796875,
+    447.8940124511719
+   ],
+   [
+    323.8174133300781,
+    446.9129943847656,
+    578.3904418945312,
+    460.8940124511719
+   ],
+   [
+    324.24420166015625,
+    459.9129943847656,
+    578.1463623046875,
+    473.8940124511719
+   ],
+   [
+    324.24530029296875,
+    472.9129943847656,
+    566.7700805664062,
+    486.8940124511719
+   ]
+  ],
+  "en": "*The Warden knows the ancient tales of Men, Mer and Beastfolk that befriended the fiercest beasts of Y’ffre.* **Expert (Willpower, Personality) Requires: Tales of Kinship** The Character deepens the bond between one of their oathbound Beasts and themselves, turning it into a familiar. When this Talent is purchased, choose one creature type (X) that you have a bargain with. When the Warden summons this creature, they can choose to temporarily reduce their Maximum Magicka Pool by the Spell Cost for a number of days equal to their Personality Bonus. The familiar is summoned for as long as the Warden’s Magicka Pool is reduced in this way.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    323.9361877441406,
+    498.9129943847656,
+    578.3843994140625,
+    512.8939819335938
+   ],
+   [
+    323.8174133300781,
+    511.9129943847656,
+    578.3290405273438,
+    525.8939819335938
+   ],
+   [
+    324.4664001464844,
+    524.9130249023438,
+    400.0903015136719,
+    538.8939819335938
+   ]
+  ],
+  "en": "If the familiar dies before this effect ends, the Warden’s Magicka Pool is restored. Only one familiar can be summoned at any given time.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    322.6129150390625,
+    550.9130249023438,
+    578.0347290039062,
+    564.718017578125
+   ],
+   [
+    324.1308898925781,
+    563.9130249023438,
+    358.890869140625,
+    577.718017578125
+   ]
+  ],
+  "en": "*This talent can be purchased multiple times for each creature type (X).*",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

@@ -1,0 +1,29 @@
+@@ 1 titulo
+The Fingers-Knife
+
+@@ 2 par
+*“The Fingers-Knife serves as five, protecting your cardinal points and your central theory; five thrusts, spaced microseconds apart, like tapping the desk bored, waiting for morning bread.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Expert) **Cost:** 500 XP **Difficulty:** -20 **Effect:** Before the technique test, character chooses a target within melee range. On success the character may immediately make a standard melee attack against target opponent as a Free Action, using the results of the technique test in place of the attack test. When resolving the attack, roll for damage five times and use the largest result. This does not stack with the Proven Weapon Quality or the Savage Trait. The target of this attack may not attack the character until the beginning of their (the character’s) next Turn.
+
+@@ 3 titulo
+The Gaze of Confusion
+
+@@ 4 par
+*“Paint fake eyes all over your face and then hide your real ones among them; the opponent can no longer read where you look.”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Effect:** This technique must be activated at the beginning of a round and its effect remains until the end of that round. Other characters must pass a +0 Perception or Observe test in order to be able to perform a defensive reaction in response to the Sword-Singer’s attacks.
+
+@@ 5 titulo
+The Threat of Mirrors
+
+@@ 6 par
+*“Using the Math Athlete, you could occur several places during a single duel, illustrious and sure.”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Effect:** This technique must be activated at the beginning of a round and its effect remains until the end of that round. Other characters must pass a Perception or Observe test with a -20 penalty before being allowed make attacks or reactions against the Sword-Singer each time they wish to do so. The Sword-Singer then loses a Stamina Point when the effect ends.
+
+@@ 7 titulo
+The Vectoring Cygnet
+
+@@ 8 par
+*“Arm out, knee down, coal on the teeth to hide your smile.”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** Variable **Effect:** This technique is activated as a Free Action, but only before a standard melee attack. The sword-singer chooses the penalty of the test. The target of the character’s next successful melee attack cannot react to that attack unless they pass a Perception or Observe test with a penalty equal to the penalty the swordsinger chose for the technique.
+
+@@ 9 titulo
+The Bone Shaver
+
+@@ 10 par
+*“Bellguard down, over, hold. Strike at 80 grams, any degree but this one.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Difficulty:** -10 per X **Effect:** The swordsinger selects a target in melee range and tests this technique, choosing the penalty of the test. If successful, they can immediately make a melee attack against the target as a Free Action using Shehai Shen She Ru. The swordsinger can choose the hit location freely. The target’s wound threshold is reduced by X for the purposes of resolving this attack.

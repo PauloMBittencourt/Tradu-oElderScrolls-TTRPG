@@ -1,0 +1,738 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.98500061035156,
+    49.75978088378906,
+    104.56071472167969,
+    72.97978210449219
+   ]
+  ],
+  "en": "Lichdom",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.217899322509766,
+    82.91300201416016,
+    298.95770263671875,
+    96.71800231933594
+   ],
+   [
+    36.097900390625,
+    95.91300201416016,
+    299.1287841796875,
+    109.71800231933594
+   ],
+   [
+    36.13090133666992,
+    108.91300201416016,
+    299.2060546875,
+    122.71800231933594
+   ],
+   [
+    36.145198822021484,
+    121.91300201416016,
+    301.85052490234375,
+    135.71800231933594
+   ],
+   [
+    35.217899322509766,
+    134.91299438476562,
+    298.8425598144531,
+    148.71800231933594
+   ],
+   [
+    36.01319885253906,
+    147.91299438476562,
+    281.00079345703125,
+    161.71800231933594
+   ]
+  ],
+  "en": "*Liches are necromancers who have embraced undeath: they have used an object known as a Phylactery to transfer their soul out of their body so that it might be bound to them again at the moment of their death, thus rendering themselves immortal, undead beings. Liches are resistant to several elements, and able to harness more magicka for spells (a side effect of the transformation process).*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.7626647949219,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    135.73040771484375,
+    200.8939971923828
+   ]
+  ],
+  "en": "The character has completed the Rite of Unlife Ritual successfully and has become a Lich.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.024200439453125,
+    213.11099243164062,
+    299.54864501953125,
+    226.32200622558594
+   ],
+   [
+    36.510398864746094,
+    226.11099243164062,
+    86.21940612792969,
+    239.32200622558594
+   ]
+  ],
+  "en": "**Requires 500 XP The Rite of Unlife having been successfully completed.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.973201751708984,
+    247.93600463867188,
+    149.46759033203125,
+    266.5119934082031
+   ]
+  ],
+  "en": "The Rite of Unlife",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    264.9129943847656,
+    298.9539489746094,
+    278.7179870605469
+   ],
+   [
+    34.7317008972168,
+    277.9129943847656,
+    173.74197387695312,
+    291.7179870605469
+   ]
+  ],
+  "en": "*This ritual can be purchased outside of having the Lichdom Elite Advance, being a prerequisite of it.*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    303.9129943847656,
+    299.3058776855469,
+    317.8940124511719
+   ],
+   [
+    36.222198486328125,
+    316.9129943847656,
+    299.0062255859375,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.135498046875,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    299.1824951171875,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.6366271972656,
+    369.8940124511719
+   ],
+   [
+    36.45539855957031,
+    368.9129943847656,
+    254.56553649902344,
+    382.8940124511719
+   ]
+  ],
+  "en": "Lichdom is achieved through the Rite of Unlife, an advanced ritual known only to a select few. Becoming a Lich is not a simple task, and simply learning the details of the Rite of Unlife is a difficult task. If a character manages to discover the secret (such as by finding a copy of the forbidden Tome of Unlife) then they can perform it themselves using the following steps:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9031982421875,
+    394.9129943847656,
+    299.4412536621094,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    299.7722473144531,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.4619445800781,
+    434.8940124511719
+   ],
+   [
+    36.0077018737793,
+    433.9129943847656,
+    299.79498291015625,
+    447.8940124511719
+   ],
+   [
+    36.543399810791016,
+    446.9129943847656,
+    299.86212158203125,
+    460.8940124511719
+   ],
+   [
+    36.277198791503906,
+    459.9129943847656,
+    299.80853271484375,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    135.05279541015625,
+    486.8940124511719
+   ]
+  ],
+  "en": "Becoming a Lich essentially requires enchanting one’s corpse with one’s own soul. This is a three step process, and takes roughly two weeks. First, a number of minor rituals are performed which result in the character’s soul being bound to a temporary storage vessel, known as a Phylactery. Second, the character must remain near the Phylactery for several days as the transfer of their soul completes.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    498.9129943847656,
+    299.7693176269531,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    301.70758056640625,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    299.39080810546875,
+    538.8939819335938
+   ],
+   [
+    35.84489822387695,
+    537.9130249023438,
+    77.1718978881836,
+    551.8939819335938
+   ]
+  ],
+  "en": "Finally, a third ritual is performed, ending at the exact moment the transfer completes. During this phase, the character dies, and their soul is re-bound to their corpse, granting them full Lichdom.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    563.9130249023438,
+    299.0306396484375,
+    577.8939819335938
+   ],
+   [
+    36.25630187988281,
+    576.9130249023438,
+    299.30291748046875,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    299.5016174316406,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.2002258300781,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.3572998046875,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    299.18707275390625,
+    642.8939819335938
+   ],
+   [
+    36.45539855957031,
+    641.9130249023438,
+    299.3171691894531,
+    655.8939819335938
+   ],
+   [
+    36.416900634765625,
+    654.9130249023438,
+    298.6455993652344,
+    668.8939819335938
+   ]
+  ],
+  "en": "In game terms, the first stage requires a week long set of rituals to prepare the Phylactery, and the character’s body, for the transition to undeath. Successfully completing these rites requires passing a single -20 Necromancy skill test. The GM should make this test for the character in secret, and note the results. The rites themselves will vary depending on the source from which the character learns of them, but they invariably require a number of gruesome components (the details of which are left to the GM).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    680.9130249023438,
+    301.44317626953125,
+    694.8939819335938
+   ],
+   [
+    35.507198333740234,
+    693.9130249023438,
+    299.1424865722656,
+    707.8939819335938
+   ],
+   [
+    36.45539855957031,
+    706.9130249023438,
+    299.2112731933594,
+    720.8939819335938
+   ],
+   [
+    36.466400146484375,
+    719.9130249023438,
+    299.83941650390625,
+    733.8939819335938
+   ]
+  ],
+  "en": "The character must also choose an object to be their Phylactery. After the Phylactery is chosen and the preparatory rites are complete, the character is then bound to the Phylactery. If this object passes further than 3 meters away from them while they",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4664001464844,
+    56.913002014160156,
+    578.8284912109375,
+    70.89399719238281
+   ],
+   [
+    315.54339599609375,
+    69.91300201416016,
+    378.5448303222656,
+    83.89399719238281
+   ]
+  ],
+  "en": "are bound to it, then the character is killed instantly and their soul destroyed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    95.91300201416016,
+    578.4454345703125,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    580.3721313476562,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    578.03271484375,
+    135.8939971923828
+   ],
+   [
+    315.2221984863281,
+    134.91299438476562,
+    578.2545166015625,
+    148.8939971923828
+   ],
+   [
+    315.54339599609375,
+    147.91299438476562,
+    578.6840209960938,
+    161.8939971923828
+   ],
+   [
+    315.24420166015625,
+    160.91299438476562,
+    578.8350830078125,
+    174.8939971923828
+   ],
+   [
+    315.4554138183594,
+    173.91299438476562,
+    578.5538330078125,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    578.8546752929688,
+    200.8939971923828
+   ],
+   [
+    315.2771911621094,
+    199.91299438476562,
+    577.6469116210938,
+    213.8939971923828
+   ]
+  ],
+  "en": "The second stage simply requires that the character remain bound to the Phylactery for one week. The third and final stage is a ritual, completed on the last day of the second stage. Completing this ritual requires a Necromancy skill test with a -30 penalty, and several hours. The ritual culminates at the precise moment that the transfer of the character’s soul to and from the Phylactery completes: the character is simultaneously killed and their soul is re-bound to their body. They are now a Lich and are no longer bound to the Phylactery in any way. Apply the appropriate effects.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    225.91299438476562,
+    578.1552734375,
+    239.8939971923828
+   ],
+   [
+    315.0351867675781,
+    238.91299438476562,
+    578.3721313476562,
+    252.8939971923828
+   ],
+   [
+    315.24420166015625,
+    251.91299438476562,
+    493.56207275390625,
+    265.8940124511719
+   ]
+  ],
+  "en": "If the character fails the test, failed the test for the rites in the first stage, or the ritual is interrupted somehow, then the Lich is killed instantly and their soul destroyed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    277.9129943847656,
+    578.4992065429688,
+    291.8940124511719
+   ],
+   [
+    314.410400390625,
+    290.9129943847656,
+    578.6257934570312,
+    304.8940124511719
+   ],
+   [
+    315.0076904296875,
+    303.9129943847656,
+    578.3920288085938,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.848388671875,
+    330.8940124511719
+   ],
+   [
+    315.2221984863281,
+    329.9129943847656,
+    484.07568359375,
+    343.8940124511719
+   ]
+  ],
+  "en": "If a Lich does not preserve its body with the Rite of Mortal Transcendence, when it reaches its natural age of death, its body will die, though its spirit will continue to inhabit it, and it will begin to rot away over about a month, and have its Personality reduced to 5, and gain the Skeletal trait.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    351.9360046386719,
+    381.1224365234375,
+    370.5119934082031
+   ]
+  ],
+  "en": "Lich Traits",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    369.1109924316406,
+    383.36907958984375,
+    382.3219909667969
+   ]
+  ],
+  "en": "**Dark Sight**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    382.1109924316406,
+    412.3420104980469,
+    395.3219909667969
+   ]
+  ],
+  "en": "**Immune to Frost.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    395.1109924316406,
+    514.8057861328125,
+    408.3219909667969
+   ]
+  ],
+  "en": "**Resistance (Shock, Normal Weapons, 3).**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    408.1109924316406,
+    405.5671081542969,
+    421.3219909667969
+   ]
+  ],
+  "en": "**Power Well (25)**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    420.9129943847656,
+    507.12615966796875,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Skeletal Claws:** 1d8 Slashing, Reach 1m",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    433.9129943847656,
+    578.3056030273438,
+    447.8940124511719
+   ],
+   [
+    333.24420166015625,
+    446.9129943847656,
+    578.2357177734375,
+    460.8940124511719
+   ],
+   [
+    333.0076904296875,
+    459.9129943847656,
+    578.3529052734375,
+    473.8940124511719
+   ],
+   [
+    332.9031982421875,
+    472.9129943847656,
+    578.4764404296875,
+    486.8940124511719
+   ],
+   [
+    333.2991943359375,
+    485.9129943847656,
+    364.78118896484375,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Undead:** The Lich does not eat, breathe, or require organs to function. The Lich is immune to disease, poison, passive wound effects, aging, Fatigue, Dazed, Deafened, and Organ Damage. Liches cannot take actions that would cause them fatigue.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    507.9360046386719,
+    418.90771484375,
+    526.5120239257812
+   ]
+  ],
+  "en": "Special Abilities",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    537.3920288085938,
+    390.80865478515625,
+    551.3839721679688
+   ]
+  ],
+  "en": "Dark Ceremony",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    551.1110229492188,
+    471.2022705078125,
+    564.322021484375
+   ],
+   [
+    314.5072021484375,
+    563.9130249023438,
+    577.9434814453125,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.53173828125,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    580.369873046875,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.201416015625,
+    616.8939819335938
+   ],
+   [
+    315.2673034667969,
+    615.9130249023438,
+    485.2692565917969,
+    629.8939819335938
+   ]
+  ],
+  "en": "**Cost: 1 SP + [15 x corpse] Magicka** As a Primary Cast Magic Action, the Lich can immediately raise a number of nearby corpses up to their WB for 1 minute, using the profile of Zombies. They will attack any living beings nearby, and are not bound to the will of the Lich, but they will not be hostile to them either. This is not spell :)",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ }
+]

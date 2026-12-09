@@ -1,0 +1,11 @@
+@@ 1 titulo
+Capítulo 6: Magia
+
+@@ 2 centro
+*“O Encanto se intensifica com a energia que você lhe oferece, com suas próprias habilidades, como todos os feitiços. Sua imaginação*
+
+@@ 3 par
+*e sua Vontade são as chaves. Não é preciso um feitiço que lhe dê resistência ao ar ou às flores; depois de conjurar o Encanto, você deve até esquecer que precisa de um feitiço para resistir ao fogo. Não me entenda mal: resistir não significa ignorar que o fogo é real. Você sentirá a substância da chama, sua textura, sua fome e até seu calor, mas saberá que ela não poderá machucá-lo.”*
+
+@@ 4 centro
+*Sotha Sil, “2920, O Último Ano da Primeira Era”*

@@ -1,0 +1,32 @@
+@@ 1 titulo
+Pergaminhos de Feitiço
+
+@@ 2 par
+São itens mágicos feitos por Encantamento. Combinam conjuração de feitiços e encantamento, guardando a magia em um pergaminho com runas que reproduzem o efeito quando lidas.
+
+@@ 3 par
+**O básico:** Pergaminhos são de uso único e ativados com a ação Conjurar Magia. O feitiço armazenado é lançado automaticamente, sem custo de magicka; conta como sucesso com GS iguais à {Força do Vínculo} do pergaminho, que representa a qualidade da inscrição. O efeito é reproduzido exatamente como definido pelo criador, inclusive Sobrecarga ou extensão por Manutenção, quando aplicável.
+
+@@ 4 par
+**Aprendendo feitiços:** Só é possível criar pergaminhos de feitiços convencionais ou não convencionais que o personagem conheça. Um feitiço acima de seu grau em Encantamento pode ser difícil de usar.
+
+@@ 5 par
+Siga estas etapas para criar um pergaminho de feitiço:
+
+@@ 6 titulo
+Etapa 1: Reunir Materiais
+
+@@ 7 par
+Criar o pergaminho exige cerca de 25 drakes em materiais e um ritual de 1 hora.
+
+@@ 8 titulo
+Etapa 2: Criar o Pergaminho
+
+@@ 9 par
+Escolha um feitiço conhecido e faça um teste de Encantamento com −10 por nível em que o feitiço superar seu grau na perícia. Pague o custo como se o lançasse, com sua magicka ou a energia de uma gema da alma (que não é destruída). Decida se usará Sobrecarga (com seu Bônus de Vontade para o efeito do pergaminho) ou estenderá a duração por Manutenção, quando aplicável, e pague os custos respectivos.
+
+@@ 10 titulo
+Etapa 3: Finalizar o Pergaminho
+
+@@ 11 par
+Se passar, o pergaminho é criado. Sua Força do Vínculo é igual aos GS do teste de Encantamento. Anote os efeitos para consulta e acrescente o pergaminho ao equipamento do personagem.

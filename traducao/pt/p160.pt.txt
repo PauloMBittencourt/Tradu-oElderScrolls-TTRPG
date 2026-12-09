@@ -1,0 +1,89 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Resultado**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 celula
+**Resultado**
+
+@@ 6 celula
+**Efeito**
+
+@@ 7 celula
+Os olhos ficam azuis por 1d5 horas.
+
+@@ 8 celula
+O hálito fica refrescante por 1d5 horas.
+
+@@ 9 celula
+Surge uma cicatriz estranha e aleatória.
+
+@@ 10 celula
+O personagem fica invisível para si mesmo.
+
+@@ 11 celula
+O cabelo fica verde por 1d5 horas.
+
+@@ 12 celula
+A pele fica transparente por 1d5 minutos.
+
+@@ 13 celula
+O hálito fica fétido por 1d5 horas.
+
+@@ 14 celula
+Sente cheiro de fumaça por 1d5 horas.
+
+@@ 15 celula
+Sua em excesso por 1d5 minutos.
+
+@@ 16 celula
+Sente uma sede extrema.
+
+@@ 17 celula
+Sente coceira pelo corpo por 1d5 minutos.
+
+@@ 18 celula
+Sente um gosto residual estranho.
+
+@@ 19 celula
+A voz fica mais grave por 1d5 horas.
+
+@@ 20 celula
+Fica muito perfumado por 1d5 minutos.
+
+@@ 21 celula
+O cabelo cresce depressa por uma semana.
+
+@@ 22 titulo
+Reações Adversas Alquímicas
+
+@@ 23 par
+Há dois tipos de reação adversa de poções: na criação e no consumo. **Por padrão, role 1d4 na tabela correspondente.** Em geral, some ao resultado o nível do efeito que causou a reação, conforme a regra específica.
+
+@@ 24 centro
+**Reações Adversas de Criação**
+
+@@ 25 par
+**Nada!:** A poção borbulha sem parar, mas funciona normalmente. **Nada!:** É espessa, marrom e malcheirosa, mas parece normal; conte como reação adversa. **Puf!:** Vira uma coluna de espuma e se perde. **Ops!:** Vira massa borrachuda; perde-se a poção. Teste Sorte ou as ferramentas também são destruídas. **Eca!:** Tem odor terrível e grumos; conte como reação adversa. **Fsss:** Ferve sem controle, exalando vapores horríveis; perde-se a poção. Todos na área testam Vontade ou vomitam. **Veneno!:** Exala vapores tóxicos. Quem os respirar sofre 1d8 de dano de veneno no corpo; quem beber a poção sofre 3d8. Ignora armadura. **Queima!:** Vira ácido fervente e atravessa o recipiente. Teste Agilidade ou sofra 1d6 de dano em local aleatório. Poção e ferramentas se perdem. **O Quê?:** Fica negra, borbulha e solta vapor que parece gritar; conte como reação adversa. **Bum!:** Explode, causando 2d8 de dano de fogo a todos a até 5 m. Poção e ferramentas se perdem, junto com bastante cabelo.
+
+@@ 26 titulo
+Reações Adversas de Poções
+
+@@ 27 par
+Alguns resultados acima indicam que a própria poção sofreu reação adversa: ganhou um efeito extra, geralmente negativo. Marque-a assim na ficha. Ao consumi-la, role 1d10 na tabela abaixo.
+
+@@ 28 centro
+**Reações Adversas de Poções**
+
+@@ 29 par
+**Podia Ser Pior!:** Role 2d8 na tabela de Efeitos Menores e aplique o resultado junto aos efeitos normais. **Nada!:** Nada acontece. **Eca!:** A poção funciona, mas tem gosto horrível. Teste Vontade com −20 ou vomite sem controle e fique indefeso por 1 rodada. **Veneno!:** Além dos efeitos normais, causa 2d10 de dano de veneno no corpo, ignorando armadura. **Não Enxergo!:** Além dos efeitos normais, causa Cegueira por 1d5 horas. **Queima!:** Além dos efeitos normais, o personagem pega fogo e recebe Queimando (1) no corpo. **Paralisia!:** Fica Paralisado imediatamente por 1d5 rodadas. **Veneno Letal!:** Além dos efeitos normais, sofre 3d8 de dano de veneno no corpo, ignorando armadura.
+
+@@ 30 centro
+**Efeitos menores**

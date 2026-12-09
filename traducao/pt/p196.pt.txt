@@ -1,0 +1,71 @@
+@@ 1 celula
+**D20**
+
+@@ 2 celula
+**Efeito de Corrupção**
+
+@@ 3 celula
+O personagem tem tremores violentos e sofre −10 em testes baseados em Agilidade.
+
+@@ 4 celula
+Os olhos ficam vermelhos e turvos; sofre −10 em testes de Observar.
+
+@@ 5 celula
+PVg máximo em 1.
+
+@@ 6 celula
+Sente-se exausto e sofre 1 nível de Fadiga até saciar a sede de dor.
+
+@@ 7 celula
+Tiques perturbadores impõem −10 em testes baseados em Personalidade.
+
+@@ 8 celula
+Os músculos atrofiam; sofre −10 em testes baseados em Força.
+
+@@ 9 celula
+Feridas dolorosas surgem na pele; recebe Sangrando (1) sempre que sofrer dano.
+
+@@ 10 celula
+vomita por 1d4 rodadas e recebe 1 nível de Fadiga.
+
+@@ 11 celula
+Sente o corpo pesado e aumenta a Carga em 1 nível.
+
+@@ 12 celula
+Fica lento e reduz a Velocidade pela metade.
+
+@@ 13 celula
+testes de Profissão, inclusive Medicina, e conjuração com componentes somáticos.
+
+@@ 14 celula
+Não consegue se concentrar e sofre −10 em testes de Percepção.
+
+@@ 15 celula
+Pústulas negras surgem; sofre os efeitos de uma Doença Comum aleatória.
+
+@@ 16 celula
+todos que vejam seu rosto descoberto, até aliados e amigos próximos.
+
+@@ 17 celula
+A ansiedade impõe −20 em testes baseados em Vontade.
+
+@@ 18 celula
+O vício impõe −20 em testes de Inteligência.
+
+@@ 19 titulo
+Efeitos de Corrupção
+
+@@ 20 par
+Sempre que o Índice de Corrupção superar o Bônus de Resistência, role 1d20 na tabela e zere o índice. Corrupção representa doenças, vício na dor e alterações psicológicas. Se tiver menos PD armazenados que Efeitos de Corrupção, o personagem sofrerá esses efeitos.
+
+@@ 21 centro
+A pele se estica sobre os ossos, dando aparência ressequida e reduzindo o máximo de
+
+@@ 22 par
+A constituição enfraquece: −10 em Resistência, exceto para evitar a morte. Os olhos ficam sensíveis à luz: −10 em testes visuais sob sol ou tochas fortes. Torna-se antissocial: −20 em Comando, Comércio e Persuasão. Adoece e testa Resistência uma vez ao dia, a critério do Mestre; se falhar,
+
+@@ 23 centro
+Os dedos tremem; perde coordenação fina e sofre −20 em Subterfúgio, outros
+
+@@ 24 par
+Tocado por Oblivion, torna-se mórbido e fanático: −20 em testes de Personalidade, mas +10 em Conjuração, Magia da Carne e Profissão [Medicina]. Uma imagem de sua feiura interior o assombra: causa Pânico +0 em

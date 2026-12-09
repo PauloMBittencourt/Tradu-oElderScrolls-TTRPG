@@ -1,0 +1,41 @@
+@@ 1 par
+**Empaladora:** Se a arma fizer um Ataque de Oportunidade contra alguém que se aproxima e causar perda de PV, o alvo para de se mover naquele turno.
+
+@@ 2 par
+**Corpo a Corpo:** Pode ser usada com o Estilo de Combate Desarmado e conta como Desarmada para calcular dano. Enquanto a empunha, o personagem pode realizar ações que exijam mão aberta com −10.
+
+@@ 3 par
+**Gancho:** Permite derrubar e puxar oponentes e suas armas. Defesas contra suas Ações Especiais Desarmar, Tomar Arma e Derrubar sofrem −10.
+
+@@ 4 par
+**Mágica:** Pode ferir alvos que resistiriam ou seriam imunes a armas comuns, como fantasmas.
+
+@@ 5 par
+**Montada:** Devido ao peso e equilíbrio, só pode ser usada sobre uma montaria e se o personagem se mover.
+
+@@ 6 par
+**Primitiva:** Role o dano duas vezes e use o menor resultado.
+
+@@ 7 par
+**Confiável:** Role o dano duas vezes e use o maior resultado.
+
+@@ 8 par
+**Recarga (X):** Após atacar, gaste X PA com a Ação Secundária Preparar para recarregar antes de atacar novamente.
+
+@@ 9 par
+**Quebra-Escudos:** Ataques com esta arma reduzem pela metade a RB de escudos usados para bloqueá-los (arredonde para cima).
+
+@@ 10 par
+**Funda:** Usa pedras pequenas e objetos semelhantes como munição. É possível comprar ou fabricar munição própria, mas o bônus de dano do material não se aplica.
+
+@@ 11 par
+**Pequena:** Não pode Aparar nem Contra-Atacar armas de duas mãos. Prepará-la não custa PA. Pode ser ocultada com teste de Subterfúgio. Inimigos com armas normais podem fazer Ataques de Oportunidade contra quem entrar em seu alcance com ela.
+
+@@ 12 par
+**Laço:** Permite as Ações Especiais Golpe e Derrubar sem o limite de alcance de 2 m. Use sempre Estilo de Combate do atacante contra Atletismo ou Esquiva do defensor.
+
+@@ 13 par
+**Arremesso (X/Y/Z):** Pode ser lançada como ataque à distância a X/Y/Z metros. Resolva normalmente, podendo usar Força no teste; causa seu dano normal, mas ignora Cortante, Esmagamento e Fendente.
+
+@@ 14 par
+**Desajeitada:** Aparar ou Contra-Atacar com esta arma sofre −20.

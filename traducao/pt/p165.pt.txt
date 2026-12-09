@@ -1,0 +1,95 @@
+@@ 1 celula
+**Nível total de feitiços**
+
+@@ 2 celula
+**Energia mínima da alma**
+
+@@ 3 celula
+1/min
+
+@@ 4 celula
+1/h
+
+@@ 5 celula
+1/dia
+
+@@ 6 celula
+1/sem.
+
+@@ 7 celula
+1/mês
+
+@@ 8 celula
+1/ano
+
+@@ 9 celula
+nunca
+
+@@ 10 titulo
+Encantamentos Constantes
+
+@@ 11 par
+Esta seção explica como criar e usar encantamentos constantes.
+
+@@ 12 par
+**O básico:** Encantamentos passivos aplicáveis a qualquer item, que afetam continuamente quem o veste ou empunha. **Seus efeitos são aplicados no início de cada rodada, independentemente da duração normal.** Se dissipados, voltam após 1d4 rodadas. Não exigem recarga nem têm reserva de energia da alma. O usuário pode ativá-los ou desativá-los voluntariamente a qualquer momento.
+
+@@ 13 par
+**Aprendendo efeitos e formas:** Pode-se usar qualquer efeito de qualquer escola que tenha o atributo Manutenção e duração definida, mesmo sem conhecer o feitiço correspondente.
+
+@@ 14 par
+**Encantamentos de vários efeitos:** Podem conter até três efeitos. São mais difíceis de criar e exigem o talento **Encantador Múltiplo (página 77)**.
+
+@@ 15 par
+**Material de consulta:** A lista completa de efeitos está no Apêndice.
+
+@@ 16 titulo
+Etapa 1: Escolher o Item
+
+@@ 17 par
+Escolha o item a encantar. Qualquer item serve, mas alguns têm NE baixo demais para efeitos poderosos. Itens sem nível indicado têm NE 10.
+
+@@ 18 titulo
+Etapa 2: Escolher a Gema da Alma
+
+@@ 19 par
+Escolha uma gema com energia da alma armazenada. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 20 titulo
+Etapa 3: Escolher os Efeitos Constantes
+
+@@ 21 par
+Eles não seguem as regras normais de criação de feitiços. Escolha os efeitos e compare a soma de seus níveis com a tabela abaixo.
+
+@@ 22 centro
+**Energia da alma e níveis de encantamento**
+
+@@ 23 par
+**Os efeitos escolhidos devem ter o atributo Manutenção e uma duração específica.**
+
+@@ 24 par
+**Forma Etérea e efeitos de Conjuração ou Necromancia não podem ser escolhidos.**
+
+@@ 25 par
+Se a gema tiver energia suficiente, prossiga; caso contrário, o encantamento não consegue se sustentar e é impossível criá-lo.
+
+@@ 26 titulo
+Etapa 4: Criar o Encantamento
+
+@@ 27 par
+O ritual leva cerca de 8 horas e consome aproximadamente 100 drakes em materiais.
+
+@@ 28 par
+Faça um teste de Encantamento com −10 por nível em que o nível **total** dos efeitos superar seu grau na perícia, se aplicável.
+
+@@ 29 titulo
+Etapa 5: Finalizar o Encantamento
+
+@@ 30 par
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se passar no teste, o item encantado é criado. Anote os efeitos para consulta.
+
+@@ 31 par
+**Regra opcional — Encantamentos Constantes Amaldiçoados:** Se o grupo usar esta regra, o seguinte efeito também poderá ser incluído: **Nome:** Maldição. **Regra:** O usuário não pode desativar o encantamento. Pode testar Vontade logo após equipá-lo para removê-lo. Depois disso, o NF determina a frequência de novas tentativas:
+
+@@ 32 centro
+Este efeito só pode ser aplicado a Encantamentos Constantes.

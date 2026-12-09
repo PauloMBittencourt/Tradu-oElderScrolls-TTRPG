@@ -1,0 +1,489 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    47.70240020751953,
+    73.25988006591797,
+    73.45240783691406,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Result**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    318.730712890625,
+    73.25988006591797,
+    342.1607360839844,
+    85.2698745727539
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.55809783935547,
+    248.93382263183594,
+    165.6471405029297,
+    261.6438293457031
+   ]
+  ],
+  "en": "mind is lost forever.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.52079772949219,
+    264.1838073730469,
+    506.0848693847656,
+    276.8938293457031
+   ]
+  ],
+  "en": "The character winks out of this reality and re-appears 2d4 minutes later. Where did they go? Nobody knows!",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.75389862060547,
+    369.9334716796875,
+    376.4098815917969,
+    382.64349365234375
+   ]
+  ],
+  "en": "around!). The character returns with the dazed condition for 1d10 rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.73090362548828,
+    385.1833801269531,
+    558.4554443359375,
+    397.8934020996094
+   ]
+  ],
+  "en": "A wild and dangerous Shadow Horror (page 238) pops into existence within 15 meters of the character, and persists for 1",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.55809783935547,
+    397.1833801269531,
+    437.283203125,
+    409.8934020996094
+   ]
+  ],
+  "en": "minute or until it is slain. It detests the character, and will attack them whenever possible.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.52839660644531,
+    554.18310546875,
+    297.92742919921875,
+    566.89306640625
+   ]
+  ],
+  "en": "to this new reality. What this entails is left to the GM.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.73090362548828,
+    569.4330444335938,
+    559.3073120117188,
+    582.1430053710938
+   ]
+  ],
+  "en": "A Sliver of Umbra’Keth (page 239) appears within 30 meters of the character. Its sole purpose is to kill the character or be",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.62740325927734,
+    581.4330444335938,
+    186.49644470214844,
+    594.1430053710938
+   ]
+  ],
+  "en": "destroyed in the attempt.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.68679809570312,
+    659.9328002929688,
+    237.84483337402344,
+    672.6427612304688
+   ]
+  ],
+  "en": "ble shadow realms kills them instantly.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    88.73090362548828,
+    675.1827392578125,
+    549.6343383789062,
+    687.8927001953125
+   ]
+  ],
+  "en": "A Sliver of Umbra’Keth (page 239) appears where the character once was, destroying them instantly as it explodes from",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    89.52839660644531,
+    687.1827392578125,
+    379.4444580078125,
+    699.8927001953125
+   ]
+  ],
+  "en": "their shadow. It will attack all characters around it until it is brought down.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    233.90359497070312,
+    52.72800064086914,
+    377.8780517578125,
+    71.51200103759766
+   ]
+  ],
+  "en": "Major Disharmonies",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    88.52079772949219,
+    88.68412780761719,
+    565.154296875,
+    101.39412689208984
+   ],
+   [
+    89.52839660644531,
+    100.68412780761719,
+    334.87548828125,
+    113.39412689208984
+   ],
+   [
+    89.32710266113281,
+    115.93400573730469,
+    569.1411743164062,
+    128.6439971923828
+   ],
+   [
+    89.69670104980469,
+    127.93400573730469,
+    259.9947509765625,
+    140.6439971923828
+   ],
+   [
+    88.6615982055664,
+    143.1840057373047,
+    542.727783203125,
+    155.8939971923828
+   ],
+   [
+    89.55809783935547,
+    155.1840057373047,
+    474.563232421875,
+    167.8939971923828
+   ],
+   [
+    88.73090362548828,
+    170.4338836669922,
+    568.9739379882812,
+    183.1438751220703
+   ],
+   [
+    88.52079772949219,
+    182.4338836669922,
+    299.57977294921875,
+    195.1438751220703
+   ],
+   [
+    88.52079772949219,
+    197.6838836669922,
+    559.1278686523438,
+    210.3938751220703
+   ],
+   [
+    89.62740325927734,
+    209.6838836669922,
+    277.7364807128906,
+    222.3938751220703
+   ],
+   [
+    88.52079772949219,
+    224.93382263183594,
+    571.244873046875,
+    237.64381408691406
+   ],
+   [
+    89.52839660644531,
+    236.93382263183594,
+    554.6625366210938,
+    249.64381408691406
+   ]
+  ],
+  "en": "The character’s shadow begins to scream as visions of uncountable realities flash before the character’s eyes only to be forgotten a moment later. The character must make a Panic (-20) test. Baleful shadows course through the character, inflicting torment upon them. The character must make an Endurance test or gain the stunned condition for DoF rounds. Visions of alternate realities bleed through into this one. The character’s friends and foes appear to them to be terrible monsters of shadow. The effect lasts 1d4 rounds and they must make a Panic test with a -30 penalty. A specter of darkness appears, cursing the character for their hubris, and strikes them down with ice cold tendrils of shadow. They take 1d10 frost damage to a random hit location. The character completely loses control of the shadows around them, and they lash out at their mind. They cannot use any other congruence powers for the next 1d4 hours. The character’s mind is whisked away to another reality, leaving them unconscious. At the beginning of each round they may test Willpower to attempt to return to reality, but if they fail with degrees of failure beyond their Willpower bonus, their",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    88.52079772949219,
+    279.4336853027344,
+    573.3248901367188,
+    292.1437072753906
+   ],
+   [
+    89.75389862060547,
+    291.4336853027344,
+    574.046875,
+    304.1437072753906
+   ],
+   [
+    89.52839660644531,
+    303.4336853027344,
+    221.80740356445312,
+    316.1437072753906
+   ],
+   [
+    89.32710266113281,
+    318.68359375,
+    552.8011474609375,
+    331.39361572265625
+   ],
+   [
+    89.60759735107422,
+    330.68359375,
+    395.6146545410156,
+    343.39361572265625
+   ],
+   [
+    88.73090362548828,
+    345.9334716796875,
+    559.2239990234375,
+    358.64349365234375
+   ],
+   [
+    89.75389862060547,
+    357.9334716796875,
+    565.9989013671875,
+    370.64349365234375
+   ]
+  ],
+  "en": "The shadows strike back at the character, and turn their power against them. Redirect the power that caused this Disharmony against the character. If such a thing isn’t possible, the character takes 1d8 damage to a random hit location, bypassing armor, natural toughness, and resistances. Dark beings appear from all shadows within 20 meters, whispering the unfathomable secrets of other realities to anyone unlucky enough to hear them. Everyone affected must make a Horror (+0) test. A random person within 50 meters is suddenly swapped with another version of themselves from an alternate reality. This effect only ends when the intruder is slain, or after five minutes when the original returns (though the double might still be",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    88.73090362548828,
+    412.43328857421875,
+    566.35498046875,
+    425.143310546875
+   ],
+   [
+    89.68679809570312,
+    424.43328857421875,
+    175.7457733154297,
+    437.143310546875
+   ],
+   [
+    88.73090362548828,
+    439.6831970214844,
+    542.6650390625,
+    452.3932189941406
+   ],
+   [
+    89.39199829101562,
+    451.6831970214844,
+    559.2361450195312,
+    464.3932189941406
+   ],
+   [
+    89.52839660644531,
+    463.6831970214844,
+    564.37158203125,
+    476.3932189941406
+   ],
+   [
+    89.75389862060547,
+    475.6831970214844,
+    247.4208984375,
+    488.3932189941406
+   ],
+   [
+    88.52079772949219,
+    490.9330749511719,
+    553.0648803710938,
+    503.6430969238281
+   ],
+   [
+    88.52079772949219,
+    502.9330749511719,
+    553.2057495117188,
+    515.64306640625
+   ],
+   [
+    89.82319641113281,
+    514.93310546875,
+    171.78221130371094,
+    527.64306640625
+   ],
+   [
+    89.31500244140625,
+    530.18310546875,
+    566.4790649414062,
+    542.89306640625
+   ],
+   [
+    89.36119842529297,
+    542.18310546875,
+    565.3351440429688,
+    554.89306640625
+   ]
+  ],
+  "en": "All characters within 50 meters take 2d6 damage that ignores armor, natural toughness, and resistances as they are assaulted by their own shadows. All shadows within 25 meters reveal their true forms, showing the myriad possibilities of other realities. All characters witnessing this must make a Horror (-20) test. This effect lasts 1d4 rounds, and characters must make the test each round they are exposed until they fail one (though they can close their eyes to avoid it). All shadow magic powers used in the area automatically cause a minor disharmony. The character blinks out of existence for 1 round, returning with none of their belongings, and a broken mess of a body. They take 2d6 damage that ignores armor, and appear to have suffered years of torture. They are mentally and physically scarred by the ordeal. Each character within 100 meters suffers from a distorted perception of reality, as shadows shift and present false visions, or visions of another world, to them. Each round for 2d10 rounds, everyone affected must make a Willpower test or succumb",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    88.52079772949219,
+    596.6829223632812,
+    557.414794921875,
+    609.3928833007812
+   ],
+   [
+    89.50859832763672,
+    608.6829223632812,
+    551.2937622070312,
+    621.3928833007812
+   ],
+   [
+    89.658203125,
+    620.6829223632812,
+    553.7533569335938,
+    633.3928833007812
+   ],
+   [
+    89.658203125,
+    632.6829223632812,
+    527.3313598632812,
+    645.3928833007812
+   ],
+   [
+    88.52079772949219,
+    647.9328002929688,
+    563.4437866210938,
+    660.6427612304688
+   ]
+  ],
+  "en": "The character sinks into the darkness of their own shadow until they are completely gone. Once inside whatever alternate reality they have been pulled into, they must make a test using their shadow magic Governing Characteristic with a -50 penalty. On success, they have a chance to find their way back, though this takes time (either play a short session for the player later, or simply rule that they return after 3d10 days, battered and bruised). On failure they are lost forever. The character’s own shadow is destroyed, and the shock from losing their link in the middle of manipulating the innumera",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ }
+]

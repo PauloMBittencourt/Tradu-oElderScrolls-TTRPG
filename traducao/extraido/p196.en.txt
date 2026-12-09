@@ -1,0 +1,71 @@
+@@ 1 celula
+**D20**
+
+@@ 2 celula
+**Corruption Effect**
+
+@@ 3 celula
+The character has violent shaking fits, and suffers a -10 on all Agility based tests.
+
+@@ 4 celula
+The character’s eyes go bloodshot and cloudy, forcing a -10 on all Observe tests.
+
+@@ 5 celula
+Stamina by 1.
+
+@@ 6 celula
+The character is overwhelmingly drowsy and exhausted, and suffers 1 level of Fatigue until their pain-thirst is slaked.
+
+@@ 7 celula
+The character is wracked with unnerving ticks, and suffers a -10 on all Personality based tests.
+
+@@ 8 celula
+The character wastes away and their muscles atrophy, and suffers a -10 penalty on all Strength based tests.
+
+@@ 9 celula
+The character’s skin erupts into painful sores, and gains the Bleeding (1) condition any time they take damage.
+
+@@ 10 celula
+vomiting session for d4 rounds and gain 1 level of Fatigue.
+
+@@ 11 celula
+The character feels so heavy, and increases their Encumbrance level by 1.
+
+@@ 12 celula
+The character becomes sluggish and slow, and halves their Speed.
+
+@@ 13 celula
+Profession tests including Profession[Medicine] tests, and casting tests that require somatic components.
+
+@@ 14 celula
+The character struggles to pay even the barest attention to things, and suffers a -10 penalty on all Perception tests.
+
+@@ 15 celula
+The character seems to rot with a blackening pox, and suffers the effects of a random Common Disease.
+
+@@ 16 celula
+all characters that behold their visage unmasked by a hood, helm, or shawl, even their allies and close friends.
+
+@@ 17 celula
+The character’s nerve falters under crippling anxiety, and they suffer a -20 on all Willpower based tests.
+
+@@ 18 celula
+The character’s mind bends and buckles under the weight of addiction, and suffers a -20 penalty on all Intelligence tests.
+
+@@ 19 titulo
+Corruption Effects
+
+@@ 20 par
+Each time a character’s Corruption score exceeds their Endurance Bonus, they must roll a d20 on the Corruption table below, and reset their Corruption back to 0. Corruption represents malignancies, addiction to pain, and pathos that develop in the character absent the indulgences of agony. Whenever the character has less total Pain Points stored than they have total number of Corruptions, they suffer the effects of their Corruptions.
+
+@@ 21 centro
+The character’s skin tightens to their bones like an ancient hag’s, giving them a shrivelled appearance and reducing their maximum
+
+@@ 22 par
+The character’s constitution falters and they are sick to their stomach, and suffer a -10 on all Endurance based tests except those to resist Death. The character’s eyes become sensitive to bright light, and suffer a -10 penalty on all vision based tests made in daylight or bright torchlight. The character becomes antipathic and withdrawn, and suffers a -20 on all Command, Commerce, and Persuade tests. The character becomes violently ill, and must test Endurance once per day at GM discretion. On failure they lapse into a violent
+
+@@ 23 centro
+The character’s fingers shake and quiver, and they lose fine motor skills, suffering a -20 penalty on all Subterfuge tests, relevant
+
+@@ 24 par
+The character is touched by Oblivion and their personality becomes increasingly morbid and filled with zeal. They suffer a -20 penalty on all Personality based tests, but gain a +10 on any Conjuration, Flesh Magic, and Profession [Medicine] tests. The character is haunted by a reflection of their own visage, their internal ugliness made manifest. The character causes Panic +0 in

@@ -1,0 +1,569 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**AR**
+
+@@ 3 celula
+**Magic AR**
+
+@@ 4 celula
+**Qualities**
+
+@@ 5 celula
+**ENC/Piece (Suit)**
+
+@@ 6 celula
+**EL**
+
+@@ 7 celula
+**Price/Location (Suit)**
+
+@@ 8 celula
+Partial Chitin
+
+@@ 9 celula
+1 fire
+
+@@ 10 celula
+30 limb / 60 body (210)
+
+@@ 11 celula
+Partial Leather
+
+@@ 12 celula
+1 fire
+
+@@ 13 celula
+**Light**
+
+@@ 14 celula
+25 limb / 50 body (175)
+
+@@ 15 celula
+Partial Fur
+
+@@ 16 celula
+1 frost
+
+@@ 17 celula
+**Light**
+
+@@ 18 celula
+20 limb / 40 body (140)
+
+@@ 19 celula
+Partial Netch Leather
+
+@@ 20 celula
+1 shock
+
+@@ 21 celula
+**Light**
+
+@@ 22 celula
+30 limb / 60 body (210)
+
+@@ 23 celula
+Partial Bone
+
+@@ 24 celula
+**Medium**
+
+@@ 25 celula
+25 limb / 50 body (175)
+
+@@ 26 celula
+Partial Bonemold
+
+@@ 27 celula
+**Light**
+
+@@ 28 celula
+50 limb / 100 body (350)
+
+@@ 29 celula
+Partial Iron
+
+@@ 30 celula
+**Medium**
+
+@@ 31 celula
+50 limb / 100 body (350)
+
+@@ 32 celula
+Partial Moonstone
+
+@@ 33 celula
+1 magic
+
+@@ 34 celula
+**Light**
+
+@@ 35 celula
+Magic
+
+@@ 36 celula
+90 limb / 180 body (630)
+
+@@ 37 celula
+Partial Dreugh Hide
+
+@@ 38 celula
+1 magic
+
+@@ 39 celula
+**Medium**
+
+@@ 40 celula
+, Magic
+
+@@ 41 celula
+100 limb / 200 body (700)
+
+@@ 42 celula
+Partial Steel
+
+@@ 43 celula
+**Medium**
+
+@@ 44 celula
+75 limb / 150 body (525)
+
+@@ 45 celula
+Partial Mithril
+
+@@ 46 celula
+1 magic
+
+@@ 47 celula
+Magic
+
+@@ 48 celula
+300 limb / 600 body (2100)
+
+@@ 49 celula
+Partial Dwemer
+
+@@ 50 celula
+1 magic
+
+@@ 51 celula
+**Medium**
+
+@@ 52 celula
+Magic
+
+@@ 53 celula
+150 limb / 300 body (1050)
+
+@@ 54 celula
+Partial Orichalcum
+
+@@ 55 celula
+**Medium**
+
+@@ 56 celula
+100 limb / 200 body (700)
+
+@@ 57 celula
+Partial Adamantium
+
+@@ 58 celula
+2 magic
+
+@@ 59 celula
+**Medium**
+
+@@ 60 celula
+500 limb / 1000 body (3500)
+
+@@ 61 celula
+Partial Dragonscale
+
+@@ 62 celula
+2 magic
+
+@@ 63 celula
+**Light**
+
+@@ 64 celula
+, Magic
+
+@@ 65 celula
+2500 limb / 5000 body (17500)
+
+@@ 66 celula
+Partial Malachite
+
+@@ 67 celula
+2 magic
+
+@@ 68 celula
+Magic
+
+@@ 69 celula
+750 limb / 1500 body (5250)
+
+@@ 70 celula
+Partial Ebony
+
+@@ 71 celula
+3 magic
+
+@@ 72 celula
+**Heavy**
+
+@@ 73 celula
+Magic
+
+@@ 74 celula
+1500 limb / 3000 body (10500)
+
+@@ 75 celula
+Partial Stalhrim
+
+@@ 76 celula
+6 frost
+
+@@ 77 celula
+**Medium**
+
+@@ 78 celula
+Magic
+
+@@ 79 celula
+2000 limb / 4000 body (14000)
+
+@@ 80 celula
+Partial Daedric
+
+@@ 81 celula
+6 magic
+
+@@ 82 celula
+**Heavy**
+
+@@ 83 celula
+Magic
+
+@@ 84 celula
+3000 limb / 6000 body (21000)
+
+@@ 85 celula
+Partial Dragonbone
+
+@@ 86 celula
+7 magic
+
+@@ 87 celula
+**Heavy**
+
+@@ 88 celula
+Magic
+
+@@ 89 celula
+5000 limb / 10000 body (35000)
+
+@@ 90 celula
+**Type**
+
+@@ 91 celula
+**AR**
+
+@@ 92 celula
+**Magic AR**
+
+@@ 93 celula
+**Qualities**
+
+@@ 94 celula
+**ENC/Piece (Suit)**
+
+@@ 95 celula
+**EL**
+
+@@ 96 celula
+**Price/Location (Suit)**
+
+@@ 97 celula
+Full Padded
+
+@@ 98 celula
+**Medium**
+
+@@ 99 celula
+20 limb / 40 body (140)
+
+@@ 100 celula
+Full Hide
+
+@@ 101 celula
+2 frost
+
+@@ 102 celula
+**Medium**
+
+@@ 103 celula
+30 limb / 60 body (210)
+
+@@ 104 celula
+Full Chitin
+
+@@ 105 celula
+1 fire
+
+@@ 106 celula
+**Light**
+
+@@ 107 celula
+60 limb / 120 body (420)
+
+@@ 108 celula
+Full Leather
+
+@@ 109 celula
+1 fire
+
+@@ 110 celula
+**Medium**
+
+@@ 111 celula
+50 limb / 100 body (350)
+
+@@ 112 celula
+Full Netch Leather
+
+@@ 113 celula
+1 shock
+
+@@ 114 celula
+**Medium**
+
+@@ 115 celula
+60 limb / 120 body (420)
+
+@@ 116 celula
+Full Fur
+
+@@ 117 celula
+1 frost
+
+@@ 118 celula
+**Medium**
+
+@@ 119 celula
+40 limb / 80 body (280)
+
+@@ 120 celula
+Full Bone
+
+@@ 121 celula
+**Heavy**
+
+@@ 122 celula
+50 limb / 100 body (350)
+
+@@ 123 celula
+Full Bonemold
+
+@@ 124 celula
+**Medium**
+
+@@ 125 celula
+100 limb / 200 body (700)
+
+@@ 126 celula
+Full Iron
+
+@@ 127 celula
+**Heavy**
+
+@@ 128 celula
+100 limb / 200 body (700)
+
+@@ 129 celula
+Full Moonstone
+
+@@ 130 celula
+2 magic
+
+@@ 131 celula
+**Medium**
+
+@@ 132 celula
+Magic
+
+@@ 133 celula
+180 limb / 360 body (1260)
+
+@@ 134 celula
+Full Dreugh Hide
+
+@@ 135 celula
+2 magic
+
+@@ 136 celula
+**Heavy**
+
+@@ 137 celula
+Magic
+
+@@ 138 celula
+200 limb / 400 body (1400)
+
+@@ 139 celula
+Full Steel
+
+@@ 140 celula
+**Heavy**
+
+@@ 141 celula
+150 limb / 300 body (1050)
+
+@@ 142 celula
+Full Mithril
+
+@@ 143 celula
+2 magic
+
+@@ 144 celula
+**Light**
+
+@@ 145 celula
+Magic
+
+@@ 146 celula
+600 limb / 1200 body (4200)
+
+@@ 147 celula
+Full Dwemer
+
+@@ 148 celula
+2 magic
+
+@@ 149 celula
+**Heavy**
+
+@@ 150 celula
+Magic
+
+@@ 151 celula
+300 limb / 600 body (2100)
+
+@@ 152 celula
+Full Orichalcum
+
+@@ 153 celula
+**Heavy**
+
+@@ 154 celula
+200 limb / 400 body (1400)
+
+@@ 155 celula
+Full Adamantium
+
+@@ 156 celula
+3 magic
+
+@@ 157 celula
+**Heavy**
+
+@@ 158 celula
+1000 limb / 2000 body (7000)
+
+@@ 159 celula
+Full Malachite
+
+@@ 160 celula
+3 magic
+
+@@ 161 celula
+**Light**
+
+@@ 162 celula
+Magic
+
+@@ 163 celula
+1500 limb / 3000 body (10500)
+
+@@ 164 celula
+Full Dragonscale
+
+@@ 165 celula
+5 magic
+
+@@ 166 celula
+**Medium**
+
+@@ 167 celula
+, Magic
+
+@@ 168 celula
+5000 limb / 10000 body (35000)
+
+@@ 169 celula
+Full Ebony
+
+@@ 170 celula
+4 magic
+
+@@ 171 celula
+**Super-Heavy**
+
+@@ 172 celula
+Magic
+
+@@ 173 celula
+3000 limb / 6000 body (21000)
+
+@@ 174 celula
+Full Stalhrim
+
+@@ 175 celula
+8 frost
+
+@@ 176 celula
+**Heavy**
+
+@@ 177 celula
+Magic
+
+@@ 178 celula
+4000 limb / 8000 body (28000)
+
+@@ 179 celula
+Full Daedric
+
+@@ 180 celula
+8 magic
+
+@@ 181 celula
+**Super-Heavy**
+
+@@ 182 celula
+Magic
+
+@@ 183 celula
+6000 limb / 12000 body (42000)
+
+@@ 184 celula
+Full Dragonbone
+
+@@ 185 celula
+9 magic
+
+@@ 186 celula
+**Super-Heavy**
+
+@@ 187 celula
+Magic
+
+@@ 188 celula
+10000 limb / 20000 body (70000)
+
+@@ 189 centro
+**Partial Armor Types**
+
+@@ 190 centro
+**Full Armor Types**

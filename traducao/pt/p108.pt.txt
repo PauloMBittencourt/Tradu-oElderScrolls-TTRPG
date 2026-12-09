@@ -1,0 +1,116 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Local de Acerto**
+
+@@ 3 celula
+Tronco
+
+@@ 4 celula
+Perna Direita
+
+@@ 5 celula
+Perna Esquerda
+
+@@ 6 celula
+Braço Direito
+
+@@ 7 celula
+Braço Esquerdo
+
+@@ 8 celula
+Cabeça
+
+@@ 9 celula
+**Subtipo**
+
+@@ 10 celula
+**Tipo de Proteção**
+
+@@ 11 celula
+(Qualquer)
+
+@@ 12 celula
+AR Mágica
+
+@@ 13 celula
+Magia
+
+@@ 14 celula
+AR Mágica
+
+@@ 15 celula
+Fogo
+
+@@ 16 celula
+AR de Fogo
+
+@@ 17 celula
+Gelo
+
+@@ 18 celula
+AR de Gelo
+
+@@ 19 celula
+Choque
+
+@@ 20 celula
+AR de Choque
+
+@@ 21 celula
+Veneno
+
+@@ 22 celula
+AR de Veneno
+
+@@ 23 celula
+Sombra
+
+@@ 24 titulo
+Saúde Física
+
+@@ 25 par
+Ao longo das aventuras, é muito provável que os personagens sofram algum tipo de lesão. As seções seguintes explicam como lidar com dano, fadiga, ferimentos e morte.
+
+@@ 26 titulo
+Dano e Locais de Acerto
+
+@@ 27 par
+O dano representa a capacidade de um ataque de ferir um personagem. Todo ataque atinge um Local de Acerto específico, e seu dano é reduzido pela Proteção (AR) daquele local. Em geral, o Local de Acerto é determinado pelo algarismo das unidades da rolagem de ataque, mas também pode ser determinado com 1d10, tratando 10 como 0. Os Pontos de Vida (PV) do personagem são reduzidos pelo valor restante.
+
+@@ 28 centro
+**Locais de Acerto**
+
+@@ 29 titulo
+Tipos de Dano
+
+@@ 30 par
+As regras acima valem para todos os ataques físicos e armaduras físicas. Alguns ataques e efeitos, porém, causam outros tipos de dano, que só podem ser resistidos por determinados tipos de Proteção. Em linhas gerais, há dois tipos de dano:
+
+@@ 31 par
+**Dano Físico** Representa cortes, perfurações e golpes que ferem pela força do impacto, pela perda de sangue ou por ambos. Todas as armas comuns causam Dano Físico, reduzido pela Proteção normal.
+
+@@ 32 par
+**Dano Mágico** É causado por forças mágicas ou elementais, como as queimaduras de um feitiço Bola de Fogo. Veneno também entra nesta categoria, embora nem sempre seja mágico. O Dano Mágico tem subtipos, cada qual reduzido pelo tipo correspondente de Proteção e pela AR Mágica genérica.
+
+@@ 33 centro
+**Tipos de Dano Mágico**
+
+@@ 34 par
+**Dano Mágico contra Dano Específico** Ao resolver tipos específicos de dano contra Traços de Resistência ou Fraqueza, prevalece o valor mais específico do Traço.
+
+@@ 35 par
+*Por exemplo: Jefe (pronuncia-se “Geoff”), da guarda imperial, enfrenta uma horda de zumbis que avança sobre os portões da cidade. Zumbis têm Resistência (Magia, 1) e Fraqueza (Fogo, 3). Jefe conjura Projétil de Fogo e obtém 5 no dano. Ao atingir o zumbi, aplica-se Fraqueza (Fogo, 3), sem aplicar a Resistência a Magia. O resultado é um total de 8 pontos de Dano de Fogo.*
+
+@@ 36 titulo
+Morte
+
+@@ 37 par
+Se um personagem ficar com 0 PV, cai Inconsciente. Enquanto estiver Inconsciente com 0 PV, deve passar num teste de Resistência ao fim de cada Turno. Se fracassar em um número de testes maior que seu Bônus de Sorte, morre. Sofrer dano ao menos uma vez faz com que fracasse automaticamente no teste seguinte. Se um efeito o {Estabilizar}, o que pode ser feito com um teste de Sobrevivência ou Ofício [Medicina] e um kit de curandeiro, ou elevar seus PV acima de 0, ele deixa de fazer esses testes.
+
+@@ 38 par
+*“Você não vai me matar!”*
+
+@@ 39 centro
+*Lokir de Rorikstead, momentos antes de morrer*

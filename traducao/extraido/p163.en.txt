@@ -1,0 +1,32 @@
+@@ 1 par
+need to be built using the effects and forms provided in the appendix as normal (though the enchanter does not actually need to spend the time or money to create the spell, and no test is needed).
+
+@@ 2 par
+Once the enchanter has chosen the spell they will use for the cast enchantment, note its spell level and casting cost for the next step. If the enchanter is imbuing multiple spells into the cast enchantment, note the details for each one.
+
+@@ 3 titulo
+Step 4: Create the Enchantment
+
+@@ 4 par
+Now the enchanter can attempt to create the enchantment. This requires a ritual that lasts approximately eight hours and consumes materials worth approximately 100 drakes.
+
+@@ 5 par
+**The enchanter then makes an enchant skill test with a -10 penalty for each level by which the chosen spell level exceeds their enchant skill rank (if applicable).** Test again for any additional spells being added, if necessary. Failing a test means that spell is not successfully enchanted.
+
+@@ 6 par
+**Important Note:** It’s easy to miss, but calculating penalties for an Enchanting test is distinct from that of a Spellcasting test. Here, there is no concept of a Spellcasting Level; so, for example, a Novice (0) level enchanter attempting to create an enchantment with a level 1 spell effect will suffer a -10 penalty to their Enchanting test.
+
+@@ 7 titulo
+Step 5: Finalize Enchantment
+
+@@ 8 par
+Regardless of the outcome of the tests, the soul gem is destroyed and its energy is lost. If the enchanter passes a test, then they successfully create the enchanted item. Write down the following details somewhere you can reference them:
+
+@@ 9 item
+**Spells:** Add the details of any spells included in the cast enchantment, including their cost, spell level, and effects.
+
+@@ 10 item
+**Binding Strength:** The binding strength of the enchantment is equal to the DoS of the Enchanting test or, on a critical success, the maximum achievable DoS plus one.
+
+@@ 11 item
+**Soul Energy Pool Max:** The item’s soul energy pool max is equal to the soul energy in the gem, capped at the item’s EL.

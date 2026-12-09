@@ -1,0 +1,19 @@
+1–6|A sombra grita e mostra realidades incontáveis, esquecidas logo em seguida. O personagem testa Pânico -20.
+7–10|Sombras maléficas o atormentam. Teste Resistência ou fique Atordoado por tantos turnos quanto os graus de falha.
+11–14|Amigos e inimigos parecem monstros de sombra por 1d4 rodadas. O personagem testa Pânico -30.
+15–19|Um espectro o fere com tentáculos gelados. Sofre 1d10 de dano de gelo em local aleatório.
+20–25|As sombras atacam a mente do personagem. Ele não pode usar Poderes de Congruência por 1d4 horas.
+26–31|A mente vai a outra realidade e o corpo fica inconsciente. A cada rodada, teste Vontade para voltar; falha acima do bônus de Vontade perde a mente para sempre.
+32–39|O personagem some da realidade e reaparece 2d4 minutos depois. Onde esteve? Ninguém sabe.
+40–47|O poder que causou a Desarmonia se volta contra o personagem. Se impossível, sofre 1d8 de dano em local aleatório, ignorando armadura, Resistência Natural e Resistências.
+48–56|Seres escuros sussurram segredos de outros mundos a até 20 m. Todos que os ouvem testam Horror +0.
+57–62|Uma pessoa aleatória a até 50 m troca de lugar com outra versão de si. O efeito termina se a intrusa morrer ou após 5 minutos, quando a original volta; a cópia talvez permaneça. Ela volta Atordoada por 1d10 rodadas.
+63–68|Um Horror Sombrio (p. 238) surge a até 15 m por 1 minuto ou até morrer. Odeia o personagem e o ataca.
+69–73|Todos a até 50 m sofrem 2d6 de dano de suas próprias sombras, ignorando armadura, Resistência Natural e Resistências.
+74–79|Sombras a até 25 m revelam formas de outras realidades por 1d4 rodadas. Testemunhas testam Horror -20 a cada rodada até falhar; podem fechar os olhos. Magia das Sombras na área causa Desarmonia Menor.
+80–83|O personagem some por 1 rodada e volta sem pertences, com corpo arruinado e cicatrizes. Sofre 2d6 de dano que ignora armadura.
+84–87|Por 2d10 rodadas, todos a até 100 m veem realidades distorcidas. A cada rodada, testam Vontade ou sucumbem ao novo mundo, a critério do Mestre.
+88–91|Um Fragmento de Umbra’Keth (p. 239) surge a até 30 m para matar o personagem ou morrer tentando.
+92–97|O personagem afunda na própria sombra. Em outra realidade, testa a característica regente com -50. Se vencer, retorna após 3d10 dias, ferido; se falhar, perde-se para sempre.
+98–99|A sombra do personagem é destruída. O choque de perder o vínculo entre mundos sombrios o mata instantaneamente.
+100|Um Fragmento de Umbra’Keth (p. 239) explode de sua sombra e o mata. Ataca todos ao redor até ser derrotado.

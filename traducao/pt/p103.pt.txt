@@ -1,0 +1,80 @@
+@@ 1 celula
+**Modificador**
+
+@@ 2 celula
+**Exemplos Comuns**
+
+@@ 3 celula
+Desvantagem Menor (-10)
+
+@@ 4 celula
+Lutar com pouca visibilidade.
+
+@@ 5 celula
+Desvantagem (-20)
+
+@@ 6 celula
+Lutar em terreno mais baixo ou caído.
+
+@@ 7 celula
+Desvantagem Maior (-30)
+
+@@ 8 celula
+Lutar às cegas.
+
+@@ 9 titulo
+Combate Corpo a Corpo
+
+@@ 10 par
+Combate corpo a corpo é todo combate travado a poucos metros de distância, com armas empunhadas ou naturais. As armas corpo a corpo que um personagem pode usar constam de suas perícias Estilo de Combate.
+
+@@ 11 titulo
+Modificadores Circunstanciais do Combate Corpo a Corpo
+
+@@ 12 par
+Como em qualquer teste, a dificuldade dos testes em combate corpo a corpo deve refletir o ambiente e as circunstâncias. O Mestre pode classificar as condições desfavoráveis numa escala simples; em geral, a penalidade não deve passar de -30. A tabela abaixo apresenta a escala e alguns exemplos.
+
+@@ 13 centro
+**Modificadores Circunstanciais do Combate Corpo a Corpo**
+
+@@ 14 titulo
+Combate Montado
+
+@@ 15 par
+O combate montado segue as regras normais de combate, com algumas diferenças importantes:
+
+@@ 16 item
+Personagens montados podem Esquivar de ataques à distância, mas apenas enquanto se movem. Não podem Esquivar de ataques corpo a corpo, exceto os de outros personagens montados; sua montaria, porém, pode.
+
+@@ 17 item
+Personagens montados podem Aparar ou Contra-Atacar em resposta a ataques contra sua montaria.
+
+@@ 18 item
+Personagens montados usam o Deslocamento da montaria.
+
+@@ 19 item
+O Mestre pode decidir que ataques à distância que errem o personagem ou sua montaria atinjam o outro alvo.
+
+@@ 20 titulo
+Vários Oponentes
+
+@@ 21 par
+Enfrentar vários oponentes pode ser perigoso. Embora o personagem não sofra penalidade direta por isso, logo pode ficar cercado e esgotar os PA necessários para se defender. Lembre-se de que, quando gastar todos os PA da rodada, ele será tratado como se tivesse fracassado em sua defesa contra os ataques seguintes, tornando-se vulnerável aos demais adversários.
+
+@@ 22 titulo
+Duas Armas
+
+@@ 23 par
+Alguns personagens lutam com duas armas de uma mão ao mesmo tempo como parte de seu Estilo de Combate e podem escolher qualquer uma delas para Atacar, Aparar ou Contra-Atacar.
+
+@@ 24 titulo
+Cobertura
+
+@@ 25 par
+Os personagens usam cobertura para dificultar os ataques contra si, tanto à distância quanto corpo a corpo. A cobertura pode bloquear fisicamente o golpe ou ocultar a posição exata do alvo.
+
+@@ 26 par
+Se não conseguir ver o alvo, o personagem simplesmente não pode atacá-lo, a menos que tenha outra forma de saber onde ele está. Caso contrário, sofre uma penalidade circunstancial para atacar um alvo atrás de cobertura que seu ataque não consegue atravessar. O Mestre determina a penalidade conforme o grau de cobertura.
+
+@@ 27 par
+Se o alvo estiver protegido por uma cobertura que o ataque atravessa com relativa facilidade, o atacante não sofre penalidade para acertar, mas rola o dano duas vezes e usa o menor resultado.

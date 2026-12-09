@@ -1,0 +1,3906 @@
+@@ 167:1
+Capítulo 7: Economia e Equipamento
+
+@@ 167:2
+*“Muita gente simplesmente compra o que precisa pelo preço oferecido. É uma situação lamentável,
+
+@@ 167:3
+pois o jogo está aberto a todos e não exige convite. E é um jogo, o jogo da barganha, que deve ser levado a sério e, faço questão de acrescentar, com educação.”*
+
+@@ 167:4
+*“O Jogo da Compra”*
+
+@@ 168:1
+**Disponibilidade**
+
+@@ 168:2
+**Modificador**
+
+@@ 168:3
+Extremamente Raro
+
+@@ 168:4
+Raro
+
+@@ 168:5
+Escasso
+
+@@ 168:6
+Incomum
+
+@@ 168:7
+Médio
+
+@@ 168:8
+Comum
+
+@@ 168:9
+Frequente
+
+@@ 168:10
+Abundante
+
+@@ 168:11
+Onipresente
+
+@@ 168:12
+**Qualidade**
+
+@@ 168:13
+**Disponibilidade**
+
+@@ 168:14
+**Preço**
+
+@@ 168:16
+2 graus mais comum
+
+@@ 168:20
+2 graus mais raro
+
+@@ 168:21
+Todos os dias, incontáveis mercadorias circulam pelos mercados de Tamriel. Suas economias prósperas ligam o continente pelo comércio e produzem bens e serviços de que os personagens podem precisar ou que podem encontrar em suas aventuras. Este capítulo aborda a economia do cenário e os itens que jogadores usam ou compram.
+
+@@ 168:22
+Moeda
+
+@@ 168:23
+Durante o Império Septim e após ele, a principal moeda de Tamriel é o septim, uma peça de ouro do tamanho aproximado de uma moeda comum. Recebe o nome da dinastia imperial e traz a imagem de Tiber Septim e de Akatosh. Na frente, lê-se “O Império é a Lei. A Lei é Sagrada”; no verso, “Louvados sejam Akatosh e todos os Divinos”. Moedas provinciais podem ser convertidas em septims. Numa campanha anterior ao Império Septim, use outro nome, como “remans”. Como não sabemos exatamente a política monetária imperial, assumimos que existem várias denominações de moeda. Em jogo, isso significa:
+
+@@ 168:24
+Este capítulo usa o termo mais neutro **drakes**. “Ouro” também serve, embora nem toda moeda precise conter ouro.
+
+@@ 168:25
+Moedas não têm peso em jogo, a menos que o Mestre julgue impossível ignorar a quantidade carregada. É uma simplificação.
+
+@@ 168:26
+Não é preciso registrar cada tipo de moeda. Assuma que os personagens podem carregar o dinheiro que tiverem em denominações de valores maiores.
+
+@@ 168:27
+Assuma também que há moedas suficientes de cada denominação para pagar valores exatos e receber troco.
+
+@@ 168:28
+Em resumo, anote apenas quantos drakes o personagem tem. Assim, jogadores e Mestre gastam menos tempo fazendo contas.
+
+@@ 168:29
+Se o grupo gostar desse detalhe, use 1 drake como valor da moeda menor e aumente as denominações em múltiplos de dez.
+
+@@ 168:30
+Preços e Aquisição
+
+@@ 168:31
+O preço de um item varia conforme a região, a facilidade de encontrá-lo e sua qualidade. **Deixamos a raridade da maioria dos itens desta seção a critério do Mestre.** As orientações seguintes ajudam a definir preços adequados ao jogo.
+
+@@ 168:32
+**Arredondamento:** Se um preço resultar em fração, arredonde para o inteiro acima.
+
+@@ 168:33
+Modificadores de Disponibilidade e Custo
+
+@@ 168:34
+Para encontrar um item à venda, faça um teste de Comércio ou Investigação. A dificuldade depende do item procurado; o Mestre deve usar bom senso e conhecimento do cenário. A tabela oferece orientações.
+
+@@ 168:35
+**Modificadores de Disponibilidade**
+
+@@ 168:36
+Nível de Qualidade do Item
+
+@@ 168:37
+A qualidade varia conforme a fabricação e as características do item, alterando preço e disponibilidade. A maioria tem três níveis: Inferior, Comum e Superior. O efeito concreto, se houver, aparece nas seções de armas (página 174) e qualidade de armaduras e escudos (página 176).
+
+@@ 168:38
+**Nível de Qualidade do Item**
+
+@@ 169:1
+**Circunstância**
+
+@@ 169:2
+**Mod. Disp.**
+
+@@ 169:3
+**Preço**
+
+@@ 169:4
+Mercadoria ilegal
+
+@@ 169:5
+1 grau mais difícil
+
+@@ 169:6
+Produto roubado
+
+@@ 169:7
+2 graus mais difícil
+
+@@ 169:8
+Modificadores de Localidade
+
+@@ 169:9
+Tamriel tem um mercado internacional próspero graças às guildas mercantes, mas alguns produtos precisam ser importados ou adquiridos por meios ilícitos. A tabela sugere ajustes de disponibilidade e preço.
+
+@@ 169:10
+Produto local (quitina em
+
+@@ 169:11
+1 grau mais fácil
+
+@@ 169:12
+N/D
+
+@@ 169:13
+Morrowind) Importado de região próxima (adamantino
+
+@@ 169:14
+1 grau mais difícil
+
+@@ 169:15
+fora de High Rock) Importação rara (artefatos Dwemer,
+
+@@ 169:16
+2 graus mais difícil
+
+@@ 169:17
+restos de dragão)
+
+@@ 169:18
+Pechinchando
+
+@@ 169:19
+Barganhar faz parte da vida cotidiana e é quase esperado entre mercadores profissionais.
+
+@@ 169:20
+Para negociar o preço, faça um teste resistido de Comércio contra o mercador. Cada GS do personagem acima dos GS do mercador concede desconto de 5%. Se o mercador vencer, o preço sobe 5% por GS de diferença.
+
+@@ 169:21
+O personagem pode recusar uma oferta ruim, mas o mercado local é vivo e comentários sobre clientes difíceis se espalham. Se recusar a “pechincha” e procurar outro vendedor, o Mestre pode impor penalidade igual ao percentual da oferta recusada.
+
+@@ 169:22
+Comerciantes Inescrupulosos
+
+@@ 169:23
+Alguns comerciantes são especialmente inescrupulosos, seja por monopolizar um produto, seja por poder cobrar a mais de quem não tem alternativa. Um receptador, por exemplo, pode pagar menos por bens roubados. Nesses casos, o Mestre pode impor de −10 a −40 ao teste de Comércio para negociar um preço melhor.
+
+@@ 169:24
+Avaliando um Item
+
+@@ 169:25
+Não saber o valor de mercado prejudica qualquer negociação. Antes de pechinchar, faça um teste de Comércio com modificador igual à raridade do item (veja Modificadores de Disponibilidade, página 168) para conhecer o preço corrente. Se passar, receba +10 ao negociar.
+
+@@ 169:26
+Se falhar, sofra −5 por grau de falha ao negociar, pois interpretou mal o mercado.
+
+@@ 170:1
+Armas
+
+@@ 170:2
+Conflitos e perigos são constantes em Tamriel, por isso aventureiros sensatos se armam. Em UESRPG, há armas corpo a corpo e à distância. Cada arma tem um {Perfil de Arma} com as informações necessárias para usá-la.
+
+@@ 170:3
+Qualidades das Armas
+
+@@ 170:4
+Muitas armas têm regras especiais, chamadas {Qualidades de Arma}, que representam suas características próprias.
+
+@@ 170:5
+“As Três Grandes”
+
+@@ 170:6
+As três qualidades mais importantes aparecem abaixo. A maioria das armas tem uma delas. Seus efeitos se acumulam entre si e com outras instâncias da mesma qualidade.
+
+@@ 170:7
+**Esmagamento (X):** Esmaga metal e ossos. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X, se outro valor for indicado), limitado pela RA do local atingido ou pela RB do escudo que bloqueou o golpe.
+
+@@ 170:8
+**Fendente (X):** Abre ferimentos terríveis. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X), mas só se o dano inicial fizer o alvo perder ao menos 1 PV.
+
+@@ 170:9
+**Cortante (X):** Rasga a carne. Causa dano adicional igual ao Bônus de Força de quem empunha a arma (ou X) contra locais de acerto sem armadura.
+
+@@ 170:10
+Outras Qualidades de Arma
+
+@@ 170:11
+As armas podem ter as qualidades abaixo. Conheça as das suas armas e como elas interagem.
+
+@@ 170:12
+**Complexa:** O personagem não pode se mover no turno em que recarrega esta arma.
+
+@@ 170:13
+**Concussiva:** Golpes pesados podem derrubar oponentes. Ao acionar a Ação Especial Golpe com a vantagem obtida usando esta arma, receba +20 no teste resistido.
+
+@@ 170:14
+**Danificada (X):** A arma causa X a menos de dano. Se nem o maior resultado possível permitir causar dano, a arma é destruída. Armas Naturais não podem receber esta qualidade. Instâncias se acumulam.
+
+@@ 170:15
+**Duelo:** Acrescenta 1 GS a testes bem-sucedidos para Aparar ou Contra-Atacar com a arma.
+
+@@ 170:16
+**Enredante:** Ataques não podem ser aparados nem bloqueados. Em vez de dano, um acerto exige que o alvo passe em Força ou Agilidade ou receba Enredado (página 111). Ele pode gastar 1 PA numa Ação Secundária para repetir o teste e se libertar.
+
+@@ 170:17
+Se o efeito vier de ataque corpo a corpo e o alvo sair do alcance da arma, quem a empunha deve soltá-la para manter o efeito ou segurá-la e encerrar o efeito.
+
+@@ 170:18
+**Foco:** A mão que segura a arma conta como livre para lançar feitiços. O alcance da arma não aumenta o de nenhum feitiço.
+
+@@ 170:19
+**Explorar Fraqueza:** A arma é pequena e entra nas brechas das defesas. Trata armadura completa como parcial e parcial como ausência de armadura (sem reduzir a RA real). Isso pode ativar efeitos que dependem do nível de armadura, como Cortante.
+
+@@ 170:20
+**Mangual:** Seus golpes são imprevisíveis. Não pode ser aparado nem contra-atacado, mas também não pode Aparar nem Contra-Atacar. Se atacante e defensor com escudo passarem em seus testes e o atacante tiver mais GS, o escudo **não** bloqueia: resolva o ataque como vitória do atacante. Falha crítica no ataque faz o personagem atingir a si mesmo.
+
+@@ 171:1
+**Empaladora:** Se a arma fizer um Ataque de Oportunidade contra alguém que se aproxima e causar perda de PV, o alvo para de se mover naquele turno.
+
+@@ 171:2
+**Corpo a Corpo:** Pode ser usada com o Estilo de Combate Desarmado e conta como Desarmada para calcular dano. Enquanto a empunha, o personagem pode realizar ações que exijam mão aberta com −10.
+
+@@ 171:3
+**Gancho:** Permite derrubar e puxar oponentes e suas armas. Defesas contra suas Ações Especiais Desarmar, Tomar Arma e Derrubar sofrem −10.
+
+@@ 171:4
+**Mágica:** Pode ferir alvos que resistiriam ou seriam imunes a armas comuns, como fantasmas.
+
+@@ 171:5
+**Montada:** Devido ao peso e equilíbrio, só pode ser usada sobre uma montaria e se o personagem se mover.
+
+@@ 171:6
+**Primitiva:** Role o dano duas vezes e use o menor resultado.
+
+@@ 171:7
+**Confiável:** Role o dano duas vezes e use o maior resultado.
+
+@@ 171:8
+**Recarga (X):** Após atacar, gaste X PA com a Ação Secundária Preparar para recarregar antes de atacar novamente.
+
+@@ 171:9
+**Quebra-Escudos:** Ataques com esta arma reduzem pela metade a RB de escudos usados para bloqueá-los (arredonde para cima).
+
+@@ 171:10
+**Funda:** Usa pedras pequenas e objetos semelhantes como munição. É possível comprar ou fabricar munição própria, mas o bônus de dano do material não se aplica.
+
+@@ 171:11
+**Pequena:** Não pode Aparar nem Contra-Atacar armas de duas mãos. Prepará-la não custa PA. Pode ser ocultada com teste de Subterfúgio. Inimigos com armas normais podem fazer Ataques de Oportunidade contra quem entrar em seu alcance com ela.
+
+@@ 171:12
+**Laço:** Permite as Ações Especiais Golpe e Derrubar sem o limite de alcance de 2 m. Use sempre Estilo de Combate do atacante contra Atletismo ou Esquiva do defensor.
+
+@@ 171:13
+**Arremesso (X/Y/Z):** Pode ser lançada como ataque à distância a X/Y/Z metros. Resolva normalmente, podendo usar Força no teste; causa seu dano normal, mas ignora Cortante, Esmagamento e Fendente.
+
+@@ 171:14
+**Desajeitada:** Aparar ou Contra-Atacar com esta arma sofre −20.
+
+@@ 172:1
+**Qualidade**
+
+@@ 172:2
+**Mudanças no Perfil**
+
+@@ 172:5
+A arma recebe Primitiva
+
+@@ 172:9
+A arma recebe Confiável
+
+@@ 172:10
+Armas à Distância e Corpo a Corpo
+
+@@ 172:11
+Atributos das Armas
+
+@@ 172:12
+A maioria das armas tem estes atributos:
+
+@@ 172:13
+**Dano (Dan):** Dano causado pela arma, normalmente em dados com um valor adicional.
+
+@@ 172:14
+**Mãos:** Quantas mãos são necessárias para usá-la.
+
+@@ 172:15
+**Uma mão:** Pode ser empunhada com uma mão.
+
+@@ 172:16
+**Uma mão e meia:** Pode usar uma ou duas mãos, mas não duas armas ao mesmo tempo. Com duas mãos, use o maior dano (entre parênteses).
+
+@@ 172:17
+**Duas mãos:** Exige ambas as mãos.
+
+@@ 172:18
+**Alcance:** Distância de ameaça efetiva da arma corpo a corpo em metros, não apenas seu comprimento. Armas com alcance mínimo (como 2–3 m) não podem atingir alvos mais próximos.
+
+@@ 172:19
+**Distância:** Alcances curto, médio e longo da arma. **Ataques em curta distância recebem +10; em longa distância, sofrem −20.**
+
+@@ 172:20
+**ENC:** Valor de Carga da arma.
+
+@@ 172:21
+**Qualidades:** Qualidades da arma.
+
+@@ 172:22
+**Preço:** Preço básico em drakes.
+
+@@ 172:23
+Materiais das Armas
+
+@@ 172:24
+Toda arma é feita de algum material, que pode alterar muito sua eficácia. **Ao escolher uma arma nas tabelas de armas à distância ou corpo a corpo, escolha também o material na tabela apropriada.**
+
+@@ 172:25
+O material determina:
+
+@@ 172:26
+**Nível de Encantamento:** Energia máxima da alma em um encantamento aplicado à arma.
+
+@@ 172:27
+**Modificador de Preço:** Ajusta o preço básico para obter o custo final (que também depende da qualidade).
+
+@@ 172:28
+Quaisquer **modificadores de dano ou alcance** recebidos pela arma.
+
+@@ 172:29
+Quaisquer **qualidades adicionais** da arma.
+
+@@ 172:30
+Nível de Qualidade da Arma
+
+@@ 172:31
+A qualidade de fabricação pode alterar muito o desempenho da arma. A tabela mostra o efeito de cada nível no perfil.
+
+@@ 172:32
+**Nível de Qualidade da Arma**
+
+@@ 173:200
+**Armas Corpo a Corpo**
+
+@@ 173:201
+Adaga de Soco/
+
+@@ 173:82
+**Esmag.**
+
+@@ 173:88
+**Esmag.**
+
+@@ 173:94
+**Esmag.**
+
+@@ 173:100
+**Esmag.**
+
+@@ 173:106
+**Esmag.**
+
+@@ 173:186
+**Esmag. (1)**
+
+@@ 173:123
+**Fend., Esmag. (3)**
+
+@@ 174:75
+**Materiais de Armas Corpo a Corpo**
+
+@@ 174:76
+**Armas Utilitárias**
+
+@@ 174:77
+**Materiais de Funda**
+
+@@ 174:78
+**Materiais Especiais de Armas Corpo a Corpo**
+
+@@ 174:79
+**Madeira (0,5 × preço; NE 100):** Não altera Bordões nem Maças. Reduz pela metade o dano das demais armas.
+
+@@ 174:80
+**Osso (0,5 × preço; NE 0):** A arma causa metade do dano.
+
+@@ 174:81
+**Qualidades Especiais de Armas Corpo a Corpo:** Qualidades adicionais para aprimorar armas, geralmente oferecidas apenas por artesãos habilidosos. Os modificadores se aplicam ao preço final após o ajuste pelo material.
+
+@@ 174:82
+**Rúnica (+20% no preço):** Recebe Mágica.
+
+@@ 174:83
+**Prateada (+30% no preço):** Recebe Mágica e conta como prata para causar dano.
+
+@@ 174:84
+**Foco de Feitiço (+50% no preço):** Recebe Foco.
+
+@@ 175:66
+**10 disparos**
+
+@@ 175:88
+**Armas à Distância**
+
+@@ 175:89
+**Materiais de Armas à Distância**
+
+@@ 175:90
+**Materiais de Munição**
+
+@@ 175:91
+**Preço por**
+
+@@ 175:92
+**Qualidades Especiais de Armas à Distância:** Qualidades adicionais para aprimorar armas, geralmente oferecidas apenas por artesãos habilidosos.
+
+@@ 175:93
+**Foco de Feitiço (100 drakes):** Recebe Foco.
+
+@@ 175:94
+**Armas de Arremesso:** Para determinar o material, armas à distância com a qualidade Arremesso contam como armas corpo a corpo.
+
+@@ 175:95
+**Munição:** A maioria das armas à distância usa flechas (arcos) ou virotes (bestas). O material da munição altera o dano do disparo, pode conferir qualidades ao ataque e determina o NE da munição. O preço é por 10 disparos; cada disparo tem ENC 0 (dez têm ENC 1).
+
+@@ 175:96
+**Virotes não têm regras próprias; elas já estão no perfil das bestas acima.** Flechas têm dois tipos, conforme o modo de causar dano, sem diferença de preço:
+
+@@ 175:97
+**Tipos de Flecha**
+
+@@ 175:98
+**Flechas Cortantes:** O disparo recebe Cortante e usa normalmente o Bônus de Força de quem atira.
+
+@@ 175:99
+**Flechas Fendentes:** O disparo recebe Fendente e usa normalmente o Bônus de Força de quem atira.
+
+@@ 176:10
+Armaduras
+
+@@ 176:11
+Os povos de Tamriel usam muitos estilos de armadura para se defender. Esta seção explica as armaduras vestidas e os escudos.
+
+@@ 176:12
+*No campo de batalha, a armadura de um soldado deve refletir sua função. Batedores, cavalaria leve, arqueiros e escaramuçadores devem usar armadura leve. Para essas tropas, mobilidade e velocidade são essenciais.*
+
+@@ 176:13
+*— Manual de Armaduras*
+
+@@ 176:14
+Qualidade de Armaduras e Escudos
+
+@@ 176:15
+A qualidade de fabricação afeta muito a eficácia em combate. A tabela mostra o efeito de cada nível no perfil da armadura ou do escudo.
+
+@@ 176:16
+**Qualidade de Armaduras e Escudos**
+
+@@ 176:17
+**Qualidades Especiais de Armadura:** Podem aprimorar armaduras existentes e geralmente exigem artesãos habilidosos.
+
+@@ 176:18
+**Rúnica (+25% no preço):** Recebe Mágica e 1 de RA Mágica.
+
+@@ 176:19
+Qualidades das Armaduras
+
+@@ 176:20
+Armaduras e escudos podem ter regras especiais chamadas {Qualidades de Armadura}, que representam efeitos e diferenças entre seus tipos.
+
+@@ 176:21
+**Mágica:** Protege contra certos ataques, como os de seres incorpóreos. Escudos com esta qualidade podem bloqueá-los.
+
+@@ 176:22
+**Danificada (X):** Reduz em X todas as RA da peça (física, mágica e outras) ou a RB do escudo. Se a RA ou RB chegar a zero, o item é destruído. Armadura Natural não pode receber a qualidade. Instâncias se acumulam.
+
+@@ 176:23
+Classes de Peso
+
+@@ 176:24
+A maioria das armaduras e escudos tem uma classe de peso, expressa pelas qualidades abaixo. Ao combinar peças de tipos diferentes ou carregar escudo, use os efeitos da peça mais pesada.
+
+@@ 176:25
+**(Sem classe):** É leve o suficiente para não impor penalidade.
+
+@@ 176:26
+**Leve:** Impõe −10 em testes de Acrobacia.
+
+@@ 176:27
+**Média:** Impõe −10 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 1.
+
+@@ 176:28
+**Pesada:** Impõe −20 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 2.
+
+@@ 176:29
+**Superpesada:** Impõe −30 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 3.
+
+@@ 176:30
+**(Incapacitante):** O personagem não pode se mover e sofre −40 em todos os testes.
+
+@@ 177:1
+Armadura Vestida
+
+@@ 177:2
+Inclui qualquer peça usada pelo personagem para proteger o corpo.
+
+@@ 177:3
+Resistência da Armadura e Locais de Acerto
+
+@@ 177:4
+Cada peça protege um local de acerto. O uniforme comum de um legionário imperial, por exemplo, tem peitoral de aço (corpo), elmo (cabeça), ombreiras e braçadeiras (braços), grevas e botas (pernas).
+
+@@ 177:5
+A {Resistência da Armadura} (RA) mede a proteção desse local: **ataques físicos que o atinjam têm seu dano reduzido pela RA.** Algumas armaduras também protegem contra outros tipos de dano, com valores adicionais como RA Mágica.
+
+@@ 177:6
+Classes de Armadura
+
+@@ 177:7
+Em vez de registrar cada estilo existente, UESRPG divide as armaduras em duas classes: parcial e completa.
+
+@@ 177:8
+{Armadura Parcial} não cobre totalmente o local protegido. Em geral protege menos que a completa, mas pesa bem menos.
+
+@@ 177:9
+{Armadura Completa} cobre quase todo o local. Protege melhor, mas pesa mais. Classe e material formam seu perfil completo, usado para escolher a armadura. **As tabelas da página seguinte já incluem os efeitos do material**, ao contrário das tabelas de armas; basta escolher uma opção.
+
+@@ 177:10
+*Exemplo: O uniforme imperial acima é uma armadura parcial de aço; uma armadura de placas seria completa de aço. Essas classes são deliberadamente abstratas.*
+
+@@ 177:11
+Atributos das Armaduras
+
+@@ 177:12
+Todas as peças de armadura têm estes atributos:
+
+@@ 177:13
+**Resistência da Armadura (RA):** Valores de RA concedidos ao local protegido.
+
+@@ 177:14
+**Qualidades:** Qualidades da armadura.
+
+@@ 177:15
+**ENC:** Carga da peça. O ENC é reduzido pela metade quando a armadura é vestida (mas não para escudos carregados).
+
+@@ 177:16
+**Nível de Encantamento (NE):** Energia máxima da alma de um encantamento aplicado à peça.
+
+@@ 177:17
+**Preço:** Custo em drakes de uma peça individual (um local) e do traje completo.
+
+@@ 178:189
+**Tipos de Armadura Parcial**
+
+@@ 178:190
+**Tipos de Armadura Completa**
+
+@@ 178:40
+, Mág.
+
+@@ 178:64
+, Mág.
+
+@@ 178:167
+, Mág.
+
+@@ 179:61
+Escudos
+
+@@ 179:62
+Escudos são armas defensivas que protegem contra ataques. Contam como armaduras neste sistema, mas seguem regras próprias.
+
+@@ 179:63
+Resistência de Bloqueio
+
+@@ 179:64
+Em vez de RA, um escudo tem {Resistência de Bloqueio} (RB), que combina cobertura e dureza. Ao bloquear, o atacante rola o dano. Se for igual ou inferior à RB, nada acontece. Se superar a RB, o defensor sofre o dano no braço do escudo. **Contra dano mágico, a RB conta pela metade (arredonde para cima), a menos que o escudo tenha RB mágica específica.**
+
+@@ 179:65
+Assim, embora o escudo proteja, bloquear golpes pesados repetidamente drena a energia do defensor, até que ele se canse e não consiga sustentar a defesa.
+
+@@ 179:66
+**Escudos**
+
+@@ 179:67
+**RB Mágica**
+
+@@ 179:68
+Tipos de Escudo
+
+@@ 179:69
+**Escudo de Corpo:** Qualquer escudo pode ser comprado nessa versão. Fica uma classe de peso acima (até Superpesada), tem ENC +1 e custa 25% mais. Concede +10 em testes para bloquear, mas reduz a Velocidade do usuário em 1.
+
+@@ 179:70
+**Targa:** Qualquer escudo pode ser comprado como targa. Fica uma classe de peso abaixo e custa 25% menos. Sua RB cai pela metade (arredonde para cima). Conta como mão livre apenas para empunhar armas Pequenas ou agarrar.
+
+@@ 179:71
+**Broquel:** Qualquer escudo pode ser comprado como broquel. Fica uma classe de peso abaixo, tem ENC −1 e custa 25% menos. Não pode Bloquear; em vez disso, soma 1 GS a testes bem-sucedidos de Aparar. Se vencer um teste resistido de Aparar, o defensor sempre obtém Vantagem, mas ainda paga o PA se escolher a Ação Especial Vantagem.
+
+@@ 179:31
+, Mág.
+
+@@ 179:47
+, Mág.
+
+@@ 180:2
+**Total**
+
+@@ 180:17
+Pão (unidade)
+
+@@ 180:34
+Transporte desconfortável (terra ou mar, com comida)
+
+@@ 180:36
+Transporte confortável (terra ou mar, com comida)
+
+@@ 180:40
+Escravo (sustento)
+
+@@ 180:51
+Bens e Serviços
+
+@@ 180:52
+Esta seção apresenta preços de itens cotidianos necessários à sobrevivência, luxos que distinguem ricos e pobres, propriedades e serviços úteis nas viagens dos aventureiros.
+
+@@ 180:53
+Despesas de Estilo de Vida
+
+@@ 180:54
+São um valor médio simples para acompanhar gastos durante o tempo livre e representar o custo diário de manter certo nível de conforto. Estilos de vida mais confortáveis custam mais, mas podem melhorar a posição social e a imagem do personagem.
+
+@@ 180:55
+Incluem moradia, alimentação, entretenimento e os demais custos da vida cotidiana.
+
+@@ 180:56
+**Despesas de Estilo de Vida**
+
+@@ 180:57
+Comida e Bebida
+
+@@ 180:58
+As culturas de Tamriel têm culinárias variadas. Para simplificar, assuma que a comida comprada corresponde à cultura local, salvo se o personagem procurar outra. Comida de qualidade Superior é mais saborosa, sem outros efeitos de jogo.
+
+@@ 180:59
+Ao beber álcool, cada dose acima do Bônus de Resistência faz o personagem perder 1 PVg.
+
+@@ 180:60
+**Comida e Bebida**
+
+@@ 180:61
+Hospedagem
+
+@@ 180:62
+Na estrada, aventureiros nem sempre escolhem onde dormir. Quando podem, descobrem que conforto custa caro. A tabela mostra o preço de uma noite em estalagem ou outra hospedagem temporária; opções melhores oferecem mais comodidade.
+
+@@ 180:63
+**Preços de Hospedagem**
+
+@@ 180:64
+Serviços Comuns
+
+@@ 180:65
+Esta seção cobre serviços básicos, como transporte e entrega de mensagens.
+
+@@ 180:66
+**Serviços Comuns**
+
+@@ 180:67
+Contratados
+
+@@ 180:68
+A tabela mostra os preços para contratar PNJs para tarefas específicas, desde mercenários e servos até um encantador ou ferreiro habilidoso.
+
+@@ 180:69
+**Contratados**
+
+@@ 181:16
+Kit de Escalada
+
+@@ 181:5
+Mochila pequena (comporta 10 ENC)
+
+@@ 181:6
+Mochila grande (comporta 20 ENC)
+
+@@ 181:24
+Armadilha de Caça (gaiola pequena)
+
+@@ 181:25
+Armadilha de Caça (mandíbulas grandes)
+
+@@ 181:40
+Óleo (frasco)
+
+@@ 181:44
+Vara (3 metros)
+
+@@ 181:52
+Balança de Mercador
+
+@@ 181:21
+Kit de Curandeiro
+
+@@ 181:51
+em pelo menos uma das mãos)
+
+@@ 181:73
+Equipamento de Aventura
+
+@@ 181:74
+Entre ferramentas e suprimentos, há muitos itens úteis na estrada. Um item de qualidade Superior concede +10 nos testes associados; um Inferior impõe −10.
+
+@@ 181:75
+**Recipientes como sacos, mochilas e baús comportam a quantidade de ENC indicada, mas reduzem pela metade o ENC efetivo do conteúdo, desde que os objetos caibam neles.**
+
+@@ 181:76
+**Equipamento de Aventura**
+
+@@ 181:77
+Saco (comporta 30 ENC; deve ser carregado
+
+@@ 181:78
+Ferramentas
+
+@@ 181:79
+Algumas profissões exigem ferramentas especializadas. Certas ferramentas são fáceis de transportar; outras, não. Conjuntos de qualidade Superior concedem +10 nos testes associados; os Inferiores impõem −10.
+
+@@ 181:80
+**Ferramentas**
+
+@@ 181:81
+*Este conjunto é grande demais para uma pessoa carregar e precisa de um espaço próprio.*
+
+@@ 182:60
+Entretenimento e Recreação
+
+@@ 182:15
+Roupas comuns (NE 100)
+
+@@ 182:16
+Roupas finas (NE 400)
+
+@@ 182:17
+Roupas de viajante (NE 100)
+
+@@ 182:46
+Casa pequena
+
+@@ 182:47
+Casa grande
+
+@@ 182:50
+Carroça pequena
+
+@@ 182:51
+Carroça grande
+
+@@ 182:56
+Navio pequeno
+
+@@ 182:57
+Navio grande
+
+@@ 182:58
+Navio de guerra pequeno
+
+@@ 182:59
+Navio de guerra grande
+
+@@ 182:61
+A tabela traz livros, jogos e outros itens de lazer. A maioria não tem efeito de jogo, mas o Mestre pode permitir aprendizado com livros ou bônus em testes ao consultá-los. Qualidade Superior pode indicar materiais mais bonitos ou, no caso de livros, uma edição rara.
+
+@@ 182:62
+**Entretenimento e Recreação**
+
+@@ 182:63
+Roupas e Joias
+
+@@ 182:64
+Como a comida, as roupas variam muito entre culturas de Tamriel. Os itens da tabela são genéricos. Roupas e joias Superiores têm aparência melhor ou são mais duráveis. Roupas têm ENC 1 (zero quando vestidas); joias têm ENC 0.
+
+@@ 182:65
+**Roupas e Joias**
+
+@@ 182:66
+Animais de Criação e de Estimação
+
+@@ 182:67
+Animais de criação são essenciais para muitas comunidades. Mantê-los por uma semana custa aproximadamente um vigésimo de seu preço; pasto costuma ser gratuito, mas é preciso estocar alimento.
+
+@@ 182:68
+**Animais de Criação**
+
+@@ 182:69
+Propriedade e Transporte
+
+@@ 182:70
+Nem todo aventureiro vive viajando: alguns têm casa, outros operam navios. Manter uma propriedade ou meio de transporte custa 1% de seu preço total por mês.
+
+@@ 182:71
+**Propriedade e Transporte**
+
+@@ 183:23
+Itens Arcanos
+
+@@ 183:24
+Tamriel possui maravilhas mágicas incontáveis, muitas à venda nos mercados e salões de guildas de suas cidades. Esta seção traz seus preços.
+
+@@ 183:25
+Gemas da Alma
+
+@@ 183:26
+Gemas da alma capturam almas de homens e criaturas. Cada tipo tem capacidade máxima e aceita certos tipos de alma. Homens, mer e raças bestiais têm Almas Negras; as demais criaturas, Almas Brancas. Gemas da alma têm ENC 0.
+
+@@ 183:27
+**Tipos de Gemas da Alma**
+
+@@ 183:28
+Também é possível comprar gemas cheias ou parcialmente preenchidas. Seu preço segue a fórmula:
+
+@@ 183:29
+**Preço da Gema Preenchida:**
+
+@@ 183:30
+Preço da gema × (1 + fração preenchida)
+
+@@ 183:31
+Itens Encantados
+
+@@ 183:32
+Itens encantados são difíceis de encontrar e costumam ser caros, pois encantadores habilidosos são raros. Magos negociam esses itens e conhecem seu valor. O preço deve incluir o item básico e a força do encantamento. O Mestre pode escolher um valor abaixo, **mas são apenas estimativas; as regras da próxima seção dão preços mais precisos.**
+
+@@ 183:33
+**Itens Encantados**
+
+@@ 183:34
+Serviços de Encantamento
+
+@@ 183:35
+Itens encantados podem ser muito poderosos e caros. Um personagem pode contratar um encantador para criar qualquer tipo de encantamento. Calcule o custo assim:
+
+@@ 183:36
+**Preço do Item Encantado:** Gema da Alma + Item + Serviço
+
+@@ 183:37
+A fórmula pressupõe pagamento pela gema, item básico e serviço. Ignore o componente fornecido pelo personagem, caso haja algum. O pagamento ao encantador depende do nível total de feitiço do encantamento. A tabela orienta o Mestre.
+
+@@ 183:38
+**Pagamento ao Encantador**
+
+@@ 183:39
+Os preços pressupõem Força do Vínculo 3 nos encantamentos de conjuração. Cada grau acima ou abaixo exige encantador mais ou menos habilidoso e altera o preço total em 20% (máximo 5).
+
+@@ 183:40
+Pergaminhos de Feitiço
+
+@@ 183:41
+Pergaminhos são itens de uso único com um feitiço vinculado por Encantamento. Ler sua inscrição mágica permite invocá-lo sem a dificuldade de lançá-lo pessoalmente.
+
+@@ 183:42
+**Pergaminho de Feitiço**
+
+@@ 183:43
+Os preços pressupõem Força do Vínculo 3. Cada grau acima ou abaixo exige encantador mais ou menos habilidoso e altera o preço total em 20% (máximo 5).
+
+@@ 184:17
+Tomos de Feitiço e Treinamento
+
+@@ 184:18
+Tomos são livros, às vezes pequenos, que ensinam feitiços convencionais. Trazem instruções práticas, história do feitiço, formas alternativas de lançamento, mnemônicos e outras informações para compreender plenamente a magia.
+
+@@ 184:19
+**Aprender um feitiço com um tomo exige tantos dias quanto seu nível, dedicados a estudo e prática.**
+
+@@ 184:20
+**Tomos de Feitiço**
+
+@@ 184:21
+Também é possível aprender com um professor. Leva um dia a menos (mínimo de 1 hora) que com um tomo. Use os custos acima como preço do treinamento.
+
+@@ 184:22
+Ingredientes Alquímicos
+
+@@ 184:23
+Poções usam ingredientes alquímicos. Os melhores têm maior Força e permitem efeitos mais poderosos. A tabela mostra os níveis de qualidade, preços, Força e Profundidade dos ingredientes de qualquer tipo.
+
+@@ 184:24
+**Ingredientes Alquímicos (qualquer escola)**
+
+@@ 184:25
+Serviços de Alquimista
+
+@@ 184:26
+Um personagem pode contratar um alquimista para criar poções ou venenos de qualquer tipo. Calcule o custo assim:
+
+@@ 184:27
+**Preço da Poção/Veneno:** Ingrediente + Serviço
+
+@@ 184:28
+Defina os efeitos pelas regras normais de Alquimia. A fórmula inclui ingrediente e serviço; ignore o ingrediente se o personagem o fornecer. O pagamento depende do nível total de feitiço da poção. A tabela orienta o Mestre.
+
+@@ 184:29
+**Pagamento ao Alquimista**
+
+@@ 185:2
+**Preço:**
+
+@@ 185:5
+**Preço:**
+
+@@ 185:13
+Poções Comuns
+
+@@ 185:14
+Esta seção lista poções comuns, seus efeitos e preços aproximados. Cada uma tem um só efeito: escolha o nível de feitiço e use o preço com a Força do Feitiço indicada (até o nível 7) ou com a duração, quando o nível não aumenta o efeito. Poções têm ENC 0.
+
+@@ 185:15
+Poção de Cura
+
+@@ 185:16
+O personagem recupera [Força do Feitiço] PV.
+
+@@ 185:17
+Poção de Reabastecimento
+
+@@ 185:18
+O personagem recupera [Força do Feitiço] PM.
+
+@@ 185:19
+Poção de Armadura ou Armadura Mágica
+
+@@ 185:20
+O personagem recebe [Força do Feitiço] de RA comum ou mágica por 1 minuto.
+
+@@ 185:21
+Poção de Levitação
+
+@@ 185:22
+O personagem recebe o Traço Voador ([Força do Feitiço]) por 1 minuto.
+
+@@ 185:23
+Poção de Rejuvenescimento
+
+@@ 185:24
+**Nível de Feitiço 3; Custo 50 drakes**
+
+@@ 185:25
+O personagem recupera 1 PVg **ou** remove 1 nível de fadiga, se tiver algum.
+
+@@ 186:30
+Fabricação
+
+@@ 186:31
+Os itens deste capítulo não surgem sozinhos: alguém precisa obter materiais e fabricá-los. Esta seção explica como criar itens de vários tipos.
+
+@@ 186:32
+Etapa 1: Escolher o Item
+
+@@ 186:33
+Escolha o item a criar. Alguns itens, como os que só existem na natureza, não podem ser fabricados; o Mestre decide. Escolha também a qualidade, se aplicável, para estimar seu valor de mercado a partir do preço básico.
+
+@@ 186:34
+Etapa 2: Reunir Matérias-Primas
+
+@@ 186:35
+Reúna os materiais necessários, que variam conforme o item. **Como regra geral, comprar todas as matérias-primas custa cerca de um terço do preço normal do item.**
+
+@@ 186:36
+Etapa 3: Definir a Dificuldade
+
+@@ 186:37
+Defina a dificuldade do teste de fabricação. Para a maioria dos itens, ela depende da qualidade, com ajustes a critério do Mestre. Para armas e armaduras, o material também modifica o teste. Consulte as tabelas.
+
+@@ 186:38
+**Dificuldade de Fabricação**
+
+@@ 186:39
+**Dificuldade do Material (Ferraria)**
+
+@@ 186:40
+Osso de Dragão/
+
+@@ 186:41
+Etapa 4: Fazer o Teste de Fabricação
+
+@@ 186:42
+Faça o teste com a dificuldade definida. Armas e armaduras usam Profissão [Ferraria]; outros itens usam a variante apropriada de Profissão [Área]. Falha não produz item; sucesso crítico reduz o tempo pela metade.
+
+@@ 186:43
+É preciso ter as ferramentas adequadas. Ferraria também exige uma forja e suas instalações. A fabricação pode levar de horas a dias ou mais. Durante esse período, o personagem se dedica ao trabalho. O Mestre define a duração conforme a complexidade do item.
+
+@@ 187:7
+Armas e Armaduras Rúnicas
+
+@@ 187:4
+<40
+
+@@ 187:8
+Quem conhece Encantamento pode imbuir armas e armaduras com runas eficazes contra certos inimigos. Faça um teste de Encantamento **durante a fabricação**. Em caso de sucesso, adicione Mágica ao item e, se for armadura, 1 de RA Mágica. Se falhar, o item é criado sem Mágica; não se pode repetir o teste nele.
+
+@@ 187:9
+Reparando Armas e Armaduras
+
+@@ 187:10
+Equipamentos podem ser danificados em combate. Para consertar uma arma ou armadura, faça um teste de Profissão [Ferraria], gaste cerca de 1 hora e materiais no valor de 5% do preço do item. Em caso de sucesso, reduza o X da qualidade Danificada (X) pelos GS obtidos.
+
+@@ 187:11
+Armas e Armaduras Daédricas
+
+@@ 187:12
+Os Daedra são mestres artesãos. Mortais podem usar técnicas rituais secretas para criar equipamentos Daédricos, que extraem poder de uma alma de Daedra consumida na fabricação. Conhecer os detalhes é difícil. O processo vincula essência Daédrica ao ébano.
+
+@@ 187:13
+Fabricar uma arma ou armadura Daédrica segue em grande parte o processo do equivalente de ébano, mas com −40 no teste de fabricação em vez de −30. O personagem só pode trabalhar à noite e precisa de uma Gema da Alma com a alma de um Daedra.
+
+@@ 187:14
+Na metade do processo, faça um teste de Encantamento com −10. Se falhar, não consegue vincular a alma e só salva a versão de ébano do item. Se passar, a alma se liga e transforma o item em sua forma Daédrica. A Vontade do Daedra limita a qualidade conforme a tabela. Em qualquer caso, a gema é destruída e sua energia se perde.
+
+@@ 187:15
+**Vontade Exigida do Daedra**
+
+@@ 187:16
+**Vontade do Daedra**
+
+@@ 188:1
+Capítulo 8: Avanços de Elite
+
+@@ 188:2
+*“Vocês deviam ter agido. Eles já chegaram. Os Pergaminhos Anciões previram seu retorno. Sua derrota foi apenas um atraso, até depois da abertura de Oblivion, quando os filhos de Orlacéu derramariam o próprio sangue. Ninguém quis acreditar que existiam. E quando a verdade enfim desponta, desponta em fogo!”*
+
+@@ 188:3
+*Esbern*
+
+@@ 189:1
+Este capítulo mostra caminhos de poder extraordinário e proezas lendárias, pelos quais personagens superam o auge de suas capacidades naturais. Avanços de Elite não são apenas mais um passo na jornada: são saltos rumo ao quase mítico.
+
+@@ 189:2
+Avanços de Elite não são destinados à criação de personagens, salvo em campanhas que comecem com muitos XP. Representam poder e conhecimento além do alcance de aventureiros iniciantes ou intermediários. São opcionais e devem ser introduzidos com cuidado. Mestre e jogadores devem escolher ou criar juntos o avanço adequado ao personagem, à história e ao equilíbrio da campanha.
+
+@@ 189:3
+Alguns Mestres podem permitir a compra direta do Avanço de Elite e de suas habilidades; outros podem preferir apresentá-los naturalmente durante o jogo. Integrar essas oportunidades à história permite que os personagens as descubram e busquem por suas ações e escolhas.
+
+@@ 189:4
+Avanços de Elite são marcos importantes. Descobrir segredos antigos, passar por treinamento rigoroso ou ser escolhido pelos deuses pode ser tão memorável quanto os poderes recebidos.
+
+@@ 189:5
+Artífice de Ouro Branco
+
+@@ 189:6
+O personagem conhece a tradição antiga e as forjas estelares dos Ayleidoon. **Custa 250 XP para um Ayleid; 500 XP para os demais.** Pode aprender talentos Ayleid de fabricação. Ao usar uma Pedra Welkynd para recuperar Magicka, pode testar Vontade para esgotá-la sem destruí-la. Ao usar uma Pedra Welkynd ou Varla, pode testar Encantamento com +0; se passar, a pedra perde a energia, mas não é consumida.
+
+@@ 189:7
+Talentos
+
+@@ 189:8
+Padrões dos Ayleids
+
+@@ 189:9
+**Adepto (Inteligência); requer Adepto em Profissão [Ferraria], Adepto em Saber e Artífice de Ouro Branco.** O personagem conhece os segredos das armas e armaduras Ayleid abençoadas pela luz das estrelas. Pode criar armas e armaduras de Pedra da Lua Welkynd e Malaquita Varla.
+
+@@ 189:10
+Segredos Antigos
+
+@@ 189:11
+**Mestre (Inteligência); requer Padrões dos Ayleids.** Descobriu os segredos da luz estelar e, com materiais e momento adequados, pode restaurar ou criar Pedras Welkynd e Varla. Aprende os rituais Sifonar Luz Estelar e Criar Pedra Ayleid.
+
+@@ 190:1
+Equipamento Ayleid
+
+@@ 190:2
+Equipamento Welkynd
+
+@@ 190:3
+Ao forjar armas ou armaduras de Pedra da Lua, quem tem Padrões dos Ayleids pode imbuí-las com o poder de uma Pedra Welkynd intacta ou dez pitadas de seu pó. Fabrique normalmente, mas limite o teste de Profissão [Ferraria] por Saber ou Misticismo, à escolha. Se Ferraria passaria e a perícia limitadora falhar, o item é criado como Pedra da Lua comum, sem o poder Ayleid.
+
+@@ 190:4
+Se passar, o item recebe o poder da Pedra Welkynd. Continua sendo de Pedra da Lua, mas ganha uma das qualidades seguintes, conforme o tipo.
+
+@@ 190:5
+**Qualidade de Armadura Welkynd:** Quando for alvo de um feitiço, role 1d10. Com 3 ou menos, o efeito não ocorre; a magicka gasta é conduzida pelo pó de Welkynd da armadura e acrescentada aos PM do personagem.
+
+@@ 190:6
+**Qualidade de Arma Welkynd:** A arma recebe Foco e uma carga de Luz Estelar. Gaste uma carga para receber +20 no teste de conjuração de um feitiço enquanto a empunha. Após 4 horas sob as estrelas, recupera uma carga, até o máximo de três. Também pode emitir luz intensa a até 10 m como Ação Livre.
+
+@@ 190:7
+Equipamento Varla
+
+@@ 190:8
+Ao forjar armadura de Malaquita, use uma Pedra Varla intacta ou dez pitadas de seu pó para imbuí-la. Fabrique normalmente, limitando o teste de Ferraria por Saber e Misticismo. Se Ferraria passaria, mas a perícia limitadora falhar, o item é criado como Malaquita comum.
+
+@@ 190:9
+Se passar, a arma ou armadura recebe o poder da Pedra Varla. Continua sendo de Malaquita, com uma das propriedades seguintes.
+
+@@ 190:10
+**Qualidade de Armadura Varla:** Quando for alvo de um feitiço, role 1d10. Com 5 ou menos, o efeito não ocorre; a magicka gasta é conduzida pelo pó de Varla da armadura e acrescentada aos PM do personagem.
+
+@@ 190:11
+**Qualidade de Arma Varla:** Recebe Foco e duas cargas de Luz Estelar. Gaste uma carga para receber +30 no teste de conjuração enquanto empunha a arma. Após 4 horas sob as estrelas, recupera uma carga, até o máximo de cinco. Também pode emitir luz intensa a até 15 m como Ação Livre.
+
+@@ 190:12
+Lanternas Welkynd
+
+@@ 190:13
+Uma lanterna Welkynd usa magicka num cristal refinado em vez de óleo ou vela. Fácil de operar e pouco exigente em magicka, pode iluminar uma área ampla ou produzir luz fraca e discreta.
+
+@@ 190:14
+Tem ENC 1 e, por ser mágica, funciona até debaixo d’água ou em Oblivion, onde fogo comum não acende. Não produz cheiro, som ou fumaça.
+
+@@ 190:15
+Como Ação Secundária, toque a lanterna para acendê-la e gaste até 10 PM. Cada PM ilumina intensamente até 10 m por 4 horas. Toque para apagá-la; acendê-la de novo exige pagar o custo integral outra vez.
+
+@@ 190:16
+Para dissipação mágica, a luz da lanterna conta como feitiço de nível 3.
+
+@@ 190:17
+Pedras Welkynd
+
+@@ 190:18
+Pedras Welkynd são cristais azul-esverdeados encontrados em cidades Ayleid, com bases de ferro meteórico. Com uma Ação Secundária Conjurar Magia, o personagem esgota a pedra e recupera todos os PM. Ela então se desfaz numa pitada de Pó de Pedra Welkynd.
+
+@@ 191:1
+Pedras Welkynd Sombrias
+
+@@ 191:2
+Pequenos cristais de luz negra, inversos de seus parentes azuis, imbuídos de poder arcano e suspensos por magia como sentinelas simples.
+
+@@ 191:3
+Para ativar uma pedra inerte, faça teste de Misticismo com −20 como Ação Secundária Conjurar Magia. Ela flutua cerca de 1 m acima do chão e pode ser empurrada ou carregada. Indique alvos a atacar ou ignorar. Depois, imbua-a com um feitiço de Destruição de nível até 2; só pode conter um feitiço por vez.
+
+@@ 191:4
+Uma vez por rodada, a pedra lança esse feitiço como Projétil no alvo elegível mais próximo, com 1 GS automático. Para interrompê-la, passe em Misticismo com +20 como Ação Secundária Conjurar Magia, ou espere sua magicka acabar. Recarregue-a com sua magicka numa Ação e teste de Misticismo com +0, transferindo a quantidade desejada. Capacidade máxima: 100 Magicka.
+
+@@ 191:5
+Pedras Varla
+
+@@ 191:6
+Pedras Varla são cristais brancos e luminosos feitos de fragmentos encantados de vidro meteórico. São raros até em ruínas Ayleid, pois seu poder de recarregar itens mágicos levou muitos a procurá-los.
+
+@@ 191:7
+Use uma Ação Secundária Conjurar Magia e escolha um item encantado. A pedra se esgota e restaura até 1.000 de Energia da Alma do item; depois vira uma pitada de Pó de Pedra Varla.
+
+@@ 191:8
+Imbuindo Equipamento
+
+@@ 191:9
+Ao forjar itens de Pedra da Lua ou Malaquita, quem tem Padrões dos Ayleids pode imbuí-los com o poder de Pedras Ayleid: Welkynd para Pedra da Lua, Varla para Malaquita. Use uma pedra intacta ou dez pitadas do pó correspondente.
+
+@@ 191:10
+Fabrique normalmente, mas limite Profissão [Ferraria] por Saber ou Misticismo. Se o teste falhar apenas pela perícia limitadora, o item é criado como Pedra da Lua ou Malaquita comum. Se passar, recebe a qualidade adequada de arma ou armadura Welkynd ou Varla.
+
+@@ 191:11
+Rituais Ayleid
+
+@@ 191:12
+Criar Pedras Welkynd e Varla era segredo guardado pelos Ayleids. Após pesquisas minuciosas, poucos fora desse povo descobriram os rituais.
+
+@@ 191:13
+Criar Pedra Welkynd
+
+@@ 191:14
+Reúna cerca de 150 drakes em materiais e uma gema valiosa que não seja diamante. Faça um teste de Profissão [Ferraria] com −10 e depois um de Encantamento com −10. Se usar uma das gemas abaixo, a pedra ativada concede o efeito adicional indicado **até o próximo Descanso Longo**. Efeitos iguais não se acumulam.
+
+@@ 191:15
+**Ametista:** Recebe Resistência (Magia, 2).
+
+@@ 191:16
+**Esmeralda:** Aumenta o máximo de PVg em 1.
+
+@@ 191:17
+**Granada:** Aumenta o Limiar de Ferimento em 1.
+
+@@ 191:18
+**Rubi:** Aumenta o máximo de PV em 3.
+
+@@ 191:19
+**Safira:** Recebe Reserva de Poder (10). Se qualquer gema for Perfeita, ambos os testes de criação passam a −30, e o efeito da pedra dobra.
+
+@@ 191:20
+Criar Pedra Varla
+
+@@ 191:21
+Reúna cerca de 250 drakes em materiais e um diamante. Faça testes de Profissão [Ferraria] e Encantamento, ambos com +0. A pedra funciona normalmente. Se o diamante for Perfeito, os testes passam a −20 e a pedra pode recarregar completamente um item encantado três vezes antes de virar pó.
+
+@@ 191:22
+Sifonar Luz Estelar
+
+@@ 191:23
+Este ritual extrai energia das estrelas para recarregar Pedras Welkynd e Varla, novas ou esgotadas. Prepare uma área ao ar livre sob o céu noturno com materiais de cerca de 100 drakes e faça um teste de Saber com −20. Se passar, deixe a pedra no centro da área preparada, sem perturbação durante a noite. Pela manhã ela estará recarregada.
+
+@@ 192:1
+Lichdom
+
+@@ 192:2
+*Liches são necromantes que abraçaram a não vida. Usam um Filactério para transferir a alma para fora do corpo e ligá-la novamente no momento da morte, tornando-se mortos-vivos imortais. Resistentes a vários elementos, também canalizam mais magicka em feitiços.*
+
+@@ 192:3
+O personagem concluiu o Rito da Não Vida e tornou-se um lich.
+
+@@ 192:4
+**Requer 500 XP e a conclusão do Rito da Não Vida.**
+
+@@ 192:5
+O Rito da Não Vida
+
+@@ 192:6
+*Este ritual pode ser comprado antes do Avanço de Elite Lichdom, pois é um de seus pré-requisitos.*
+
+@@ 192:7
+Lichdom é alcançado pelo Rito da Não Vida, conhecido por poucos. Descobrir seus detalhes já é difícil. Se encontrar o segredo, por exemplo no proibido Tomo da Não Vida, o personagem poderá realizá-lo pelas etapas seguintes.
+
+@@ 192:8
+É preciso encantar o próprio cadáver com a própria alma. O processo leva cerca de duas semanas e tem três etapas: rituais menores ligam a alma a um receptáculo temporário, o Filactério; o personagem permanece próximo dele por dias enquanto a transferência se completa;
+
+@@ 192:9
+e um último ritual termina exatamente quando a transferência se conclui. Nesse instante o personagem morre, e a alma é ligada de volta ao corpo, concedendo Lichdom completo.
+
+@@ 192:10
+Em jogo, a primeira etapa é uma semana de rituais para preparar o Filactério e o corpo, exigindo um único teste de Necromancia com −20, rolado em segredo pelo Mestre. Os detalhes variam conforme a fonte do conhecimento, mas sempre incluem componentes macabros definidos pelo Mestre.
+
+@@ 192:11
+Escolha um objeto para ser o Filactério. Depois dos ritos preparatórios, o personagem fica ligado a ele. Se o objeto se afastar mais de 3 m enquanto durar o vínculo,
+
+@@ 192:12
+o personagem morre imediatamente e sua alma é destruída.
+
+@@ 192:13
+Na segunda etapa, permaneça ligado ao Filactério por uma semana. A terceira ocorre no último dia e exige várias horas e um teste de Necromancia com −30. Quando a transferência se completa, o personagem morre e sua alma volta ao corpo. Torna-se lich e deixa de ter vínculo com o Filactério. Aplique os efeitos correspondentes.
+
+@@ 192:14
+Se qualquer teste falhar ou o ritual for interrompido, o lich morre imediatamente e sua alma é destruída.
+
+@@ 192:15
+Sem preservar o corpo pelo Rito da Transferência Mortal, ao atingir sua idade natural de morte, o corpo do lich morre, embora o espírito permaneça. Ele se decompõe em cerca de 1 mês, tem Personalidade reduzida a 5 e recebe o Traço Esquelético.
+
+@@ 192:16
+Traços do Lich
+
+@@ 192:17
+**Visão no Escuro**
+
+@@ 192:18
+**Imune a Gelo.**
+
+@@ 192:19
+**Resistência (Choque, Armas Comuns, 3).**
+
+@@ 192:20
+**Reserva de Poder (25)**
+
+@@ 192:21
+**Garras Esqueléticas:** 1d8 Cortante, Alcance 1 m.
+
+@@ 192:22
+**Morto-Vivo:** Não come, respira nem precisa de órgãos. É imune a doenças, veneno, efeitos passivos de ferimentos, envelhecimento, Fadiga, Atordoado, Surdez e Dano a Órgãos. Não pode realizar ações que causem fadiga.
+
+@@ 192:23
+Habilidades Especiais
+
+@@ 192:24
+Cerimônia Sombria
+
+@@ 192:25
+**Custo: 1 PVg + [15 × cadáver] Magicka.** Como Ação Primária Conjurar Magia, o lich ergue até seu Bônus de Vontade em cadáveres próximos por 1 minuto, com perfis de Zumbi. Atacam os vivos próximos, sem vínculo com o lich, mas também sem hostilidade contra ele. Isto não é um feitiço :)
+
+@@ 193:1
+Feiticeiro da Dor
+
+@@ 193:2
+*Os Ayleids eram cruéis. Seu gosto pela dor e tortura e sua adoração aos Daedra levaram à criação de uma magia perversa que manipula a carne dos inimigos e, às vezes, a própria.*
+
+@@ 193:3
+Aviso: As regras deste Avanço de Elite abordam temas pesados de tortura, dor e sofrimento.
+
+@@ 193:4
+O personagem estudou as artes sombrias da Magia da Carne, alimentada pela dor dos outros.
+
+@@ 193:5
+**Custa 1.000 XP para um Ayleid ou personagem em treinamento; 1.500 XP para os demais.**
+
+@@ 193:6
+O personagem pode treinar Magia da Carne e recebe um {Ponto de Dor (PD)} quando uma **criatura viva e senciente capaz de sentir dor** a até sua Percepção em metros morre, sofre Ferimento, Queimadura ou Sangramento, falha em Medo ou Horror ou é submetida a dor intensa. Vários desses efeitos num mesmo evento dão só 1 PD. Pode armazenar PD até metade de sua Vontade. Todos se perdem após um Descanso Longo.
+
+@@ 193:7
+Nova Perícia: Magia da Carne (Int, Von)
+
+@@ 193:8
+Usada por antigos feiticeiros Ayleid, a Magia da Carne distorce e transforma corpos vivos. Alimentada por agonia e assassinato, é poderosa e cruel. O Mestre pode pedir teste de Magia da Carne para:
+
+@@ 193:9
+Lançar um feitiço de Magia da Carne.
+
+@@ 193:10
+Identificar seus efeitos.
+
+@@ 193:11
+Realizar seus rituais.
+
+@@ 193:12
+Magia da Carne Ayleid
+
+@@ 193:13
+Diferentemente da magia convencional, usa PD obtidos pelo Avanço Feiticeiro da Dor. Declare os alvos e teste Magia da Carne. Se falhar, perca PD iguais ao número de alvos escolhido mais o custo básico do feitiço e receba +1 no {Índice de Corrupção}.
+
+@@ 193:14
+Se passar, escolha quantos PD investir. Cada PD compra um d10 adicional; cada alvo além do primeiro custa mais 1 PD. **Role os d10 e compare a soma com a Resistência dos alvos para determinar o efeito.** Quando o feitiço termina, **o alvo perde imediatamente 1 PVg**. O alcance é igual à Percepção do conjurador em metros.
+
+@@ 193:15
+*Exemplo: Um feiticeiro com +30 em Magia da Carne lança Endurecer Carne em si mesmo e investe 4 PD. Passa no teste e rola 4d10. Sua Resistência é 31, mas o resultado é 28. Em vez de Resistência Natural (3), recebe Resistência Natural (1) por 1 minuto.*
+
+@@ 193:16
+Corrupção
+
+@@ 193:17
+Sempre que o Índice de Corrupção superar o Bônus de Resistência, role 1d20 na tabela Efeitos de Corrupção (página 196) e zere o índice.
+
+@@ 193:18
+Os Efeitos de Corrupção representam doenças, vício na dor e alterações psicológicas. Se o personagem tiver menos PD armazenados que Efeitos de Corrupção, sofrerá todos eles. São permanentes, portanto voltam a afetá-lo após um Descanso Longo.
+
+@@ 194:1
+Feitiços de Feitiçaria da Dor
+
+@@ 194:2
+Contam como Ataques e exigem a Ação Primária Conjurar Magia.
+
+@@ 194:3
+Endurecer Carne
+
+@@ 194:4
+*Clássico entre os Feiticeiros da Dor, torna a pele do alvo nodosa e escamosa para resistir a lâminas e machados.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe Resistência Natural (BRe) por 1 minuto. Caso contrário, recebe Resistência Natural (1) por 1 minuto.
+
+@@ 194:5
+Vínculo Ayleid
+
+@@ 194:6
+*Usado por carcereiros Ayleid, funde as mãos do alvo aos antebraços, inutilizando braços e mãos.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, todos os seus braços ficam Inutilizados por tantos minutos quanto o Bônus de Vontade do conjurador.
+
+@@ 194:7
+Se a rolagem for menor, um braço aleatório fica Inutilizado por 1 rodada devido ao inchaço, mas não se funde ao outro.
+
+@@ 194:8
+Mutação
+
+@@ 194:9
+*Feiticeiros Ayleid mudavam a própria forma e a de seus escravos para melhor cumprir tarefas.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe por 1 minuto os Traços de uma das mutações seguintes, à escolha do conjurador:
+
+@@ 194:10
+Anfíbio*
+
+@@ 194:11
+Armas Naturais (Bico, 1d6 Fendente, 1 m), Mandíbulas Fortes
+
+@@ 194:12
+Escalador (Velocidade)
+
+@@ 194:13
+Rastejador*
+
+@@ 194:14
+Visão no Escuro*
+
+@@ 194:15
+Voador (Velocidade)
+
+@@ 194:16
+Do Além
+
+@@ 194:17
+Armas Naturais (Garras [mãos ou pés], 1d6 Cortante, 1 m)
+
+@@ 194:18
+Quadrúpede
+
+@@ 194:19
+Selvagem
+
+@@ 194:20
+Nadador*
+
+@@ 194:21
+Crânio Espesso
+
+@@ 194:22
+Talento Incansável
+
+@@ 194:23
+Feroz (BFo + 1)
+
+@@ 194:24
+Imorredouro
+
+@@ 194:25
+Queda Felina (Talento)*
+
+@@ 194:26
+* Se a rolagem for menor que a Resistência do alvo, escolha apenas um efeito marcado com asterisco.
+
+@@ 194:27
+Lâmina de Carne
+
+@@ 194:28
+*A magia transforma o braço escolhido em lâmina de ossos e tendões.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência do alvo, os ossos do antebraço atravessam o pulso e a mão se torna carne dilacerada. O braço não serve a outros fins, mas conta como Espada Larga (1d8) +1 Mágica, com Cortante (BVo do conjurador) por 1 minuto. Use Desarmado ou Espada Larga para atacar e defender.
+
+@@ 194:29
+Se a rolagem for menor, o braço incha e calcifica: fica Inutilizado e recebe Esmagamento (BFo) e Mágica por 1 rodada. Depois volta ao normal; os restos da calcificação contam como ingrediente alquímico Onipresente de Alteração.
+
+@@ 195:1
+Remendar Carne
+
+@@ 195:2
+*Popular entre Feiticeiros da Dor que esperam problemas, cura ferimentos graves.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, todos os Ferimentos são tratados e ele recupera PV iguais a BRe.
+
+@@ 195:3
+Se for menor, recupera apenas BRe PV. O feitiço pode restaurar todos os PV mesmo com Ferimentos ativos, sem causar mutilação.
+
+@@ 195:4
+Sangue de Troll
+
+@@ 195:5
+*Inspirado no metabolismo acelerado dos trolls que vagam pela Cyrodília, este feitiço é popular por motivos óbvios.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe Regeneração (BVo do conjurador) por 1 minuto. Se não, recebe Regeneração (1) por 1 minuto.
+
+@@ 195:6
+Onda de Dor
+
+@@ 195:7
+*O Feiticeiro da Dor acende os nervos do alvo com agonia pura.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência, o alvo sofre −30 em todos os testes por 1 minuto.
+
+@@ 195:8
+Se for menor, sofre −10 em todos os testes por 1 rodada. O feitiço não causa Fadiga.
+
+@@ 195:9
+Hemorragia
+
+@@ 195:10
+*Feiticeiros Ayleid podiam romper órgãos e vasos sanguíneos dos inimigos.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência, o alvo recebe Sangrando (2) e Dano a Órgãos, tratado como Ferimento.
+
+@@ 195:11
+Se for menor, recebe Sangrando (1). O feitiço não causa Fadiga.
+
+@@ 195:12
+Sifonar Vida
+
+@@ 195:13
+*Arranca carne e sangue do alvo para curar o conjurador.* **Custo: 150 XP; 3 PD por d10.** Se a rolagem alcançar a Resistência, o alvo sofre 2d10 de dano mágico e o conjurador recupera PV iguais ao dano causado. Ignora Resistência Natural.
+
+@@ 195:14
+Se for menor, o alvo sofre 1d10 de dano mágico e o conjurador recupera metade do dano causado. Se o alvo morrer, explode em névoa de ossos e sangue, exigindo teste de Horror com −10 de todos por perto. O feitiço não causa Fadiga.
+
+@@ 195:15
+Disfarçar Carne
+
+@@ 195:16
+*Molda a carne do alvo para que pareça outra pessoa ou criatura.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência, o alvo assume por 1 hora a forma de uma pessoa ou criatura específica que o conjurador já tenha visto e memorizado.
+
+@@ 195:17
+Se for menor, pode parecer membro de outra raça ou espécie, mas não uma pessoa específica, por 1 hora.
+
+@@ 195:18
+Frenesi Sangrento
+
+@@ 195:19
+*Lança o alvo numa fúria de sangue.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência, o alvo fica Frenético por 1 minuto; o conjurador escolhe se ele mantém o controle ou ataca o alvo mais próximo, aliado ou inimigo.
+
+@@ 195:20
+Se for menor, recebe Frenesi por 1 minuto.
+
+@@ 196:1
+**D20**
+
+@@ 196:2
+**Efeito de Corrupção**
+
+@@ 196:3
+O personagem tem tremores violentos e sofre −10 em testes baseados em Agilidade.
+
+@@ 196:4
+Os olhos ficam vermelhos e turvos; sofre −10 em testes de Observar.
+
+@@ 196:5
+PVg máximo em 1.
+
+@@ 196:6
+Sente-se exausto e sofre 1 nível de Fadiga até saciar a sede de dor.
+
+@@ 196:7
+Tiques perturbadores impõem −10 em testes baseados em Personalidade.
+
+@@ 196:8
+Os músculos atrofiam; sofre −10 em testes baseados em Força.
+
+@@ 196:9
+Feridas dolorosas surgem na pele; recebe Sangrando (1) sempre que sofrer dano.
+
+@@ 196:10
+vomita por 1d4 rodadas e recebe 1 nível de Fadiga.
+
+@@ 196:11
+Sente o corpo pesado e aumenta a Carga em 1 nível.
+
+@@ 196:12
+Fica lento e reduz a Velocidade pela metade.
+
+@@ 196:13
+testes de Profissão, inclusive Medicina, e conjuração com componentes somáticos.
+
+@@ 196:14
+Não consegue se concentrar e sofre −10 em testes de Percepção.
+
+@@ 196:15
+Pústulas negras surgem; sofre os efeitos de uma Doença Comum aleatória.
+
+@@ 196:16
+todos que vejam seu rosto descoberto, até aliados e amigos próximos.
+
+@@ 196:17
+A ansiedade impõe −20 em testes baseados em Vontade.
+
+@@ 196:18
+O vício impõe −20 em testes de Inteligência.
+
+@@ 196:19
+Efeitos de Corrupção
+
+@@ 196:20
+Sempre que o Índice de Corrupção superar o Bônus de Resistência, role 1d20 na tabela e zere o índice. Corrupção representa doenças, vício na dor e alterações psicológicas. Se tiver menos PD armazenados que Efeitos de Corrupção, o personagem sofrerá esses efeitos.
+
+@@ 196:21
+A pele se estica sobre os ossos, dando aparência ressequida e reduzindo o máximo de
+
+@@ 196:22
+A constituição enfraquece: −10 em Resistência, exceto para evitar a morte. Os olhos ficam sensíveis à luz: −10 em testes visuais sob sol ou tochas fortes. Torna-se antissocial: −20 em Comando, Comércio e Persuasão. Adoece e testa Resistência uma vez ao dia, a critério do Mestre; se falhar,
+
+@@ 196:23
+Os dedos tremem; perde coordenação fina e sofre −20 em Subterfúgio, outros
+
+@@ 196:24
+Tocado por Oblivion, torna-se mórbido e fanático: −20 em testes de Personalidade, mas +10 em Conjuração, Magia da Carne e Profissão [Medicina]. Uma imagem de sua feiura interior o assombra: causa Pânico +0 em
+
+@@ 197:1
+Talentos da Feitiçaria da Dor
+
+@@ 197:2
+Poder da Dor
+
+@@ 197:3
+*Transforma dor em magicka.* **Perito (Vontade, Inteligência)** Depois de treinar com o sofrimento alheio, o personagem pode converter cada 1 PD em 2 PM.
+
+@@ 197:4
+Magia de Sangue
+
+@@ 197:5
+*Usa a própria essência vital para lançar Magia da Carne.* **Mestre (Vontade)** Após experimentos no próprio corpo e inspiração em magia vampiresca, pode gastar PV no lugar de PD, na proporção de 1:1.
+
+@@ 197:6
+Osmose Vermelha
+
+@@ 197:7
+*Medita durante o descanso e sacrifica poder para curar ferimentos mais depressa.* **Mestre (Inteligência)** Pode converter PD restantes em PV na proporção 2:1 durante Descanso Longo ou 5:1 durante Descanso Curto.
+
+@@ 197:8
+Inspiração Sombria
+
+@@ 197:9
+*O poder sombrio torna o personagem mais persuasivo.* **Perito (Inteligência)** Gaste 4 PD para receber +10 num teste de Inteligência ou Personalidade. Pode repetir o gasto no mesmo teste.
+
+@@ 197:10
+Vigor Sombrio
+
+@@ 197:11
+*A dor alheia fortalece seu corpo de modo sobrenatural.* **Perito (Vontade)** Gaste 4 PD para receber +10 em Resistência ou Força. Se usar em Estilo de Combate (Força), um ataque corpo a corpo bem-sucedido também recebe +1 no bônus de Vigor.
+
+@@ 197:12
+Matéria de Pesadelos
+
+@@ 197:13
+*Inimigos amedrontados fornecem mais poder.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura que falhou em Pânico ou Horror, receba 2 PD em vez de 1.
+
+@@ 197:14
+Fogueiras de Oblivion
+
+@@ 197:15
+*Inimigos em chamas fornecem mais poder.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura Queimando, receba 2 PD em vez de 1.
+
+@@ 197:16
+Curiosidade Mórbida
+
+@@ 197:17
+*O estudo dos mortos revela poder quando outros chegam à beira da morte.* **Aprendiz (Vontade, Inteligência)** Quando ganhar PD de uma criatura morta ou Ferida, receba 2 PD em vez de 1.
+
+@@ 198:1
+Rituais da Dor
+
+@@ 198:2
+Rituais de tortura, sofrimento e luz lunar. A maioria prepara uma área para aumentar a eficácia da Magia da Carne lançada nela.
+
+@@ 198:3
+Rito da Profanação
+
+@@ 198:4
+**Custo: 100 XP.** Prepare uma sala média ou grande com ritos e invocações. Em geral, custa 1.000 drakes e 1 dia; o Feiticeiro da Dor sempre recebe um Efeito de Corrupção aleatório. O Mestre ajusta tempo e custo pelo tamanho. Faça um teste de Magia da Carne com −10; se falhar, é preciso repetir o tempo de preparo para tentar de novo. No santuário, não há limite de PD, e eles não se perdem com Descanso Longo enquanto o personagem permanecer ali. Ao sair, mantém os PD adquiridos, reduzindo-os ao limite normal se necessário.
+
+@@ 198:5
+O rito costuma permitir lançar outros Rituais da Dor, cujos custos elevados em PD seriam impossíveis de pagar normalmente.
+
+@@ 198:6
+Rito da Transformação
+
+@@ 198:7
+**Custo: 200 XP.** Escolha um feitiço de Magia da Carne. O rito custa 100 vezes o custo em PD do feitiço e exige teste de Magia da Carne com −30. Se passar e lançar o feitiço, seus efeitos se tornam permanentes no alvo. Funciona com a maioria dos feitiços, **exceto**:
+
+@@ 198:8
+Remendar Carne
+
+@@ 198:9
+Sifonar Vida
+
+@@ 198:10
+Hemorragia
+
+@@ 198:11
+Sangue de Troll
+
+@@ 198:12
+Rito da Feitiçaria Superior
+
+@@ 198:13
+**Custo: 300 XP.** Este rito fortalece um feitiço da dor e pode evitar efeitos negativos no usuário. Por 50 vezes o custo do feitiço em PD, ele produz o efeito completo sem precisar superar a Resistência do alvo e dura o dobro do normal. Exige teste de Magia da Carne com −20.
+
+@@ 199:1
+Cantor da Espada
+
+@@ 199:2
+*O personagem é um Cantor da Espada, dedicado ao Shehai Shen She Ru.*
+
+@@ 199:3
+**Custa 1.000 XP para um Redguard ou personagem em treinamento; 1.500 XP para os demais.**
+
+@@ 199:4
+Pode treinar Shehai Shen She Ru, aprender e usar técnicas de Esgrima Aberrante e talentos de Shehai.
+
+@@ 199:5
+Shehai Shen She Ru
+
+@@ 199:6
+Shehai Shen She Ru, o “Caminho da Espada Espiritual”, é a culminação da arte do canto da espada dos antigos Redguards de Yokuda. Seus maiores praticantes eram os Ansei, “Santos da Espada”. O caminho tem várias dimensões, cada uma rumo ao título de Ansei.
+
+@@ 199:7
+A primeira é a dedicação à esgrima: estudo intenso e domínio da lâmina. Em jogo, use Shehai Shen She Ru (Força ou Agilidade) como Estilo de Combate [Área] ao empunhar qualquer espada, inclusive adagas e montantes.
+
+@@ 199:8
+A segunda são as técnicas mágicas da lâmina, chamadas Esgrima Aberrante. São proezas impossíveis para guerreiros comuns e exigem muito treino. Podem ser usadas com qualquer espada e sempre requerem Shehai Shen She Ru.
+
+@@ 199:9
+A terceira é o Shehai, a própria espada espiritual: parte da alma do Cantor da Espada tornada material. Quem une o Shehai às técnicas de Esgrima Aberrante torna-se um verdadeiro Ansei. Manifestá-lo também exige a perícia Shehai Shen She Ru.
+
+@@ 199:10
+As seções seguintes tratam da Esgrima Aberrante e da manifestação do Shehai.
+
+@@ 199:11
+Perícia: Shehai Shen She Ru (For, Agi, Von)
+
+@@ 199:12
+O centro dessa arte é a dedicação à esgrima, conquistada por estudo intenso e domínio da lâmina.
+
+@@ 199:13
+Use Shehai Shen She Ru (Força ou Agilidade) como Estilo de Combate [Área] ao empunhar qualquer espada, inclusive adagas e montantes.
+
+@@ 199:14
+*“Somos os ansu, os maiores guerreiros entre os homens. Nossas espadas lançaram os Canhotos ao oceano; seu império era quatro vezes maior que o do rei branco. Quando lutamos, nossas lâminas podem matar as próprias leis da natureza. Yokuda é como você a vê porque nossas espadas hira-dirg cortaram o atomos, o incortável.”*
+
+@@ 199:15
+*— O Ansei Hira-Dirge a Cyrus, o Inquieto*
+@@ 200:1
+Esgrima Aberrante
+@@ 200:2
+As habilidades que um estudante de Esgrima Aberrante pode aprender são chamadas de técnicas. Algumas são passivas e outras, ativas. Para usar uma técnica, é preciso uma espada de qualquer tipo, física ou Shehai. As técnicas ativas também exigem a perícia Shehai Shen She Ru.
+@@ 200:3
+As técnicas são consideradas magia, embora não sejam feitiços, e devem constar na seção apropriada da ficha. Podem ser aprendidas com XP e usadas sempre que possível. Cada uma exige um grau mínimo de proficiência em Shehai Shen She Ru. Técnicas ativas exigem um teste de perícia; as passivas concedem bônus ou efeitos após serem aprendidas, embora algumas precisem ser ativadas com uma Ação Livre no início de um turno ou rodada. É necessário empunhar uma espada para receber seus benefícios.
+@@ 200:4
+Em tempo estruturado, técnicas ativas são usadas como Reação ou Ação Primária ou Secundária de Conjurar Magia, conforme sua descrição. Seus ataques obtêm Vantagem normalmente e não provocam ataques de oportunidade. Siga estas etapas:
+@@ 200:5
+Etapa 1: escolher a técnica
+@@ 200:6
+O Cantor da Espada escolhe uma técnica que conheça e cujos requisitos cumpra. Deve empunhar uma espada para usá-la.
+@@ 200:7
+Etapa 2: testar a técnica
+@@ 200:8
+Faça um teste de Shehai Shen She Ru (Von), modificado pela dificuldade indicada na descrição da técnica.
+@@ 200:9
+Etapa 3: resolver a técnica
+@@ 200:10
+Em caso de sucesso, aplique o efeito descrito. Em caso de falha, o personagem perde X Pontos de Vigor, sendo X a dezena da dificuldade da técnica, com mínimo de 1 Ponto de Vigor.
+@@ 200:11
+Técnicas
+@@ 200:12
+Esta seção apresenta as técnicas de Esgrima Aberrante. Um personagem só pode aprender com XP e usar técnicas cujos requisitos cumpra. Elas contam como magia, mas não como feitiços, e devem ser registradas na seção apropriada da ficha.
+@@ 200:13
+Trinta e Oito Empunhaduras
+@@ 200:14
+**Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Efeito:** No início de uma rodada de combate, escolha um dos efeitos abaixo, válido até o início da próxima rodada:
+@@ 200:15
+O personagem ganha +1 grau de sucesso em testes de ataque bem-sucedidos com Shehai Shen She Ru.
+@@ 200:16
+O personagem ganha +1 grau de sucesso em testes de defesa bem-sucedidos com Shehai Shen She Ru.
+@@ 200:17
+Seus ataques ganham a qualidade Empaladora.
+@@ 200:18
+Seus ataques ganham a qualidade Fendente (2).
+@@ 200:19
+Seus ataques ganham a qualidade Esmagamento (2).
+@@ 200:20
+As Setecentas e Cinquenta Posições Ofensivas
+@@ 200:21
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Novato) **Custo:** 100 XP **Efeito:** Em testes de ataque com Shehai Shen She Ru, um empate com o defensor conta como um grau de sucesso adicional.
+@@ 200:22
+As Mil e Oitocentas Posições Defensivas
+@@ 200:23
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Novato) **Custo:** 100 XP **Efeito:** Em testes de defesa com Shehai Shen She Ru, um empate com o atacante conta como falha no teste do oponente.
+@@ 200:24
+Os Quase Nove Mil Movimentos
+@@ 200:25
+**Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Efeito:** Uma vez por rodada, ao falhar num teste de ataque ou defesa com Shehai Shen She Ru, o personagem pode repetir o teste, aceitando o novo resultado.
+@@ 201:1
+A Finta Efêmera
+@@ 201:2
+*“Inspire e esqueça a respiração; não poderá recuperá-la até que ele caia. Lute como se estivesse morto: segundo princípio do pneumansu.”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Aprendiz) **Custo:** 200 XP **Dificuldade:** +0, com -10 por ativação além da primeira entre Descansos Longos. **Efeito:** Após sofrer um ataque corpo a corpo, à distância ou de feitiço em forma de projétil bem-sucedido, o personagem pode ativar a técnica como Ação Livre antes de declarar uma Reação defensiva. Teste Shehai Shen She Ru na dificuldade indicada. Em caso de sucesso, reduza os graus de sucesso do ataque pelos graus obtidos nesse teste. Se caírem a 0 ou menos, o ataque falha. O personagem ainda pode declarar uma Reação defensiva normalmente.
+@@ 201:3
+A Interrupção Zero-Sum
+@@ 201:4
+*“... Prefiro imaginar que conseguiria. Isso me faria sangrar antes do próprio corte, contornando toda cura; e, o que mais me agrada, significaria que de fato ajudei você.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Dificuldade:** -20 **Efeito:** Antes do teste, escolha um alvo ao alcance corpo a corpo. Em caso de sucesso, faça imediatamente um ataque corpo a corpo comum contra ele como Ação Livre, usando o resultado do teste da técnica no lugar do teste de ataque. Para resolver esse ataque, o alvo não se beneficia de Armadura, Resistência Natural nem Resistências, e a arma ganha a qualidade Mágica.
+@@ 201:5
+O Canal do Caos
+@@ 201:6
+*“Cyrus passou ao Canal do Caos, e Vivec assentiu. ‘Melhor. Sua constituição favorece essa postura. Mas e se eu encantar minha pele para endurecer a cada golpe?’”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** -20 **Efeito:** Ative antes de um ataque corpo a corpo. No próximo ataque corpo a corpo comum bem-sucedido deste turno, escolha o local atingido. Com mais de cinco graus de sucesso, faça imediatamente outro ataque corpo a corpo comum como Ação Livre, automaticamente no local escolhido. O segundo ataque não pode ser defendido nem ganhar Vantagens. Ambos são resolvidos simultaneamente, sem aplicar ao segundo as Vantagens do primeiro. O ataque extra não conta para o limite de ataques por rodada.
+@@ 201:7
+O Desgaste da Tempestade
+@@ 201:8
+*“Cyrus sacou o sabre, segurando-o com a mão esquerda no Desgaste da Tempestade. Vivec se impressionou. ‘Essa postura permite um contra-ataque’, disse. E sorriu: ‘Se você for rápido o bastante.’”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Efeito:** Ative como Ação Livre no início de uma rodada; dura até o fim dela. O personagem sofre -20 nos testes de ataque com Shehai Shen She Ru e ganha +20 nos testes de defesa, inclusive Contra-Ataques, com essa perícia.
+@@ 202:1
+A Faca dos Dedos
+@@ 202:2
+*“A Faca dos Dedos serve como cinco, protegendo seus pontos cardeais e sua teoria central; cinco estocadas separadas por microssegundos, como batucar na mesa, entediado, à espera do pão matinal.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Especialista) **Custo:** 500 XP **Dificuldade:** -20 **Efeito:** Antes do teste, escolha um alvo ao alcance corpo a corpo. Em caso de sucesso, faça um ataque corpo a corpo comum como Ação Livre, usando o teste da técnica como teste de ataque. Role o dano cinco vezes e use o maior resultado. Isso não se acumula com a qualidade de arma Comprovada nem com o traço Selvagem. O alvo não pode atacar o personagem até o início do próximo turno deste.
+@@ 202:3
+O Olhar da Confusão
+@@ 202:4
+*“Pinte olhos falsos por todo o rosto e esconda os verdadeiros entre eles; o adversário já não saberá para onde você olha.”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Efeito:** Ative no início de uma rodada; dura até o fim dela. Outros personagens devem passar num teste de Percepção ou Observar +0 para realizar uma Reação defensiva contra os ataques do Cantor da Espada.
+@@ 202:5
+A Ameaça dos Espelhos
+@@ 202:6
+*“Com o Atleta da Matemática, você poderia surgir em vários lugares durante um único duelo, ilustre e seguro.”* **Tipo:** Passiva (Ação Livre) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Efeito:** Ative no início de uma rodada; dura até o fim dela. A cada ataque ou Reação contra o Cantor da Espada, outros personagens devem primeiro passar num teste de Percepção ou Observar com -20. Quando o efeito termina, o Cantor da Espada perde 1 Ponto de Vigor.
+@@ 202:7
+O Cisne Vetorial
+@@ 202:8
+*“Braço estendido, joelho ao chão, carvão nos dentes para esconder o sorriso.”* **Tipo:** Ativa (Ação Livre) **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** Variável **Efeito:** Ative como Ação Livre antes de um ataque corpo a corpo comum e escolha a penalidade do teste. O alvo do próximo ataque corpo a corpo bem-sucedido não pode reagir a ele, a menos que passe num teste de Percepção ou Observar com penalidade igual à escolhida.
+@@ 202:9
+O Raspador de Ossos
+@@ 202:10
+*“Guarda baixa, por cima, firme. Golpeie a 80 gramas, em qualquer grau menos este.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Adepto) **Custo:** 400 XP **Dificuldade:** -10 por X **Efeito:** Escolha um alvo ao alcance corpo a corpo e a penalidade do teste. Em caso de sucesso, faça imediatamente um ataque corpo a corpo contra ele como Ação Livre com Shehai Shen She Ru. Escolha livremente o local atingido. Para resolver o ataque, reduza o limiar de ferimento do alvo em X.
+@@ 203:1
+O Tremor da Espada
+@@ 203:2
+*“Vivec girou no ar de pernas cruzadas, sem mover o braço armado. ‘Fa-Nuit-Hen’, nome de um antigo mestre, e Cyrus caiu com oito feridas que ninguém percebeu surgir. Ponta para baixo, fio para a frente, inclinação de 60 graus em relação ao solo.”* **Tipo:** Ativa (Ação Primária) **Requisito:** Shehai Shen She Ru (Mestre) **Custo:** 800 XP **Dificuldade:** -50 **Efeito:** Antes do teste, escolha um alvo a até o dobro do bônus de Vontade do personagem em metros. O Cantor da Espada pode fazer imediatamente um ataque corpo a corpo comum contra ele como Ação Livre, mesmo sem estar engajado. O ataque não pode ser defendido nem provocar outra Reação.
+@@ 203:3
+Se o primeiro ataque acertar, faça outro nas mesmas condições, com -20 e sem ganhar Vantagens. Repita enquanto acertar, até um número de ataques extras igual ao bônus de Vontade. A penalidade cumulativa aumenta em -20 a cada ataque (-20, -40, -60 etc.). Nenhum ataque, inclusive o primeiro, ganha Vantagem. Os extras não contam para o limite de ataques por rodada.
+@@ 203:4
+Postura da Consequência Murada
+@@ 203:5
+*“Cyrus apenas assentiu e se ergueu, enfaixado sobre as oito feridas; o gato-do-açúcar sibilou diante do movimento desnecessário. Assustado, o jovem ansu assumiu a postura da Consequência Murada.”* **Tipo:** Ativa (Reação) **Requisito:** Shehai Shen She Ru (Especialista) **Custo:** 200 XP **Dificuldade:** -20 **Efeito:** Ative em Reação a uma técnica Shehai dirigida ao personagem. Em caso de sucesso, ele pode realizar gratuitamente uma Reação defensiva contra um ataque que a técnica normalmente tornaria indefensável. Se ela permitir vários ataques, pode reagir gratuitamente a cada um. Cada defesa bem-sucedida contra essas técnicas também faz o atacante perder imediatamente 1 Ponto de Vigor.
+@@ 203:6
+Sentido do Tremor da Espada
+@@ 203:7
+*“Sabemos de você, Surahoon; os movimentos se multiplicaram naquela manhã nesta praia. É o tremor da espada, que podemos sentir, e só pode significar que encontrou o Ansu-Gurleth.”* **Tipo:** Passiva **Requisito:** Shehai Shen She Ru (Profissional) **Custo:** 300 XP **Dificuldade:** -20 **Efeito:** O personagem ganha o traço Sentidos Sobrenaturais (Técnicas Shehai, X), sendo X seu bônus de Vontade multiplicado por mil.
+@@ 203:8
+A Pankratosword
+@@ 203:9
+*“Mas isto é proibido. Curve os ossos que de outro modo não se dobrariam.”* **Tipo:** Ativa **Requisito:** Shehai Shen She Ru (Mestre) **Efeito:** Não exige teste: quem conhece a técnica pode usá-la. Antes de ativá-la, escolha qualquer alvo, mesmo algo “incortável”, como lugar, objeto, memória ou conceito. Não há limite prático para o alvo. Ao ativar a técnica, o personagem morre e o alvo é destruído. O significado prático disso cabe ao Mestre, considerando a escala indescritível das forças envolvidas.
+@@ 203:10
+Normalmente, nenhum efeito permite sobreviver a essa técnica. Ainda assim, circunstâncias míticas adequadas podem torná-lo possível (ver *O Encontro de Espadas de Tiber Septim com Cyrus, o Inquieto*). Em casos excepcionais, o Mestre pode permitir a sobrevivência a um custo enorme.
+@@ 203:11
+**Nota importante:** A Pankratosword é o ápice da Esgrima Aberrante: técnica proibida que permite ao Cantor da Espada recorrer à Creatia pura, matéria da criação, e dobrar os próprios Ossos da Terra para alterar a realidade, canalizando essa energia até “cortar o incortável”. Seu uso destruiu Yokuda, antiga terra natal dos Guardas Vermelhos, e desde então a técnica se perdeu. Estas regras servem sobretudo como referência para o Mestre. Ela deve ser tratada com toda a seriedade; se o Mestre ou os jogadores não conheciam o Shehai antes desta seção, devem pesquisar mais antes de usá-la.
+@@ 204:1
+Talentos Shehai
+@@ 204:2
+Estes talentos aprimoram as habilidades concedidas pelo Caminho da Espada Espiritual. Para comprá-los ou usá-los, o personagem precisa do avanço de elite Cantor da Espada.
+@@ 204:3
+Adepto Aberrante
+@@ 204:4
+*O personagem usa as muitas técnicas da Esgrima Aberrante sem se cansar tão facilmente.* **Especialista (Vontade)** Ao falhar em testes de técnica, perde apenas 1 Ponto de Vigor.
+@@ 204:5
+Ansei do Primeiro Nível (Tipo de Arma)
+@@ 204:6
+*O personagem manifesta uma espada espiritual quase invisível e relativamente fraca.* **Adepto (Vontade)** Ao comprar este talento, escolha um tipo de espada. O personagem pode manifestar um Shehai de primeiro nível desse tipo. Só pode comprar este talento uma vez.
+@@ 204:7
+Ansei do Segundo Nível (Tipo de Arma)
+@@ 204:8
+*O personagem manifesta uma espada espiritual.* **Especialista (Vontade); exige Ansei do Primeiro Nível (Tipo de Arma)** Pode manifestar um Shehai de segundo nível do tipo escolhido para o talento anterior e ter até 2 talentos Shehai (Efeito). Só pode comprar este talento uma vez.
+@@ 204:9
+Ansei do Terceiro Nível (Tipo de Arma)
+@@ 204:10
+*O personagem manifesta uma poderosa espada espiritual.* **Mestre (Vontade); exige Ansei do Segundo Nível (Tipo de Arma)** Pode manifestar um Shehai de terceiro nível do tipo escolhido para o talento anterior e ter até 3 talentos Shehai (Efeito). Só pode comprar este talento uma vez.
+@@ 204:11
+Shehai (Efeito)
+@@ 204:12
+*O personagem manifesta um Shehai ajustado a seu estilo.* **Profissional (Vontade)** Ao comprar este talento, escolha um dos efeitos seguintes. Pode comprá-lo várias vezes, mas nunca com o mesmo efeito.
+@@ 204:13
+**Aberrante:** +10 nos testes de técnica ao usar o Shehai.
+@@ 204:14
+**Radiante:** como Ação Livre, o personagem pode alterar o Shehai para que seus golpes contem como luz solar.
+@@ 204:15
+**Ardente:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de fogo.
+@@ 204:16
+**Concussivo:** o Shehai ganha a qualidade Concussiva.
+@@ 204:17
+**Eletrizante:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de choque.
+@@ 204:18
+**Congelante:** como Ação Secundária de Conjurar Magia, pode alterar o Shehai para causar dano de gelo.
+@@ 204:19
+**Fásico:** o Shehai ganha a qualidade Quebra-Escudos.
+@@ 204:20
+**Testado:** o Shehai usa o bônus de Vontade do personagem para o traço Cortante.
+@@ 204:21
+**Prateado:** o Shehai ganha a qualidade Prateada.
+@@ 204:22
+**Alcance:** como Ação Secundária de Conjurar Magia, o portador pode aumentar ou reduzir seu Alcance em 1 m, mantendo-o a no máximo 1 m do valor básico.
+@@ 204:23
+**Dilacerador de Almas:** golpes com o Shehai tratam todos os limiares de ferimento do inimigo como 1 ponto menores.
+@@ 204:24
+**Lacerante:** se o Shehai causar dano após a mitigação, o alvo sofre Sangramento (1).
+@@ 204:25
+**Sedento:** ataques com o Shehai têm o traço Comprovada.
+@@ 204:26
+**Venenoso:** como Ação Livre, o personagem pode alterar o Shehai para causar dano de veneno.
+@@ 205:1
+O Shehai
+@@ 205:2
+O Shehai, ou “Espada Espiritual”, é ao mesmo tempo parte essencial do canto da espada e algo distinto dele. As técnicas da Esgrima Aberrante dispensam o Shehai, mas ambos usam o mesmo processo de moldar o mundo. Um Cantor da Espada capaz de manifestá-lo é um Ansei, ou “Santo da Espada”.
+@@ 205:3
+O Shehai é uma arma incorpórea, desde uma forma enevoada quase indefinida até uma espada fantástica de puro pensamento. Há três níveis de manifestação; sua forma depende do usuário.
+@@ 205:4
+Manifestar o Shehai
+@@ 205:5
+Em jogo, manifeste-o em tempo estruturado com uma Ação Secundária de Conjurar Magia e um teste de Shehai Shen She Ru (Von), cuja dificuldade depende do nível pretendido. É necessário possuir o talento correspondente.
+@@ 205:6
+**Primeiro nível:** teste de Shehai Shen She Ru (Von) com -10; a falha custa 1 Ponto de Vigor.
+@@ 205:7
+**Segundo nível:** teste de Shehai Shen She Ru (Von) com -30; a falha custa 2 Pontos de Vigor.
+@@ 205:8
+**Terceiro nível:** teste de Shehai Shen She Ru (Von) com -60; a falha custa 3 Pontos de Vigor. Em caso de sucesso, a arma surge numa mão livre. Seu tipo foi definido ao comprar o talento. Ela persiste até ser dispensada ou por um número de horas igual ao bônus de Vontade menos seu nível. Não pode ser retirada do personagem, nem arremessada sem se dissipar, pois está ligada à vontade dele. Embora transparente, interage com objetos físicos, ataca, usa todas as qualidades da arma e pode ser defendida normalmente.
+@@ 205:9
+Shehai do Primeiro Nível
+@@ 205:10
+Lembra vagamente uma arma, mas é fraco. Use o perfil da arma básica escolhida, acrescente ao dano metade do bônus de Vontade não modificado por feitiços, encantamentos, alquimia ou outras fontes, arredondada para cima, e dê as qualidades Mágica e Primitiva.
+@@ 205:11
+Shehai do Segundo Nível
+@@ 205:12
+É claramente uma arma e bastante potente. Use o perfil básico escolhido, acrescente ao dano o bônus de Vontade não modificado e dê a qualidade Mágica.
+@@ 205:13
+Shehai do Terceiro Nível
+@@ 205:14
+É uma arma lendária de poder incrível. Use o perfil básico escolhido, acrescente ao dano o dobro do bônus de Vontade não modificado e dê a qualidade Mágica.
+@@ 205:15
+*“Nosso povo já foi de artesãos, poetas e estudiosos, mas os conflitos incessantes tornaram inevitável o caminho da espada: o canto da lâmina no ar, na carne e no osso, seu choque contra a armadura; uma resposta às nossas preces.”*
+@@ 205:16
+*— Guardas Vermelhos, Sua História e Seus Heróis*
+@@ 206:1
+Voz da Tempestade
+@@ 206:2
+*Com talento e treinamento rigoroso, o personagem domina o poder necessário para moldar a realidade com o Thu’um.* **Custa 1000 XP para um nórdico ou alguém treinado; caso contrário, 1500 XP.** O personagem pode treinar a perícia Thu’um, aprender Palavras de Poder e usá-las em Gritos.
+@@ 206:3
+O Thu’um, também chamado Voz da Tempestade ou apenas Voz, é uma magia inerente à maioria dos nórdicos e a alguns outros. Usa palavras da língua dos dragões para formar Gritos, equivalentes a feitiços de enorme poder. A palavra significa “grito” na língua dracônica. Os nórdicos creem que Kyne, encarnação do vento e aspecto nórdico de Kynareth, soprou sobre a terra na Garganta do Mundo para criá-los. Por isso consideram voz e respiração sua própria essência, canalizada pelo Thu’um. Seus praticantes são chamados de Línguas.
+@@ 206:4
+Perícia: Thu’um (Von)
+@@ 206:5
+*Especializações exemplares: Linguística, Gritos de Guerra, Saber.* A perícia Thu’um representa o poder da Voz, o conhecimento da língua dracônica e a capacidade de ler e decifrar runas. O Mestre pode exigir um teste para:
+@@ 206:6
+Entender ou traduzir runas e inscrições dracônicas.
+@@ 206:7
+Escrever em alfabeto dracônico.
+@@ 206:8
+Proferir um Grito. Quem conhece dovahzul e possui a perícia Thu’um não precisa de teste para falar, escrever ou entender a língua.
+@@ 206:9
+Aprender Palavras de Poder
+@@ 206:10
+Quem treinou Thu’um pode desbloquear com XP o uso de uma Palavra de Poder que tenha aprendido nas aventuras; o Mestre controla quais palavras ficam disponíveis.
+@@ 206:11
+O custo representa o tempo para compreender a palavra e praticar seu uso num Grito. Sem ajuda, é 200 XP multiplicados pelo nível da palavra: 200 XP pela primeira, 400 XP pela segunda etc. Com um guia, professor ou texto antigo, o custo cai pela metade.
+@@ 206:12
+Usar o Thu’um
+@@ 206:13
+É preciso ter Thu’um treinado e conhecer uma Palavra de Poder. As palavras compõem Gritos, semelhantes a feitiços.
+@@ 206:14
+Gritos usam a Ação Primária de Conjurar Magia, mas não provocam Ataques de Oportunidade.
+@@ 206:15
+O Thu’um exige mais que pronunciar palavras: é preciso concentração e poder. Cada Grito tem três palavras. A primeira já produz um efeito; cada palavra adicional aumenta o poder, mas exige mais perícia e energia.
+@@ 206:16
+**Após usar um Grito, o personagem não pode repeti-lo por um número de rodadas igual ao de palavras usadas.**
+@@ 206:17
+Proferir Gritos
+@@ 206:18
+Em tempo estruturado, use a ação Conjurar Magia e siga estas etapas:
+@@ 206:19
+Etapa 1: escolher Grito e alvo
+@@ 206:20
+Declare o Grito, o número de palavras e, quando aplicável, o alvo. Só é possível usá-lo se conhecer sua primeira palavra; para usar as demais, também é preciso conhecê-las.
+@@ 206:21
+Etapa 2: testar Thu’um
+@@ 206:22
+Faça um teste de Thu’um com a dificuldade do Grito escolhido. Em caso de sucesso, o Grito se manifesta; em caso de falha, nada ocorre. Em ambos os casos, prossiga à etapa 3.
+@@ 206:23
+Etapa 3: gastar Vigor
+@@ 206:24
+Gritar consome energia. Gaste 1 Ponto de Vigor por palavra além da primeira. Se o teste falhar, perca 1 Ponto de Vigor, independentemente do número de palavras.
+@@ 206:25
+Etapa 4: aplicar efeitos
+@@ 206:26
+Em caso de sucesso, aplique ao alvo os efeitos descritos no Grito para o número de palavras usado.
+@@ 207:1
+Talentos Thu’um
+@@ 207:2
+Adepto da Voz
+@@ 207:3
+*O personagem adquiriu grande domínio do Thu’um.* **Adepto (Vontade)** Pode testar Resistência para não gastar 1 Ponto de Vigor na segunda palavra de um Grito. A terceira ainda custa 1 Ponto de Vigor.
+@@ 207:4
+Voz Prudente
+@@ 207:5
+*O personagem compreende o poder da contenção e usa a Voz de modo sutil.* **Especialista (Vontade); exige Adepto da Voz** Com um teste simples de Thu’um +0, a Língua afeta algo visível a até seu bônus de Vontade em metros, produzindo um efeito possível com uma palavra conhecida: por exemplo, acender material inflamável com Yol, “fogo”, ou mover um objeto pequeno com Fus, “força”.
+@@ 207:6
+O Mestre decide o que é possível. O efeito costuma ser pequeno e inofensivo, embora os presentes percebam o uso da Voz.
+@@ 207:7
+Mestre da Voz
+@@ 207:8
+*O personagem domina completamente o Thu’um.* **Mestre (Vontade); exige Adepto da Voz** Pode usar a segunda palavra de um Grito sem gastar Vigor e testar Resistência +0 para também não gastar Vigor na terceira.
+@@ 207:9
+Voz dos Antigos
+@@ 207:10
+*A fala do personagem se torna poderosa demais para os mortais, e o mundo treme diante dela.* **Mestre (Vontade); exige Mestre da Voz** Após meditar sobre o verdadeiro sentido da fala, a Língua ganha uma voz imensa. Gritos que causam dano acrescentam seu bônus de Vontade ao dano. Resistir a qualquer Grito resistível sofre -10, após outros modificadores.
+@@ 207:11
+Ao falar com toda a Voz, o personagem ganha +20 em Intimidação. Em combate, pode gastar uma Ação Secundária e 1 Ponto de Vigor para obrigar quem o ouça claramente a testar Resistência. Quem falhar fica Atordoado até o fim do próximo turno.
+@@ 208:1
+Gritos
+@@ 208:2
+Esta seção traz alguns Gritos que usuários da Voz podem aprender. A arte é muito mais poderosa e flexível que qualquer lista; jogadores e Mestre podem criar outros Gritos ou permitir usos criativos de Thu’um.
+@@ 208:3
+Os efeitos descritos para cada palavra pressupõem a sequência completa até ela, e não apenas a palavra isolada. Por simplicidade, os textos citam cada palavra.
+@@ 208:4
+Todos os Gritos são audíveis num raio de 50 m ou no raio afetado, prevalecendo o maior.
+@@ 208:5
+Com a palavra-chave **Sussurro**, a Língua pode restringir a audição a 1 m.
+@@ 208:6
+A palavra-chave **Ataque** indica que o Grito conta para o limite de ataques por rodada.
+@@ 208:7
+Aliança Animal
+@@ 208:8
+*Um pedido de ajuda às feras selvagens, que vêm lutar por você.* **Dificuldade:** -10, mais -10 por palavra após a primeira. R1N **Raan: Animal** Todas as criaturas com o traço Bestial a até 25 m lutam pelo personagem por 1 minuto. Entendem e obedecem ordens simples. M7 **Mir: Aliança** Como Raan, mas escolha dobrar o alcance ou a duração. T4 **Tah: Matilha** Como Mir, mas dobre alcance ou duração mais uma vez; pode quadruplicar um ou dobrar ambos.
+@@ 208:9
+Sussurro da Aura
+@@ 208:10
+*Sua Voz não grita: sussurra e revela as criaturas ao redor.* **Sussurro; dificuldade:** +0, mais -10 por palavra após a primeira. L1S **Laas: Vida** Ganha Sentidos Sobrenaturais (Criaturas, 25) por 4 rodadas. Y4 **Yah: Buscar** Como Laas, mas dobre o alcance ou a duração. N7 **Nir: Caçar** Como Yah, mas faça essa escolha novamente; pode quadruplicar um ou dobrar ambos.
+@@ 208:11
+Fúria de Batalha
+@@ 208:12
+*Seu Thu’um encanta as armas dos aliados próximos, acelerando seus ataques.* **Dificuldade:** +0, mais -10 por palavra após a primeira. MID **Mid: Leal** Você e seus aliados a até 25 m recebem +5 em testes de Estilo de Combate por 4 rodadas. VUR **Vur: Valor** Como Mid, mas dobre o bônus ou a duração. SH4N **Shaan: Inspirar** Como Vur, mas faça essa escolha novamente; pode quadruplicar um ou dobrar ambos.
+@@ 209:1
+Tornar-se Etéreo
+@@ 209:2
+*O Thu’um alcança o Vazio e transforma sua forma em algo incapaz de ferir ou ser ferido.* **Dificuldade:** -10, mais -10 por palavra adicional. F2M **Feim: Desvanecer** Por 4 rodadas, ataques, feitiços e outros aspectos do mundo físico não afetam o personagem. Ele se move como se tivesse o traço Incorpóreo e pode encerrar o efeito como Ação Livre. Z3 **Zii: Espírito** Como Feim, por 8 rodadas. GRON **Gron: Unir** Como Feim, por 16 rodadas.
+@@ 209:3
+Céus Límpidos
+@@ 209:4
+*Os ventos cedem ao Thu’um, dispersando névoa e mau tempo.* **Dificuldade:** +0, mais -10 por palavra adicional. LOK **Lok: Céu** Dissipa efeitos ambientais causados por clima ou partículas (névoa, poeira, nuvens, neve e chuva) numa área de vários quilômetros por até 6 horas. V4 **Vah: Primavera** Como Lok, por até 1 dia. K8R **Koor: Verão** Como Lok, por até 1 semana.
+@@ 209:5
+Curar Doença
+@@ 209:6
+*Seu Thu’um alivia e cura os males de alguém.* **Dificuldade:** -10, mais -10 por palavra adicional. KRAS4R **Krasaar: Doença** Cura de todas as doenças comuns um alvo a até 5 m, inclusive o próprio personagem. KOPR4N **Kopraan: Corpo** Como Krasaar, mas também cura doenças mágicas. GOVEY **Govey: Livre** Como Kopraan, mas também remove todos os efeitos aplicados magicamente.
+@@ 209:7
+Ciclone
+@@ 209:8
+*Seu Thu’um cria um ciclone que espalha o caos entre os inimigos.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. VEN **Ven: Vento** Um ciclone centrado no personagem persiste por 5 rodadas. Quem ficar a até 1 m testa Força a cada rodada ou cai. Ataques à distância que cruzem a área, inclusive os seus, sofrem -10. G1R **Gaar: Libertar** Como Ven, com raio de 2 m, dano de 1d8 e qualidade Esmagamento (1) a todos na área por rodada. O teste de Força sofre -10 e os ataques à distância, -20. NOS **Nos: Golpear** Como Gaar, com raio de 50 m, dano de 1d12, Esmagamento (2), teste de Força -20 e ataques à distância -30.
+@@ 209:9
+Isca
+@@ 209:10
+*Um Grito projeta uma imagem para enganar seus inimigos.* **Dificuldade:** +10, mais -10 por palavra adicional. F3K **Fiik: Espelho** Cria uma cópia ilusória do personagem num ponto a até 25 m. Ela reproduz seus movimentos por 1 minuto. LO **Lo: Enganar** Como Fiik, mas dobre alcance ou duração. SAH **Sah: Fantasma** Como Lo, mas o personagem controla a cópia mentalmente e ela fala com sua voz, embora não possa proferir Gritos.
+@@ 210:1
+Desarmar
+@@ 210:2
+*O Grito desafia o aço e arranca a arma das mãos do inimigo.* **Dificuldade:** +0, mais -10 por palavra adicional. ZUN **Zun: Arma** Escolha uma direção. Todos num cone de 15 m testam Agilidade ou largam armas e escudos. H1L **Haal: Mão** Como Zun, mas dobre o alcance ou imponha -10 ao teste. V3K **Viik: Derrota** Como Haal, mas repita a escolha: quadruplicar um efeito ou dobrar ambos.
+@@ 210:3
+Pavor
+@@ 210:4
+*Os fracos temem o Thu’um e fogem aterrorizados.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. F1S **Faas: Medo** Personagens a até 15 m testam Pânico +0. RU **Ru: Correr** Como Faas, mas dobre o alcance ou imponha -20 ao teste. M1R **Maar: Terror** Como Ru, mas aplique ambos os aumentos ou um deles duas vezes. Alternativamente, abra mão de ambos para exigir um teste de Horror +0.
+@@ 210:5
+Drenar Vitalidade
+@@ 210:6
+*Extraia as energias mágicas e vitais de um adversário indefeso.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. G1N **Gaan: Vigor** Um alvo a até 25 m perde 1 Ponto de Vigor, que o personagem recupera. L4 **Lah: Magicka** Como Gaan, mas também transfere até 20 pontos de Magicka. H1S **Haas: Saúde** Como Lah, mas causa 1d10 de dano mágico não mitigado por armadura, e cura o personagem pelo dano causado.
+@@ 210:7
+Fúria Elemental
+@@ 210:8
+*O Thu’um infunde seus braços com a velocidade do vento.* **Dificuldade:** +0, mais -20 por palavra adicional. SU **Su: Ar** Por 5 rodadas, defesas contra seus ataques corpo a corpo sofrem -10. GR4 **Grah: Batalha** Como Su, mas dobre a duração ou a penalidade. DUN **Dun: Graça** Como Grah, mas dobre a penalidade e ganhe mais uma Ação de Ataque além das duas habituais. Se já puder atacar três vezes por rodada, ganhe +1 PA durante o efeito.
+@@ 210:9
+Sopro de Fogo
+@@ 210:10
+*Inspire ar e expire chamas. Contemple o Thu’um como inferno.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. YOL **Yol: Fogo** Causa 1d8 de dano de fogo a todos num cone de 10 m; conta como ataque à distância em área para esquiva. T8R **Toor: Inferno** Como Yol, com 2d8 de dano. SHUL **Shul: Sol** Como Yol, com 4d8.
+@@ 210:11
+Rasgar Carne
+@@ 210:12
+*Seu Thu’um rasga a carne de outro e derrama seu sangue sobre a terra.* **Ataque; dificuldade:** +10, mais -10 por palavra adicional. SOS1L **Sosaal: Sangrar** Um alvo a até 25 m sofre 1d8 de dano Cortante que ignora armadura e Sangramento (1). KOPR1N **Kopraan: Corpo** Causa 1d10 e Sangramento (2). S4QUON **Sahquon: Carmesim** Causa 1d12 e Sangramento (3).
+@@ 211:1
+Sopro de Gelo
+@@ 211:2
+*Sua respiração é o inverno; seu Thu’um, uma nevasca.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. FO **Fo: Geada** Causa 1d8 de dano de gelo a todos num cone de 10 m; conta como ataque à distância em área para esquiva. KR4 **Krah: Frio** Como Fo, com 2d8. D3N **Diin: Congelar** Como Fo, com 4d8.
+@@ 211:3
+Forma de Gelo
+@@ 211:4
+*Seu Thu’um congela completamente um adversário.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. LIZ **Liz: Gelo** Todos num cone de 20 m são cobertos por gelo fino e testam Força -10 ou ficam Paralisados por 2 rodadas. Conta como ataque à distância em área para esquiva. SLEN **Slen: Carne** Como Liz, mas teste -20; dobre duração, área ou alcance. NUS **Nus: Estátua** Como Slen, mas teste -30; dobre mais uma vez um desses fatores, ou dois deles.
+@@ 211:5
+Paz de Kyne
+@@ 211:6
+*A Voz acalma as feras e dissipa a vontade de lutar ou fugir.* **Dificuldade:** +10, mais -10 por palavra adicional. K1N **Kaan: Kyne** Todos com o traço Bestial a até 50 m ficam calmos e não lutam nem fogem por 5 minutos. DREM **Drem: Paz** Como Kaan, mas dobre duração ou alcance. OV **Ov: Confiança** Como Drem, mas repita a escolha: quadruplicar um ou dobrar ambos.
+@@ 211:7
+Rajada de Raios
+@@ 211:8
+*Seu Thu’um invoca a ira dos céus.* **Ataque; dificuldade:** +10, mais -10 por palavra adicional. Q8 **Qo: Raio** Um alvo a até 30 m sofre 2d4 de dano de choque num local aleatório, ignorando 3 RA/RM. RON1Z **Ronaaz: Flecha** Sofre 3d4, ignorando 5 RA/RM. NOS **Nos: Golpear** Sofre 5d4, ignorando 7 RA/RM.
+@@ 211:9
+Marcado para Morrer
+@@ 211:10
+*Fale, e deixe a Voz anunciar a ruína.* **Ataque; dificuldade:** +0, mais -10 por palavra adicional. KR3 **Krii: Matar** Um alvo a até 25 m perde 1 Ponto de Vigor; sua armadura e escudos equipados ganham Danificado (1). LUN **Lun: Sugador** Como Krii, mas perde 2 Pontos de Vigor e sofre Danificado (2). AUS **Aus: Sofrer** Como Krii, mas perde 3 Pontos de Vigor e sofre Danificado (4).
+@@ 211:11
+Regenerar
+@@ 211:12
+*Seu Thu’um renova seu corpo.* **Dificuldade:** -10, mais -10 por palavra adicional. UZNAHG1R **Uznahgaar: Desenfreado** Ganha Regeneração (2) por 5 rodadas. UNAHZ1L **Unahzaal: Interminável** Como Uznahgaar, mas Regeneração (4). L1S **Laas: Vida** Como Uznahgaar, mas Regeneração (6).
+@@ 212:1
+Restaurar Vida
+@@ 212:2
+*Sua Voz cura feridas e recompõe a carne.* **Dificuldade:** +0, mais -30 por palavra adicional. VOKRI **Vokri: Restaurar** Um alvo a até 5 m recupera 2d6 PV e remove todos os efeitos passivos de ferimentos e Sangramento (X). KOPR1N **Kopraan: Corpo** Como Vokri, mas recupera 4d6 PV. L1S **Laas: Vida** Como Kopraan, mas recupera todos os PV perdidos. Com permissão do Mestre, o personagem pode gastar 10 pontos de Sorte para ressuscitar alguém recém-falecido.
+@@ 212:3
+Restaurar Magicka
+@@ 212:4
+*Sua Voz abre sua mente à Magicka de Aetherius.* **Dificuldade:** +0, mais -10 por palavra adicional. HAH **Hah: Mente** A Língua ou alguém visível recupera 15 pontos de Magicka. LAH **Lah: Magicka** Recupera 30. VOKRI **Vokri: Restaurar** Recupera 45.
+@@ 212:5
+Forma Sombria
+@@ 212:6
+*Seu Thu’um esconde você dos olhos alheios.* **Sussurro; dificuldade:** +0, mais -10 por palavra adicional. SAH **Sah: Fantasma** O personagem fica Invisível por 5 rodadas. VOKUN **Vokun: Sombra** Como Sah, mas com duração dobrada. VULON **Vulon: Noite** Como Vokun, mas com duração quadruplicada em relação a Sah.
+@@ 212:7
+Retardar o Tempo
+@@ 212:8
+*Grite ao tempo e ordene que obedeça, enquanto o mundo ao redor para.* **Dificuldade:** -20, mais -10 por palavra adicional. T3D **Tiid: Tempo** Aumenta em 1 o máximo de Pontos de Ação e de ataques por rodada até o fim do próximo turno. T3D **Klo: Areia** Como Tiid, por 4 rodadas. UL **Ul: Eternidade** Como Klo, mas ninguém pode reagir às ações do personagem. Ele também ganha +20 ao reagir a um ataque com Contra-Ataque.
+@@ 212:9
+Invocar Tempestade
+@@ 212:10
+*Um Grito aos céus desperta raios destruidores.* **Ataque; dificuldade:** -10, mais -20 por palavra adicional. STRUN **Strun: Tempestade** Invoca uma tempestade mágica de raio de 200 m por 1 minuto. Uma vez por rodada, como Ação Livre, ordene que um raio cause 1d8 de dano de choque a um alvo na área. É um Ataque Direto que conta para o limite de ataques. Se não receber ordem, a tempestade ataca um alvo aleatório ao fim da rodada. B4 **Bah: Ira** Como Strun, mas dano de 2d8 e duração de 4 minutos. QO **Qo: Raio** Como Bah, mas dano de 4d8; dobre a duração ou o número de raios por rodada.
+@@ 212:11
+Projetar a Voz
+@@ 212:12
+*O Thu’um é ouvido, mas sua origem desconhecida engana quem vai investigá-lo.* **Sussurro; dificuldade:** +10, mais -10 por palavra adicional. ZUL **Zul: Voz** Projete sua voz a um ponto a até 20 m, fazendo parecer que está lá; escolha o que ela diz. M9 **Mey: Tolo** Como Zul, com alcance dobrado. QO **Qo: Raio** Como Zul, com alcance quadruplicado.
+@@ 213:1
+Força Implacável
+@@ 213:2
+*Sua Voz é poder bruto, afastando tudo e todos de seu caminho.* **Ataque; dificuldade:** -10, mais -10 por palavra adicional. FUS **Fus: Força** Atordoa por 1 rodada todos numa faixa de 3 m de largura e 15 m de comprimento; conta como ataque à distância em área para esquiva. RO **Ro: Equilíbrio** Como Fus, com duração dobrada e alvos derrubados. D4 **Dah: Empurrar** Como Ro, mas causa 3d6 de dano que ignora armadura e arremessa os alvos 3d4 m para trás.
+@@ 213:3
+Disparada do Redemoinho
+@@ 213:4
+*O Thu’um avança e carrega você à velocidade de uma tempestade.* **Dificuldade:** +0, mais -10 por palavra adicional. WULD **Wuld: Redemoinho** Avance até o dobro de sua Velocidade em metros. N4 **Nah: Fúria** Como Wuld, mas até o dobro dessa distância. KREST **Kest: Tempestade** Como Wuld, mas até quatro vezes a distância.
+@@ 213:5
+Gritos Lendários
+@@ 213:6
+Dobrar Vontade
+@@ 213:7
+*Sua Voz dobra até as pedras à sua vontade. Animais, pessoas e dragões obedecem.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. GOL **Gol: Terra** Dê uma ordem simples e razoável à própria terra. Não há limite definido; o Mestre deve julgar com cuidado. Exemplos: abrir caminho numa floresta densa, erguer poeira para ocultar a visão ou partir gelo espesso. H4 **Hah: Mente** Como Gol, mas também afeta seres vivos. Quem não é dragão e ouve o Grito testa Vontade +10; em caso de falha, obedece à ordem da melhor maneira possível. DOV **Dov: Dragão** Como Hah, mas o teste sofre -10 e dragões também podem ser afetados.
+@@ 214:1
+Chamado do Valor
+@@ 214:2
+*Os valentes de Sovngarde ouvem sua Voz e cruzam espaço e tempo para ajudar.* **Dificuldade:** -10, mais -20 por palavra adicional. HUN **Hun: Herói** Invoca um Herói ou Mago de Sovngarde até o fim do combate. Ele obedece ao invocador, não pode atacá-lo salvo em defesa própria e retorna instantaneamente se ele morrer ou se o próprio herói for morto. Enquanto estiver em Mundus, a Língua tem seu máximo de PA reduzido em 1. Pode dispensá-lo a qualquer momento. K1L **Kaal: Campeão** Como Hun, mas invoca um Herói Maior. Z8R **Zoor: Lenda** Como Kaal, mas invoca um Herói Lendário.
+@@ 214:3
+Rasgar Dragão
+@@ 214:4
+*Sua Voz atinge a alma de um dragão e o força a pousar.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. J8R **Joor: Mortal** Um dragão visível ou capaz de ouvir o personagem deve pousar o quanto antes, gastando movimento e PA necessários, permanecer no chão por 1 minuto e perder 1 Ponto de Vigor. Z4 **Zah: Finito** Como Joor, mas por 5 minutos e com perda de 2 Pontos de Vigor. FRUL **Frul: Temporário** Como Zah, mas por 10 minutos e com perda de 3 Pontos de Vigor.
+@@ 214:5
+Aspecto de Dragão
+@@ 214:6
+*Uma vez por dia, assuma o aspecto de um dragão: golpes colossais, pele blindada e Gritos mais fortes.* **Dificuldade:** -20, mais -10 por palavra adicional. MUL **Mul: Força** Por 5 rodadas, acrescente Fendente (4) ou Esmagamento (4) a qualquer ataque corpo a corpo, ou aumente em 4 um desses traços já presente. **Só pode ter sucesso uma vez por Descanso Longo.** Q4 **Quah: Armadura** Como Mul, mas aumenta o limiar de ferimento em 3 e ganha Resistência Natural (3). D3V **Diiv: Serpe** Como Quah, mas dispensa o gasto de Vigor nos Gritos e ganha +10 nos testes de Thu’um durante o efeito.
+@@ 214:7
+Mudar de Forma
+@@ 214:8
+*Um dos Gritos famosos de Bhag, o Saqueador, altera a aparência da Língua para imitar qualquer pessoa imaginável.* **Sussurro; dificuldade:** +0, mais -20 por palavra adicional. ZUL **Zul: Voz** Imita perfeitamente uma voz já ouvida, ou fala com uma voz diferente, por um número de minutos igual ao bônus de Vontade. KOPR4N **Kopraan: Corpo** Assume a aparência de alguém já visto, ou de um humanoide genérico, pela mesma duração. F3K **Fiik: Cópia** Combina ambos os efeitos e estende cada duração para dez vezes o bônus de Vontade em minutos.
+@@ 215:1
+Marcha Terrosa
+@@ 215:2
+*Criado por Hoag, o Matador de Elfos, na invasão de Ventálva, este Thu’um ergue a terra para curar aliados.* **Dificuldade:** -20, mais -20 por palavra adicional. GOL **Gol: Terra** Cura 1d6 PV de até tantos alvos quanto o bônus de Vontade, cobrindo feridas com terra. GRON **Gron: Vínculo** Como Gol, mas cure 2d6 ou dobre os alvos; também remove efeitos de choque não permanentes dos ferimentos. 4V **Aav: Unidade** Como Gron, mas acrescente um dado à cura ou dobre novamente os alvos. Pode remover efeitos permanentes de ferimentos, inclusive antigos, porém as partes terrosas substitutas impõem os custos abaixo.
+@@ 215:3
+**Orelhas de terra:** remove Orelha Perdida e Surdez, mas reduz Percepção em 5, pois tudo soa distante e abafado.
+@@ 215:4
+**Olhos de terra:** remove Olho Perdido e Cegueira, mas reduz Percepção em 5, pois a visão permanece turva.
+@@ 215:5
+**Pé ou perna de terra:** remove Pé/Perna Perdido e, se ambos foram perdidos, Imobilizado; mantém Lento, pois a parte nova parece presa ao chão.
+@@ 215:6
+**Mão ou braço de terra:** remove Mão/Braço Perdido, mas impõe -5 em Força pela lentidão e dormência.
+@@ 215:7
+**Entranhas de terra:** remove Dano em Órgão, mas mantém reduzido em 1 o máximo de Vigor ou o limiar de ferimento, à escolha do personagem.
+@@ 215:8
+Canções do Destino
+@@ 215:9
+*Celebrizado por Barfok, a Donzela das Planícies, na invasão de Ventálva, este Grito força o destino a obedecer à vontade da Língua, que o “canta” continuamente.* **{Canto Thu’um:}** É uma canção literal, repetida sem parar para manter a realidade alterada. Usa os testes normais de Gritos, mas custa o triplo de Vigor. Enquanto canta, a Língua não pode falar normalmente nem usar outros Gritos e perde 1 do máximo de PA. Se parar, o efeito termina. **Dificuldade:** -20, mais -20 por palavra adicional. PRODAH **Prodah: Destino Inevitável** Antes do teste, declare um acontecimento futuro, como “Hoje venceremos os dunmer”. Em caso de sucesso, a área ao redor da Língua com raio em metros igual à sua Vontade se dobra a esse destino. Testes de quem se opõe à profecia sofrem -10; os de quem tenta cumpri-la ganham +10. Isso inclui testes que afetam algo dentro da área, mesmo originados fora dela. D4N **Daan: Profecia** Como Prodah, com bônus e penalidade de 20. Na área, um resultado igual a um dos Números da Sorte da Língua vira Falha Crítica para opositores e Sucesso Crítico para aliados da profecia. M3R4D **Miiraad: Escolha** Como Daan, com bônus e penalidade de 30. Resultados iguais a Números da Sorte **ou** do Azar causam os mesmos efeitos críticos. Opositores só podem Queimar Sorte para evitar a morte; aliados que a queimam reduzem em 1 a perda permanente de Sorte, até o mínimo de 1.
+@@ 216:1
+Rasgar Alma
+@@ 216:2
+*Seu Thu’um atravessa a carne, estilhaça a alma e comanda os mortos.* **Ataque (segunda e terceira palavras); dificuldade:** -30, mais -10 por palavra adicional. R3 **Rii: Essência** Escolha até tantos alvos a até 25 m quanto seu bônus de Vontade. Se morrerem em 1 minuto, suas almas ficam presas em gemas de alma vazias e adequadas a até 1 m de você. V1Z **Vaaz: Rasgar** Como Rii, mas reduz à metade o máximo de PV dos alvos por 1 minuto. PV atuais acima do novo máximo caem até ele e não retornam ao fim. ZOL **Zol: Zumbi** Como Vaaz, mas cadáveres de alvos mortos durante o efeito se erguem para lutar por você por 5 minutos, usando seus perfis.
+@@ 216:3
+Palavras de Certeza
+@@ 216:4
+*Outro Grito famoso de Bhag, o Saqueador: ao entrelaçar Palavras de Poder em frases comuns, técnica chamada de fala dupla nos Sermões de Vivec, ele convencia até adversários astutos de suas mentiras.* **Sussurro; dificuldade:** -10, mais -20 por palavra adicional. LO **Lo: Engano** Diga uma frase que deseja que o alvo aceite como verdade e faça um teste resistido de Vontade. Se vencer, ele acredita na frase e não faz perguntas que possam pô-la em dúvida. V1Z **Tinvaak: Conversa** Como Lo, mas o alvo sofre -20 no teste resistido. BAHLOK **Bahlok: Compulsão** Como Tinvaak, mas o alvo sofre -40.
+@@ 217:33
+Heróis de Sovngarde
+@@ 217:34
+*Os heróis de Sovngarde, espíritos de guerreiros antigos, podem ser convocados de volta a Mundus.* **Herói de Sovngarde, Espírito, Solo Maior, Alma Negra de 1500**
+@@ 217:35
+Armas e Armaduras
+@@ 217:36
+Pode ter uma das seguintes armas:
+@@ 217:37
+**Machado de Guerra Nórdico Antigo:** 1d8 Fendente; Desajeitada, 2 m.
+@@ 217:38
+**Espada Larga Nórdica Antiga:** 1d8 Cortante, 2 m.
+@@ 217:39
+**Arco Longo Nórdico Antigo:** 1d8, Recarga (2), Desajeitada, 10/250/350 m. [Inclui 24 flechas.]
+@@ 217:40
+**Machado Grande Nórdico Antigo (2 mãos):** 1d12 Fendente, Desajeitada, Quebra-Escudos, Concussiva, 3 m. Pode ter qualquer uma destas proteções:
+@@ 217:41
+**Armadura Nórdica Antiga Parcial:** RA 3; 1 contra gelo, Média.
+@@ 217:42
+**Armadura Nórdica Antiga Completa:** RA 4; 1 contra gelo, Média.
+@@ 217:43
+**Escudo Nórdico Antigo:** RB 9; (5) 6 contra gelo, Médio.
+@@ 217:44
+Habilidades Especiais
+@@ 217:45
+**Ataque Poderoso (1–3 PVg, gastos após a rolagem inicial):** acrescente ao dano de um ataque corpo a corpo ou à distância o dobro dos Pontos de Vigor gastos, até 3 por +6 de dano.
+@@ 217:46
+**Disparo Poderoso (1 PVg):** reduz em 1 o tempo de recarga do próximo disparo.
+@@ 217:47
+**Língua Dracônica (1 PVg):** com uma Ação Primária, o herói profere um Grito. Conhece as duas primeiras palavras de um dos Gritos abaixo:
+@@ 217:48
+**{Fúria de Batalha (teste de Magia -10)}** O herói e aliados a até 25 m ganham +10 em Estilo de Combate por 4 rodadas.
+@@ 217:49
+**{Sopro de Fogo (teste de Magia -10)}** Causa 2d8 de dano de fogo a todos num cone de 10 m; conta como ataque à distância em área.
+@@ 217:50
+**{Força Implacável (teste de Magia -10)}** Atordoa e derruba todos numa faixa de 3 m por 15 m por 2 rodadas; conta como ataque à distância em área para esquiva.
+@@ 217:51
+Traços
+@@ 217:52
+**Do Além:** imune a doenças, medo, toxinas e magia que afeta a mente.
+@@ 217:53
+**Resistência (Gelo, 3)**
+@@ 217:54
+**Morto-vivo:** não respira nem come; imune a doenças, veneno, ferimentos sem amputação, envelhecimento, fadiga, atordoamento, surdez e dano em órgãos.
+@@ 217:55
+Variante: Mago de Sovngarde
+@@ 217:56
+**Poço de Poder (20)**
+@@ 217:57
+**Conjurador:** não usa armadura e conhece estes feitiços:
+@@ 217:58
+**Gelo 4 (1d10), Bola 3 m (10 PM)**
+@@ 217:59
+**Gelo 3 (1d8), Tempestade 10 m (11 PM)**
+@@ 217:60
+**Gelo 2 (1d6), Projétil (3 PM)**
+@@ 217:61
+**Proteção 3 (8), Pessoal (8 PM)**
+@@ 217:62
+**Proteção 2 (7), Pessoal (5 PM)**
+@@ 217:63
+Variante: Herói Maior de Sovngarde
+@@ 217:64
+Use o Herói ou o Mago como base. Conhece os três Gritos, sem custo de Vigor.
+@@ 217:65
+**Nascido para a Batalha:** Combate 90 e Magia 90.
+@@ 217:66
+**Robusto:** 30 PV, LF 16, BFo 6.
+@@ 217:67
+Variante: Herói Lendário de Sovngarde
+@@ 217:68
+Jogadores e Mestre devem criar juntos um Herói Lendário próprio, desde o início, como um personagem jogador com aproximadamente o mesmo total de XP da Língua que o convoca.
+@@ 218:1
+Rituais Thu’um
+@@ 218:2
+O Thu’um é uma arte antiga com muitas formas ao longo dos séculos. Embora as Palavras de Poder sejam sua manifestação mais conhecida, os nórdicos descobriram outras maneiras de impor a vontade ao mundo com a Voz.
+@@ 218:3
+O ritual abaixo mostra um modo, hoje quase esquecido, de as antigas Línguas canalizarem sua Voz.
+@@ 218:4
+A Língua Atada (GRON SIK)
+@@ 218:5
+*Antigamente, as Línguas arrancavam a língua dos maiores inimigos, trançavam-nas numa corda e as imbuíam de Fala. A corda de tendões, chamada Gron-Sik, “atar palavras”, guardava parte do sopro da Língua e podia Falar. O sopro lhe dava força; nós prendiam-no até serem desatados para liberar seu poder. Mas mantê-la viva exigia uma parte do próprio fôlego da Língua.*
+@@ 218:6
+O ritual imbui uma corda preparada com línguas inimigas e parte do poder da Língua. Ela permite uso limitado da Voz até quando o usuário está exausto ou impedido de falar.
+@@ 218:7
+Criar a corda não exige teste. São necessárias línguas de três adversários poderosos e dignos, cerne fresco de uma spriggan (ingrediente de Restauração extremamente raro) para defumar e animar a carne, e Essência de Aparição de Gelo (ingrediente muito raro de Restauração/Destruição) para evitar que apodreça.
+@@ 218:8
+Depois, imbua a corda com uma ou mais Palavras de Poder de um mesmo Grito não lendário que conheça. Escolha as palavras e teste Thu’um como se usasse o Grito, com -10 adicional por palavra após a primeira. Em caso de sucesso, as runas dracônicas aparecem na corda. Todos os ingredientes, exceto as línguas, são consumidos qualquer que seja o resultado.
+@@ 218:9
+Anote no perfil da Gron-Sik:
+@@ 218:10
+O nome escolhido, geralmente Gron-Sik de “nome do Grito”.
+@@ 218:11
+As palavras imbuídas na Gron-Sik.
+@@ 218:12
+Os graus de sucesso ao imbuir, chamados de Força de Ligação.
+@@ 218:13
+A palavra “Nós” e um espaço para o número.
+@@ 218:14
+Ative a Gron-Sik com a ação Conjurar Magia, gastando 1 Nó para usar todas as palavras imbuídas. O Grito tem sucesso automático com graus iguais à Força de Ligação. Em teste resistido, use o bônus de Vontade do portador.
+@@ 218:15
+Para alimentá-la, a Língua entrega 1 Ponto de Vigor por Nó desejado, inclusive durante um Descanso Longo. Enquanto atados à Gron-Sik, esses pontos não podem ser recuperados por meios comuns ou mágicos.
+@@ 218:16
+Exemplo
+@@ 218:17
+Gron-Sik de Sopro de Fogo (Yol; Força de Ligação 2; Nós [2])
+@@ 218:18
+Essa corda pode ser ativada duas vezes antes de recarregar. Ao usá-la, profere Yol, primeira palavra de Sopro de Fogo, com 2 graus de sucesso automáticos.
+@@ 218:19
+Quais línguas são dignas?
+@@ 218:20
+Isso é subjetivo. Pergunte ao Mestre. Em geral, um adversário digno é um desafio importante, como um antagonista secundário, oficial inimigo, gigante, rei goblin ou, sobretudo, outra Língua.
+@@ 219:1
+Guardião
+@@ 219:2
+*O personagem se tornou Guardião ao dedicar-se à vontade de Y’ffre.* **Custa 750 XP para um bosmer ou alguém treinado; caso contrário, 1000 XP.** Pode treinar Conto de Y’ffre e Conto da Geada, além de aprender e usar seus feitiços e talentos.
+@@ 219:3
+Os Contos de Y’ffre
+@@ 219:4
+O personagem pode treinar as perícias Conto de Y’ffre e Conto da Geada e aprender seus feitiços e talentos.
+@@ 219:5
+Perícia: Conto de Y’ffre (Vontade, Presença)
+@@ 219:6
+*Especializações exemplares: ursos, corredores de penhasco, familiar.* Por meio de pactos com animais e plantas, o Guardião narra o calor e a compaixão da natureza, seu crescimento e sua ira. O Mestre pode pedir um teste de Conto de Y’ffre ao:
+@@ 219:7
+Transmitir uma intenção a um animal.
+@@ 219:8
+Avaliar o estado da natureza ao redor.
+@@ 219:9
+Usar feitiços ou talentos do Conto de Y’ffre.
+@@ 219:10
+Perícia: Conto da Geada (Vontade, Presença)
+@@ 219:11
+*Especializações exemplares: as escolas de origem dos feitiços.* O conto do Guardião encarna a fúria do inverno: geada, nevasca e decadência. Conto da Geada, usando Vontade ou Presença, pode substituir a perícia da escola mágica adequada ao conjurar ou comprar feitiços convencionais com o atributo [Gelo] ou que causem dano de gelo.
+@@ 219:12
+Talentos que afetam o feitiço original continuam funcionando como se ele fosse conjurado com a escola original.
+@@ 219:13
+Talentos de Guardião
+@@ 219:14
+Estes talentos aprimoram as habilidades concedidas pelo Conto. Para comprá-los ou usá-los, é preciso ter o avanço de elite Guardião.
+@@ 219:15
+Conto das Línguas
+@@ 219:16
+*O Guardião conhece os antigos contos das línguas secretas dos pássaros e das palavras dos lobos.* **Aprendiz (Vontade, Presença)** Por 5 pontos de Magicka, usa a habilidade racial Língua das Feras dos bosmer por tantos minutos quanto seu bônus de Presença. Um bosmer pode pagar o mesmo custo para dispensar o teste de Percepção ao falar com animais desconhecidos, antes ou depois do teste.
+@@ 219:17
+Contos de Parentesco
+@@ 219:18
+*O Guardião conhece as histórias secretas das criaturas de Y’ffre e se torna parte delas.* **Profissional (Vontade, Presença); exige Conto das Línguas** Uma criatura da lista do feitiço Chamado da Natureza, suficientemente acalmada com Profissão [Treinamento Animal] ou Língua das Feras, pode ser alvo de ritual durante um Descanso Longo. O ritual consome ingredientes de 50 drakes e 30 PM para pactuar com espíritos das feras sagradas de Y’ffre.
+@@ 219:19
+Ao fim, Guardião e criatura fazem um teste resistido de Vontade. O Guardião pode gastar mais 30 PM para ganhar 1 grau de sucesso, repetindo isso quantas vezes puder. Se vencer, aprende Chamado da Natureza (X), sendo X o tipo da criatura.
+@@ 219:20
+Contos de Fraternidade (X)
+@@ 219:21
+*O Guardião conhece contos de humanos, mer e povos-fera que fizeram amizade com as feras mais ferozes de Y’ffre.* **Especialista (Vontade, Presença); exige Contos de Parentesco** Ao comprar este talento, escolha um tipo de criatura (X) com que tenha pacto. Ao invocá-la, pode reduzir temporariamente seu máximo de Magicka pelo custo do feitiço por tantos dias quanto seu bônus de Presença. Ela permanece como familiar enquanto essa redução durar.
+@@ 219:22
+Se o familiar morrer antes do fim, o máximo de Magicka é restaurado. Apenas um familiar pode ficar invocado por vez.
+@@ 219:23
+*Pode comprar este talento várias vezes, uma para cada tipo de criatura (X).*
+@@ 220:1
+**Criatura Invocada**
+@@ 220:4
+**Força do Feitiço**
+@@ 220:5
+Caranguejo-da-lama
+@@ 220:6
+Rato de Caverna
+@@ 220:7
+Peixe Assassino
+@@ 220:8
+Cão
+@@ 220:9
+Horker
+@@ 220:10
+Lobo
+@@ 220:11
+Morcego Gigante
+@@ 220:12
+Cobra Gigante
+@@ 220:13
+Cavalo
+@@ 220:14
+Durzog
+@@ 220:15
+Aranha Gigante
+@@ 220:16
+Leão
+@@ 220:17
+Crocodilo
+@@ 220:18
+Dreugh / Dreugh Terrestre
+@@ 220:19
+Urso
+@@ 220:20
+Ogro
+@@ 220:21
+Troll de Caverna
+@@ 220:22
+Gigante
+@@ 220:23
+Contos da Caçada Selvagem
+@@ 220:24
+*O Guardião conhece contos de monstros indomados, anteriores ao Pacto Verde, e infunde esse poder em seu familiar.* **Mestre (Vontade, Presença); exige Contos de Fraternidade (X)** Um familiar invocado com esse talento pode ganhar a habilidade racial Forma Selvagem dos bosmer: Sem Glamour (p. 38), com efeitos escolhidos na invocação. Seus ataques naturais ganham a qualidade Mágica. Se morrer por ferimentos, o Guardião pode gastar 1 Ponto de Vigor e pagar o custo de invocação para restaurá-lo à saúde plena, uma vez por invocação.
+@@ 220:25
+Portal Congelado
+@@ 220:26
+*O Guardião conta histórias de quem entrou na neve furiosa e nunca voltou.* **Profissional (Vontade, Presença)** Com uma Ação Secundária de Conjurar Magia, teste Conto da Geada +0 e gaste 20 PM para abrir um portal de gelo sob um alvo a até 25 m, transportando-o para o chão a até 3 m do conjurador. Sem local válido, o efeito falha. Em caso de sucesso, faça um teste de Vontade resistido por Esquiva ou Atletismo do alvo, caso ele deseje evitar. Conta como feitiço de 4º nível.
+@@ 220:27
+Bosque Isolado
+@@ 220:28
+*Por Y’ffre, a natureza oferece um refúgio para o Guardião e aliados descansarem com conforto ou segurança.* **Adepto (Vontade, Presença)** Numa pequena área natural, invoque espíritos para um Descanso Curto por 5 PM ou Longo por 15 PM, pagos ao fim. Escolha:
+@@ 220:29
+**Conforto:** o grupo dobra os benefícios do descanso na área. Cada personagem pode abrir mão disso para tratar um ferimento à escolha.
+@@ 220:30
+**Segurança:** feras com o traço Bestial não perturbam o sono. O grupo conta como se tivesse Sono Leve; quem já possui o talento ganha +20 em Observar para notar ameaças.
+@@ 220:31
+Feitiços de Conto de Y’ffre
+@@ 220:32
+Guardião pode aprender estes feitiços por sua ligação inata com Y’ffre, Senhor da Natureza.
+@@ 220:33
+Eles não possuem efeitos individuais associados e não servem para encantamentos, feitiços não convencionais ou alquimia. De resto, seguem as regras de conjuração comuns.
+@@ 220:34
+**{Novo atributo de feitiço: Natural}** Só afeta alvos sobre uma superfície capaz de sustentar vida natural, como solo florestal, estrada de terra ou leito de rio.
+@@ 220:35
+Chamado da Natureza
+@@ 220:36
+*“... e eles irromperam, lobos ferozes que derrotaram os caçadores e restauraram a paz!”* **Manutenção, Bloqueio Mental (Força do Feitiço)**
+@@ 220:37
+Invoca uma criatura com os traços Invocada e Vinculada, que aparece a até 5 m do conjurador e persiste por 1 rodada.
+@@ 220:38
+Mantê-la no mundo impõe Bloqueio Mental [Força do Feitiço] ao conjurador. Role sua iniciativa; ela age no próprio turno. Se o feitiço terminar porque o conjurador deixa de mantê-lo, a criatura perde os traços Invocada e Vinculada e retorna a seu plano.
+@@ 221:16
+Se este feitiço for restringido, o máximo de PA da criatura invocada diminui em 1.
+@@ 221:17
+A cada compra do feitiço, escolha um perfil da tabela acima.
+@@ 221:18
+Crescimento Fúngico
+@@ 221:19
+*“... e os esporos revigoraram os defensores a lutar outra vez, pela glória de Y’ffre!”* **Área (cone de 5 m), Reforço, Natural**
+@@ 221:20
+Cogumelos crescem rapidamente e lançam esporos num cone de 5 m, curando [Força do Feitiço] em todos os alvos escolhidos pelo Guardião na área, sem afetar os demais.
+@@ 221:21
+Sementes Brotando
+@@ 221:22
+*“... com a primavera, a vida nova e antiga voltaria a florescer!”* **Manutenção, Reforço, Natural**
+@@ 221:23
+Plantas surgem e desaparecem ao redor do conjurador por 1 rodada. Alvos escolhidos a até 10 m ganham Regeneração ([Força do Feitiço]); os demais não são afetados.
+@@ 221:24
+Vinhas Sugadoras
+@@ 221:25
+*“... mas nem todas as plantas eram indefesas contra o lenhador, que logo caiu como tantas árvores.”* **Sobrecarga (+BVo ao dano), Manutenção**
+@@ 221:26
+Vinhas carnívoras surgem do corpo do conjurador por 1 rodada. Têm alcance de 3 m e [Força do Feitiço] PA para Contra-Atacar ataques corpo a corpo contra ele. Usam sua Vontade como valor-alvo de Estilo de Combate e só defendem ataques contra os quais ele ainda não reagiu. O Contra-Ataque bem-sucedido causa [Nível do Feitiço] de dano de veneno e cura metade do dano causado, arredondada para cima. Não conta para o limite de ataques por rodada.
+@@ 221:27
+Flor de Lótus
+@@ 221:28
+*“... quem se recusa a servir à natureza servirá de alimento quando a terra reclamar seu corpo.”* **Reforço**
+@@ 221:29
+Flores envolvem a arma corpo a corpo que o conjurador empunha. Nos próximos [Força do Feitiço] golpes que causarem dano, ela restaura 1 PV ao portador além de seus efeitos normais. Só pode aplicar uma vez por arma; expira após um Descanso Longo.
+@@ 221:30
+Abraço da Natureza
+@@ 221:31
+*“... os jardineiros são reunidos, em mais de um sentido, pela dedicação ao cultivo da natureza.”* **Direto, Sobrecarga (+10 à Força do Feitiço), Natural**
+@@ 221:32
+Conjurar com sucesso conta como Desengajar, mas plantas, árvores e raízes puxam o conjurador para perto de um aliado escolhido a até [Força do Feitiço] metros, sem gastar movimento.
+@@ 222:1
+Filho da Noite
+@@ 222:2
+*O personagem abraçou sua natureza vampírica, cedendo à sede e aceitando a nova vida como criatura da noite.* **Exige vampirismo. Custa 750 XP sob tutela de um mestre; caso contrário, 1000 XP.** Este avanço de elite concede os talentos e opções desta seção e imediatamente os traços abaixo, substituindo versões anteriores quando couber:
+@@ 222:3
+Marcado pelo Sol (3)
+@@ 222:4
+Amaldiçoado pela Aurora (2)
+@@ 222:5
+Resistir a Armas Normais (3)
+@@ 222:6
+Armas Naturais (Presas, 1d8 Fendente, Mágica)
+@@ 222:7
+Conforme sua linhagem vampírica, também ganha um destes poderes, ativável uma vez por dia:
+@@ 222:8
+**Cyrodílica: Sedução Vampírica** Com uma Ação Secundária, encanta um alvo não hostil a até 10 m. Ele testa Vontade +0 para resistir. Se vencer, percebe a magia; se falhar, sofre Encanto de nível 4.
+@@ 222:9
+**Aundae: Magia Sombria da Mente** O olhar desperta medo e loucura primordiais. Com uma Ação Primária de Ataque, obriga um alvo a até 15 m a testar Horror +0 ou, alternativamente, Vontade; se falhar nesta, ganha o traço Frenético.
+@@ 222:10
+**Quarra: Poder da Sepultura** Com uma Ação Secundária e 1 Ponto de Vigor, ganha +2 no bônus de Força e aumenta em um grau o dado de dano das armas naturais por 10 minutos.
+@@ 222:11
+**Berne: Abraço das Sombras** Na penumbra ou escuridão, fica Invisível até atacar, conjurar ou chegar a 3 m de luz forte.
+@@ 222:12
+**Volkihar: Sopro Congelante** Ao agarrar um alvo, pode soprar dentro dele com uma Ação Primária de Ataque. Ele sofre 1d6 de dano de gelo e testa Resistência +10: se falhar, fica Paralisado; se vencer, Lento. O efeito dura 1 hora ou até receber qualquer dano de fogo.
+@@ 223:1
+Talentos do Filho da Noite
+@@ 223:2
+Dominação Vampírica
+@@ 223:3
+*“Obedeça e será recompensado. Desafie-me e conhecerá dor e sofrimento.”* **Especialista (Presença); exige linhagem cyrodílica** Sedução Vampírica passa a aplicar Encanto de nível 7 e impõe -20 no teste de Vontade para resistir. Pode manter um alvo afetado indefinidamente, até libertá-lo. A cada vez que sofrer dano, esse alvo pode repetir o teste de resistência.
+@@ 223:4
+Escuridão do Subconsciente
+@@ 223:5
+*“Sua mente está nua para mim! Sinto seu medo! Nela germinarão sementes de tormento eterno!”* **Especialista (Vontade); exige linhagem Aundae** Lê os pensamentos mais profundos de quem for afetado por Magia Sombria da Mente. Se aplicar Frenético, pode escolher o alvo dos ataques dessa criatura.
+@@ 223:6
+Selvageria da Sepultura
+@@ 223:7
+*“Invoque a ira do senhor da dominação e arranque-lhes a carne dos ossos!”* **Especialista (Força); exige linhagem Quarra** Ganha o traço Selvagem. Acrescenta +1 de dano por Ponto de Vigor gasto em Ataque Poderoso. Em ataques desarmados, escolhe a qualidade Fendente ou Cortante.
+@@ 223:8
+Um com a Sombra
+@@ 223:9
+*“Misture-se às sombras e banqueteie-se com êxtase sanguíneo!”* **Especialista (Agilidade); exige linhagem Berne** Abraço das Sombras funciona mesmo sob luz forte, desde que haja alguma sombra onde se esconder. Enquanto Invisível por esse poder, move-se sem som.
+@@ 223:10
+Necromancia Volkihar
+@@ 223:11
+*“Até os mortos obedecem à vontade dos Volkihar!”* **Especialista (Vontade); exige linhagem Volkihar** Gaste 1 Ponto de Vigor e 2 PA para reanimar por 3 rodadas um cadáver Grande ou menor a até 10 m, como pelo efeito Reanimação. Isso impõe Bloqueio Mental (1) enquanto durar. Antes de terminar, pode gastar 1 Ponto de Vigor e 1 PA para renovar por 3 rodadas. Ao fim ou se morrer, o cadáver vira cinzas.
+@@ 223:12
+Reflexos Sobrenaturais
+@@ 223:13
+*“Você se move tão rápido e precisamente que poucos agem antes de suas presas alcançarem a garganta deles.”* **Mestre (Agilidade)** Aumenta o Índice de Iniciativa em 2, ganha +10 em Esquiva e aumenta a Velocidade em 2.
+@@ 223:14
+Fortitude Morta-viva
+@@ 223:15
+*“Seus órgãos são pouco mais que relíquias de tempos passados.”* **Adepto (Resistência)** Ganha Robusto (1) ou aumenta o traço existente em 1; ganha Resiliente (2) ou aumenta o existente em 2.
+@@ 224:1
+Segredos Vampíricos
+@@ 224:2
+Estas regras representam segredos de vampiros poderosos. Não podem ser compradas com XP: é preciso aprendê-las com raros conhecedores ou tomos proibidos.
+@@ 224:3
+Rituais
+@@ 224:4
+**Rito da Subjugação** Por magia profana do sangue, o vampiro transforma presas involuntárias em servos devotos. Só exige um instrumento de corte e conhecimento do rito.
+@@ 224:5
+O alvo deve permanecer contido durante os 10 minutos do ritual. O vampiro se corta com o instrumento escolhido e sofre seu dano normal, ignorando RA.
+@@ 224:6
+Depois, obriga o alvo a ingerir seu sangue enquanto entoa ritos daédricos de dominação. Ambos fazem testes estendidos e simultâneos de Vontade; vence quem alcançar primeiro 15 graus de sucesso. Se o vampiro vencer, o alvo se torna servo; caso contrário, fica imune ao rito por 1 semana. O vampiro pode manter tantos servos quanto seu bônus de Vontade.
+@@ 224:7
+O servo obedece voluntária e entusiasticamente, mas sua Inteligência cai à metade. Ordens devem ser diretas e específicas para evitar interpretações erradas. Dissipar de nível 4 ou superior, ou a morte do mestre, o liberta.
+@@ 224:8
+**Rito da Preservação Sanguínea** Cria poções de sangue para períodos sem presas frescas. Exige frasco limpo de cristal puro, instrumento de corte, ingrediente raro de Restauração, criatura de alma negra como fonte de sangue e conhecimento do procedimento.
+@@ 224:9
+O alvo deve estar indefeso ou participar voluntariamente durante os 5 minutos. O vampiro extrai sangue para o frasco, causando o dano básico do instrumento, sem RA, e reduzindo a Resistência do alvo em 10 até depois do próximo
+@@ 224:10
+Descanso Longo. Misture o ingrediente ao sangue com um teste de Alquimia como para poção de nível 4 (etapa 4, p. 148). Em caso de falha, o sangue estraga e o frasco precisa ser limpo; o ingrediente é consumido em qualquer caso. Ao beber, o vampiro sacia a sede por 1 dia.
+@@ 224:11
+**Rito da Não Vida: Cão da Morte** Necromantes vampíricos podem descobrir como criá-lo. Siga as regras básicas do Rito da Não Vida (p. 150), com estas alterações:
+@@ 224:12
+Erguer um Cão da Morte custa 75 PM e 30 minutos. Exige cadáver intacto, bem preparado, do tamanho de um lobo, sem ferimento não curado; pode ser um felino grande ou outro canídeo. Sangue vampírico deve ser introduzido no corpo. Para criar uma matilha, acrescente 25 PM e um cadáver preparado por cão extra; a cada cinco cães adicionais, o teste de Necromancia sofre -10.
+@@ 224:13
+Conjuração Vampírica
+@@ 224:14
+Há duas formas: Nox Arcana e Hemomancia. Usam ações de Conjurar Magia, mas seguem regras próprias e exigem energias daédricas acessíveis só a vampiros. Aprender uma perícia requer o avanço de elite Filho da Noite e ensino por tomo ou vampiro conhecedor, que a concede no grau 0 (Novato). Depois, pode avançar com XP, porém **apenas uma pode chegar ao grau 5 (Mestre)**. Feitiços lendários exigem grau 5 na perícia correspondente.
+@@ 224:15
+**Nox Arcana (Von)** *A “magia noturna” é um poder antigo hoje conhecido por poucos vampiros.* Aprender cada feitiço abaixo exige beber sangue de outro vampiro e gastar 100 XP. Conjurar exige sucesso em Nox Arcana; o custo de Vigor só é pago em caso de sucesso.
+@@ 225:1
+**Névoa Envolvente — Conjuração:** 1 PVg, 5 minutos. Escuridão eterna cria neblina densa num raio de 2 km. Testes de Observar sofrem -10 e vampiros na área reduzem em 1 Amaldiçoado pela Aurora. Dura 5 horas; só magia mais forte pode encerrá-la antes.
+@@ 225:2
+**Forma de Morcegos — Conjuração:** 1 PVg, Ação Secundária. Torna-se enxame de morcegos, ganha Voador (10), tamanho Minúsculo (-20 para ser atingido por maiores ou à distância) e máximo de 5 PV. Dura 3 rodadas; 1 PVg renova por mais 3. Ao cair a 0 PV, retorna imediatamente à forma original.
+@@ 225:3
+**Manto Noturno — Conjuração:** 1 PVg, Ação Estendida (2 PA). Invoca morcegos que causam 1d6 de dano de veneno a criaturas hostis num raio de 2 m ao fim de cada um dos próximos 3 turnos, incluindo o atual. Recupera PV iguais ao dano total após mitigação.
+@@ 225:4
+**Eclipse (Lendário) — Conjuração:** 3 PVg, 30 minutos. Invoca poderes de dominação para eclipsar o sol num raio de 8 km. Durante as próximas 2 horas, vampiros ali não sofrem Amaldiçoado pela Aurora.
+@@ 225:5
+**Sombra Negra (Lendário) — Conjuração:** 2 PVg, Ação Primária. A sombra se desprende e assume o perfil de Aparição Sombria, como criatura invocada obediente. Permanece 5 rodadas; 2 PVg renovam o efeito. Rola iniciativa e age por conta própria. A 0 PV ou ao ser dispensada, volta a ser a sombra do vampiro.
+@@ 225:6
+**Hemomancia (Von)** *Magia do sangue, arte profana dos mais vis feiticeiros vampíricos.* Exige teste de Hemomancia e consome todos os PM e PA, mesmo em caso de falha. Não se beneficia de restrição de feitiços.
+@@ 225:7
+**Dreno Vampírico — Conjuração:** 11 PM, Ação Primária (Ataque). Drena 2d6 de dano mágico de um alvo a até 4 m e restaura PV iguais ao dano causado após mitigação. Se matar, sacia a sede por 1 dia. Refletido, não produz efeito líquido.
+@@ 225:8
+**Agarre de Sangue — Conjuração:** 10 PM, Ação Primária (Ataque). Alvo a até 15 m testa Força -10. Se falhar, o vampiro o puxa até 10 m para perto; isso pode provocar Ataques de Oportunidade.
+@@ 225:9
+**Escudo Sanguíneo — Conjuração:** 15 PM, Ação Estendida (2 PA). Cria domo de raio 3 m com 30 PV. Dano dirigido aos protegidos atinge o domo. Ele tem Marcado pelo Sol (5) e não pode recuperar PV.
+@@ 225:10
+**Esfera Carmesim (Lendário) — Conjuração:** 20 PM, Ação Estendida (3 PA). Esfera de sangue de raio 2 m envolve o vampiro, restaurando 2d8 PV por rodada. Dura 3 rodadas, tem 50 PV e absorve dano dirigido a ela ou a quem está dentro. Luz solar ou dano equivalente a destrói imediatamente.
+@@ 225:11
+**Rajada Consumidora (Lendário) — Custo:** 16 PM, Ação Primária. Projétil de energia vampírica explode num ponto a até 20 m, raio 3 m, causando 2d8 de dano mágico na área. O vampiro recupera PV iguais ao dano após mitigação. Se matar um alvo, sacia a sede por 1 dia.
+@@ 226:1
+Lorde Vampiro
+@@ 226:2
+*“Seu sangue é puro. Pouco importa se Molag Bal o criou ou se bebeu de outro Lorde Vampiro: agora você é um deus entre mortais.”* **Exige vampirismo e ter bebido de um Lorde Vampiro ou recebido a bênção direta de Molag Bal. Custa 1000 XP.**
+@@ 226:3
+Este avanço de elite concede os traços abaixo, substituindo os anteriores quando couber:
+@@ 226:4
+Amaldiçoado pela Aurora (3)
+@@ 226:5
+Imunidade (Armas Normais)
+@@ 226:6
+Fraqueza (Fogo, 4)
+@@ 226:7
+Manto do Lorde
+@@ 226:8
+Manto do Lorde
+@@ 226:9
+O vampiro gasta 2 PA para assumir o manto do Lorde Vampiro. Seu corpo se fortalece, cria asas e transforma o rosto num morcego humanoide monstruoso. Todos que presenciarem a transformação testam Pânico. Pode voltar à forma normal à vontade.
+@@ 226:10
+Forma de Lorde Vampiro
+@@ 226:11
+Enquanto usa o manto, ganha:
+@@ 226:12
+Armas Naturais (Presas, 1d12 Fendente, Mágica)
+@@ 226:13
+Voador (3)
+@@ 226:14
++1 no máximo de PVg
+@@ 226:15
+Recupera 10 PV e aumenta o máximo de PV em 10
+@@ 226:16
+Ataques desarmados e mordidas ganham Explorar Fraqueza
+@@ 226:17
+Resistência Natural (4)
+@@ 226:18
+Talentos de Lorde Vampiro
+@@ 226:19
+Quem possui este avanço de elite pode comprar estes talentos.
+@@ 226:20
+Asas Evoluídas
+@@ 226:21
+*“Suas asas membranosas deixam de ser vestígios inúteis e permitem voar de verdade.”* **Especialista (Agilidade)** Na forma do manto, substitua Voador pelo traço Voador (Velocidade de Movimento).
+@@ 226:22
+Garras Venenosas
+@@ 226:23
+*“Suas garras agora trazem o veneno do ódio sobrenatural de Bal.”* **Especialista (Força, Agilidade)** Na forma de Lorde Vampiro, as garras causam +2 de dano de veneno. Os alvos testam Resistência +0; em caso de falha, ficam Paralisados por 1 rodada.
+@@ 226:24
+Sangue de Bal
+@@ 226:25
+*“Seu sangue puro carrega o poder dominador de Molag Bal.”* **Mestre (Vontade)** No Rito da Subjugação, o limiar do teste estendido cai para 10 graus de sucesso. Libertar servos exige Dissipar de nível 6 ou superior. O vampiro pode ver e ouvir por meio deles quando quiser, e eles deixam de sofrer a penalidade de Inteligência do rito.
+@@ 227:1
+A Fera Interior
+@@ 227:2
+*“Você cedeu à fera interior e a vê como bênção, não maldição. Isso agrada a Hircine.”* **Exige licantropia. Custa 750 XP sob tutela de um licantropo experiente; caso contrário, 1000 XP.**
+@@ 227:3
+O licantropo ganha imediatamente:
+@@ 227:4
++10 em testes de Vontade para entrar ou sair da forma bestial
+@@ 227:5
+Traço Selvagem na forma bestial
+@@ 227:6
++1 grau na perícia Instinto Bestial
+@@ 227:7
+Conforme a linhagem, também ganha:
+@@ 227:8
+Lobisomem: Sentidos Sobrenaturais (Olfato, 3) na forma normal e (Olfato, 6) na bestial.
+@@ 227:9
+Javali-homem: Robusto (3) nas duas formas.
+@@ 227:10
+Urso-homem: Cruel (BFo + 2) nas duas formas.
+@@ 227:11
+Talentos
+@@ 227:12
+Quem tem o avanço de elite A Fera Interior pode comprar estes talentos.
+@@ 227:13
+Banquete Voraz
+@@ 227:14
+*“Não desperdice carne alguma de suas presas. Arranque-a dos tendões e parta os ossos pelo tutano!”* **Profissional (Resistência)** Ao alimentar-se, dobra os PV recuperados.
+@@ 227:15
+Afiado como Minha Lança
+@@ 227:16
+*“Seu mestre lhe concede este dom para a caça. Suas garras têm o fio da minha lança.”* **Adepto (Força, Agilidade)** As garras ganham Explorar Fraqueza e Mágica.
+@@ 227:17
+Emoção da Caçada
+@@ 227:18
+*“Persiga, encurrale e golpeie. A morte rápida honra a presa.”* **Adepto (Força, Agilidade)** Uma vez por rodada, use Disparada sem custo de PA para mover-se em direção a um inimigo.
+@@ 227:19
+Um com a Fera
+@@ 227:20
+*“Acolha a fera interior e domine seu outro lado.”* **Especialista (Vontade)** Ganha +10 nos testes para entrar ou sair da forma bestial. Na lua cheia, ao ser forçado a se transformar, ainda pode testar Vontade com -10 para resistir à ferocidade.
+@@ 227:21
+Pele do Javali
+@@ 227:22
+*“Caminhe com minha bênção, fera. Mostre à presa como é inútil resistir.”* **Adepto (Qualquer); exige Javali-homem** Pode repetir uma vez cada teste para resistir a magia, aceitando o novo resultado, nas duas formas. Na forma bestial, ganha Crânio Grosso e +1 grau em Instinto Bestial.
+@@ 228:1
+Poder do Urso
+@@ 228:2
+*“Suas garras são sua maior arma. Rasgue a armadura e a carne da presa!”* **Adepto (Qualquer); exige Urso-homem** Num ataque com garras, aplique Danificado (1) ao local atingido se o dado, antes de bônus, mostrar 11; se mostrar 12, Danificado (2). Ganha +1 grau em Instinto Bestial.
+@@ 228:3
+Chamado do Lobo
+@@ 228:4
+*“Semeie medo no coração da presa. Seu uivo paralisará sua coragem!”* **Adepto (Qualquer); exige Lobisomem** Uma vez por dia, gaste 1 PA para uivar na forma bestial. Todos a até 20 m que ouvirem testam Pânico +10. Ganha +1 grau em Instinto Bestial.
+@@ 228:5
+Dentes e Garras Afiados
+@@ 228:6
+*“As armas de sua fera interior ficaram tão afiadas quanto navalhas. Rasgue a presa!”* **Especialista (Força)** Armas Naturais causam +2 de dano na forma bestial, como bônus de material de arma.
+@@ 228:7
+Instinto Aprimorado
+@@ 228:8
+*“Sua união com a fera é admirável, criança. Sua aptidão bestial cresce.”* **Especialista (Qualquer)** Instinto Bestial aumenta em 1 grau.
+@@ 228:9
+Domínio Bestial
+@@ 228:10
+*“Você libertou todo o poder da fera. Rasgue até saciar-se!”* **Mestre (Qualquer)** Instinto Bestial aumenta em 1 grau.
+@@ 228:11
+Aspecto da Força
+@@ 228:12
+*“Abater a presa: um dos três aspectos do Caçador.”* **Mestre (Força); incompatível com Aspecto da Astúcia ou da Tenacidade** Na forma bestial, Ataque Poderoso acrescenta 4 de dano por Ponto de Vigor gasto, até +12. Instinto Bestial aumenta em 1 grau.
+@@ 228:13
+Aspecto da Astúcia
+@@ 228:14
+*“Correr mais e ser mais esperto que a presa: um dos três aspectos do Caçador.”* **Mestre (Agilidade, Percepção); incompatível com Aspecto da Força ou da Tenacidade** Na forma bestial, ganha Sentidos Sobrenaturais (Visão, Audição e Olfato, 30) e dobra o bônus de Agilidade ao calcular Velocidade. Instinto Bestial aumenta em 1 grau.
+@@ 228:15
+Aspecto da Tenacidade
+@@ 228:16
+*“Resistir e desgastar a presa: um dos três aspectos do Caçador.”* **Mestre (Resistência); incompatível com Aspecto da Força ou da Astúcia** Aumenta em 1 a Resistência Natural da forma bestial, ganha Resistência Natural (2) na forma normal e reduz à metade as penalidades de ferimentos passivos. Ao transformar-se, ganha 10 PV atuais. Instinto Bestial aumenta em 1 grau.
+@@ 229:1
+Magia das Sombras
+@@ 229:2
+*O personagem aprendeu os segredos das sombras e pode usar sua magia.* **400 XP e conclusão de um rito que concede o avanço de elite.** Essa magia obscura e poderosa foi descoberta por Azra, o Senhor da Noite, primeiro mago a perceber que a sombra é reflexo de mundos possíveis gerados por forças em conflito, e não apenas ausência de luz.
+@@ 229:3
+Ao manipular sombras, o mago afeta as forças que as criaram e pode até mudar passado, presente ou futuro. A Magia das Sombras é mais comum perto das fronteiras entre Martelo Caído, Orlacéu e Alta Rocha, e rara em outros lugares.
+@@ 229:4
+Tornar-se Mago das Sombras
+@@ 229:5
+Para comprar talentos, possuir Índice de Convergência ou usar Poderes e Rituais de Congruência, é preciso o avanço de elite Mago das Sombras. A jornada é árdua, mas abre possibilidades além da magia comum: dominar as sombras e transcender luz e escuridão.
+@@ 229:6
+O caminho exige um ritual que une o personagem às sombras, abre sua alma a essa magia e vincula seu poder a uma característica: Inteligência, Percepção ou Presença. Cada uma representa uma abordagem própria. Esses rituais são raríssimos e em geral só conhecidos por quem já os realizou. Depois de encontrar um, é preciso passar num teste de Saber -20 para aprendê-lo; pode repetir no dia seguinte se falhar.
+@@ 229:7
+Cada ritual exige um teste do personagem contra si próprio: o jogador rola normalmente e o Mestre faz secretamente outro teste com o mesmo valor-alvo. Resolva como teste resistido; empate exige repetir. Isso representa a disputa com versões alternativas de si. Ao completar o ritual, o personagem ganha Índice de Convergência (1).
+@@ 229:8
+Rito do Conhecimento Secreto
+@@ 229:9
+Exige rigor intelectual e isolamento: uma semana ininterrupta de contemplação solitária, durante a qual o futuro mago cria um livro único, receptáculo de sua compreensão das sombras.
+@@ 229:10
+Primeiro, confeccione um tomo de obsidiana com papel, obsidiana polida na capa e cabelos de uma criatura de alma negra para prender as páginas. Misture um pouco do próprio sangue à tinta, sofrendo 1 de dano. Alguns materiais são difíceis de obter e não têm preço fixo. Encadernar o livro exige 8 horas de trabalho ativo na primeira tentativa; nas seguintes, metade desse tempo.
+@@ 229:11
+O ritual é mais complexo que a encadernação. Enquanto o mago cria o livro, incontáveis sombras suas fazem o mesmo. O tomo serve de ligação com versões alternativas de si,
+@@ 230:1
+unidas pelas sombras. Durante o ritual, o personagem registra seu saber no livro como oferenda às sombras, tentando ocultá-lo e decifrar o conhecimento que aparece magicamente em tinta sanguínea escura. Cada sombra esconde o próprio saber e tenta resolver os enigmas e fórmulas das outras.
+@@ 230:2
+Ao fim dos sete dias de estudo competitivo, faça um teste resistido de Inteligência contra si mesmo. Se falhar, uma sombra reivindica o livro e ele se perde.
+@@ 230:3
+A falha ensina: cada nova tentativa concede +10 cumulativo ao teste do personagem, sem afetar a rolagem do Mestre. Ao vencer, ele toma posse do livro, conclui o rito e, pagando o XP exigido, ganha Mago das Sombras com Inteligência como característica regente.
+@@ 230:4
+Rito da Visão Penumbral
+@@ 230:5
+Para reger a magia com Percepção, encontre o epicentro de um grande conflito, calamidade ou tragédia. Marque permanentemente o corpo com um olho de pó de obsidiana, ao menos do tamanho de um de seus olhos. Leve uma substância que altere ou amplie a percepção. No local, escolha um ponto sereno, ingira o alucinógeno e permaneça ali por sete dias. Verá acontecimentos ligados à tragédia e buscará versões alternativas deles; no lugar de uma traição, por exemplo, poderá testemunhar cooperação contra um inimigo comum. Pode comer e descansar normalmente.
+@@ 230:6
+Ao fim, faça um teste resistido de Percepção contra si mesmo. Se falhar, a marca permanece visível, mas o olho desenhado se fecha para sempre. Cada nova tentativa recebe +10 cumulativo apenas no teste do personagem.
+@@ 230:7
+Ao vencer, passa a enxergar sombras além de seu mundo sem auxílio alquímico e, pagando o XP, ganha Mago das Sombras com Percepção como característica regente.
+@@ 230:8
+Rito da Conspiração Sombria
+@@ 230:9
+Exige grande força de caráter. Escolha um objeto, pessoa ou criatura de enorme importância pessoal como tributo e prepare um local totalmente isolado com um círculo de espelhos de obsidiana.
+@@ 230:10
+Sente-se no centro e sacrifique o tributo. Nos reflexos, vê o mesmo evento, e outros semelhantes, repetir-se quase infinitamente. Por 8 horas, negocia intensamente com suas sombras para decidir qual versão merece o poder.
+@@ 230:11
+Ao fim, faça um teste resistido de Presença contra si mesmo. Na falha, os espelhos escurecem e nada é alcançado. Cada nova tentativa recebe +10 cumulativo apenas no teste do personagem.
+@@ 230:12
+Em caso de sucesso, cada uma das infinitas sombras cede uma parte ínfima de si, somando grande poder. Pagando o XP, o personagem ganha Mago das Sombras com Presença como característica regente.
+@@ 231:1
+Novo traço: Índice de Convergência (X)
+@@ 231:2
+Permite convergir realidades alternativas para mudar o próprio mundo por meio da Magia das Sombras. X, de 1 a 10, mede essa capacidade bruta.
+@@ 231:3
+O Índice de Convergência (IC) mede o poder de manipular sombras: quanto maior, mais forte. É representado por Índice de Convergência (X) e determina o uso de Poderes e Rituais de Congruência.
+@@ 231:4
+Habilidades de Congruência
+@@ 231:5
+**Poderes de Congruência** torcem sombras para afetar as forças que as criaram.
+@@ 231:6
+**Rituais de Congruência** são semelhantes, mas exigem mais preparação e foco. Nenhum deles consome Magicka.
+@@ 231:7
+A Magia das Sombras depende da característica regente definida pelo ritual de iniciação. Com Inteligência, o mago deduz a realidade desejada com tamanha precisão que as sombras obedecem; com Percepção, enxerga as fissuras do universo e retira delas as alternativas desejadas; com Presença, convence as sombras a servi-lo.
+@@ 231:8
+Usar Habilidades de Congruência
+@@ 231:9
+Ao usar um Poder ou Ritual, o mago reserva parte de seu poder bruto para essa habilidade.
+@@ 231:10
+Escolha quantos pontos inteiros positivos de IC comprometerá e teste a característica regente do ritual, aplicando os modificadores do poder ou ritual.
+@@ 231:11
+Para cada ponto de IC escolhido abaixo de seu máximo, ganhe +10 no teste; para cada ponto acima, sofra -10.
+@@ 231:12
+Se usar menos IC que o máximo, o sucesso ativa a habilidade; a falha a impede
+@@ 231:13
+e causa Desarmonia Menor. Se usar mais que o máximo, o sucesso ativa a habilidade mas causa Desarmonia Menor; a falha a impede e causa Desarmonia Maior.
+@@ 231:14
+Sucesso Crítico evita qualquer desarmonia, independentemente do IC usado. Falha Crítica causa Desarmonia Maior.
+@@ 231:15
+Usar a habilidade apenas com pensamento impõe -20 ao teste de Congruência. Usar só uma mão impõe -10. Sem gestos das mãos, o teste sofre -20.
+@@ 231:16
+Poderes de Congruência
+@@ 231:17
+Só podem ser usados depois de aprendidos. Quem tem IC de pelo menos 1 pode aprendê-los pelo XP indicado.
+@@ 231:18
+São magia, mas não feitiços para fins de outros efeitos, inclusive traços e talentos. Sua ativação segue regras especiais semelhantes à conjuração em combate:
+@@ 231:19
+O teste de ativação também é o teste de ataque; compare seus graus de sucesso com os do defensor.
+@@ 231:20
+O Mestre pode aplicar modificadores circunstanciais adequados.
+@@ 231:21
+Poderes de Congruência **não** ganham nem usam Vantagens.
+@@ 231:22
+Não podem ser aparados nem contra-atacados, apenas bloqueados ou evitados.
+@@ 231:23
+Não se beneficiam de habilidades que gastam Pontos de Vigor.
+@@ 231:24
+Cada poder tem uma dificuldade básica somada ao modificador por IC comprometido. Às vezes ela depende também da duração escolhida.
+@@ 231:25
+Ativar exige a ação indicada e as duas mãos livres. Cada mão ocupada impõe -20 ao teste da característica regente. Talentos que reduzem essa exigência na conjuração também valem aqui.
+@@ 232:1
+**Passo Sombrio** *O personagem entra nas sombras e usa suas correntes para viajar mais rápido.* **Custo:** 100 XP **Dificuldade:** +0 **Efeito (Ação Secundária):** desaparece e reaparece num ponto visível a até IC × 5 metros da posição inicial.
+@@ 232:2
+**Pressentimento** *A ligação com as sombras revela perigos iminentes.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito (Ação Secundária):** o próximo ataque bem-sucedido contra o personagem perde tantos graus de sucesso quanto o IC comprometido. Se cair a 0 ou menos, o ataque falha. Dura até o próximo Descanso Longo.
+@@ 232:3
+**Desaparecer** *O personagem se esconde nas sombras.* **Custo:** 50 XP **Dificuldade:** +10 **Efeito (Ação Secundária):** fica Invisível por IC rodadas; o efeito termina se atacar, conjurar ou ativar outro poder.
+@@ 232:4
+**Imagem Espelhada** *As sombras mostram várias imagens do personagem.* **Custo:** 100 XP **Dificuldade:** +10 − (10 × X) **Efeito (Ação Primária):** cria uma cópia ilusória que surge de seu corpo e dura X minutos. Controla-a com Ação Livre; ela se move normalmente, mas não pode afastar-se mais de IC quilômetros, atacar nem interagir fisicamente. Para distinguir original e cópia ao vê-los juntos pela primeira vez, outros testam Percepção com -5 por ponto de IC. O personagem vê, ouve e fala por meio da cópia.
+@@ 232:5
+**Armadura Sombria** *As inúmeras possibilidades das sombras dificultam golpes decisivos.* **Custo:** 75 XP **Dificuldade:** -10 − (5 × X) **Efeito (Ação Secundária):** escolha duração X em rodadas. Ataques contra o personagem sofrem -5 × IC durante esse período.
+@@ 232:6
+**Dreno Sombrio** *A translocação suga a essência do alvo.* **Custo:** 75 XP **Dificuldade:** +0 − (5 × X) **Efeito (Ação Primária, Ataque):** escolha alcance X. Um alvo a até X × 5 m sofre imediatamente 2 × IC de dano de Sombra; o personagem se cura na mesma quantidade.
+@@ 232:7
+**Fusão Sombria** *O personagem se une a partes de si de outra realidade.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito (Ação Primária):** aumenta uma característica escolhida em 5 × IC por 1 rodada.
+@@ 232:8
+**Visão Sombria** *Os olhos se abrem aos segredos das sombras.* **Custo:** 50 XP **Dificuldade:** +20 − (5 × X) **Efeito (Ação Secundária):** escolha X minutos de duração. Enxerga através de sombras e objetos sólidos e ganha Sentidos Sobrenaturais (Vida, 10 × IC) até o fim.
+@@ 233:1
+**Arma Sombria** *Molda sombras numa arma terrível.* **Custo:** 100 XP **Dificuldade:** -10 − (5 × X) **Efeito (Ação Secundária):** escolha duração X e tipo de arma. Invoque-a com material penumbral descrito abaixo. Se sair de seu alcance, desaparece; pode dispensá-la à vontade. Dura X minutos ou até a morte do invocador. Sempre conta como parte de seu Estilo de Combate.
+@@ 233:2
+Material penumbral concede +3 de bônus de material. Ao resolver Cortante, Fendente ou Esmagamento, use o IC do poder no lugar do bônus de Força. O dano extra dessas qualidades e do material é dano de Sombra.
+@@ 233:3
+**Invocar Horror Sombrio** *Traz à tona uma criatura nascida das forças que moldam as sombras.* **Custo:** 75 XP **Dificuldade:** +0 **Efeito (Ação Primária):** um Horror Sombrio (p. 238) surge a até 5 m com o traço Invocado. Obedece enquanto estiver neste plano. Dura 1 minuto ou até a morte do invocador.
+@@ 233:4
+O Horror testa Vontade contra o conjurador. Se este vencer, ele ganha Vinculado; se o Horror vencer, não fica vinculado. O conjurador recebe +5 × IC no teste resistido. Mantê-lo sob controle impõe Bloqueio Mental (3).
+@@ 233:5
+Alternativamente, o personagem pode soltá-lo sem vínculo; então ele desobedece e é hostil a todos.
+@@ 233:6
+**Torcer a Fortuna** *As sombras sabotam sutilmente cada ação do alvo.* **Custo:** 50 XP **Dificuldade:** +10 **Efeito (Ação Secundária):** escolha um alvo a até 20 × IC metros. Se ele perder o teste resistido, sofre azar por IC rodadas, tropeçando e cometendo erros. O Mestre define os efeitos exatos.
+@@ 233:7
+Rituais de Congruência
+@@ 233:8
+Só podem ser usados depois de aprendidos. Quem tem IC de pelo menos 1 pode aprendê-los com XP. Embora mágicos, não contam como rituais para outros efeitos.
+@@ 233:9
+Cada ritual tem dificuldade básica, aplicada além do modificador pelo IC comprometido.
+@@ 233:10
+**Vincular Arma Sombria (30 minutos)** *Transforma uma arma física num instrumento sombrio ligado à sombra de alguém.* **Custo:** 75 XP **Dificuldade:** -30 **Efeito:** escolha uma arma física, não invocada, e o próprio personagem ou uma criatura voluntária. A arma mergulha na sombra do alvo e deixa de existir fisicamente. Ele pode invocá-la ou dispensá-la à vontade como Ação Livre. Ao ser invocada, mantém perfil, modificações e encantamentos; o dano das qualidades e do bônus de material vira dano de Sombra. Cada personagem só pode manter uma arma vinculada assim; uma nova substitui e destrói a anterior.
+@@ 234:1
+**Precognição (30 minutos)** *Vê reflexos do futuro nas forças que moldam as sombras.* **Custo:** 50 XP **Dificuldade:** +0 **Efeito:** visão de seu futuro por 2 × IC segundos, alcançando até IC dias à frente. IC maior dá mais controle sobre o foco, a critério do Mestre.
+@@ 234:2
+**Portão Sombrio (1 hora)** *Prende as sombras para proteger algo de olhares e ladrões.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito:** cria um portão impenetrável numa porta, baú, recipiente ou passagem. Dura para sempre; só uma Chave Sombria ou seu criador, com Ação Livre, pode abri-lo. Não se compromete IC neste ritual.
+@@ 234:3
+A Chave Sombria é relíquia arcana raríssima e inestimável que atravessa esses portões e pode ter outros usos esotéricos, pois destranca possibilidades nas sombras.
+@@ 234:4
+**Duplo Sombrio (8 horas)** *Arranca uma versão alternativa de alguém de outra realidade; ela raramente aprecia isso.* **Custo:** 300 XP **Dificuldade:** -30, com -20 adicional se o alvo for outro personagem. **Efeito:** o alvo deve participar do ritual; o mago pode escolher a si mesmo. Uma versão alternativa surge sem pertences ou equipamento. Quanto maior o IC, mais semelhante à versão local. O Mestre define sua natureza e controla suas ações, salvo se for duplicata quase exata de um personagem jogador e permitir que o jogador controle ambos.
+@@ 234:5
+O duplo chega como sombra negra, embora física, e adquire cor e detalhes ao longo de 1 hora. Ao encontrar outra versão de si, o personagem testa Medo com +20 e -5 adicional por IC acima de 4:
+@@ 234:6
+quanto mais exata a cópia, mais traumática. O criador que duplica a si próprio dispensa o teste. Se morrer, o duplo retorna ao mundo original no estado em que foi retirado.
+@@ 234:7
+**Portal Sombrio (10 horas)** *Abre caminho instantâneo por sombras até lugares distantes.* **Custo:** 75 XP **Dificuldade:** -20, mais -20 se o destino for outro plano ou dimensão. **Efeito:** cria a até 5 m um portal para um lugar já visitado e claramente imaginado.
+@@ 234:8
+Quando alguém o atravessa pela primeira vez, o criador testa Inteligência com dificuldade definida pelo Mestre conforme distância, tempo desde a visita, estado mental e outras circunstâncias. Se vencer, todos chegam ao destino desejado; se falhar, o Mestre escolhe outro. O teste recebe +5 por IC.
+@@ 234:9
+Cada viajante testa Vontade -20 ou sofre Desarmonia Menor ao sair, somando seus graus de falha à tabela. O portal dura 5 minutos ou até o criador fechá-lo instantaneamente à vontade.
+@@ 234:10
+**Perscrutar Sombras (5 minutos)** *Observa através das sombras eventos em outro lugar.* **Custo:** 50 XP **Dificuldade:** -10 **Efeito:** visão do presente por 3 × IC segundos. IC maior melhora controle e detalhes. Para Portal Sombrio, o local visto conta como visitado.
+@@ 235:1
+**Caminhada Sombria (10 minutos)** *Atravessa sombras rumo a uma realidade alternativa.* **Custo:** 100 XP **Dificuldade:** -20, com -20 adicional para enviar outra pessoa. **Efeito:** o alvo é o foco do ritual; seu corpo desaparece daqui e surge em outro mundo. Entre infinitas realidades quase indistinguíveis, é difícil escolher uma. O mago pode descrever o destino pretendido; IC maior permite maior precisão.
+@@ 235:2
+Se falhar por graus de falha iguais ou inferiores ao bônus de Vontade, o ritual ainda ocorre: o Mestre reduz o IC efetivo em 1 por grau e determina o resultado, sem revelar o erro ao personagem. Falha maior impede o efeito.
+@@ 235:3
+Para retornar, é preciso usar o ritual de novo; IC 4 basta para voltar ao mundo de origem, devido à ligação com ele.
+@@ 235:4
+Se o alvo não for o conjurador, deve estar disposto ou indefeso.
+@@ 235:5
+Talentos
+@@ 235:6
+Talentos de Magia das Sombras aprimoram a manipulação das sombras.
+@@ 235:7
+Congruência Sublime
+@@ 235:8
+*A conexão com as sombras melhora.* **Variável (característica regente do avanço de elite)** Aumenta em 1 o valor de Índice de Convergência (X). Pode comprar várias vezes: começa em Novato e sobe um grau a cada compra, até Mestre. Mesmo em Mestre, pode continuar comprando até IC 10.
+@@ 235:9
+Sentido Sombrio
+@@ 235:10
+*O personagem aprende a perceber quando alguém manipula sombras.* **Profissional (Percepção)** Teste Observar para detectar Poderes ou Rituais de Congruência usados a até X quilômetros, sendo X seu IC. Os graus de sucesso indicam a precisão da localização e a compreensão do poder usado.
+@@ 235:11
+Salvaguardas Harmônicas
+@@ 235:12
+*O personagem limita seu poder para proteger-se da Desarmonia.* **Adepto (característica regente do avanço de elite)** Se comprometer até metade do IC máximo, arredondada para cima, não pode provocar Desarmonia.
+@@ 236:15
+Desarmonias Menores
+@@ 237:14
+Desarmonias Maiores
+@@ 238:33
+Horror Sombrio
+@@ 238:34
+*Seres dos espaços entre realidades, nascidos da interação entre Luz e Escuridão. Suas formas sombrias lembram abominações sobrenaturais de quatro patas.* **Sombra, Fera; Maior**
+@@ 238:35
+Armas e Armadura
+@@ 238:36
+**Tentáculos Penumbrais:** 1d10; Esmagamento ou Cortante, Explorar Fraqueza, Laço, Mágica; Alcance 3 m.
+@@ 238:37
+**Tentáculos Agarradores:** —; Enredante, Mágica; Alcance 3 m.
+@@ 238:38
+**Resistência Natural (3)**
+@@ 238:39
+Habilidades Especiais
+@@ 238:40
+**Constrição (1 PVg):** se o inimigo estiver Agarrado, faz com que perca 2 Pontos de Vigor.
+@@ 238:41
+**Conjurador Sombrio (1 PA):** ativa um Poder de Congruência listado com a ação Conjurar Magia; usa Vontade como característica regente.
+@@ 238:42
+Traços
+@@ 238:43
+**Índice de Convergência (5)**
+@@ 238:44
+**Criatura da Escuridão:** nunca causa Desarmonia, não possui Magicka e é imune a Magia das Sombras usada contra ela.
+@@ 238:45
+**Visão no Escuro**
+@@ 238:46
+**Aterrorizante:** no início do encontro, todos testam Pânico +20.
+@@ 238:47
+**Imunidade (Doença, Veneno, Pânico, Horror, Efeitos de Ilusão, Armas Normais)**
+@@ 238:48
+**Quadrúpede:** move-se até o dobro de sua Velocidade em Disparada e o triplo ao usar Corrida com Vigor.
+@@ 238:49
+**Sentido Sombrio:** testa Observar para detectar usuários de Magia das Sombras a até 5 km.
+@@ 238:50
+**Marcado pelo Sol (2):** perde 1 Ponto de Vigor por hora sob luz solar normal; céu nublado reduz essa perda à metade. Precisa passar 1 hora no escuro para remover Fadiga ou recuperar o Vigor perdido assim.
+@@ 238:51
+**Implacável:** alvos não podem Desengajar enquanto estiverem a seu alcance.
+@@ 238:52
+Poderes de Congruência
+@@ 238:53
+**Passo Sombrio**
+@@ 238:54
+**Armadura Sombria**
+@@ 238:55
+**Dreno Sombrio**
+@@ 238:56
+**Visão Sombria**
+@@ 238:57
+**Arma Sombria**
+@@ 238:58
+Encontrar Horrores Sombrios
+@@ 238:59
+Feras sobrenaturais dos espaços entre realidades, são sombras feitas carne: agressivas e astutas à sua maneira. Não pertencem a Mundus nem a Aurbis e trazem malícia fria ao mundo. Cada uma mistura traços monstruosos numa forma sombria quase incorpórea. Qualquer que seja sua aparência, são abominações capazes de matar magos das sombras experientes.
+@@ 238:60
+Não surgem naturalmente em Tamriel. O Mestre deve considerar sua pertinência à campanha; sem ligação com a Magia das Sombras, talvez não devam aparecer. Só entram em Mundus invocados por um mago das sombras ou por acidente causado por ele. São fortes e exigem grupos experientes e bem equipados.
+@@ 238:61
+Espólio
+@@ 238:62
+Ao ser derrotado, o Horror volta ao reino entre realidades e deixa resíduo negro e viscoso. Com um frasco e teste de Alquimia +0, pode-se colher uma dose de Resíduo Sombrio, ingrediente extremamente raro de Misticismo e Ilusão. A falha o contamina e inutiliza.
+@@ 239:33
+Fragmento de Umbra’Keth
+@@ 239:34
+*Umbra’Keth, a Sombra do Conflito, nasceu da Guerra de Bend’r-mahk. Um herói desconhecido o destruiu, mas cada fragmento reteve parte de seu poder. Agora percorrem os espaços entre realidades, passado e futuro, caçando quem atrai sua atenção.* **Sombra; Extremo**
+@@ 239:35
+Armas e Armadura
+@@ 239:36
+**Tentáculos Penumbrais:** 2d6; Esmagamento ou Cortante, Explorar Fraqueza, Laço, Mágica, Comprovada; Alcance 3 m.
+@@ 239:37
+**Tentáculos Agarradores:** —; Enredante, Mágica; Alcance 3 m.
+@@ 239:38
+**Garras Penumbrais:** 2d8; Fendente, Concussiva, Gancho, Quebra-Escudos, Mágica, Comprovada; Alcance 2 m.
+@@ 239:39
+**Resistência Natural (8)**
+@@ 239:40
+Habilidades Especiais
+@@ 239:41
+**Sombras do Além (1 PA + 1 PVg):** uma nuvem negra cobre um raio de 50 m. Luz natural se apaga e a visão de todos na área cai para 2 m. Criaturas Marcadas pelo Sol não sofrem seu efeito enquanto ali estiverem.
+@@ 239:42
+**Mestre das Sombras (1 PA):** usa qualquer Poder de Congruência com a ação Conjurar Magia; conhece todos eles.
+@@ 239:43
+Traços
+@@ 239:44
+**Cacofonia de Mundos:** Magia das Sombras usada a até 100 m sofre -10; some +10 às rolagens de Desarmonia.
+@@ 239:45
+**Índice de Convergência (8)**
+@@ 239:46
+**Criatura da Escuridão:** nunca causa Desarmonia, não possui Magicka e é imune a Magia das Sombras usada contra ela.
+@@ 239:47
+**Medo das Sombras:** ao vê-lo pela primeira vez, teste Horror +10; em encontros seguintes, Pânico +10.
+@@ 239:48
+**Imunidade (Doença, Veneno, Pânico, Horror, Efeitos de Ilusão, Armas Normais)**
+@@ 239:49
+**Resistente à Magia:** repete testes de resistência a magia em que falhar.
+@@ 239:50
+**Crânio Grosso:** imune a Atordoamento e Desorientação.
+@@ 239:51
+**Resistência (Todo Dano, 2)**
+@@ 239:52
+**Sentido Sombrio:** testa Observar para detectar usuários de Magia das Sombras a até 5 km.
+@@ 239:53
+**Refletir Feitiço (2):** ao ser afetado por feitiço, role 1d10. Com 2 ou menos, fica imune e o feitiço afeta o conjurador.
+@@ 239:54
+**Marcado pelo Sol (3):** perde 1 Ponto de Vigor por hora sob luz solar normal; céu nublado reduz essa perda à metade. Precisa de 1 hora no escuro para remover Fadiga ou recuperar o Vigor perdido assim.
+@@ 239:55
+Poderes de Congruência
+@@ 239:56
+Conhece todos os Poderes de Congruência.
+@@ 240:1
+Encontrar um Fragmento de Umbra’Keth
+@@ 240:2
+Umbra’Keth foi um horror sobrenatural gerado em Aurbis pelo sofrimento coletivo da Guerra de Bend’r-mahk, na Terceira Era. Era alto, bípede, tentacular e tinha tromba semelhante à de um mamute. Chamava-se Sombra do Conflito. Um herói lembrado como Alma do Conflito o derrotou com os lendários Dentes Estelares. Seus objetivos permanecem desconhecidos, mas sua influência cobriu regiões de Martelo Caído, Orlacéu e Alta Rocha.
+@@ 240:3
+Destruído, dividiu-se em Fragmentos que retêm parte do imenso poder original. Eles assombram os reinos entre realidades e caçam magos das sombras poderosos. Só dragões são mais letais neste sistema. O Mestre deve usá-los com cautela: cabem quando uma Desarmonia Maior adequada ocorrer ou como adversário final da campanha, pois podem dizimar aventureiros poderosos.
+@@ 240:4
+Espólio
+@@ 240:5
+Ao ser derrotado, o Fragmento volta ao reino entre realidades e deixa resíduo negro viscoso. Com um frasco e teste de Alquimia +0, pode-se colher o resíduo e formar um Fio do Conflito, ingrediente lendário de Misticismo e Ilusão. A falha o contamina e inutiliza.
+@@ 241:1
+Apêndice
+@@ 242:1
+Referência para Criar Feitiços
+@@ 242:2
+Estas referências ajudam jogadores a criar feitiços próprios. Veja Feitiços Não Convencionais (p. 145) para mais detalhes.
+@@ 242:3
+Atributos de Feitiços
+@@ 242:4
+Muitos feitiços trazem atributos no perfil que alteram ou esclarecem suas regras. Eles valem para todos os tipos de feitiço e são reunidos aqui por conveniência:
+@@ 242:5
+**Ataque:** usar o efeito conta para o limite de ataques por rodada e exige Ação Primária de Conjurar Magia.
+@@ 242:6
+**Instantâneo:** pode ser conjurado com Ação Secundária no próprio turno ou como Reação fora dele.
+@@ 242:7
+**Poção:** permite criar uma poção com este efeito.
+@@ 242:8
+**Toxina:** permite criar uma toxina com este efeito.
+@@ 242:9
+**Manutenção:** quando termina, o conjurador pode, como Ação Livre, renovar o efeito e a duração pagando o custo original, desde que os requisitos como alcance ainda sejam cumpridos. Repita testes e rolagens exigidos, exceto o teste de conjuração, nos alvos originais. Sem duração indicada, só pode manter se não conjurou outro feitiço desde então. Se tiver Ataque, a manutenção conta para o limite de ataques por rodada.
+@@ 242:10
+**Sobrecarga:** se não restringir o feitiço, o conjurador ganha o efeito adicional indicado.
+@@ 242:11
+**Reforço:** por padrão, não concede efeito adicional. Com os talentos Guarda do Mago e Defensor Arcano, o personagem recebe bônus no efeito se não restringir o feitiço.
+@@ 242:12
+**À distância (alcance):** afeta alvo dentro do alcance indicado.
+@@ 242:13
+**Corpo a corpo (alcance):** conta como feitiço corpo a corpo no alcance indicado e não provoca Ataques de Oportunidade.
+@@ 242:14
+**Direto:** tem um ou mais alvos; não pode causar dano nem ser defendido por meios comuns.
+@@ 242:15
+**Área (alcance, forma):** conta como efeito à distância em área da forma e raio indicados.
+@@ 242:16
+**Bloqueio Mental (X):** reduz o máximo de PA do conjurador em X, até zero.
+@@ 242:17
+**[Variação]:** cada item indicado corresponde a uma versão distinta, que deve ser aprendida separadamente.
+@@ 242:18
+Formas de Feitiço
+@@ 242:19
+Uma {Forma} determina a “geometria” do feitiço. Alguns cobrem grandes áreas, como a Bola de Fogo; outros afetam apenas o conjurador, como Pessoal. Em geral, há custo básico e um parâmetro Z para o tamanho. **Muitas formas também concedem atributos ao feitiço final.**
+@@ 242:20
+Pessoal
+@@ 242:21
+**Poção; custo:** 1. Afeta o conjurador.
+@@ 242:22
+Toque
+@@ 242:23
+**À distância (1 m); custo:** 1. Afeta um alvo a até 1 m.
+@@ 242:24
+Projétil
+@@ 242:25
+**À distância (100 m); custo:** 2. Afeta um alvo a até 100 m.
+@@ 243:1
+Alvo
+@@ 243:2
+**Direto; custo:** 4. Afeta um alvo a até 50 m. Se alterar sua mente ou o prejudicar, vira Ataque Direto.
+@@ 243:3
+Bola
+@@ 243:4
+**À distância, área (1 + Z m, esfera); custo:** 5 + Z. Afeta todos num raio de 1 + Z m de um ponto a até 100 m.
+@@ 243:5
+Feixe
+@@ 243:6
+**À distância, área (10 + 10 × Z m, feixe); custo:** 5 + Z. Afeta todos numa linha de 1 m de largura e 10 + 10 × Z m de comprimento, numa direção escolhida.
+@@ 243:7
+Corrente
+@@ 243:8
+**À distância (50 m); custo:** 5 + Z. Afeta um alvo a até 50 m e até Z alvos adicionais escolhidos, cada um a até 10 m do anterior.
+@@ 243:9
+Manto
+@@ 243:10
+**Manutenção; custo:** 4. Ao fim de cada turno do conjurador, afeta todos a até 1 m. A critério do Mestre, ignora o atributo Ataque.
+@@ 243:11
+Cone
+@@ 243:12
+**Área (3 + Z m, cone); custo:** 5 + Z. Afeta todos num cone de comprimento e largura iguais a 3 + Z m.
+@@ 243:13
+Pulso
+@@ 243:14
+**Área (1 + Z m, esfera); custo:** 4 + Z. Afeta todos num raio de 1 + Z m do conjurador.
+@@ 243:15
+Runa
+@@ 243:16
+**Custo:** 5 + Z. Cria uma runa de 1 m² numa superfície a até 1 m. Após 1 rodada, torna-se quase invisível (-20 para percebê-la pela visão). O conjurador escolhe uma ou mais condições de detonação; a runa persiste indefinidamente.
+@@ 243:17
+**Proximidade:** alguém se aproxima à distância definida.
+@@ 243:18
+**Tempo:** passa o período definido.
+@@ 243:19
+**Manual:** o conjurador a detona de qualquer distância com Conjurar Magia.
+@@ 243:20
+Ao detonar, afeta todos num raio de 1 + Z m. Conta como ataque em área e pode ser evitado se o alvo souber da runa. A critério do Mestre, ignora Ataque.
+@@ 243:21
+Tempestade
+@@ 243:22
+**Manutenção, área (1 + 3 × Z m, esfera), perde Sobrecarga; custo:** 5 + Z. Afeta todos num raio de 1 + 3 × Z m de um ponto a até 100 m. A zona persiste por 1 rodada e afeta quem a atravessar ou terminar o turno nela. A manutenção renova efeito e duração, sem mover a zona.
+@@ 243:23
+Muralha
+@@ 243:24
+**Manutenção, área (X, muralha); custo:** 5 + Z. Cria a até 100 m uma muralha de 1 m de largura e X = 1 + 2 × Z m de comprimento, na orientação escolhida. Afeta quem estiver nela. A zona persiste por 1 rodada e afeta quem entrar ou terminar o turno nela. A manutenção renova efeito e duração, sem mover a muralha.
+@@ 244:5
+Efeitos de Feitiço
+@@ 244:6
+As páginas seguintes listam os efeitos disponíveis. Um {Efeito} é o conteúdo mecânico do feitiço. Em geral, custa um multiplicador fixo vezes o nível escolhido (NF). **Muitos efeitos concedem atributos ao feitiço final.**
+@@ 244:7
+**Salvo indicação contrária, efeitos de feitiço não se acumulam consigo mesmos** (duas Fortificações, por exemplo).
+@@ 244:8
+Em feitiços de várias partes, resolva todas simultaneamente; nenhuma se beneficia das demais.
+@@ 244:9
+**Efeitos de Alteração**
+@@ 244:10
+Armadura Elemental
+@@ 244:11
+O alvo ganha NF de RA do [tipo] escolhido por 1 minuto.
+@@ 244:12
+Armadura Mágica
+@@ 244:13
+O alvo ganha NF de RA mágica por 1 minuto.
+@@ 244:14
+Armadura
+@@ 244:15
+O alvo ganha NF de RA por 1 minuto.
+@@ 244:16
+O alvo testa Força com 30 − 10 × NF ou aumenta seu nível de Carga em 1 por 1 rodada.
+@@ 244:17
+Fardo
+@@ 244:18
+Pode acumular-se; mantenha cada instância separadamente. O alvo reduz a Carga em 1 grau por 1 rodada e trata a armadura como uma classe de peso mais leve, mesmo sem treinamento para usá-la.
+@@ 244:19
+Pluma
+@@ 244:20
+normalmente não poderia usá-la.
+@@ 244:21
+*Nota: este efeito sempre conta como nível 3.* O alvo ganha uma barreira mágica com NF PV por 1 rodada, que absorve dano físico antes do alvo.
+@@ 244:22
+Escudo
+@@ 244:23
+Esses PV pertencem à barreira. Se restarem PV ao fim, a manutenção é gratuita e restaura todos; se acabar, não pode mantê-la e é preciso conjurar de novo. O alvo ganha uma barreira com NF PV por 1 rodada que absorve dano mágico.
+@@ 244:24
+Escudo Mágico
+@@ 244:25
+Os PV pertencem à barreira. Se restarem ao fim, a manutenção é gratuita e restaura todos; se acabarem, é preciso conjurar novamente.
+@@ 244:26
+[Fogo, Gelo, Choque, Veneno], Manutenção, Poção, Reforço,
+@@ 244:27
+4 × NF
+@@ 244:28
+Instantâneo, Manutenção, Poção, Reforço,
+@@ 244:29
+6 × NF
+@@ 244:30
+Instantâneo, Manutenção, Poção, Reforço,
+@@ 244:31
+5 × NF
+@@ 244:32
+Instantâneo
+@@ 244:33
+Manutenção, Toxina
+@@ 244:34
+3 × NF
+@@ 244:35
+Manutenção, Poção, Instantâneo
+@@ 244:36
+Reforço, Manutenção, Poção,
+@@ 244:37
+2 × NF
+@@ 244:38
+Instantâneo
+@@ 244:39
+Reforço, Manutenção, Poção,
+@@ 244:40
+2 × NF
+@@ 244:41
+Instantâneo
+@@ 245:5
+Salto
+@@ 245:6
+salta NF metros mais alto ou longe.
+@@ 245:7
+Levitação
+@@ 245:8
+O alvo ganha Voador (3 × NF) por 1 minuto.
+@@ 245:9
+pode ser conjurado como Reação a uma queda.
+@@ 245:10
+Respirar na Água
+@@ 245:11
+Respira água como ar por NF minutos.
+@@ 245:12
+Poção, Manutenção, Instantâneo
+@@ 245:13
+1 × NF
+@@ 245:14
+Andar na Água
+@@ 245:15
+Anda sobre água como terra por NF minutos.
+@@ 245:16
+Poção, Manutenção, Instantâneo
+@@ 245:17
+1 × NF
+@@ 245:18
+O alvo ganha barreira mágica de NF PV por 1 rodada, que absorve dano de [tipo] antes do alvo.
+@@ 245:19
+Escudo de [Tipo]
+@@ 245:20
+Os PV pertencem à barreira. Se restarem ao fim, a manutenção é gratuita e restaura todos; se acabarem, conjure novamente. Na próxima vez que saltar em 1 minuto, o alvo pode
+@@ 245:21
+A porta ou recipiente se tranca. Vencê-la
+@@ 245:22
+Trancar
+@@ 245:23
+exige teste estendido de Subterfúgio com limiar de 2 × NF. Porta ou recipiente a até 1 m se destranca se seu
+@@ 245:24
+Abrir
+@@ 245:25
+limiar para abrir for 2 × NF ou menor. Remove NF graus de Danificado (X) de
+@@ 245:26
+Reparar
+@@ 245:27
+armadura, escudo ou arma. Na próxima queda em 1 minuto, o alvo ignora
+@@ 245:28
+Queda Lenta
+@@ 245:29
+os primeiros 2 × NF m ao calcular dano. Pode
+@@ 245:30
+Pode ser conjurado como Reação a um ataque no lugar da defesa normal, sem provocar Ataques de Oportunidade.
+@@ 245:31
+Proteção
+@@ 245:32
+Cria proteção mágica equivalente a escudo com [5 + NF] RB física e mágica. Bloqueio Poderoso é incompatível.
+@@ 245:33
+Reforço, [Fogo, Gelo, Choque, Veneno],
+@@ 245:34
+1 × NF
+@@ 245:35
+Manutenção, Poção, Instantâneo
+@@ 245:36
+Poção, Instantâneo
+@@ 245:37
+NF
+@@ 245:38
+Manutenção, Poção
+@@ 245:39
+6 × NF
+@@ 245:40
+Instantâneo
+@@ 245:41
+3 × NF
+@@ 245:42
+Instantâneo
+@@ 245:43
+3 × NF
+@@ 245:44
+Manutenção, Instantâneo
+@@ 245:45
+3 × NF
+@@ 245:46
+Manutenção, Poção, Instantâneo
+@@ 245:47
+1 × NF
+@@ 245:48
+Instantâneo, Reforço
+@@ 245:49
+2 × NF
+@@ 246:5
+**Efeitos de Conjuração**
+@@ 246:6
+Em feitiços não convencionais, cada instância do efeito invoca apenas uma criatura ou objeto, independentemente da forma. Uma Bola de Invocar Scamp, por exemplo, invoca só um scamp, salvo se contiver o efeito duas vezes ou mais.
+@@ 246:7
+A criatura surge no ponto definido pela forma do feitiço:
+@@ 246:8
+Qualquer forma em área: em qualquer ponto da área.
+@@ 246:9
+Manto/Pessoal: a até 5 m do conjurador.
+@@ 246:10
+Alvo/Projétil/Toque: a até 5 m do alvo ou ponto atingido.
+@@ 246:11
+O objeto invocado aparece no personagem definido pela forma:
+@@ 246:12
+Forma em área: num alvo escolhido na área.
+@@ 246:13
+Manto/Pessoal: no conjurador.
+@@ 246:14
+Alvo/Projétil/Toque: no alvo da forma.
+@@ 246:15
+Invoca uma peça de armadura daédrica Vinculada (ambos os braços, ambas as pernas, corpo ou cabeça), conforme o NF. Escolha os locais ao aprender o feitiço.
+@@ 246:16
+Por 1 minuto, substitui magicamente a armadura do alvo voluntário no local. Conta como uma classe de peso mais leve para penalidades e dispensa treinamento. Tem Vinculada e Invocada. NF 2: Daédrica Parcial Inferior.
+@@ 246:17
+Invocar [Armadura]
+@@ 246:18
+NF 3: Daédrica Completa Inferior. NF 4: Daédrica Parcial. NF 5: Daédrica Completa. NF 6: Daédrica Parcial Superior. NF 7: Daédrica Completa Superior.
+@@ 246:19
+*Notas:*
+@@ 246:20
+*Não pode usar este efeito no nível 1.*
+@@ 246:21
+*Na forma Pessoal, instâncias adicionais custam 4 × NF cada.*
+@@ 246:22
+Invoca arma ou escudo daédrico Vinculado à escolha do conjurador, com perfil definido pelo NF; escolha o tipo ao aprender. NF 2: Primitiva. NF 4: Normal. NF 6: Comprovada.
+@@ 246:23
+Surge nas mãos de um alvo voluntário até o fim do feitiço ou até sair delas. Ele ganha uma arma [Força do
+@@ 246:24
+Invocar [Arma]
+@@ 246:25
+Feitiço] do tipo escolhido, com munição e os traços Vinculada e Invocada, por 1 minuto. Armas de Recarga surgem descarregadas, mas a primeira ação de Recarga vale 1 a mais. Sem Estilo de Combate correspondente, o alvo conta como Treinado (+0).
+@@ 246:26
+*Notas:*
+@@ 246:27
+*Só pode usar nos níveis 2, 4 e 6.*
+@@ 246:28
+Manutenção, Instantâneo
+@@ 246:29
+7 × NF
+@@ 246:30
+Manutenção, Instantâneo
+@@ 246:31
+7 × NF
+@@ 247:5
+O conjurador escolhe um alvo Invocado, que faz
+@@ 247:6
+Romper Vínculo
+@@ 247:7
+teste resistido de Vontade contra ele com 30 − 10 × NF ou volta ao plano de origem. Também é efeito de Misticismo. Invoca um Constructo a até 5 m. Ele testa Vontade contra os graus de sucesso da Conjuração. Se o conjurador vencer, ganha Vinculado por 1 rodada; se o Constructo vencer, age livremente, muitas vezes atacando quem o invocou. Sem vínculo, testa Vontade ao fim de cada rodada para permanecer em Mundus. Mantê-lo impõe Bloqueio Mental [Força do Feitiço]. Se a manutenção cessar enquanto está Vinculado, perde Invocado
+@@ 247:8
+Invocar Constructo
+@@ 247:9
+e volta ao plano de origem.
+@@ 247:10
+Role iniciativa do Constructo, que age no próprio turno. Se restringir o feitiço, seu máximo de PA cai em 1 enquanto Vinculado.
+@@ 247:11
+A cada compra, escolha um perfil da tabela abaixo e anote-o na ficha.
+@@ 247:12
+*Nota:* a Força do Feitiço consta no perfil da criatura. Invoca um daedra a até 5 m. Ele testa Vontade contra os graus de sucesso da Conjuração. Se o conjurador vencer, ganha Vinculado por 1 rodada; se o daedra vencer, age livremente, muitas vezes atacando quem o invocou. Sem vínculo, testa Vontade ao fim de cada rodada para permanecer em Mundus. Mantê-lo impõe Bloqueio Mental [Força do Feitiço]. Se a manutenção cessar enquanto Vinculado, perde Invocado e
+@@ 247:13
+Invocar Daedra
+@@ 247:14
+volta ao plano de origem.
+@@ 247:15
+Role iniciativa do daedra, que age no próprio turno. Se restringir o feitiço, seu máximo de PA cai em 1 enquanto Vinculado.
+@@ 247:16
+A cada compra, escolha um perfil da tabela abaixo e anote-o na ficha.
+@@ 247:17
+*Nota:* a Força do Feitiço consta no perfil da criatura na página seguinte.
+@@ 247:18
+1 × NF
+@@ 247:19
+Manutenção,
+@@ 247:20
+Ver tabela de perfis
+@@ 247:21
+Bloqueio Mental (Força
+@@ 247:22
+Ver tabela
+@@ 247:23
+do Feitiço)
+@@ 247:24
+Manutenção,
+@@ 247:25
+Ver tabela de perfis
+@@ 247:26
+Bloqueio Mental (Força
+@@ 247:27
+Ver tabela
+@@ 247:28
+do Feitiço)
+@@ 248:1
+**Daedra**
+@@ 248:4
+**Força Feit.**
+@@ 248:5
+Rato Daédrico
+@@ 248:6
+Scamp
+@@ 248:7
+Banekin
+@@ 248:8
+Cão Infernal
+@@ 248:9
+Clannfear
+@@ 248:10
+Faminto
+@@ 248:11
+Dremora Churl
+@@ 248:12
+Atronach de Fogo
+@@ 248:13
+Daedra Aranha
+@@ 248:14
+Dremora Caitiff
+@@ 248:15
+Ogrim
+@@ 248:16
+Atronach de Gelo
+@@ 248:17
+Aurorano
+@@ 248:18
+Atronach da Tempestade
+@@ 248:19
+Dremora Kynmarcher
+@@ 248:20
+Crepúsculo Alado
+@@ 248:21
+Aureal (Santo Dourado)
+@@ 248:22
+Mazken (Sedutor Sombrio)
+@@ 248:23
+Lorde Dremora
+@@ 248:24
+Xivilai
+@@ 248:25
+Daedroth
+@@ 248:26
+**Constructo**
+@@ 248:29
+**Força Feit.**
+@@ 248:30
+Atronach de Carne
+@@ 248:31
+Atronach de Carne Enorme
+@@ 248:32
+**Tabelas de Perfis Invocados**
+@@ 248:33
+Para os atributos do daedra ou constructo, veja *Habitantes de Tamriel*.
+@@ 248:34
+**Daedra Invocados**
+@@ 248:35
+**Daedra Invocados**
+@@ 249:5
+Desintegrar Armadura
+@@ 249:6
+A armadura no local atingido ganha Danificado (NF).
+@@ 249:7
+Ataque
+@@ 249:8
+4 × NF
+@@ 249:9
+Desintegrar Arma
+@@ 249:10
+Armas empunhadas pelo alvo ganham Danificado (NF).
+@@ 249:11
+Ataque
+@@ 249:12
+4 × NF
+@@ 249:13
+Fraqueza Elemental
+@@ 249:14
+O alvo ganha Fraqueza ([tipo], NF) por 1 rodada.
+@@ 249:15
+Manutenção
+@@ 249:16
+1 × NF
+@@ 249:17
+Fraqueza à Magia
+@@ 249:18
+O alvo ganha Fraqueza (magia, NF) por 1 rodada.
+@@ 249:19
+Manutenção
+@@ 249:20
+3 × NF
+@@ 249:21
+**Efeitos de Destruição**
+@@ 249:22
+O alvo testa Vontade ou perde 4 × NF PM.
+@@ 249:23
+Drenar Magicka
+@@ 249:24
+Em Toxina, este efeito não tem Manutenção. O alvo testa Resistência com 30 − 10 × NF ou perde 1 Ponto de Vigor. Em Toxina,
+@@ 249:25
+Fadiga
+@@ 249:26
+este efeito não tem Manutenção. O alvo sofre [dado] de dano de fogo.
+@@ 249:27
+Fogo
+@@ 249:28
+*Nota:* o NF define o dado, começando em 1d4 e aumentando um grau por nível: 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de gelo.
+@@ 249:29
+Gelo
+@@ 249:30
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de choque.
+@@ 249:31
+Choque
+@@ 249:32
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de veneno.
+@@ 249:33
+Veneno
+@@ 249:34
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de fogo, que conta como luz solar.
+@@ 249:35
+Luz Solar
+@@ 249:36
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.
+@@ 249:37
+Manutenção, Toxina
+@@ 249:38
+2 × NF
+@@ 249:39
+Toxina, Ataque, Manutenção
+@@ 249:40
+2 × NF
+@@ 249:41
+Sobrecarga (+BVo ao dano),
+@@ 249:42
+2 × NF
+@@ 249:43
+Ataque
+@@ 249:44
+Sobrecarga (+BVo ao dano),
+@@ 249:45
+2 × NF
+@@ 249:46
+Ataque
+@@ 249:47
+Sobrecarga (+BVo ao dano),
+@@ 249:48
+2 × NF
+@@ 249:49
+Ataque
+@@ 249:50
+Sobrecarga (+BVo ao dano),
+@@ 249:51
+2 × NF
+@@ 249:52
+Ataque
+@@ 249:53
+Sobrecarga (+BVo ao dano),
+@@ 249:54
+3 × NF
+@@ 249:55
+Ataque
+@@ 249:56
+[Fogo, Gelo, Choque, Veneno],
+@@ 250:5
+teste de Vontade com o mesmo bônus para superar o efeito.
+@@ 250:6
+Pânico
+@@ 250:7
+O alvo testa Pânico (30 − 10 × NF).
+@@ 250:8
+2 × NF
+@@ 250:9
+Horror
+@@ 250:10
+O alvo testa Horror (30 − 10 × NF).
+@@ 250:11
+Ataque
+@@ 250:12
+8 × NF
+@@ 250:13
+**Efeitos de Ilusão**
+@@ 250:14
+O alvo testa Vontade com 30 − 10 × NF
+@@ 250:15
+Cegueira
+@@ 250:16
+ou fica Cego por 1 rodada. O alvo testa Vontade com 30 − 10 × NF ou fica calmo por 1 minuto.
+@@ 250:17
+Alvo calmo perde a vontade de lutar; não pode
+@@ 250:18
+Acalmar
+@@ 250:19
+atacar voluntariamente, salvo se for atacado primeiro.
+@@ 250:20
+Se sofrer Frenesi, Acalmar termina imediatamente.
+@@ 250:21
+Camaleão
+@@ 250:22
+O alvo ganha Camaleão (-5 × NF) por 1 minuto.
+@@ 250:23
+O alvo fica receptivo; o próximo a tentar
+@@ 250:24
+Encanto
+@@ 250:25
+Persuadir ou Enganar em 1 minuto ganha +5 × NF. Alvo voluntário ganha +5 × NF em testes de Medo
+@@ 250:26
+Coragem
+@@ 250:27
+por 1 minuto. Quem já teme pode repetir o
+@@ 250:28
+O alvo testa Vontade com 30 − 10 × NF ou fica Frenético.
+@@ 250:29
+Frenesi
+@@ 250:30
+Se sofrer Acalmar, Frenesi termina. O alvo fica Invisível por 1 rodada, até atacar ou conjurar.
+@@ 250:31
+Invisibilidade
+@@ 250:32
+*Nota: este efeito sempre conta como nível 5.* Cria luz orbitando o alvo, iluminando
+@@ 250:33
+Luz
+@@ 250:34
+10 × NF metros por 1 minuto.
+@@ 250:35
+Abafar
+@@ 250:36
+O alvo ganha Abafado (-5 × NF) por 1 minuto.
+@@ 250:37
+O alvo enxerga na escuridão até 10 × NF m
+@@ 250:38
+Olho Noturno
+@@ 250:39
+por 1 minuto. O alvo testa Vontade com 30 − 10 × NF
+@@ 250:40
+Paralisar
+@@ 250:41
+ou fica Paralisado por 1 rodada. O alvo ganha NF graus de sucesso adicionais em
+@@ 250:42
+Santuário
+@@ 250:43
+defesas bem-sucedidas por 1 rodada; em Esquiva bem-sucedida, pode mover-se 1 m extra para evitar ataques em área. O alvo testa Vontade com 30 − 10 × NF
+@@ 250:44
+Silenciar
+@@ 250:45
+ou fica Silenciado por 1 rodada.
+@@ 250:46
+Manutenção, Toxina
+@@ 250:47
+3 × NF
+@@ 250:48
+Toxina
+@@ 250:49
+3 × NF
+@@ 250:50
+Manutenção, Poção,
+@@ 250:51
+3 × NF
+@@ 250:52
+Instantâneo
+@@ 250:53
+Manutenção, Toxina,
+@@ 250:54
+2 × NF
+@@ 250:55
+Instantâneo
+@@ 250:56
+Manutenção, Instantâneo
+@@ 250:57
+2 × NF
+@@ 250:58
+Toxina
+@@ 250:59
+4 × NF
+@@ 250:60
+Manutenção, Poção
+@@ 250:61
+Manutenção, Poção,
+@@ 250:62
+1 × NF
+@@ 250:63
+Instantâneo, Manutenção, Poção,
+@@ 250:64
+3 × NF
+@@ 250:65
+Instantâneo, Manutenção, Poção,
+@@ 250:66
+3 × NF
+@@ 250:67
+Instantâneo
+@@ 250:68
+Manutenção, Toxina
+@@ 250:69
+7 × NF
+@@ 250:70
+Manutenção, Poção,
+@@ 250:71
+7 × NF
+@@ 250:72
+Instantâneo
+@@ 250:73
+Manutenção, Toxina
+@@ 250:74
+3 × NF
+@@ 251:5
+Manutenção, Poção, Instantâneo
+@@ 251:6
+3 × NF
+@@ 251:7
+**Efeitos de Misticismo**
+@@ 251:8
+Escolha uma característica ao comprar. Por 1 rodada, o alvo sofre -5 × NF em seus testes, e
+@@ 251:9
+Absorver
+@@ 251:10
+o conjurador ganha igual bônus nos testes da mesma
+@@ 251:11
+[Característica]
+@@ 251:12
+característica. Refletido, não produz efeito líquido. O alvo sofre [dado] de dano mágico; o conjurador recupera PV iguais à metade do dano após mitigação, arredondada para cima. Refletido, não produz efeito líquido.
+@@ 251:13
+Absorver Vida
+@@ 251:14
+*Nota:* o NF define o dado: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo testa Vontade ou perde [dado] de Magicka, que o conjurador recupera. Refletido, não produz efeito líquido.
+@@ 251:15
+Absorver Magicka
+@@ 251:16
+*Nota:* o NF define o dado: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo consegue ver objetos e efeitos do [tipo]
+@@ 251:17
+Detectar [Tipo]
+@@ 251:18
+até 10 × NF m como contornos tênues, mesmo no escuro, através de objetos ou se estiver cego, por 1 minuto. Remove do alvo efeitos mágicos de nível NF ou menor,
+@@ 251:19
+Dissipar
+@@ 251:20
+sejam poções, feitiços ou encantamentos. Encantamentos constantes voltam após 1d4 rodadas. O alvo ganha Incorpóreo por 1 rodada.
+@@ 251:21
+Forma Etérea
+@@ 251:22
+*Nota: este efeito sempre conta como nível 5.* Deixa uma marca mágica invisível na posição do alvo. Pode manter tantas marcas quanto seu bônus de Inteligência.
+@@ 251:23
+Marcar
+@@ 251:24
+*Nota: este efeito sempre conta como nível 2 e só usa a forma Pessoal.* Transporta imediatamente um alvo voluntário a uma marca feita pelo conjurador. Não permite
+@@ 251:25
+Recordar
+@@ 251:26
+viajar entre planos.
+@@ 251:27
+*Nota: este efeito sempre conta como nível 3.* Quando um feitiço atingir o alvo, após defesas e antes dos efeitos,
+@@ 251:28
+Refletir
+@@ 251:29
+role 1d10. Se sair NF ou menos, aplique o feitiço ao conjurador original. Dura 1 rodada.
+@@ 251:30
+Vincula magicamente a alma de um alvo a até 50 m a uma gema de alma vazia e adequada, escolhida pelo conjurador a até 1 m dele. Só gemas negras guardam almas de humanos, mer e povos-fera.
+@@ 251:31
+Aprisionar Alma
+@@ 251:32
+Se o alvo morrer em 1 minuto, a alma fica presa e a gema ganha energia conforme seu tamanho.
+@@ 251:33
+*Nota: este efeito sempre conta como nível 2.*
+@@ 251:34
+Absorção de Feitiços
+@@ 251:35
+O alvo ganha Absorção de Feitiços (NF) por 1 rodada.
+@@ 251:36
+Manutenção
+@@ 251:37
+8 × NF
+@@ 251:38
+Sobrecarga (+BVo ao dano),
+@@ 251:39
+3 × NF
+@@ 251:40
+Ataque
+@@ 251:41
+3 × NF
+@@ 251:42
+[Vida, Magia, Morto-vivo, outro],
+@@ 251:43
+5 × NF
+@@ 251:44
+Manutenção, Poção, Instantâneo
+@@ 251:45
+Poção
+@@ 251:46
+4 × NF
+@@ 251:47
+Manutenção, Poção
+@@ 251:48
+Poção, Instantâneo
+@@ 251:49
+Poção, Instantâneo
+@@ 251:50
+Manutenção, Poção, Instantâneo
+@@ 251:51
+3 × NF
+@@ 251:52
+Manutenção
+@@ 252:5
+efeito de Conjuração.
+@@ 252:6
+Telecinese
+@@ 252:7
+O alvo ganha Telecinese (NF) por 1 minuto.
+@@ 252:8
+Manutenção, Poção, Instantâneo
+@@ 252:9
+3 × NF
+@@ 252:10
+Telepatia
+@@ 252:11
+O alvo ganha Telepatia (NF) por 1 minuto.
+@@ 252:12
+Manutenção, Poção, Instantâneo
+@@ 252:13
+3 × NF
+@@ 252:18
+O conjurador escolhe um alvo Invocado, que testa Vontade contra ele com 30 − 10 × NF
+@@ 252:19
+Romper Vínculo
+@@ 252:20
+ou retorna ao plano de origem. Também é
+@@ 252:21
+**Efeitos de Necromancia**
+@@ 252:22
+Reanima por 1 minuto um cadáver do tamanho [Força do Feitiço], com seu perfil em vida. Faz teste resistido de Vontade contra o conjurador; se este vencer, ganha Vinculado; caso contrário, age sem vínculo.
+@@ 252:23
+Ressurge com PV, Vigor, PA, Magicka e usos limitados completos.
+@@ 252:24
+Um daedra menor anima o corpo, sem consciência,
+@@ 252:25
+Reanimar
+@@ 252:26
+alma ou lembranças do morto, exceto perícias, talentos, traços e feitiços. Não conserva poderes raciais.
+@@ 252:27
+Ao morrer novamente ou terminar o feitiço, vira cinzas e não pode ser reanimado.
+@@ 252:28
+*Nota:* o NF define o tamanho: Minúsculo, Miúdo, Pequeno, Padrão, Grande, Enorme, Gigantesco.
+@@ 252:29
+Invoca um Fantasma (NF 2) ou Fantasma Antigo (NF 3) em Mundus por 1 rodada. Ambos fazem
+@@ 252:30
+Invocar Fantasma
+@@ 252:31
+teste resistido de Vontade; se o conjurador vencer, o Fantasma fica Vinculado.
+@@ 252:32
+Invoca uma Aparição (NF 4) ou Aparição Sombria (NF 5) em Mundus por 1 rodada. Ambos fazem
+@@ 252:33
+Invocar Aparição
+@@ 252:34
+teste resistido de Vontade; se o conjurador vencer, ela fica Vinculada.
+@@ 252:35
+1 × NF
+@@ 252:36
+Manutenção, Direto, Bloqueio Mental (1)
+@@ 252:37
+5 × NF
+@@ 252:38
+NF 2 = 12
+@@ 252:39
+Manutenção, Bloqueio Mental (1)
+@@ 252:40
+NF 3 = 19
+@@ 252:41
+NF 4 = 18
+@@ 252:42
+Manutenção, Bloqueio Mental (2)
+@@ 252:43
+NF 5 = 22
+@@ 253:5
+Presença]
+@@ 253:6
+Curar
+@@ 253:7
+O alvo recupera 2 × NF PV.
+@@ 253:8
+Poção, Instantâneo
+@@ 253:9
+2 × NF
+@@ 253:10
+Manutenção, Poção, Instantâneo
+@@ 253:11
+Resistência à Magia
+@@ 253:12
+O alvo ganha Resistência (magia, NF) por 1 rodada.
+@@ 253:13
+Manutenção, Poção, Instantâneo
+@@ 253:14
+4 × NF
+@@ 253:15
+**Efeitos de Restauração**
+@@ 253:16
+O alvo remove Doença de nível NF. Nível 2: comum;
+@@ 253:17
+Curar Doença
+@@ 253:18
+nível 4: mágica.
+@@ 253:19
+*Nota: só pode ser nível 2 ou 4.* O alvo deixa de estar Paralisado.
+@@ 253:20
+Curar Paralisia
+@@ 253:21
+*Nota: este efeito sempre conta como nível 2.*
+@@ 253:22
+Fortificar
+@@ 253:23
+O alvo aumenta [característica] em 5 × NF por 1 rodada.
+@@ 253:24
+[Característica]
+@@ 253:25
+O alvo recupera 1 Ponto de Vigor **ou** remove 1 nível de Fadiga.
+@@ 253:26
+Rejuvenescer
+@@ 253:27
+*Nota: este efeito sempre conta como nível 3.* Alvo a até 1 m recupera 2 × NF PM ou o custo de conjuração, o menor.
+@@ 253:28
+Repor Magicka
+@@ 253:29
+*Nota: não pode usar a forma Pessoal.*
+@@ 253:30
+Resistência Elemental
+@@ 253:31
+O alvo ganha Resistência ([tipo], NF) por 1 rodada.
+@@ 253:32
+Estabiliza um alvo moribundo.
+@@ 253:33
+Estabilizar
+@@ 253:34
+*Nota: sempre nível 1.* Um Morto-vivo testa Vontade com 30 − 10 × NF. Se falhar, deve gastar PA, Vigor e outros recursos no próximo turno para fugir
+@@ 253:35
+Repelir Mortos-vivos
+@@ 253:36
+até ficar a pelo menos 40 m. Pode ser conjurado como Reação a um ataque no lugar da defesa, sem Ataques de Oportunidade. Cria proteção mágica com
+@@ 253:37
+Proteção
+@@ 253:38
+[5 + NF] RB física e mágica. Bloqueio Poderoso é incompatível.
+@@ 253:39
+Poção, Instantâneo
+@@ 253:40
+3 × NF
+@@ 253:41
+Poção, Instantâneo
+@@ 253:42
+Manutenção, Poção, [Força, Resistência, Agilidade, Inteligência,
+@@ 253:43
+8 × NF
+@@ 253:44
+Vontade, Percepção,
+@@ 253:45
+Poção, Instantâneo
+@@ 253:46
+Poção, Instantâneo
+@@ 253:47
+3 × NF
+@@ 253:48
+[Fogo, Gelo, Choque, Veneno],
+@@ 253:49
+2 × NF
+@@ 253:50
+Poção, Instantâneo
+@@ 253:51
+Manutenção, Toxina
+@@ 253:52
+3 × NF
+@@ 253:53
+Instantâneo, Reforço
+@@ 253:54
+2 × NF
+@@ 254:1
+Graus dos Dados de Dano Físico
+@@ 254:2
+**1d4 > 1d6 > 1d8 > 1d10 > 1d12 > 2d8 > 2d10 > 2d12**
+@@ 254:3
+Recursos Complementares
+@@ 254:4
+Comunidade UESRPG no Discord
+@@ 254:5
+Recomendamos a jogadores e Mestres a comunidade UESRPG no Discord, que funciona como complemento deste jogo. Veteranos do sistema respondem dúvidas de leitura e jogo nos canais a qualquer hora. Convite: discord.gg/HWZVw2qTE5.
+@@ 254:6
+Subreddit UESRPG
+@@ 254:7
+O subreddit é menos ativo que o Discord, mas serve a quem prefere não usá-lo. Se o convite acima expirar, costuma haver um atualizado lá: www.reddit.com/r/UESRPG/.
+@@ 254:8
+Conteúdo Caseiro
+@@ 254:9
+TutorialTuna, colaborador deste livro, mantém uma ampla coleção de conteúdo caseiro no Google Drive: drive.google.com/drive/folders/1OEyIGpNO5dL7USX7ASp4-Ls195QDge0l.
+@@ 254:10
+Mais criações estão fixadas e são discutidas no canal #homebrew da comunidade no Discord.
+@@ 254:11
+História e Inspiração
+@@ 254:12
+Além dos recursos do sistema, várias comunidades catalogam a história e os materiais de Elder Scrolls.
+@@ 254:13
+**The Unofficial Elder Scrolls Pages (UESP)** é uma wiki respeitada de história e informações dos jogos: UESP.net.
+@@ 254:14
+**The Imperial Library** arquiva livros de dentro e fora dos jogos, inclusive textos não canônicos de fontes oficiais e comunitárias, úteis como inspiração: imperial-library.info.
+@@ 254:15
+**The Elder Scrolls Fandom Wiki** nem sempre verifica fontes e edições com rigor, mas pode inspirar criações de RPG: elderscrolls.fandom.com.

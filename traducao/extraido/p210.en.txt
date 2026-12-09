@@ -1,0 +1,35 @@
+@@ 1 titulo
+Disarm
+
+@@ 2 par
+*Shout defies steel, as you rip the weapon from an opponent’s grasp.* **Difficulty:** +0, -10 for each word beyond the first. ZUN **Zun : Weapon** Character chooses a direction. All characters within a 15m cone in front of the character must make an Agility test or drop any weapons and/or shields they’re holding. H1L **Haal : Hand** Same as Zun, except the character may choose to either double the range or increase the difficulty of the test by -10. V3K **Viik : Defeat** Same as Haal except the character may double the range or increase the difficulty of the test by -10 (they can either quadruple one, or double both) an additional time.
+
+@@ 3 titulo
+Dismay
+
+@@ 4 par
+*And the weak shall fear the Thu’um and flee in terror.* **Attack Difficulty:** -10, -10 for each word beyond the first. F1S **Faas : Fear** Characters within 15 meters must make a Panic +0 test. RU **Ru : Run** Same as Faas, except the character may choose to either double the range or increase the difficulty of the test by -20. M1R **Maar : Terror** Same as Ru, except the character may do both of those things, or one of them twice. Alternatively, they may forfeit the bonus of both Ru and Maar to have the target character make a Horror +0 test instead.
+
+@@ 5 titulo
+Drain Vitality
+
+@@ 6 par
+*Coax both magical and mortal energies from your hapless opponent.* **Attack Difficulty:** -10, -10 for each word beyond the first. G1N **Gaan : Stamina** Target being within twenty five meters lose one Stamina Point, and the character regains one of their spent Stamina Points. L4 **Lah : Magicka** Same as Gaan, except the target also loses up to twenty magicka and the character gains that many. H1S **Haas : Health** Same as Lah, except the target also takes 1d10 Magic damage (unmitigated by armor). The character then heals for the damage dealt.
+
+@@ 7 titulo
+Elemental Fury
+
+@@ 8 par
+*The Thu’um imbues your arms with the speed of wind, allowing for faster weapon strikes.* **Difficulty:** +0, -20 for each word beyond the first. SU **Su : Air** Attempts to defend against the character’s melee attacks for the next five rounds suffer a -10 penalty. GR4 **Grah : Battle** Same as Su, except the character may double the duration or the penalty. DUN **Dun : Grace** Same as Grah, except the character doubles the penalty, and can now perform an additional Attack Action beyond the two normally allowed. If the character can already attack three times per round, they instead gain +1 AP for the duration.
+
+@@ 9 titulo
+Fire Breath
+
+@@ 10 par
+*Inhale air, exhale flame. Behold the Thu’um as inferno.* **Attack Difficulty:** +0, -10 for each word beyond the first. YOL **Yol : Fire** Character breathes fire, dealing 1d8 fire damage to all targets within a 10m cone in front of them. Counts as a ranged, area of effect attack for the purposes of evasion. T8R **Toor : Inferno** Same as Yol, except deal 2d8 fire damage. SHUL **Shul : Sun** Same as Yol, except deal 4d8 fire damage.
+
+@@ 11 titulo
+Fleshrend
+
+@@ 12 par
+*Your Thu’um tears the flesh of another, spilling its blood upon the earth.* **Attack Difficulty:** +10, -10 for each word beyond the first. SOS1L **Sosaal : Bleed** Target being within twenty five meters takes 1d8 Slashing damage that ignores armor and gains the Bleeding(1) Condition. KOPR1N **Kopraan : Body** Target being within twenty five meters takes 1d10 Slashing damage that ignores armor, and gains the Bleeding(2) Condition. S4QUON **Sahquon : Crimson** Target being within twenty five meters takes 1d12 Slashing damage that ignores armor, and gains the Bleeding(3) Condition.

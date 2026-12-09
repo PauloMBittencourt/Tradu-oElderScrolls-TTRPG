@@ -1,0 +1,601 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.52989959716797,
+    51.932647705078125,
+    54.22077178955078,
+    90.83515930175781
+   ],
+   [
+    54.68709945678711,
+    56.913002014160156,
+    301.205078125,
+    70.89399719238281
+   ],
+   [
+    54.03810119628906,
+    69.91300201416016,
+    299.5635986328125,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.4472961425781,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.26385498046875,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    299.3045654296875,
+    122.89399719238281
+   ],
+   [
+    36.299198150634766,
+    121.91300201416016,
+    301.4980773925781,
+    135.8939971923828
+   ],
+   [
+    35.81740188598633,
+    134.91299438476562,
+    299.53369140625,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.8151550292969,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    299.1871032714844,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.18927001953125,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    142.3623046875,
+    200.8939971923828
+   ]
+  ],
+  "en": "Very few can master it, but all are touched by its presence. Magic is the general term used for the focusing of the raw energy that flows from Aetherius into Mundus by way of the sun and stars into various properties and for various purposes. This energy is often referred to as magicka. All magical energy comes from Aetherius, and from its magicka Mundus was created. Magicka comprises every spirit; it is the energy of all living things and can be harnessed in a variety of ways. This chapter contains rules for magic in its most common forms, as well as other aspects of the arcane that may be relevant in the course of the players’ adventure.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    212.91299438476562,
+    299.57525634765625,
+    226.8939971923828
+   ],
+   [
+    36.277198791503906,
+    225.91299438476562,
+    299.16510009765625,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    298.9355163574219,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    289.9580993652344,
+    265.8940124511719
+   ]
+  ],
+  "en": "The various magic effects are divided into parent {Schools} of magic. Exactly which schools are recognized, and how they’re organized, varies from era to era in Tamriel, but for the sake of simplicity this rulebook will utilize the following schools:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    277.9129943847656,
+    298.19293212890625,
+    291.8940124511719
+   ],
+   [
+    55.101200103759766,
+    290.9129943847656,
+    299.2865295410156,
+    304.8940124511719
+   ],
+   [
+    55.122100830078125,
+    303.9129943847656,
+    297.3860168457031,
+    317.8940124511719
+   ]
+  ],
+  "en": "The school of {Alteration} revolves around altering the physical and magical properties of the world. This can be used to augment the self and allies, or hinder enemies.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    298.402587890625,
+    330.8940124511719
+   ],
+   [
+    55.31129837036133,
+    329.9129943847656,
+    299.9949951171875,
+    343.8940124511719
+   ],
+   [
+    55.31129837036133,
+    342.9129943847656,
+    132.46530151367188,
+    356.8940124511719
+   ]
+  ],
+  "en": "The school of {Conjuration} focuses on calling upon otherworldly entities. These entities can manifest in a number of different forms.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    355.9129943847656,
+    298.3766784667969,
+    369.8940124511719
+   ],
+   [
+    55.31129837036133,
+    368.9129943847656,
+    299.68121337890625,
+    382.8940124511719
+   ],
+   [
+    55.0890998840332,
+    381.9129943847656,
+    171.7001190185547,
+    395.8940124511719
+   ]
+  ],
+  "en": "The school of {Destruction} centers on harming targets in a variety of ways. Either through direct damage or sapping their abilities and defenses.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    394.9129943847656,
+    298.1023254394531,
+    408.8940124511719
+   ],
+   [
+    55.122100830078125,
+    407.9129943847656,
+    299.128662109375,
+    421.8940124511719
+   ],
+   [
+    55.31129837036133,
+    420.9129943847656,
+    289.5749816894531,
+    434.8940124511719
+   ]
+  ],
+  "en": "The school of {Illusion} focuses on affecting light and the minds of sentient targets. Illusion can be used to manipulate an enemy’s perception of reality, or augment one’s own.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    433.9129943847656,
+    298.2592468261719,
+    447.8940124511719
+   ],
+   [
+    55.0890998840332,
+    446.9129943847656,
+    299.4084167480469,
+    460.8940124511719
+   ],
+   [
+    55.144100189208984,
+    459.9129943847656,
+    299.7228088378906,
+    473.8940124511719
+   ],
+   [
+    55.067100524902344,
+    472.9129943847656,
+    122.32112121582031,
+    486.8940124511719
+   ]
+  ],
+  "en": "The school of {Mysticism} is a more obscure school, and its spells manipulate magicka itself. Mysticism can be used for many effects, including binding and trapping souls, or reflecting spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    485.9129943847656,
+    299.44427490234375,
+    499.8940124511719
+   ],
+   [
+    54.24420166015625,
+    498.9129943847656,
+    299.1591796875,
+    512.8939819335938
+   ],
+   [
+    54.466400146484375,
+    511.9129943847656,
+    299.7773742675781,
+    525.8939819335938
+   ],
+   [
+    54.277198791503906,
+    524.9130249023438,
+    90.0602035522461,
+    538.8939819335938
+   ]
+  ],
+  "en": "The morally grey school of {Necromancy} is a school studied by outcasts and morally flexible mages. Necromancers are masters of the undead, commanding them to do their bidding.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    298.46649169921875,
+    551.8939819335938
+   ],
+   [
+    55.31129837036133,
+    550.9130249023438,
+    299.2355041503906,
+    564.8939819335938
+   ],
+   [
+    55.30030059814453,
+    563.9130249023438,
+    276.33428955078125,
+    577.8939819335938
+   ]
+  ],
+  "en": "The school of {Restoration} revolves around augmenting and restoring the abilities and body of a target. It also contains effects that can be used against the undead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.222198486328125,
+    603.8300170898438,
+    115.94110107421875,
+    616.5399780273438
+   ],
+   [
+    53.26850128173828,
+    616.8300170898438,
+    281.4385681152344,
+    629.5399780273438
+   ],
+   [
+    54.375099182128906,
+    629.8300170898438,
+    255.3822021484375,
+    642.5399780273438
+   ],
+   [
+    54.35530090332031,
+    642.8300170898438,
+    263.5633850097656,
+    655.5399780273438
+   ],
+   [
+    54.5015983581543,
+    655.8300170898438,
+    270.95831298828125,
+    668.5399780273438
+   ],
+   [
+    54.5015983581543,
+    668.8300170898438,
+    267.46966552734375,
+    681.5399780273438
+   ],
+   [
+    54.5015983581543,
+    681.8300170898438,
+    268.6296691894531,
+    694.5399780273438
+   ],
+   [
+    53.478599548339844,
+    694.8300170898438,
+    278.82562255859375,
+    707.5399780273438
+   ],
+   [
+    54.326698303222656,
+    707.8300170898438,
+    117.72570037841797,
+    720.5399780273438
+   ]
+  ],
+  "en": "**Note - Schools** The makeup of the schools of magic have varied drastically over the eras. The division portrayed here is the one utilized in The Elder Scrolls III: Morrowind (with the exception of Necromancy). If playing a game in a different era, it is possible to simply “regroup” the spells and effects to reflect the historically correct school-division. Alternatively the group can simply leave things as they are for convenience.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    56.913002014160156,
+    578.0042724609375,
+    70.89399719238281
+   ],
+   [
+    315.2771911621094,
+    69.91300201416016,
+    579.1106567382812,
+    83.89399719238281
+   ],
+   [
+    315.4664001464844,
+    82.91300201416016,
+    578.4561767578125,
+    96.89399719238281
+   ],
+   [
+    315.2771911621094,
+    95.91300201416016,
+    453.5362243652344,
+    109.89399719238281
+   ]
+  ],
+  "en": "There are a number of ways that any given magical effect can be manifested. The main four methods of using magic (listed below) are the focus of this chapter, as they are the most common means of manipulating magicka.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    121.91300201416016,
+    578.6655883789062,
+    135.8939971923828
+   ],
+   [
+    334.1221008300781,
+    134.91299438476562,
+    578.1168212890625,
+    148.8939971923828
+   ],
+   [
+    334.1011962890625,
+    147.91299438476562,
+    578.4443359375,
+    161.8939971923828
+   ],
+   [
+    334.0671081542969,
+    160.91299438476562,
+    578.3632202148438,
+    174.8939971923828
+   ],
+   [
+    333.85260009765625,
+    173.91299438476562,
+    578.1956787109375,
+    187.8939971923828
+   ],
+   [
+    334.089111328125,
+    186.91299438476562,
+    519.4039916992188,
+    200.8939971923828
+   ]
+  ],
+  "en": "{Spellcasting} allows characters to draw on their own magicka reserves in order to generate an effect in the physical world. Spell casters cast spells using the skill corresponding to the school of magic that the spell is associated with. Casters either learn spells or create them from ones they already know, though this can be risky.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    578.3441772460938,
+    213.8939971923828
+   ],
+   [
+    334.3883056640625,
+    212.91299438476562,
+    578.1595458984375,
+    226.8939971923828
+   ],
+   [
+    334.30029296875,
+    225.91299438476562,
+    578.4595336914062,
+    239.8939971923828
+   ],
+   [
+    334.089111328125,
+    238.91299438476562,
+    475.7911682128906,
+    252.8939971923828
+   ]
+  ],
+  "en": "{Enchanting} involves using the magicka from souls themselves to fuel magic “stored” within an object. Enchanters can use the Enchanting skill to create a number of different items with many possible effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    251.91299438476562,
+    577.7176513671875,
+    265.8940124511719
+   ],
+   [
+    334.3113098144531,
+    264.9129943847656,
+    578.1267700195312,
+    278.8940124511719
+   ],
+   [
+    334.30029296875,
+    277.9129943847656,
+    569.5772094726562,
+    291.8940124511719
+   ]
+  ],
+  "en": "{Alchemy} uses the magicka trapped within different things as power to fuel potions with magical effects. Alchemists can use the Alchemy skill to create a variety of potions.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    290.9129943847656,
+    578.482666015625,
+    304.8940124511719
+   ],
+   [
+    334.0671081542969,
+    303.9129943847656,
+    580.46337890625,
+    317.8940124511719
+   ],
+   [
+    332.8031921386719,
+    316.9129943847656,
+    580.4892578125,
+    330.8940124511719
+   ],
+   [
+    334.089111328125,
+    329.9129943847656,
+    578.1890258789062,
+    343.8940124511719
+   ],
+   [
+    334.30029296875,
+    342.9129943847656,
+    493.9091796875,
+    356.8940124511719
+   ]
+  ],
+  "en": "{Ritual Magic} is a form of spellcasting that, while it often requires extensive preparation, can produce potent effects. Thus Ritual Magic uses the six standard spellcasting Skills, though the amount of power involved means that rituals can prove quite dangerous if botched.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    368.9129943847656,
+    578.794189453125,
+    382.8940124511719
+   ],
+   [
+    314.6336975097656,
+    381.9129943847656,
+    578.4744873046875,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    528.9276733398438,
+    408.8940124511719
+   ]
+  ],
+  "en": "Racial and Birthsign powers can be found in Powers in Chapter 2. Other advanced forms of magic exist as well: their rules can be found in Chapter 8: Elite Advances (page 188).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

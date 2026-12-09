@@ -1,0 +1,32 @@
+@@ 1 titulo
+Conduzindo Encontros de Combate
+
+@@ 2 par
+Esta página traz exemplos visuais para ajudar os jogadores a entender como usar grades de batalha e outras ferramentas para conduzir o combate com fluidez.
+
+@@ 3 titulo
+Usando uma Grade
+
+@@ 4 par
+Os criadores do UESRPG recomendam fortemente o uso de um mapa de batalha ou grade nos Encontros de Combate. A grade ajuda os jogadores a compreender sua situação, auxilia o Mestre a acompanhar o quadro geral e facilita a compreensão das consequências dos diferentes alcances em combate.
+
+@@ 5 par
+A forma mais fácil de usar uma grade no UESRPG é considerar que cada quadrado representa um metro quadrado. Dois personagens não podem ocupar o mesmo quadrado, mas podem atravessar o espaço um do outro se ambos concordarem. O sistema também funciona bem numa grade hexagonal.
+
+@@ 6 par
+Se estiver usando uma grade ou mapa digital que permita mostrar auras, como nas imagens de exemplo, elas podem ajudar os jogadores a visualizar o alcance de suas armas.
+
+@@ 7 titulo
+Registrando Iniciativa e PA
+
+@@ 8 par
+Uma das partes mais difíceis de conduzir o combate é acompanhar quantos PA restam a cada personagem na rodada. Recomendamos que o Mestre registre os gastos ao lado do nome de cada personagem, PJ ou PdM, numa lista ou tabela em ordem de iniciativa, sempre que ele realizar uma Ação ou Reação. Assim, fica fácil ver quem ainda pode Reagir e quem tem PA para agir em seu Turno.
+
+@@ 9 titulo
+Exemplos Visuais
+
+@@ 10 par
+Acima, o mercenário vermelho empunha uma arma de alcance de 2 m, indicado pela aura amarela, fora do alcance de 2 m do mercenário azul, indicado pela aura verde. Em seguida, avança até a borda do alcance do oponente. Nessa distância, ambos podem atacar um ao outro.
+
+@@ 11 par
+Abaixo, o mercenário vermelho empunha uma arma de alcance de 1 m na borda do alcance de 3 m do mercenário azul. Aproximar-se mais provoca um Ataque de Oportunidade do mercenário azul, mas é necessário para entrar no alcance corpo a corpo, como mostra a imagem à direita.

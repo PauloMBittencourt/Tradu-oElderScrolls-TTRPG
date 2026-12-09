@@ -1,0 +1,167 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+Desintegrar Armadura
+
+@@ 6 celula
+A armadura no local atingido ganha Danificado (NF).
+
+@@ 7 celula
+Ataque
+
+@@ 8 celula
+4 × NF
+
+@@ 9 celula
+Desintegrar Arma
+
+@@ 10 celula
+Armas empunhadas pelo alvo ganham Danificado (NF).
+
+@@ 11 celula
+Ataque
+
+@@ 12 celula
+4 × NF
+
+@@ 13 celula
+Fraqueza Elemental
+
+@@ 14 celula
+O alvo ganha Fraqueza ([tipo], NF) por 1 rodada.
+
+@@ 15 celula
+Manutenção
+
+@@ 16 celula
+1 × NF
+
+@@ 17 celula
+Fraqueza à Magia
+
+@@ 18 celula
+O alvo ganha Fraqueza (magia, NF) por 1 rodada.
+
+@@ 19 celula
+Manutenção
+
+@@ 20 celula
+3 × NF
+
+@@ 21 centro
+**Efeitos de Destruição**
+
+@@ 22 centro
+O alvo testa Vontade ou perde 4 × NF PM.
+
+@@ 23 par
+Drenar Magicka
+
+@@ 24 par
+Em Toxina, este efeito não tem Manutenção. O alvo testa Resistência com 30 − 10 × NF ou perde 1 Ponto de Vigor. Em Toxina,
+
+@@ 25 par
+Fadiga
+
+@@ 26 par
+este efeito não tem Manutenção. O alvo sofre [dado] de dano de fogo.
+
+@@ 27 par
+Fogo
+
+@@ 28 par
+*Nota:* o NF define o dado, começando em 1d4 e aumentando um grau por nível: 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de gelo.
+
+@@ 29 par
+Gelo
+
+@@ 30 par
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de choque.
+
+@@ 31 par
+Choque
+
+@@ 32 par
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de veneno.
+
+@@ 33 par
+Veneno
+
+@@ 34 par
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo sofre [dado] de dano de fogo, que conta como luz solar.
+
+@@ 35 par
+Luz Solar
+
+@@ 36 par
+*Nota:* o NF define o dado, começando em 1d4 e avançando por 1d6, 1d8, 1d10, 2d6, 2d8, 2d10.
+
+@@ 37 centro
+Manutenção, Toxina
+
+@@ 38 centro
+2 × NF
+
+@@ 39 centro
+Toxina, Ataque, Manutenção
+
+@@ 40 centro
+2 × NF
+
+@@ 41 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 42 centro
+2 × NF
+
+@@ 43 centro
+Ataque
+
+@@ 44 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 45 centro
+2 × NF
+
+@@ 46 centro
+Ataque
+
+@@ 47 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 48 centro
+2 × NF
+
+@@ 49 centro
+Ataque
+
+@@ 50 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 51 centro
+2 × NF
+
+@@ 52 centro
+Ataque
+
+@@ 53 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 54 centro
+3 × NF
+
+@@ 55 centro
+Ataque
+
+@@ 56 centro
+[Fogo, Gelo, Choque, Veneno],

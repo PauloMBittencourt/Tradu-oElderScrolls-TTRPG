@@ -1,0 +1,706 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    52.93600082397461,
+    129.29962158203125,
+    71.51200103759766
+   ]
+  ],
+  "en": "Shehai Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    69.91300201416016,
+    299.23040771484375,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.12652587890625,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.06793212890625,
+    109.89399719238281
+   ],
+   [
+    36.145198822021484,
+    108.91300201416016,
+    152.76611328125,
+    122.89399719238281
+   ]
+  ],
+  "en": "These talents enhance the character’s use of the abilities granted to them by the Way of the Spirit Sword. In order to purchase or use any of these talents, a character must first possess the Sword-Singer elite advance.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    134.39199829101562,
+    111.42060852050781,
+    148.38400268554688
+   ]
+  ],
+  "en": "Aberrant Adept",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    147.91299438476562,
+    263.3589782714844,
+    161.71800231933594
+   ],
+   [
+    34.7317008972168,
+    160.91299438476562,
+    231.85498046875,
+    174.71800231933594
+   ],
+   [
+    36.1088981628418,
+    174.11099243164062,
+    123.47089385986328,
+    187.32200622558594
+   ],
+   [
+    34.95830154418945,
+    186.91299438476562,
+    286.1949462890625,
+    200.8939971923828
+   ],
+   [
+    35.410400390625,
+    199.91299438476562,
+    103.54441833496094,
+    213.8939971923828
+   ]
+  ],
+  "en": "*The character is able to attempt the myriad techniques of Aberrant Swordsmanship without tiring as easily.* **Expert (Willpower)** The character only ever loses one Stamina Point from failed Technique tests.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    225.39199829101562,
+    224.90699768066406,
+    239.38400268554688
+   ]
+  ],
+  "en": "Ansei of the First Level (Weapon Type)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    238.91299438476562,
+    287.8824157714844,
+    252.71800231933594
+   ],
+   [
+    36.05390167236328,
+    251.91299438476562,
+    111.61180114746094,
+    265.7179870605469
+   ],
+   [
+    35.55120086669922,
+    265.1109924316406,
+    119.95309448242188,
+    278.3219909667969
+   ],
+   [
+    34.95830154418945,
+    277.9129943847656,
+    299.47113037109375,
+    291.8940124511719
+   ],
+   [
+    36.45539855957031,
+    290.9129943847656,
+    299.9413146972656,
+    304.8940124511719
+   ],
+   [
+    36.277198791503906,
+    303.9129943847656,
+    299.18585205078125,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    247.02615356445312,
+    330.8940124511719
+   ]
+  ],
+  "en": "*The character is able to manifest a barely visible, and relatively weak, spirit sword.* **Adept (Willpower)** The character chooses a weapon type when this talent is purchased (must be some kind of sword). The character may manifest a first level Shehai of the chosen weapon type. The character may only ever purchase this talent once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    44.96699905395508,
+    342.3919982910156,
+    247.57501220703125,
+    356.3840026855469
+   ]
+  ],
+  "en": "Ansei of the Second Level (Weapon Type)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    355.9129943847656,
+    232.85362243652344,
+    369.7179870605469
+   ],
+   [
+    45.1088981628418,
+    369.1109924316406,
+    132.601806640625,
+    382.3219909667969
+   ],
+   [
+    45.024200439453125,
+    382.1109924316406,
+    257.68389892578125,
+    395.3219909667969
+   ],
+   [
+    43.95830154418945,
+    394.9129943847656,
+    299.1795959472656,
+    408.8940124511719
+   ],
+   [
+    45.0077018737793,
+    407.9129943847656,
+    301.4276123046875,
+    421.8940124511719
+   ],
+   [
+    43.95830154418945,
+    420.9129943847656,
+    299.18023681640625,
+    434.8940124511719
+   ],
+   [
+    45.45539855957031,
+    433.9129943847656,
+    256.0261535644531,
+    447.8940124511719
+   ]
+  ],
+  "en": "*The character is able to manifest a spirit sword.* **Expert (Willpower) Requires Ansei of the First Level(Weapon Type)** The character may manifest a second level Shehai of the weapon type specified by the Ansei of the First Level talent. The character may have up to 2 Shehai (Effect) talents. The character may only ever purchase this talent once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    44.96699905395508,
+    459.3919982910156,
+    237.6630096435547,
+    473.3840026855469
+   ]
+  ],
+  "en": "Ansei of the Third Level (Weapon Type)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    43.61289978027344,
+    472.9129943847656,
+    273.3885803222656,
+    486.7179870605469
+   ],
+   [
+    45.1088981628418,
+    486.1109924316406,
+    133.7128143310547,
+    499.3219909667969
+   ],
+   [
+    45.024200439453125,
+    499.1109924316406,
+    269.44287109375,
+    512.322021484375
+   ],
+   [
+    43.95830154418945,
+    511.9129943847656,
+    299.512451171875,
+    525.8939819335938
+   ],
+   [
+    45.24420166015625,
+    524.9130249023438,
+    299.3873596191406,
+    538.8939819335938
+   ],
+   [
+    45.45539855957031,
+    537.9130249023438,
+    299.44427490234375,
+    551.8939819335938
+   ],
+   [
+    45.466400146484375,
+    550.9130249023438,
+    237.8761444091797,
+    564.8939819335938
+   ]
+  ],
+  "en": "*The character is able to manifest a powerful spirit sword.* **Master (Willpower) Requires Ansei of the Second Level(Weapon Type)** The character may manifest a third level Shehai of the weapon type specified by the Ansei of the Second Level talent. The character may have up to 3 Shehai (Effect) talents. The character may only ever purchase this talent once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    388.9540100097656,
+    70.38400268554688
+   ]
+  ],
+  "en": "Shehai (Effect)",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    557.4456176757812,
+    83.71800231933594
+   ],
+   [
+    314.815185546875,
+    83.11100006103516,
+    427.4441833496094,
+    96.3219985961914
+   ],
+   [
+    313.9902038574219,
+    95.91300201416016,
+    578.347900390625,
+    109.89399719238281
+   ],
+   [
+    315.2991943359375,
+    108.91300201416016,
+    580.7092895507812,
+    122.89399719238281
+   ],
+   [
+    315.2771911621094,
+    121.91300201416016,
+    436.9482421875,
+    135.8939971923828
+   ]
+  ],
+  "en": "*The character can manifest a Shehai tuned to their own style.* **Journeyman (Willpower)** When the character purchases this talent, choose one of the following effects. This talent may be purchased multiple times, but not with the same effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    134.91299438476562,
+    577.7605590820312,
+    148.8939971923828
+   ],
+   [
+    333.85260009765625,
+    147.91299438476562,
+    432.2025146484375,
+    161.8939971923828
+   ]
+  ],
+  "en": "**Aberrant:** Character gains a +10 bonus to technique tests when using the Shehai.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    160.91299438476562,
+    578.1673583984375,
+    174.8939971923828
+   ],
+   [
+    333.4554138183594,
+    173.91299438476562,
+    578.1215209960938,
+    187.8939971923828
+   ],
+   [
+    333.24420166015625,
+    186.91299438476562,
+    455.57525634765625,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Radiant:** The character can, as a Free Action, change the composition of their Shehai. When they do this, hits with the Shehai count as sunlight.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    199.91299438476562,
+    578.2537231445312,
+    213.8939971923828
+   ],
+   [
+    333.4664001464844,
+    212.91299438476562,
+    578.7032470703125,
+    226.8939971923828
+   ],
+   [
+    333.4664001464844,
+    225.91299438476562,
+    526.6463012695312,
+    239.8939971923828
+   ]
+  ],
+  "en": "**Burning:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal fire damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    238.91299438476562,
+    578.2813720703125,
+    252.8939971923828
+   ],
+   [
+    333.4664001464844,
+    251.91299438476562,
+    364.56341552734375,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Concussive:** Character’s Shehai gains the Concussive quality.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    264.9129943847656,
+    578.2089233398438,
+    278.8940124511719
+   ],
+   [
+    333.4664001464844,
+    277.9129943847656,
+    578.7032470703125,
+    291.8940124511719
+   ],
+   [
+    333.4664001464844,
+    290.9129943847656,
+    538.9663696289062,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Electrifying:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal Shock damage.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    303.9129943847656,
+    578.0517578125,
+    317.8940124511719
+   ],
+   [
+    333.4664001464844,
+    316.9129943847656,
+    578.7032470703125,
+    330.8940124511719
+   ],
+   [
+    333.4664001464844,
+    329.9129943847656,
+    534.3903198242188,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Freezing:** The character can, as a Secondary Cast Magic action, change the composition of their Shehai. When they do this, hits with the Shehai deal Frost damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    342.9129943847656,
+    577.6339111328125,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Phasing:** Character’s Shehai gains the Shield Splitter quality.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    355.9129943847656,
+    578.1393432617188,
+    369.8940124511719
+   ],
+   [
+    333.4664001464844,
+    368.9129943847656,
+    419.21148681640625,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Tested:** Character’s Shehai uses their WB for the purposes of the Slashing trait.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    381.9129943847656,
+    577.6931762695312,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Quicksilver:** Character’s Shehai gains the Silvered quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.1191101074219,
+    394.9129943847656,
+    578.3303833007812,
+    408.8940124511719
+   ],
+   [
+    333.14520263671875,
+    407.9129943847656,
+    578.2527465820312,
+    421.8940124511719
+   ],
+   [
+    333.2771911621094,
+    420.9129943847656,
+    578.2333984375,
+    434.8940124511719
+   ],
+   [
+    333.2771911621094,
+    433.9129943847656,
+    385.9781799316406,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Reach:** The character wielding the Shehai may, as a Secondary Cast Magic action, increase or decrease its Reach by 1m (though it must remain within one meter of its base Reach).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    446.9129943847656,
+    578.5654296875,
+    460.8940124511719
+   ],
+   [
+    333.4664001464844,
+    459.9129943847656,
+    577.7861328125,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Soul Rending:** Hits with the character’s Shehai treat all enemy Wound Thresholds as being one lower than normal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    472.9129943847656,
+    578.4443359375,
+    486.8940124511719
+   ],
+   [
+    333.4169006347656,
+    485.9129943847656,
+    548.1249389648438,
+    499.8940124511719
+   ]
+  ],
+  "en": "**Tearing:** If the character’s Shehai deals damage after mitigation, the target gains the Bleeding (1) condition.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    498.9129943847656,
+    578.0880126953125,
+    512.8939819335938
+   ],
+   [
+    332.9142150878906,
+    511.9129943847656,
+    385.3732604980469,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Thirsting:** Attacks with the character’s Shehai have the Proven trait.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    524.9130249023438,
+    578.2855224609375,
+    538.8939819335938
+   ],
+   [
+    333.24420166015625,
+    537.9130249023438,
+    578.0543823242188,
+    551.8939819335938
+   ],
+   [
+    333.0076904296875,
+    550.9130249023438,
+    488.18475341796875,
+    564.8939819335938
+   ]
+  ],
+  "en": "**Venomous:** The character can, as a Free Action, change the composition of their Shehai. When they do this, hits with the Shehai deal poison damage.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

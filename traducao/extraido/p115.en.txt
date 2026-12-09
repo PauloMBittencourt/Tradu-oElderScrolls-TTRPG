@@ -1,0 +1,122 @@
+@@ 1 celula
+**Size**
+
+@@ 2 celula
+**Combat Effects**
+
+@@ 3 celula
+Puny
+
+@@ 4 celula
+-30 to hit by characters of larger size or at range
+
+@@ 5 celula
+Tiny
+
+@@ 6 celula
+-20 to hit by characters of larger size or at range
+
+@@ 7 celula
+Small
+
+@@ 8 celula
+-10 to hit at range
+
+@@ 9 celula
+Standard
+
+@@ 10 celula
+Large
+
+@@ 11 celula
++10 to hit at range
+
+@@ 12 celula
+Huge
+
+@@ 13 celula
++20 to hit by characters of smaller size or at range
+
+@@ 14 celula
+Enormous
+
+@@ 15 celula
++30 to hit by characters of smaller size or at range
+
+@@ 16 titulo
+Movement & Size
+
+@@ 17 par
+**This section contains more detailed rules for movement, and creatures of larger sizes.**
+
+@@ 18 titulo
+Movement
+
+@@ 19 par
+**During their Turn a character can move before or after taking their action (or both), though they may not move further than their Speed in meters during a single round unless they take the Dash action. Furthermore, characters cannot move through a space occupied by a non-allied creature.**
+
+@@ 20 titulo
+Movement Budget
+
+@@ 21 par
+**A character’s Movement Budget is determined by their highest speed (usually base speed). During their Turn a character can move a total number of meters up to their Movement Budget. This movement can take place at any point during a character’s Turn, either before or after any actions they take.**
+
+@@ 22 par
+**Example: a character’s Base Speed is 13m and their Climb Speed is 7m, so their Movement Budget is 13m. They make a standard move for 8m, so they can only climb for 5 meters with their remaining Maximum Movement unless they use a Dash action.**
+
+@@ 23 titulo
+Difficult Terrain
+
+@@ 24 par
+**Sometimes terrain can be more difficult to traverse than usual, like when trudging in water, through a forest, or other sim ilar terrain. Moving through Difficult Terrain doubles the “cost” of movement, unless the character passes an Athletics or Acrobatics test before moving.**
+
+@@ 25 titulo
+Swim Speed and Climb Speed
+
+@@ 26 par
+**Moving while climbing or swimming underwater uses a char acter’s Climb Speed or Swim Speed respectively. Both speeds are half of their Base Speed (round down) unless otherwise specified by a talent or other ability.**
+
+@@ 27 titulo
+Jumping
+
+@@ 28 par
+**A character may also make an Acrobatics test to jump over or up to an obstacle, either horizontally or vertically. This can represent either completely clearing the obstacle or just jumping high enough to grab it with both hands, depending on what the GM feels is appropriate. If the character does not spend several seconds running or otherwise preparing (approximately a round) before the jump, then they suffer a -10 penalty to the test.**
+
+@@ 29 par
+**When jumping vertically, each meter they wish to jump beyond the first imposes a -20 penalty on the test. When jumping horizontally, each meter they wish to jump beyond the first imposes a -10 penalty on the test. Critical Failure results in the character tumbling to the ground.**
+
+@@ 30 titulo
+Falling
+
+@@ 31 par
+**Falling inflicts 1d10+[meters fallen beyond 2] damage to the body. This damage ignores armor. If a character falls 2m or less and is in control of their body when falling (not tied, paralyzed, unconscious, surprised, etc.), they do not take any damage from the fall.**
+
+@@ 32 titulo
+Size
+
+@@ 33 par
+**Tamriel is home to creatures of many shapes and sizes. A character’s size affects them in a number of critical ways. There are seven different size categories.**
+
+@@ 34 item
+**Puny: This category is reserved for the smallest of creatures like kwama foragers, rats, or mice.**
+
+@@ 35 item
+**Tiny: This category includes smaller characters like cats or large cave rats.**
+
+@@ 36 item
+**Small: This category includes everything ranging from quadrupeds like wolves to smaller bipeds like goblins.**
+
+@@ 37 item
+**Standard: Standard sized characters fall fairly close to the average size for man or mer. There are no effects associated with this category.**
+
+@@ 38 item
+**Large: This category includes characters that are substan tially larger than average, including quadrupeds like horses and larger bipeds like trolls.**
+
+@@ 39 item
+**Huge: This category includes very large characters such as giants or larger dwemer constructs.**
+
+@@ 40 item
+**Enormous: This category is reserved for extremely large characters, like dragons.**
+
+@@ 41 centro
+**Size To-Hit Effects**

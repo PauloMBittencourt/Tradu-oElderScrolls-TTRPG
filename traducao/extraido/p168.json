@@ -1,0 +1,997 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.5592041015625,
+    385.2599182128906,
+    451.4891662597656,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Item Availability**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    466.46319580078125,
+    385.2599182128906,
+    502.26318359375,
+    397.2698974609375
+   ]
+  ],
+  "en": "**Modifier**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.41619873046875,
+    400.6841735839844,
+    442.6152038574219,
+    413.3941955566406
+   ]
+  ],
+  "en": "Extremely Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.31610107421875,
+    415.93408203125,
+    400.9861145019531,
+    428.64410400390625
+   ]
+  ],
+  "en": "Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.5393981933594,
+    431.1839904785156,
+    407.6894226074219,
+    443.8940124511719
+   ]
+  ],
+  "en": "Scarce",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.260009765625,
+    446.43389892578125,
+    430.3199768066406,
+    459.1439208984375
+   ]
+  ],
+  "en": "Uncommon",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    382.83209228515625,
+    461.68377685546875,
+    412.64208984375,
+    474.393798828125
+   ]
+  ],
+  "en": "Average",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.3590087890625,
+    476.9336853027344,
+    419.2580261230469,
+    489.6437072753906
+   ]
+  ],
+  "en": "Ordinary",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.3788146972656,
+    492.18359375,
+    421.04876708984375,
+    504.89361572265625
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.4393005371094,
+    507.4335021972656,
+    416.6792907714844,
+    520.1434936523438
+   ]
+  ],
+  "en": "Plentiful",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    383.260009765625,
+    522.6834106445312,
+    427.1700134277344,
+    535.3933715820312
+   ]
+  ],
+  "en": "Ubiquitous",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    344.04901123046875,
+    671.2598876953125,
+    375.29901123046875,
+    683.2698974609375
+   ]
+  ],
+  "en": "**Quality**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    400.9070129394531,
+    671.2598876953125,
+    447.4769592285156,
+    683.2698974609375
+   ]
+  ],
+  "en": "**Availability**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    513.1383056640625,
+    671.2598876953125,
+    533.7783203125,
+    683.2698974609375
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    343.95660400390625,
+    686.6841430664062,
+    373.3966064453125,
+    699.3941040039062
+   ]
+  ],
+  "en": "Inferior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    401.03790283203125,
+    686.6841430664062,
+    486.71685791015625,
+    699.3941040039062
+   ]
+  ],
+  "en": "2 steps more common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    344.0093994140625,
+    701.9341430664062,
+    381.6793518066406,
+    714.6441040039062
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    401.3800048828125,
+    701.9341430664062,
+    443.1299743652344,
+    714.6441040039062
+   ]
+  ],
+  "en": "No change",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    344.1700134277344,
+    717.1840209960938,
+    377.0400390625,
+    729.8939819335938
+   ]
+  ],
+  "en": "Superior",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    401.03790283203125,
+    717.1840209960938,
+    447.4569396972656,
+    729.8939819335938
+   ]
+  ],
+  "en": "2 steps rarer",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.82339859008789,
+    51.932647705078125,
+    45.1688346862793,
+    90.83515930175781
+   ],
+   [
+    45.41299819946289,
+    56.913002014160156,
+    299.1807861328125,
+    70.89399719238281
+   ],
+   [
+    45.44599914550781,
+    69.91300201416016,
+    299.2265319824219,
+    83.89399719238281
+   ],
+   [
+    36.45539855957031,
+    82.91300201416016,
+    299.5987854003906,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.63812255859375,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    299.4873962402344,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.2008056640625,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    298.9532775878906,
+    148.8939971923828
+   ],
+   [
+    36.25630187988281,
+    147.91299438476562,
+    113.86021423339844,
+    161.8939971923828
+   ]
+  ],
+  "en": "In a normal day, a plethora of goods flows through Tamriel’s markets. Tamriel’s many thriving economies have resulted in a continent linked through trade and commerce. There are a vast number of goods and services produced by these systems that characters might need to survive, or might encounter, during their adventures. This chapter is concerned with the economics of the Elder Scrolls setting, as well as detailing the various items players use or buy.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.047298431396484,
+    173.39199829101562,
+    79.69010162353516,
+    187.38400268554688
+   ]
+  ],
+  "en": "Currency",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.19586181640625,
+    200.8939971923828
+   ],
+   [
+    36.145198822021484,
+    199.91299438476562,
+    299.32452392578125,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.1789245605469,
+    226.8939971923828
+   ],
+   [
+    35.899898529052734,
+    225.91299438476562,
+    299.5069580078125,
+    239.8939971923828
+   ],
+   [
+    35.507198333740234,
+    238.91299438476562,
+    301.4223327636719,
+    252.8939971923828
+   ],
+   [
+    34.95830154418945,
+    251.91299438476562,
+    299.156494140625,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    299.41033935546875,
+    278.8940124511719
+   ],
+   [
+    36.25630187988281,
+    277.9129943847656,
+    299.6072998046875,
+    291.8940124511719
+   ],
+   [
+    35.94169998168945,
+    290.9129943847656,
+    301.38958740234375,
+    304.8940124511719
+   ],
+   [
+    36.543399810791016,
+    303.9129943847656,
+    298.99713134765625,
+    317.8940124511719
+   ],
+   [
+    36.0077018737793,
+    316.9129943847656,
+    299.0071716308594,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.61395263671875,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.4510192871094,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    299.5643615722656,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    65.09720611572266,
+    382.8940124511719
+   ]
+  ],
+  "en": "The main currency of Tamriel in the time during and after the Septim Empire is the Septim, a golden coin around the size of a quarter. Named after the dynasty that ruled the Septim Empire, it features a bust of Tiber Septim and a depiction of Akatosh. The inscription on the front reads, “The Empire is Law. The Law is Sacred.” And the reverse reads:, “Praise be, Akatosh and all the Divines.” Although many provinces issue their own provincial currencies these can all be converted to Septims. If you are running a campaign in an era before the Septim Empire, simply use an alternative name (such as “Remans”). And while we have no information on the way that the Empire handles its monetary policy, the authors are making the assumption that there are different types or denominations of currency in existence within the empire. In game terms, this means a few things:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    394.9129943847656,
+    301.66290283203125,
+    408.8940124511719
+   ],
+   [
+    55.144100189208984,
+    407.9129943847656,
+    299.3671875,
+    421.8940124511719
+   ],
+   [
+    55.0890998840332,
+    420.9129943847656,
+    299.5888977050781,
+    434.8940124511719
+   ],
+   [
+    55.31129837036133,
+    433.9129943847656,
+    150.17530822753906,
+    447.8940124511719
+   ]
+  ],
+  "en": "This Chapter will use the more Era-neutral word “Drakes” for currency. “Gold” is an acceptable substitute, though the authors would prefer not to assume that every coin actually contains gold.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    446.9129943847656,
+    299.3780822753906,
+    460.8940124511719
+   ],
+   [
+    55.30030059814453,
+    459.9129943847656,
+    301.37677001953125,
+    473.8940124511719
+   ],
+   [
+    53.803199768066406,
+    472.9129943847656,
+    165.93499755859375,
+    486.8940124511719
+   ]
+  ],
+  "en": "Coins have no in-game weight unless the GM decides a character is simply carrying too much money to ignore. This is done for simplicity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    485.9129943847656,
+    299.04254150390625,
+    499.8940124511719
+   ],
+   [
+    55.31129837036133,
+    498.9129943847656,
+    299.0820617675781,
+    512.8939819335938
+   ],
+   [
+    55.30030059814453,
+    511.9129943847656,
+    299.29132080078125,
+    525.8939819335938
+   ],
+   [
+    55.31129837036133,
+    524.9130249023438,
+    238.11915588378906,
+    538.8939819335938
+   ]
+  ],
+  "en": "Rather than making players keep track of the different kinds of coins they have, it should be assumed that characters can carry as much money as they want, simply making use of more and more valuable denominations.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    537.9130249023438,
+    299.1683044433594,
+    551.8939819335938
+   ],
+   [
+    55.31129837036133,
+    550.9130249023438,
+    299.467529296875,
+    564.8939819335938
+   ],
+   [
+    54.67770004272461,
+    563.9130249023438,
+    299.2787780761719,
+    577.8939819335938
+   ],
+   [
+    55.067100524902344,
+    576.9130249023438,
+    118.6361083984375,
+    590.8939819335938
+   ]
+  ],
+  "en": "Likewise, it should be assumed that there are enough coins of the various denominations floating around that individuals can always complete transactions accurately and receive change.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    602.9130249023438,
+    299.2310485839844,
+    616.8939819335938
+   ],
+   [
+    35.94169998168945,
+    615.9130249023438,
+    301.4486083984375,
+    629.8939819335938
+   ],
+   [
+    34.95830154418945,
+    628.9130249023438,
+    299.3249816894531,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    73.39119720458984,
+    655.8939819335938
+   ]
+  ],
+  "en": "In short, don’t worry about how many of which types of coins you’re carrying. Just keep track of how many Drakes you have. This is to save time and accounting for both the players and the GM.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    667.9130249023438,
+    299.1700744628906,
+    681.8939819335938
+   ],
+   [
+    36.543399810791016,
+    680.9130249023438,
+    299.77337646484375,
+    694.8939819335938
+   ],
+   [
+    36.18920135498047,
+    693.9130249023438,
+    299.14312744140625,
+    707.8939819335938
+   ],
+   [
+    36.45539855957031,
+    706.9130249023438,
+    299.12322998046875,
+    720.8939819335938
+   ],
+   [
+    36.45539855957031,
+    719.9130249023438,
+    119.96630859375,
+    733.8939819335938
+   ]
+  ],
+  "en": "For groups that enjoy this sort of thing, it is easy to convert the system into one based around different types of coins. Simply use the value of a single Drake as the base for the lowest value coin and scale things up by multiples of ten for more valuable coins as you see fit.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9849853515625,
+    54.00001525878906,
+    491.2816467285156,
+    76.86001586914062
+   ]
+  ],
+  "en": "Pricing & Acquisition",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 30
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    95.91300201416016,
+    578.6312255859375,
+    109.89399719238281
+   ],
+   [
+    315.25628662109375,
+    108.91300201416016,
+    579.0133056640625,
+    122.89399719238281
+   ],
+   [
+    315.2673034667969,
+    121.91300201416016,
+    580.7056274414062,
+    135.8939971923828
+   ],
+   [
+    314.5072021484375,
+    134.91299438476562,
+    578.2816772460938,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    578.0458374023438,
+    161.8939971923828
+   ],
+   [
+    315.3222961425781,
+    160.91299438476562,
+    580.4335327148438,
+    174.8939971923828
+   ],
+   [
+    313.95831298828125,
+    173.91299438476562,
+    578.1050415039062,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    465.660400390625,
+    200.8939971923828
+   ]
+  ],
+  "en": "Not all prices for one item are going to be the same: regional price variations are to be expected. Some things are simply harder to get a hold of in some places and easier in others. Additionally, item price will vary drastically with the quality of the item itself. **We have intentionally left item rarity up to the Game Master for the majority of items in this section**. These guidelines should help the GM produce prices that are acceptable for game-play purposes.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.55120849609375,
+    213.11099243164062,
+    408.0611572265625,
+    226.32200622558594
+   ],
+   [
+    314.9361877441406,
+    225.91299438476562,
+    580.4916381835938,
+    239.8939971923828
+   ],
+   [
+    315.54339599609375,
+    238.91299438476562,
+    512.6160888671875,
+    252.8939971923828
+   ]
+  ],
+  "en": "**A Note on Rounding** If an item ever ends up with a fractional price for any reason, simply round up to the nearest whole number.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    264.3919982910156,
+    452.9275207519531,
+    278.3840026855469
+   ]
+  ],
+  "en": "Availability & Cost Modifiers",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 33
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    277.9129943847656,
+    578.401611328125,
+    291.8940124511719
+   ],
+   [
+    315.1122131347656,
+    290.9129943847656,
+    578.2422485351562,
+    304.8940124511719
+   ],
+   [
+    315.2771911621094,
+    303.9129943847656,
+    580.4530029296875,
+    317.8940124511719
+   ],
+   [
+    313.95831298828125,
+    316.9129943847656,
+    578.5211181640625,
+    330.8940124511719
+   ],
+   [
+    315.2771911621094,
+    329.9129943847656,
+    578.4083251953125,
+    343.8940124511719
+   ],
+   [
+    315.25628662109375,
+    342.9129943847656,
+    419.8332824707031,
+    356.8940124511719
+   ]
+  ],
+  "en": "In order to locate an item for sale, a character must make a Commerce or Investigate test. The difficulty of the test should be determined by the specific item the character is looking for. The GM should use their judgment and lore knowledge in equal measure when making their decision. The following table can provide some guidelines:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    400.802490234375,
+    370.010009765625,
+    489.1513977050781,
+    382.0199890136719
+   ]
+  ],
+  "en": "**Availability Modifiers**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    537.3920288085938,
+    403.2875671386719,
+    551.3839721679688
+   ]
+  ],
+  "en": "Item Quality Level",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 36
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    550.9130249023438,
+    578.500732421875,
+    564.8939819335938
+   ],
+   [
+    315.24420166015625,
+    563.9130249023438,
+    578.2073364257812,
+    577.8939819335938
+   ],
+   [
+    315.2771911621094,
+    576.9130249023438,
+    579.0258178710938,
+    590.8939819335938
+   ],
+   [
+    315.24530029296875,
+    589.9130249023438,
+    578.7703857421875,
+    603.8939819335938
+   ],
+   [
+    315.0076904296875,
+    602.9130249023438,
+    578.0020141601562,
+    616.8939819335938
+   ],
+   [
+    315.4664001464844,
+    615.9130249023438,
+    578.1859741210938,
+    629.8939819335938
+   ],
+   [
+    313.931884765625,
+    628.9130249023438,
+    578.8493041992188,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    382.50921630859375,
+    655.8939819335938
+   ]
+  ],
+  "en": "Items can also vary drastically in quality based on how well they were made or some feature inherent to the item. This will modify their price and their availability. There are three quality levels for most items: inferior, common, and superior. Exactly what measurable impact this has on the item (if any) will be explained in the appropriate section (Utility Weapons (page 174)and Armor & Shield Quality (page 176) sections later in this chapter).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    407.19970703125,
+    656.010009765625,
+    483.5087585449219,
+    668.02001953125
+   ]
+  ],
+  "en": "**Item Quality Level**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ }
+]

@@ -1,0 +1,642 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    57.111000061035156,
+    155.31809997558594,
+    70.3219985961914
+   ],
+   [
+    34.61289978027344,
+    69.91300201416016,
+    299.09228515625,
+    83.71800231933594
+   ],
+   [
+    35.98680114746094,
+    82.91300201416016,
+    208.87164306640625,
+    96.71800231933594
+   ],
+   [
+    36.13420104980469,
+    95.91300201416016,
+    88.93370056152344,
+    109.89399719238281
+   ],
+   [
+    35.95819854736328,
+    108.91300201416016,
+    94.27970123291016,
+    122.89399719238281
+   ],
+   [
+    35.98789978027344,
+    121.91300201416016,
+    299.49700927734375,
+    135.8939971923828
+   ],
+   [
+    36.0077018737793,
+    134.91299438476562,
+    299.5856628417969,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    300.06817626953125,
+    161.8939971923828
+   ],
+   [
+    36.466400146484375,
+    160.91299438476562,
+    299.88238525390625,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.23309326171875,
+    187.8939971923828
+   ],
+   [
+    35.832801818847656,
+    186.91299438476562,
+    203.77857971191406,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Precognition (30 Minutes)** *The character can see the reflection of future events amongst the forces that shape the shadows around them.* **Cost:** 50 XP **Difficulty:** +0 **Effect:** The character sees a vision of their own future hidden within the shadows. This vision lasts a number of seconds equal to twice the CR of the ritual. The character can look up to CR days into their own future while this effect is active. The higher the CR, the more the character is able to control what these visions focus on (up to GM discretion).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    213.11099243164062,
+    138.26480102539062,
+    226.32200622558594
+   ],
+   [
+    34.61289978027344,
+    225.91299438476562,
+    299.0982971191406,
+    239.71800231933594
+   ],
+   [
+    36.11220169067383,
+    238.91299438476562,
+    154.3710174560547,
+    252.71800231933594
+   ],
+   [
+    36.13420104980469,
+    251.91299438476562,
+    88.93370056152344,
+    265.8940124511719
+   ],
+   [
+    35.95819854736328,
+    264.9129943847656,
+    97.79969787597656,
+    278.8940124511719
+   ],
+   [
+    35.98789978027344,
+    277.9129943847656,
+    299.4154357910156,
+    291.8940124511719
+   ],
+   [
+    36.543399810791016,
+    290.9129943847656,
+    299.1826171875,
+    304.8940124511719
+   ],
+   [
+    36.543399810791016,
+    303.9129943847656,
+    299.5308837890625,
+    317.8940124511719
+   ],
+   [
+    36.24530029296875,
+    316.9129943847656,
+    300.23443603515625,
+    330.8940124511719
+   ],
+   [
+    36.45539855957031,
+    329.9129943847656,
+    179.2793731689453,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Shadow Gate (1 Hour)** *The character binds the shadows, securing an object from prying eyes and the fingers of thieves.* **Cost:** 75 XP **Difficulty:** -20 **Effect:** The character creates an impenetrable shadow gate which secures a target door, chest, or other container or portal. This shadow gate lasts forever, and can only be opened by a shadow key or by the character that created it (with a Free Action). CR cannot be dedicated to this ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    355.9129943847656,
+    301.2764587402344,
+    369.8940124511719
+   ],
+   [
+    36.0077018737793,
+    368.9129943847656,
+    299.5057373046875,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    299.36639404296875,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    242.05084228515625,
+    408.8940124511719
+   ]
+  ],
+  "en": "A Shadowkey is an exceedingly rare and priceless arcane relic, which can be used to bypass shadow gates. It has also been recorded as having other, more esoteric uses, stemming from its ability to unlock possibilities in the shadows.]",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    421.1109924316406,
+    154.92979431152344,
+    434.3219909667969
+   ],
+   [
+    34.61289978027344,
+    433.9129943847656,
+    299.0078430175781,
+    447.7179870605469
+   ],
+   [
+    36.11220169067383,
+    446.9129943847656,
+    298.9704284667969,
+    460.7179870605469
+   ],
+   [
+    36.19029998779297,
+    459.9129943847656,
+    154.89019775390625,
+    473.7179870605469
+   ],
+   [
+    36.13420104980469,
+    472.9129943847656,
+    94.43370056152344,
+    486.8940124511719
+   ],
+   [
+    35.95819854736328,
+    485.9129943847656,
+    299.25811767578125,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    112.31031036376953,
+    512.8939819335938
+   ],
+   [
+    35.98789978027344,
+    511.9129943847656,
+    299.1688537597656,
+    525.8939819335938
+   ],
+   [
+    36.222198486328125,
+    524.9130249023438,
+    299.8245544433594,
+    538.8939819335938
+   ],
+   [
+    36.25630187988281,
+    537.9130249023438,
+    299.9203796386719,
+    551.8939819335938
+   ],
+   [
+    36.25630187988281,
+    550.9130249023438,
+    299.61541748046875,
+    564.8939819335938
+   ],
+   [
+    36.0077018737793,
+    563.9130249023438,
+    299.3965759277344,
+    577.8939819335938
+   ],
+   [
+    36.11220169067383,
+    576.9130249023438,
+    299.9331359863281,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    299.8240051269531,
+    603.8939819335938
+   ],
+   [
+    36.24420166015625,
+    602.9130249023438,
+    299.81524658203125,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.7984313964844,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    299.8346862792969,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    261.7639465332031,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Shadow Double (8 Hours)** *The character forcibly moves an alternate version of someone from another reality to this one. The party in question is usually not happy with this arrangement.* **Cost:** 300 XP **Difficulty:** -30, with an additional -20 penalty if the target is another character. **Effect:** The character being doubled must be chosen as the ritual focus, and thus must take part in the ritual. The character performing the ritual can choose to double themselves. Forcibly pulls an alternate version of the target character into this reality with none of their belongings or equipment,. The higher the CR, the less divergent from this reality’s version of the character the alternate version will be. The exact nature of this character is left entirely to the GM. The GM has complete control over their actions, unless they deem that the character is an exact or near exact duplicate of one of the PCs, in which case the player in question may control themselves and their double.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    667.9130249023438,
+    299.11572265625,
+    681.8939819335938
+   ],
+   [
+    35.58530044555664,
+    680.9130249023438,
+    299.4425354003906,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    299.3885803222656,
+    707.8939819335938
+   ],
+   [
+    36.466400146484375,
+    706.9130249023438,
+    299.1654968261719,
+    720.8939819335938
+   ],
+   [
+    34.550201416015625,
+    719.9130249023438,
+    300.2551574707031,
+    733.8939819335938
+   ]
+  ],
+  "en": "The double enters the world in a pure black “shadow” state (though they are fully physical) and slowly gains color and detail over an hour as they adapt to this plane. Characters exposed to alternate versions of themselves must make a fear test with a +20 bonus, and an additional -5 penalty for each CR above 4:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.24420166015625,
+    56.913002014160156,
+    580.3756103515625,
+    70.89399719238281
+   ],
+   [
+    314.9361877441406,
+    69.91300201416016,
+    580.4567260742188,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.4349365234375,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.2591552734375,
+    109.89399719238281
+   ],
+   [
+    315.54339599609375,
+    108.91300201416016,
+    532.4832763671875,
+    122.89399719238281
+   ]
+  ],
+  "en": "the more exact the duplicate, the more Traumatizing the effect. If the character performing the ritual is duplicating themselves, they are exempt from this requirement. If the alternate version of the character dies, they return to their realm “reset” to the state they were in when they were removed from it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    135.11099243164062,
+    433.1488342285156,
+    148.32200622558594
+   ],
+   [
+    313.6129150390625,
+    147.91299438476562,
+    578.1014404296875,
+    161.71800231933594
+   ],
+   [
+    315.1308898925781,
+    160.91299438476562,
+    511.57757568359375,
+    174.71800231933594
+   ],
+   [
+    315.1341857910156,
+    173.91299438476562,
+    367.9336853027344,
+    187.8939971923828
+   ],
+   [
+    314.95819091796875,
+    186.91299438476562,
+    578.2496337890625,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    506.15142822265625,
+    213.8939971923828
+   ],
+   [
+    314.9879150390625,
+    212.91299438476562,
+    578.3329467773438,
+    226.8939971923828
+   ],
+   [
+    315.24420166015625,
+    225.91299438476562,
+    578.6217651367188,
+    239.8939971923828
+   ],
+   [
+    315.4554138183594,
+    238.91299438476562,
+    578.944091796875,
+    252.8939971923828
+   ],
+   [
+    315.4554138183594,
+    251.91299438476562,
+    467.19927978515625,
+    265.8940124511719
+   ]
+  ],
+  "en": "**Shadow Portal (10 Hours)** *The character shapes the shadows so that they may pass through their realms in an instant to cross great distances.* **Cost:** 75 XP **Difficulty:** -20, with an additional -20 penalty if the desired destination is in another plane or dimension. **Effect:** Creates a portal, within 5 meters of the character, which tunnels through the shadows to target location (the location can be anywhere the character has visited before, as long as they can clearly picture it in their mind).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    277.9129943847656,
+    578.8975830078125,
+    291.8940124511719
+   ],
+   [
+    315.0076904296875,
+    290.9129943847656,
+    578.9869384765625,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.1171264648438,
+    317.8940124511719
+   ],
+   [
+    315.2771911621094,
+    316.9129943847656,
+    578.7575073242188,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    578.3203125,
+    343.8940124511719
+   ],
+   [
+    315.4554138183594,
+    342.9129943847656,
+    578.2797241210938,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    578.1552124023438,
+    369.8940124511719
+   ],
+   [
+    315.24420166015625,
+    368.9129943847656,
+    580.4182739257812,
+    382.8940124511719
+   ],
+   [
+    315.0902099609375,
+    381.9129943847656,
+    578.131103515625,
+    395.8940124511719
+   ],
+   [
+    315.24420166015625,
+    394.9129943847656,
+    578.1651611328125,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    464.95428466796875,
+    421.8940124511719
+   ]
+  ],
+  "en": "When the first character passes through the portal, the character who created it must make an Intelligence test, the difficulty of which is determined by the GM based on how long it has been since the character was at the target location, how far away the location is, their state of mind when the portal was created, other circumstances, and so forth. If they pass this test, then the character (and any subsequent ones) who passes through this portal arrives at the desired destination instantly. On failure, the GM may choose an alternate destination (the nature of which is left to their discretion). The character makes this test at a +5 bonus for each CR.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    433.9129943847656,
+    578.847900390625,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    578.5400390625,
+    460.8940124511719
+   ],
+   [
+    315.24420166015625,
+    459.9129943847656,
+    578.3732299804688,
+    473.8940124511719
+   ],
+   [
+    315.24420166015625,
+    472.9129943847656,
+    578.836181640625,
+    486.8940124511719
+   ],
+   [
+    315.0076904296875,
+    485.9129943847656,
+    577.1488037109375,
+    499.8940124511719
+   ]
+  ],
+  "en": "Anyone passing through the portal must make a Willpower test with a -20 penalty or suffer a minor disharmony when they emerge (adding their degrees of failure to the result on the table). The portal persists for 5 minutes, or until the character who created it closes it (which may be done at will, instantly).",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    512.1110229492188,
+    428.5288391113281,
+    525.322021484375
+   ],
+   [
+    313.6129150390625,
+    524.9130249023438,
+    577.981201171875,
+    538.718017578125
+   ],
+   [
+    315.0813903808594,
+    537.9130249023438,
+    401.40826416015625,
+    551.718017578125
+   ],
+   [
+    315.1341857910156,
+    550.9130249023438,
+    367.9336853027344,
+    564.8939819335938
+   ],
+   [
+    314.95819091796875,
+    563.9130249023438,
+    376.7996826171875,
+    577.8939819335938
+   ],
+   [
+    314.9879150390625,
+    576.9130249023438,
+    577.9600219726562,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    578.6312866210938,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    578.0369873046875,
+    616.8939819335938
+   ],
+   [
+    314.8327941894531,
+    615.9130249023438,
+    578.1795654296875,
+    629.8939819335938
+   ],
+   [
+    315.24420166015625,
+    628.9130249023438,
+    578.626708984375,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    577.695068359375,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Shadow Scry (5 Minutes)** *The character peers through the shadows themselves, casting their gaze across the world.* **Cost:** 50 XP **Difficulty:** -10 **Effect:** The character sees events currently happening somewhere else: the higher the CR the more the character can control what the vision centers on, and the more detail they receive from the vision. The vision lasts a number of seconds equal to three times the CR of the ritual. This counts as “visiting” a location for the purposes of choosing a target for the Shadow Portal power.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ }
+]

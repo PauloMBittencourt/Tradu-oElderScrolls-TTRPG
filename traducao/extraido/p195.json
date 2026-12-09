@@ -1,0 +1,694 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    56.391998291015625,
+    88.0360107421875,
+    70.38400268554688
+   ]
+  ],
+  "en": "Fleshmend",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.07490158081055,
+    69.91300201416016,
+    298.9549255371094,
+    83.71800231933594
+   ],
+   [
+    36.11220169067383,
+    82.91300201416016,
+    210.06329345703125,
+    96.89399719238281
+   ],
+   [
+    36.15620040893555,
+    96.11100006103516,
+    95.86420440673828,
+    109.3219985961914
+   ],
+   [
+    35.86140060424805,
+    109.11100006103516,
+    94.34840393066406,
+    122.3219985961914
+   ],
+   [
+    35.93619918823242,
+    121.91300201416016,
+    299.38140869140625,
+    135.8939971923828
+   ],
+   [
+    36.466400146484375,
+    134.91299438476562,
+    299.2100524902344,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    164.22811889648438,
+    161.8939971923828
+   ]
+  ],
+  "en": "*Used frequently to heal grievous wounds, Fleshmend is popular among any Pain Sorcerer expecting trouble*. **Cost: 125 XP 2 PP per d10** If Fleshmend meets or exceeds the target’s Endurance score, all of the target’s Wounds are immediately considered treated, and the character regains (EB) HP.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    173.91299438476562,
+    299.64111328125,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.2403564453125,
+    200.8939971923828
+   ],
+   [
+    36.299198150634766,
+    199.91299438476562,
+    298.5088806152344,
+    213.8939971923828
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, the target instead heals for only EB HP. This spell can bring a character to full HP while they have active wounds without maiming them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    225.39199829101562,
+    81.94331359863281,
+    239.38400268554688
+   ]
+  ],
+  "en": "Trollblood",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.195899963378906,
+    238.91299438476562,
+    299.0298156738281,
+    252.71800231933594
+   ],
+   [
+    35.98680114746094,
+    251.91299438476562,
+    298.8570556640625,
+    265.7179870605469
+   ],
+   [
+    36.079200744628906,
+    264.9129943847656,
+    156.01004028320312,
+    278.7179870605469
+   ],
+   [
+    36.15620040893555,
+    278.1109924316406,
+    95.86420440673828,
+    291.3219909667969
+   ],
+   [
+    35.86140060424805,
+    291.1109924316406,
+    94.34840393066406,
+    304.3219909667969
+   ],
+   [
+    35.93619918823242,
+    303.9129943847656,
+    299.14007568359375,
+    317.8940124511719
+   ],
+   [
+    36.45539855957031,
+    316.9129943847656,
+    299.17828369140625,
+    330.8940124511719
+   ],
+   [
+    36.277198791503906,
+    329.9129943847656,
+    301.3189697265625,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    298.6312255859375,
+    356.8940124511719
+   ]
+  ],
+  "en": "*Harnessing the power of hypermetabolism and taking inspiration from the trolls that plague Cyrodiil’s wilderness, the Trollblood spell is popular for obvious reasons.* **Cost: 125 XP 2 PP per d10** If Trollblood meets or exceeds the target’s Endurance score, the character gains the Regeneration ([Caster’s WB]) trait for one minute. If the spell falls short of the target’s Endurance score, the target instead gains the Regeneration (1) trait for one minute.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    368.3919982910156,
+    81.52069854736328,
+    382.3840026855469
+   ]
+  ],
+  "en": "Painsurge",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    381.9129943847656,
+    298.7674255371094,
+    395.7179870605469
+   ],
+   [
+    36.13090133666992,
+    394.9129943847656,
+    119.0038070678711,
+    408.7179870605469
+   ],
+   [
+    36.15620040893555,
+    408.1109924316406,
+    95.86420440673828,
+    421.3219909667969
+   ],
+   [
+    35.86140060424805,
+    421.1109924316406,
+    94.34840393066406,
+    434.3219909667969
+   ],
+   [
+    35.93619918823242,
+    433.9129943847656,
+    299.16619873046875,
+    447.8940124511719
+   ],
+   [
+    36.24420166015625,
+    446.9129943847656,
+    299.2900085449219,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    113.77220916748047,
+    473.8940124511719
+   ]
+  ],
+  "en": "*The Pain Sorcerer harnesses the raw power of agony, and lights their targets’ nerves alight.* **Cost: 125 XP 2 PP per d10** If Painsurge meets or exceeds the target’s Endurance score, the target is wracked with crippling pain, and suffers a -30 on all tests for 1 minute.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    485.9129943847656,
+    299.6422119140625,
+    499.8940124511719
+   ],
+   [
+    36.24420166015625,
+    498.9129943847656,
+    299.21014404296875,
+    512.8939819335938
+   ],
+   [
+    36.24420166015625,
+    511.9129943847656,
+    187.4931182861328,
+    525.8939819335938
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, the target instead suffers a -10 on all tests for one round. This spell does not cause the target to gain Fatigue.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    537.3920288085938,
+    96.46070861816406,
+    551.3839721679688
+   ]
+  ],
+  "en": "Hemorrhage",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.7317008972168,
+    550.9130249023438,
+    299.1595764160156,
+    564.718017578125
+   ],
+   [
+    36.11220169067383,
+    563.9130249023438,
+    154.10813903808594,
+    577.718017578125
+   ],
+   [
+    36.15620040893555,
+    577.1110229492188,
+    95.86420440673828,
+    590.322021484375
+   ],
+   [
+    35.86140060424805,
+    590.1110229492188,
+    94.34840393066406,
+    603.322021484375
+   ],
+   [
+    35.93619918823242,
+    602.9130249023438,
+    301.5436706542969,
+    616.8939819335938
+   ],
+   [
+    36.24420166015625,
+    615.9130249023438,
+    299.3081359863281,
+    629.8939819335938
+   ],
+   [
+    36.543399810791016,
+    628.9130249023438,
+    299.46484375,
+    642.8939819335938
+   ],
+   [
+    36.466400146484375,
+    641.9130249023438,
+    158.30130004882812,
+    655.8939819335938
+   ]
+  ],
+  "en": "*Ayleid Pain Sorcerers could use their magics to rupture the organs and blood vessels of their foes.* **Cost: 125 XP 2 PP per d10** If Hemorrhage meets or exceeds the target’s Endurance score, the target immediately gains the Bleeding (2) condition, and suffers the Organ Damage condition, which must be treated exactly as if it were a wound.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    667.9130249023438,
+    299.64111328125,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    299.4809265136719,
+    694.8939819335938
+   ],
+   [
+    36.45539855957031,
+    693.9130249023438,
+    170.456298828125,
+    707.8939819335938
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, the target instead gains the Bleeding (1) condition. This spell does not cause the target to gain Fatigue.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    368.7712097167969,
+    70.38400268554688
+   ]
+  ],
+  "en": "Siphon Life",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    69.91300201416016,
+    577.90576171875,
+    83.71800231933594
+   ],
+   [
+    315.1308898925781,
+    82.91300201416016,
+    390.1728515625,
+    96.71800231933594
+   ],
+   [
+    315.15618896484375,
+    96.11100006103516,
+    374.8642272949219,
+    109.3219985961914
+   ],
+   [
+    314.89990234375,
+    109.11100006103516,
+    373.386962890625,
+    122.3219985961914
+   ],
+   [
+    314.9361877441406,
+    121.91300201416016,
+    580.5162963867188,
+    135.8939971923828
+   ],
+   [
+    315.24420166015625,
+    134.91299438476562,
+    578.3046264648438,
+    148.8939971923828
+   ],
+   [
+    315.4554138183594,
+    147.91299438476562,
+    578.2119750976562,
+    161.8939971923828
+   ],
+   [
+    314.85040283203125,
+    160.91299438476562,
+    397.1304626464844,
+    174.8939971923828
+   ]
+  ],
+  "en": "*The Pain Sorcerer strips the flesh and blood off their target to mend their own wounds.* **Cost: 150 XP 3 PP per d10** If Siphon Life meets or exceeds the target’s Endurance score, the target immediately takes 2d10 Magic damage, and the caster is healed for the amount of damage dealt. This ignores Natural Toughness.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    186.91299438476562,
+    578.6421508789062,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    578.3994140625,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.3405151367188,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.2784423828125,
+    239.8939971923828
+   ],
+   [
+    315.4554138183594,
+    238.91299438476562,
+    578.3043823242188,
+    252.8939971923828
+   ],
+   [
+    314.8327941894531,
+    251.91299438476562,
+    577.9397583007812,
+    265.8940124511719
+   ],
+   [
+    315.24420166015625,
+    264.9129943847656,
+    424.1101379394531,
+    278.8940124511719
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, the target instead takes 1d10 Magic damage, and the caster heals for half the amount of damage dealt. If a target dies from this spell’s damage, they explode into a fine mist of bone and blood, and cause a Horror -10 test for all characters in the immediate vicinity of the unfortunate victim. This spell does not cause the target to gain Fatigue.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    290.3919982910156,
+    384.3994140625,
+    304.3840026855469
+   ]
+  ],
+  "en": "Disguise Flesh",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    303.9129943847656,
+    578.03564453125,
+    317.7179870605469
+   ],
+   [
+    315.1308898925781,
+    316.9129943847656,
+    398.7738037109375,
+    330.7179870605469
+   ],
+   [
+    315.15618896484375,
+    330.1109924316406,
+    374.8642272949219,
+    343.3219909667969
+   ],
+   [
+    314.3092041015625,
+    343.1109924316406,
+    372.7962646484375,
+    356.3219909667969
+   ],
+   [
+    314.9361877441406,
+    355.9129943847656,
+    580.693115234375,
+    369.8940124511719
+   ],
+   [
+    315.24420166015625,
+    368.9129943847656,
+    578.4142456054688,
+    382.8940124511719
+   ],
+   [
+    315.54339599609375,
+    381.9129943847656,
+    578.0479736328125,
+    395.8940124511719
+   ],
+   [
+    315.2771911621094,
+    394.9129943847656,
+    498.31390380859375,
+    408.8940124511719
+   ]
+  ],
+  "en": "*The Pain Sorcerer can disguise and shape the flesh of their target to appear as another.* **Cost: 100 XP 1 PP per d10** If Disguise Flesh meets or exceeds the target’s Endurance score, the target is successfully disguised and can take the form of a specific character or creature the caster personally has seen and memorized the appearance of for one hour.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    420.9129943847656,
+    578.6421508789062,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.65673828125,
+    447.8940124511719
+   ],
+   [
+    315.54339599609375,
+    446.9129943847656,
+    509.4811096191406,
+    460.8940124511719
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, the target instead can be disguised as a member of a different race or species, but no one in particular for one hour.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    472.3919982910156,
+    378.5674743652344,
+    486.3840026855469
+   ]
+  ],
+  "en": "Blood Frenzy",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    485.9129943847656,
+    561.8785400390625,
+    499.7179870605469
+   ],
+   [
+    315.15618896484375,
+    499.1109924316406,
+    374.8642272949219,
+    512.322021484375
+   ],
+   [
+    314.3092041015625,
+    512.1110229492188,
+    372.7962646484375,
+    525.322021484375
+   ],
+   [
+    314.9361877441406,
+    524.9130249023438,
+    580.5081787109375,
+    538.8939819335938
+   ],
+   [
+    315.24420166015625,
+    537.9130249023438,
+    578.26220703125,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.5030517578125,
+    564.8939819335938
+   ],
+   [
+    314.5852966308594,
+    563.9130249023438,
+    433.7262878417969,
+    577.8939819335938
+   ]
+  ],
+  "en": "*The Pain Sorcerer drives their target into a furious blood rage.* **Cost: 100 XP 1 PP per d10** If Blood Frenzy meets or exceeds the target’s Endurance score, the target gains the Frenzy condition and the caster can choose if they maintain their composure or attack the nearest target (friend or foe) for 1 minute.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    589.9130249023438,
+    578.43359375,
+    603.8939819335938
+   ],
+   [
+    315.24420166015625,
+    602.9130249023438,
+    462.88623046875,
+    616.8939819335938
+   ]
+  ],
+  "en": "If the spell falls short of the target’s Endurance score, they gain the Frenzy condition for 1 minute.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ }
+]

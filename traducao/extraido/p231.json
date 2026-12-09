@@ -1,0 +1,786 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.9651985168457,
+    52.93600082397461,
+    268.1043701171875,
+    71.51200103759766
+   ]
+  ],
+  "en": "New Trait: Convergence Rating (X)",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    69.91300201416016,
+    299.1661682128906,
+    83.89399719238281
+   ],
+   [
+    36.222198486328125,
+    82.91300201416016,
+    299.55120849609375,
+    96.89399719238281
+   ],
+   [
+    35.81740188598633,
+    95.91300201416016,
+    299.4472351074219,
+    109.89399719238281
+   ],
+   [
+    36.222198486328125,
+    108.91300201416016,
+    173.2909698486328,
+    122.89399719238281
+   ]
+  ],
+  "en": "A character with this trait has the ability to converge alternate realities to change their own world through the use of Shadow Magic. The X value of the trait, which ranges from 1-10, represents their raw ability to do so.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    134.91299438476562,
+    299.6845397949219,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    299.3371276855469,
+    161.8939971923828
+   ],
+   [
+    36.25630187988281,
+    160.91299438476562,
+    299.2662658691406,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.3647766113281,
+    187.8939971923828
+   ],
+   [
+    36.24420166015625,
+    186.91299438476562,
+    299.1147766113281,
+    200.8939971923828
+   ],
+   [
+    35.925201416015625,
+    199.91299438476562,
+    299.12103271484375,
+    213.8939971923828
+   ],
+   [
+    36.25630187988281,
+    212.91299438476562,
+    133.82521057128906,
+    226.8939971923828
+   ]
+  ],
+  "en": "Convergence Rating (CR) is the measure of a character’s raw ability to manipulate shadow: the higher their CR the more powerful they will be. CR is measured on a scale of 1-10, and is represented by the Convergence Rating (X) trait. CR plays an important role in the use of Congruence Powers and Congruence Rituals, both abilities that manipulate shadows in order to produce certain effects.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    234.93600463867188,
+    171.85479736328125,
+    253.51199340820312
+   ]
+  ],
+  "en": "Congruence Abilities",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    251.91299438476562,
+    299.5351867675781,
+    265.8940124511719
+   ],
+   [
+    36.543399810791016,
+    264.9129943847656,
+    270.1525573730469,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Congruence Powers** are the result of a shadow mage twisting shadows in order to affect the forces that created them.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.15620040893555,
+    290.9129943847656,
+    299.7584228515625,
+    304.8940124511719
+   ],
+   [
+    36.222198486328125,
+    303.9129943847656,
+    299.1969909667969,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    153.14671325683594,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Congruence Rituals** are similar to Congruence Powers, but they require more preparation and focus to utilize. Neither Powers or Rituals require magicka.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    342.9129943847656,
+    299.29290771484375,
+    356.8940124511719
+   ],
+   [
+    36.45539855957031,
+    355.9129943847656,
+    299.4505310058594,
+    369.8940124511719
+   ],
+   [
+    36.24420166015625,
+    368.9129943847656,
+    299.45098876953125,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.5916442871094,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.2541809082031,
+    408.8940124511719
+   ],
+   [
+    36.45539855957031,
+    407.9129943847656,
+    299.0386962890625,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    299.46148681640625,
+    434.8940124511719
+   ],
+   [
+    36.18920135498047,
+    433.9129943847656,
+    299.9060363769531,
+    447.8940124511719
+   ],
+   [
+    36.466400146484375,
+    446.9129943847656,
+    299.2123718261719,
+    460.8940124511719
+   ],
+   [
+    36.45539855957031,
+    459.9129943847656,
+    213.77316284179688,
+    473.8940124511719
+   ]
+  ],
+  "en": "Shadow Magic is based entirely within the character’s governing characteristic, which was FGdetermined by which ritual granted them the ability. Shadow mages who use their Intelligence can intellectually deduce reality down to the circumstances they want to occur with such pristine precision that the shadows have no choice but to obey. Those who use their Perception have the ability to perceive between the cracks of their own universe and use or pull out the shadows and alternate occurrences that they desire. Lastly, those who use their Personality have the guile to convince the shadows to do their bidding.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.16389846801758,
+    485.3919982910156,
+    166.25469970703125,
+    499.3840026855469
+   ]
+  ],
+  "en": "Using Congruence Abilities",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    498.9129943847656,
+    299.512451171875,
+    512.8939819335938
+   ],
+   [
+    36.277198791503906,
+    511.9129943847656,
+    299.2920837402344,
+    525.8939819335938
+   ],
+   [
+    36.466400146484375,
+    524.9130249023438,
+    191.6686553955078,
+    538.8939819335938
+   ]
+  ],
+  "en": "When utilizing either Congruence Powers or Rituals, the shadow magician will partition their raw ability to dedicate a portion of their power to the power or ritual.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.410400390625,
+    550.9130249023438,
+    299.768310546875,
+    564.8939819335938
+   ],
+   [
+    36.466400146484375,
+    563.9130249023438,
+    299.42706298828125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.6459655761719,
+    590.8939819335938
+   ],
+   [
+    36.11220169067383,
+    589.9130249023438,
+    299.3018798828125,
+    603.8939819335938
+   ],
+   [
+    36.45539855957031,
+    602.9130249023438,
+    275.2004089355469,
+    616.8939819335938
+   ]
+  ],
+  "en": "To cast a power or perform a ritual, first, the character must decide how much of their Convergence Rating they are committing (a whole number above 0), then they will roll the Governing Characteristic (GC) granted by their initiation ritual with a certain bonus or penalty specified by the power or ritual.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    628.9130249023438,
+    301.6101989746094,
+    642.8939819335938
+   ],
+   [
+    36.24420166015625,
+    641.9130249023438,
+    299.2984619140625,
+    655.8939819335938
+   ],
+   [
+    36.25630187988281,
+    654.9130249023438,
+    299.8102111816406,
+    668.8939819335938
+   ],
+   [
+    36.222198486328125,
+    667.9130249023438,
+    198.49746704101562,
+    681.8939819335938
+   ]
+  ],
+  "en": "For each point lower the chosen CR is than their maximum CR, the character receives a +10 bonus to their GC test. For each point higher the chosen CR is than their max CR, the character receives a -10 penalty to their GC test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    693.9130249023438,
+    299.2779235839844,
+    707.8939819335938
+   ],
+   [
+    36.24420166015625,
+    706.9130249023438,
+    299.15411376953125,
+    720.8939819335938
+   ],
+   [
+    36.45539855957031,
+    719.9130249023438,
+    299.0751647949219,
+    733.8939819335938
+   ]
+  ],
+  "en": "If the character uses less CR than their maximum and passes the test, then the power or ritual succeeds. If, under the same circumstance, they fail the test, then the power or ritual fails",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4664001464844,
+    56.913002014160156,
+    578.7723388671875,
+    70.89399719238281
+   ],
+   [
+    315.189208984375,
+    69.91300201416016,
+    578.3470458984375,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.4945678710938,
+    96.89399719238281
+   ],
+   [
+    314.8174133300781,
+    95.91300201416016,
+    578.4326782226562,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.7713012695312,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    436.32464599609375,
+    135.8939971923828
+   ]
+  ],
+  "en": "and the character suffers a Minor Disharmony. If the character uses more CR than their maximum, and passes the test, then the power or ritual succeeds and they automatically trigger a Minor Disharmony. If, under the same circumstance, they fail the test, then the power or ritual fails and they automatically trigger a Major Disharmony.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    147.91299438476562,
+    578.5401611328125,
+    161.8939971923828
+   ],
+   [
+    315.4554138183594,
+    160.91299438476562,
+    578.9124145507812,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.96728515625,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    367.6163330078125,
+    200.8939971923828
+   ]
+  ],
+  "en": "If the character critically succeeds while making their shadow casting test, no disharmonies are triggered regardless of CR expenditure. However, if they critically fail, they trigger a major disharmony.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    212.91299438476562,
+    578.3425903320312,
+    226.8939971923828
+   ],
+   [
+    315.4554138183594,
+    225.91299438476562,
+    578.4600219726562,
+    239.8939971923828
+   ],
+   [
+    315.2991943359375,
+    238.91299438476562,
+    578.32470703125,
+    252.8939971923828
+   ],
+   [
+    315.4554138183594,
+    251.91299438476562,
+    578.6712646484375,
+    265.8940124511719
+   ],
+   [
+    315.4664001464844,
+    264.9129943847656,
+    578.400146484375,
+    278.8940124511719
+   ],
+   [
+    315.25628662109375,
+    277.9129943847656,
+    578.4093627929688,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    421.83319091796875,
+    304.8940124511719
+   ]
+  ],
+  "en": "If the character is using a congruence power or performing a congruence ritual by thought alone, the congruence test suffers a -20 penalty. Using a congruence power or performing a congruence ritual with only one hand imposes a -10 penalty on the power or ritual test. If the character is performing the power or ritual without any hand motions, the power or ritual test suffers a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    316.3919982910156,
+    409.6900939941406,
+    330.3840026855469
+   ]
+  ],
+  "en": "Congruence Powers",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    329.9129943847656,
+    578.2557373046875,
+    343.8940124511719
+   ],
+   [
+    315.24530029296875,
+    342.9129943847656,
+    578.9876708984375,
+    356.8940124511719
+   ],
+   [
+    315.2673034667969,
+    355.9129943847656,
+    577.5731201171875,
+    369.8940124511719
+   ]
+  ],
+  "en": "A character can only use Congruence Powers that they have learned. Any character with a Convergence Rating of one or higher can learn powers by spending the XP listed with the power.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    381.9129943847656,
+    578.7482299804688,
+    395.8940124511719
+   ],
+   [
+    315.4554138183594,
+    394.9129943847656,
+    578.443359375,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    578.4501342773438,
+    421.8940124511719
+   ],
+   [
+    315.2221984863281,
+    420.9129943847656,
+    572.5355834960938,
+    434.8940124511719
+   ]
+  ],
+  "en": "While Congruence Powers are considered magic, they do not count as spells when considered by other effects, including traits or talents. Activating Congruence Powers follow special rules that are similar to the rules for casting Spells in combat:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    433.9129943847656,
+    576.9293212890625,
+    447.8940124511719
+   ],
+   [
+    334.3113098144531,
+    446.9129943847656,
+    578.2406616210938,
+    460.8940124511719
+   ],
+   [
+    334.089111328125,
+    459.9129943847656,
+    406.3800048828125,
+    473.8940124511719
+   ]
+  ],
+  "en": "The test for activating the Congruence Power is also the attack test, and the caster’s degrees of success are compared to the defender’s.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    472.9129943847656,
+    578.5347900390625,
+    486.8940124511719
+   ],
+   [
+    334.1221008300781,
+    485.9129943847656,
+    522.7150268554688,
+    499.8940124511719
+   ]
+  ],
+  "en": "Congruence Power tests **can** suffer from circumstantial modifiers that the GM rules are appropriate.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    498.9129943847656,
+    577.6526489257812,
+    512.8939819335938
+   ]
+  ],
+  "en": "Congruence Powers **cannot** gain or benefit from advantages.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    511.9129943847656,
+    578.8414306640625,
+    525.8939819335938
+   ],
+   [
+    333.2771911621094,
+    524.9130249023438,
+    401.883056640625,
+    538.8939819335938
+   ]
+  ],
+  "en": "Congruence Powers **cannot** be parried or countered, only blocked/evaded.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    537.9130249023438,
+    578.243896484375,
+    551.8939819335938
+   ],
+   [
+    332.9142150878906,
+    550.9130249023438,
+    393.61224365234375,
+    564.8939819335938
+   ]
+  ],
+  "en": "Congruence Powers **cannot** benefit from the use of Stamina Point abilities.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    576.9130249023438,
+    576.8640747070312,
+    590.8939819335938
+   ],
+   [
+    315.25628662109375,
+    589.9130249023438,
+    578.5516357421875,
+    603.8939819335938
+   ],
+   [
+    315.1122131347656,
+    602.9130249023438,
+    578.2811279296875,
+    616.8939819335938
+   ],
+   [
+    315.2771911621094,
+    615.9130249023438,
+    578.154052734375,
+    629.8939819335938
+   ],
+   [
+    315.4554138183594,
+    628.9130249023438,
+    503.5973815917969,
+    642.8939819335938
+   ]
+  ],
+  "en": "Each power has a default difficulty associated with it. This bonus/ penalty is used on top of the character’s bonus when committing CR. For some powers, the default difficulty is also a formula based on the duration of the power, which is another variable chosen by the caster when the power is used.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    654.9130249023438,
+    578.141845703125,
+    668.8939819335938
+   ],
+   [
+    314.5072021484375,
+    667.9130249023438,
+    578.17724609375,
+    681.8939819335938
+   ],
+   [
+    315.2673034667969,
+    680.9130249023438,
+    578.2003784179688,
+    694.8939819335938
+   ],
+   [
+    315.0902099609375,
+    693.9130249023438,
+    578.6051635742188,
+    707.8939819335938
+   ],
+   [
+    315.4664001464844,
+    706.9130249023438,
+    510.020263671875,
+    720.8939819335938
+   ]
+  ],
+  "en": "Activating a Congruence power requires the use of the listed Action type and that the character have both hands free. For each hand that is not free, the character suffers a -20 penalty to the GC test. Talents which lower these requirements for spellcasting apply to activating congruence powers as well.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ }
+]

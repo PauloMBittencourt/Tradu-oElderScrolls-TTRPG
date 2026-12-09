@@ -1,0 +1,242 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**ENC**
+
+@@ 3 celula
+**Preço**
+
+@@ 4 celula
+Ábaco
+
+@@ 5 celula
+Mochila pequena (comporta 10 ENC)
+
+@@ 6 celula
+Mochila grande (comporta 20 ENC)
+
+@@ 7 celula
+Saco de Dormir
+
+@@ 8 celula
+Cobertor
+
+@@ 9 celula
+Garrafa (vidro)
+
+@@ 10 celula
+Estrepes (saco com 20)
+
+@@ 11 celula
+Vela
+
+@@ 12 celula
+Estojo (mapa/pergaminho)
+
+@@ 13 celula
+Corrente (3 metros)
+
+@@ 14 celula
+Giz (unidade)
+
+@@ 15 celula
+Baú (comporta 20 ENC)
+
+@@ 16 celula
+Kit de Escalada
+
+@@ 17 celula
+Pé de Cabra
+
+@@ 18 celula
+Frasco
+
+@@ 19 celula
+Gancho de Escalada
+
+@@ 20 celula
+Martelo/Serra/Maço/Cinzel
+
+@@ 21 celula
+Kit de Curandeiro
+
+@@ 22 celula
+Símbolo Sagrado
+
+@@ 23 celula
+Ampulheta
+
+@@ 24 celula
+Armadilha de Caça (gaiola pequena)
+
+@@ 25 celula
+Armadilha de Caça (mandíbulas grandes)
+
+@@ 26 celula
+Tinta (garrafa)
+
+@@ 27 celula
+Pena
+
+@@ 28 celula
+Prego de Ferro
+
+@@ 29 celula
+Jarro
+
+@@ 30 celula
+Escada (corda, 3 metros)
+
+@@ 31 celula
+Lanterna (direcional)
+
+@@ 32 celula
+Lanterna (com tampa)
+
+@@ 33 celula
+Fechadura (por limiar de sucesso)
+
+@@ 34 celula
+Lupa
+
+@@ 35 celula
+Algemas
+
+@@ 36 celula
+Espelho (pequeno)
+
+@@ 37 celula
+**Tipo**
+
+@@ 38 celula
+**ENC**
+
+@@ 39 celula
+**Preço**
+
+@@ 40 celula
+Óleo (frasco)
+
+@@ 41 celula
+Papel (10 folhas)
+
+@@ 42 celula
+Pergaminho (10 folhas)
+
+@@ 43 celula
+Picareta (mineiro)
+
+@@ 44 celula
+Vara (3 metros)
+
+@@ 45 celula
+Panela
+
+@@ 46 celula
+Bolsa (comporta 5 ENC)
+
+@@ 47 celula
+Aljava (comporta 30 flechas/virotes)
+
+@@ 48 celula
+Rações (2 dias)
+
+@@ 49 celula
+Corda (cânhamo, 20 metros)
+
+@@ 50 celula
+Corda (seda, 20 metros)
+
+@@ 51 celula
+em pelo menos uma das mãos)
+
+@@ 52 celula
+Balança de Mercador
+
+@@ 53 celula
+Pá
+
+@@ 54 celula
+Luneta
+
+@@ 55 celula
+Kit de Sobrevivência (pederneira, faca, etc.)
+
+@@ 56 celula
+Tenda (por pessoa)
+
+@@ 57 celula
+Tocha (inclui óleo)
+
+@@ 58 celula
+Ampola (1 poção)
+
+@@ 59 celula
+Odre (2 litros)
+
+@@ 60 celula
+Apito
+
+@@ 61 celula
+**Tipo**
+
+@@ 62 celula
+**ENC**
+
+@@ 63 celula
+**Preço**
+
+@@ 64 celula
+Alquimista (Campo) (ingredientes até Prof. 4)
+
+@@ 65 celula
+Alquimista (Laboratório)
+
+@@ 66 celula
+*
+
+@@ 67 celula
+Forja
+
+@@ 68 celula
+*
+
+@@ 69 celula
+Ofício Delicado (joalheiro, cartógrafo, etc.)
+
+@@ 70 celula
+Ofício Simples (oleiro, carpinteiro, etc.)
+
+@@ 71 celula
+Ladrão (gazuas, sondas, etc.)
+
+@@ 72 celula
+Cozinha (viagem)
+
+@@ 73 titulo
+Equipamento de Aventura
+
+@@ 74 par
+Entre ferramentas e suprimentos, há muitos itens úteis na estrada. Um item de qualidade Superior concede +10 nos testes associados; um Inferior impõe −10.
+
+@@ 75 par
+**Recipientes como sacos, mochilas e baús comportam a quantidade de ENC indicada, mas reduzem pela metade o ENC efetivo do conteúdo, desde que os objetos caibam neles.**
+
+@@ 76 centro
+**Equipamento de Aventura**
+
+@@ 77 centro
+Saco (comporta 30 ENC; deve ser carregado
+
+@@ 78 titulo
+Ferramentas
+
+@@ 79 par
+Algumas profissões exigem ferramentas especializadas. Certas ferramentas são fáceis de transportar; outras, não. Conjuntos de qualidade Superior concedem +10 nos testes associados; os Inferiores impõem −10.
+
+@@ 80 centro
+**Ferramentas**
+
+@@ 81 par
+*Este conjunto é grande demais para uma pessoa carregar e precisa de um espaço próprio.*

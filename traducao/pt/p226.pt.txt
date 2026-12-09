@@ -1,0 +1,74 @@
+@@ 1 titulo
+Lorde Vampiro
+
+@@ 2 par
+*“Seu sangue é puro. Pouco importa se Molag Bal o criou ou se bebeu de outro Lorde Vampiro: agora você é um deus entre mortais.”* **Exige vampirismo e ter bebido de um Lorde Vampiro ou recebido a bênção direta de Molag Bal. Custa 1000 XP.**
+
+@@ 3 par
+Este avanço de elite concede os traços abaixo, substituindo os anteriores quando couber:
+
+@@ 4 item
+Amaldiçoado pela Aurora (3)
+
+@@ 5 item
+Imunidade (Armas Normais)
+
+@@ 6 item
+Fraqueza (Fogo, 4)
+
+@@ 7 item
+Manto do Lorde
+
+@@ 8 titulo
+Manto do Lorde
+
+@@ 9 par
+O vampiro gasta 2 PA para assumir o manto do Lorde Vampiro. Seu corpo se fortalece, cria asas e transforma o rosto num morcego humanoide monstruoso. Todos que presenciarem a transformação testam Pânico. Pode voltar à forma normal à vontade.
+
+@@ 10 titulo
+Forma de Lorde Vampiro
+
+@@ 11 par
+Enquanto usa o manto, ganha:
+
+@@ 12 item
+Armas Naturais (Presas, 1d12 Fendente, Mágica)
+
+@@ 13 item
+Voador (3)
+
+@@ 14 item
++1 no máximo de PVg
+
+@@ 15 item
+Recupera 10 PV e aumenta o máximo de PV em 10
+
+@@ 16 item
+Ataques desarmados e mordidas ganham Explorar Fraqueza
+
+@@ 17 item
+Resistência Natural (4)
+
+@@ 18 titulo
+Talentos de Lorde Vampiro
+
+@@ 19 par
+Quem possui este avanço de elite pode comprar estes talentos.
+
+@@ 20 titulo
+Asas Evoluídas
+
+@@ 21 par
+*“Suas asas membranosas deixam de ser vestígios inúteis e permitem voar de verdade.”* **Especialista (Agilidade)** Na forma do manto, substitua Voador pelo traço Voador (Velocidade de Movimento).
+
+@@ 22 titulo
+Garras Venenosas
+
+@@ 23 par
+*“Suas garras agora trazem o veneno do ódio sobrenatural de Bal.”* **Especialista (Força, Agilidade)** Na forma de Lorde Vampiro, as garras causam +2 de dano de veneno. Os alvos testam Resistência +0; em caso de falha, ficam Paralisados por 1 rodada.
+
+@@ 24 titulo
+Sangue de Bal
+
+@@ 25 par
+*“Seu sangue puro carrega o poder dominador de Molag Bal.”* **Mestre (Vontade)** No Rito da Subjugação, o limiar do teste estendido cai para 10 graus de sucesso. Libertar servos exige Dissipar de nível 6 ou superior. O vampiro pode ver e ouvir por meio deles quando quiser, e eles deixam de sofrer a penalidade de Inteligência do rito.

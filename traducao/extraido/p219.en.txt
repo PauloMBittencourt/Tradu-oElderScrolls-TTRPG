@@ -1,0 +1,68 @@
+@@ 1 titulo
+Warden
+
+@@ 2 par
+*The character has become a Warden after devoting themselves to the will of Y’ffre.* **Costs 750 XP if a Bosmer or being trained, otherwise 1000 XP.** The character gains the ability to train Conte Y’ffre & Frostfall skills, learn and use Warden Spells and Talents.
+
+@@ 3 titulo
+The Tales of Y’ffre
+
+@@ 4 par
+The character gains the ability to train Conte Y’ffre & Frostfall skills, learn and use Warden Spells and Talents.
+
+@@ 5 titulo
+Skill: Conte Y’ffre (Willpower, Personality)
+
+@@ 6 par
+*Example Specializations: Bears, Cliff Racers, Familiar* Striking pacts with beasts and plants alike, the Warden tells tales of nature’s warmth and compassion, its capacity for growth, or the wrath of nature scorned. Your GM may ask you to test Conte Y’ffre when:
+
+@@ 7 item
+Attempting to convey your intent to an animal.
+
+@@ 8 item
+Attempting to gauge the state of nature around you.
+
+@@ 9 item
+Attempting to use Conte Y’ffre spells or talents.
+
+@@ 10 titulo
+Skill: Conte Frostfall (Willpower, Personality)
+
+@@ 11 par
+*Example Specializations: Same as Spell origin schools* Embodying the Frostfall, the Wardens tale unleashes the wrath of harsh winter; frost, blizzards and decay upon foes. Characters can utilize the Conte Frostfall (using Willpower or Personality) as if it were the relevant Magic School skill when casting or purchasing Conventional Spells with the [Frost] Attribute, or which deals Frost based damage.
+
+@@ 12 par
+Any talent that can affect the original spell still functions as if it was cast with the original School.
+
+@@ 13 titulo
+Warden Talents
+
+@@ 14 par
+These talents enhances the character’s use of the abilities granted to them by the Conte. In order to purchase or use any of these talents, a character must first possess the Warden Elite Advance.
+
+@@ 15 titulo
+Tale of Tongues
+
+@@ 16 par
+*The Warden knows the ancient tales of the secret tongues of birds and words of wolves.* **Apprentice (Willpower, Personality)** By spending 5 Magicka, the Character can use the Beast Tongue Racial Ability of the Bosmer for a number of minutes equal to their Prs Bonus. If the character is a Bosmer they can use this talent at the same cost to ignore the Perception test to speak with unfamiliar animals entirely. The talent can be used this way before or after the test.
+
+@@ 17 titulo
+Tales of Kinship
+
+@@ 18 par
+*The Warden knows the secret stories of Y’ffre’s creatures, and can weave themselves to become a part of them.* **Journeyman (Willpower, Personality) Requires: Tale of Tongues** Any creature from the list in the Call of Nature spell that has been sufficiently calmed by the use of the Profession[Animal Training] skill or through the use of Beast Tongue can, over the course of a Long Rest, become the target of a ritual. This ritual requires 50 drakes worth of ritual ingredients and 30 Magicka Points to strike a bargain with the spirits of Yffre’s sacred beasts.
+
+@@ 19 par
+At the conclusion of the ritual, the Warden and the target make an Opposed Willpower test. The Warden may spend an additional 30 Magicka Points to gain an additional Degree of Success on their test as many times as they are able. If the Warden wins this opposed test they can learn the Call of Nature(X) spell, where X is the target’s creature type.
+
+@@ 20 titulo
+Tales of Brotherhood (X)
+
+@@ 21 par
+*The Warden knows the ancient tales of Men, Mer and Beastfolk that befriended the fiercest beasts of Y’ffre.* **Expert (Willpower, Personality) Requires: Tales of Kinship** The Character deepens the bond between one of their oathbound Beasts and themselves, turning it into a familiar. When this Talent is purchased, choose one creature type (X) that you have a bargain with. When the Warden summons this creature, they can choose to temporarily reduce their Maximum Magicka Pool by the Spell Cost for a number of days equal to their Personality Bonus. The familiar is summoned for as long as the Warden’s Magicka Pool is reduced in this way.
+
+@@ 22 par
+If the familiar dies before this effect ends, the Warden’s Magicka Pool is restored. Only one familiar can be summoned at any given time.
+
+@@ 23 par
+*This talent can be purchased multiple times for each creature type (X).*

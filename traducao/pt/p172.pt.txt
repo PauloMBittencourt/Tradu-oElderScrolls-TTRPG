@@ -1,0 +1,95 @@
+@@ 1 celula
+**Qualidade**
+
+@@ 2 celula
+**Mudanças no Perfil**
+
+@@ 3 celula
+**Preço**
+
+@@ 4 celula
+Inferior
+
+@@ 5 celula
+A arma recebe Primitiva
+
+@@ 6 celula
+Comum
+
+@@ 7 celula
+Sem alteração
+
+@@ 8 celula
+Superior
+
+@@ 9 celula
+A arma recebe Confiável
+
+@@ 10 titulo
+Armas à Distância e Corpo a Corpo
+
+@@ 11 titulo
+Atributos das Armas
+
+@@ 12 par
+A maioria das armas tem estes atributos:
+
+@@ 13 item
+**Dano (Dan):** Dano causado pela arma, normalmente em dados com um valor adicional.
+
+@@ 14 item
+**Mãos:** Quantas mãos são necessárias para usá-la.
+
+@@ 15 item
+**Uma mão:** Pode ser empunhada com uma mão.
+
+@@ 16 item
+**Uma mão e meia:** Pode usar uma ou duas mãos, mas não duas armas ao mesmo tempo. Com duas mãos, use o maior dano (entre parênteses).
+
+@@ 17 item
+**Duas mãos:** Exige ambas as mãos.
+
+@@ 18 item
+**Alcance:** Distância de ameaça efetiva da arma corpo a corpo em metros, não apenas seu comprimento. Armas com alcance mínimo (como 2–3 m) não podem atingir alvos mais próximos.
+
+@@ 19 item
+**Distância:** Alcances curto, médio e longo da arma. **Ataques em curta distância recebem +10; em longa distância, sofrem −20.**
+
+@@ 20 item
+**ENC:** Valor de Carga da arma.
+
+@@ 21 item
+**Qualidades:** Qualidades da arma.
+
+@@ 22 item
+**Preço:** Preço básico em drakes.
+
+@@ 23 titulo
+Materiais das Armas
+
+@@ 24 par
+Toda arma é feita de algum material, que pode alterar muito sua eficácia. **Ao escolher uma arma nas tabelas de armas à distância ou corpo a corpo, escolha também o material na tabela apropriada.**
+
+@@ 25 par
+O material determina:
+
+@@ 26 item
+**Nível de Encantamento:** Energia máxima da alma em um encantamento aplicado à arma.
+
+@@ 27 item
+**Modificador de Preço:** Ajusta o preço básico para obter o custo final (que também depende da qualidade).
+
+@@ 28 item
+Quaisquer **modificadores de dano ou alcance** recebidos pela arma.
+
+@@ 29 item
+Quaisquer **qualidades adicionais** da arma.
+
+@@ 30 titulo
+Nível de Qualidade da Arma
+
+@@ 31 par
+A qualidade de fabricação pode alterar muito o desempenho da arma. A tabela mostra o efeito de cada nível no perfil.
+
+@@ 32 centro
+**Nível de Qualidade da Arma**

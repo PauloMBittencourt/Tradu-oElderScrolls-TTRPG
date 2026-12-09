@@ -1,0 +1,65 @@
+@@ 1 celula
+**Modifier**
+
+@@ 2 celula
+**Common Examples**
+
+@@ 3 celula
+Minor Disadvantage (-10)
+
+@@ 4 celula
+Firing in light wind
+
+@@ 5 celula
+Disadvantage (-20)
+
+@@ 6 celula
+Firing in moderate wind, target prone
+
+@@ 7 celula
+Major Disadvantage (-30)
+
+@@ 8 celula
+Firing in heavy wind or low visibility
+
+@@ 9 titulo
+Ranged Combat
+
+@@ 10 par
+Ranged combat is any form of combat that happens at a distance with weapons which must be shot, thrown, or slung at their target. The ranged weapons a character can use are listed as part of their Combat Style skills.
+
+@@ 11 par
+Ranged attacks are resolved similarly to melee attacks, except they cannot be parried or Counter-Attacked. **Ranged attack ers cannot gain or utilize advantage.** Ranged weapons have unique attributes that distinguish them from melee weapons:
+
+@@ 12 par
+{Range} for ranged weapons is defined in terms of three numbers instead of just one, representing the maximum close, effective, and long ranges of the weapon. Attacking targets in close range provides a +10 bonus to attack tests with the weapon, while attacking targets at long range imposes a -20 penalty.
+
+@@ 13 par
+{Reload} represents the number of AP required to reload a weapon which fires ammunition. This requires the use of the ready action.
+
+@@ 14 titulo
+Ranged Combat Circumstance Modifiers
+
+@@ 15 par
+Like all tests, tests made in ranged combat should always be subject to difficulty based on the environment or circumstances in which the combat is happening. Disadvantageous circumstances can be rated in a simple scale by the GM and should not usually be worse than -30. The table below provides the scale and some examples.
+
+@@ 16 centro
+**Ranged Combat Circumstance Modifiers**
+
+@@ 17 titulo
+Firing while Mounted
+
+@@ 18 par
+A character can use ranged weapons even while mounted, however their Combat Style skill is limited by the Ride skill of the personal controlling the mount (if their Combat Style rank exceeds their Ride skill rank, use their Ride skill rank instead).
+
+@@ 19 titulo
+Area of Effect Attacks
+
+@@ 20 par
+Some ranged attacks, typically spells, affect an area. Area of effect attacks that cause damage can only be defended against by evading or blocking and only if the character is aware of the incoming attack.
+
+@@ 21 par
+On a successful Block, the character halves the incoming damage (round up) before resolving the effects. On a successful evade, the character may move a single meter in any direction as normal without provoking any Attacks of Opportunity. If this would carry them outside the range of the area of effect, they are not affected.
+
+@@ 22 par
+Area of effect attacks are resolved against the body.

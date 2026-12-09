@@ -1,0 +1,602 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    56.391998291015625,
+    109.10680389404297,
+    70.38400268554688
+   ]
+  ],
+  "en": "Earthen March",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.28390121459961,
+    69.91300201416016,
+    299.0683898925781,
+    83.71800231933594
+   ],
+   [
+    35.266300201416016,
+    82.91300201416016,
+    298.89453125,
+    96.71800231933594
+   ],
+   [
+    35.9911994934082,
+    95.91300201416016,
+    106.4297103881836,
+    109.71800231933594
+   ],
+   [
+    36.068199157714844,
+    108.91300201416016,
+    251.44091796875,
+    122.89399719238281
+   ],
+   [
+    41.00040054321289,
+    122.11100006103516,
+    126.0895004272461,
+    135.32200622558594
+   ],
+   [
+    44.507198333740234,
+    134.91299438476562,
+    299.86767578125,
+    148.8939971923828
+   ],
+   [
+    45.26729965209961,
+    147.91299438476562,
+    298.7440185546875,
+    161.8939971923828
+   ],
+   [
+    41.00040054321289,
+    161.11099243164062,
+    138.15980529785156,
+    174.32200622558594
+   ],
+   [
+    45.145198822021484,
+    173.91299438476562,
+    299.1965026855469,
+    187.8939971923828
+   ],
+   [
+    45.24420166015625,
+    186.91299438476562,
+    299.4423522949219,
+    200.8939971923828
+   ],
+   [
+    45.24420166015625,
+    199.91299438476562,
+    299.2845153808594,
+    213.8939971923828
+   ],
+   [
+    45.299198150634766,
+    212.91299438476562,
+    130.74720764160156,
+    226.8939971923828
+   ],
+   [
+    44.30590057373047,
+    226.11099243164062,
+    118.40510559082031,
+    239.32200622558594
+   ],
+   [
+    45.145198822021484,
+    238.91299438476562,
+    299.5279846191406,
+    252.8939971923828
+   ],
+   [
+    45.466400146484375,
+    251.91299438476562,
+    299.8358459472656,
+    265.8940124511719
+   ],
+   [
+    45.466400146484375,
+    264.9129943847656,
+    299.1822204589844,
+    278.8940124511719
+   ],
+   [
+    45.25630187988281,
+    277.9129943847656,
+    299.8171691894531,
+    291.8940124511719
+   ],
+   [
+    45.277198791503906,
+    290.9129943847656,
+    299.5963439941406,
+    304.8940124511719
+   ],
+   [
+    45.24420166015625,
+    303.9129943847656,
+    266.76983642578125,
+    317.8940124511719
+   ]
+  ],
+  "en": "*Invented by Hoag Merkiller and used during the invasion of Morrowind, this Thu’um causes the Earth itself to rise up and heal your companions.* **Difficulty:** -20, -20 for each word beyond the first. GOL **Gol : Earth** A number of targets up to the character’s WB is healed 1d6 hp as dirt springs from the ground and covers up any injuries. GRON **Gron : Bond** Same as Gol, except the character can choose to either increase the healing to 2d6, or double the number of targets. In addition, the shout removes any non-permanent shock effects from wounds taken. 4V **Aav : Unity** Same as Gron, except the character can choose to add an additional die to the amount healed, or double the number of targets again. Additionally, the shout can be used to remove permanent wound effects from wounds taken (even in prior battles), but the new earthen body-parts comes with a cost in the form one or more of the conditions listed below.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    46.6432991027832,
+    316.9129943847656,
+    299.4434509277344,
+    330.8940124511719
+   ],
+   [
+    58.74420166015625,
+    329.9129943847656,
+    299.62933349609375,
+    343.8940124511719
+   ],
+   [
+    58.966400146484375,
+    342.9129943847656,
+    283.68206787109375,
+    356.8940124511719
+   ]
+  ],
+  "en": "**Earthen Ears:** The character removes the Lost Ear condition, and the Deafened condition, but loses 5 Perception as all sounds are distant and muffled to the character.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    46.6432991027832,
+    355.9129943847656,
+    299.4411315917969,
+    369.8940124511719
+   ],
+   [
+    58.74420166015625,
+    368.9129943847656,
+    299.0843811035156,
+    382.8940124511719
+   ],
+   [
+    58.74420166015625,
+    381.9129943847656,
+    259.7889404296875,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Earthen Eyes:** The character removes the Lost Eye condition, and the Blinded condition, but loses 5 Perception as the strange blurry vision is never quite in focus.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    46.6432991027832,
+    394.9129943847656,
+    297.8510437011719,
+    408.8940124511719
+   ],
+   [
+    58.34489822387695,
+    407.9129943847656,
+    299.16156005859375,
+    421.8940124511719
+   ],
+   [
+    58.74530029296875,
+    420.9129943847656,
+    299.68927001953125,
+    434.8940124511719
+   ],
+   [
+    59.043399810791016,
+    433.9129943847656,
+    214.22915649414062,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Earthen Foot/Leg:** The character removes the Lost Foot/ Leg condition, and the Immobilized condition if both were lost, but retain the Slowed Condition as the replacement seems firmly attached to the ground.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    46.6432991027832,
+    446.9129943847656,
+    299.6978454589844,
+    460.8940124511719
+   ],
+   [
+    58.425201416015625,
+    459.9129943847656,
+    299.1225280761719,
+    473.8940124511719
+   ],
+   [
+    59.043399810791016,
+    472.9129943847656,
+    159.92327880859375,
+    486.8940124511719
+   ]
+  ],
+  "en": "**Earthen Hand/Arm:** The character removes the Lost Hand/Arm condition but suffers a -5 Strength as it is slightly numb and slow.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    46.534400939941406,
+    485.9129943847656,
+    299.35858154296875,
+    499.8940124511719
+   ],
+   [
+    58.4031982421875,
+    498.9129943847656,
+    300.1014404296875,
+    512.8939819335938
+   ],
+   [
+    58.777198791503906,
+    511.9129943847656,
+    299.710205078125,
+    525.8939819335938
+   ],
+   [
+    58.5077018737793,
+    524.9130249023438,
+    274.6873779296875,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Earthen Entrails:** The character removes the Organ Damage condition, but must choose whether their SP maximum or WT stays reduced by 1 as no matter how well it functions, the body just never fully recovers.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    397.36602783203125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Songs of Destiny",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.26629638671875,
+    69.91300201416016,
+    578.0689697265625,
+    83.71800231933594
+   ],
+   [
+    315.14520263671875,
+    82.91300201416016,
+    578.1551513671875,
+    96.71800231933594
+   ],
+   [
+    315.1122131347656,
+    95.91300201416016,
+    577.9981079101562,
+    109.71800231933594
+   ],
+   [
+    310.7463073730469,
+    108.91300201416016,
+    523.42822265625,
+    122.71800231933594
+   ],
+   [
+    314.2508850097656,
+    121.91300201416016,
+    578.6834106445312,
+    135.8939971923828
+   ],
+   [
+    315.2771911621094,
+    134.91299438476562,
+    578.4456176757812,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    578.4005737304688,
+    161.8939971923828
+   ],
+   [
+    315.14520263671875,
+    160.91299438476562,
+    580.5314331054688,
+    174.8939971923828
+   ],
+   [
+    315.0076904296875,
+    173.91299438476562,
+    578.9242553710938,
+    187.8939971923828
+   ],
+   [
+    315.4554138183594,
+    186.91299438476562,
+    578.82861328125,
+    200.8939971923828
+   ],
+   [
+    315.2771911621094,
+    199.91299438476562,
+    578.145263671875,
+    213.8939971923828
+   ],
+   [
+    315.14520263671875,
+    212.91299438476562,
+    517.8115844726562,
+    226.8939971923828
+   ],
+   [
+    315.0682067871094,
+    225.91299438476562,
+    530.4411010742188,
+    239.8939971923828
+   ],
+   [
+    323.0506896972656,
+    239.11099243164062,
+    501.0030212402344,
+    252.32200622558594
+   ],
+   [
+    323.9031982421875,
+    251.91299438476562,
+    578.2034301757812,
+    265.8940124511719
+   ],
+   [
+    324.4664001464844,
+    264.9129943847656,
+    578.4591674804688,
+    278.8940124511719
+   ],
+   [
+    324.24420166015625,
+    277.9129943847656,
+    578.1574096679688,
+    291.8940124511719
+   ],
+   [
+    323.410400390625,
+    290.9129943847656,
+    578.8370971679688,
+    304.8940124511719
+   ],
+   [
+    324.24420166015625,
+    303.9129943847656,
+    376.6152648925781,
+    317.8940124511719
+   ],
+   [
+    322.9902038574219,
+    316.9129943847656,
+    578.1902465820312,
+    330.8940124511719
+   ],
+   [
+    324.2991943359375,
+    329.9129943847656,
+    578.4050903320312,
+    343.8940124511719
+   ],
+   [
+    324.24420166015625,
+    342.9129943847656,
+    578.0462036132812,
+    356.8940124511719
+   ],
+   [
+    322.5502014160156,
+    355.9129943847656,
+    578.2591552734375,
+    369.8940124511719
+   ],
+   [
+    324.4664001464844,
+    368.9129943847656,
+    578.170654296875,
+    382.8940124511719
+   ],
+   [
+    324.4664001464844,
+    381.9129943847656,
+    477.91424560546875,
+    395.8940124511719
+   ],
+   [
+    323.6072998046875,
+    395.1109924316406,
+    430.57904052734375,
+    408.3219909667969
+   ],
+   [
+    324.14520263671875,
+    407.9129943847656,
+    578.3430786132812,
+    421.8940124511719
+   ],
+   [
+    324.2771911621094,
+    420.9129943847656,
+    577.9840087890625,
+    434.8940124511719
+   ],
+   [
+    324.4664001464844,
+    433.9129943847656,
+    578.7618408203125,
+    447.8940124511719
+   ],
+   [
+    324.24420166015625,
+    446.9129943847656,
+    578.4719848632812,
+    460.8940124511719
+   ],
+   [
+    323.9252014160156,
+    459.9129943847656,
+    578.2075805664062,
+    473.8940124511719
+   ],
+   [
+    324.4664001464844,
+    472.9129943847656,
+    578.265625,
+    486.8940124511719
+   ],
+   [
+    323.410400390625,
+    485.9129943847656,
+    520.6271362304688,
+    499.8940124511719
+   ],
+   [
+    323.6072998046875,
+    499.1109924316406,
+    449.2348937988281,
+    512.322021484375
+   ],
+   [
+    324.14520263671875,
+    511.9129943847656,
+    578.0839233398438,
+    525.8939819335938
+   ],
+   [
+    323.6083984375,
+    524.9130249023438,
+    575.3973999023438,
+    538.8939819335938
+   ],
+   [
+    324.25628662109375,
+    537.9130249023438,
+    577.9616088867188,
+    551.8939819335938
+   ],
+   [
+    324.4664001464844,
+    550.9130249023438,
+    578.3770141601562,
+    564.8939819335938
+   ],
+   [
+    323.9252014160156,
+    563.9130249023438,
+    578.2075805664062,
+    577.8939819335938
+   ],
+   [
+    324.4664001464844,
+    576.9130249023438,
+    578.265625,
+    590.8939819335938
+   ],
+   [
+    323.410400390625,
+    589.9130249023438,
+    572.33740234375,
+    603.8939819335938
+   ],
+   [
+    323.84490966796875,
+    602.9130249023438,
+    578.6797485351562,
+    616.8939819335938
+   ],
+   [
+    324.4664001464844,
+    615.9130249023438,
+    578.5709228515625,
+    629.8939819335938
+   ],
+   [
+    324.2991943359375,
+    628.9130249023438,
+    578.5843505859375,
+    642.8939819335938
+   ],
+   [
+    324.24420166015625,
+    641.9130249023438,
+    578.2615966796875,
+    655.8939819335938
+   ],
+   [
+    323.84490966796875,
+    654.9130249023438,
+    578.5499877929688,
+    668.8939819335938
+   ],
+   [
+    323.84490966796875,
+    667.9130249023438,
+    347.9458923339844,
+    681.8939819335938
+   ]
+  ],
+  "en": "*Made famous by Barfok the Maid of Planes during the invasion of Morrowind, this shout allows a Tongue to decide the outcome of events around them by forcing their will upon mundus by constantly “singing” it in the Voice, forcing the very fates to obey.* **{Thu’um Chant:}** This Shout is unique and is a literal song that must be repeated and continuously sung to keep reality bent to the Tongue’s will. It uses the same testing functions of normal Shouts, but costs triple the usual Stamina Points. Additionally, while a character is singing the Songs of Destiny Shout, they cannot use any other Shouts or speak normally and have their maximum AP reduced by 1. If the character stops singing the Song for any reason, its effects end immediately. **Difficulty:** -20, -20 for each word beyond the first. PRODAH **Prodah : Unavoidable Fate** Before rolling the Thu’um test, the character must state an event that will come to pass, like “Today, we will taste victory against the Dunmeri”. If successful, an area around the Tongue equal to the Tongue’s Willpower in meters is bent to their will. While in this effected area, all those who would oppose the fate prophesied by the Tongue suffer a -10 penalty to all tests, and all those who seek to fulfill this prophecy gain a +10 bonus to all tests. This includes any tests that attempt to effect something inside the area of effect, even if the source of the effect is not in that same area. D4N **Daan : Prophecy** Same as Prodah, except the penalty and bonus to tests both become 20. Additionally, those within the area of effect who oppose the prophecy treat any skill check roll they make that is equal to one of the Tongue’s Lucky Numbers as a Critical Failure. Likewise, anyone seeking to fulfill the prophecy treats any skill check roll they make that is equal to one of the Tongue’s Lucky Numbers as a Critical Success. M3R4D **Miiraad : Choice** Same as Daan, except the penalty and bonus both become 30. Additionally, those within area of effect who oppose the prophecy treat any skill check roll they make that is equal to one of the Tongue’s Lucky **or** Unlucky Numbers as a Critical Failure. Likewise, anyone seeking to fulfill the prophecy treats any skill check roll they make that is equal to one of the Tongue’s Lucky **or** Unlucky Numbers as a Critical Success. Lastly, the Tongue’s grasp on destiny becomes so strong that anyone opposing the prophecy loses the ability to Burn Luck for any reason other than to avoid death, and anyone seeking to fulfill the prophecy reduces the permanent reduction of the Luck characteristic by 1 (to a minimum of 1) when burning Luck.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ }
+]

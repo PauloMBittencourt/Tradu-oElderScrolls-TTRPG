@@ -1,0 +1,89 @@
+@@ 1 celula
+**Item Quality**
+
+@@ 2 celula
+**Profile Changes**
+
+@@ 3 celula
+**Price**
+
+@@ 4 celula
+Inferior
+
+@@ 5 celula
+Increases weight class by one step.
+
+@@ 6 celula
+Common
+
+@@ 7 celula
+No change
+
+@@ 8 celula
+Superior
+
+@@ 9 celula
+Decreases weight class by one step.
+
+@@ 10 titulo
+Armor
+
+@@ 11 par
+There are many styles and types of armor that the people of Tamriel use to defend themselves. This section provides rules for the use of both worn armor and shields.
+
+@@ 12 par
+*On the battlefield, a soldier’s armor should reflect his principal duties. Scouts, light cavalry, archers, and raiding skirmishers should wear light armor. Mobility and speed is of paramount importance to these troops.*
+
+@@ 13 centro
+*- Manual of Armor*
+
+@@ 14 titulo
+Armor & Shield Quality
+
+@@ 15 par
+The overall quality with which a piece of armor is crafted can have a dramatic impact on how effective it is in combat. The following table details what each quality level does to the profile.
+
+@@ 16 centro
+**Armor/Shield Quality**
+
+@@ 17 par
+**Special Armor Qualities** Certain extra qualities that can be used to enhance existing armor. Often only provided by skilled craftsmen.
+
+@@ 18 item
+**Runed (+25% price):** Gains Magic and 1 magic AR.
+
+@@ 19 titulo
+Armor Qualities
+
+@@ 20 par
+Many armor pieces and shields possess special rules, known as {Armor Qualities}, that represent specific effects or certain differences between armor types.
+
+@@ 21 par
+**Magic** Armor with this quality is magical and provides protection against certain attacks, such as those of incorporeal beings. Shields with this quality can be used to block such attacks.
+
+@@ 22 par
+**Damaged (X)** A piece of Armor or a shield with this quality has its all of its Armor Ratings (AR, MR, etc) or BR reduced by X. If this would reduce AR or BR to 0, then the item is destroyed. Natural Armor cannot receive this Quality. All instances of this quality stack.
+
+@@ 23 titulo
+Weight Classes
+
+@@ 24 par
+Most armors and shields have a weight class, reflected by one of the qualities below, that represents how heavy and restrictive that armor is. When wearing multiple different types of armor and/or carrying a shield, the character always uses the effects of their heaviest armor piece.
+
+@@ 25 par
+**(No listed class)** The armor is light enough it imposes no penalties on its user.
+
+@@ 26 par
+**Light** Light armor imposes a minor penalty on a character’s mobility: The character suffers a -10 penalty to Acrobatics skill tests.
+
+@@ 27 par
+**Medium** Medium armor imposes a moderate penalty on a character’s mobility: the character suffers a -10 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 1.
+
+@@ 28 par
+**Heavy** Heavy armor imposes a substantial penalty on a character’s mobility: the character suffers a -20 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 2.
+
+@@ 29 par
+**Super-Heavy** Super-Heavy armor imposes a staggering penalty on a character’s mobility: the character suffers a -30 penalty to Agility based tests (except Combat Style skill tests) and reduces their Speed by 3.
+
+@@ 30 par
+**(Crippling)** Character cannot move, and suffers a -40 to all tests.

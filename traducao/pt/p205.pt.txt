@@ -1,0 +1,47 @@
+@@ 1 titulo
+O Shehai
+
+@@ 2 par
+O Shehai, ou “Espada Espiritual”, é ao mesmo tempo parte essencial do canto da espada e algo distinto dele. As técnicas da Esgrima Aberrante dispensam o Shehai, mas ambos usam o mesmo processo de moldar o mundo. Um Cantor da Espada capaz de manifestá-lo é um Ansei, ou “Santo da Espada”.
+
+@@ 3 par
+O Shehai é uma arma incorpórea, desde uma forma enevoada quase indefinida até uma espada fantástica de puro pensamento. Há três níveis de manifestação; sua forma depende do usuário.
+
+@@ 4 titulo
+Manifestar o Shehai
+
+@@ 5 par
+Em jogo, manifeste-o em tempo estruturado com uma Ação Secundária de Conjurar Magia e um teste de Shehai Shen She Ru (Von), cuja dificuldade depende do nível pretendido. É necessário possuir o talento correspondente.
+
+@@ 6 item
+**Primeiro nível:** teste de Shehai Shen She Ru (Von) com -10; a falha custa 1 Ponto de Vigor.
+
+@@ 7 item
+**Segundo nível:** teste de Shehai Shen She Ru (Von) com -30; a falha custa 2 Pontos de Vigor.
+
+@@ 8 item
+**Terceiro nível:** teste de Shehai Shen She Ru (Von) com -60; a falha custa 3 Pontos de Vigor. Em caso de sucesso, a arma surge numa mão livre. Seu tipo foi definido ao comprar o talento. Ela persiste até ser dispensada ou por um número de horas igual ao bônus de Vontade menos seu nível. Não pode ser retirada do personagem, nem arremessada sem se dissipar, pois está ligada à vontade dele. Embora transparente, interage com objetos físicos, ataca, usa todas as qualidades da arma e pode ser defendida normalmente.
+
+@@ 9 titulo
+Shehai do Primeiro Nível
+
+@@ 10 par
+Lembra vagamente uma arma, mas é fraco. Use o perfil da arma básica escolhida, acrescente ao dano metade do bônus de Vontade não modificado por feitiços, encantamentos, alquimia ou outras fontes, arredondada para cima, e dê as qualidades Mágica e Primitiva.
+
+@@ 11 titulo
+Shehai do Segundo Nível
+
+@@ 12 par
+É claramente uma arma e bastante potente. Use o perfil básico escolhido, acrescente ao dano o bônus de Vontade não modificado e dê a qualidade Mágica.
+
+@@ 13 titulo
+Shehai do Terceiro Nível
+
+@@ 14 par
+É uma arma lendária de poder incrível. Use o perfil básico escolhido, acrescente ao dano o dobro do bônus de Vontade não modificado e dê a qualidade Mágica.
+
+@@ 15 par
+*“Nosso povo já foi de artesãos, poetas e estudiosos, mas os conflitos incessantes tornaram inevitável o caminho da espada: o canto da lâmina no ar, na carne e no osso, seu choque contra a armadura; uma resposta às nossas preces.”*
+
+@@ 16 centro
+*— Guardas Vermelhos, Sua História e Seus Heróis*

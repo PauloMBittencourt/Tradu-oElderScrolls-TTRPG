@@ -1,0 +1,53 @@
+@@ 1 titulo
+Feiticeiro da Dor
+
+@@ 2 par
+*Os Ayleids eram cruéis. Seu gosto pela dor e tortura e sua adoração aos Daedra levaram à criação de uma magia perversa que manipula a carne dos inimigos e, às vezes, a própria.*
+
+@@ 3 par
+Aviso: As regras deste Avanço de Elite abordam temas pesados de tortura, dor e sofrimento.
+
+@@ 4 par
+O personagem estudou as artes sombrias da Magia da Carne, alimentada pela dor dos outros.
+
+@@ 5 par
+**Custa 1.000 XP para um Ayleid ou personagem em treinamento; 1.500 XP para os demais.**
+
+@@ 6 par
+O personagem pode treinar Magia da Carne e recebe um {Ponto de Dor (PD)} quando uma **criatura viva e senciente capaz de sentir dor** a até sua Percepção em metros morre, sofre Ferimento, Queimadura ou Sangramento, falha em Medo ou Horror ou é submetida a dor intensa. Vários desses efeitos num mesmo evento dão só 1 PD. Pode armazenar PD até metade de sua Vontade. Todos se perdem após um Descanso Longo.
+
+@@ 7 titulo
+Nova Perícia: Magia da Carne (Int, Von)
+
+@@ 8 par
+Usada por antigos feiticeiros Ayleid, a Magia da Carne distorce e transforma corpos vivos. Alimentada por agonia e assassinato, é poderosa e cruel. O Mestre pode pedir teste de Magia da Carne para:
+
+@@ 9 item
+Lançar um feitiço de Magia da Carne.
+
+@@ 10 item
+Identificar seus efeitos.
+
+@@ 11 item
+Realizar seus rituais.
+
+@@ 12 titulo
+Magia da Carne Ayleid
+
+@@ 13 par
+Diferentemente da magia convencional, usa PD obtidos pelo Avanço Feiticeiro da Dor. Declare os alvos e teste Magia da Carne. Se falhar, perca PD iguais ao número de alvos escolhido mais o custo básico do feitiço e receba +1 no {Índice de Corrupção}.
+
+@@ 14 par
+Se passar, escolha quantos PD investir. Cada PD compra um d10 adicional; cada alvo além do primeiro custa mais 1 PD. **Role os d10 e compare a soma com a Resistência dos alvos para determinar o efeito.** Quando o feitiço termina, **o alvo perde imediatamente 1 PVg**. O alcance é igual à Percepção do conjurador em metros.
+
+@@ 15 par
+*Exemplo: Um feiticeiro com +30 em Magia da Carne lança Endurecer Carne em si mesmo e investe 4 PD. Passa no teste e rola 4d10. Sua Resistência é 31, mas o resultado é 28. Em vez de Resistência Natural (3), recebe Resistência Natural (1) por 1 minuto.*
+
+@@ 16 titulo
+Corrupção
+
+@@ 17 par
+Sempre que o Índice de Corrupção superar o Bônus de Resistência, role 1d20 na tabela Efeitos de Corrupção (página 196) e zere o índice.
+
+@@ 18 par
+Os Efeitos de Corrupção representam doenças, vício na dor e alterações psicológicas. Se o personagem tiver menos PD armazenados que Efeitos de Corrupção, sofrerá todos eles. São permanentes, portanto voltam a afetá-lo após um Descanso Longo.

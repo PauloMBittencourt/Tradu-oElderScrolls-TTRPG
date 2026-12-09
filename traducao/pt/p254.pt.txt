@@ -1,0 +1,44 @@
+@@ 1 titulo
+Graus dos Dados de Dano Físico
+
+@@ 2 centro
+**1d4 > 1d6 > 1d8 > 1d10 > 1d12 > 2d8 > 2d10 > 2d12**
+
+@@ 3 titulo
+Recursos Complementares
+
+@@ 4 titulo
+Comunidade UESRPG no Discord
+
+@@ 5 par
+Recomendamos a jogadores e Mestres a comunidade UESRPG no Discord, que funciona como complemento deste jogo. Veteranos do sistema respondem dúvidas de leitura e jogo nos canais a qualquer hora. Convite: discord.gg/HWZVw2qTE5.
+
+@@ 6 titulo
+Subreddit UESRPG
+
+@@ 7 par
+O subreddit é menos ativo que o Discord, mas serve a quem prefere não usá-lo. Se o convite acima expirar, costuma haver um atualizado lá: www.reddit.com/r/UESRPG/.
+
+@@ 8 titulo
+Conteúdo Caseiro
+
+@@ 9 par
+TutorialTuna, colaborador deste livro, mantém uma ampla coleção de conteúdo caseiro no Google Drive: drive.google.com/drive/folders/1OEyIGpNO5dL7USX7ASp4-Ls195QDge0l.
+
+@@ 10 par
+Mais criações estão fixadas e são discutidas no canal #homebrew da comunidade no Discord.
+
+@@ 11 titulo
+História e Inspiração
+
+@@ 12 par
+Além dos recursos do sistema, várias comunidades catalogam a história e os materiais de Elder Scrolls.
+
+@@ 13 par
+**The Unofficial Elder Scrolls Pages (UESP)** é uma wiki respeitada de história e informações dos jogos: UESP.net.
+
+@@ 14 par
+**The Imperial Library** arquiva livros de dentro e fora dos jogos, inclusive textos não canônicos de fontes oficiais e comunitárias, úteis como inspiração: imperial-library.info.
+
+@@ 15 par
+**The Elder Scrolls Fandom Wiki** nem sempre verifica fontes e edições com rigor, mas pode inspirar criações de RPG: elderscrolls.fandom.com.

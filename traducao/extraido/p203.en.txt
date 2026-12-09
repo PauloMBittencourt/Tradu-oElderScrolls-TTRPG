@@ -1,0 +1,32 @@
+@@ 1 titulo
+The Sword Tremor
+
+@@ 2 par
+*“Vivec spun in midair cross-legged, never moving their swordarm from it’s initial position. “Fa-Nuit-Hen,” the name of an old master, and Cyrus fell from eight wounds that appeared without mortal notice. Point down, blade edge forward, 60 degrees rise- wise from the ground.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Master) **Cost:** 800 XP **Difficulty:** -50 **Effect:** Before the technique test, the character chooses a target within a number of meters equal to twice their Willpower bonus. The Sword-Singer may immediately make a standard melee attack against that target as a Free Action (even if they are not engaged in melee). The attack may not be defended against, and no characters can make any other type of reaction to this attack.
+
+@@ 3 par
+If the initial attack is successful, the character may make another free attack with the same conditions, although this attack cannot gain advantages and is made at a -20 penalty. These bonus attacks can be repeated (each successful one prompting another) up to a maximum number of bonus attacks equal to the swordsinger’s Willpower bonus. Each attack receives an additional, stacking -20 penalty (-20, then -40, then -60, and so forth). None of these attacks, including the first, can win Advantage. These bonus attacks do not count against the maximum attacks per round.
+
+@@ 4 titulo
+Walled Consequence Stance
+
+@@ 5 par
+*“Cyrus merely nodded and lifted up, bandaged across his eight wounds, and the sugarcat hissed at the needless movement. Startled by the sound, the young ansu took a Walled Consequence stance.”* **Type:** Active (Reaction) **Requires:** Shehai Shen She Ru (Expert) **Cost:** 200 XP **Difficulty:** -20 **Effect:** This technique may be activated as a reaction to another character’s use of a Shehai technique directed at the character. On success, the character may attempt a defensive reaction for free against an attack that would otherwise be impossible to defend against as a result of that technique. If the opponent’s Shehai Shen She Ru technique allows them to make multiple attacks, the swordsinger can make a defensive reaction to each of them for free. Additionally, every successful defensive reaction made against an enemy Shehai user’s techniques forces the attacker to immediately lose one Stamina Point.
+
+@@ 6 titulo
+Sword Tremor Sense
+
+@@ 7 par
+*“We know of you, Surahoon, and motions were multiplied the other morning on this beach, which is sword tremor, which we can feel, and that can only mean you encountered the Ansu-Gurleth.”* **Type:** Passive **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** -20 **Effect:** The character gains the Unnatural Senses (Shehai Techniques, X) trait, where X is the character’s Willpower bonus multiplied by one thousand.
+
+@@ 8 titulo
+The Pankratosword
+
+@@ 9 par
+*“But this is forbidden. Arc the bones that otherwise cannot bend.”* **Type:** Active **Requires:** Shehai Shen She Ru (Master) **Effect:** The Pankratosword does not require a test to use: if the character has learned the technique, they may use it. Before the technique is activated, the character chooses any target. This may be something “uncuttable,” such as a place, thing, memory, concept, and so forth. There are no practical limits to what may be targeted with the Pankratosword. When the technique is activated the character dies and the target is destroyed. Exactly what this means in practical terms is left to the GM, who should keep in mind that the powers at work in any use of this technique are indescribably vast.
+
+@@ 10 par
+Typically, no effect can allow a character to survive the use of this technique. However it is not impossible given the right mythic circumstances (see the text Tiber Septim’s Sword-Meeting with Cyrus the Restless). The GM can, in certain exceptional cases, allow a character to survive at great cost.
+
+@@ 11 par
+**Important Note:** The Pankratosword is the pinnacle of Aberrant Swordsmanship: it is a forbidden technique that allows a Sword-Singer to draw on pure Creatia, the material of creation. It allows the Sword-Singer to bend the Earth-Bones themselves in order to alter reality, channeling pure energy through themselves as a catalyst, ultimately enabling them to “cut the uncuttable.” This technique is forbidden because its use resulted in the destruction of Yokuda, the ancient Redguard homeland, and it has been lost ever since. Rules for the pankratosword are provided here primarily as a guide and reference for the GM. The Pankratosword is not something that should be treated lightly. If either the GM or the players were not familiar with Shehai before reading this section of this supplement, then they shouldn’t be using it without first doing further research.

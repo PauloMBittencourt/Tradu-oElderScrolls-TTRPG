@@ -1,0 +1,74 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Preço:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Nível:**
+
+@@ 5 celula
+**Preço:**
+
+@@ 6 celula
+**[Força]**
+
+@@ 7 celula
+**Nível:**
+
+@@ 8 celula
+**Custo:**
+
+@@ 9 celula
+**[Força]**
+
+@@ 10 celula
+**Nível:**
+
+@@ 11 celula
+**Custo:**
+
+@@ 12 celula
+**[Força]**
+
+@@ 13 titulo
+Poções Comuns
+
+@@ 14 par
+Esta seção lista poções comuns, seus efeitos e preços aproximados. Cada uma tem um só efeito: escolha o nível de feitiço e use o preço com a Força do Feitiço indicada (até o nível 7) ou com a duração, quando o nível não aumenta o efeito. Poções têm ENC 0.
+
+@@ 15 titulo
+Poção de Cura
+
+@@ 16 par
+O personagem recupera [Força do Feitiço] PV.
+
+@@ 17 titulo
+Poção de Reabastecimento
+
+@@ 18 par
+O personagem recupera [Força do Feitiço] PM.
+
+@@ 19 titulo
+Poção de Armadura ou Armadura Mágica
+
+@@ 20 par
+O personagem recebe [Força do Feitiço] de RA comum ou mágica por 1 minuto.
+
+@@ 21 titulo
+Poção de Levitação
+
+@@ 22 par
+O personagem recebe o Traço Voador ([Força do Feitiço]) por 1 minuto.
+
+@@ 23 titulo
+Poção de Rejuvenescimento
+
+@@ 24 par
+**Nível de Feitiço 3; Custo 50 drakes**
+
+@@ 25 par
+O personagem recupera 1 PVg **ou** remove 1 nível de fadiga, se tiver algum.

@@ -1,0 +1,23 @@
+@@ 1 titulo
+Fear
+
+@@ 2 par
+When a character is confronted by an excessively frightening event or adversary, they must make a {Fear Test}. There are two types of fear tests: panic and horror tests. If the character fails the test, they succumb to the effects of fear.
+
+@@ 3 par
+Your GM may call on you to make a Panic Test when you are confronted by mundane shock or horror. This is represented by the Panic (+/- X) notation, which is simply a Willpower test with a +/- X modifier.
+
+@@ 4 par
+Your GM may call on you to make a Horror Test when you are confronted by supernatural terrors. This is represented by the Horror (+/- X) notation, which is simply a Willpower test with a +/- X modifier. In general, horror tests with any sort of penalty should be reserved for the most terrifying monsters and mind melting terrors.
+
+@@ 5 titulo
+Fear Effects
+
+@@ 6 par
+If in combat a character fails a fear test, they must immediately roll a d100 on the appropriate table on the next page. The effects listed are applied immediately to the character. If in a non-combat situation the character fails a fear test, the character becomes unnerved and suffers a -20 penalty to any tests that requires concentration on their part. This penalty lasts while the character remains in the vicinity of the object of their fear.
+
+@@ 7 par
+Characters may be able to shake off some of the effects of fear after the initial shock has worn off. The table below will specify certain cases where a character can make a Willpower test when it is their next Turn to “snap out” of their fear. “Snapping out” of the fear always happens at the end of their Turn.
+
+@@ 8 par
+If this succeeds, then they regain their senses, shrug off the effects, and may act normally from then on. If they fail this test, the effect continues, and they may try again when it is their next Turn.

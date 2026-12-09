@@ -1,0 +1,113 @@
+@@ 1 celula
+**Item Availability**
+
+@@ 2 celula
+**Modifier**
+
+@@ 3 celula
+Extremely Rare
+
+@@ 4 celula
+Rare
+
+@@ 5 celula
+Scarce
+
+@@ 6 celula
+Uncommon
+
+@@ 7 celula
+Average
+
+@@ 8 celula
+Ordinary
+
+@@ 9 celula
+Common
+
+@@ 10 celula
+Plentiful
+
+@@ 11 celula
+Ubiquitous
+
+@@ 12 celula
+**Quality**
+
+@@ 13 celula
+**Availability**
+
+@@ 14 celula
+**Price**
+
+@@ 15 celula
+Inferior
+
+@@ 16 celula
+2 steps more common
+
+@@ 17 celula
+Common
+
+@@ 18 celula
+No change
+
+@@ 19 celula
+Superior
+
+@@ 20 celula
+2 steps rarer
+
+@@ 21 par
+In a normal day, a plethora of goods flows through Tamriel’s markets. Tamriel’s many thriving economies have resulted in a continent linked through trade and commerce. There are a vast number of goods and services produced by these systems that characters might need to survive, or might encounter, during their adventures. This chapter is concerned with the economics of the Elder Scrolls setting, as well as detailing the various items players use or buy.
+
+@@ 22 titulo
+Currency
+
+@@ 23 par
+The main currency of Tamriel in the time during and after the Septim Empire is the Septim, a golden coin around the size of a quarter. Named after the dynasty that ruled the Septim Empire, it features a bust of Tiber Septim and a depiction of Akatosh. The inscription on the front reads, “The Empire is Law. The Law is Sacred.” And the reverse reads:, “Praise be, Akatosh and all the Divines.” Although many provinces issue their own provincial currencies these can all be converted to Septims. If you are running a campaign in an era before the Septim Empire, simply use an alternative name (such as “Remans”). And while we have no information on the way that the Empire handles its monetary policy, the authors are making the assumption that there are different types or denominations of currency in existence within the empire. In game terms, this means a few things:
+
+@@ 24 item
+This Chapter will use the more Era-neutral word “Drakes” for currency. “Gold” is an acceptable substitute, though the authors would prefer not to assume that every coin actually contains gold.
+
+@@ 25 item
+Coins have no in-game weight unless the GM decides a character is simply carrying too much money to ignore. This is done for simplicity.
+
+@@ 26 item
+Rather than making players keep track of the different kinds of coins they have, it should be assumed that characters can carry as much money as they want, simply making use of more and more valuable denominations.
+
+@@ 27 item
+Likewise, it should be assumed that there are enough coins of the various denominations floating around that individuals can always complete transactions accurately and receive change.
+
+@@ 28 par
+In short, don’t worry about how many of which types of coins you’re carrying. Just keep track of how many Drakes you have. This is to save time and accounting for both the players and the GM.
+
+@@ 29 par
+For groups that enjoy this sort of thing, it is easy to convert the system into one based around different types of coins. Simply use the value of a single Drake as the base for the lowest value coin and scale things up by multiples of ten for more valuable coins as you see fit.
+
+@@ 30 titulo
+Pricing & Acquisition
+
+@@ 31 par
+Not all prices for one item are going to be the same: regional price variations are to be expected. Some things are simply harder to get a hold of in some places and easier in others. Additionally, item price will vary drastically with the quality of the item itself. **We have intentionally left item rarity up to the Game Master for the majority of items in this section**. These guidelines should help the GM produce prices that are acceptable for game-play purposes.
+
+@@ 32 par
+**A Note on Rounding** If an item ever ends up with a fractional price for any reason, simply round up to the nearest whole number.
+
+@@ 33 titulo
+Availability & Cost Modifiers
+
+@@ 34 par
+In order to locate an item for sale, a character must make a Commerce or Investigate test. The difficulty of the test should be determined by the specific item the character is looking for. The GM should use their judgment and lore knowledge in equal measure when making their decision. The following table can provide some guidelines:
+
+@@ 35 centro
+**Availability Modifiers**
+
+@@ 36 titulo
+Item Quality Level
+
+@@ 37 par
+Items can also vary drastically in quality based on how well they were made or some feature inherent to the item. This will modify their price and their availability. There are three quality levels for most items: inferior, common, and superior. Exactly what measurable impact this has on the item (if any) will be explained in the appropriate section (Utility Weapons (page 174)and Armor & Shield Quality (page 176) sections later in this chapter).
+
+@@ 38 centro
+**Item Quality Level**

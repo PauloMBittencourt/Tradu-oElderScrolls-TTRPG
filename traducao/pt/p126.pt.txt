@@ -1,0 +1,47 @@
+@@ 1 par
+Pouquíssimos conseguem dominá-la, mas todos são tocados por sua presença. Magia é o nome geral dado ao ato de concentrar, para diferentes fins e com diferentes propriedades, a energia bruta que flui de Aetherius para Mundus através do sol e das estrelas. Essa energia costuma ser chamada de Magicka. Toda energia mágica vem de Aetherius, e Mundus foi criado a partir de sua Magicka. A Magicka compõe todos os espíritos; é a energia de todos os seres vivos e pode ser aproveitada de várias maneiras. Este capítulo apresenta as regras para as formas mais comuns de magia e outros aspectos arcanos que podem surgir nas aventuras dos jogadores.
+
+@@ 2 par
+Os diversos efeitos mágicos são agrupados em {Escolas} de magia. As escolas reconhecidas e sua organização variam entre as eras de Tamriel, mas, para simplificar, este livro usa as seguintes:
+
+@@ 3 item
+A escola de {Alteração} modifica as propriedades físicas e mágicas do mundo. Pode fortalecer o conjurador e seus aliados ou prejudicar inimigos.
+
+@@ 4 item
+A escola de {Conjuração} se dedica a invocar entidades de outros mundos, que podem se manifestar de várias formas.
+
+@@ 5 item
+A escola de {Destruição} causa dano aos alvos de diversas maneiras, diretamente ou enfraquecendo suas capacidades e defesas.
+
+@@ 6 item
+A escola de {Ilusão} afeta a luz e a mente de seres sencientes. Pode alterar a percepção da realidade de um inimigo ou aprimorar a do conjurador.
+
+@@ 7 item
+A escola de {Misticismo} é mais obscura e manipula a própria Magicka. Seus efeitos incluem vincular e aprisionar almas, ou refletir feitiços.
+
+@@ 8 item
+A escola moralmente ambígua de {Necromancia} é estudada por excluídos e magos de princípios flexíveis. Necromantes dominam os mortos-vivos e os comandam.
+
+@@ 9 item
+A escola de {Restauração} fortalece e recupera as capacidades e o corpo de um alvo. Também inclui efeitos contra mortos-vivos.
+
+@@ 10 par
+**Nota — Escolas** A composição das escolas de magia variou muito ao longo das eras. A divisão apresentada aqui é a de The Elder Scrolls III: Morrowind, com exceção da Necromancia. Se a campanha se passar em outra era, é possível reagrupar feitiços e efeitos para refletir a divisão histórica. O grupo também pode manter esta divisão por conveniência.
+
+@@ 11 par
+Um efeito mágico pode se manifestar de várias formas. Este capítulo se concentra nos quatro métodos de uso da magia abaixo, os meios mais comuns de manipular a Magicka.
+
+@@ 12 item
+A {Conjuração de Feitiços} permite usar as próprias reservas de Magicka para produzir um efeito no mundo físico. O conjurador usa a perícia da escola correspondente. Pode aprender feitiços ou criar novos a partir dos que já conhece, embora isso seja arriscado.
+
+@@ 13 item
+O {Encantamento} usa a Magicka das almas para alimentar a magia armazenada num objeto. Encantadores usam a perícia Encantamento para criar itens com diferentes efeitos.
+
+@@ 14 item
+A {Alquimia} usa a Magicka contida em diferentes substâncias para alimentar poções mágicas. Alquimistas usam essa perícia para criar diversas poções.
+
+@@ 15 item
+A {Magia Ritual} é uma forma de conjuração que muitas vezes exige preparo extenso, mas pode produzir efeitos poderosos. Usa as seis perícias comuns de conjuração; a energia envolvida, porém, torna perigosos os rituais mal executados.
+
+@@ 16 par
+Poderes raciais e dos Signos estão em Poderes, no Capítulo 2. Outras formas avançadas de magia aparecem no Capítulo 8: Avanços de Elite (página 188).

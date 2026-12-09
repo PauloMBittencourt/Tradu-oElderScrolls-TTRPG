@@ -1,0 +1,11 @@
+@@ 1 titulo
+Etapa 5: Criar o Feitiço
+
+@@ 2 par
+Para criar um feitiço, o personagem deve passar em um teste estendido da perícia da escola correspondente. **O limiar de sucesso é três vezes o nível do feitiço. Cada teste representa um dia de estudo e experimentos e consome materiais no valor aproximado de 25 drakes.** Isso reflete a imprevisibilidade da pesquisa mágica e os recursos e tempo que ela exige.
+
+@@ 3 titulo
+Etapa 6: Finalizar o Feitiço
+
+@@ 4 par
+Anote os detalhes do novo feitiço para consulta: custo, nível, atributos e partes. Adicione-o aos feitiços conhecidos do personagem e dê a ele um nome adequado!

@@ -1,0 +1,620 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    120.95960235595703,
+    242.25987243652344,
+    164.6595916748047,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    183.15859985351562,
+    242.25987243652344,
+    202.0186004638672,
+    254.26988220214844
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    81.90180206298828,
+    541.2598876953125,
+    101.67179870605469,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Type**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    150.24729919433594,
+    541.2598876953125,
+    184.99728393554688,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Strength**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    209.1717987060547,
+    541.2598876953125,
+    235.37181091308594,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Depth**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    258.71240234375,
+    541.2598876953125,
+    279.3524169921875,
+    553.2698974609375
+   ]
+  ],
+  "en": "**Price**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.07400131225586,
+    556.6841430664062,
+    91.9840087890625,
+    569.3941040039062
+   ]
+  ],
+  "en": "Ubiquitous",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.253299713134766,
+    571.9341430664062,
+    81.4933090209961,
+    584.6441040039062
+   ]
+  ],
+  "en": "Plentiful",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.19279861450195,
+    587.1840209960938,
+    85.86280059814453,
+    599.8939819335938
+   ]
+  ],
+  "en": "Common",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.074100494384766,
+    602.4338989257812,
+    95.13410949707031,
+    615.1438598632812
+   ]
+  ],
+  "en": "Uncommon",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.13019943237305,
+    617.683837890625,
+    65.80020141601562,
+    630.393798828125
+   ]
+  ],
+  "en": "Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    47.576900482177734,
+    632.9337158203125,
+    85.34590148925781,
+    645.6436767578125
+   ]
+  ],
+  "en": "Very Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.23030090332031,
+    648.1836547851562,
+    107.4292984008789,
+    660.8936157226562
+   ]
+  ],
+  "en": "Extremely Rare",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    48.1796989440918,
+    663.4335327148438,
+    88.34870147705078,
+    676.1434936523438
+   ]
+  ],
+  "en": "Legendary",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    368.2305908203125,
+    580.2598876953125,
+    475.2396240234375,
+    592.2698974609375
+   ]
+  ],
+  "en": "**Spell Level/Duration Mod**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    504.5835876464844,
+    580.2598876953125,
+    523.443603515625,
+    592.2698974609375
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    56.391998291015625,
+    144.38319396972656,
+    70.38400268554688
+   ]
+  ],
+  "en": "Spell Tomes & Training",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    69.91300201416016,
+    299.4192810058594,
+    83.89399719238281
+   ],
+   [
+    36.24420166015625,
+    82.91300201416016,
+    299.405029296875,
+    96.89399719238281
+   ],
+   [
+    36.277198791503906,
+    95.91300201416016,
+    299.28387451171875,
+    109.89399719238281
+   ],
+   [
+    36.416900634765625,
+    108.91300201416016,
+    299.5324401855469,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.2420349121094,
+    135.8939971923828
+   ],
+   [
+    36.299198150634766,
+    134.91299438476562,
+    299.7253723144531,
+    148.8939971923828
+   ],
+   [
+    36.45539855957031,
+    147.91299438476562,
+    298.91424560546875,
+    161.8939971923828
+   ],
+   [
+    36.24420166015625,
+    160.91299438476562,
+    140.01821899414062,
+    174.8939971923828
+   ]
+  ],
+  "en": "Spell tomes are one of the ways that characters can learn conventional spells. Spell tomes are books (despite their name, they can be fairly small) that contain the knowledge necessary to use a given spell. They not only contain practical instructions for using the spell, but a history of the evolution of the spell, alternative forms of casting, mnemonic devices, and other information that can help a character attain a full understanding of the magic they are learning to use.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0098991394043,
+    187.11099243164062,
+    299.0579833984375,
+    200.32200622558594
+   ],
+   [
+    36.32229995727539,
+    200.11099243164062,
+    298.89630126953125,
+    213.32200622558594
+   ]
+  ],
+  "en": "**Learning a spell from a tome takes a number of days equal to the spell level. This time must be spent in practice and study.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    142.17579650878906,
+    227.00999450683594,
+    190.47576904296875,
+    239.02000427246094
+   ]
+  ],
+  "en": "**Spell Tomes**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    368.9129943847656,
+    299.1540832519531,
+    382.8940124511719
+   ],
+   [
+    36.24530029296875,
+    381.9129943847656,
+    299.3762512207031,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.19921875,
+    408.8940124511719
+   ],
+   [
+    36.466400146484375,
+    407.9129943847656,
+    146.02639770507812,
+    421.8940124511719
+   ]
+  ],
+  "en": "Alternatively, a character can be taught a spell. This takes one less day (to a minimum of 1 hour) than it would take to learn the spell from a tome but also requires a teacher. Use the costs above as the training cost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.96699905395508,
+    433.3919982910156,
+    143.8458251953125,
+    447.3840026855469
+   ]
+  ],
+  "en": "Alchemical Ingredients",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.91419982910156,
+    446.9129943847656,
+    299.7469482421875,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    299.32470703125,
+    473.8940124511719
+   ],
+   [
+    36.466400146484375,
+    472.9129943847656,
+    299.0233459472656,
+    486.8940124511719
+   ],
+   [
+    36.45539855957031,
+    485.9129943847656,
+    299.44427490234375,
+    499.8940124511719
+   ],
+   [
+    36.222198486328125,
+    498.9129943847656,
+    197.55699157714844,
+    512.8939819335938
+   ]
+  ],
+  "en": "Potions are created using alchemical ingredients. Higher quality ingredients have higher strength, allowing for more powerful effects. The following table lists the various quality levels and costs of alchemical ingredients of any given type and their corresponding strength and depth values:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    93.29170227050781,
+    526.010009765625,
+    239.69068908691406,
+    538.02001953125
+   ]
+  ],
+  "en": "**Alchemical Ingredients (any school)**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9670104980469,
+    381.3919982910156,
+    405.8165588378906,
+    395.3840026855469
+   ]
+  ],
+  "en": "Alchemist Services",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9142150878906,
+    394.9129943847656,
+    578.2242431640625,
+    408.8940124511719
+   ],
+   [
+    315.4554138183594,
+    407.9129943847656,
+    578.542724609375,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    568.6722412109375,
+    434.8940124511719
+   ]
+  ],
+  "en": "Potions can be quite useful when employed correctly. Characters can hire alchemists to create potions or poisons with effects of all types. Their cost is determined by the following formula:",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    363.0462951660156,
+    446.9129943847656,
+    527.4385375976562,
+    460.8940124511719
+   ]
+  ],
+  "en": "**Potion/Poison Price:** Ingredient + Fee",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9031982421875,
+    459.9129943847656,
+    578.3707275390625,
+    473.8940124511719
+   ],
+   [
+    315.25628662109375,
+    472.9129943847656,
+    580.4124145507812,
+    486.8940124511719
+   ],
+   [
+    313.95831298828125,
+    485.9129943847656,
+    578.4197998046875,
+    499.8940124511719
+   ],
+   [
+    315.4664001464844,
+    498.9129943847656,
+    578.2640380859375,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    578.3219604492188,
+    525.8939819335938
+   ],
+   [
+    315.4664001464844,
+    524.9130249023438,
+    578.2670288085938,
+    538.8939819335938
+   ],
+   [
+    315.25628662109375,
+    537.9130249023438,
+    576.66162109375,
+    551.8939819335938
+   ]
+  ],
+  "en": "Determine the effects of the created potion using the normal potion or poison creation rules found in the Alchemy section. The formula above assumes the character is paying for the ingredient and the alchemy service. If the character is providing the ingredients, then ignore that portion of the cost. The fee the alchemist charges should be based on the total spell level of the potion. The table below provides a guideline for the GM’s use:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    416.7018127441406,
+    565.010009765625,
+    473.2008361816406,
+    577.02001953125
+   ]
+  ],
+  "en": "**Alchemist Fee**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ }
+]

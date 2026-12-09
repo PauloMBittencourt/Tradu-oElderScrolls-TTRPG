@@ -1,0 +1,194 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+1d4
+
+@@ 5 celula
+1d6
+
+@@ 6 celula
+1d8
+
+@@ 7 celula
+1d10
+
+@@ 8 celula
+2d6
+
+@@ 9 celula
+2d8
+
+@@ 10 celula
+2d10
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 celula
+**Nível:**
+
+@@ 18 celula
+**Custo:**
+
+@@ 19 celula
+**[Força]**
+
+@@ 20 celula
+**Nível:**
+
+@@ 21 celula
+**Custo:**
+
+@@ 22 celula
+**[Força]**
+
+@@ 23 celula
+**Nível:**
+
+@@ 24 celula
+**Custo:**
+
+@@ 25 celula
+**[Força]**
+
+@@ 26 celula
+1d4
+
+@@ 27 celula
+1d6
+
+@@ 28 celula
+1d8
+
+@@ 29 celula
+1d10
+
+@@ 30 celula
+2d6
+
+@@ 31 celula
+2d8
+
+@@ 32 celula
+2d10
+
+@@ 33 celula
+**Nível:**
+
+@@ 34 celula
+**Custo:**
+
+@@ 35 celula
+**[Força]**
+
+@@ 36 celula
+1d4
+
+@@ 37 celula
+1d6
+
+@@ 38 celula
+1d8
+
+@@ 39 celula
+1d10
+
+@@ 40 celula
+2d6
+
+@@ 41 celula
+2d8
+
+@@ 42 celula
+2d10
+
+@@ 43 titulo
+Destruição
+
+@@ 44 par
+A escola de Destruição se concentra em ferir alvos de várias maneiras, seja causando dano direto, seja enfraquecendo suas capacidades e defesas.
+
+@@ 45 titulo
+Relâmpago em Cadeia
+
+@@ 46 par
+*“A satisfação de fazer a cabeça dos inimigos estourar com um relâmpago em cadeia bem colocado é difícil de descrever.”* **À Distância (50 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 47 par
+Lança um raio contra um personagem a até 50 m, causando [Força do Feitiço] de dano de choque. O raio salta para outro alvo escolhido pelo conjurador a até 10 m e causa dano (use a primeira rolagem). Repita para um terceiro e último alvo.
+
+@@ 48 titulo
+Desintegrar Armadura
+
+@@ 49 par
+*“Esqueça o perigo! Só o vexame de ficar despido em plena batalha pode fazer até o oponente mais firme fugir.”* **À Distância (100 m), Ataque**
+
+@@ 50 par
+Lança um raio de energia contra um personagem a até 100 m. Em vez de causar dano, o ataque aplica a qualidade Danificada ([Força do Feitiço]) à peça de armadura no local atingido (ou ao escudo, se ele bloquear o ataque).
+
+@@ 51 titulo
+Desintegrar Arma
+
+@@ 52 par
+*“Bela arma você tem aí. Seria uma pena se algo acontecesse com ela.”* **À Distância (100 m), Ataque**
+
+@@ 53 par
+Lança um raio de energia contra um personagem a até 100 m. Em vez de causar dano, aplica a qualidade Danificada ([Força do Feitiço]) às armas que ele empunha.
+
+@@ 54 titulo
+Drenar Magicka
+
+@@ 55 par
+*“Um desperdício de boa magicka. Drena a preciosa energia do alvo, deixando apenas uma pessoa de vestido.”* **Manutenção, Direto**
+
+@@ 56 par
+Um personagem a até 50 m deve passar em um teste de Vontade ou perder [Força do Feitiço] PM.
+
+@@ 57 titulo
+Exaustão
+
+@@ 58 par
+*“Se por algum motivo não quiser matar o alvo, reduza sua eficácia em combate e torça para que se renda.”* **Direto, Ataque, Manutenção**
+
+@@ 59 par
+Um personagem a até 50 m deve passar em um teste de Resistência com modificador de [Força do Feitiço] ou perder 1 PVg.
+
+@@ 60 titulo
+Flor Venenosa
+
+@@ 61 par
+*“Um feitiço vil para a maioria. Venenos gerados por magicka causam uma morte agonizante.”* **Área de Efeito (esfera de 2 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 62 par
+Um ponto a até 100 m explode em gás venenoso, causando [Força do Feitiço] de dano de veneno a todos os alvos em um raio de 2 m.
+
+@@ 63 titulo
+Raio Solar
+
+@@ 64 par
+*“Ao enfrentar um covil cheio de vampiros, não aceite substitutos.”* **Área de Efeito (feixe de 30 m), Ataque, Sobrecarga (+BVo no Dano)**
+
+@@ 65 par
+Causa [Força do Feitiço] de dano de fogo a todos os alvos em uma linha de 1 m de largura e 30 m de extensão na direção escolhida. O dano conta como luz solar.

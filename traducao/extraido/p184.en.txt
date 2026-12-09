@@ -1,0 +1,86 @@
+@@ 1 celula
+**Spell Level**
+
+@@ 2 celula
+**Cost**
+
+@@ 3 celula
+**Type**
+
+@@ 4 celula
+**Strength**
+
+@@ 5 celula
+**Depth**
+
+@@ 6 celula
+**Price**
+
+@@ 7 celula
+Ubiquitous
+
+@@ 8 celula
+Plentiful
+
+@@ 9 celula
+Common
+
+@@ 10 celula
+Uncommon
+
+@@ 11 celula
+Rare
+
+@@ 12 celula
+Very Rare
+
+@@ 13 celula
+Extremely Rare
+
+@@ 14 celula
+Legendary
+
+@@ 15 celula
+**Spell Level/Duration Mod**
+
+@@ 16 celula
+**Cost**
+
+@@ 17 titulo
+Spell Tomes & Training
+
+@@ 18 par
+Spell tomes are one of the ways that characters can learn conventional spells. Spell tomes are books (despite their name, they can be fairly small) that contain the knowledge necessary to use a given spell. They not only contain practical instructions for using the spell, but a history of the evolution of the spell, alternative forms of casting, mnemonic devices, and other information that can help a character attain a full understanding of the magic they are learning to use.
+
+@@ 19 par
+**Learning a spell from a tome takes a number of days equal to the spell level. This time must be spent in practice and study.**
+
+@@ 20 centro
+**Spell Tomes**
+
+@@ 21 par
+Alternatively, a character can be taught a spell. This takes one less day (to a minimum of 1 hour) than it would take to learn the spell from a tome but also requires a teacher. Use the costs above as the training cost.
+
+@@ 22 titulo
+Alchemical Ingredients
+
+@@ 23 par
+Potions are created using alchemical ingredients. Higher quality ingredients have higher strength, allowing for more powerful effects. The following table lists the various quality levels and costs of alchemical ingredients of any given type and their corresponding strength and depth values:
+
+@@ 24 centro
+**Alchemical Ingredients (any school)**
+
+@@ 25 titulo
+Alchemist Services
+
+@@ 26 par
+Potions can be quite useful when employed correctly. Characters can hire alchemists to create potions or poisons with effects of all types. Their cost is determined by the following formula:
+
+@@ 27 centro
+**Potion/Poison Price:** Ingredient + Fee
+
+@@ 28 par
+Determine the effects of the created potion using the normal potion or poison creation rules found in the Alchemy section. The formula above assumes the character is paying for the ingredient and the alchemy service. If the character is providing the ingredients, then ignore that portion of the cost. The fee the alchemist charges should be based on the total spell level of the potion. The table below provides a guideline for the GM’s use:
+
+@@ 29 centro
+**Alchemist Fee**

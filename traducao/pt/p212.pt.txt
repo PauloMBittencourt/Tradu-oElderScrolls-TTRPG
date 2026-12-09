@@ -1,0 +1,35 @@
+@@ 1 titulo
+Restaurar Vida
+
+@@ 2 par
+*Sua Voz cura feridas e recompõe a carne.* **Dificuldade:** +0, mais -30 por palavra adicional. VOKRI **Vokri: Restaurar** Um alvo a até 5 m recupera 2d6 PV e remove todos os efeitos passivos de ferimentos e Sangramento (X). KOPR1N **Kopraan: Corpo** Como Vokri, mas recupera 4d6 PV. L1S **Laas: Vida** Como Kopraan, mas recupera todos os PV perdidos. Com permissão do Mestre, o personagem pode gastar 10 pontos de Sorte para ressuscitar alguém recém-falecido.
+
+@@ 3 titulo
+Restaurar Magicka
+
+@@ 4 par
+*Sua Voz abre sua mente à Magicka de Aetherius.* **Dificuldade:** +0, mais -10 por palavra adicional. HAH **Hah: Mente** A Língua ou alguém visível recupera 15 pontos de Magicka. LAH **Lah: Magicka** Recupera 30. VOKRI **Vokri: Restaurar** Recupera 45.
+
+@@ 5 titulo
+Forma Sombria
+
+@@ 6 par
+*Seu Thu’um esconde você dos olhos alheios.* **Sussurro; dificuldade:** +0, mais -10 por palavra adicional. SAH **Sah: Fantasma** O personagem fica Invisível por 5 rodadas. VOKUN **Vokun: Sombra** Como Sah, mas com duração dobrada. VULON **Vulon: Noite** Como Vokun, mas com duração quadruplicada em relação a Sah.
+
+@@ 7 titulo
+Retardar o Tempo
+
+@@ 8 par
+*Grite ao tempo e ordene que obedeça, enquanto o mundo ao redor para.* **Dificuldade:** -20, mais -10 por palavra adicional. T3D **Tiid: Tempo** Aumenta em 1 o máximo de Pontos de Ação e de ataques por rodada até o fim do próximo turno. T3D **Klo: Areia** Como Tiid, por 4 rodadas. UL **Ul: Eternidade** Como Klo, mas ninguém pode reagir às ações do personagem. Ele também ganha +20 ao reagir a um ataque com Contra-Ataque.
+
+@@ 9 titulo
+Invocar Tempestade
+
+@@ 10 par
+*Um Grito aos céus desperta raios destruidores.* **Ataque; dificuldade:** -10, mais -20 por palavra adicional. STRUN **Strun: Tempestade** Invoca uma tempestade mágica de raio de 200 m por 1 minuto. Uma vez por rodada, como Ação Livre, ordene que um raio cause 1d8 de dano de choque a um alvo na área. É um Ataque Direto que conta para o limite de ataques. Se não receber ordem, a tempestade ataca um alvo aleatório ao fim da rodada. B4 **Bah: Ira** Como Strun, mas dano de 2d8 e duração de 4 minutos. QO **Qo: Raio** Como Bah, mas dano de 4d8; dobre a duração ou o número de raios por rodada.
+
+@@ 11 titulo
+Projetar a Voz
+
+@@ 12 par
+*O Thu’um é ouvido, mas sua origem desconhecida engana quem vai investigá-lo.* **Sussurro; dificuldade:** +10, mais -10 por palavra adicional. ZUL **Zul: Voz** Projete sua voz a um ponto a até 20 m, fazendo parecer que está lá; escolha o que ela diz. M9 **Mey: Tolo** Como Zul, com alcance dobrado. QO **Qo: Raio** Como Zul, com alcance quadruplicado.

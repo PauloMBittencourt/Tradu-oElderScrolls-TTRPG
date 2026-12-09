@@ -1,0 +1,11 @@
+@@ 1 titulo
+Step 5: Create Spell
+
+@@ 2 par
+To create a spell a character must pass an extended skill test using that spell’s school. **The success threshold for the creation test is three times the spell’s level, and each test the character makes represents a day of experimentation and study. For each test the character makes they must also consume experimental materials worth approximately 25 drakes.** This represents the unpredictable nature of magical experimentation and the fact that creating a spell requires both time and resources.
+
+@@ 3 titulo
+Step 6: Finalize Spell
+
+@@ 4 par
+Write down the details of the new spell somewhere you can reference it, including its cost, level, attributes, and various parts. Add this spell to your character’s list of known spells, and be sure to give it an appropriate name!

@@ -1,0 +1,104 @@
+@@ 1 celula
+**Daedra**
+
+@@ 2 celula
+**Nível**
+
+@@ 3 celula
+**Custo**
+
+@@ 4 celula
+**Força Feit.**
+
+@@ 5 celula
+Rato Daédrico
+
+@@ 6 celula
+Scamp
+
+@@ 7 celula
+Banekin
+
+@@ 8 celula
+Cão Infernal
+
+@@ 9 celula
+Clannfear
+
+@@ 10 celula
+Faminto
+
+@@ 11 celula
+Dremora Churl
+
+@@ 12 celula
+Atronach de Fogo
+
+@@ 13 celula
+Daedra Aranha
+
+@@ 14 celula
+Dremora Caitiff
+
+@@ 15 celula
+Ogrim
+
+@@ 16 celula
+Atronach de Gelo
+
+@@ 17 celula
+Aurorano
+
+@@ 18 celula
+Atronach da Tempestade
+
+@@ 19 celula
+Dremora Kynmarcher
+
+@@ 20 celula
+Crepúsculo Alado
+
+@@ 21 celula
+Aureal (Santo Dourado)
+
+@@ 22 celula
+Mazken (Sedutor Sombrio)
+
+@@ 23 celula
+Lorde Dremora
+
+@@ 24 celula
+Xivilai
+
+@@ 25 celula
+Daedroth
+
+@@ 26 celula
+**Constructo**
+
+@@ 27 celula
+**Nível**
+
+@@ 28 celula
+**Custo**
+
+@@ 29 celula
+**Força Feit.**
+
+@@ 30 celula
+Atronach de Carne
+
+@@ 31 celula
+Atronach de Carne Enorme
+
+@@ 32 centro
+**Tabelas de Perfis Invocados**
+
+@@ 33 centro
+Para os atributos do daedra ou constructo, veja *Habitantes de Tamriel*.
+
+@@ 34 centro
+**Daedra Invocados**
+
+@@ 35 centro
+**Daedra Invocados**

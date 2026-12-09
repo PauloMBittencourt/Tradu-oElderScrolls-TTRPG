@@ -1,0 +1,32 @@
+@@ 1 titulo
+Talentos Thu’um
+
+@@ 2 titulo
+Adepto da Voz
+
+@@ 3 par
+*O personagem adquiriu grande domínio do Thu’um.* **Adepto (Vontade)** Pode testar Resistência para não gastar 1 Ponto de Vigor na segunda palavra de um Grito. A terceira ainda custa 1 Ponto de Vigor.
+
+@@ 4 titulo
+Voz Prudente
+
+@@ 5 par
+*O personagem compreende o poder da contenção e usa a Voz de modo sutil.* **Especialista (Vontade); exige Adepto da Voz** Com um teste simples de Thu’um +0, a Língua afeta algo visível a até seu bônus de Vontade em metros, produzindo um efeito possível com uma palavra conhecida: por exemplo, acender material inflamável com Yol, “fogo”, ou mover um objeto pequeno com Fus, “força”.
+
+@@ 6 par
+O Mestre decide o que é possível. O efeito costuma ser pequeno e inofensivo, embora os presentes percebam o uso da Voz.
+
+@@ 7 titulo
+Mestre da Voz
+
+@@ 8 par
+*O personagem domina completamente o Thu’um.* **Mestre (Vontade); exige Adepto da Voz** Pode usar a segunda palavra de um Grito sem gastar Vigor e testar Resistência +0 para também não gastar Vigor na terceira.
+
+@@ 9 titulo
+Voz dos Antigos
+
+@@ 10 par
+*A fala do personagem se torna poderosa demais para os mortais, e o mundo treme diante dela.* **Mestre (Vontade); exige Mestre da Voz** Após meditar sobre o verdadeiro sentido da fala, a Língua ganha uma voz imensa. Gritos que causam dano acrescentam seu bônus de Vontade ao dano. Resistir a qualquer Grito resistível sofre -10, após outros modificadores.
+
+@@ 11 par
+Ao falar com toda a Voz, o personagem ganha +20 em Intimidação. Em combate, pode gastar uma Ação Secundária e 1 Ponto de Vigor para obrigar quem o ouça claramente a testar Resistência. Quem falhar fica Atordoado até o fim do próximo turno.

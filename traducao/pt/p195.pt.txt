@@ -1,0 +1,59 @@
+@@ 1 titulo
+Remendar Carne
+
+@@ 2 par
+*Popular entre Feiticeiros da Dor que esperam problemas, cura ferimentos graves.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, todos os Ferimentos são tratados e ele recupera PV iguais a BRe.
+
+@@ 3 par
+Se for menor, recupera apenas BRe PV. O feitiço pode restaurar todos os PV mesmo com Ferimentos ativos, sem causar mutilação.
+
+@@ 4 titulo
+Sangue de Troll
+
+@@ 5 par
+*Inspirado no metabolismo acelerado dos trolls que vagam pela Cyrodília, este feitiço é popular por motivos óbvios.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência do alvo, ele recebe Regeneração (BVo do conjurador) por 1 minuto. Se não, recebe Regeneração (1) por 1 minuto.
+
+@@ 6 titulo
+Onda de Dor
+
+@@ 7 par
+*O Feiticeiro da Dor acende os nervos do alvo com agonia pura.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência, o alvo sofre −30 em todos os testes por 1 minuto.
+
+@@ 8 par
+Se for menor, sofre −10 em todos os testes por 1 rodada. O feitiço não causa Fadiga.
+
+@@ 9 titulo
+Hemorragia
+
+@@ 10 par
+*Feiticeiros Ayleid podiam romper órgãos e vasos sanguíneos dos inimigos.* **Custo: 125 XP; 2 PD por d10.** Se a rolagem alcançar a Resistência, o alvo recebe Sangrando (2) e Dano a Órgãos, tratado como Ferimento.
+
+@@ 11 par
+Se for menor, recebe Sangrando (1). O feitiço não causa Fadiga.
+
+@@ 12 titulo
+Sifonar Vida
+
+@@ 13 par
+*Arranca carne e sangue do alvo para curar o conjurador.* **Custo: 150 XP; 3 PD por d10.** Se a rolagem alcançar a Resistência, o alvo sofre 2d10 de dano mágico e o conjurador recupera PV iguais ao dano causado. Ignora Resistência Natural.
+
+@@ 14 par
+Se for menor, o alvo sofre 1d10 de dano mágico e o conjurador recupera metade do dano causado. Se o alvo morrer, explode em névoa de ossos e sangue, exigindo teste de Horror com −10 de todos por perto. O feitiço não causa Fadiga.
+
+@@ 15 titulo
+Disfarçar Carne
+
+@@ 16 par
+*Molda a carne do alvo para que pareça outra pessoa ou criatura.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência, o alvo assume por 1 hora a forma de uma pessoa ou criatura específica que o conjurador já tenha visto e memorizado.
+
+@@ 17 par
+Se for menor, pode parecer membro de outra raça ou espécie, mas não uma pessoa específica, por 1 hora.
+
+@@ 18 titulo
+Frenesi Sangrento
+
+@@ 19 par
+*Lança o alvo numa fúria de sangue.* **Custo: 100 XP; 1 PD por d10.** Se a rolagem alcançar a Resistência, o alvo fica Frenético por 1 minuto; o conjurador escolhe se ele mantém o controle ou ataca o alvo mais próximo, aliado ou inimigo.
+
+@@ 20 par
+Se for menor, recebe Frenesi por 1 minuto.

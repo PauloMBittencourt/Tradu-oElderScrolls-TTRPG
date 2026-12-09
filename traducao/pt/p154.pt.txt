@@ -1,0 +1,50 @@
+@@ 1 titulo
+Criando Poções
+
+@@ 2 par
+Esta seção traz as regras para criar poções. A Alquimia exige um Laboratório de Alquimia, descrito em Ferramentas (página 181).
+
+@@ 3 par
+**O básico:** Diferentemente dos feitiços, poções não têm formas. Escolha os efeitos, defina seus parâmetros para calcular o custo final e anote-os para consulta.
+
+@@ 4 par
+**Poções de múltiplos efeitos:** É possível criar poções que produzem vários efeitos ao serem consumidas. São mais difíceis de fazer, mas o processo pouco difere do de uma poção normal.
+
+@@ 5 par
+**Aprendendo efeitos:** Qualquer efeito de qualquer escola pode ser usado em poções, embora efeitos acima do grau do personagem em Alquimia sejam mais difíceis.
+
+@@ 6 par
+**Material de consulta:** A lista completa de efeitos está no Apêndice.
+
+@@ 7 titulo
+Etapa 1: Escolher Ingredientes
+
+@@ 8 par
+Escolha os ingredientes da poção. Cada um permite acrescentar um efeito. Uma poção pode conter no máximo três ingredientes e, portanto, três efeitos, **que devem ser diferentes**.
+
+@@ 9 titulo
+Etapa 2: Escolher Efeitos e Parâmetros
+
+@@ 10 par
+Escolha até três efeitos e defina seus parâmetros. **Só podem ser usados efeitos com o atributo Poção.**
+
+@@ 11 par
+As escolas dos efeitos dependem das escolas e da quantidade dos ingredientes. Por exemplo, ingredientes de Destruição e Alteração permitem um efeito de cada escola. Cada efeito tem um nível de feitiço que determina sua força e não pode superar a Profundidade do ingrediente correspondente.
+
+@@ 12 titulo
+Etapa 3: Determinar o Custo
+
+@@ 13 par
+Insira os níveis escolhidos nas fórmulas de custo dos efeitos. Se o custo exceder a Força do ingrediente correspondente, reduza o nível do efeito ou use um ingrediente mais forte.
+
+@@ 14 titulo
+Etapa 4: Criar a Poção
+
+@@ 15 par
+Faça um teste de Alquimia. **Ele sofre −10 por nível em que o efeito de maior nível superar o grau do personagem em Alquimia e mais −10 se a poção tiver vários efeitos.** O preparo leva um número de horas igual à soma dos níveis dos efeitos e exige ferramentas alquímicas. Ingredientes são perdidos se o teste falhar.
+
+@@ 16 par
+**Nota importante:** As penalidades do teste de Alquimia diferem das de conjuração. Aqui não há Nível de Conjuração: um alquimista Novato (0) que tente criar uma poção com efeito de nível 1 sofre −10 no teste de Alquimia.
+
+@@ 17 par
+Se o teste falhar criticamente, ou falhar normalmente ao criar uma poção com vários efeitos **ou** com um efeito acima do grau em Alquimia, ocorre uma reação adversa. Role 1d4 na tabela de reações adversas de criação e some o maior nível de feitiço da poção.

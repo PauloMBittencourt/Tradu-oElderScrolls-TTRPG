@@ -1,0 +1,32 @@
+@@ 1 titulo
+Shadow Magic
+
+@@ 2 par
+*The character has learned the secrets of the shadows and may wield Shadow Magic.* **400 XP, and must complete a rite which grants the elite advance.** An obscure but powerful form of magic, Shadow Magic was discovered by Azra Nightwielder: the first mage to realize that shadow was not simply an absence of light, but a reflection of possible worlds created by forces in conflict.
+
+@@ 3 par
+Shadow Magic involves the manipulation of shadows in order to affect the forces creating it. Shadow mages can potentially change the past, present, and future in this way. Shadow Magic is most common around the border of Hammerfell, Skyrim and High Rock, and is rarely seen elsewhere.
+
+@@ 4 titulo
+Becoming a Shadow Mage
+
+@@ 5 par
+In order to purchase any Shadow Magic talents, have a Convergence Rating, or utilize Congruence Powers or Rituals, a character must have the Shadow Mage elite advance. Becoming a Shadow Mage is a difficult and grueling endeavor, but once this journey is completed, the character gains access to possibilities that exist beyond the ordinary understanding of magic—to wield the power of shadows and transcend the boundaries of light and darkness.
+
+@@ 6 par
+The path to becoming a Shadow Mage requires completing a ritual that binds the character to the shadows. This ritual not only opens their soul to shadow magic but also shapes the way they wield it, tying their power to one of three governing attributes: Intelligence, Perception, or Personality. These attributes reflect the unique approach and philosophy the character adopts in their mastery of shadow magic. These rituals are extremely rare and difficult to find. They are not common knowledge, and are generally only known to those who have undertaken the rituals themselves. Once found, learning and comprehending these rituals requires that the character pass a -20 lore test which, if failed, can be reattempted the following day.
+
+@@ 7 par
+Each of these rituals asks the character to make a test against themselves. This is achieved by the player making their own test while the GM makes a test using the same target number in secret. The two results are compared and resolved as a normal opposed test, and the opposed test is rerolled in the case of a tie. This test represents the struggle between the character and their alternate selves to complete the goal of the specific ritual. Once a ritual is successfully completed, the character gains the Convergence Rating (1) trait.
+
+@@ 8 titulo
+The Rite of Secret Knowledge
+
+@@ 9 par
+The Rite of Secret Knowledge demands both intellectual rigor and a willingness to endure isolation from a prospective shadow mage. They must withdraw from all distractions, entering a state of solitary contemplation for one uninterrupted week. During this time, they create a unique book—a vessel for their understanding of shadow magic.
+
+@@ 10 par
+In order to begin this ritual, the character must craft an obsidian tome with meticulous care. Doing so requires the use of paper, polished obsidian for the cover, and the hair of a creature with a black soul to bind the pages to the cover. Then, the prospective shadow mage must mix a small amount of their own blood into a pot of ink, a process that deals 1 damage to the character, to create the ink required to continue with this ritual. The material costs for these items are difficult to calculate, as some of these components are not commonly available and may need to be harvested or found out in the world. However, once these items have been acquired, binding the pages onto the cover to create the book is not complex, but it is rather time-consuming. From start to finish, the process takes 8 hours of active work for the first time. For any subsequent times the character crafts this book, the duration required to complete this task is halved.
+
+@@ 11 par
+Contrary to the process of bookbinding, conducting the ritual itself is far from straightforward. While the prospective shadow mage crafts their book, so do their shadows in an unknowable number. As such, the book is not a static creation – it is a conduit linking the character to alternate versions of their prospective

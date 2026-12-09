@@ -1,0 +1,221 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+teste de Vontade com o mesmo bônus para superar o efeito.
+
+@@ 6 celula
+Pânico
+
+@@ 7 celula
+O alvo testa Pânico (30 − 10 × NF).
+
+@@ 8 celula
+2 × NF
+
+@@ 9 celula
+Horror
+
+@@ 10 celula
+O alvo testa Horror (30 − 10 × NF).
+
+@@ 11 celula
+Ataque
+
+@@ 12 celula
+8 × NF
+
+@@ 13 centro
+**Efeitos de Ilusão**
+
+@@ 14 centro
+O alvo testa Vontade com 30 − 10 × NF
+
+@@ 15 par
+Cegueira
+
+@@ 16 par
+ou fica Cego por 1 rodada. O alvo testa Vontade com 30 − 10 × NF ou fica calmo por 1 minuto.
+
+@@ 17 centro
+Alvo calmo perde a vontade de lutar; não pode
+
+@@ 18 par
+Acalmar
+
+@@ 19 par
+atacar voluntariamente, salvo se for atacado primeiro.
+
+@@ 20 par
+Se sofrer Frenesi, Acalmar termina imediatamente.
+
+@@ 21 par
+Camaleão
+
+@@ 22 centro
+O alvo ganha Camaleão (-5 × NF) por 1 minuto.
+
+@@ 23 centro
+O alvo fica receptivo; o próximo a tentar
+
+@@ 24 par
+Encanto
+
+@@ 25 par
+Persuadir ou Enganar em 1 minuto ganha +5 × NF. Alvo voluntário ganha +5 × NF em testes de Medo
+
+@@ 26 par
+Coragem
+
+@@ 27 centro
+por 1 minuto. Quem já teme pode repetir o
+
+@@ 28 par
+O alvo testa Vontade com 30 − 10 × NF ou fica Frenético.
+
+@@ 29 par
+Frenesi
+
+@@ 30 par
+Se sofrer Acalmar, Frenesi termina. O alvo fica Invisível por 1 rodada, até atacar ou conjurar.
+
+@@ 31 par
+Invisibilidade
+
+@@ 32 par
+*Nota: este efeito sempre conta como nível 5.* Cria luz orbitando o alvo, iluminando
+
+@@ 33 par
+Luz
+
+@@ 34 centro
+10 × NF metros por 1 minuto.
+
+@@ 35 par
+Abafar
+
+@@ 36 centro
+O alvo ganha Abafado (-5 × NF) por 1 minuto.
+
+@@ 37 centro
+O alvo enxerga na escuridão até 10 × NF m
+
+@@ 38 par
+Olho Noturno
+
+@@ 39 par
+por 1 minuto. O alvo testa Vontade com 30 − 10 × NF
+
+@@ 40 par
+Paralisar
+
+@@ 41 par
+ou fica Paralisado por 1 rodada. O alvo ganha NF graus de sucesso adicionais em
+
+@@ 42 par
+Santuário
+
+@@ 43 par
+defesas bem-sucedidas por 1 rodada; em Esquiva bem-sucedida, pode mover-se 1 m extra para evitar ataques em área. O alvo testa Vontade com 30 − 10 × NF
+
+@@ 44 par
+Silenciar
+
+@@ 45 centro
+ou fica Silenciado por 1 rodada.
+
+@@ 46 centro
+Manutenção, Toxina
+
+@@ 47 centro
+3 × NF
+
+@@ 48 centro
+Toxina
+
+@@ 49 centro
+3 × NF
+
+@@ 50 centro
+Manutenção, Poção,
+
+@@ 51 centro
+3 × NF
+
+@@ 52 centro
+Instantâneo
+
+@@ 53 centro
+Manutenção, Toxina,
+
+@@ 54 centro
+2 × NF
+
+@@ 55 centro
+Instantâneo
+
+@@ 56 centro
+Manutenção, Instantâneo
+
+@@ 57 centro
+2 × NF
+
+@@ 58 centro
+Toxina
+
+@@ 59 centro
+4 × NF
+
+@@ 60 centro
+Manutenção, Poção
+
+@@ 61 centro
+Manutenção, Poção,
+
+@@ 62 centro
+1 × NF
+
+@@ 63 par
+Instantâneo, Manutenção, Poção,
+
+@@ 64 centro
+3 × NF
+
+@@ 65 par
+Instantâneo, Manutenção, Poção,
+
+@@ 66 centro
+3 × NF
+
+@@ 67 centro
+Instantâneo
+
+@@ 68 centro
+Manutenção, Toxina
+
+@@ 69 centro
+7 × NF
+
+@@ 70 centro
+Manutenção, Poção,
+
+@@ 71 centro
+7 × NF
+
+@@ 72 centro
+Instantâneo
+
+@@ 73 centro
+Manutenção, Toxina
+
+@@ 74 centro
+3 × NF

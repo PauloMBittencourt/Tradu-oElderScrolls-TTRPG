@@ -1,0 +1,14 @@
+@@ 1 titulo
+Encountering a Sliver of Umbra’Keth
+
+@@ 2 par
+Umbra’Keth was an eldritch horror spawned into the Aurbis by the collective suffering caused by the War of Bend’r-mahk during the 3rd Era. It took the form of a tall, bipedal, tentacled creature with a trunk like a mammoth. Referring to itself as the Shadow of Conflict, it was ultimately defeated by a hero remembered as the Soul of Conflict by utilizing the legendary Star Teeth. It’s ultimate goals were unknown, but its influence cast a dark shadow over parts of Hammerfell, Skyrim, and High Rock.
+
+@@ 3 par
+When it was defeated, it was shattered into many “Slivers,” each possessing a fragment of Umbra’Keth’s vast power. These slivers now haunt the realms-between-realms, preying upon any shadow mages powerful enough to attract their attention. A Sliver of Umbra’Keth is one of the most powerful creatures this system provides for; only Dragons are more deadly. Caution should be taken by any GM looking to use these eldritch horrors. A Sliver of Umbra’Keth should only be encountered when a Shadow Mage suffers the appropriate Major Disharmony or as a final, greatest foe in a campaign as their powerful abilities can make short work of even the most powerful adventurers.
+
+@@ 4 titulo
+Loot
+
+@@ 5 item
+Upon defeat the Sliver of Umbra’Keth is banished back to the realm-between-realms from whence it came, leaving behind a viscous inky-black residue where it fell. On a +0 Alchemy test a character with a Vial can attempt to collect this residue and form it into a Skein of Conflict, which is a Legendary Mysticism and Illusion ingredient. On failure the Shadow Residue is contaminated and unusable.

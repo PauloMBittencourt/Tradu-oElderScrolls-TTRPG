@@ -1,0 +1,137 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str]**
+
+@@ 13 celula
+**Level:**
+
+@@ 14 celula
+**Cost:**
+
+@@ 15 celula
+**[Spell Str]**
+
+@@ 16 celula
+**Level:**
+
+@@ 17 celula
+**Cost:**
+
+@@ 18 celula
+**[Spell Str]**
+
+@@ 19 celula
+**Level:**
+
+@@ 20 celula
+**Cost:**
+
+@@ 21 celula
+**[Spell Str]**
+
+@@ 22 titulo
+Illusion
+
+@@ 23 par
+The school of Illusion focuses on affecting light and the minds of sentient targets. Illusion can be used to manipulate an enemy’s perception of reality or augment one’s own.
+
+@@ 24 titulo
+Blind
+
+@@ 25 par
+*“You can’t hit what you can’t see.”* **Upkeep, Direct**
+
+@@ 26 par
+Target character within 50m must make a Willpower test with a [Spell Strength] modifier or be Blinded for 1 round.
+
+@@ 27 titulo
+Calm
+
+@@ 28 par
+*“Suppresses most higher level emotional responses. Negotiations between certain hostile parties will sometimes require this spell be cast on every participant to ensure reasonable discourse.”* **Direct**
+
+@@ 29 par
+Target character within 50m must make a Willpower test with a [Spell Strength] modifier or be calmed for 1 minute. A calmed character loses the will to fight. While calmed, they cannot willingly attack any character unless that character attacks them first, at which point they snap out of the effect.
+
+@@ 30 par
+*Note: If a character while under this spell’s effect is struck by a Frenzy effect, then this spell effect is immediately nullified*
+
+@@ 31 titulo
+Chameleon
+
+@@ 32 par
+*“Easier than full blown invisibility and not nearly as fragile of an enchantment. Allows full use of one’s abilities while still retaining an element of stealth.”* **Upkeep, Instant**
+
+@@ 33 par
+Caster gains the Chameleon ([Spell Strength]) condition for 1 minute.
+
+@@ 34 titulo
+Charm
+
+@@ 35 par
+*“Despite its use in almost any social situation being considered a faux pas at best, and illegal at worst, it remains one of the most commonly used and taught spells of the Illusion school.”* **Direct, Instant**
+
+@@ 36 par
+Target character within 50m becomes receptive to others, and the next character to attempt a Persuade or Deceive test on them within 1 minute receives a [Spell Strength] bonus.
+
+@@ 37 titulo
+Courage
+
+@@ 38 par
+*“Some naysayers claim this is actually nothing more than low level induced insanity on the caster’s part. And no, a shot of brandy does not double as a potion of courage in a pinch.”* **Upkeep, AoE (7m, pulse), Instant**
+
+@@ 39 par
+All willing characters within 7m of the caster receive a [Spell Strength] bonus to any Fear tests within 1 minute. Characters under the effects of fear can make a Willpower test with the same bonus to snap out of the effects. This is not considered an Attack.
+
+@@ 40 titulo
+Frenzy
+
+@@ 41 par
+*“If for whatever reason the situation calls for all the tact of a drunken Nord, this spell will always deliver.”* **Direct**
+
+@@ 42 par
+Target character within 50m must make a Willpower test with a [Spell Strength] modifier or gain the Frenzied condition.
+
+@@ 43 par
+*Note: If a character while under this spell’s effect is struck by a Calm effect, then this spell effect is immediately nullified.*
+
+@@ 44 titulo
+Horror
+
+@@ 45 par
+*“An enemy that is too scared to fight is not an enemy you have to worry about.”* **Direct, Attack**
+
+@@ 46 par
+Target character within 50m must make a Horror ([Spell Strength]) test.

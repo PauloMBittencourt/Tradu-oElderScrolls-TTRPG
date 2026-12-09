@@ -1,0 +1,128 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Conjuration effect.
+
+@@ 6 celula
+Telekinesis
+
+@@ 7 celula
+Affected target gains the Telekinesis (SL) trait for 1 minute.
+
+@@ 8 celula
+Upkeep, Potion, Instant
+
+@@ 9 celula
+3 x SL
+
+@@ 10 celula
+Telepathy
+
+@@ 11 celula
+Affected target gains the Telepathy (SL) trait for 1 minute.
+
+@@ 12 celula
+Upkeep, Potion, Instant
+
+@@ 13 celula
+3 x SL
+
+@@ 14 celula
+**Effect**
+
+@@ 15 celula
+**Rules**
+
+@@ 16 celula
+**Attributes**
+
+@@ 17 celula
+**Cost**
+
+@@ 18 par
+The caster picks a target with the Summoned trait that must make an opposed Willpower test vs the caster with a 30 - (10 x SL) modifier
+
+@@ 19 par
+Sunder Binding
+
+@@ 20 centro
+or be sent back to the place from whence it came. This is also a
+
+@@ 21 centro
+**Necromancy Spell Effects**
+
+@@ 22 par
+Target corpse of [Spell Strength] size is reanimated for one minute, using the profile it had in life. The target must immediately test an Opposed Willpower with the caster. If the caster wins the test, the target also has the Bound trait. If the target wins the test, they are reanimated but are not Bound to the caster.
+
+@@ 23 par
+The target is reanimated with full HP, Stamina Points, Action Points, Magicka, and any uses of limited use abilities.
+
+@@ 24 centro
+The spell imbues the body with the spirit of a lesser daedra, and has no
+
+@@ 25 par
+Reanimate
+
+@@ 26 par
+shred of the character’s consciousness, soul, or any knowledge of their past life except for skills, talents, traits, and spells. They do not retain powers gained from their race.
+
+@@ 27 par
+After the reanimated creature dies again or if the spell ends (due to unpaid upkeep or any other reason), the reanimated creature turns to a pile of ash and cannot be reanimated.
+
+@@ 28 par
+*Note: The SL determines the size of the creature that can be reanimated, starting with "Puny" and stepping up one size for each SL beyond the first (Tiny, Small, Standard, Large, Huge, Massive).*
+
+@@ 29 par
+The caster summons a Ghost (SL 2) or an Ancient Ghost (SL 3) into Mundus for one round. The caster and the Ghost must immediately roll
+
+@@ 30 par
+Summon Ghost
+
+@@ 31 par
+an Opposed Willpower test; if the caster succeeds, the Ghost has the Bound trait for the duration.
+
+@@ 32 par
+The caster summons a Wraith (SL 4) or a Gloom Wraith (SL 5) into Mundus for one round. The caster and the Wraith must immediately
+
+@@ 33 par
+Summon Wraith
+
+@@ 34 par
+roll an Opposed Willpower test; if the caster succeeds, the Wraith has the Bound trait for the duration.
+
+@@ 35 centro
+1 x SL
+
+@@ 36 centro
+Upkeep, Direct, Mindlock(1)
+
+@@ 37 centro
+5 x SL
+
+@@ 38 centro
+SL 2 = 12
+
+@@ 39 centro
+Upkeep, Mindlock(1)
+
+@@ 40 centro
+SL 3 = 19
+
+@@ 41 centro
+SL 4 = 18
+
+@@ 42 centro
+Upkeep, Mindlock(2)
+
+@@ 43 centro
+SL 5 = 22

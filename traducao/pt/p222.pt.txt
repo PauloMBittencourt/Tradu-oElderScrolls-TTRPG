@@ -1,0 +1,35 @@
+@@ 1 titulo
+Filho da Noite
+
+@@ 2 par
+*O personagem abraçou sua natureza vampírica, cedendo à sede e aceitando a nova vida como criatura da noite.* **Exige vampirismo. Custa 750 XP sob tutela de um mestre; caso contrário, 1000 XP.** Este avanço de elite concede os talentos e opções desta seção e imediatamente os traços abaixo, substituindo versões anteriores quando couber:
+
+@@ 3 item
+Marcado pelo Sol (3)
+
+@@ 4 item
+Amaldiçoado pela Aurora (2)
+
+@@ 5 item
+Resistir a Armas Normais (3)
+
+@@ 6 item
+Armas Naturais (Presas, 1d8 Fendente, Mágica)
+
+@@ 7 par
+Conforme sua linhagem vampírica, também ganha um destes poderes, ativável uma vez por dia:
+
+@@ 8 par
+**Cyrodílica: Sedução Vampírica** Com uma Ação Secundária, encanta um alvo não hostil a até 10 m. Ele testa Vontade +0 para resistir. Se vencer, percebe a magia; se falhar, sofre Encanto de nível 4.
+
+@@ 9 par
+**Aundae: Magia Sombria da Mente** O olhar desperta medo e loucura primordiais. Com uma Ação Primária de Ataque, obriga um alvo a até 15 m a testar Horror +0 ou, alternativamente, Vontade; se falhar nesta, ganha o traço Frenético.
+
+@@ 10 par
+**Quarra: Poder da Sepultura** Com uma Ação Secundária e 1 Ponto de Vigor, ganha +2 no bônus de Força e aumenta em um grau o dado de dano das armas naturais por 10 minutos.
+
+@@ 11 par
+**Berne: Abraço das Sombras** Na penumbra ou escuridão, fica Invisível até atacar, conjurar ou chegar a 3 m de luz forte.
+
+@@ 12 par
+**Volkihar: Sopro Congelante** Ao agarrar um alvo, pode soprar dentro dele com uma Ação Primária de Ataque. Ele sofre 1d6 de dano de gelo e testa Resistência +10: se falhar, fica Paralisado; se vencer, Lento. O efeito dura 1 hora ou até receber qualquer dano de fogo.

@@ -1,0 +1,26 @@
+1–3|Por 10 minutos, todos parecem ver figuras semelhantes a pessoas à espreita nas sombras ao redor.
+4–5|Por um instante, todas as sombras a até 50 m desaparecem e voltam segundos depois.
+6–8|Uma sombra se enrola no personagem como uma serpente por 1d4 minutos.
+9–11|Todos a até 50 m sentem um arrepio na espinha.
+12–14|Animais a até 100 m ficam sinistros e agem de modo errático por 1d4 minutos, cercados por sombras.
+15–17|Um objeto aleatório a até 2d10 m some e é substituído por outro de uma realidade diferente; o Mestre escolhe ao acaso.
+18–20|Todos que enxergam o personagem perdem para sempre uma lembrança trivial.
+21–23|Comida e plantas a até 25 m apodrecem rapidamente.
+24–26|Sombras apagam todas as luzes a até 50 m.
+27–29|Por 1 rodada, todos a até 30 m percebem a noite cair e a área mergulhar na escuridão.
+30–32|Espelhos e janelas a até 25 m mostram visões ondulantes de mundos alternativos.
+33–35|Todos que enxergam o personagem sentem dor terrível no peito e ficam Atordoados por 1 rodada.
+36–38|As sombras dão ao personagem aparência monstruosa; ele ganha Aterrorizante (-10) até o fim da próxima rodada.
+39–41|O personagem some e reaparece ao fim da próxima rodada numa sombra aleatória a até 50 m da posição inicial.
+42–44|Todos à vista, inclusive o personagem, perdem 1 Ponto de Vigor e projetam sombras extras por 1 minuto.
+45–47|Sombras sangram de paredes e do chão a até 15 m. Retratos e estátuas parecem chorar sombras. Testemunhas testam Pânico.
+48–50|Sombras atacam. Todos à vista, inclusive o personagem, testam Agilidade ou caem.
+51–53|Sombras sufocantes escurecem um raio de 30 m por 1d4 rodadas. Tentáculos arremessam o personagem 1d10 m numa direção aleatória.
+54–56|Aparições gemem num raio de 15 m. Testemunhas testam Pânico com -10.
+57–59|Fendas negras erguem todos a até 10 m e somem. Os afetados caem 1d10 m.
+60–62|Um grito sombrio quebra vidro e é ouvido a 1 km. Todos testam Resistência ou ficam Surdos por 1d10 rodadas.
+63–65|A própria sombra agarra e sacode o personagem por 1d4 rodadas; ele testa Resistência ou perde 1d4 Pontos de Vigor.
+66–68|Todos a até 50 m vislumbram realidades aterradoras e testam Pânico com -20.
+69–71|Todas as luzes a até 50 m se apagam. Nenhuma luz penetra um raio de 15 m por 1d10 rodadas.
+72–74|Todos a até 20 m, exceto o personagem, ficam Frenéticos quando seus outros eus atravessam o véu das sombras.
+75+|O personagem causa Desarmonia Maior; role sua tabela somando o IC do poder.

@@ -1,0 +1,35 @@
+@@ 1 titulo
+Restore Life
+
+@@ 2 par
+*Your Voice heals wounds and repairs flesh.* **Difficulty:** +0, -30 for each word beyond the first. VOKRI **Vokri : Restore** Target being within five meters is regains 2d6 hp, and removes all instances of Passive Wound Effects and Bleeding (X) conditions. KOPR1N **Kopraan : Body** Same as Vokri except the target regains 4d6 hp instead. L1S **Laas : Life** Same as Kopraan, except the target regains all lost HP instead. With GM permission, a character can burn 10 Luck to use this to bring a recently deceased character back to life.
+
+@@ 3 titulo
+Restore Magicka
+
+@@ 4 par
+*Your Voice opens your mind to Magicka from Aetherius.* **Difficulty:** +0, -10 for each word beyond the first. HAH **Hah : Mind** The Tongue, or a character they can see, restores 15 Magicka. LAH **Lah : Magicka** The Tongue, or a character they can see, restores 30 Magicka. VOKRI **Vokri : Restore** The Tongue, or a character they can see, restores 45 Magicka.
+
+@@ 5 titulo
+Shadow Form
+
+@@ 6 par
+*Your Thu’um hides you from the eyes of others.* **Whisper Difficulty:** +0, -10 for each word beyond the first. SAH **Sah : Phantom** Character gains the Invisible condition for five rounds. VOKUN **Vokun : Shadow** Same as Sah, except the duration is doubled. VULON **Vulon : Night** Same as Vukon, except the duration is doubled (quadrupled in total).
+
+@@ 7 titulo
+Slow Time
+
+@@ 8 par
+*Shout at time, and command it to obey, as the world around you stands still.* **Difficulty:** -20, -10 for each word beyond the first. T3D **Tiid : Time** Character increases their Maximum Action Points and Maximum Attacks per round limit by one until the end of the character’s next Turn. T3D **Klo : Sand** Same as Tiid, except the duration becomes 4 rounds. UL **Ul : Eternity** Same as Klo, except characters may not make reactions to actions that the character takes during the duration. Additionally the character gains a +20 bonus to their test when choosing to react to an incoming attack with Counter Attack.
+
+@@ 9 titulo
+Storm Call
+
+@@ 10 par
+*A shout to the skies, a cry to the clouds, that awakens destructive lightning.* **Attack Difficulty:** -10, -20 for each word beyond the first. STRUN **Strun : Storm** Summons a magical storm of thunder and lightning with a 200m radius that lasts for 1 minute. During this time, once per round the character may, as a Free Action, command the storm to strike a specific target within the storm radius, dealing 1d8 Shock damage. This command is resolved as a Direct Attack which counts toward the character’s attacks per round limit. At the end of each round, if the character has not commanded the storm this round the storm will attack a random character within the storm’s radius. B4 **Bah : Wrath** Same as Tiid, except the damage becomes 2d8 Shock damage and the duration becomes 4 minutes. QO **Qo : Lightning** Same as Bah, except the damage is increased to 4d8 Shock. Additionally, either the duration or the number of bolts per round is doubled.
+
+@@ 11 titulo
+Throw Voice
+
+@@ 12 par
+*The Thu’um is heard, but its source is unknown, fooling those into seeking it out.* **Whisper Difficulty:** +10, -10 for each word beyond the first. ZUL **Zul : Voice** Character may throw their voice to target location within twenty meters, making it seem as if they were there instead (what the phantom voice says is up to them). M9 **Mey : Fool** Same as Zul, except the range is doubled. QO **Qo : Lightning** Same as Zul, except the range is quadrupled.

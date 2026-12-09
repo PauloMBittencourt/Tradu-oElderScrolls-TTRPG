@@ -1,0 +1,23 @@
+@@ 1 titulo
+Chamado do Valor
+
+@@ 2 par
+*Os valentes de Sovngarde ouvem sua Voz e cruzam espaço e tempo para ajudar.* **Dificuldade:** -10, mais -20 por palavra adicional. HUN **Hun: Herói** Invoca um Herói ou Mago de Sovngarde até o fim do combate. Ele obedece ao invocador, não pode atacá-lo salvo em defesa própria e retorna instantaneamente se ele morrer ou se o próprio herói for morto. Enquanto estiver em Mundus, a Língua tem seu máximo de PA reduzido em 1. Pode dispensá-lo a qualquer momento. K1L **Kaal: Campeão** Como Hun, mas invoca um Herói Maior. Z8R **Zoor: Lenda** Como Kaal, mas invoca um Herói Lendário.
+
+@@ 3 titulo
+Rasgar Dragão
+
+@@ 4 par
+*Sua Voz atinge a alma de um dragão e o força a pousar.* **Ataque; dificuldade:** -20, mais -10 por palavra adicional. J8R **Joor: Mortal** Um dragão visível ou capaz de ouvir o personagem deve pousar o quanto antes, gastando movimento e PA necessários, permanecer no chão por 1 minuto e perder 1 Ponto de Vigor. Z4 **Zah: Finito** Como Joor, mas por 5 minutos e com perda de 2 Pontos de Vigor. FRUL **Frul: Temporário** Como Zah, mas por 10 minutos e com perda de 3 Pontos de Vigor.
+
+@@ 5 titulo
+Aspecto de Dragão
+
+@@ 6 par
+*Uma vez por dia, assuma o aspecto de um dragão: golpes colossais, pele blindada e Gritos mais fortes.* **Dificuldade:** -20, mais -10 por palavra adicional. MUL **Mul: Força** Por 5 rodadas, acrescente Fendente (4) ou Esmagamento (4) a qualquer ataque corpo a corpo, ou aumente em 4 um desses traços já presente. **Só pode ter sucesso uma vez por Descanso Longo.** Q4 **Quah: Armadura** Como Mul, mas aumenta o limiar de ferimento em 3 e ganha Resistência Natural (3). D3V **Diiv: Serpe** Como Quah, mas dispensa o gasto de Vigor nos Gritos e ganha +10 nos testes de Thu’um durante o efeito.
+
+@@ 7 titulo
+Mudar de Forma
+
+@@ 8 par
+*Um dos Gritos famosos de Bhag, o Saqueador, altera a aparência da Língua para imitar qualquer pessoa imaginável.* **Sussurro; dificuldade:** +0, mais -20 por palavra adicional. ZUL **Zul: Voz** Imita perfeitamente uma voz já ouvida, ou fala com uma voz diferente, por um número de minutos igual ao bônus de Vontade. KOPR4N **Kopraan: Corpo** Assume a aparência de alguém já visto, ou de um humanoide genérico, pela mesma duração. F3K **Fiik: Cópia** Combina ambos os efeitos e estende cada duração para dez vezes o bônus de Vontade em minutos.

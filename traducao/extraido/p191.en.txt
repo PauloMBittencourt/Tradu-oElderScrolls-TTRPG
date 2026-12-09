@@ -1,0 +1,68 @@
+@@ 1 titulo
+Dark Welkynd Stones
+
+@@ 2 par
+Small crystals of black-light, an inversion of their aqueous-blue cousins, Dark Welkynd Stones are imbued with sorcerous power and are left suspended by magic to act as simple sentinels.
+
+@@ 3 par
+A character with an inert Dark Welkynd Stone can power it with a successful -20 Mysticism test as a Cast Magic Secondary Action. While activated, the Dark Welkynd Stone will float about a meter off the ground and can be moved by pushing or carrying it around. The character can then nominate either targets to be attacked or targets to be ignored. The character can then cast a Destruction spell up to spell level 2 into the Dark Welkynd Stone causing the crystal to imbued with this spell. A Dark Welkynd Stone can only be imbued with 1 spell at any given time.
+
+@@ 4 par
+The Dark Welkynd Stone will, once per round, cast this spell as a Bolt at the nearest eligible target (always succeeds with 1 DoS) until the character passes a +20 Mysticism test as a Cast Magic Secondary Action to make it stop, or it runs out of Magicka. The character must manually charge it with their own Magicka as an Action, transferring as much of their own available Magicka into it as they wish as a +0 Mysticism test. The Dark Welkynd Stone holds up to 100 Magicka.
+
+@@ 5 titulo
+Varla Stones
+
+@@ 6 par
+Varla Stones are white, luminescent stones created from enchanted shards of meteoric glass. They are quite rare, even for ayleid ruins, as they have been mostly picked clean due to their powerful ability to recharge magic items.
+
+@@ 7 par
+A character can harness the power of a Varla Stone by using a Secondary Cast Magic Action and choosing an Enchanted Item, after which the character drains the stone of its power and restores up to 1000 of the chosen item’s Soul Energy. The stone then crumbles away into a Pinch of Varla Stone Dust.
+
+@@ 8 titulo
+Imbuing Equipment
+
+@@ 9 par
+When forging equipment with Moonstone or Malachite, a character possessing the Patterns of the Ayleids talent can imbue it with the magicka-containing powers of Ayleid Stones. For Moonstone equipment, use Welkynd Stones, and for Malachite, use Varla Stones. This is achieved by catalyzing an intact stone or using 10 Pinches of the respective Stone’s Dust.
+
+@@ 10 par
+The crafting process follows the normal procedure, but the Profession[Smithing] test is limited by the character’s Lore or Mysticism skills. Should the test fail due to these limiting skills while it would normally pass for Blacksmithing, the item is created as standard Moonstone or Malachite without the Ayleidic powers. On a success, the item gains one of the appropriate weapon or armor qualities for the type (Varla or Welkynd).
+
+@@ 11 titulo
+Ayleid Rituals
+
+@@ 12 par
+The creation of Welkynd and Varla stones was a secret closely guarded by the Ayleid people. With time and very meticulous research, few individuals outside the Ayleids have uncovered the secret rituals known to fabricate them.
+
+@@ 13 titulo
+Create Welkynd Stone
+
+@@ 14 par
+To create a Welkynd stone, the character must accrue approximately 150 drakes worth of materials and any valuable gemstone with exception of a Diamond. Then the character may make a -10 Profession[Smithing] test followed by a -10 Enchanting test to create the stone. If the gemstone used to make the Welkynd stone is one of those listed below, activating it grants one of the following effects **until the character’s next long rest** in addition to the standard effect. These effects do not stack with themselves.
+
+@@ 15 item
+**Amethyst:** Character gains Resistance (Magic, 2)
+
+@@ 16 item
+**Emerald:** Character increases their SP max by 1.
+
+@@ 17 item
+**Garnet:** Character increases their Wound Threshold by 1.
+
+@@ 18 item
+**Ruby:** Character increases their max HP by 3.
+
+@@ 19 item
+**Saphhire:** Character gains Power Well (10). If any of these gemstones happen to be flawless, both of the tests made to create the stone become -30, and the effects of each stone are doubled.
+
+@@ 20 titulo
+Create Varla Stone
+
+@@ 21 par
+To create a Varla stone, the character must accrue approximately 250 drakes worth of materials and a diamond gemstone. Then the character must make a +0 Profession [Smithing] test followed by a +0 Enchanting test to create the stone. Once created, this stone functions the same as any other Varla stone. If the Diamond is flawless, then the tests become -20 and the resulting Varla stone can be used to fully recharge an enchanted item 3 times before it crumbles into dust.
+
+@@ 22 titulo
+Siphon Starlight
+
+@@ 23 par
+This ritual allows a character to draw energy from the stars to recharge Welkynd and Varla stones, either newly crafted or those that have lost their charge. To perform this ritual, the character must first prepare a designated area outdoors under the night sky using materials costing approximately 100 drakes. Following this, they undertake a Lore test with a -20 penalty to initiate the ritual. Once the test is successful, the character places the stone at the center of this ritually prepared area. The stone must then be left undisturbed overnight. By morning, if the ritual is uninterrupted, the stone will have regained its charge and will function as intended.

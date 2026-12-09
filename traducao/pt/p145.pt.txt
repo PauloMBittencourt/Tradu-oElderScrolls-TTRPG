@@ -1,0 +1,68 @@
+@@ 1 titulo
+Feitiços Não Convencionais
+
+@@ 2 par
+Ao contrário dos feitiços convencionais, testados e comprovados, os não convencionais pertencem ao campo da magia única, experimental e potencialmente perigosa.
+
+@@ 3 par
+{Feitiços Não Convencionais} produzem mais de um efeito, pertencem a mais de uma escola ou variam de modo singular um efeito comum. São o domínio de aprendizes afoitos e mestres eruditos: magia experimental capaz de trazer grandes riscos e recompensas.
+
+@@ 4 par
+**Em termos de jogo, feitiços não convencionais são feitiços personalizados. Não há uma lista deles: o termo abrange os feitiços únicos criados a partir dos efeitos e formas mágicos do sistema.** Esta seção explica como criá-los e usá-los.
+
+@@ 5 par
+**Nota importante:** Criar e usar Feitiços Não Convencionais permite personalizar amplamente o arsenal de um conjurador e faz parte da experiência clássica de Elder Scrolls. A flexibilidade do sistema também permite combinações excessivamente poderosas. **Jogadores devem sempre discutir esses feitiços com o Mestre antes de usá-los em jogo.**
+
+@@ 6 titulo
+Criando um Feitiço
+
+@@ 7 par
+Para criar um feitiço não convencional, combine peças até obter um feitiço funcional, usado como qualquer feitiço convencional pronto.
+
+@@ 8 par
+**O básico:** As duas peças combináveis são efeitos e formas.
+
+@@ 9 par
+Um {Efeito} é o conteúdo do feitiço: fogo causa dano de fogo, enquanto cura recupera PV. Uma {Forma} é seu formato. Alguns feitiços atingem áreas amplas, como Bola de Fogo, que usa a forma Bola; outros só afetam o próprio conjurador, usando a forma Pessoal.
+
+@@ 10 par
+Combine efeitos e formas compatíveis, defina os parâmetros de cada um e anote o resultado para consultá-lo durante o jogo.
+
+@@ 11 par
+**Feitiços de múltiplas partes:** Um feitiço não convencional pode conter vários feitiços num só. Por exemplo, pode permitir saltar mais longe e andar sobre a água. Cada efeito distinto é uma {Parte do Feitiço}; o conjunto é o {Feitiço Principal}.
+
+@@ 12 par
+Ao lançar um feitiço de múltiplas partes, resolva todas simultaneamente. Nenhuma parte se beneficia dos efeitos de outra.
+
+@@ 13 par
+**Aprendendo efeitos e formas:** Um personagem pode usar qualquer forma, mas apenas efeitos de escolas nas quais é treinado (perícia no grau Novato ou superior). **Atributos de feitiço:** São etiquetas que modificam as regras ou esclarecem o funcionamento. Os atributos dos efeitos e das formas se combinam no perfil final.
+
+@@ 14 par
+**Material de consulta:** A lista completa de efeitos, formas e atributos de feitiço está na Referência de Criação de Feitiços, no Apêndice.
+
+@@ 15 par
+Siga estas etapas para criar um feitiço não convencional:
+
+@@ 16 titulo
+Etapa 1: Criar as Partes
+
+@@ 17 par
+Escolha as combinações de efeitos e formas que compõem cada parte do feitiço.
+
+@@ 18 titulo
+Etapa 2: Definir os Parâmetros
+
+@@ 19 par
+Defina os parâmetros de cada efeito e forma. Seu nível de feitiço e magnitude determinam, respectivamente, a força do efeito e o tamanho da forma.
+
+@@ 20 titulo
+Etapa 3: Definir o Custo
+
+@@ 21 par
+Insira os valores escolhidos nas fórmulas de custo dos efeitos e formas. A soma dos custos de todas as partes é o custo total de magicka do feitiço.
+
+@@ 22 titulo
+Etapa 4: Definir o Nível e a Escola
+
+@@ 23 par
+O nível de um feitiço não convencional é o maior nível usado em uma de suas partes. Se o Feitiço Principal tiver várias partes, aumente esse nível em 1 para cada parte além da primeira. A escola é a da parte de maior nível.

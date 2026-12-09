@@ -1,0 +1,431 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    33.19020080566406,
+    51.932647705078125,
+    62.573692321777344,
+    90.83515930175781
+   ],
+   [
+    62.81769943237305,
+    56.913002014160156,
+    299.40509033203125,
+    70.89399719238281
+   ],
+   [
+    62.81880187988281,
+    69.91300201416016,
+    299.6695861816406,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.8761901855469,
+    96.89399719238281
+   ],
+   [
+    36.543399810791016,
+    95.91300201416016,
+    299.5011291503906,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    118.37022399902344,
+    122.89399719238281
+   ]
+  ],
+  "en": "Within this chapter lies the path to incredible power and legendary prowess, where characters transcend the peak of their natural abilities. These Elite Advances are not simply steps in a character’s journey; they are leaps into realms of almost mythic capabilities.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "capitular": true,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    134.91299438476562,
+    299.9946594238281,
+    148.8939971923828
+   ],
+   [
+    36.45539855957031,
+    147.91299438476562,
+    299.1596374511719,
+    161.8939971923828
+   ],
+   [
+    36.24530029296875,
+    160.91299438476562,
+    299.14898681640625,
+    174.8939971923828
+   ],
+   [
+    36.466400146484375,
+    173.91299438476562,
+    299.2593078613281,
+    187.8939971923828
+   ],
+   [
+    36.25630187988281,
+    186.91299438476562,
+    299.455322265625,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.25164794921875,
+    213.8939971923828
+   ],
+   [
+    36.45539855957031,
+    212.91299438476562,
+    301.5652770996094,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    301.60406494140625,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    265.91204833984375,
+    252.8939971923828
+   ]
+  ],
+  "en": "It is important to note that Elite Advances are not intended for character creation except for in high XP starts. They represent a level of power and knowledge that is typically beyond the reach of novice or even intermediate adventurers. These advanced paths are optional and are best introduced with great consideration. Game Masters and players should work together to choose -- or create -- the right elite advance for their character, ensuring that it aligns well with the character’s development, the narrative, and the overall balance of the campaign.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    264.9129943847656,
+    299.61810302734375,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    299.3044738769531,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.234619140625,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.6286926269531,
+    317.8940124511719
+   ],
+   [
+    36.0077018737793,
+    316.9129943847656,
+    298.98883056640625,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    299.2299499511719,
+    343.8940124511719
+   ],
+   [
+    36.45539855957031,
+    342.9129943847656,
+    299.81646728515625,
+    356.8940124511719
+   ],
+   [
+    36.466400146484375,
+    355.9129943847656,
+    221.1090545654297,
+    369.8940124511719
+   ]
+  ],
+  "en": "Some Game Masters may prefer to simply provide the player open access to purchase of the chosen Elite Advance and its abilities -- however, others might find it more rewarding to introduce them naturally during play. GMs should consider weaving these opportunities into their story, allowing characters to discover and pursue them through their in-game actions and choices. This approach not only enhances the immersion but also maintains the organic flow of the story.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    381.9129943847656,
+    301.5314636230469,
+    395.8940124511719
+   ],
+   [
+    34.99020004272461,
+    394.9129943847656,
+    299.35595703125,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.3539733886719,
+    421.8940124511719
+   ],
+   [
+    36.466400146484375,
+    420.9129943847656,
+    247.6300506591797,
+    434.8940124511719
+   ]
+  ],
+  "en": "Elite Advances are significant milestones in a character’s journey. Whether it’s uncovering ancient secrets, undergoing rigorous training, or being chosen by the gods, the path to these powers are often as memorable as the abilities themselves.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.14300537109375,
+    49.75978088378906,
+    491.8249206542969,
+    72.97978210449219
+   ]
+  ],
+  "en": "White-Gold Artificer",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    82.91300201416016,
+    577.983642578125,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    389.28741455078125,
+    109.89399719238281
+   ],
+   [
+    314.86138916015625,
+    109.11100006103516,
+    516.9204711914062,
+    122.3219985961914
+   ],
+   [
+    313.95831298828125,
+    121.91300201416016,
+    578.0230102539062,
+    135.8939971923828
+   ],
+   [
+    315.0076904296875,
+    134.91299438476562,
+    578.3245239257812,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    580.4525756835938,
+    161.8939971923828
+   ],
+   [
+    313.9902038574219,
+    160.91299438476562,
+    578.8898315429688,
+    174.8939971923828
+   ],
+   [
+    314.89990234375,
+    173.91299438476562,
+    578.183837890625,
+    187.8939971923828
+   ],
+   [
+    315.24420166015625,
+    186.91299438476562,
+    559.2210083007812,
+    200.8939971923828
+   ]
+  ],
+  "en": "The character is privy to the ancient lores and starlight-forges of the Ayleidoon. **250 XP if an Ayleid, 500 XP if not an Ayleid.** The character is able to learn new Ayleid crafting talents, and when they use a Welkynd Stone to replenish Magicka, can test Willpower to only drain the Stone instead of destroy it. When using a Welkynd or Varla Stone, the character can test Enchanting at +0. If successful, the Welkynd or Varla Stone is not consumed by the character, only drained of its power.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    312.97320556640625,
+    208.93600463867188,
+    358.74761962890625,
+    227.51199340820312
+   ]
+  ],
+  "en": "Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    238.39199829101562,
+    422.28350830078125,
+    252.38400268554688
+   ]
+  ],
+  "en": "Patterns of the Ayleids",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.55120849609375,
+    252.11099243164062,
+    404.0912170410156,
+    265.3219909667969
+   ],
+   [
+    315.0242004394531,
+    265.1109924316406,
+    578.418701171875,
+    278.3219909667969
+   ],
+   [
+    315.15618896484375,
+    278.1109924316406,
+    377.67913818359375,
+    291.3219909667969
+   ],
+   [
+    313.95831298828125,
+    290.9129943847656,
+    578.3712768554688,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    578.8394165039062,
+    317.8940124511719
+   ],
+   [
+    315.54339599609375,
+    316.9129943847656,
+    578.1305541992188,
+    330.8940124511719
+   ],
+   [
+    314.1123046875,
+    329.9129943847656,
+    479.9131774902344,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Adept (Intelligence) Requires Adept Profession [Smithing], Adept Lore, White- Gold Artificer** The character has learned the secrets of forging the weapons and armour used by the ancient Ayleids, which are blessed by starlight. The character can create Welkynd Moonstone and Varla Malachite Armour and Weapons.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    323.9670104980469,
+    355.3919982910156,
+    399.8058166503906,
+    369.3840026855469
+   ]
+  ],
+  "en": "Ancient Secrets",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    324.10888671875,
+    369.1109924316406,
+    417.7177734375,
+    382.3219909667969
+   ],
+   [
+    324.0242004394531,
+    382.1109924316406,
+    466.2861022949219,
+    395.3219909667969
+   ],
+   [
+    322.95831298828125,
+    394.9129943847656,
+    578.4004516601562,
+    408.8940124511719
+   ],
+   [
+    324.24420166015625,
+    407.9129943847656,
+    578.219482421875,
+    421.8940124511719
+   ],
+   [
+    322.9902038574219,
+    420.9129943847656,
+    578.2525024414062,
+    434.8940124511719
+   ],
+   [
+    324.14520263671875,
+    433.9129943847656,
+    497.54705810546875,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Master (Intelligence) Requires Patterns of the Ayleids** The character has unlocked the secrets of starlight and, with the right materials and timing, can restore power to and create Welkynd and Varla stones. The character learns the Siphon Starlight and Create Ayleid Stone rituals.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

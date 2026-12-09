@@ -1,0 +1,32 @@
+@@ 1 celula
+**Resultado**
+
+@@ 2 celula
+**Efeito**
+
+@@ 3 celula
+**Resultado**
+
+@@ 4 celula
+**Efeito**
+
+@@ 5 celula
+deve ser retirado do jogo.
+
+@@ 6 centro
+**Reações Adversas de Destruição**
+
+@@ 7 par
+**Dor Misteriosa:** Todos a algumas dezenas de metros sentem pontadas. **Vazamento de Magicka:** O conjurador perde 2d8 magicka. **Drenado:** Perde 1 PVg. **Explosão de Energia:** Todos a até 20 m, exceto o conjurador, testam Força ou caem. **Geada:** Objetos inanimados a até 30 m congelam; quem se move ali testa Agilidade ou cai. **Exausto:** O conjurador perde 1d4 PVg. **Para-raios:** Um raio atinge um alvo aleatório a até 10 m, inclusive o conjurador, causando 2d8 de dano de choque no local atingido. **Redirecionado:** Se o feitiço tinha alvo, ele atinge o conjurador; caso contrário, use o resultado anterior. **Poder Avassalador:** O conjurador testa Vontade ou morre consumido pela energia invocada. **Bum!:** Testa Vontade ou explode e morre; todos a até 2d8 m sofrem 4d10 de dano de fogo.
+
+@@ 8 centro
+**Reações Adversas de Ilusão**
+
+@@ 9 par
+**Eca!:** A magia só deixa um cheiro horrível. **Funcionou, Sim!:** O conjurador acredita ter lançado o feitiço, mas não lançou. **Língua Pesada:** Não consegue falar por 1d4 rodadas. **Escuridão:** Todas as luzes a até 100 m apagam por 1d4 rodadas. **Clarão!:** Todos a até 20 m, inclusive o conjurador, ficam Cegos e Surdos por 1d4 rodadas. **Tô Bêbado? Imagina!:** Perde 2 PVg e fica muito embriagado por 1d12 minutos. **Meu Pior Inimigo:** Quem olhar nos olhos do conjurador parecerá um inimigo para ele. **Visão Dupla:** Uma cópia surge e tenta matá-lo por 1d6 rodadas, depois desaparece. **Prisão Mental:** Fica inconsciente e indefeso, preso na própria mente por 1d4 dias. **Desapareceu:** Testa Vontade ou sua mente vira uma página em branco; o personagem
+
+@@ 10 par
+*“Isso foi só parte do que aconteceu. A magia como a conhecemos vem de Vanus Galerion. Ele reorganizou as escolas para que todos as entendessem. Inventou instrumentos de alquimia e encantamento para que qualquer um criasse o que quisesse, conforme a habilidade e os recursos, sem medo de reações adversas. Bem, foi isso que ele conseguiu no fim.”*
+
+@@ 11 centro
+*Feyfolken*

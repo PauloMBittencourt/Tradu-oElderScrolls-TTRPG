@@ -1,0 +1,65 @@
+@@ 1 par
+PA e pode inserir seu Turno adiado na ordem de iniciativa como uma Reação Livre se as condições forem atendidas. Se não realizar o Turno adiado antes de chegar seu próximo Turno, perde todos esses Pontos de Ação.
+
+@@ 2 par
+**Postura Defensiva** Esta ação concede ao personagem +10 em todos os testes de defesa feitos até seu próximo Turno. Ao realizá-la, seu limite de ataques cai para 0 até o próximo Turno.
+
+@@ 3 titulo
+Ações Secundárias
+
+@@ 4 par
+As Ações Secundárias a seguir podem ser realizadas durante o próprio Turno do personagem **ou como Reações**, ao custo de 1 PA.
+
+@@ 5 par
+**Mirar** O personagem pode gastar 1 PA para mirar e obter +10 em seu próximo ataque à distância, inclusive com feitiços da forma Projétil. Esse bônus se acumula se ele Mirar várias vezes seguidas antes do próximo ataque à distância ou com Projétil, até três vezes, para um máximo de +30. A sequência de ações de Mirar pode se estender por várias rodadas. Ela termina, e o bônus se perde, se o personagem atacar com outra arma ou realizar qualquer Ação ou Reação que não seja continuar mirando ou disparar a arma ou o feitiço visado. Após o disparo, o bônus desta ação volta a +0.
+
+@@ 6 par
+**Conjurar Magia (somente Instantâneo)** O personagem conjura um feitiço que conhece, seguindo as regras do Capítulo 6. Esta ação só pode ser usada para feitiços com o atributo Instantâneo.
+
+@@ 7 par
+**Disparada** O personagem pode usar esta ação para se mover até seu Deslocamento. Se a realizar em seu Turno, soma esse movimento ao movimento básico daquele Turno. Assim, pode percorrer várias vezes seu Deslocamento numa rodada.
+
+@@ 8 par
+**Esconder-se** O personagem pode tentar se ocultar dos inimigos. Se alguém puder percebê-lo enquanto faz isso, ele deve realizar um teste de Furtividade resistido pela Observação de cada personagem que possa vê-lo. Se tiver sucesso, recebe a Condição Escondido.
+
+@@ 9 par
+**Sacar Arma / Beber Poção** O personagem pode sacar, embainhar, retirar ou recarregar uma arma. Também pode usar esta ação para beber uma poção ao seu alcance, mas nesse caso ela custa 2 PA. Algumas armas de projéteis exigem vários PA para recarregar; nesse caso, a ação deve ser estendida.
+
+@@ 10 titulo
+Reações
+
+@@ 11 par
+As Reações podem ser usadas a qualquer momento da rodada de combate em resposta a uma ameaça ou acontecimento **que o personagem percebe**, mediante o gasto de 1 PA. Uma Reação pode provocar outra Reação; se isso ocorrer, resolva-as na ordem que fizer mais sentido.
+
+@@ 12 par
+**Ataque de Oportunidade** Esta Reação permite aproveitar uma abertura para realizar um ataque corpo a corpo contra um oponente vulnerável, respeitando o limite de dois ataques por rodada. O Ataque de Oportunidade é resolvido antes da ação que o provocou. Qualquer personagem pode reagir a um Ataque de Oportunidade sem interromper sua ação atual, mas deve conseguir ver seu alvo. As situações seguintes podem provocar um Ataque de Oportunidade:
+
+@@ 13 item
+**Recuar:** Um oponente sai voluntariamente do alcance corpo a corpo do personagem sem usar a ação Desengajar.
+
+@@ 14 item
+**Aproximar-se:** Um oponente se aproxima do personagem *dentro* de seu alcance corpo a corpo, por exemplo, passando de três para dois metros de distância contra uma arma com alcance de três metros.
+
+@@ 15 item
+**Conjurar Feitiço:** Um oponente conjura um feitiço dentro do alcance corpo a corpo do personagem, a menos que o feitiço conte como ataque corpo a corpo.
+
+@@ 16 item
+**Levantar-se:** Um personagem caído se levanta dentro do alcance corpo a corpo sem usar a ação Levantar-se.
+
+@@ 17 item
+**Ataque à Distância:** Um oponente realiza um ataque à distância dentro do alcance de engajamento do personagem.
+
+@@ 18 item
+**Preparar:** Um oponente saca ou recarrega uma arma, ou bebe uma poção dentro do alcance corpo a corpo. Se fizer isso como Ação Livre, não provoca Ataque de Oportunidade.
+
+@@ 19 par
+**Bloquear, Aparar, Esquivar** O personagem tenta se defender de um ataque corpo a corpo ou à distância. Veja a seção Atacar e Defender para mais detalhes.
+
+@@ 20 par
+**Contra-Ataque** O personagem tenta realizar um Contra-Ataque corpo a corpo padrão, ainda sujeito ao limite de dois ataques por rodada, em resposta ao ataque de um oponente que ele percebe, usando sua perícia Estilo de Combate. Veja Atacar e Defender.
+
+@@ 21 titulo
+Ações Livres
+
+@@ 22 par
+As Ações Livres podem ser realizadas a qualquer momento da rodada de combate e não custam PA. Incluem falar, fazer sinais, observar o ambiente, largar objetos e outras atividades semelhantes. Use o bom senso para decidir o que constitui uma Ação Livre.

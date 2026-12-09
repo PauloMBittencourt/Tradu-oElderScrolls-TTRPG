@@ -1,0 +1,119 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Level:**
+
+@@ 3 celula
+**Cost:**
+
+@@ 4 celula
+**[Spell Str]**
+
+@@ 5 celula
+**Level:**
+
+@@ 6 celula
+**Level:**
+
+@@ 7 celula
+**Cost:**
+
+@@ 8 celula
+**[Spell Str]**
+
+@@ 9 celula
+**Level:**
+
+@@ 10 celula
+**Cost:**
+
+@@ 11 celula
+**[Spell Str]**
+
+@@ 12 celula
+**Level:**
+
+@@ 13 celula
+**Cost:**
+
+@@ 14 celula
+**[Spell Str]**
+
+@@ 15 celula
+**Level:**
+
+@@ 16 celula
+**Cost:**
+
+@@ 17 celula
+**[Spell Str]**
+
+@@ 18 titulo
+Recall
+
+@@ 19 par
+*“Good for a quick escape or to simply make life easier.”* **Instant**
+
+@@ 20 centro
+**Cost:** 16
+
+@@ 21 par
+Instantly transports the caster to the location of one of their magic marks placed with the Mark spell. Cannot be used to travel between planes.
+
+@@ 22 titulo
+Reflect
+
+@@ 23 par
+*“A difficult spell to cast, but worth it to give your enemies a taste of their own magicka.”* **Upkeep, Instant**
+
+@@ 24 par
+Any time the caster would be hit by a spell (after any defense, but before resolving effects), roll a d10. If the result is a roll of [Spell Strength] or lower, instead resolve the spell against its original caster. Lasts for 1 round.
+
+@@ 25 titulo
+Soul Trap
+
+@@ 26 par
+*“A rather morbid spell, even if used “ethically” on white souls. Traps a being’s soul energy on death into a naturally-occurring soul gem.”* **Upkeep, Direct**
+
+@@ 27 centro
+**Cost:** 16
+
+@@ 28 par
+Target character within 50m has their soul magically tethered to an appropriate empty soul gem (only black soul gems can hold the souls of men, mer, and the beast races) of the caster’s choice within 1m of their person. If the target dies within 1 minute, then their soul is trapped within the gem, and it gains soul energy equal to the size of their soul. If this spell is affected by a Reflect spell or effect, then the caster’s own soul is trapped within the chosen soul gem instead. Soul Trap is seen as a hostile action when cast on an unwilling target, but it is not considered an Attack.
+
+@@ 29 titulo
+Spell Absorption
+
+@@ 30 par
+*“Why waste perfectly good magicka when your enemy is so intent on throwing it at you?”* **Upkeep, Instant**
+
+@@ 31 par
+The caster gains the Spell Absorption ([Spell Strength]) trait for 1 round.
+
+@@ 32 titulo
+Telekinesis
+
+@@ 33 par
+*“Many a supposed poltergeist hauntings are actually nothing more than a bored apprentice practicing their telekinesis spell on the unwitting locals. “* **Upkeep, Instant**
+
+@@ 34 par
+The caster gains the Telekinesis ([Spell Strength]) trait for 1 minute.
+
+@@ 35 titulo
+Sunder Binding
+
+@@ 36 par
+*The caster focus their will and attempts to sunder the binding of a conjured creature within sight.* **Direct, Sunder Binding is also a Conjuration spell**
+
+@@ 37 par
+The caster of this spell picks a target within 50m that has the Summoned trait. Target must make an opposed Willpower Test vs the caster with a [Spell Strength] modifier or be sent back to the place from whence it came.
+
+@@ 38 titulo
+Telepathy
+
+@@ 39 par
+*“It is theorized that the Dwemer possessed a low level telepathic connection, allowing them to communicate across great distances. The rest of us have to do it the hard way.”* **Upkeep, Instant**
+
+@@ 40 par
+The caster gains the Telepathy ([Spell Strength]) trait for 1 minute.

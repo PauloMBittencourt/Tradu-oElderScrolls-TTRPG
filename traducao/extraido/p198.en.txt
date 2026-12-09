@@ -1,0 +1,38 @@
+@@ 1 titulo
+Pain Rituals
+
+@@ 2 par
+Rituals involving torture, pain, suffering, and harnessing moonlight. Most revolve in creating a ritually prepared area, and boosting the effectiveness of any Flesh Magic casted within that area.
+
+@@ 3 titulo
+Rite of Desecration
+
+@@ 4 par
+**Cost: 100 XP** This ritual requires a medium sized to large sized room to be prepared with various amounts of different rituals and incantations cast around the room. Preparing this room generally costs 1000 Drakes, takes 1 day, and always requires the Pain Sorcerer to gain a random Corruption Effect from the Corruption Effects table. Depending on the size of the room, it may take a shorter or longer amount of time or Drakes (Up to GM discretion) as well as a -10 Flesh Magic skill test. On failure, repeating this test only requires that the character take the same amount of time to re-prepare the room. Within this sanctum, the Pain Sorcerer has an uncapped amount of Pain Points that are not lost during a Long Rest, but only as long as they reside within the sanctum. If they leave the ritually prepared room, then any Pain Points gained there are kept or if they exceed their maximum, it is reduced to their maximum amount of Pain Points.
+
+@@ 5 par
+This Ritual is normally used by Pain Sorcerers to cast the far more powerful Pain Rituals, otherwise, they wouldn’t be able to due to high Pain Point cost.
+
+@@ 6 titulo
+Rite of Transformation
+
+@@ 7 par
+**Cost: 200 XP** This ritual is one of the more basic, but most powerful ritual that a pain sorcerer may undertake. First the character must choose a certain Flesh Magic spell to cast, then cast the ritual. To cast this ritual it costs 100x the Pain Cost of the chosen Flesh Magic spell as well as a -30 Flesh Magic skill test. After successfully casting the chosen spell, the effects of it will become permenant upon the target of the spell. This spell works on most Flesh Magic spells **except**:
+
+@@ 8 item
+Fleshmend
+
+@@ 9 item
+Siphon Life
+
+@@ 10 item
+Hemorrhage
+
+@@ 11 item
+Trollblood
+
+@@ 12 titulo
+Rite of Superior Sorcery
+
+@@ 13 par
+**Cost: 300 XP** This ritual makes any pain magic spell become more effective and has the potential to negate any negative effects the spell may inflict upon the user. For 50x the Pain Cost of a Flesh Magic spell, the spell does not have to exceed to the target’s Endurance score to get the full effect of the spell, and the spell lasts for twice as long as it normally would. To cast this spell the character must make a -20 Flesh Magic skill test.

@@ -1,0 +1,492 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    56.391998291015625,
+    120.23532104492188,
+    70.38400268554688
+   ]
+  ],
+  "en": "The Fingers-Knife",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    69.91300201416016,
+    290.0340576171875,
+    83.71800231933594
+   ],
+   [
+    36.11220169067383,
+    82.91300201416016,
+    292.02178955078125,
+    96.71800231933594
+   ],
+   [
+    36.079200744628906,
+    95.91300201416016,
+    262.0379333496094,
+    109.71800231933594
+   ],
+   [
+    35.68980026245117,
+    108.91300201416016,
+    163.83724975585938,
+    122.89399719238281
+   ],
+   [
+    36.024200439453125,
+    121.91300201416016,
+    203.29949951171875,
+    135.8939971923828
+   ],
+   [
+    36.15620040893555,
+    134.91299438476562,
+    94.59879302978516,
+    148.8939971923828
+   ],
+   [
+    36.068199157714844,
+    147.91299438476562,
+    99.43318939208984,
+    161.8939971923828
+   ],
+   [
+    36.1088981628418,
+    160.91299438476562,
+    299.5931396484375,
+    174.8939971923828
+   ],
+   [
+    36.0077018737793,
+    173.91299438476562,
+    299.67626953125,
+    187.8939971923828
+   ],
+   [
+    36.277198791503906,
+    186.91299438476562,
+    299.1980285644531,
+    200.8939971923828
+   ],
+   [
+    35.507198333740234,
+    199.91299438476562,
+    299.2876281738281,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    299.1986389160156,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    299.4268798828125,
+    239.8939971923828
+   ],
+   [
+    34.99020004272461,
+    238.91299438476562,
+    299.8115234375,
+    252.8939971923828
+   ],
+   [
+    36.277198791503906,
+    251.91299438476562,
+    299.2046813964844,
+    265.8940124511719
+   ],
+   [
+    36.45539855957031,
+    264.9129943847656,
+    130.03131103515625,
+    278.8940124511719
+   ]
+  ],
+  "en": "*“The Fingers-Knife serves as five, protecting your cardinal points and your central theory; five thrusts, spaced microseconds apart, like tapping the desk bored, waiting for morning bread.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Expert) **Cost:** 500 XP **Difficulty:** -20 **Effect:** Before the technique test, character chooses a target within melee range. On success the character may immediately make a standard melee attack against target opponent as a Free Action, using the results of the technique test in place of the attack test. When resolving the attack, roll for damage five times and use the largest result. This does not stack with the Proven Weapon Quality or the Savage Trait. The target of this attack may not attack the character until the beginning of their (the character’s) next Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    290.3919982910156,
+    144.4873046875,
+    304.3840026855469
+   ]
+  ],
+  "en": "The Gaze of Confusion",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    303.9129943847656,
+    282.5408020019531,
+    317.7179870605469
+   ],
+   [
+    36.11220169067383,
+    316.9129943847656,
+    287.8758239746094,
+    330.7179870605469
+   ],
+   [
+    35.68980026245117,
+    329.9129943847656,
+    150.286376953125,
+    343.8940124511719
+   ],
+   [
+    36.024200439453125,
+    342.9129943847656,
+    227.41148376464844,
+    356.8940124511719
+   ],
+   [
+    36.15620040893555,
+    355.9129943847656,
+    94.59879302978516,
+    369.8940124511719
+   ],
+   [
+    36.1088981628418,
+    368.9129943847656,
+    299.2713317871094,
+    382.8940124511719
+   ],
+   [
+    36.222198486328125,
+    381.9129943847656,
+    299.8426513671875,
+    395.8940124511719
+   ],
+   [
+    36.45539855957031,
+    394.9129943847656,
+    299.81634521484375,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.3008728027344,
+    421.8940124511719
+   ],
+   [
+    36.145198822021484,
+    420.9129943847656,
+    132.47659301757812,
+    434.8940124511719
+   ]
+  ],
+  "en": "*“Paint fake eyes all over your face and then hide your real ones among them; the opponent can no longer read where you look.”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Effect:** This technique must be activated at the beginning of a round and its effect remains until the end of that round. Other characters must pass a +0 Perception or Observe test in order to be able to perform a defensive reaction in response to the Sword-Singer’s attacks.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    446.3919982910156,
+    140.87652587890625,
+    460.3840026855469
+   ]
+  ],
+  "en": "The Threat of Mirrors",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    459.9129943847656,
+    289.0858154296875,
+    473.7179870605469
+   ],
+   [
+    36.15290069580078,
+    472.9129943847656,
+    166.25872802734375,
+    486.7179870605469
+   ],
+   [
+    35.68980026245117,
+    485.9129943847656,
+    150.286376953125,
+    499.8940124511719
+   ],
+   [
+    36.024200439453125,
+    498.9129943847656,
+    200.76950073242188,
+    512.8939819335938
+   ],
+   [
+    36.15620040893555,
+    511.9129943847656,
+    94.59879302978516,
+    525.8939819335938
+   ],
+   [
+    36.1088981628418,
+    524.9130249023438,
+    299.2713317871094,
+    538.8939819335938
+   ],
+   [
+    36.222198486328125,
+    537.9130249023438,
+    299.8426513671875,
+    551.8939819335938
+   ],
+   [
+    36.45539855957031,
+    550.9130249023438,
+    299.3087158203125,
+    564.8939819335938
+   ],
+   [
+    36.25630187988281,
+    563.9130249023438,
+    299.7052001953125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.81610107421875,
+    590.8939819335938
+   ],
+   [
+    36.24420166015625,
+    589.9130249023438,
+    238.80694580078125,
+    603.8939819335938
+   ]
+  ],
+  "en": "*“Using the Math Athlete, you could occur several places during a single duel, illustrious and sure.”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Effect:** This technique must be activated at the beginning of a round and its effect remains until the end of that round. Other characters must pass a Perception or Observe test with a -20 penalty before being allowed make attacks or reactions against the Sword-Singer each time they wish to do so. The Sword-Singer then loses a Stamina Point when the effect ends.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    56.391998291015625,
+    416.3713073730469,
+    70.38400268554688
+   ]
+  ],
+  "en": "The Vectoring Cygnet",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    69.91300201416016,
+    546.5545654296875,
+    83.71800231933594
+   ],
+   [
+    314.6897888183594,
+    82.91300201416016,
+    426.6574401855469,
+    96.89399719238281
+   ],
+   [
+    315.0242004394531,
+    95.91300201416016,
+    506.41156005859375,
+    109.89399719238281
+   ],
+   [
+    315.15618896484375,
+    108.91300201416016,
+    373.5988464355469,
+    122.89399719238281
+   ],
+   [
+    315.0682067871094,
+    121.91300201416016,
+    398.1562194824219,
+    135.8939971923828
+   ],
+   [
+    315.10888671875,
+    134.91299438476562,
+    578.7968139648438,
+    148.8939971923828
+   ],
+   [
+    315.2771911621094,
+    147.91299438476562,
+    578.2918090820312,
+    161.8939971923828
+   ],
+   [
+    315.25628662109375,
+    160.91299438476562,
+    578.4629516601562,
+    174.8939971923828
+   ],
+   [
+    315.2991943359375,
+    173.91299438476562,
+    578.227783203125,
+    187.8939971923828
+   ],
+   [
+    314.9142150878906,
+    186.91299438476562,
+    578.8482666015625,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    485.5386657714844,
+    213.8939971923828
+   ]
+  ],
+  "en": "*“Arm out, knee down, coal on the teeth to hide your smile.”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** Variable **Effect:** This technique is activated as a Free Action, but only before a standard melee attack. The sword-singer chooses the penalty of the test. The target of the character’s next successful melee attack cannot react to that attack unless they pass a Perception or Observe test with a penalty equal to the penalty the swordsinger chose for the technique.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    225.39199829101562,
+    396.2124938964844,
+    239.38400268554688
+   ]
+  ],
+  "en": "The Bone Shaver",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    238.91299438476562,
+    567.8670043945312,
+    252.71800231933594
+   ],
+   [
+    315.1308898925781,
+    251.91299438476562,
+    352.5462951660156,
+    265.7179870605469
+   ],
+   [
+    314.6897888183594,
+    264.9129943847656,
+    442.8373718261719,
+    278.8940124511719
+   ],
+   [
+    315.0242004394531,
+    277.9129943847656,
+    479.7695617675781,
+    291.8940124511719
+   ],
+   [
+    315.15618896484375,
+    290.9129943847656,
+    373.5988464355469,
+    304.8940124511719
+   ],
+   [
+    315.0682067871094,
+    303.9129943847656,
+    404.31512451171875,
+    317.8940124511719
+   ],
+   [
+    315.10888671875,
+    316.9129943847656,
+    577.9588623046875,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    580.7064208984375,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.166259765625,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    578.409423828125,
+    369.8940124511719
+   ],
+   [
+    315.4554138183594,
+    368.9129943847656,
+    578.1563720703125,
+    382.8940124511719
+   ],
+   [
+    315.2221984863281,
+    381.9129943847656,
+    542.1986083984375,
+    395.8940124511719
+   ]
+  ],
+  "en": "*“Bellguard down, over, hold. Strike at 80 grams, any degree but this one.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Difficulty:** -10 per X **Effect:** The swordsinger selects a target in melee range and tests this technique, choosing the penalty of the test. If successful, they can immediately make a melee attack against the target as a Free Action using Shehai Shen She Ru. The swordsinger can choose the hit location freely. The target’s wound threshold is reduced by X for the purposes of resolving this attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ }
+]

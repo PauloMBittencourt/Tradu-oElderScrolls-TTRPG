@@ -1,0 +1,146 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+Salto
+
+@@ 6 celula
+salta NF metros mais alto ou longe.
+
+@@ 7 celula
+Levitação
+
+@@ 8 celula
+O alvo ganha Voador (3 × NF) por 1 minuto.
+
+@@ 9 celula
+pode ser conjurado como Reação a uma queda.
+
+@@ 10 celula
+Respirar na Água
+
+@@ 11 celula
+Respira água como ar por NF minutos.
+
+@@ 12 celula
+Poção, Manutenção, Instantâneo
+
+@@ 13 celula
+1 × NF
+
+@@ 14 celula
+Andar na Água
+
+@@ 15 celula
+Anda sobre água como terra por NF minutos.
+
+@@ 16 celula
+Poção, Manutenção, Instantâneo
+
+@@ 17 celula
+1 × NF
+
+@@ 18 par
+O alvo ganha barreira mágica de NF PV por 1 rodada, que absorve dano de [tipo] antes do alvo.
+
+@@ 19 par
+Escudo de [Tipo]
+
+@@ 20 par
+Os PV pertencem à barreira. Se restarem ao fim, a manutenção é gratuita e restaura todos; se acabarem, conjure novamente. Na próxima vez que saltar em 1 minuto, o alvo pode
+
+@@ 21 centro
+A porta ou recipiente se tranca. Vencê-la
+
+@@ 22 par
+Trancar
+
+@@ 23 par
+exige teste estendido de Subterfúgio com limiar de 2 × NF. Porta ou recipiente a até 1 m se destranca se seu
+
+@@ 24 par
+Abrir
+
+@@ 25 par
+limiar para abrir for 2 × NF ou menor. Remove NF graus de Danificado (X) de
+
+@@ 26 par
+Reparar
+
+@@ 27 par
+armadura, escudo ou arma. Na próxima queda em 1 minuto, o alvo ignora
+
+@@ 28 par
+Queda Lenta
+
+@@ 29 centro
+os primeiros 2 × NF m ao calcular dano. Pode
+
+@@ 30 par
+Pode ser conjurado como Reação a um ataque no lugar da defesa normal, sem provocar Ataques de Oportunidade.
+
+@@ 31 par
+Proteção
+
+@@ 32 par
+Cria proteção mágica equivalente a escudo com [5 + NF] RB física e mágica. Bloqueio Poderoso é incompatível.
+
+@@ 33 par
+Reforço, [Fogo, Gelo, Choque, Veneno],
+
+@@ 34 centro
+1 × NF
+
+@@ 35 centro
+Manutenção, Poção, Instantâneo
+
+@@ 36 centro
+Poção, Instantâneo
+
+@@ 37 centro
+NF
+
+@@ 38 centro
+Manutenção, Poção
+
+@@ 39 centro
+6 × NF
+
+@@ 40 centro
+Instantâneo
+
+@@ 41 centro
+3 × NF
+
+@@ 42 centro
+Instantâneo
+
+@@ 43 centro
+3 × NF
+
+@@ 44 centro
+Manutenção, Instantâneo
+
+@@ 45 centro
+3 × NF
+
+@@ 46 centro
+Manutenção, Poção, Instantâneo
+
+@@ 47 centro
+1 × NF
+
+@@ 48 centro
+Instantâneo, Reforço
+
+@@ 49 centro
+2 × NF

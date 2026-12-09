@@ -1,0 +1,167 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+1d4
+
+@@ 8 celula
+1d6
+
+@@ 9 celula
+1d8
+
+@@ 10 celula
+1d10
+
+@@ 11 celula
+2d6
+
+@@ 12 celula
+2d8
+
+@@ 13 celula
+2d10
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 celula
+1d4
+
+@@ 18 celula
+1d6
+
+@@ 19 celula
+1d8
+
+@@ 20 celula
+1d10
+
+@@ 21 celula
+2d6
+
+@@ 22 celula
+2d8
+
+@@ 23 celula
+2d10
+
+@@ 24 celula
+**Level:**
+
+@@ 25 celula
+**Cost:**
+
+@@ 26 celula
+**[Spell Str]**
+
+@@ 27 celula
+**Level:**
+
+@@ 28 celula
+**Cost:**
+
+@@ 29 celula
+**[Spell Str]**
+
+@@ 30 celula
+**Level:**
+
+@@ 31 celula
+**Level:**
+
+@@ 32 titulo
+Mysticism
+
+@@ 33 par
+The school of Mysticism is a more obscure school, and its spells manipulate magicka itself. Mysticism can be used for many effects, including binding and trapping souls or reflecting spells.
+
+@@ 34 titulo
+Absorb [Characteristic]
+
+@@ 35 par
+*“Whether a warrior or a mage, each relies on their own specializations to be effective. Weaken them and render their abilities to an almost useless state.***” Ranged (100m), [Str, End, Ag, Int, Wp, Prc, Prs], Upkeep**
+
+@@ 36 par
+Fires a bolt of draining magic at target character within 100m. Inflicts a [Spell Strength] penalty to all the targets tests using the [Type] Characteristic and a [Spell Strength] bonus to all the casters tests with the [Type] Characteristic for one round. If this spell is affected by a Reflect spell or effect, it has no net effect.
+
+@@ 37 titulo
+Absorb Life
+
+@@ 38 par
+*“A notoriously hard spell to pin to just one school. The schools of Restoration, Necromancy and Mysticism have all laid claim to it at one point or another. Save this for when you’re feeling vampiric.”* **Melee (1m), Attack, Overload (+WB to Dmg)**
+
+@@ 39 par
+Saps the life of target character within 1m. Deals [Spell Strength] magic damage. The caster regenerates HP equal to half (round up) of the damage dealt (after any reduction). If this spell is affected by a reflect spell or effect, it has no net effect.
+
+@@ 40 titulo
+Absorb Magicka
+
+@@ 41 par
+*“Ultimately a net loss for all involved when cast normally. However, when enchanted into a weapon, this spell is essential for those born under the sign of the Atronach.”* **Direct**
+
+@@ 42 par
+Target character within 50m must make a Willpower test or lose [Spell Strength] magicka. The caster regenerates MP equal to the magicka lost. If this spell is affected by a reflect spell or effect, it has no net effect.
+
+@@ 43 titulo
+Detect [Type]
+
+@@ 44 par
+*“The intent and use behind an object actually changes its magical signature. This allows one to detect and distinguish between objects, such as a key from a dagger.”* **Upkeep, Instant, [Life, Undead, Magic, (other)]**
+
+@@ 45 par
+Caster gains the ability to see objects/effects of the chosen [Type] within [Spell Strength] meters for 1 minute. This appears as a faint, shimmering outline even in the dark, through objects, and/or if Blinded.
+
+@@ 46 titulo
+Dispel
+
+@@ 47 par
+*“Undoes both harmful and beneficial magical effects from all schools of magic.”*
+
+@@ 48 par
+Removes all magical effects from any source of [Spell Strength] level or lower from the caster. Constant enchantments reactivate after 1d4 rounds.
+
+@@ 49 titulo
+Ethereal Form
+
+@@ 50 par
+*“Before you get any ideas, the ladies dorm here on campus has been warded against such spells. So unless you want to explain to the Archmage why you are stuck in a wall, please use this responsibly.”* **Upkeep**
+
+@@ 51 centro
+**Cost:** 11
+
+@@ 52 par
+Caster gains the Incorporeal trait for 1 round.
+
+@@ 53 titulo
+Mark
+
+@@ 54 par
+*“You know the saying: ‘Home is where your mark is!’”* **Instant**
+
+@@ 55 centro
+**Cost:** 6
+
+@@ 56 par
+Places an invisible, magic mark at the caster’s current location that a character can teleport to with the Recall spell. The amount of marks a character can keep track of is equal to their Intelligence Bonus.

@@ -1,0 +1,660 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    54.00001525878906,
+    228.30039978027344,
+    76.86001586914062
+   ]
+  ],
+  "en": "Spell Making Reference",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    95.91300201416016,
+    299.2420349121094,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    300.130615234375,
+    122.89399719238281
+   ],
+   [
+    36.299198150634766,
+    121.91300201416016,
+    180.61697387695312,
+    135.8939971923828
+   ]
+  ],
+  "en": "The reference materials in this section are for players to use to create their own spells. See Unconventional Spells (page 145) for more details on spell creation.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    143.93600463867188,
+    139.41162109375,
+    162.2239990234375
+   ]
+  ],
+  "en": "Spell Attributes",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    160.91299438476562,
+    299.6523742675781,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.2801513671875,
+    187.8939971923828
+   ],
+   [
+    36.299198150634766,
+    186.91299438476562,
+    299.28704833984375,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    167.89111328125,
+    213.8939971923828
+   ]
+  ],
+  "en": "Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The rules for spell attributes apply to all types of spells but are included in this section for convenience:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    212.91299438476562,
+    299.3046569824219,
+    226.8939971923828
+   ],
+   [
+    54.25630187988281,
+    225.91299438476562,
+    299.37127685546875,
+    239.8939971923828
+   ],
+   [
+    53.91419982910156,
+    238.91299438476562,
+    200.5430450439453,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Attack:** Using this effect is considered an Attack for the purposes of determining Attacks per round. Requires a Primary Cast Magic action to cast.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    251.91299438476562,
+    301.6003723144531,
+    265.8940124511719
+   ],
+   [
+    54.25630187988281,
+    264.9129943847656,
+    299.4539489746094,
+    278.8940124511719
+   ],
+   [
+    54.466400146484375,
+    277.9129943847656,
+    214.88816833496094,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Instant:** This spell can be cast using a Secondary Action, permitting the caster to either cast the spell on their Turn or as a Reaction outside of their Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    290.9129943847656,
+    280.9613342285156,
+    304.8940124511719
+   ]
+  ],
+  "en": "**Potion:** A potion can be created with this spell effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    303.9129943847656,
+    269.9791564941406,
+    317.8940124511719
+   ]
+  ],
+  "en": "**Toxin:** A toxin can be created with this spell effect.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    316.9129943847656,
+    299.6317443847656,
+    330.8940124511719
+   ],
+   [
+    54.430198669433594,
+    329.9129943847656,
+    299.0948181152344,
+    343.8940124511719
+   ],
+   [
+    55.30030059814453,
+    342.9129943847656,
+    299.75274658203125,
+    356.8940124511719
+   ],
+   [
+    55.0890998840332,
+    355.9129943847656,
+    299.9206848144531,
+    369.8940124511719
+   ],
+   [
+    55.101200103759766,
+    368.9129943847656,
+    299.37713623046875,
+    382.8940124511719
+   ],
+   [
+    54.430198669433594,
+    381.9129943847656,
+    301.285888671875,
+    395.8940124511719
+   ],
+   [
+    55.0890998840332,
+    394.9129943847656,
+    299.7196044921875,
+    408.8940124511719
+   ],
+   [
+    55.31129837036133,
+    407.9129943847656,
+    299.3267822265625,
+    421.8940124511719
+   ],
+   [
+    54.35210037231445,
+    420.9129943847656,
+    299.4267272949219,
+    434.8940124511719
+   ],
+   [
+    55.0890998840332,
+    433.9129943847656,
+    217.4358367919922,
+    447.8940124511719
+   ]
+  ],
+  "en": "**Upkeep:** The caster can, as a Free Action, refresh the effect (including any required tests or rolls, not including the casting test, using the original target(s)) and duration of this spell when it ends by paying the original cost that they paid for the spell as long as the requirements for the spell (like range) are still met. If the spell has no listed duration, then the character cannot upkeep the spell if they have cast a different spell since the original cast. If a spell has the Attack attribute, then upkeeping the spell counts toward the maximum attacks per round limit.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    446.9129943847656,
+    299.6004638671875,
+    460.8940124511719
+   ],
+   [
+    55.0890998840332,
+    459.9129943847656,
+    193.52296447753906,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Overload:** The caster benefits from an extra effect (as specified) if not restraining this spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    472.9129943847656,
+    299.1271667480469,
+    486.8940124511719
+   ],
+   [
+    55.31129837036133,
+    485.9129943847656,
+    299.1284484863281,
+    499.8940124511719
+   ],
+   [
+    55.0890998840332,
+    498.9129943847656,
+    299.1854248046875,
+    512.8939819335938
+   ],
+   [
+    55.0890998840332,
+    511.9129943847656,
+    229.89996337890625,
+    525.8939819335938
+   ]
+  ],
+  "en": "**Reinforce:** By default, spells with this attribute have no extra effects. When a character takes the Mage Guard and the Arcane Defender talents, they benefit from a bonus to the spell effect if not restraining the spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    524.9130249023438,
+    299.3328857421875,
+    538.8939819335938
+   ],
+   [
+    55.067100524902344,
+    537.9130249023438,
+    80.95010375976562,
+    551.8939819335938
+   ]
+  ],
+  "en": "**Ranged (range):** Spell can affect a target within the listed range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    550.9130249023438,
+    301.4932556152344,
+    564.8939819335938
+   ],
+   [
+    54.74810028076172,
+    563.9130249023438,
+    229.35984802246094,
+    577.8939819335938
+   ]
+  ],
+  "en": "**Melee (range):** Spell counts as melee with the listed range. Does not provoke attacks of opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    576.9130249023438,
+    299.28704833984375,
+    590.8939819335938
+   ],
+   [
+    55.31129837036133,
+    589.9130249023438,
+    299.69610595703125,
+    603.8939819335938
+   ],
+   [
+    55.122100830078125,
+    602.9130249023438,
+    131.00010681152344,
+    616.8939819335938
+   ]
+  ],
+  "en": "**Direct:** This spell has a target or targets. Spells with this attribute cannot do damage and cannot be defended against by normal means.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    615.9130249023438,
+    299.0849914550781,
+    629.8939819335938
+   ],
+   [
+    55.31129837036133,
+    628.9130249023438,
+    186.32017517089844,
+    642.8939819335938
+   ]
+  ],
+  "en": "**AoE (range, form):** This spell counts as a ranged area of effect of the given form/radius.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    641.9130249023438,
+    299.4024963378906,
+    655.8939819335938
+   ],
+   [
+    55.122100830078125,
+    654.9130249023438,
+    134.88201904296875,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Mindlock (X):** Reduces the caster’s max AP by X to a minimum of zero.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    667.9130249023438,
+    299.2110900878906,
+    681.8939819335938
+   ],
+   [
+    55.067100524902344,
+    680.9130249023438,
+    299.20550537109375,
+    694.8939819335938
+   ],
+   [
+    55.31129837036133,
+    693.9130249023438,
+    233.674072265625,
+    707.8939819335938
+   ]
+  ],
+  "en": "**[Variation]:** This spell has multiple variations, each corresponding to one of the listed items. Each variation is its own spell that must be learned separately.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    403.9360046386719,
+    392.5716552734375,
+    422.2239990234375
+   ]
+  ],
+  "en": "Spell Forms",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    420.9129943847656,
+    581.6953125,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    580.244873046875,
+    447.8940124511719
+   ],
+   [
+    315.0076904296875,
+    446.9129943847656,
+    578.1171875,
+    460.8940124511719
+   ],
+   [
+    315.4554138183594,
+    459.9129943847656,
+    578.1973876953125,
+    473.8940124511719
+   ],
+   [
+    315.4554138183594,
+    472.9129943847656,
+    578.271728515625,
+    486.8940124511719
+   ],
+   [
+    315.2221984863281,
+    485.9129943847656,
+    578.5874633789062,
+    499.8940124511719
+   ],
+   [
+    315.4993896484375,
+    499.1109924316406,
+    577.8671264648438,
+    512.322021484375
+   ],
+   [
+    315.3222961425781,
+    512.1110229492188,
+    390.3753356933594,
+    525.322021484375
+   ]
+  ],
+  "en": "This page contains a list of spell forms. A {Form} is the “shape” of the spell. Some spells are cast across wide areas (like a fireball, which uses the “ball” form) while others are cast only on the caster themselves (the “self” form). Most spell form have a base cost associated with them and a single parameter (which is represented by the variable Z) to determine their “size.” **Many also have attributes associated with them: these are imparted to the final spell.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    537.3920288085938,
+    333.731201171875,
+    551.3839721679688
+   ]
+  ],
+  "en": "Self",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0682067871094,
+    551.1110229492188,
+    345.12017822265625,
+    564.322021484375
+   ],
+   [
+    315.15618896484375,
+    563.9130249023438,
+    346.9017028808594,
+    577.8939819335938
+   ],
+   [
+    314.5072021484375,
+    576.9130249023438,
+    387.953125,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Potion Cost:** 1 Affects the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    602.3920288085938,
+    341.50445556640625,
+    616.3839721679688
+   ]
+  ],
+  "en": "Touch",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0242004394531,
+    616.1110229492188,
+    373.8191833496094,
+    629.322021484375
+   ],
+   [
+    315.15618896484375,
+    628.9130249023438,
+    346.9017028808594,
+    642.8939819335938
+   ],
+   [
+    314.5072021484375,
+    641.9130249023438,
+    548.7049560546875,
+    655.8939819335938
+   ]
+  ],
+  "en": "**Ranged (1m) Cost:** 1 Affects a single target character within 1m of the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    667.3920288085938,
+    335.5127258300781,
+    681.3839721679688
+   ]
+  ],
+  "en": "Bolt",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0242004394531,
+    681.1110229492188,
+    385.2591857910156,
+    694.322021484375
+   ],
+   [
+    315.15618896484375,
+    693.9130249023438,
+    346.9017028808594,
+    707.8939819335938
+   ],
+   [
+    314.5072021484375,
+    706.9130249023438,
+    559.7049560546875,
+    720.8939819335938
+   ]
+  ],
+  "en": "**Ranged (100m) Cost:** 2 Affects a single target character within 100m of the caster.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ }
+]

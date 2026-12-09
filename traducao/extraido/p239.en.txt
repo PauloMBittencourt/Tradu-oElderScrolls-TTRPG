@@ -1,0 +1,167 @@
+@@ 1 celula
+**Char**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiencies**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+Str
+
+@@ 8 celula
+Hit Points
+
+@@ 9 celula
+Combat
+
+@@ 10 celula
+End
+
+@@ 11 celula
+WT
+
+@@ 12 celula
+Magic
+
+@@ 13 celula
+Ag
+
+@@ 14 celula
+MP
+
+@@ 15 celula
+Evade
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+SP
+
+@@ 18 celula
+Observe
+
+@@ 19 celula
+Wp
+
+@@ 20 celula
+IR
+
+@@ 21 celula
+Stealth
+
+@@ 22 celula
+Prc
+
+@@ 23 celula
+AP
+
+@@ 24 celula
+Knowledge
+
+@@ 25 celula
+Prs
+
+@@ 26 celula
+Speed
+
+@@ 27 celula
+12m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Morale
+
+@@ 30 celula
+Size
+
+@@ 31 celula
+Large
+
+@@ 32 celula
+Physical
+
+@@ 33 titulo
+Sliver of Umbra’Keth
+
+@@ 34 par
+*Umbra’Keth, the Shadow of Conflict, was an entity created by the War of Bend’r-mahk. Upon it’s destruction by an unknown hero it was shattered, each fragment possessing some small essence of it’s power. These Slivers now stalk the spaces-between-realms, both past and future, preying upon those unfortunate enough to attract their attention.* **Shadow; Extreme**
+
+@@ 35 titulo
+Weapons and Armor
+
+@@ 36 item
+**Penumbric Tendrils:** 2d6; Crushing or Slashing, Exploit Weakness, Snare, Magic, Proven; Reach 3m
+
+@@ 37 item
+**Grasping Tendrils:** -; Entangling, Magic; Reach 3m
+
+@@ 38 item
+**Penumbric Claws:** 2d8; Splitting, Concussive, Hooked, Shield Splitter, Magic, Proven; Reach 2m
+
+@@ 39 item
+**Natural Toughness (8)**
+
+@@ 40 titulo
+Special Abilities
+
+@@ 41 item
+**Shadows from Beyond (1 AP + 1 SP):** The Silver of Umbra’Keth can blanket the area around it in shadow. An inky-black cloud forms in a radius of 50m around the Sliver. Natural forms of light are instantly snuffed- out and all creatures have their vision reduced to 2m when within this radius. While in this radius, all creatures with the Sun Scarred trait do not suffer it’s negative effects.
+
+@@ 42 item
+**Master of Shadows (1 AP):** The Sliver of Umbra’Keth uses a Congruence Power. It knows all Congruence Powers and may use them as part of the Cast Magic action.
+
+@@ 43 titulo
+Traits
+
+@@ 44 item
+**Cacophony of Worlds:** Characters attempting to use Shadow Magic within 100 meters of this creature suffer a -10 penalty and add an additional 10 to any Disharmony rolls they make.
+
+@@ 45 item
+**Convergence Rating (8)**
+
+@@ 46 item
+**Creature of the Dark:** This creature can never trigger Disharmonies and does not have Magicka. It is immune to the effects of Shadow Magic used against it.
+
+@@ 47 item
+**Fear of the Shadows:** The sight of a Sliver of Umbra’Keth invokes a primal fear in any creature. The first time a creature sees it causes them to make a +10 Horror test. Any subsequent sightings invoke a +10 Panic test.
+
+@@ 48 item
+**Immunity (Disease, Poison, Panic, Horror, Illusion Spell Effects, Normal Weapons)**
+
+@@ 49 item
+**Magic Resistant:** Re-rolls failed tests to resist Magic.
+
+@@ 50 item
+**Thick Skull:** Immune to Stun and Dazed.
+
+@@ 51 item
+**Resistance (All Damage, 2)**
+
+@@ 52 item
+**Shadow Sense:** This creature can test Observe to detect characters using Shadow Magic within 5 km.
+
+@@ 53 item
+**Spell Reflect (2):** Whenever this creature would be affected by a magic spell, roll a d10. On a 2 or less, the creature is unaffected and the spell is resolved against the caster instead.
+
+@@ 54 item
+**Sun Scarred (3):** If this character is exposed to normal sunlight they lose 1 SP each hour. Cloud cover or other such weather halves the rate of SP loss. The character must spend an hour in a dark place before they can remove levels of fatigue/regain SP lost in this manner.
+
+@@ 55 titulo
+Congruence Powers
+
+@@ 56 par
+Knows all Congruence Powers.

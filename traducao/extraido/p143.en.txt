@@ -1,0 +1,140 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str]**
+
+@@ 13 celula
+**Level:**
+
+@@ 14 celula
+**Level:**
+
+@@ 15 celula
+**Cost:**
+
+@@ 16 celula
+**[Spell Str]**
+
+@@ 17 celula
+**Level:**
+
+@@ 18 celula
+**Cost:**
+
+@@ 19 celula
+**[Spell Str]**
+
+@@ 20 celula
+**Level:**
+
+@@ 21 celula
+**Cost:**
+
+@@ 22 celula
+**[Spell Str]**
+
+@@ 23 titulo
+Fortify [Characteristic]
+
+@@ 24 par
+*“Magical enhancement is almost as old as the study of magic itself. We have since condensed its use to the major attributes.”* **Upkeep, [Strength, Endurance, Agility, Intelligence, Willpower, Perception, Personality]**
+
+@@ 25 par
+Caster increases their [characteristic] score by [Spell Strength] for 1 round. This affects all attributes derived from that score.
+
+@@ 26 titulo
+Heal Ally
+
+@@ 27 par
+*“For when you want to help someone, but they’re all the way over there!”* **Direct, Instant**
+
+@@ 28 par
+Target character within 50 meters regains [Spell Strength] HP.
+
+@@ 29 titulo
+Healing Touch
+
+@@ 30 par
+*“As a rule, reduced range makes for a more efficient spell. Restoration is no different.”* **Direct, Instant**
+
+@@ 31 par
+Target character within 1 meter regains [Spell Strength] HP.
+
+@@ 32 titulo
+Heal
+
+@@ 33 par
+*“The iconic spell of the Restoration school.”* **Instant**
+
+@@ 34 par
+Caster regains [Spell Strength] HP.
+
+@@ 35 titulo
+Rejuvenate
+
+@@ 36 par
+*“Cures the weary aches and pains of a fatigued body.”* **Direct, Instant**
+
+@@ 37 centro
+**Cost:**
+
+@@ 38 par
+Target character within 1 meter regains 1 SP **or** removes 1 level of fatigue if they have any.
+
+@@ 39 titulo
+Replenish
+
+@@ 40 par
+*“No, it’s not efficient, but sometimes they need it more than you.”* **Direct, Instant**
+
+@@ 41 par
+Target character within 1 meter regains [Spell Strength] MP or [Casting Cost] MP, whichever is lower.
+
+@@ 42 titulo
+Resistance to [Type]
+
+@@ 43 par
+*“You would not believe the number of young summoners coming in here asking for fire protection.”* **Upkeep, Instant, [Fire, Frost, Shock, Poison]**
+
+@@ 44 par
+Caster gains the Resistance ([Type], [Spell Strength]) trait for 1 round.
+
+@@ 45 titulo
+Resistance to Magic
+
+@@ 46 par
+*“Generic as opposed to specialized resistance will cost you more magicka, but sometimes it’s better to be prepared for anything.”* **Upkeep, Instant**
+
+@@ 47 par
+Caster gains the Resistance (**magic**, [Spell Strength]) trait for 1 round.

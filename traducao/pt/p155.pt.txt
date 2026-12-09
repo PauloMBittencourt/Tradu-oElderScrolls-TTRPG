@@ -1,0 +1,89 @@
+@@ 1 celula
+**Nível**
+
+@@ 2 celula
+**Ingredientes usados**
+
+@@ 3 celula
+**Dano**
+
+@@ 4 celula
+Onipresente
+
+@@ 5 celula
+1d4
+
+@@ 6 celula
+Abundante
+
+@@ 7 celula
+1d6
+
+@@ 8 celula
+Comum
+
+@@ 9 celula
+1d8
+
+@@ 10 celula
+Incomum
+
+@@ 11 celula
+1d10
+
+@@ 12 celula
+Raro
+
+@@ 13 celula
+1d12
+
+@@ 14 celula
+Muito raro
+
+@@ 15 celula
+2d8
+
+@@ 16 celula
+Extremamente raro
+
+@@ 17 celula
+2d10
+
+@@ 18 celula
+Lendário
+
+@@ 19 celula
+2d12
+
+@@ 20 titulo
+Etapa 5: Finalizar a Poção
+
+@@ 21 par
+Anote os efeitos da nova poção para consulta e acrescente-a ao equipamento do personagem!
+
+@@ 22 par
+**Duração:** Se um efeito tiver o atributo Manutenção, multiplique sua duração básica pela Força do ingrediente dividida pelo custo do efeito (arredonde para baixo).
+
+@@ 23 par
+*Exemplo: Um efeito que normalmente dura 1 rodada e custa 3 magicka no nível escolhido durará 3 rodadas se for feito com um ingrediente de Força 10.*
+
+@@ 24 titulo
+Criando Venenos
+
+@@ 25 par
+Alquimistas também criam venenos para aplicar em armas. Isso exige uma unidade de ingredientes de Destruição, 1 hora e um teste de Alquimia, com −10 por nível em que o veneno superar o grau do personagem em Alquimia. Aplique em armas ou munições com a ação Preparar Arma; dura 1 minuto (10 rodadas). Quem sofrer dano de arma ou munição envenenada deve passar em um teste de Resistência ou sofrer dano de veneno que ignora armadura.
+
+@@ 26 centro
+**Venenos**
+
+@@ 27 titulo
+Toxinas
+
+@@ 28 par
+Venenos com efeitos que não causam dano são toxinas e seguem outras regras. São preparados como poções normais, mas apenas com efeitos de feitiço que tenham o atributo Toxina.
+
+@@ 29 par
+Esses compostos complexos perdem a potência mais depressa quando aplicados em armas ou munições: duram 1 minuto (10 rodadas) ou três acertos, o que ocorrer primeiro.
+
+@@ 30 par
+Quem sofrer dano de uma arma com toxina usa Resistência em todos os testes de característica exigidos pelos efeitos mágicos da toxina.

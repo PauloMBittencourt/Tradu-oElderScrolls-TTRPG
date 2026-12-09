@@ -1,0 +1,32 @@
+@@ 1 par
+devem ser construídos com os efeitos e formas do Apêndice, mas o encantador não precisa gastar tempo nem dinheiro para criar o feitiço, nem fazer teste para isso.
+
+@@ 2 par
+Anote o nível e o custo de conjuração de cada feitiço escolhido para a próxima etapa. Se houver vários, anote os detalhes de todos.
+
+@@ 3 titulo
+Etapa 4: Criar o Encantamento
+
+@@ 4 par
+Realize um ritual de cerca de 8 horas que consome aproximadamente 100 drakes em materiais.
+
+@@ 5 par
+**Faça um teste de Encantamento com −10 por nível em que o feitiço escolhido superar seu grau na perícia, se aplicável.** Teste novamente para cada feitiço adicional. Uma falha indica que aquele feitiço não foi encantado.
+
+@@ 6 par
+**Nota importante:** As penalidades do teste de Encantamento diferem das de conjuração. Não há Nível de Conjuração aqui: um encantador Novato (0) que tente incluir um efeito de nível 1 sofre −10 no teste de Encantamento.
+
+@@ 7 titulo
+Etapa 5: Finalizar o Encantamento
+
+@@ 8 par
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se algum teste passar, o item encantado é criado. Anote os seguintes dados:
+
+@@ 9 item
+**Feitiços:** Registre custo, nível e efeitos de cada feitiço incluído.
+
+@@ 10 item
+**Força do Vínculo:** É igual aos GS do teste de Encantamento; com sucesso crítico, vale o máximo de GS possível mais 1.
+
+@@ 11 item
+**Reserva máxima de energia da alma:** É a energia da gema, limitada pelo NE do item.

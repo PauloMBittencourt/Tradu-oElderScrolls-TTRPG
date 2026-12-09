@@ -98,7 +98,67 @@ def borda_coluna(r):
     return 303 if r.x0 < 306 and r.x1 < 310 else 582
 
 
+LINHAS_REACOES = {
+    156: {10: [297, 324, 351, 379, 418, 481, 532, 596, 659, 698],
+          12: [102, 141, 168, 244], 13: [313, 331, 370, 421, 473, 572]},
+    157: {7: [89, 116, 143, 159, 210, 261, 276, 328, 367, 406],
+          9: [89, 116, 155, 195, 222, 261, 300, 340, 379, 418]},
+    158: {6: [92, 143, 207, 258, 309, 408],
+          7: [92, 143, 230, 333]},
+    159: {6: [89, 116, 155, 207, 246, 297, 324, 400, 451, 538],
+          8: [89, 116, 143, 171, 186, 213, 276, 364, 403, 502]},
+    160: {25: [193, 232, 271, 311, 374, 401, 452, 528, 591, 642],
+          29: [180, 207, 222, 274, 313, 352, 391, 419]},
+}
+
+
+def separar_reacoes(n, unidades, pt):
+    """Restaura uma unidade por linha nas tabelas de reações adversas."""
+    if n not in LINHAS_REACOES:
+        return unidades, pt
+    original = {u["id"]: u for u in unidades}
+    novos = []
+    proximo = max(original) + 1
+    ignorar = {8, 9, 10} if n == 158 else set()
+    for u in unidades:
+        i = u["id"]
+        if i in ignorar:
+            continue
+        if i not in LINHAS_REACOES[n]:
+            novos.append(u)
+            continue
+        starts = LINHAS_REACOES[n][i]
+        t = pt[i]
+        partes = re.findall(r"(?s)\*\*[^*]+?:\*\*.*?(?=\s+\*\*[^*]+?:\*\*|$)", t)
+        if n == 156 and i == 13:
+            partes.insert(0, t[:t.index("**Retaliação:")].strip())
+        if n == 158 and i == 7:
+            prefixo, final = pt[10].split("**Um de Nós! Um de Nós!:**", 1)
+            partes[2] += "\n" + pt[8] + "\n" + pt[9] + "\n" + prefixo.strip()
+            partes.append("**Um de Nós! Um de Nós!:**" + final)
+        assert len(partes) == len(starts), (n, i, len(partes), len(starts))
+        relacionados = [u]
+        if n == 158 and i == 7:
+            relacionados += [original[k] for k in (8, 9, 10)]
+        x0 = min(r[0] for item in relacionados for r in item["rects"])
+        x1 = borda_coluna(pymupdf.Rect(u["rects"][0])) - 1
+        fim = max(r[3] for item in relacionados for r in item["rects"])
+        for k, (y, parte) in enumerate(zip(starts, partes)):
+            y1 = (starts[k + 1] - 1 if k + 1 < len(starts) else fim)
+            novo = dict(u, id=proximo, tipo="par", rects=[[x0, y, x1, y1]], en="")
+            novos.append(novo)
+            pt[proximo] = parte.strip()
+            proximo += 1
+    return novos, pt
+
+
 def traduz_pagina(p, unidades, pt):
+    unidades, pt = separar_reacoes(p.number + 1, unidades, pt)
+    if p.number + 1 == 196:
+        pt = {i: t for i, t in pt.items() if i in (1, 2, 19, 20)}
+    if p.number + 1 in (236, 237):
+        pt = {u['id']: pt[u['id']] for u in unidades
+              if u['tipo'] == 'titulo' and u['id'] in pt}
     rect = {u["id"]: pymupdf.Rect(u["rects"][0]).include_rect(pymupdf.Rect(u["rects"][-1])) for u in unidades}
     for u in unidades:
         for r in u["rects"]:
@@ -119,7 +179,8 @@ def traduz_pagina(p, unidades, pt):
                         r.y1 = min(r.y1, titulo.y0)
             p.add_redact_annot(r)
             # grifo de link logo abaixo da linha
-            grifos += [f for f in finos if u["tipo"] != "celula" and f.intersects(pymupdf.Rect(r) + (0, 0, 0, 3))]
+            if p.number + 1 not in LINHAS_REACOES and p.number + 1 != 196:
+                grifos += [f for f in finos if u["tipo"] != "celula" and f.intersects(pymupdf.Rect(r) + (0, 0, 0, 3))]
     p.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE, graphics=pymupdf.PDF_REDACT_LINE_ART_NONE,
                        text=pymupdf.PDF_REDACT_TEXT_REMOVE)
     # 2ª passada só nos grifos: apaga o traço que encosta neles, sem mexer em texto, filetes ou fundos de tabela
@@ -198,6 +259,61 @@ def traduz_pagina(p, unidades, pt):
             problemas.append(f"unidade {u['id']} não coube")
         elif escala < 0.9:
             problemas.append(f"unidade {u['id']} encolheu para {escala:.0%}")
+    if p.number + 1 == 196:
+        # O extrator juntou linhas de uma tabela sem fundo. Preservamos os
+        # filetes e os números originais e recolocamos cada efeito na sua linha.
+        linhas = (PT / "p196_linhas.pt.txt").read_text(encoding="utf-8").splitlines()
+        bordas = [138.25, 153.85, 169.1, 196.35, 211.6, 226.85, 242.1,
+                  257.35, 284.6, 311.85, 327.1, 354.35, 369.6, 384.85,
+                  412.1, 427.35, 442.6, 469.85, 497.1, 512.35, 527.6]
+        assert len(linhas) == len(bordas) - 1
+        p.add_redact_annot(pymupdf.Rect(70, bordas[0] + 0.6, 576, bordas[-1] - 0.6))
+        p.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE,
+                           graphics=pymupdf.PDF_REDACT_LINE_ART_NONE,
+                           text=pymupdf.PDF_REDACT_TEXT_REMOVE)
+        for i, linha in enumerate(linhas):
+            r = pymupdf.Rect(72, bordas[i] + 1, 575, bordas[i + 1] - 1)
+            sobra, escala = p.insert_htmlbox(
+                r, f'<p style="font-size:9pt">{html(linha)}</p>',
+                css=CSS, archive=ARC, scale_low=0.72)
+            if sobra < 0:
+                problemas.append(f"linha de corrupção {i + 1} não coube")
+            elif escala < 0.85:
+                problemas.append(f"linha de corrupção {i + 1} encolheu para {escala:.0%}")
+    if p.number + 1 in (236, 237):
+        n = p.number + 1
+        faixas = [d['rect'].y0 for d in p.get_drawings()
+                  if d['rect'].width > 400 and d['rect'].height < 2]
+        faixas = sorted(set(round(y, 2) for y in faixas))
+        linhas = (PT / f'p{n}_linhas.pt.txt').read_text(encoding='utf-8').splitlines()
+        assert len(linhas) == len(faixas) - 1
+        p.add_redact_annot(pymupdf.Rect(34, 69, 577, faixas[-1] - .2))
+        p.apply_redactions(images=pymupdf.PDF_REDACT_IMAGE_NONE,
+                           graphics=pymupdf.PDF_REDACT_LINE_ART_NONE,
+                           text=pymupdf.PDF_REDACT_TEXT_REMOVE)
+        titulo_tabela = 'Desarmonias Menores' if n == 236 else 'Desarmonias Maiores'
+        p.insert_htmlbox(pymupdf.Rect(95, 48, 515, 70),
+                         f'<p style="font-size:16pt;color:#7f0000;text-align:center"><b>{titulo_tabela}</b></p>',
+                         css=CSS, archive=ARC)
+        borda = 125 if n == 236 else 85
+        p.insert_htmlbox(pymupdf.Rect(37, 71, borda - 2, 86),
+                         '<p style="font-size:8pt;color:white"><b>Resultado</b></p>',
+                         css=CSS, archive=ARC)
+        p.insert_htmlbox(pymupdf.Rect(borda + 3, 71, 575, 86),
+                         '<p style="font-size:8pt;color:white"><b>Efeito</b></p>',
+                         css=CSS, archive=ARC)
+        for i, (linha, cima, baixo) in enumerate(zip(linhas, faixas, faixas[1:])):
+            numero, efeito = linha.split('|', 1)
+            for conteudo, x0, x1 in ((numero, 37, borda - 3),
+                                    (efeito, borda + 3, 575)):
+                sobra, escala = p.insert_htmlbox(
+                    pymupdf.Rect(x0, cima + .6, x1, baixo - .5),
+                    f'<p style="font-size:8.5pt">{html(conteudo)}</p>',
+                    css=CSS, archive=ARC, scale_low=.68)
+                if sobra < 0:
+                    problemas.append(f'linha {i+1} da tabela {n} não coube')
+                elif escala < .8:
+                    problemas.append(f'linha {i+1} da tabela {n} encolheu para {escala:.0%}')
     return problemas
 
 

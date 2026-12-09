@@ -1,0 +1,71 @@
+@@ 1 titulo
+Target
+
+@@ 2 par
+**Direct Cost:** 4 Affects a single target character within 50m of the caster. If this spell would alter the Target’s mind or harm them in any way, this form becomes a Direct Attack.
+
+@@ 3 titulo
+Ball
+
+@@ 4 par
+**Ranged, AoE (1 + Zm, sphere) Cost:** 5 + Z Affects all targets within 1 + Z meters of target point within 100m of the caster.
+
+@@ 5 titulo
+Beam
+
+@@ 6 par
+**Ranged, AoE (10 + 10*Zm, beam) Cost:** 5 + Z Affects all targets within a 1m wide line 10 + (10 x Z) meters in chosen direction from the caster.
+
+@@ 7 titulo
+Chain
+
+@@ 8 par
+**Ranged (50m) Cost:** 5 + Z Affects a single target within 50m of the caster. Then affects up to Z additional targets of the caster's choice, each within 10m of the previous target.
+
+@@ 9 titulo
+Cloak
+
+@@ 10 par
+**Upkeep Cost:** 4 Affects all targets within 1m at the end of each of the caster’s turns. This Form ignores the Attack attribute at GM discretion.
+
+@@ 11 titulo
+Cone
+
+@@ 12 par
+**AoE (3 + Zm, cone) Cost:** 5 + Z Affects all targets within a 3 + Z meter cone (a cone with a length of 3 + Z meters, and the same width).
+
+@@ 13 titulo
+Pulse
+
+@@ 14 par
+**AoE (1 + Zm, sphere) Cost:** 4 + Z Affects all targets within 1 + Z meters of the caster.
+
+@@ 15 titulo
+Rune
+
+@@ 16 par
+**Cost:** 5 + Z Creates a magical rune that takes up 1 square meter on a surface within 1 meter. After a 1 round delay the rune becomes barely visible (-20 to any vision based tests to spot it). The caster chooses one or more conditions upon which the rune detonates. The rune persists indefinitely.
+
+@@ 17 item
+**Proximity:** The rune detonates whenever a character comes within a certain distance (chosen by the caster).
+
+@@ 18 item
+**Time:** The rune detonates after a set amount of time.
+
+@@ 19 item
+**Manual:** The caster can detonate the rune manually from any distance by using the Cast Magic action.
+
+@@ 20 par
+When the rune detonates it affects all targets within 1 + Z meters. This counts as an area of effect attack and can be evaded, but only if a character is aware of the rune. This Form ignores the Attack attribute at GM discretion.
+
+@@ 21 titulo
+Storm
+
+@@ 22 par
+**Upkeep, AoE (1 + (3 x Z), sphere), (loses the Overload attribute) Cost:** 5 + Z Affects all targets within 1 + (3 x Z) meters of target point within 100m. Leaves behind a persistent zone in this area for 1 round that causes the same effect to any characters who pass through it (or end their Turn in it if they started there). Upkeeping the spell does not let the caster move the storm, it merely refreshes the effect and duration.
+
+@@ 23 titulo
+Wall
+
+@@ 24 par
+**Upkeep, AoE (X, wall) Cost:** 5 + Z Creates a wall 1m wide and X meters long, where X equals 1 + (2 x Z). This wall can be created within 100m, with an orientation chosen by the caster. Affects all targets within the area of the wall. Leaves behind a persistent zone in this area for 1 round that causes the same effect to any characters who enter it (or end their Turn in it if they started there). Upkeeping the spell does not let the caster move the wall, it merely refreshes the effect and duration.

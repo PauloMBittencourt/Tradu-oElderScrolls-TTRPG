@@ -1,0 +1,74 @@
+@@ 1 celula
+**Primeiro Estágio**
+
+@@ 2 celula
+**Segundo Estágio**
+
+@@ 3 celula
+**Terceiro Estágio**
+
+@@ 4 par
+**Praga do Coração Negro** *“A Praga do Coração Negro é aguda e afeta a força e a resistência da vítima. Pode ser contraída de feras com Corprus ou outros monstros infectados. Também passou para zumbis, sobrevivendo ao fim da Praga em 3E 427.”* **Incubação:** 3 dias, -10 **Estágios:** Estágio 1: perde 10 em Força e 5 em Resistência. Estágio 2: perde 15 em Força e 10 em Resistência. Estágio 3: perde 20 em Força e 15 em Resistência.
+
+@@ 5 par
+**Praga de Chanthrax** *“Chanthrax é uma doença de praga aguda que afeta a destreza e a mobilidade da vítima. Pode ser contraída de feras com Corprus ou de outros monstros infectados. Também passou para javalis e zumbis, sobrevivendo ao fim da Praga em 3E 427.”* **Incubação:** 3 dias, -15 **Estágios:** Estágio 1: perde 10 em Agilidade e 1 em Deslocamento. Estágio 2: perde 15 em Agilidade e 3 em Deslocamento. Estágio 3: perde 20 em Agilidade e 5 em Deslocamento.
+
+@@ 6 titulo
+Doenças Licantropas
+
+@@ 7 par
+As Doenças Licantropas são transmitidas por licantropos e fazem o personagem infectado se transformar numa criatura-fera. Sanies Lupinus é a cepa mais comum e produz lobisomens. Outras cepas produzem ursos-homens, javalis-homens e outras formas.
+
+@@ 8 par
+Durante os três estágios de incubação, os infectados costumam sentir Fadiga, dores musculares e ósseas e pesadelos vívidos. O Ferimento que transmitiu a doença também supura e não pode ser tratado por meios comuns nem mágicos até que a doença seja curada ou a transformação em licantropo se complete.
+
+@@ 9 centro
+- Ferimento
+
+@@ 10 centro
+- Ferimento sem
+
+@@ 11 par
+- Ferimento
+
+@@ 12 centro
+sem tratamento
+
+@@ 13 centro
+tratamento; Efeitos
+
+@@ 14 par
+sem
+
+@@ 15 centro
+- 1 nível de
+
+@@ 16 centro
+Passivos dobram.
+
+@@ 17 par
+tratamento
+
+@@ 18 centro
+Fadiga
+
+@@ 19 centro
+- 2 níveis de Fadiga
+
+@@ 20 par
+**Portadores:** Lobisomens, Ursos-Homens, Javalis-Homens e outras criaturas-fera
+
+@@ 21 par
+**Progressão da Doença:** Os efeitos do Primeiro Estágio aparecem imediatamente após o contágio. A cada amanhecer, o personagem deve passar num teste de Resistência +0 ou a doença avança para o Segundo Estágio. Após cada sucesso, a penalidade do próximo teste aumenta em 5, à medida que o Ferimento dói mais e começa a supurar.
+
+@@ 22 par
+No Segundo Estágio, o personagem continua fazendo testes de Resistência cada vez mais difíceis, agora começando em +0 e aumentando a penalidade em 10 após cada sucesso, conforme a supuração se agrava.
+
+@@ 23 par
+No Terceiro Estágio, resistir à progressão torna-se quase impossível. O personagem continua testando Resistência a cada amanhecer, começando sem penalidade, mas cada sucesso aumenta a penalidade seguinte em 15 até que ele fracasse ou a doença seja curada.
+
+@@ 24 par
+Se fracassar num teste para resistir à progressão no Terceiro Estágio, a transformação em licantropo estará completa. O personagem assume imediatamente sua forma bestial de maneira dolorosa; isso conta como um uso de sua capacidade de transformação.
+
+@@ 25 par
+Depois da transformação, os efeitos da doença são anulados e o Ferimento pode ser tratado. A partir daí, a licantropia não pode ser curada por nenhum meio comum, mundano ou mágico.

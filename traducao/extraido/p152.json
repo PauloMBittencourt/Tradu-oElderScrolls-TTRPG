@@ -1,0 +1,442 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    65.93599700927734,
+    150.5383758544922,
+    84.2239990234375
+   ]
+  ],
+  "en": "Rite of Soul Sight",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.4786682128906,
+    96.89399719238281
+   ],
+   [
+    36.45539855957031,
+    95.91300201416016,
+    299.1911926269531,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    299.45330810546875,
+    122.89399719238281
+   ],
+   [
+    35.850399017333984,
+    121.91300201416016,
+    299.13763427734375,
+    135.8939971923828
+   ],
+   [
+    36.25630187988281,
+    134.91299438476562,
+    299.34222412109375,
+    148.8939971923828
+   ],
+   [
+    36.277198791503906,
+    147.91299438476562,
+    299.25091552734375,
+    161.8939971923828
+   ],
+   [
+    36.222198486328125,
+    160.91299438476562,
+    134.34219360351562,
+    174.8939971923828
+   ]
+  ],
+  "en": "This ritual is a fairly simple Necromantic ritual that allows a character to peer into the mind of a black soul that they’ve captured within a soul gem. It takes minimal time, and a +20 Necromancy skill test opposed by a -10 Willpower test on the part of the target. On success the necromancer can read the mind of the captured soul. On failure, the ritual cannot be reattempted for 7 days.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    182.93600463867188,
+    214.76075744628906,
+    201.2239990234375
+   ]
+  ],
+  "en": "Rite of Mortal Transference",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    199.91299438476562,
+    299.3510437011719,
+    213.8939971923828
+   ],
+   [
+    36.18920135498047,
+    212.91299438476562,
+    299.4673767089844,
+    226.8939971923828
+   ],
+   [
+    36.466400146484375,
+    225.91299438476562,
+    298.9942932128906,
+    239.8939971923828
+   ],
+   [
+    35.832801818847656,
+    238.91299438476562,
+    298.6128234863281,
+    252.8939971923828
+   ]
+  ],
+  "en": "This rite allows a character to extend their own life through the use of necromantic arts. Requires the fresh heart of a being with a Black soul (man, mer, or beastfolk). Knowledge of this ritual is very uncommon, as it can only be found in obscure black texts.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    264.9129943847656,
+    299.2994689941406,
+    278.8940124511719
+   ],
+   [
+    36.45539855957031,
+    277.9129943847656,
+    299.4185791015625,
+    291.8940124511719
+   ],
+   [
+    35.850399017333984,
+    290.9129943847656,
+    298.90399169921875,
+    304.8940124511719
+   ],
+   [
+    36.45539855957031,
+    303.9129943847656,
+    299.5386962890625,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.13433837890625,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.365234375,
+    343.8940124511719
+   ],
+   [
+    36.466400146484375,
+    342.9129943847656,
+    206.437255859375,
+    356.8940124511719
+   ]
+  ],
+  "en": "This ritual can only be performed at night, and requires the character to magically prepare an altar. This requires a +0 Necromancy skill test. The GM should make this test for the character in secret, and note the results. The character must also magically prepare a weapon (any weapon with the Magic quality will do), and a ritual chalice worth 1500 drakes, both of which require Necromancy skill tests.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0901985168457,
+    368.9129943847656,
+    299.4524230957031,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.72613525390625,
+    395.8940124511719
+   ],
+   [
+    36.222198486328125,
+    394.9129943847656,
+    299.38409423828125,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    299.5321350097656,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.00042724609375,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    299.45440673828125,
+    447.8940124511719
+   ],
+   [
+    36.0077018737793,
+    446.9129943847656,
+    299.4704895019531,
+    460.8940124511719
+   ],
+   [
+    36.466400146484375,
+    459.9129943847656,
+    102.55330657958984,
+    473.8940124511719
+   ]
+  ],
+  "en": "Once this is complete, the character must place the heart on the altar, and strike it with a prepared weapon. The blood that remains on the weapon must be captured, every drop, into the prepared chalice. If the character drinks the blood from the chalice within five minutes, their natural lifespan will be extended for 1d100 years. If the character is a Lich, this ritual will simply prevent decomposition for this time, and keep them appearing alive.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0,
+    69.91300201416016,
+    578.3374633789062,
+    83.89399719238281
+   ],
+   [
+    315.2673034667969,
+    82.91300201416016,
+    578.2772216796875,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    578.7413330078125,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    545.5732421875,
+    122.89399719238281
+   ]
+  ],
+  "en": "If the character fails the initial Necromancy test, then the ritual has gone wrong. Their lifespan is not extended. Roll a d5, and then roll the result in d5s and combine the rolls. The character ages (decomposes, for Liches) that many years instead.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    130.93600463867188,
+    378.99560546875,
+    149.2239990234375
+   ]
+  ],
+  "en": "Soulsnare",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    147.91299438476562,
+    578.2203979492188,
+    161.8939971923828
+   ],
+   [
+    315.2991943359375,
+    160.91299438476562,
+    580.4343872070312,
+    174.8939971923828
+   ],
+   [
+    315.24420166015625,
+    173.91299438476562,
+    578.177490234375,
+    187.8939971923828
+   ],
+   [
+    315.54339599609375,
+    186.91299438476562,
+    578.1851196289062,
+    200.8939971923828
+   ],
+   [
+    315.2673034667969,
+    199.91299438476562,
+    578.6492309570312,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    538.609130859375,
+    226.8939971923828
+   ]
+  ],
+  "en": "Allows a character to weave an aetherial net that seduces souls from miles away. Whenever intelligent beings die within the net, their passing thoughts are crafted into a lure, appealing to the soul’s dim yearning towards the afterlife. Very few individuals have ever known this rite, and fewer still could perform it, but even Daedric Princes would bargain for such a trove.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.95831298828125,
+    238.91299438476562,
+    578.4088745117188,
+    252.8939971923828
+   ],
+   [
+    314.7403869628906,
+    251.91299438476562,
+    578.3638916015625,
+    265.8940124511719
+   ],
+   [
+    315.4169006347656,
+    264.9129943847656,
+    578.588623046875,
+    278.8940124511719
+   ],
+   [
+    314.85040283203125,
+    277.9129943847656,
+    580.4262084960938,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    578.0484619140625,
+    304.8940124511719
+   ],
+   [
+    315.0351867675781,
+    303.9129943847656,
+    577.9766845703125,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    577.9015502929688,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    537.2650146484375,
+    343.8940124511719
+   ]
+  ],
+  "en": "The ritual requires a special altar fitted with an ornate Soul Urn, a mysterious, priceless artefact that always necessitates great sacrifice to obtain. Performing the ritual requires a -20 Necromancy skill test and twelve hours. On a successful test, the Soulsnare extends across a number of kilometers equal to fifty times the character’s degrees of success. Black souls who die within this range are trapped within the Soul Urn, where they swirl and clatter until transferred to a soul gem.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    355.9129943847656,
+    578.0800170898438,
+    369.8940124511719
+   ],
+   [
+    315.54339599609375,
+    368.9129943847656,
+    578.3959350585938,
+    382.8940124511719
+   ],
+   [
+    315.4664001464844,
+    381.9129943847656,
+    580.5179443359375,
+    395.8940124511719
+   ],
+   [
+    315.0076904296875,
+    394.9129943847656,
+    578.51318359375,
+    408.8940124511719
+   ],
+   [
+    315.4554138183594,
+    407.9129943847656,
+    580.582275390625,
+    421.8940124511719
+   ],
+   [
+    314.5072021484375,
+    420.9129943847656,
+    578.1578979492188,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.40087890625,
+    447.8940124511719
+   ],
+   [
+    315.4554138183594,
+    446.9129943847656,
+    474.28448486328125,
+    460.8940124511719
+   ]
+  ],
+  "en": "If characters wish to avoid being trapped in a Soulsnare, there are some defensive options available. In most cases, staying true to a divine being’s teachings, and performing all their sacraments, will help guide one to the appropriate afterlife. Also, ground can be consecrated to repel the net, thereby protecting the soul. As a last resort, particularly skilled spiritual guides may be able to reach out and direct a lost soul, but this would require a complex ritual and utmost quickness.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ }
+]

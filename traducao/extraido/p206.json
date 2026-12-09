@@ -1,0 +1,772 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    49.75978088378906,
+    138.89930725097656,
+    72.97978210449219
+   ]
+  ],
+  "en": "Storm Voice",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    82.91300201416016,
+    298.887939453125,
+    96.71800231933594
+   ],
+   [
+    36.15290069580078,
+    95.91300201416016,
+    299.20654296875,
+    109.71800231933594
+   ],
+   [
+    36.13090133666992,
+    108.91300201416016,
+    84.9874038696289,
+    122.71800231933594
+   ],
+   [
+    36.15620040893555,
+    122.11100006103516,
+    298.8826599121094,
+    135.32200622558594
+   ],
+   [
+    34.95830154418945,
+    134.91299438476562,
+    299.40924072265625,
+    148.8939971923828
+   ],
+   [
+    34.99020004272461,
+    147.91299438476562,
+    209.0464324951172,
+    161.8939971923828
+   ]
+  ],
+  "en": "*The character, through talent and rigorous training, possesses the skill and power neccessary to wield the reality shaping powers of the Thu’um.* **Costs 1000 XP if a Nord or being trained, otherwise 1500 XP.** The character gains the ability to train the Thu’um skill, learn Words of Power, and use them in Shouts.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.1036071777344,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.2704772949219,
+    200.8939971923828
+   ],
+   [
+    36.18920135498047,
+    199.91299438476562,
+    301.34820556640625,
+    213.8939971923828
+   ],
+   [
+    36.24420166015625,
+    212.91299438476562,
+    299.80755615234375,
+    226.8939971923828
+   ],
+   [
+    36.277198791503906,
+    225.91299438476562,
+    299.7639465332031,
+    239.8939971923828
+   ],
+   [
+    35.925201416015625,
+    238.91299438476562,
+    298.9439392089844,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    298.89813232421875,
+    265.8940124511719
+   ],
+   [
+    34.99020004272461,
+    264.9129943847656,
+    299.2207946777344,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    299.23779296875,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.18377685546875,
+    304.8940124511719
+   ],
+   [
+    36.25630187988281,
+    303.9129943847656,
+    202.18907165527344,
+    317.8940124511719
+   ]
+  ],
+  "en": "The Thu’um, also called the Storm Voice or simply the Voice, is a form of magic inherent in most Nords and some others which uses the words of the language of the Dragons to form “Shouts”, the equivalent of spells, of immense power. The word actually means “shout” in the Dragon language. The Nords believe that Kyne, the embodiment of the wind who is viewed as the Nordic aspect of Kynareth, breathed onto the land at the Throat of the World to form them. As such, the Nords believe that their voice and breath is their very essence, and that channeling this life essence is how the Thu’um operates. Those who can wield this power are called Tongues by the Nords.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    325.9360046386719,
+    162.61962890625,
+    344.5119934082031
+   ]
+  ],
+  "en": "Skill: Thu’um (Wp)",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.188201904296875,
+    342.9129943847656,
+    255.49290466308594,
+    356.7179870605469
+   ],
+   [
+    34.95830154418945,
+    355.9129943847656,
+    299.91424560546875,
+    369.8940124511719
+   ],
+   [
+    35.112300872802734,
+    368.9129943847656,
+    299.81298828125,
+    382.8940124511719
+   ],
+   [
+    36.466400146484375,
+    381.9129943847656,
+    299.645751953125,
+    395.8940124511719
+   ],
+   [
+    35.94169998168945,
+    394.9129943847656,
+    144.9835968017578,
+    408.8940124511719
+   ]
+  ],
+  "en": "*Example Specializations: Linguistics, War-Shouts, Lore* The Thu’um skill reflects a character’s potency of using their Voice, as well as their knowledge of the dragon tongue and their ability to read and decipher draconic runes. Your GM may ask you to test Thu’um when:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    407.9129943847656,
+    299.0824279785156,
+    421.8940124511719
+   ],
+   [
+    54.277198791503906,
+    420.9129943847656,
+    96.07720947265625,
+    434.8940124511719
+   ]
+  ],
+  "en": "Attempting to understand or translate draconic runes and markings.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    433.9129943847656,
+    218.4940185546875,
+    447.8940124511719
+   ]
+  ],
+  "en": "Attempting to write in draconic script.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    446.9129943847656,
+    145.60699462890625,
+    460.8940124511719
+   ],
+   [
+    36.11220169067383,
+    459.9129943847656,
+    299.235595703125,
+    473.8940124511719
+   ],
+   [
+    34.95830154418945,
+    472.9129943847656,
+    299.7395324707031,
+    486.8940124511719
+   ],
+   [
+    36.18920135498047,
+    485.9129943847656,
+    95.65520477294922,
+    499.8940124511719
+   ]
+  ],
+  "en": "Attempting to Shout. Characters who have Dovahzul as a language alongside the Thu’um skill need not make a thu’um test to speak, write or understand it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    507.9360046386719,
+    200.82479858398438,
+    526.5120239257812
+   ]
+  ],
+  "en": "Learning Words of Power",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    524.9130249023438,
+    299.82635498046875,
+    538.8939819335938
+   ],
+   [
+    36.24420166015625,
+    537.9130249023438,
+    299.2101135253906,
+    551.8939819335938
+   ],
+   [
+    36.543399810791016,
+    550.9130249023438,
+    299.15447998046875,
+    564.8939819335938
+   ],
+   [
+    35.58530044555664,
+    563.9130249023438,
+    299.44427490234375,
+    577.8939819335938
+   ],
+   [
+    36.466400146484375,
+    576.9130249023438,
+    185.88818359375,
+    590.8939819335938
+   ]
+  ],
+  "en": "Characters with the Thu’um skill trained may unlock the ability to use a given word of power with XP assuming that they have somehow learned the word of power during their adventures (meaning that the GM has control over which words the character may access at any given time).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    602.9130249023438,
+    299.1655578613281,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    299.43121337890625,
+    629.8939819335938
+   ],
+   [
+    36.466400146484375,
+    628.9130249023438,
+    299.1684265136719,
+    642.8939819335938
+   ],
+   [
+    36.24530029296875,
+    641.9130249023438,
+    299.1107177734375,
+    655.8939819335938
+   ],
+   [
+    36.03519821166992,
+    654.9130249023438,
+    301.2721252441406,
+    668.8939819335938
+   ],
+   [
+    36.11220169067383,
+    667.9130249023438,
+    301.369140625,
+    681.8939819335938
+   ],
+   [
+    36.466400146484375,
+    680.9130249023438,
+    258.54754638671875,
+    694.8939819335938
+   ]
+  ],
+  "en": "This represents the time spent to come to understand the nature of the word, and the practice required to be able to utilize it in a Shout. Learning a given word of power without aid of some kind costs 200 XP times the level of the Word (for example, the first word in a Shout would be 200 XP, the second 400 XP, etc.). Characters who have access to a guide (a teacher, an ancient text, or some other aid) during this process halve the cost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.8103942871094,
+    52.93600082397461,
+    430.76080322265625,
+    71.51200103759766
+   ]
+  ],
+  "en": "Using the Thu’um",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.7403869628906,
+    69.91300201416016,
+    578.1253051757812,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    578.5547485351562,
+    96.89399719238281
+   ],
+   [
+    314.9142150878906,
+    95.91300201416016,
+    578.248779296875,
+    109.89399719238281
+   ],
+   [
+    315.54339599609375,
+    108.91300201416016,
+    340.76641845703125,
+    122.89399719238281
+   ]
+  ],
+  "en": "Using the Thu’um requires two things: the character must be trained in the Thu’um skill, and have knowledge of a Word of Power. Words of power make up Shouts, which are similar to spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    134.91299438476562,
+    580.4533081054688,
+    148.8939971923828
+   ],
+   [
+    314.9361877441406,
+    147.91299438476562,
+    578.6342163085938,
+    161.8939971923828
+   ],
+   [
+    314.8174133300781,
+    160.91299438476562,
+    558.7163696289062,
+    174.8939971923828
+   ]
+  ],
+  "en": "Characters may use Shouts with the Cast Magic Primary Action. It is important to note, however, that using a Shout as a Cast Magic action does not provoke an Attack of Opportunity.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    186.91299438476562,
+    578.2835693359375,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    578.4222412109375,
+    213.8939971923828
+   ],
+   [
+    315.14520263671875,
+    212.91299438476562,
+    578.0888061523438,
+    226.8939971923828
+   ],
+   [
+    315.54339599609375,
+    225.91299438476562,
+    578.0728149414062,
+    239.8939971923828
+   ],
+   [
+    315.25628662109375,
+    238.91299438476562,
+    578.243408203125,
+    252.8939971923828
+   ],
+   [
+    315.189208984375,
+    251.91299438476562,
+    335.00018310546875,
+    265.8940124511719
+   ]
+  ],
+  "en": "Additionally, there’s more to using the Thu’um than just saying a few words: Shouting requires concentration and power. Each Shout has three words, and while speaking the first word is sufficient to produce an effect, each additional word adds more power to the Shout (but also requires more skill and energy to use).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.15618896484375,
+    278.1109924316406,
+    578.2442626953125,
+    291.3219909667969
+   ],
+   [
+    315.4993896484375,
+    291.1109924316406,
+    578.5753173828125,
+    304.3219909667969
+   ],
+   [
+    315.5213928222656,
+    304.1109924316406,
+    437.4004211425781,
+    317.3219909667969
+   ]
+  ],
+  "en": "**Once a character uses a Shout, they may not use that Shout again until after a number of rounds equal to the number of words used in the Shout.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.0611877441406,
+    325.9360046386719,
+    373.5091552734375,
+    344.5119934082031
+   ]
+  ],
+  "en": "Shouting",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    342.9129943847656,
+    578.04443359375,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    566.7957153320312,
+    369.8940124511719
+   ]
+  ],
+  "en": "In structured time, shouts are utilized with the Cast Magic action. The following steps detail exactly how to use shouts:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    381.3919982910156,
+    468.3221130371094,
+    395.3840026855469
+   ]
+  ],
+  "en": "Step 1: Choose Shout and Target",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 19
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    394.9129943847656,
+    578.6994018554688,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    580.49072265625,
+    421.8940124511719
+   ],
+   [
+    314.5072021484375,
+    420.9129943847656,
+    578.5502319335938,
+    434.8940124511719
+   ],
+   [
+    315.24420166015625,
+    433.9129943847656,
+    578.5953369140625,
+    447.8940124511719
+   ],
+   [
+    315.24420166015625,
+    446.9129943847656,
+    370.4972839355469,
+    460.8940124511719
+   ]
+  ],
+  "en": "First, the character must declare the shout being used (specifically the number of words), and the target of the shout (if applicable). A character may only use a shout if they know the first word of that shout, and they may only use further words if they know those as well.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    472.3919982910156,
+    439.0672302246094,
+    486.3840026855469
+   ]
+  ],
+  "en": "Step 2: Make Thu’um Test",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    485.9129943847656,
+    578.785888671875,
+    499.8940124511719
+   ],
+   [
+    315.0076904296875,
+    498.9129943847656,
+    578.5786743164062,
+    512.8939819335938
+   ],
+   [
+    315.24420166015625,
+    511.9129943847656,
+    580.1163330078125,
+    525.8939819335938
+   ],
+   [
+    314.9361877441406,
+    524.9130249023438,
+    565.0401000976562,
+    538.8939819335938
+   ]
+  ],
+  "en": "Next, the caster makes a Thu’um skill test, the difficulty of which is determined by the shout the character has chosen. If the character passes the test, they successfully manifest the shout. If they fail, nothing happens. Either way, proceed to step 3.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    550.3920288085938,
+    422.83123779296875,
+    564.3839721679688
+   ]
+  ],
+  "en": "Step 3: Spend Stamina",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    563.9130249023438,
+    578.7904052734375,
+    577.8939819335938
+   ],
+   [
+    315.4664001464844,
+    576.9130249023438,
+    578.4110107421875,
+    590.8939819335938
+   ],
+   [
+    315.4664001464844,
+    589.9130249023438,
+    578.1959838867188,
+    603.8939819335938
+   ],
+   [
+    315.0351867675781,
+    602.9130249023438,
+    578.705810546875,
+    616.8939819335938
+   ],
+   [
+    315.0076904296875,
+    615.9130249023438,
+    521.0027465820312,
+    629.8939819335938
+   ]
+  ],
+  "en": "Attempting a shout takes a lot of energy, and the character is left drained afterwards. Characters who attempt a shout must spend one Stamina Point for each word used in the shout beyond the first. If a character fails a Shout, regardless of the number of words in the Shout, they lose one Stamina Point.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    641.3920288085938,
+    414.2260437011719,
+    655.3839721679688
+   ]
+  ],
+  "en": "Step 4: Apply Effects",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    654.9130249023438,
+    578.6392822265625,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.1663208007812,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    469.3466491699219,
+    694.8939819335938
+   ]
+  ],
+  "en": "If the Thu’um test was successful, apply the effects of the shout to the target as specified in the shout profile, and based on the number of words the character used.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ }
+]

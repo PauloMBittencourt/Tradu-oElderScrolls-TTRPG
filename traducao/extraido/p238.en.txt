@@ -1,0 +1,185 @@
+@@ 1 celula
+**Char**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiencies**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+Str
+
+@@ 8 celula
+Hit Points
+
+@@ 9 celula
+Combat
+
+@@ 10 celula
+End
+
+@@ 11 celula
+WT
+
+@@ 12 celula
+Magic
+
+@@ 13 celula
+Ag
+
+@@ 14 celula
+MP
+
+@@ 15 celula
+Evade
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+SP
+
+@@ 18 celula
+Observe
+
+@@ 19 celula
+Wp
+
+@@ 20 celula
+IR
+
+@@ 21 celula
+Stealth
+
+@@ 22 celula
+Prc
+
+@@ 23 celula
+AP
+
+@@ 24 celula
+Knowledge
+
+@@ 25 celula
+Prs
+
+@@ 26 celula
+Speed
+
+@@ 27 celula
+15m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Morale
+
+@@ 30 celula
+Size
+
+@@ 31 celula
+Std.
+
+@@ 32 celula
+Physical
+
+@@ 33 titulo
+Shadow Horror
+
+@@ 34 par
+*Beings native to the spaces between realities and born of the interplay between Light and Darkness. Their shadowy forms resemble four- legged eldritch abominations.* **Shadow, Beast; Major**
+
+@@ 35 titulo
+Weapons and Armor
+
+@@ 36 item
+**Penumbric Tendrils:** 1d10; Crushing or Slashing, Exploit Weakness, Snare, Magic; Reach 3m
+
+@@ 37 item
+**Grasping Tendrils:** -; Entangling, Magic; Reach 3m
+
+@@ 38 item
+**Natural Toughness (3)**
+
+@@ 39 titulo
+Special Abilities
+
+@@ 40 item
+**Constrict (1 SP):** If an enemy is Grappled, the Shadow Horror can cause them to lose 2 SP.
+
+@@ 41 item
+**Shadow Caster (1 AP):** This creature can activate the listed Congruence Power through the use of the Cast Magic action and treats their Wp as their Governing Characteristic for the test.
+
+@@ 42 titulo
+Traits
+
+@@ 43 item
+**Convergence Rating (5)**
+
+@@ 44 item
+**Creature of the Dark:** This creature can never trigger Disharmonies and does not have Magicka. It is immune to the effects of Shadow Magic used against it.
+
+@@ 45 item
+**Dark Sight**
+
+@@ 46 item
+**Frightening:** At the start of an encounter with a Shadow Horror, all characters must test Panic at +20.
+
+@@ 47 item
+**Immunity (Disease, Poison, Panic, Horror, Illusion Spell Effects, Normal Weapons)**
+
+@@ 48 item
+**Quadruped:** The creature moves up to twice their speed when they use the Dash action and three times their speed when they use the Sprint stamina ability.
+
+@@ 49 item
+**Shadow Sense:** This creature can test Observe to detect characters using Shadow Magic within 5 km.
+
+@@ 50 item
+**Sun Scarred (2):** If this character is exposed to normal sunlight they lose 1 SP each hour. Cloud cover or other such weather halves the rate of SP loss. The character must spend an hour in a dark place before they can remove levels of fatigue/regain SP lost in this manner.
+
+@@ 51 item
+**Unrelenting:** Targets cannot Disengage while in Reach of a Shadow Horror.
+
+@@ 52 titulo
+Congruence Powers
+
+@@ 53 item
+**Blink**
+
+@@ 54 item
+**Shadow Armor**
+
+@@ 55 item
+**Shadow Drain**
+
+@@ 56 item
+**Shadow Sight**
+
+@@ 57 item
+**Shadow Weapon**
+
+@@ 58 titulo
+Encounter Shadow Horrors
+
+@@ 59 par
+Eldritch Beasts which reside in the spaces between realities, these shadows-made-flesh are relentlessly aggressive and horrifyingly cunning in their own twisted way. They are not of the Mundus, or even of the Aurbis, and bring with them a cold malice whenever they are brought forth into this world. No two Shadow Horrors appear completely identical, often appearing as a horrific mixture of monstrous traits melded together into a shadowy, almost incorporeal form. No matter their exact form, they are truly dangerous abominations that can kill even the most experienced Shadow Magicians.
+
+@@ 60 par
+Shadow Horrors do not appear naturally on Tamriel and GMs should consider whether-or-not they truly belong at their table before introducing them. If there is no connection between your campaign and Shadow Magic, it is likely best to leave them out of things. These creatures can only enter the Mundus via two ways; as a summon for a Shadow Magician or as part of some accident caused by a Shadow Magician. They are strong and have access to powerful abilities, meaning that only well-equipped and experienced parties can deal with them effectively.
+
+@@ 61 titulo
+Loot
+
+@@ 62 item
+Upon defeat the Shadow Horror is banished back to the realm-between-realms from whence it came, leaving behind a viscous inky-black residue where it fell. On a +0 Alchemy test a character with a Vial can attempt to collect a single dose of this Shadow Residue, which is an Extremely Rare Mysticism and Illusion ingredient. On failure the Shadow Residue is contaminated and unusable.

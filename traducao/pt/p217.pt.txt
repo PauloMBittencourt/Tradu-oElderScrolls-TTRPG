@@ -1,0 +1,203 @@
+@@ 1 celula
+**Car.**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiências**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+For
+
+@@ 8 celula
+PV
+
+@@ 9 celula
+Combate
+
+@@ 10 celula
+Res
+
+@@ 11 celula
+LF
+
+@@ 12 celula
+Mágica
+
+@@ 13 celula
+Agi
+
+@@ 14 celula
+PM
+
+@@ 15 celula
+Esquiva
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+PVg
+
+@@ 18 celula
+Observar
+
+@@ 19 celula
+Von
+
+@@ 20 celula
+RI
+
+@@ 21 celula
+Furtividade
+
+@@ 22 celula
+Per
+
+@@ 23 celula
+PA
+
+@@ 24 celula
+Conhecimento
+
+@@ 25 celula
+Pre
+
+@@ 26 celula
+Velocidade
+
+@@ 27 celula
+13 m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Sorte
+
+@@ 30 celula
+Tamanho
+
+@@ 31 celula
+Médio
+
+@@ 32 celula
+Físico
+
+@@ 33 titulo
+Heróis de Sovngarde
+
+@@ 34 par
+*Os heróis de Sovngarde, espíritos de guerreiros antigos, podem ser convocados de volta a Mundus.* **Herói de Sovngarde, Espírito, Solo Maior, Alma Negra de 1500**
+
+@@ 35 titulo
+Armas e Armaduras
+
+@@ 36 par
+Pode ter uma das seguintes armas:
+
+@@ 37 item
+**Machado de Guerra Nórdico Antigo:** 1d8 Fendente; Desajeitada, 2 m.
+
+@@ 38 item
+**Espada Larga Nórdica Antiga:** 1d8 Cortante, 2 m.
+
+@@ 39 item
+**Arco Longo Nórdico Antigo:** 1d8, Recarga (2), Desajeitada, 10/250/350 m. [Inclui 24 flechas.]
+
+@@ 40 item
+**Machado Grande Nórdico Antigo (2 mãos):** 1d12 Fendente, Desajeitada, Quebra-Escudos, Concussiva, 3 m. Pode ter qualquer uma destas proteções:
+
+@@ 41 item
+**Armadura Nórdica Antiga Parcial:** RA 3; 1 contra gelo, Média.
+
+@@ 42 item
+**Armadura Nórdica Antiga Completa:** RA 4; 1 contra gelo, Média.
+
+@@ 43 item
+**Escudo Nórdico Antigo:** RB 9; (5) 6 contra gelo, Médio.
+
+@@ 44 titulo
+Habilidades Especiais
+
+@@ 45 item
+**Ataque Poderoso (1–3 PVg, gastos após a rolagem inicial):** acrescente ao dano de um ataque corpo a corpo ou à distância o dobro dos Pontos de Vigor gastos, até 3 por +6 de dano.
+
+@@ 46 item
+**Disparo Poderoso (1 PVg):** reduz em 1 o tempo de recarga do próximo disparo.
+
+@@ 47 item
+**Língua Dracônica (1 PVg):** com uma Ação Primária, o herói profere um Grito. Conhece as duas primeiras palavras de um dos Gritos abaixo:
+
+@@ 48 item
+**{Fúria de Batalha (teste de Magia -10)}** O herói e aliados a até 25 m ganham +10 em Estilo de Combate por 4 rodadas.
+
+@@ 49 item
+**{Sopro de Fogo (teste de Magia -10)}** Causa 2d8 de dano de fogo a todos num cone de 10 m; conta como ataque à distância em área.
+
+@@ 50 item
+**{Força Implacável (teste de Magia -10)}** Atordoa e derruba todos numa faixa de 3 m por 15 m por 2 rodadas; conta como ataque à distância em área para esquiva.
+
+@@ 51 titulo
+Traços
+
+@@ 52 item
+**Do Além:** imune a doenças, medo, toxinas e magia que afeta a mente.
+
+@@ 53 item
+**Resistência (Gelo, 3)**
+
+@@ 54 item
+**Morto-vivo:** não respira nem come; imune a doenças, veneno, ferimentos sem amputação, envelhecimento, fadiga, atordoamento, surdez e dano em órgãos.
+
+@@ 55 titulo
+Variante: Mago de Sovngarde
+
+@@ 56 item
+**Poço de Poder (20)**
+
+@@ 57 item
+**Conjurador:** não usa armadura e conhece estes feitiços:
+
+@@ 58 item
+**Gelo 4 (1d10), Bola 3 m (10 PM)**
+
+@@ 59 item
+**Gelo 3 (1d8), Tempestade 10 m (11 PM)**
+
+@@ 60 item
+**Gelo 2 (1d6), Projétil (3 PM)**
+
+@@ 61 item
+**Proteção 3 (8), Pessoal (8 PM)**
+
+@@ 62 item
+**Proteção 2 (7), Pessoal (5 PM)**
+
+@@ 63 titulo
+Variante: Herói Maior de Sovngarde
+
+@@ 64 par
+Use o Herói ou o Mago como base. Conhece os três Gritos, sem custo de Vigor.
+
+@@ 65 item
+**Nascido para a Batalha:** Combate 90 e Magia 90.
+
+@@ 66 item
+**Robusto:** 30 PV, LF 16, BFo 6.
+
+@@ 67 titulo
+Variante: Herói Lendário de Sovngarde
+
+@@ 68 par
+Jogadores e Mestre devem criar juntos um Herói Lendário próprio, desde o início, como um personagem jogador com aproximadamente o mesmo total de XP da Língua que o convoca.

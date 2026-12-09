@@ -1,0 +1,842 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    71.88459777832031,
+    216.25987243652344,
+    95.3145980834961,
+    228.26988220214844
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    244.56930541992188,
+    216.25987243652344,
+    267.08929443359375,
+    228.26988220214844
+   ]
+  ],
+  "en": "**Rules**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    424.20941162109375,
+    216.25987243652344,
+    465.1894226074219,
+    228.26988220214844
+   ]
+  ],
+  "en": "**Attributes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    528.6514282226562,
+    216.25987243652344,
+    547.5114135742188,
+    228.26988220214844
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    65.93599700927734,
+    117.7328109741211,
+    84.2239990234375
+   ]
+  ],
+  "en": "Spell Effects",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    82.91300201416016,
+    578.7286376953125,
+    96.89399719238281
+   ],
+   [
+    36.0,
+    95.91300201416016,
+    578.6439208984375,
+    109.89399719238281
+   ],
+   [
+    36.0,
+    109.11100006103516,
+    99.18400573730469,
+    122.3219985961914
+   ]
+  ],
+  "en": "The following pages lists available spell effects. An {Effect} is the rules content of a spell. Most spell effects have a cost determined by a static multiplier times the chosen spell level (SL). **Many also have attributes associated with them: these are imparted to the final spell.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    135.11099243164062,
+    578.5007934570312,
+    148.32200622558594
+   ],
+   [
+    36.0,
+    148.11099243164062,
+    135.17601013183594,
+    161.32200622558594
+   ]
+  ],
+  "en": "**Unless otherwise specified, spell effects do not stack with themselves (multiple fortify spells do not stack on top of one another, for example).**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    173.91299438476562,
+    578.2139892578125,
+    187.8939971923828
+   ],
+   [
+    36.0,
+    186.91299438476562,
+    245.0747528076172,
+    200.8939971923828
+   ]
+  ],
+  "en": "If the character is casting a multi-part spell, then resolve each part of the spell simultaneously (meaning that none of the parts benefit from the effects of any of the other parts).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    254.7626953125,
+    200.11099243164062,
+    357.2376403808594,
+    213.32200622558594
+   ]
+  ],
+  "en": "**Alteration Spell Effects**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    243.6841278076172,
+    111.29811096191406,
+    256.3941345214844
+   ]
+  ],
+  "en": "Elemental Armor",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    130.8105926513672,
+    243.6841278076172,
+    370.46063232421875,
+    256.3941345214844
+   ]
+  ],
+  "en": "Affected target gains SL AR of the chosen [type] for 1 minute.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    276.9339904785156,
+    96.55811309814453,
+    289.6440124511719
+   ]
+  ],
+  "en": "Magic Armor",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    130.8105926513672,
+    276.9339904785156,
+    316.6306457519531,
+    289.6440124511719
+   ]
+  ],
+  "en": "Affected target gains SL magic AR for 1 minute.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    304.1839904785156,
+    69.98809814453125,
+    316.8940124511719
+   ]
+  ],
+  "en": "Armor",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    130.8105926513672,
+    304.1839904785156,
+    293.6906433105469,
+    316.8940124511719
+   ]
+  ],
+  "en": "Affected target gains SL AR for 1 minute.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    130.8105926513672,
+    325.43389892578125,
+    375.5687255859375,
+    338.1439208984375
+   ],
+   [
+    130.8105926513672,
+    337.51690673828125,
+    364.916748046875,
+    351.4979248046875
+   ]
+  ],
+  "en": "Affected target must make a Strength test with a 30 - (10 x SL) modifier or raise its Encumbrance level by one for 1 round.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    344.93389892578125,
+    72.91809844970703,
+    357.6439208984375
+   ]
+  ],
+  "en": "Burden",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    130.8105926513672,
+    350.51690673828125,
+    377.5955505371094,
+    364.4979248046875
+   ],
+   [
+    130.8105926513672,
+    363.51690673828125,
+    206.48947143554688,
+    377.4979248046875
+   ],
+   [
+    130.8105926513672,
+    379.68377685546875,
+    379.0075988769531,
+    392.393798828125
+   ],
+   [
+    130.8105926513672,
+    391.68377685546875,
+    360.9786682128906,
+    404.393798828125
+   ],
+   [
+    130.8105926513672,
+    403.68377685546875,
+    371.567626953125,
+    416.393798828125
+   ]
+  ],
+  "en": "This spell effect can stack and each instance of this spell is upkept separately. Affected target lowers its Encumbrance level by one for 1 round and treats its armor as being one weight class lighter (target counts as being trained to wear this type of armor even if they",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    410.68377685546875,
+    72.90809631347656,
+    423.393798828125
+   ]
+  ],
+  "en": "Feather",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    130.8105926513672,
+    416.68377685546875,
+    224.9506072998047,
+    429.393798828125
+   ]
+  ],
+  "en": "normally would not be).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    130.8105926513672,
+    441.68377685546875,
+    327.1275329589844,
+    454.2337951660156
+   ],
+   [
+    130.8105926513672,
+    456.9336853027344,
+    365.5072021484375,
+    469.6437072753906
+   ],
+   [
+    130.8105926513672,
+    468.9336853027344,
+    369.53759765625,
+    481.6437072753906
+   ],
+   [
+    130.8105926513672,
+    480.9336853027344,
+    376.4576416015625,
+    493.6437072753906
+   ],
+   [
+    130.8105926513672,
+    492.9336853027344,
+    196.80963134765625,
+    505.6437072753906
+   ]
+  ],
+  "en": "*Note: This effect always counts as being Spell Level 3.* Affected target gains a magical barrier with SL HP that envelopes them and protects against physical damage for 1 round. Any damage the target takes from this damage type reduces the barrier’s HP first.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    516.9337158203125,
+    68.39810180664062,
+    529.6436767578125
+   ]
+  ],
+  "en": "Shield",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    130.8105926513672,
+    516.9337158203125,
+    363.6196594238281,
+    529.6436767578125
+   ],
+   [
+    130.8105926513672,
+    528.9337158203125,
+    376.8077087402344,
+    541.6436767578125
+   ],
+   [
+    130.8105926513672,
+    540.9337158203125,
+    375.090576171875,
+    553.6436767578125
+   ],
+   [
+    130.8105926513672,
+    552.9337158203125,
+    382.357666015625,
+    565.6436767578125
+   ],
+   [
+    130.8105926513672,
+    564.9337158203125,
+    382.67059326171875,
+    577.6436767578125
+   ],
+   [
+    130.8105926513672,
+    576.9337158203125,
+    376.5696716308594,
+    589.6436767578125
+   ],
+   [
+    130.8105926513672,
+    592.1836547851562,
+    365.5072021484375,
+    604.8936157226562
+   ],
+   [
+    130.8105926513672,
+    604.1836547851562,
+    368.0776062011719,
+    616.8936157226562
+   ],
+   [
+    130.8105926513672,
+    616.1836547851562,
+    376.4576416015625,
+    628.8936157226562
+   ],
+   [
+    130.8105926513672,
+    628.1836547851562,
+    196.80963134765625,
+    640.8936157226562
+   ]
+  ],
+  "en": "This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again. Affected target gains a magical barrier with SL HP that envelopes them and protects against magical damage for 1 round. Any damage the target takes from this damage type reduces the barrier’s HP first.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    44.388099670410156,
+    652.1836547851562,
+    94.96810913085938,
+    664.8936157226562
+   ]
+  ],
+  "en": "Magic Shield",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    130.8105926513672,
+    652.1836547851562,
+    363.6196594238281,
+    664.8936157226562
+   ],
+   [
+    130.8105926513672,
+    664.18359375,
+    376.8077087402344,
+    676.8935546875
+   ],
+   [
+    130.8105926513672,
+    676.18359375,
+    375.090576171875,
+    688.8935546875
+   ],
+   [
+    130.8105926513672,
+    688.18359375,
+    382.357666015625,
+    700.8935546875
+   ],
+   [
+    130.8105926513672,
+    700.18359375,
+    382.67059326171875,
+    712.8935546875
+   ],
+   [
+    130.8105926513672,
+    712.18359375,
+    376.5696716308594,
+    724.8935546875
+   ]
+  ],
+  "en": "This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    388.84759521484375,
+    231.6841278076172,
+    496.296630859375,
+    244.3941192626953
+   ],
+   [
+    388.84759521484375,
+    243.6841278076172,
+    496.3765563964844,
+    256.3941345214844
+   ]
+  ],
+  "en": "[Fire, Frost, Shock, Poison], Upkeep, Potion, Reinforce,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    243.6841278076172,
+    550.4513549804688,
+    256.3941345214844
+   ]
+  ],
+  "en": "4 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    388.84759521484375,
+    255.6841278076172,
+    416.01763916015625,
+    268.3941345214844
+   ],
+   [
+    388.84759521484375,
+    270.9339904785156,
+    496.3765563964844,
+    283.6440124511719
+   ]
+  ],
+  "en": "Instant Upkeep, Potion, Reinforce,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    276.9339904785156,
+    550.4513549804688,
+    289.6440124511719
+   ]
+  ],
+  "en": "6 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 29
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    388.84759521484375,
+    282.9339904785156,
+    416.01763916015625,
+    295.6440124511719
+   ],
+   [
+    388.84759521484375,
+    298.1839904785156,
+    496.3765563964844,
+    310.8940124511719
+   ]
+  ],
+  "en": "Instant Upkeep, Potion, Reinforce,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 30
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    304.1839904785156,
+    550.4513549804688,
+    316.8940124511719
+   ]
+  ],
+  "en": "5 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 31
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    310.1839904785156,
+    416.01763916015625,
+    322.8940124511719
+   ]
+  ],
+  "en": "Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 32
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    344.93389892578125,
+    445.6165771484375,
+    357.6439208984375
+   ]
+  ],
+  "en": "Upkeep, Toxin",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 33
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    344.93389892578125,
+    550.4513549804688,
+    357.6439208984375
+   ]
+  ],
+  "en": "3 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 34
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    410.68377685546875,
+    481.45660400390625,
+    423.393798828125
+   ]
+  ],
+  "en": "Upkeep, Potion, Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 35
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    510.9336853027344,
+    496.3765563964844,
+    523.6436767578125
+   ]
+  ],
+  "en": "Reinforce, Upkeep, Potion,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 36
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    516.9337158203125,
+    550.4513549804688,
+    529.6436767578125
+   ]
+  ],
+  "en": "2 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 37
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    522.9337158203125,
+    416.01763916015625,
+    535.6436767578125
+   ]
+  ],
+  "en": "Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 38
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    646.1836547851562,
+    496.3765563964844,
+    658.8936157226562
+   ]
+  ],
+  "en": "Reinforce, Upkeep, Potion,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 39
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    525.7113037109375,
+    652.1836547851562,
+    550.4513549804688,
+    664.8936157226562
+   ]
+  ],
+  "en": "2 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 40
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    388.84759521484375,
+    658.18359375,
+    416.01763916015625,
+    670.8935546875
+   ]
+  ],
+  "en": "Instant",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 41
+ }
+]

@@ -1,0 +1,92 @@
+@@ 1 par
+**Healing Untreated Wounds** Characters cannot regenerate HP naturally while they have untreated wounds. **In addition to restoring HP, magical healing done while the character is wounded temporarily removes the passive effects and forestalls unconsciousness for a number of rounds equal to the amount healed. If a charac ter ever heals to full HP while they have an untreated wound, they become maimed as the wound has healed improperly.**
+
+@@ 2 par
+**Treating Wounds** A wound can be treated by a successful Profession [Medicine] test, which takes approximately an hour. Once a character’s wound(s) have been treated, they can begin to heal naturally again. Treating a wound related to the Crippled Condition can only be done once per long rest. If this test results in a dramatic failure, the limb immediately becomes Maimed. **Curing Wounds** Once a wound has been treated it can be properly healed. After treatment if a character regenerates HP (by magical or natural means) equal to or in excess of the damage that caused the wound, then the wound and all of its effects are removed. The one exception is that characters cannot heal lost limbs in this fashion.
+
+@@ 3 titulo
+Conditions
+
+@@ 4 par
+Conditions are things that externally affect the character and their capabilities instead of features of the character’s nature.
+
+@@ 5 titulo
+Bleeding (X)
+
+@@ 6 par
+Reduce Wound Threshold by 1. At the end of the character’s next Turn, they take X damage (bypass AR/resistance); then X is reduced by 1. If the character regains HP from any source, subtract the total HP regained (including HP that would go beyond the character’s maximum HP) from X.
+
+@@ 7 par
+Bleeding can also be reduced by making a Profession [Medicine] +0 skill test and using a Healer’s Kit. Reduce X by the DoS of the test. The Healer’s Kit is not consumed in the process.
+
+@@ 8 par
+If X ever becomes 0, the Bleeding condition is removed.
+
+@@ 9 par
+If the Bleeding(X) condition would be inflicted on a character that already has a Bleeding condition, the value of each is added together and replaces the current Bleeding condition.
+
+@@ 10 par
+**Optional Rule Note: Alternate Wounds** If your group is using the optional rule for wounds, replace the text “Reduce Wound Threshold by 1.” with “Characters take a -10 penalty to Shock Tests.”.
+
+@@ 11 titulo
+Blinded
+
+@@ 12 par
+The character loses all vision and suffers the following penalties:
+
+@@ 13 item
+Cannot see anything.
+
+@@ 14 item
+Suffers a -30 to tests benefitting from sight.
+
+@@ 15 item
+Automatically fail any tests that rely solely on sight.
+
+@@ 16 titulo
+Burning (X)
+
+@@ 17 par
+The target is engulfed in flames, with the intensity of the fire determined by a number X.
+
+@@ 18 item
+**Start of Turn:** At the end of each of their turns, a burning character suffers a single hit of X fire damage to the appropriate hit location (body is the default). Then increase X by 1.
+
+@@ 19 item
+**Stacking Burning:** If a second instance of burning is inflicted on a character, simply combine the two X values. **Taking Action:** A burning character must pass a Willpower test with a -20 penalty at the beginning of a Turn in order to attempt any action other than putting out the fire.
+
+@@ 20 item
+**Putting It Out:** A burning character can attempt to extinguish the flames on their Turn by spending an Action Point and making an Strengrh or Agility test with a +20 bonus and a -10 penalty for every point of the X value beyond 1. The burning character becomes prone and, if the test succeeds, loses the burning condition.
+
+@@ 21 titulo
+Chameleon (X)
+
+@@ 22 par
+A character with this condition blends into their environment. Sight based tests to detect this character are made with a -X penalty. Only apply the highest value version of this condition if a character would receive it more than once.
+
+@@ 23 titulo
+Crippled Body Part
+
+@@ 24 par
+A piece of the character’s body has been rendered temporarily useless. Multiple instances of this condition can affect a character at once as long as each affects a different hit location and/or the body parts associated with that hit location. Any body part that has been crippled suffers all the same penalties as if it had been lost. Use Lost Eye or Lost Ear if the head location has been crippled and the Organ Damage condition if the body location has been crippled.
+
+@@ 25 titulo
+Dazed
+
+@@ 26 par
+The character gains one less Action Point at the beginning of each round, to a minimum of one.
+
+@@ 27 titulo
+Deafened
+
+@@ 28 par
+The character loses all hearing and suffers the following penalties:
+
+@@ 29 item
+Cannot hear anything.
+
+@@ 30 item
+Suffers a -30 to tests benefitting from hearing.
+
+@@ 31 item
+Automatically fail any tests that rely solely on hearing.

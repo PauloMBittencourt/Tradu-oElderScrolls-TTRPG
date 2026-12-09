@@ -1,0 +1,32 @@
+@@ 1 par
+Within this chapter lies the path to incredible power and legendary prowess, where characters transcend the peak of their natural abilities. These Elite Advances are not simply steps in a character’s journey; they are leaps into realms of almost mythic capabilities.
+
+@@ 2 par
+It is important to note that Elite Advances are not intended for character creation except for in high XP starts. They represent a level of power and knowledge that is typically beyond the reach of novice or even intermediate adventurers. These advanced paths are optional and are best introduced with great consideration. Game Masters and players should work together to choose -- or create -- the right elite advance for their character, ensuring that it aligns well with the character’s development, the narrative, and the overall balance of the campaign.
+
+@@ 3 par
+Some Game Masters may prefer to simply provide the player open access to purchase of the chosen Elite Advance and its abilities -- however, others might find it more rewarding to introduce them naturally during play. GMs should consider weaving these opportunities into their story, allowing characters to discover and pursue them through their in-game actions and choices. This approach not only enhances the immersion but also maintains the organic flow of the story.
+
+@@ 4 par
+Elite Advances are significant milestones in a character’s journey. Whether it’s uncovering ancient secrets, undergoing rigorous training, or being chosen by the gods, the path to these powers are often as memorable as the abilities themselves.
+
+@@ 5 titulo
+White-Gold Artificer
+
+@@ 6 par
+The character is privy to the ancient lores and starlight-forges of the Ayleidoon. **250 XP if an Ayleid, 500 XP if not an Ayleid.** The character is able to learn new Ayleid crafting talents, and when they use a Welkynd Stone to replenish Magicka, can test Willpower to only drain the Stone instead of destroy it. When using a Welkynd or Varla Stone, the character can test Enchanting at +0. If successful, the Welkynd or Varla Stone is not consumed by the character, only drained of its power.
+
+@@ 7 titulo
+Talents
+
+@@ 8 titulo
+Patterns of the Ayleids
+
+@@ 9 par
+**Adept (Intelligence) Requires Adept Profession [Smithing], Adept Lore, White- Gold Artificer** The character has learned the secrets of forging the weapons and armour used by the ancient Ayleids, which are blessed by starlight. The character can create Welkynd Moonstone and Varla Malachite Armour and Weapons.
+
+@@ 10 titulo
+Ancient Secrets
+
+@@ 11 par
+**Master (Intelligence) Requires Patterns of the Ayleids** The character has unlocked the secrets of starlight and, with the right materials and timing, can restore power to and create Welkynd and Varla stones. The character learns the Siphon Starlight and Create Ayleid Stone rituals.

@@ -1,0 +1,628 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    67.84519958496094,
+    56.25988006591797,
+    91.27519989013672,
+    68.2698745727539
+   ]
+  ],
+  "en": "**Effect**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    265.22021484375,
+    56.25988006591797,
+    287.740234375,
+    68.2698745727539
+   ]
+  ],
+  "en": "**Rules**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    456.87030029296875,
+    56.25988006591797,
+    497.8503112792969,
+    68.2698745727539
+   ]
+  ],
+  "en": "**Attributes**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    541.0100708007812,
+    56.25988006591797,
+    559.8700561523438,
+    68.2698745727539
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.12000274658203,
+    71.32981872558594,
+    396.4081115722656,
+    84.0398178100586
+   ]
+  ],
+  "en": "The caster picks a target with the Summoned trait that must make an",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    40.0,
+    83.32981872558594,
+    101.00999450683594,
+    96.0398178100586
+   ]
+  ],
+  "en": "Sunder Binding",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    83.32981872558594,
+    428.2391357421875,
+    96.0398178100586
+   ],
+   [
+    127.12000274658203,
+    95.32981872558594,
+    396.6470947265625,
+    108.0398178100586
+   ],
+   [
+    127.12000274658203,
+    110.57981872558594,
+    417.16607666015625,
+    123.2898178100586
+   ],
+   [
+    127.12000274658203,
+    122.57981872558594,
+    404.9460144042969,
+    135.28981018066406
+   ],
+   [
+    127.12000274658203,
+    134.57981872558594,
+    418.2270202636719,
+    147.28981018066406
+   ],
+   [
+    127.12000274658203,
+    146.57981872558594,
+    418.9481201171875,
+    159.28981018066406
+   ],
+   [
+    127.12000274658203,
+    158.57981872558594,
+    412.5480651855469,
+    171.28981018066406
+   ],
+   [
+    127.12000274658203,
+    170.57981872558594,
+    421.87603759765625,
+    183.28981018066406
+   ],
+   [
+    127.12000274658203,
+    182.57981872558594,
+    414.986083984375,
+    195.28981018066406
+   ],
+   [
+    127.12000274658203,
+    194.57981872558594,
+    413.0061340332031,
+    207.28981018066406
+   ],
+   [
+    127.12000274658203,
+    206.57981872558594,
+    417.0400085449219,
+    219.28981018066406
+   ],
+   [
+    127.12000274658203,
+    218.57981872558594,
+    415.3670349121094,
+    231.28981018066406
+   ]
+  ],
+  "en": "opposed Willpower test vs the caster with a 30 - (10 x SL) modifier or be sent back to the place from whence it came. This is also a Mysticism effect. Summons a construct with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Construct must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Construct gains the Bound trait and persists for 1 round, If the Construct wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Construct can test Willpower at the end of each round to maintain itself in Mundus. Keeping the Construct in line imposes [Spell Str] Mindlock on the caster. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    40.0,
+    230.57981872558594,
+    117.07901000976562,
+    243.28981018066406
+   ]
+  ],
+  "en": "Summon Construct",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.12000274658203,
+    230.57981872558594,
+    282.3190612792969,
+    243.28981018066406
+   ]
+  ],
+  "en": "trait and returns to their plane of origin.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    254.57981872558594,
+    414.1661376953125,
+    267.2898254394531
+   ],
+   [
+    127.12000274658203,
+    266.5798034667969,
+    410.86676025390625,
+    279.2898254394531
+   ],
+   [
+    127.12000274658203,
+    278.57977294921875,
+    303.71905517578125,
+    291.289794921875
+   ]
+  ],
+  "en": "Roll initiative for the Construct when it’s summoned, as it acts on its own Turn. If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    302.57977294921875,
+    422.72601318359375,
+    315.289794921875
+   ],
+   [
+    127.12000274658203,
+    314.57977294921875,
+    229.22903442382812,
+    327.289794921875
+   ]
+  ],
+  "en": "For each time the spell is bought, pick one spell profile from the table below and mark it on your sheet.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    338.57977294921875,
+    409.3980407714844,
+    351.289794921875
+   ],
+   [
+    127.12000274658203,
+    350.57977294921875,
+    273.7080383300781,
+    363.289794921875
+   ],
+   [
+    127.12000274658203,
+    365.8296813964844,
+    409.3560791015625,
+    378.5397033691406
+   ],
+   [
+    127.12000274658203,
+    377.8296813964844,
+    415.9670104980469,
+    390.5397033691406
+   ],
+   [
+    127.12000274658203,
+    389.8296813964844,
+    396.43701171875,
+    402.5397033691406
+   ],
+   [
+    127.12000274658203,
+    401.8296813964844,
+    415.6791076660156,
+    414.5397033691406
+   ],
+   [
+    127.12000274658203,
+    413.8296813964844,
+    417.6580505371094,
+    426.5397033691406
+   ],
+   [
+    127.12000274658203,
+    425.8296813964844,
+    419.34600830078125,
+    438.5397033691406
+   ],
+   [
+    127.12000274658203,
+    437.8296813964844,
+    417.97607421875,
+    450.5397033691406
+   ],
+   [
+    127.12000274658203,
+    449.9126892089844,
+    411.126708984375,
+    463.8937072753906
+   ],
+   [
+    127.12000274658203,
+    462.8296813964844,
+    419.69000244140625,
+    475.5397033691406
+   ],
+   [
+    127.12000274658203,
+    474.8296813964844,
+    405.0670166015625,
+    487.5397033691406
+   ]
+  ],
+  "en": "Note: Spell Strength depends on the construct summoned, which can be found in its profile on the page below. Summons a Daedra with the Summoned trait, which appears within five meters of the caster. Immediately after being summoned, the Daedra must make a Willpower test against the DoS of the Conjuration test. If the Conjurer wins the test, the Daedra gains the Bound trait and persists for 1 round, If the Daedra wins the Opposed test, it is not Bound and can act as it pleases, typically murdering its summoner. The unbound Daedra can test Willpower at the end of each round to maintain itself in Mundus. Keeping the Daedra in line imposes [Spell Str] Mindlock on the caster. If the spell ends because the caster chooses not to upkeep this spell and the summoned creature has the Bound trait, the creature loses the Summoned trait and",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    40.0,
+    486.3296813964844,
+    106.31001281738281,
+    499.0397033691406
+   ]
+  ],
+  "en": "Summon Daedra",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.12000274658203,
+    486.8296813964844,
+    246.8700714111328,
+    499.5397033691406
+   ]
+  ],
+  "en": "returns to their plane of origin.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    510.8296813964844,
+    426.9361572265625,
+    523.5396728515625
+   ],
+   [
+    127.12000274658203,
+    522.8297119140625,
+    419.8160400390625,
+    535.5396728515625
+   ],
+   [
+    127.12000274658203,
+    534.8297119140625,
+    270.779052734375,
+    547.5396728515625
+   ]
+  ],
+  "en": "Roll initiative for the Daedra when it’s summoned, as it acts on its own Turn. If this spell is restrained, the summoned creature’s Maximum AP is reduced by 1 while they have the Bound trait.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    558.8297119140625,
+    422.72601318359375,
+    571.5396728515625
+   ],
+   [
+    127.12000274658203,
+    570.8297119140625,
+    229.22903442382812,
+    583.5396728515625
+   ]
+  ],
+  "en": "For each time the spell is bought, pick one spell profile from the table below and mark it on your sheet.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    127.12000274658203,
+    594.8297119140625,
+    409.3980407714844,
+    607.5396728515625
+   ],
+   [
+    127.12000274658203,
+    606.8297119140625,
+    273.7080383300781,
+    619.5396728515625
+   ]
+  ],
+  "en": "Note: Spell Strength depends on the construct summoned, which can be found in its profile on the page below.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    538.0701293945312,
+    83.32981872558594,
+    562.8101806640625,
+    96.0398178100586
+   ]
+  ],
+  "en": "1 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    218.57981872558594,
+    468.7200012207031,
+    231.28981018066406
+   ]
+  ],
+  "en": "Upkeep,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    224.57981872558594,
+    571.530029296875,
+    237.28981018066406
+   ]
+  ],
+  "en": "See Profile",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 20
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    230.57981872558594,
+    496.2190246582031,
+    243.28981018066406
+   ]
+  ],
+  "en": "Mindlock(Spell",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    236.57981872558594,
+    549.8499755859375,
+    249.28981018066406
+   ]
+  ],
+  "en": "Table",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    242.57981872558594,
+    469.8700256347656,
+    255.28981018066406
+   ]
+  ],
+  "en": "Strength)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    474.3296813964844,
+    468.7200012207031,
+    487.0397033691406
+   ]
+  ],
+  "en": "Upkeep,",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 24
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    480.3296813964844,
+    571.530029296875,
+    493.0397033691406
+   ]
+  ],
+  "en": "See Profile",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    486.3296813964844,
+    496.2190246582031,
+    499.0397033691406
+   ]
+  ],
+  "en": "Mindlock(Spell",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    528.8800048828125,
+    492.3296813964844,
+    549.8499755859375,
+    505.0397033691406
+   ]
+  ],
+  "en": "Table",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    433.8399963378906,
+    498.3296813964844,
+    469.8700256347656,
+    511.0397033691406
+   ]
+  ],
+  "en": "Strength)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 28
+ }
+]

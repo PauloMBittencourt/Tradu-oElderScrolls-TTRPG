@@ -1,0 +1,128 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Soul Types**
+
+@@ 3 celula
+**Max. Soul Energy**
+
+@@ 4 celula
+**Price**
+
+@@ 5 celula
+Petty
+
+@@ 6 celula
+White
+
+@@ 7 celula
+Lesser
+
+@@ 8 celula
+White
+
+@@ 9 celula
+Common
+
+@@ 10 celula
+White
+
+@@ 11 celula
+Greater
+
+@@ 12 celula
+White
+
+@@ 13 celula
+Grand
+
+@@ 14 celula
+White
+
+@@ 15 celula
+Black
+
+@@ 16 celula
+Any
+
+@@ 17 celula
+**Spell Level**
+
+@@ 18 celula
+**Rough Cost**
+
+@@ 19 celula
+**Spell Level**
+
+@@ 20 celula
+**Cost**
+
+@@ 21 celula
+**Spell Level**
+
+@@ 22 celula
+**Cost**
+
+@@ 23 titulo
+Arcane Items
+
+@@ 24 par
+Tamriel is a land of innumerable magical wonders, many of which find their way into the markets and guild halls of average Tamrielic cities. This section contains prices for those items.
+
+@@ 25 titulo
+Soul Gems
+
+@@ 26 par
+Soul gems are gems that can be used to capture the souls of men and beasts. There are a number of different soul gems, each of which has its own maximum soul energy and can only hold certain types of souls. Black souls are the souls of men, mer, and the beast races. All other creatures have white souls. Soul gems have an ENC of 0.
+
+@@ 27 centro
+**Types of Soul Gems**
+
+@@ 28 par
+Characters can also purchase soul gems that are completely, or only partially, full. The price of filled soul gems can be determined with the following formula:
+
+@@ 29 centro
+**Filled Soul Gem Price:**
+
+@@ 30 centro
+Gem Price + (Gem Price * [% full, as decimal])
+
+@@ 31 titulo
+Enchanted Items
+
+@@ 32 par
+Finding an enchanted item for sale can be difficult, and when they are for sale they are often extraordinarily expensive due to how rare skilled enchanters are. Only mages regularly traffic in these items, and they know their true value. The price of the item should incorporate the price of the base item and the strength of the enchantment. The GM should feel free to select from the prices below based on what they feel is appropriate, **but note that these prices are just estimates and are not as accurate as pricing the items using the rules in the next section.**
+
+@@ 33 centro
+**Enchanted Items**
+
+@@ 34 titulo
+Enchantment Services
+
+@@ 35 par
+Enchanted items can be extremely powerful and extremely expensive. Characters can hire enchanters to create items with enchantments of all types. Their cost is determined by the following formula:
+
+@@ 36 centro
+**Enchanted Item Price:** Soul Gem + Item + Fee
+
+@@ 37 par
+The formula above assumes the character is paying for the soul gem, the base item, and the enchanting service. If the character is providing either the soul gem, the base item, or both, then ignore that portion of the cost. The fee the enchanter charges should be based on the total spell level of the enchantment. The table below provides a guideline for the GM’s use:
+
+@@ 38 centro
+**Enchanter Fee**
+
+@@ 39 par
+All of these prices assume a Binding Strength of 3 for the purposes of cast enchantments. Higher/lower binding strengths require more/less skilled enchanters, which increase/decrease the total price by 20% for each step (max 5).
+
+@@ 40 titulo
+Spell Scrolls
+
+@@ 41 par
+Spell scrolls are single use items that have had a particular spell bound to them through the use of enchanting. By reading the magical inscription on the scroll the character can invoke the stored magic without the difficulty of casting it themselves.
+
+@@ 42 centro
+**Spell Scroll**
+
+@@ 43 par
+All of these prices assume a Binding Strength of 3. Higher/lower binding strengths require more/less skilled enchanters, which increase/decrease the total price by 20% for each step (max 5).

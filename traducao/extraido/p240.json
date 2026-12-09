@@ -1,0 +1,232 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.220001220703125,
+    56.391998291015625,
+    212.1976318359375,
+    70.38400268554688
+   ]
+  ],
+  "en": "Encountering a Sliver of Umbra’Keth",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.74039840698242,
+    69.91300201416016,
+    299.0188293457031,
+    83.89399719238281
+   ],
+   [
+    36.277198791503906,
+    82.91300201416016,
+    299.81121826171875,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.4486083984375,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    299.3532409667969,
+    122.89399719238281
+   ],
+   [
+    36.24420166015625,
+    121.91300201416016,
+    299.09283447265625,
+    135.8939971923828
+   ],
+   [
+    36.222198486328125,
+    134.91299438476562,
+    299.845947265625,
+    148.8939971923828
+   ],
+   [
+    36.145198822021484,
+    147.91299438476562,
+    299.1957702636719,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    299.252197265625,
+    174.8939971923828
+   ],
+   [
+    35.925201416015625,
+    173.91299438476562,
+    85.50220489501953,
+    187.8939971923828
+   ]
+  ],
+  "en": "Umbra’Keth was an eldritch horror spawned into the Aurbis by the collective suffering caused by the War of Bend’r-mahk during the 3rd Era. It took the form of a tall, bipedal, tentacled creature with a trunk like a mammoth. Referring to itself as the Shadow of Conflict, it was ultimately defeated by a hero remembered as the Soul of Conflict by utilizing the legendary Star Teeth. It’s ultimate goals were unknown, but its influence cast a dark shadow over parts of Hammerfell, Skyrim, and High Rock.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.99020004272461,
+    199.91299438476562,
+    299.31219482421875,
+    213.8939971923828
+   ],
+   [
+    36.25630187988281,
+    212.91299438476562,
+    299.27734375,
+    226.8939971923828
+   ],
+   [
+    36.24420166015625,
+    225.91299438476562,
+    299.30328369140625,
+    239.8939971923828
+   ],
+   [
+    36.277198791503906,
+    238.91299438476562,
+    245.0670623779297,
+    252.8939971923828
+   ],
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.2244873046875,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    299.3894958496094,
+    278.8940124511719
+   ],
+   [
+    36.543399810791016,
+    277.9129943847656,
+    301.3564147949219,
+    291.8940124511719
+   ],
+   [
+    35.507198333740234,
+    290.9129943847656,
+    299.2433166503906,
+    304.8940124511719
+   ],
+   [
+    36.145198822021484,
+    303.9129943847656,
+    299.6619567871094,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.1683654785156,
+    330.8940124511719
+   ],
+   [
+    36.45539855957031,
+    329.9129943847656,
+    293.1370849609375,
+    343.8940124511719
+   ]
+  ],
+  "en": "When it was defeated, it was shattered into many “Slivers,” each possessing a fragment of Umbra’Keth’s vast power. These slivers now haunt the realms-between-realms, preying upon any shadow mages powerful enough to attract their attention. A Sliver of Umbra’Keth is one of the most powerful creatures this system provides for; only Dragons are more deadly. Caution should be taken by any GM looking to use these eldritch horrors. A Sliver of Umbra’Keth should only be encountered when a Shadow Mage suffers the appropriate Major Disharmony or as a final, greatest foe in a campaign as their powerful abilities can make short work of even the most powerful adventurers.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    337.5767517089844,
+    70.38400268554688
+   ]
+  ],
+  "en": "Loot",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    321.143310546875,
+    69.91300201416016,
+    570.0281982421875,
+    83.89399719238281
+   ],
+   [
+    333.24420166015625,
+    82.91300201416016,
+    570.7418212890625,
+    96.89399719238281
+   ],
+   [
+    333.24420166015625,
+    95.91300201416016,
+    574.5149536132812,
+    109.89399719238281
+   ],
+   [
+    333.4664001464844,
+    108.91300201416016,
+    574.100341796875,
+    122.89399719238281
+   ],
+   [
+    333.4554138183594,
+    121.91300201416016,
+    570.8554077148438,
+    135.8939971923828
+   ],
+   [
+    333.0076904296875,
+    134.91299438476562,
+    573.673583984375,
+    148.8939971923828
+   ],
+   [
+    333.0902099609375,
+    147.91299438476562,
+    556.939208984375,
+    161.8939971923828
+   ],
+   [
+    333.189208984375,
+    160.91299438476562,
+    373.5481872558594,
+    174.8939971923828
+   ]
+  ],
+  "en": "Upon defeat the Sliver of Umbra’Keth is banished back to the realm-between-realms from whence it came, leaving behind a viscous inky-black residue where it fell. On a +0 Alchemy test a character with a Vial can attempt to collect this residue and form it into a Skein of Conflict, which is a Legendary Mysticism and Illusion ingredient. On failure the Shadow Residue is contaminated and unusable.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ }
+]

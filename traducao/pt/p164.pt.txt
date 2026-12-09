@@ -1,0 +1,185 @@
+@@ 1 celula
+**Nome**
+
+@@ 2 celula
+**Efeito (NF = Nível do Feitiço)**
+
+@@ 3 celula
+**Custo**
+
+@@ 4 celula
+[Fogo, Gelo, Choque, Veneno]
+
+@@ 5 celula
+A arma causa NF de dano adicional de [Tipo].
+
+@@ 6 celula
+300 × NF
+
+@@ 7 celula
+Exaustão
+
+@@ 8 celula
+O alvo testa Resistência com (30 − [10 × NF]) ou perde 1 PVg.
+
+@@ 9 celula
+200 × NF
+
+@@ 10 celula
+Luz Solar
+
+@@ 11 celula
+A arma causa NF de dano de fogo adicional, que conta como luz solar.
+
+@@ 12 celula
+400 × NF
+
+@@ 13 celula
+Drenar Magicka
+
+@@ 14 celula
+A arma faz o alvo perder 4 × NF PM.
+
+@@ 15 celula
+200 × NF
+
+@@ 16 celula
+[Fogo, Gelo, Choque, Veneno]
+
+@@ 17 celula
+A arma dá ao alvo o Traço Fraqueza ([Tipo], NF) por Y rodadas.
+
+@@ 18 celula
+200 × NF × Y
+
+@@ 19 celula
+Fraqueza à Magia
+
+@@ 20 celula
+A arma dá ao alvo o Traço Fraqueza (Magia, NF) por Y rodadas.
+
+@@ 21 celula
+300 × NF × Y
+
+@@ 22 celula
+Paralisar
+
+@@ 23 celula
+O alvo testa Vontade com (30 − [10 × NF]) ou fica Paralisado por Y rodadas.
+
+@@ 24 celula
+300 × NF × Y
+
+@@ 25 celula
+Aprisionar Alma (NF 2)
+
+@@ 26 celula
+gema adequada à escolha de quem empunha (limitada pela capacidade da gema).
+
+@@ 27 celula
+Absorver Vida
+
+@@ 28 celula
+Quem empunha recupera NF PV, até o dano causado pelo golpe após reduções.
+
+@@ 29 celula
+375 × NF
+
+@@ 30 celula
+Absorver Magicka
+
+@@ 31 celula
+A arma faz o alvo perder 4 × NF PM; quem empunha recupera o mesmo valor.
+
+@@ 32 celula
+300 × NF
+
+@@ 33 celula
+Dissipar
+
+@@ 34 celula
+Dissipa efeitos mágicos de NF ou menos. Encantamentos constantes voltam após 1d4 rodadas.
+
+@@ 35 celula
+300 × NF
+
+@@ 36 celula
+Desintegrar
+
+@@ 37 celula
+A arma aplica Danificada (NF) à armadura atingida ou à arma usada para aparar ou contra-atacar.
+
+@@ 38 celula
+500 × NF
+
+@@ 39 celula
+Expulsar Mortos-Vivos
+
+@@ 40 celula
+Alvo Morto-Vivo testa Vontade com (30 − [10 × NF]) ou foge por Y rodadas.
+
+@@ 41 celula
+150 × NF × Y
+
+@@ 42 celula
+Silêncio
+
+@@ 43 celula
+O alvo testa Vontade com (30 − [10 × NF]) ou fica Silenciado por Y rodadas.
+
+@@ 44 celula
+200 × NF × Y
+
+@@ 45 titulo
+Encantamentos de Golpe
+
+@@ 46 par
+Esta seção explica como criar e usar encantamentos de golpe.
+
+@@ 47 par
+**O básico:** Aprimoramentos de armas que produzem efeitos ofensivos em combate. **Seus efeitos se aplicam a cada acerto bem-sucedido da arma.** Não precisam de recarga nem têm reserva de energia da alma. Munição assim encantada funciona apenas uma vez.
+
+@@ 48 par
+**Aprendendo efeitos:** Esses encantamentos usam os efeitos próprios da tabela abaixo.
+
+@@ 49 titulo
+Etapa 1: Escolher o Item
+
+@@ 50 par
+Escolha uma arma corpo a corpo ou à distância. Algumas têm NE baixo demais para efeitos poderosos. Munição pode ser encantada em lotes de 25 disparos (use o NE de um disparo). Itens sem nível indicado têm NE 10.
+
+@@ 51 titulo
+Etapa 2: Escolher a Gema da Alma
+
+@@ 52 par
+Escolha uma gema com energia da alma. Ao criar o encantamento, ela é destruída e a energia excedente se perde.
+
+@@ 53 centro
+**Encantamentos de golpe**
+
+@@ 54 par
+Fraqueza Elemental
+
+@@ 55 centro
+Se o alvo atingido morrer em até 1 minuto, sua alma fica presa numa
+
+@@ 56 titulo
+Etapa 3: Escolher o Efeito
+
+@@ 57 par
+Escolha um efeito da tabela Encantamentos de Golpe ao fim desta seção; escolha no máximo um, a menos que o personagem tenha o talento Encantador Múltiplo (página 77). Defina o nível do feitiço. O custo total dos efeitos não pode superar a energia da alma na gema nem o NE do item.
+
+@@ 58 titulo
+Etapa 4: Criar o Encantamento
+
+@@ 59 par
+O ritual leva cerca de 8 horas e consome aproximadamente 100 drakes em materiais. Faça um teste de Encantamento com −10 por nível em que a soma dos níveis dos efeitos superar seu grau na perícia, se aplicável. Se falhar, o efeito não é encantado.
+
+@@ 60 titulo
+Etapa 5: Finalizar o Encantamento
+
+@@ 61 par
+Independentemente do resultado, a gema é destruída e sua energia se perde. Se passar no teste, o item encantado é criado. Anote os detalhes para consulta.
+
+@@ 62 par
+**Regra opcional — Cargas dos Encantamentos de Golpe:** Para funcionarem como encantamentos de conjuração, divida o custo final por dez e use as regras de Energia da Alma e Níveis de Encantamento (página 165).

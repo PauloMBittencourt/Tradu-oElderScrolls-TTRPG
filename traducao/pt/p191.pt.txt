@@ -1,0 +1,68 @@
+@@ 1 titulo
+Pedras Welkynd Sombrias
+
+@@ 2 par
+Pequenos cristais de luz negra, inversos de seus parentes azuis, imbuídos de poder arcano e suspensos por magia como sentinelas simples.
+
+@@ 3 par
+Para ativar uma pedra inerte, faça teste de Misticismo com −20 como Ação Secundária Conjurar Magia. Ela flutua cerca de 1 m acima do chão e pode ser empurrada ou carregada. Indique alvos a atacar ou ignorar. Depois, imbua-a com um feitiço de Destruição de nível até 2; só pode conter um feitiço por vez.
+
+@@ 4 par
+Uma vez por rodada, a pedra lança esse feitiço como Projétil no alvo elegível mais próximo, com 1 GS automático. Para interrompê-la, passe em Misticismo com +20 como Ação Secundária Conjurar Magia, ou espere sua magicka acabar. Recarregue-a com sua magicka numa Ação e teste de Misticismo com +0, transferindo a quantidade desejada. Capacidade máxima: 100 Magicka.
+
+@@ 5 titulo
+Pedras Varla
+
+@@ 6 par
+Pedras Varla são cristais brancos e luminosos feitos de fragmentos encantados de vidro meteórico. São raros até em ruínas Ayleid, pois seu poder de recarregar itens mágicos levou muitos a procurá-los.
+
+@@ 7 par
+Use uma Ação Secundária Conjurar Magia e escolha um item encantado. A pedra se esgota e restaura até 1.000 de Energia da Alma do item; depois vira uma pitada de Pó de Pedra Varla.
+
+@@ 8 titulo
+Imbuindo Equipamento
+
+@@ 9 par
+Ao forjar itens de Pedra da Lua ou Malaquita, quem tem Padrões dos Ayleids pode imbuí-los com o poder de Pedras Ayleid: Welkynd para Pedra da Lua, Varla para Malaquita. Use uma pedra intacta ou dez pitadas do pó correspondente.
+
+@@ 10 par
+Fabrique normalmente, mas limite Profissão [Ferraria] por Saber ou Misticismo. Se o teste falhar apenas pela perícia limitadora, o item é criado como Pedra da Lua ou Malaquita comum. Se passar, recebe a qualidade adequada de arma ou armadura Welkynd ou Varla.
+
+@@ 11 titulo
+Rituais Ayleid
+
+@@ 12 par
+Criar Pedras Welkynd e Varla era segredo guardado pelos Ayleids. Após pesquisas minuciosas, poucos fora desse povo descobriram os rituais.
+
+@@ 13 titulo
+Criar Pedra Welkynd
+
+@@ 14 par
+Reúna cerca de 150 drakes em materiais e uma gema valiosa que não seja diamante. Faça um teste de Profissão [Ferraria] com −10 e depois um de Encantamento com −10. Se usar uma das gemas abaixo, a pedra ativada concede o efeito adicional indicado **até o próximo Descanso Longo**. Efeitos iguais não se acumulam.
+
+@@ 15 item
+**Ametista:** Recebe Resistência (Magia, 2).
+
+@@ 16 item
+**Esmeralda:** Aumenta o máximo de PVg em 1.
+
+@@ 17 item
+**Granada:** Aumenta o Limiar de Ferimento em 1.
+
+@@ 18 item
+**Rubi:** Aumenta o máximo de PV em 3.
+
+@@ 19 item
+**Safira:** Recebe Reserva de Poder (10). Se qualquer gema for Perfeita, ambos os testes de criação passam a −30, e o efeito da pedra dobra.
+
+@@ 20 titulo
+Criar Pedra Varla
+
+@@ 21 par
+Reúna cerca de 250 drakes em materiais e um diamante. Faça testes de Profissão [Ferraria] e Encantamento, ambos com +0. A pedra funciona normalmente. Se o diamante for Perfeito, os testes passam a −20 e a pedra pode recarregar completamente um item encantado três vezes antes de virar pó.
+
+@@ 22 titulo
+Sifonar Luz Estelar
+
+@@ 23 par
+Este ritual extrai energia das estrelas para recarregar Pedras Welkynd e Varla, novas ou esgotadas. Prepare uma área ao ar livre sob o céu noturno com materiais de cerca de 100 drakes e faça um teste de Saber com −20. Se passar, deixe a pedra no centro da área preparada, sem perturbação durante a noite. Pela manhã ela estará recarregada.

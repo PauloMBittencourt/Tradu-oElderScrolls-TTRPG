@@ -1,0 +1,80 @@
+@@ 1 celula
+**Spell Level**
+
+@@ 2 celula
+**Name**
+
+@@ 3 celula
+Novice
+
+@@ 4 celula
+Apprentice
+
+@@ 5 celula
+Journeyman
+
+@@ 6 celula
+Adept
+
+@@ 7 celula
+Expert
+
+@@ 8 celula
+Master
+
+@@ 9 celula
+Grandmaster
+
+@@ 10 titulo
+Spellcasting
+
+@@ 11 par
+Spellcasting is the act of drawing on one’s own magicka reserves in order to generate some sort of effect on the world. Spells can be used to create, change, destroy, or manipulate the world and the beings within it.
+
+@@ 12 titulo
+Spell Components
+
+@@ 13 par
+Casting spells requires a combination of physical components (typically precise hand motions), verbal components (incantations or words of power), and the mental component of channeling one’s magicka into the desired effect. Characters can combine all three of these components in order to produce a magical effect, which is known as casting a spell.
+
+@@ 14 titulo
+Spell Levels
+
+@@ 15 par
+Each spell’s {Spell Level} is used to determine how much magicka it costs for a character to cast (the specific cost will be listed with the spell). Higher level spells produce more powerful effects. **Each level of a spell is its own distinct spell and must be learned separately. Some spells have fewer than 7 levels.**
+
+@@ 16 centro
+**Spell Levels/Names**
+
+@@ 17 par
+**Learning a spell takes a number of days equal to the level of the spell and typically requires a character to study from a spell tome or learn from a teacher.**
+
+@@ 18 titulo
+Spell Schools
+
+@@ 19 par
+Each spell has one or more associated schools of magic. These reflect the type of effect the spell generates and also determine which skill(s) the character must use in order to cast it.
+
+@@ 20 titulo
+Spell Types
+
+@@ 21 par
+In addition to whatever school it is associated with, spells fall into one of two types: Conventional or Unconventional spells.
+
+@@ 22 par
+{Conventional Spells} are “tried and true” spells that fall clearly within a single school and produce only a single effect. They are spells that have been refined over generations by the mages of Tamriel: simple incantations and patterns that produce reliable effects. **In game terms conventional spells are premade spells; they exist as a set of easy premade options to choose from.**
+
+@@ 23 par
+{Unconventional Spells} are spells that produce more than a single effect, can be classified as belonging to more than one school, or are simply a unique variation on a standard effect. These spells are considered the realm of over-eager apprentices and learned masters: experimental magic that can bring great risks and great rewards. **In game terms unconventional spells are custom spells; they are how players can tinker with magic.**
+
+@@ 24 titulo
+Spell Attributes
+
+@@ 25 par
+Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The effects for these attributes are detailed in the Conventional Spells section later in this chapter.
+
+@@ 26 titulo
+Effect Durations
+
+@@ 27 par
+Effect durations are measured in rounds and end immediately after the initiative step on which they took effect. For example, if an Orc is stunned for 2 rounds on their Turn, they remain stunned until right after the end of their Turn 2 rounds later (assuming their Turn takes place at the same initiative “step” as it did originally).

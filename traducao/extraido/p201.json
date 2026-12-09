@@ -1,0 +1,484 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    56.391998291015625,
+    133.9645233154297,
+    70.38400268554688
+   ]
+  ],
+  "en": "The Ephemeral Feint",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    69.91300201416016,
+    297.28741455078125,
+    83.71800231933594
+   ],
+   [
+    36.19029998779297,
+    82.91300201416016,
+    287.7503662109375,
+    96.71800231933594
+   ],
+   [
+    35.68980026245117,
+    95.91300201416016,
+    147.65737915039062,
+    109.89399719238281
+   ],
+   [
+    36.024200439453125,
+    108.91300201416016,
+    221.64747619628906,
+    122.89399719238281
+   ],
+   [
+    36.15620040893555,
+    121.91300201416016,
+    94.59879302978516,
+    135.8939971923828
+   ],
+   [
+    36.068199157714844,
+    134.91299438476562,
+    295.44439697265625,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    199.14315795898438,
+    161.8939971923828
+   ],
+   [
+    36.1088981628418,
+    160.91299438476562,
+    299.5776062011719,
+    174.8939971923828
+   ],
+   [
+    36.543399810791016,
+    173.91299438476562,
+    301.56768798828125,
+    187.8939971923828
+   ],
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.753662109375,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.6815490722656,
+    213.8939971923828
+   ],
+   [
+    36.277198791503906,
+    212.91299438476562,
+    298.68914794921875,
+    226.8939971923828
+   ],
+   [
+    35.93619918823242,
+    225.91299438476562,
+    299.1991882324219,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.21453857421875,
+    252.8939971923828
+   ],
+   [
+    36.466400146484375,
+    251.91299438476562,
+    299.5079650878906,
+    265.8940124511719
+   ],
+   [
+    36.299198150634766,
+    264.9129943847656,
+    299.2420349121094,
+    278.8940124511719
+   ],
+   [
+    36.466400146484375,
+    277.9129943847656,
+    212.5301513671875,
+    291.8940124511719
+   ]
+  ],
+  "en": "*“Breathe in and then forget the breath; you cannot replace it until he is down, to fight as if dead: second principle of pneumansu.”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Apprentice) **Cost:** 200 XP **Difficulty:** +0, with a -10 imposed for each activation of this ability beyond the first per Long Rest. **Effect:** The character can activate this technique after being successfully attacked by a melee, ranged, or bolt form spell attack. This technique is activated as a Free AAction before the character declares a defensive reaction. The character then immediately makes a Shehai Shen She Ru test with the appropriate difficulty. If successful, the character reduces the DoS of the attacker’s attack roll by the DoS on the Shehai Shen She Ru test. If the attacker’s DoS are reduced to 0 or less, they count as having failed their attack. The character can then choose to declare a defensive reaction if they wish, as normal.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    34.78450012207031,
+    303.3919982910156,
+    151.21929931640625,
+    317.3840026855469
+   ]
+  ],
+  "en": "The Zero-Sum Interrupt",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    31.746299743652344,
+    316.9129943847656,
+    294.7848815917969,
+    330.7179870605469
+   ],
+   [
+    35.28390121459961,
+    329.9129943847656,
+    299.0968933105469,
+    343.7179870605469
+   ],
+   [
+    36.11220169067383,
+    342.9129943847656,
+    291.6597900390625,
+    356.7179870605469
+   ],
+   [
+    36.079200744628906,
+    355.9129943847656,
+    114.21109771728516,
+    369.7179870605469
+   ],
+   [
+    35.68980026245117,
+    368.9129943847656,
+    163.83724975585938,
+    382.8940124511719
+   ],
+   [
+    36.024200439453125,
+    381.9129943847656,
+    200.76950073242188,
+    395.8940124511719
+   ],
+   [
+    36.15620040893555,
+    394.9129943847656,
+    94.59879302978516,
+    408.8940124511719
+   ],
+   [
+    36.068199157714844,
+    407.9129943847656,
+    102.18318939208984,
+    421.8940124511719
+   ],
+   [
+    36.1088981628418,
+    420.9129943847656,
+    299.8009033203125,
+    434.8940124511719
+   ],
+   [
+    36.0077018737793,
+    433.9129943847656,
+    299.2596435546875,
+    447.8940124511719
+   ],
+   [
+    36.543399810791016,
+    446.9129943847656,
+    299.5203857421875,
+    460.8940124511719
+   ],
+   [
+    36.24420166015625,
+    459.9129943847656,
+    301.3948059082031,
+    473.8940124511719
+   ],
+   [
+    35.925201416015625,
+    472.9129943847656,
+    299.7152099609375,
+    486.8940124511719
+   ],
+   [
+    36.277198791503906,
+    485.9129943847656,
+    298.9700622558594,
+    499.8940124511719
+   ],
+   [
+    36.466400146484375,
+    498.9129943847656,
+    252.5635223388672,
+    512.8939819335938
+   ]
+  ],
+  "en": "*“... I would prefer to imagine that you could. It would mean that I would bleed prior to the cut itself, bypassing all healing; moreso, and this is what pleases me utmost... it would mean that I have indeed helped you.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Difficulty:** -20 **Effect:** Before the technique test, the character chooses a target within melee range. On success they may immediately make a standard melee attack against the target as a Free Action, using the results of their technique test in place of their attack test. For the purposes of resolving this attack, the target does not benefit from any Armour, Natural Toughness, or Resistances and the character’s weapon gains the Magic quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    56.391998291015625,
+    395.0245056152344,
+    70.38400268554688
+   ]
+  ],
+  "en": "The Havoc Canal",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    69.91300201416016,
+    567.3125610351562,
+    83.71800231933594
+   ],
+   [
+    314.9659118652344,
+    82.91300201416016,
+    570.7390747070312,
+    96.71800231933594
+   ],
+   [
+    315.1122131347656,
+    95.91300201416016,
+    385.9510803222656,
+    109.71800231933594
+   ],
+   [
+    314.6897888183594,
+    108.91300201416016,
+    426.6574401855469,
+    122.89399719238281
+   ],
+   [
+    315.0242004394531,
+    121.91300201416016,
+    506.41156005859375,
+    135.8939971923828
+   ],
+   [
+    315.15618896484375,
+    134.91299438476562,
+    373.5988464355469,
+    148.8939971923828
+   ],
+   [
+    315.0682067871094,
+    147.91299438476562,
+    381.1831970214844,
+    161.8939971923828
+   ],
+   [
+    315.10888671875,
+    160.91299438476562,
+    578.3435668945312,
+    174.8939971923828
+   ],
+   [
+    315.2771911621094,
+    173.91299438476562,
+    578.2550048828125,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    578.6050415039062,
+    200.8939971923828
+   ],
+   [
+    315.24420166015625,
+    199.91299438476562,
+    580.5587768554688,
+    213.8939971923828
+   ],
+   [
+    315.24420166015625,
+    212.91299438476562,
+    578.337890625,
+    226.8939971923828
+   ],
+   [
+    315.4664001464844,
+    225.91299438476562,
+    578.6415405273438,
+    239.8939971923828
+   ],
+   [
+    315.24420166015625,
+    238.91299438476562,
+    578.313232421875,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    578.29931640625,
+    265.8940124511719
+   ],
+   [
+    315.54339599609375,
+    264.9129943847656,
+    578.6499633789062,
+    278.8940124511719
+   ],
+   [
+    315.4664001464844,
+    277.9129943847656,
+    578.1685180664062,
+    291.8940124511719
+   ],
+   [
+    315.24420166015625,
+    290.9129943847656,
+    542.5936279296875,
+    304.8940124511719
+   ]
+  ],
+  "en": "*“Cyrus moved to Havoc Canal, and Vivec nodded. ‘Better. Your build favors that. But what if I’ve enchanted my skin to harden at each instance?”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** -20 **Effect:** This technique is activated as a Free Action before a melee attack. On the character’s next successful standard melee attack this Turn they can choose a hit location for the attack. If the attack test succeeds with more than five degrees of success, the character can immediately make another standard melee attack as a Free Action, which is automatically resolved against the chosen hit location. This second attack cannot be defended against but cannot gain advantages. These attacks are resolved simultaneously, so any advantages from the initial attack do not apply when resolving the bonus attack. This bonus attack does not count against the usual limit of attacks per round.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    313.78448486328125,
+    316.3919982910156,
+    419.6833190917969,
+    330.3840026855469
+   ]
+  ],
+  "en": "The Tempest Attrition",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    310.7463073730469,
+    329.9129943847656,
+    552.462646484375,
+    343.7179870605469
+   ],
+   [
+    313.731689453125,
+    342.9129943847656,
+    564.3623657226562,
+    356.7179870605469
+   ],
+   [
+    314.9912109375,
+    355.9129943847656,
+    557.2894897460938,
+    369.7179870605469
+   ],
+   [
+    315.1122131347656,
+    368.9129943847656,
+    352.4681701660156,
+    382.7179870605469
+   ],
+   [
+    314.6897888183594,
+    381.9129943847656,
+    429.2864074707031,
+    395.8940124511719
+   ],
+   [
+    315.0242004394531,
+    394.9129943847656,
+    506.41156005859375,
+    408.8940124511719
+   ],
+   [
+    315.15618896484375,
+    407.9129943847656,
+    373.5988464355469,
+    421.8940124511719
+   ],
+   [
+    315.10888671875,
+    420.9129943847656,
+    578.0940551757812,
+    434.8940124511719
+   ],
+   [
+    315.2771911621094,
+    433.9129943847656,
+    578.7952880859375,
+    447.8940124511719
+   ],
+   [
+    315.2221984863281,
+    446.9129943847656,
+    577.9345703125,
+    460.8940124511719
+   ],
+   [
+    315.0076904296875,
+    459.9129943847656,
+    578.6480712890625,
+    473.8940124511719
+   ],
+   [
+    315.4169006347656,
+    472.9129943847656,
+    579.1090087890625,
+    486.8940124511719
+   ],
+   [
+    315.2771911621094,
+    485.9129943847656,
+    450.38372802734375,
+    499.8940124511719
+   ]
+  ],
+  "en": "*“Cyrus drew his saber, holding it left-handed in the Tempest Attrition. Vivec was impressed and said so. ‘That stance allows you a riposte,’ he said. Then he smiled again. ‘If you’re quick enough.’”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Effect:** This technique must be activated as a Free Action at the beginning of a round and its effect remains until the end of that round. The character takes a -20 penalty to attack tests made with Shehai Shen She Ru for the duration. In exchange they gain a +20 bonus on defense tests (including Counter Attacks) made with Shehai Shen She Ru.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ }
+]

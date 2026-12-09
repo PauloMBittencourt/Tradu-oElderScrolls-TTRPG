@@ -1,0 +1,314 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    191.8050994873047,
+    54.00001525878906,
+    420.19573974609375,
+    76.86001586914062
+   ]
+  ],
+  "en": "Physical Damage Dice Steps",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    175.8271942138672,
+    95.21199798583984,
+    436.1791076660156,
+    109.6240005493164
+   ]
+  ],
+  "en": "**1d4 > 1d6 > 1d8 > 1d10 > 1d12 > 2d8 > 2d10 > 2d12**",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    207.37559509277344,
+    279.35992431640625,
+    404.6257019042969,
+    302.21990966796875
+   ]
+  ],
+  "en": "Supplemental Resources",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    316.3919982910156,
+    201.73080444335938,
+    330.3840026855469
+   ]
+  ],
+  "en": "The UESRPG Discord Community",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    329.9129943847656,
+    578.4923095703125,
+    343.8940124511719
+   ],
+   [
+    36.0,
+    342.9129943847656,
+    578.6403198242188,
+    356.8940124511719
+   ],
+   [
+    36.0,
+    355.9129943847656,
+    578.9725341796875,
+    369.8940124511719
+   ],
+   [
+    36.0,
+    368.9129943847656,
+    173.12449645996094,
+    382.8940124511719
+   ]
+  ],
+  "en": "It is highly recommended that GMs and players alike join the UESRPG Discord Community. We often refer to the discord server as a core supplement to this game. There are many active veterans of this system available at all times of day in the server's various chat channels who are happy to answer any questions that arise from reading or play. An invite to the server can be found at discord.gg/HWZVw2qTE5.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    394.3919982910156,
+    152.21998596191406,
+    408.3840026855469
+   ]
+  ],
+  "en": "The UESRPG Subreddit",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    407.9129943847656,
+    578.9081420898438,
+    421.8940124511719
+   ],
+   [
+    36.0,
+    420.9129943847656,
+    578.8280639648438,
+    434.8940124511719
+   ],
+   [
+    36.0,
+    433.9129943847656,
+    296.8500061035156,
+    447.8940124511719
+   ]
+  ],
+  "en": "While the UESRPG Subreddit is not nearly as active as the Discord Community, it can serve as a suitable alternative to those who prefer not to use discord. If the above Discord link is broken, an updated link can usually be found on the subreddit as well. The subreddit can be visited at www.reddit.com/r/UESRPG/.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    459.3919982910156,
+    130.5948028564453,
+    473.3840026855469
+   ]
+  ],
+  "en": "Homebrew Content",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    472.9129943847656,
+    578.341064453125,
+    486.8940124511719
+   ],
+   [
+    36.0,
+    485.9129943847656,
+    576.0000610351562,
+    499.8940124511719
+   ]
+  ],
+  "en": "A valued community member and contributor to this book, TutorialTuna, has a veritable treasure trove of homebrew content that can be found in his Google Drive by following this link: drive.google.com/drive/folders/1OEyIGpNO5dL7USX7ASp4-Ls195QDge0l.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    511.9129943847656,
+    573.5909423828125,
+    525.8939819335938
+   ]
+  ],
+  "en": "Additional homebrew content can be found pinned and being discussed in the #homebrew-channel in the discord community.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.0,
+    537.3920288085938,
+    131.29200744628906,
+    551.3839721679688
+   ]
+  ],
+  "en": "Lore and Inspiration",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    550.9130249023438,
+    578.7158203125,
+    564.8939819335938
+   ],
+   [
+    36.0,
+    563.9130249023438,
+    95.34501647949219,
+    577.8939819335938
+   ]
+  ],
+  "en": "Outside of resources specific to this system, there are a number of communities that do great work cataloging Elder Scrolls lore and materials.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    589.9130249023438,
+    578.9171142578125,
+    603.8939819335938
+   ],
+   [
+    36.0,
+    602.9130249023438,
+    241.8621063232422,
+    616.8939819335938
+   ]
+  ],
+  "en": "**The Unofficial Elder Scrolls Pages (UESP)**, a community respected lore wiki community dedicated to scribing lore and other in-game information, can be found at UESP.net.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    628.9130249023438,
+    578.9315185546875,
+    642.8939819335938
+   ],
+   [
+    36.0,
+    641.9130249023438,
+    578.72802734375,
+    655.8939819335938
+   ],
+   [
+    36.0,
+    654.9130249023438,
+    175.37840270996094,
+    668.8939819335938
+   ]
+  ],
+  "en": "**The Imperial Library** is a website dedicated to the archival of in-game and out-of-game lore books alike. It also archives non-canon lore posts by both official and respected unofficial sources, great for inspiration when canon lore doesn't quite do the trick. It can be found at imperial-library.info.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0,
+    680.9130249023438,
+    578.75341796875,
+    694.8939819335938
+   ],
+   [
+    36.0,
+    693.9130249023438,
+    578.2732543945312,
+    707.8939819335938
+   ],
+   [
+    36.0,
+    706.9130249023438,
+    515.1859130859375,
+    720.8939819335938
+   ]
+  ],
+  "en": "**The Elder Scrolls Fandom Wiki**, while often admonished for its somewhat imprecise approach to verifying sources and edits to its articles, is a resource similar to UESP. In the context of TTRPGs, it can be a useful tool for inspiring creativity for many of the very same reasons it does not serve as a reliable source for canon lore. It can be found at elderscrolls.fandom.com.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ }
+]

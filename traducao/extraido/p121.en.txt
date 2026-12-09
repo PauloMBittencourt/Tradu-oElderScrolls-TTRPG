@@ -1,0 +1,74 @@
+@@ 1 celula
+**Stage One**
+
+@@ 2 celula
+**Stage Two**
+
+@@ 3 celula
+**Stage Three**
+
+@@ 4 par
+**Black-Heart Blight** *“Black-Heart Blight is an acute blight disease affecting the victim’s strength and endurance. It may be contracted from corprus beasts or other blighted monsters. The disease has also spread to zombies, allowing it to live on despite the ending of the Blight in 3E 427.”* **Gestation:** 3 days, -10 **Stages:** Stage 1: Lose 10 Strength and 5 Endurance Stage 2: Lose 15 Strength and 10 Endurance Stage 3: Lose 20 Strength and 15 Endurance
+
+@@ 5 par
+**Chanthrax Blight** *“Chanthrax is an acute blight disease affecting the victim’s dexterity and mobility. It may be contracted from corprus beasts or other blighted monsters. The disease has also spread to boars and zombies, allowing it to live on despite the ending of the Blight in 3E 427.”* **Gestation:** 3 days, -15 **Stages:** Stage 1: Lose 10 Agility and 1 Speed Stage 2: Lose 15 Agility and 3 Speed Stage 3: Lose 20 Agility and 5 Speed
+
+@@ 6 titulo
+Lycanthropic Diseases
+
+@@ 7 par
+Lycanthropic diseases are contracted from lycanthropes and cause the afflicted character to transform into a were-creature. Sanies Lupinus is the most common strain and the strain responsible for werewolves. There are other strains which result in other forms of lycanthropes, like werebears and wereboars.
+
+@@ 8 par
+During the three-stage incubation period of the disease, infected characters commonly experience fatigue, muscle and bone pains, and vivid nightmares. Additionally, the wound that caused the contraction will fester and cannot be treated through normal or magical means unless the disease is cured, or the character completes their transition into lycanthropy.
+
+@@ 9 centro
+- Source wound
+
+@@ 10 centro
+- Source wound cannot
+
+@@ 11 par
+- Source wound
+
+@@ 12 centro
+cannot be treated
+
+@@ 13 centro
+be treated and its pas
+
+@@ 14 par
+cannot be
+
+@@ 15 centro
+- Gain 1 lvl of
+
+@@ 16 centro
+sive effects are doubled.
+
+@@ 17 par
+treated
+
+@@ 18 centro
+Fatigue
+
+@@ 19 centro
+- Gain 2 lvls of fatigue
+
+@@ 20 par
+**Carriers:** Werewolves, Werebears, Wereboars, and any other Were-creatures
+
+@@ 21 par
+**Disease Progression:** The effects of stage one take hold immediately upon contraction. Then, each dawn following contraction, the character must succeed an Endurance test +0 or the disease progresses to Stage Two. After each success, the next endurance test increases its penalty by 5 as the pain of the wound increases and the wound begins to fester.
+
+@@ 22 par
+Once they have progressed to Stage Two, the character continues making increasingly difficult Endurance tests, but now starting at +0 and increasing in penalty by 10 per success as the festering of the wound grows.
+
+@@ 23 par
+During Stage Three, resisting the disease’s progression becomes nearly impossible. The character continues to test Endurance each dawn, starting at no penalty, but each successful Endurance test now increases in penalty by 15 until the test is failed or the disease is cured.
+
+@@ 24 par
+Once an Endurance test to resist progression is failed during stage three, the character has completed their transition into becoming a lycanthrope. They also immediately and painfully transform into their beast form, which counts as a use of their transformation ability.
+
+@@ 25 par
+Once the character has completed their transition into Lycanthropy, the effects of the disease are negated and the wound becomes treatable. After this point, the lycanthropy cannot be cured by any commonly known mundane or magical means.

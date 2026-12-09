@@ -1,0 +1,32 @@
+@@ 1 titulo
+Rite of Soul Sight
+
+@@ 2 par
+This ritual is a fairly simple Necromantic ritual that allows a character to peer into the mind of a black soul that they’ve captured within a soul gem. It takes minimal time, and a +20 Necromancy skill test opposed by a -10 Willpower test on the part of the target. On success the necromancer can read the mind of the captured soul. On failure, the ritual cannot be reattempted for 7 days.
+
+@@ 3 titulo
+Rite of Mortal Transference
+
+@@ 4 par
+This rite allows a character to extend their own life through the use of necromantic arts. Requires the fresh heart of a being with a Black soul (man, mer, or beastfolk). Knowledge of this ritual is very uncommon, as it can only be found in obscure black texts.
+
+@@ 5 par
+This ritual can only be performed at night, and requires the character to magically prepare an altar. This requires a +0 Necromancy skill test. The GM should make this test for the character in secret, and note the results. The character must also magically prepare a weapon (any weapon with the Magic quality will do), and a ritual chalice worth 1500 drakes, both of which require Necromancy skill tests.
+
+@@ 6 par
+Once this is complete, the character must place the heart on the altar, and strike it with a prepared weapon. The blood that remains on the weapon must be captured, every drop, into the prepared chalice. If the character drinks the blood from the chalice within five minutes, their natural lifespan will be extended for 1d100 years. If the character is a Lich, this ritual will simply prevent decomposition for this time, and keep them appearing alive.
+
+@@ 7 par
+If the character fails the initial Necromancy test, then the ritual has gone wrong. Their lifespan is not extended. Roll a d5, and then roll the result in d5s and combine the rolls. The character ages (decomposes, for Liches) that many years instead.
+
+@@ 8 titulo
+Soulsnare
+
+@@ 9 par
+Allows a character to weave an aetherial net that seduces souls from miles away. Whenever intelligent beings die within the net, their passing thoughts are crafted into a lure, appealing to the soul’s dim yearning towards the afterlife. Very few individuals have ever known this rite, and fewer still could perform it, but even Daedric Princes would bargain for such a trove.
+
+@@ 10 par
+The ritual requires a special altar fitted with an ornate Soul Urn, a mysterious, priceless artefact that always necessitates great sacrifice to obtain. Performing the ritual requires a -20 Necromancy skill test and twelve hours. On a successful test, the Soulsnare extends across a number of kilometers equal to fifty times the character’s degrees of success. Black souls who die within this range are trapped within the Soul Urn, where they swirl and clatter until transferred to a soul gem.
+
+@@ 11 par
+If characters wish to avoid being trapped in a Soulsnare, there are some defensive options available. In most cases, staying true to a divine being’s teachings, and performing all their sacraments, will help guide one to the appropriate afterlife. Also, ground can be consecrated to repel the net, thereby protecting the soul. As a last resort, particularly skilled spiritual guides may be able to reach out and direct a lost soul, but this would require a complex ritual and utmost quickness.

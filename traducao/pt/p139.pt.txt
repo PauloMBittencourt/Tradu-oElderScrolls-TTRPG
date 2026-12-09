@@ -1,0 +1,140 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Nível:**
+
+@@ 3 celula
+**Custo:**
+
+@@ 4 celula
+**[Força]**
+
+@@ 5 celula
+**Nível:**
+
+@@ 6 celula
+**Custo:**
+
+@@ 7 celula
+**[Força]**
+
+@@ 8 celula
+**Nível:**
+
+@@ 9 celula
+**Custo:**
+
+@@ 10 celula
+**[Força]**
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+**Nível:**
+
+@@ 15 celula
+**Custo:**
+
+@@ 16 celula
+**[Força]**
+
+@@ 17 celula
+**Nível:**
+
+@@ 18 celula
+**Custo:**
+
+@@ 19 celula
+**[Força]**
+
+@@ 20 celula
+**Nível:**
+
+@@ 21 celula
+**Custo:**
+
+@@ 22 celula
+**[Força]**
+
+@@ 23 titulo
+Invisibilidade
+
+@@ 24 par
+*“O feitiço emblemático de Ilusão é bastante frágil: quase toda atividade vigorosa o desfaz e deixa você exposto.”* **Manutenção**
+
+@@ 25 centro
+**Custo:** 13
+
+@@ 26 par
+O conjurador recebe a condição Invisível por 1 rodada. Perde essa condição se atacar ou lançar outro feitiço nesse período.
+
+@@ 27 titulo
+Luz
+
+@@ 28 par
+*“Um dos truques mais simples que um aprendiz de Ilusão domina. Uma fonte de luz sem combustível, sempre à mão, é uma comodidade subestimada.”* **Manutenção, Instantâneo**
+
+@@ 29 par
+Cria uma luz que orbita o conjurador e ilumina uma área de [Força do Feitiço] metros por 1 minuto.
+
+@@ 30 titulo
+Abafar
+
+@@ 31 par
+*“Encantamento comum nos equipamentos de gente pouco confiável. Torna quase tudo que você faz mais difícil de ouvir.”* **Manutenção, Instantâneo**
+
+@@ 32 par
+O conjurador recebe a condição Abafado ([Força do Feitiço]) por 1 minuto.
+
+@@ 33 titulo
+Visão Noturna
+
+@@ 34 par
+*“Por que gastar magicka com invisibilidade cara e frágil se a escuridão comum e este feitiço oferecem boa parte das mesmas vantagens?”* **Manutenção, Instantâneo**
+
+@@ 35 par
+O conjurador pode enxergar no escuro a até [Força do Feitiço] metros por 1 minuto.
+
+@@ 36 titulo
+Pânico
+
+@@ 37 par
+*“Versão menos drástica de Horror. Provoca pânico leve ou grave, em vez de medo capaz de ameaçar a vida.”* **Direto**
+
+@@ 38 par
+Um personagem a até 50 m deve fazer um teste de Pânico ([Força do Feitiço]).
+
+@@ 39 titulo
+Paralisar
+
+@@ 40 par
+*“Pode encerrar uma luta se atingir o alvo. É cansativo de lançar, mas vale a pena.”* **Manutenção, Direto**
+
+@@ 41 par
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Paralisado por 1 rodada.
+
+@@ 42 titulo
+Santuário
+
+@@ 43 par
+*“Ao contrário dos métodos brutos de Alteração, este feitiço altera discretamente as ações alheias para diminuir sua chance de ser atingido.”* **Manutenção, Instantâneo**
+
+@@ 44 par
+O conjurador recebe [Força do Feitiço] graus de sucesso adicionais em testes de defesa bem-sucedidos por 1 rodada. Em uma esquiva bem-sucedida contra um ataque de área, também pode se mover 1 m além do normal.
+
+@@ 45 titulo
+Silêncio
+
+@@ 46 par
+*“Divertido contra gente tagarela, mas não subestime sua capacidade de atrapalhar até um mago experiente ao lançar um feitiço.”* **Manutenção, Direto**
+
+@@ 47 par
+Um personagem a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço] ou ficar Silenciado por 1 rodada.

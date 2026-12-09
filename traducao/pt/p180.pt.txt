@@ -1,0 +1,206 @@
+@@ 1 celula
+**Tipo**
+
+@@ 2 celula
+**Total**
+
+@@ 3 celula
+Miserável
+
+@@ 4 celula
+Pobre
+
+@@ 5 celula
+Modesto
+
+@@ 6 celula
+Confortável
+
+@@ 7 celula
+Rico
+
+@@ 8 celula
+Aristocrático
+
+@@ 9 celula
+**Tipo**
+
+@@ 10 celula
+**ENC**
+
+@@ 11 celula
+**Preço**
+
+@@ 12 celula
+Cerveja (caneca)
+
+@@ 13 celula
+Cerveja (galão)
+
+@@ 14 celula
+Carne (porção)
+
+@@ 15 celula
+Vinho (comum, jarra)
+
+@@ 16 celula
+Vinho (fino, garrafa)
+
+@@ 17 celula
+Pão (unidade)
+
+@@ 18 celula
+Queijo (pedaço)
+
+@@ 19 celula
+**Tipo**
+
+@@ 20 celula
+**Preço/dia**
+
+@@ 21 celula
+Miserável
+
+@@ 22 celula
+Grátis
+
+@@ 23 celula
+Pobre
+
+@@ 24 celula
+Modesto
+
+@@ 25 celula
+Confortável
+
+@@ 26 celula
+Rico
+
+@@ 27 celula
+Aristocrático
+
+@@ 28 celula
+**Tipo**
+
+@@ 29 celula
+**Preço**
+
+@@ 30 celula
+Mensageiro (por tarefa)
+
+@@ 31 celula
+Estafeta (por 5 km)
+
+@@ 32 celula
+Correio (carta/província cruzada)
+
+@@ 33 celula
+Correio (caixa/província cruzada)
+
+@@ 34 celula
+Transporte desconfortável (terra ou mar, com comida)
+
+@@ 35 celula
+10/dia
+
+@@ 36 celula
+Transporte confortável (terra ou mar, com comida)
+
+@@ 37 celula
+40/dia
+
+@@ 38 celula
+**Tipo**
+
+@@ 39 celula
+**Preço/dia**
+
+@@ 40 celula
+Escravo (sustento)
+
+@@ 41 celula
+Trabalhadores
+
+@@ 42 celula
+Servos
+
+@@ 43 celula
+Capangas (brutamontes, ladrões)
+
+@@ 44 celula
+Guarda (sentinelas, milícia)
+
+@@ 45 celula
+Patrulheiro (batedor, guia)
+
+@@ 46 celula
+Artesãos (ferreiro, alfaiate, joalheiro)
+
+@@ 47 celula
+Aprendiz (conjurador, alquimista, encantador)
+
+@@ 48 celula
+Mercenário (soldado profissional)
+
+@@ 49 celula
+Escriba/Funcionário (advogado, burocrata)
+
+@@ 50 celula
+Mago (conjurador, alquimista, encantador)
+
+@@ 51 titulo
+Bens e Serviços
+
+@@ 52 par
+Esta seção apresenta preços de itens cotidianos necessários à sobrevivência, luxos que distinguem ricos e pobres, propriedades e serviços úteis nas viagens dos aventureiros.
+
+@@ 53 titulo
+Despesas de Estilo de Vida
+
+@@ 54 par
+São um valor médio simples para acompanhar gastos durante o tempo livre e representar o custo diário de manter certo nível de conforto. Estilos de vida mais confortáveis custam mais, mas podem melhorar a posição social e a imagem do personagem.
+
+@@ 55 par
+Incluem moradia, alimentação, entretenimento e os demais custos da vida cotidiana.
+
+@@ 56 centro
+**Despesas de Estilo de Vida**
+
+@@ 57 titulo
+Comida e Bebida
+
+@@ 58 par
+As culturas de Tamriel têm culinárias variadas. Para simplificar, assuma que a comida comprada corresponde à cultura local, salvo se o personagem procurar outra. Comida de qualidade Superior é mais saborosa, sem outros efeitos de jogo.
+
+@@ 59 par
+Ao beber álcool, cada dose acima do Bônus de Resistência faz o personagem perder 1 PVg.
+
+@@ 60 centro
+**Comida e Bebida**
+
+@@ 61 titulo
+Hospedagem
+
+@@ 62 par
+Na estrada, aventureiros nem sempre escolhem onde dormir. Quando podem, descobrem que conforto custa caro. A tabela mostra o preço de uma noite em estalagem ou outra hospedagem temporária; opções melhores oferecem mais comodidade.
+
+@@ 63 centro
+**Preços de Hospedagem**
+
+@@ 64 titulo
+Serviços Comuns
+
+@@ 65 par
+Esta seção cobre serviços básicos, como transporte e entrega de mensagens.
+
+@@ 66 centro
+**Serviços Comuns**
+
+@@ 67 titulo
+Contratados
+
+@@ 68 par
+A tabela mostra os preços para contratar PNJs para tarefas específicas, desde mercenários e servos até um encantador ou ferreiro habilidoso.
+
+@@ 69 centro
+**Contratados**

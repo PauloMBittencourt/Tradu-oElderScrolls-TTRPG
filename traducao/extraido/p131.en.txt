@@ -1,0 +1,95 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Cost:**
+
+@@ 3 celula
+**[Spell Str]**
+
+@@ 4 celula
+**Level:**
+
+@@ 5 celula
+**Cost:**
+
+@@ 6 celula
+**[Spell Str]**
+
+@@ 7 celula
+**Level:**
+
+@@ 8 celula
+**Cost:**
+
+@@ 9 celula
+**[Spell Str]**
+
+@@ 10 celula
+**Level:**
+
+@@ 11 celula
+**Cost:**
+
+@@ 12 celula
+**[Spell Str]**
+
+@@ 13 celula
+**Level:**
+
+@@ 14 celula
+**Cost:**
+
+@@ 15 celula
+**[Spell Str]**
+
+@@ 16 titulo
+Magic Armor
+
+@@ 17 par
+*“A generic protection spell against all forms of magical damage.”* **Upkeep, Reinforce, Instant**
+
+@@ 18 par
+Caster gains [Spell Strength] **magic** AR to all hit locations for 1 minute. This spell only stacks with physical armor.
+
+@@ 19 titulo
+Magic Shield
+
+@@ 20 par
+*“I am sure you are starting to realize just how powerful magic can be. This spell is for when your enemy does too.”* **Upkeep, Reinforce, Instant**
+
+@@ 21 par
+Target character within 50m of the caster gains a magical barrier with [Spell Strength] HP that envelopes them and protects against magical damage for 1 round. Any damage the caster takes from this damage type reduces the barrier’s HP first.
+
+@@ 22 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.
+
+@@ 23 titulo
+Open
+
+@@ 24 par
+*“Why bother fiddling around with flimsy lockpicks when you can pop just about any lock with this spell?”* **Instant**
+
+@@ 25 par
+The caster chooses a locked door or container within 1 meter. If the extended test threshold to unlock it is [Spell Strength] or lower, then it instantly unlocks itself.
+
+@@ 26 titulo
+Repair
+
+@@ 27 par
+*“How many backwater village blacksmiths would you trust to repair your masterwork ebony scimitar? I thought so. Use this instead.”* **Upkeep, Instant**
+
+@@ 28 par
+Removes [Spell Strength] levels of the Damaged (X) quality from a piece of armor, shield, or weapon within 1m of the caster.
+
+@@ 29 titulo
+Shield
+
+@@ 30 par
+*“Eventually, you may slip up. This spell makes sure that your mistakes only cost you your dignity, instead of your life.”* **Upkeep, Reinforce, Instant**
+
+@@ 31 par
+Target character within 50m of the caster gains a magical barrier with [Spell Strength] HP that envelopes them and protects against physical damage for 1 round. Any damage the caster takes from this damage type reduces the barrier’s HP first.
+
+@@ 32 par
+This barrier’s HP does not belong to the target, but rather is the HP of the barrier before it breaks. If any of the barrier’s HP remains at the end of the duration, then the spell does not cost MP to upkeep and the barrier’s HP refreshes entirely. Otherwise, if all the HP of the barrier is lost at the end of the duration, then the spell cannot be refreshed via upkeep and must be cast again.

@@ -1,0 +1,74 @@
+@@ 1 titulo
+New Trait: Convergence Rating (X)
+
+@@ 2 par
+A character with this trait has the ability to converge alternate realities to change their own world through the use of Shadow Magic. The X value of the trait, which ranges from 1-10, represents their raw ability to do so.
+
+@@ 3 par
+Convergence Rating (CR) is the measure of a character’s raw ability to manipulate shadow: the higher their CR the more powerful they will be. CR is measured on a scale of 1-10, and is represented by the Convergence Rating (X) trait. CR plays an important role in the use of Congruence Powers and Congruence Rituals, both abilities that manipulate shadows in order to produce certain effects.
+
+@@ 4 titulo
+Congruence Abilities
+
+@@ 5 par
+**Congruence Powers** are the result of a shadow mage twisting shadows in order to affect the forces that created them.
+
+@@ 6 par
+**Congruence Rituals** are similar to Congruence Powers, but they require more preparation and focus to utilize. Neither Powers or Rituals require magicka.
+
+@@ 7 par
+Shadow Magic is based entirely within the character’s governing characteristic, which was FGdetermined by which ritual granted them the ability. Shadow mages who use their Intelligence can intellectually deduce reality down to the circumstances they want to occur with such pristine precision that the shadows have no choice but to obey. Those who use their Perception have the ability to perceive between the cracks of their own universe and use or pull out the shadows and alternate occurrences that they desire. Lastly, those who use their Personality have the guile to convince the shadows to do their bidding.
+
+@@ 8 titulo
+Using Congruence Abilities
+
+@@ 9 par
+When utilizing either Congruence Powers or Rituals, the shadow magician will partition their raw ability to dedicate a portion of their power to the power or ritual.
+
+@@ 10 par
+To cast a power or perform a ritual, first, the character must decide how much of their Convergence Rating they are committing (a whole number above 0), then they will roll the Governing Characteristic (GC) granted by their initiation ritual with a certain bonus or penalty specified by the power or ritual.
+
+@@ 11 par
+For each point lower the chosen CR is than their maximum CR, the character receives a +10 bonus to their GC test. For each point higher the chosen CR is than their max CR, the character receives a -10 penalty to their GC test.
+
+@@ 12 par
+If the character uses less CR than their maximum and passes the test, then the power or ritual succeeds. If, under the same circumstance, they fail the test, then the power or ritual fails
+
+@@ 13 par
+and the character suffers a Minor Disharmony. If the character uses more CR than their maximum, and passes the test, then the power or ritual succeeds and they automatically trigger a Minor Disharmony. If, under the same circumstance, they fail the test, then the power or ritual fails and they automatically trigger a Major Disharmony.
+
+@@ 14 par
+If the character critically succeeds while making their shadow casting test, no disharmonies are triggered regardless of CR expenditure. However, if they critically fail, they trigger a major disharmony.
+
+@@ 15 par
+If the character is using a congruence power or performing a congruence ritual by thought alone, the congruence test suffers a -20 penalty. Using a congruence power or performing a congruence ritual with only one hand imposes a -10 penalty on the power or ritual test. If the character is performing the power or ritual without any hand motions, the power or ritual test suffers a -20 penalty.
+
+@@ 16 titulo
+Congruence Powers
+
+@@ 17 par
+A character can only use Congruence Powers that they have learned. Any character with a Convergence Rating of one or higher can learn powers by spending the XP listed with the power.
+
+@@ 18 par
+While Congruence Powers are considered magic, they do not count as spells when considered by other effects, including traits or talents. Activating Congruence Powers follow special rules that are similar to the rules for casting Spells in combat:
+
+@@ 19 item
+The test for activating the Congruence Power is also the attack test, and the caster’s degrees of success are compared to the defender’s.
+
+@@ 20 item
+Congruence Power tests **can** suffer from circumstantial modifiers that the GM rules are appropriate.
+
+@@ 21 item
+Congruence Powers **cannot** gain or benefit from advantages.
+
+@@ 22 item
+Congruence Powers **cannot** be parried or countered, only blocked/evaded.
+
+@@ 23 item
+Congruence Powers **cannot** benefit from the use of Stamina Point abilities.
+
+@@ 24 par
+Each power has a default difficulty associated with it. This bonus/ penalty is used on top of the character’s bonus when committing CR. For some powers, the default difficulty is also a formula based on the duration of the power, which is another variable chosen by the caster when the power is used.
+
+@@ 25 par
+Activating a Congruence power requires the use of the listed Action type and that the character have both hands free. For each hand that is not free, the character suffers a -20 penalty to the GC test. Talents which lower these requirements for spellcasting apply to activating congruence powers as well.

@@ -1,0 +1,146 @@
+@@ 1 celula
+**Stage One**
+
+@@ 2 celula
+**Stage Two**
+
+@@ 3 celula
+**Stage Three**
+
+@@ 4 titulo
+Vampiric Diseases
+
+@@ 5 par
+Vampiric diseases come in many forms, Porphyric Hemophilia and Sanguinare Vampiris being the most common. Rarer strains of the vampiric disease include Chaotica Vampiris and Noxiphilic Sanguivoria.
+
+@@ 6 par
+No matter the origin, however, these diseases are related in one primary aspect in that they progress until the victim transforms entirely into a vampire. As they progress, they also share the same effects on their victims: starting with fatigue and a sensitivity to sunlight and progressing to a full-on sunlight aversion and an inability to satiate their hunger through normal means. As the transition into vampirism progresses, the victim is often plagued by vivid dreams of consuming blood.
+
+@@ 7 par
+- Weakness (Fire, 3)
+
+@@ 8 centro
+- Weakness (Fire, 4)
+
+@@ 9 centro
+- Weakness (Fire, 6)
+
+@@ 10 par
+- Sun-Scarred (3)
+
+@@ 11 centro
+- Sun-Scarred (5)
+
+@@ 12 centro
+- Sun-Scarred (10)
+
+@@ 13 par
+- Gain 1 level of
+
+@@ 14 centro
+- Gain 2 levels of
+
+@@ 15 centro
+- Eating does not
+
+@@ 16 par
+Fatigue
+
+@@ 17 centro
+Fatigue
+
+@@ 18 centro
+satiate hunger
+
+@@ 19 par
+**Carriers:** Vampires
+
+@@ 20 par
+**Disease Progression:** The effects of Stage One take hold after the character takes a long rest or at the next dawn; whichever comes first. After Stage One takes effect, the character must test Endurance -10 each dawn. If they fail, then the disease progresses to stage two.
+
+@@ 21 par
+Similarly, the character must test Endurance each dawn after Stage Two takes effect, but this time, at a -20 penalty. On a failure, the disease progresses to Stage Three.
+
+@@ 22 par
+At Stage Three, the character must continue to test Endurance each dawn, but now at a -30 penalty. On a failure, the character dies painfully as their body succumbs to the illness. Then, after 1d4 days, they arise again, fully transformed into a vampire.
+
+@@ 23 par
+At any time during Stage Three, the afflicted character can choose to succumb to the transformation by consuming the blood of any creature with a Black Soul (generally, sentient races) that does not have the undead or undying trait.
+
+@@ 24 par
+Once the character has completed their transformation, the effects of this disease are no longer active. After this point, the character’s vampirism cannot be cured by any commonly known mundane or magical means.
+
+@@ 25 titulo
+Curses
+
+@@ 26 par
+Characters whose lycanthropic or vampiric diseases are brought to full-term become cursed by their affliction. Sometimes those affected by these curses see them as a blessing rather than a curse. This, as with many things, is a matter of perspective considering that both vampirism and lycanthropy offer those afflicted with great boons alongside their considerable drawbacks.
+
+@@ 27 titulo
+Lycanthropy
+
+@@ 28 par
+Lycanthropy comes in many forms on Tamriel, but by far the most common are werewolves, werebears, and wereboars. When a character’s lycanthropic disease is allowed to fully gestate, the character becomes a lycanthrope with the strain of the lycanthropy which caused the original disease contraction.
+
+@@ 29 par
+Advanced character options for Lycanthropes can be found in Chapter 8: Elite Advances (page 188).
+
+@@ 30 par
+**The Transition** Once a character has completed the transition into lycanthropy, they gain the following:
+
+@@ 31 item
+Silver-Scarred (2)
+
+@@ 32 item
+Immunity (Disease)
+
+@@ 33 item
+Diseased (+0, Lycanthropy Strain)
+
+@@ 34 item
+Restless: The character is plagued by difficulty with sleep. They only restore half the health, magicka, and stamina they normally would while resting.
+
+@@ 35 par
+Additionally, they gain the following according to their lycanthropy strain:
+
+@@ 36 par
+**Werewolf**
+
+@@ 37 item
++5 Strength
+
+@@ 38 item
++5 Endurance
+
+@@ 39 item
++10 Agility
+
+@@ 40 item
++10 Perception
+
+@@ 41 par
+**Wereboar**
+
+@@ 42 item
++5 Strength
+
+@@ 43 item
++15 Endurance
+
+@@ 44 item
++5 Agility
+
+@@ 45 item
++5 Perception **Werebear**
+
+@@ 46 item
++10 Strength
+
+@@ 47 item
++10 Endurance
+
+@@ 48 item
++5 Agility
+
+@@ 49 item
++5 Perception

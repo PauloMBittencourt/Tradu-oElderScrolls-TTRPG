@@ -1,0 +1,50 @@
+@@ 1 celula
+**Level:**
+
+@@ 2 celula
+**Level:**
+
+@@ 3 celula
+**Cost:**
+
+@@ 4 celula
+**[Spell Str]**
+
+@@ 5 celula
+**Level:**
+
+@@ 6 celula
+**Cost:**
+
+@@ 7 celula
+**[Spell Str]**
+
+@@ 8 titulo
+Stabilize
+
+@@ 9 par
+*“A spell I hope you never have to use, but will be thankful for.”* **Direct, Instant**
+
+@@ 10 centro
+**Cost:** 2
+
+@@ 11 par
+Stabilizes target dying character within 1m.
+
+@@ 12 titulo
+Turn Undead
+
+@@ 13 par
+*“Despite what many disappointed would-be liches initially think, this spell is for repelling the undead.”* **Direct, Upkeep**
+
+@@ 14 par
+Target character with the Undead trait within 50m must make a Willpower test with a [Spell Strength] modifier. On a failure, the target must spend any AP, SP, or any other resources necessary on their next Turn to attempt to flee from the caster until they are at least 40m away from them.
+
+@@ 15 titulo
+Ward
+
+@@ 16 par
+*“Another reliable method to reduce all the hard work an enemy puts into killing you to nothing.”* **Reinforce, Instant, Ward is also an Alteration spell**
+
+@@ 17 par
+May be cast as a reaction to an attack in place of the character’s normal defense and does not provoke Attacks of Opportunity. Caster generates a magical ward that acts as a shield for all damage, gaining [Spell Strength] Magical and Physical BR. Power Block is incompatible with this shield.

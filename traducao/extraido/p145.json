@@ -1,0 +1,736 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.76300048828125,
+    54.00001525878906,
+    224.09259033203125,
+    76.86001586914062
+   ]
+  ],
+  "en": "Unconventional Spells",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.74039840698242,
+    95.91300201416016,
+    299.4044494628906,
+    109.89399719238281
+   ],
+   [
+    36.543399810791016,
+    108.91300201416016,
+    299.61767578125,
+    122.89399719238281
+   ],
+   [
+    36.466400146484375,
+    121.91300201416016,
+    113.14739990234375,
+    135.8939971923828
+   ]
+  ],
+  "en": "Unlike the “tried and true” conventional spells, unconventional spells are the realm of unique, experimental, and potentially dangerous magic.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.74039840698242,
+    147.91299438476562,
+    299.2714538574219,
+    161.8939971923828
+   ],
+   [
+    36.543399810791016,
+    160.91299438476562,
+    299.3118591308594,
+    174.8939971923828
+   ],
+   [
+    36.543399810791016,
+    173.91299438476562,
+    301.63763427734375,
+    187.8939971923828
+   ],
+   [
+    34.95830154418945,
+    186.91299438476562,
+    299.1540832519531,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    299.5386047363281,
+    213.8939971923828
+   ],
+   [
+    36.416900634765625,
+    212.91299438476562,
+    158.4376678466797,
+    226.8939971923828
+   ]
+  ],
+  "en": "{Unconventional Spells} are spells that produce more than a single effect, can be classified as belonging to more than one school, or are simply a unique variation on a standard effect. These spells are considered the realm of over-eager apprentices and learned masters: experimental magic that can bring both great risks and great rewards.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    239.11099243164062,
+    298.7616882324219,
+    252.32200622558594
+   ],
+   [
+    36.37620162963867,
+    252.11099243164062,
+    298.70703125,
+    265.3219909667969
+   ],
+   [
+    36.60940170288086,
+    265.1109924316406,
+    298.95623779296875,
+    278.3219909667969
+   ],
+   [
+    36.4994010925293,
+    277.9129943847656,
+    299.25006103515625,
+    291.8940124511719
+   ],
+   [
+    36.222198486328125,
+    290.9129943847656,
+    291.62786865234375,
+    304.8940124511719
+   ]
+  ],
+  "en": "**In game terms unconventional spells are custom spells. There is no list of them, it is the catch all term for the unique spells that can be created from the various magical effects and forms that exist within the system.** This section contains rules for creating and using your own unconventional spells.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    54.2056999206543,
+    318.010009765625,
+    121.1948013305664,
+    330.0199890136719
+   ],
+   [
+    53.26850128173828,
+    330.8299865722656,
+    269.53558349609375,
+    343.5400085449219
+   ],
+   [
+    54.36520004272461,
+    343.8299865722656,
+    264.6722717285156,
+    356.5400085449219
+   ],
+   [
+    54.5015983581543,
+    356.8299865722656,
+    262.5284118652344,
+    369.5400085449219
+   ],
+   [
+    54.25630187988281,
+    369.8299865722656,
+    257.3863830566406,
+    382.5400085449219
+   ],
+   [
+    54.36520004272461,
+    382.8299865722656,
+    271.822265625,
+    395.5400085449219
+   ],
+   [
+    54.276100158691406,
+    395.8299865722656,
+    277.28289794921875,
+    408.5400085449219
+   ],
+   [
+    54.276100158691406,
+    408.8299865722656,
+    274.4425964355469,
+    421.5400085449219
+   ],
+   [
+    54.36629867553711,
+    422.010009765625,
+    271.2542419433594,
+    434.0199890136719
+   ],
+   [
+    54.47629928588867,
+    434.8299865722656,
+    74.30619812011719,
+    447.5400085449219
+   ]
+  ],
+  "en": "**Important Note** The creation and use of Unconventional Spells provides casters with a powerful system to customize their spell arsenal and is integral to the classic Elder Scrolls experience. This system was designed with flexibility and customization as priorities, which leaves it vulnerable to the creation of over-powered spells and spell effect combinations. **Players should always review Unconventional Spells with their GM before they are implemented in play**.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.13800048828125,
+    468.9360046386719,
+    138.53640747070312,
+    487.2239990234375
+   ]
+  ],
+  "en": "Creating a Spell",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    485.9129943847656,
+    299.16497802734375,
+    499.8940124511719
+   ],
+   [
+    36.24420166015625,
+    498.9129943847656,
+    299.7931213378906,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    185.97726440429688,
+    525.8939819335938
+   ]
+  ],
+  "en": "Creating an unconventional spell is a matter of putting pieces together to make a functioning spell that can be used like any of the premade conventional spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    538.1110229492188,
+    82.04490661621094,
+    551.322021484375
+   ],
+   [
+    34.95830154418945,
+    550.9130249023438,
+    299.089111328125,
+    564.8939819335938
+   ],
+   [
+    36.45539855957031,
+    563.9130249023438,
+    138.0843963623047,
+    577.8939819335938
+   ]
+  ],
+  "en": "**The Basics** The two pieces that players can combine to create spells are called effects and forms.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    589.9130249023438,
+    299.1973876953125,
+    603.8939819335938
+   ],
+   [
+    36.03519821166992,
+    602.9130249023438,
+    302.64544677734375,
+    616.8939819335938
+   ],
+   [
+    36.466400146484375,
+    615.9130249023438,
+    301.2448425292969,
+    629.8939819335938
+   ],
+   [
+    36.0077018737793,
+    628.9130249023438,
+    299.1172180175781,
+    642.8939819335938
+   ],
+   [
+    36.45539855957031,
+    641.9130249023438,
+    174.50430297851562,
+    655.8939819335938
+   ]
+  ],
+  "en": "An {Effect} is the actual content of a spell: the fire effect causes fire damage while the heal effect heals it. A {Form} is the “shape” of the spell. Some spells are cast across wide areas (like a fireball, which uses the “ball” form) while others are cast only on the caster themself (the “self” form).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    667.9130249023438,
+    299.2906799316406,
+    681.8939819335938
+   ],
+   [
+    36.24420166015625,
+    680.9130249023438,
+    301.51910400390625,
+    694.8939819335938
+   ],
+   [
+    36.466400146484375,
+    693.9130249023438,
+    299.34832763671875,
+    707.8939819335938
+   ],
+   [
+    36.222198486328125,
+    706.9130249023438,
+    158.6719970703125,
+    720.8939819335938
+   ]
+  ],
+  "en": "Creating a spell is a matter of combining effects and forms that are allowed to fit together, setting the parameters of each, and then writing down the combined result so that you can reference it during gameplay.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.10888671875,
+    57.111000061035156,
+    391.3169250488281,
+    70.3219985961914
+   ],
+   [
+    314.7403869628906,
+    69.91300201416016,
+    578.7496337890625,
+    83.89399719238281
+   ],
+   [
+    315.2771911621094,
+    82.91300201416016,
+    579.0317993164062,
+    96.89399719238281
+   ],
+   [
+    315.4664001464844,
+    95.91300201416016,
+    578.168701171875,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.2422485351562,
+    122.89399719238281
+   ],
+   [
+    315.54339599609375,
+    121.91300201416016,
+    580.4393310546875,
+    135.8939971923828
+   ],
+   [
+    315.0076904296875,
+    134.91299438476562,
+    580.3284301757812,
+    148.8939971923828
+   ]
+  ],
+  "en": "**Multi-Part Spells** Unconventional spells can also be multi-part spells, which simply means that they contain multiple spells in a single spell. For example a character might create a spell that when cast allows them to both jump further and walk on water, which are two separate effects. These distinct parts are referred to as {Spell Parts}, while the spell containing them is referred to as the {Parent Spell}.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9902038574219,
+    160.91299438476562,
+    577.9619140625,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.0846557617188,
+    187.8939971923828
+   ],
+   [
+    315.25628662109375,
+    186.91299438476562,
+    547.7710571289062,
+    200.8939971923828
+   ]
+  ],
+  "en": "When a character is casting a multi-part spell, they should resolve each part of the spell simultaneously (meaning that none of the parts benefit from the effects of any of the other parts).",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0098876953125,
+    213.11099243164062,
+    430.0787048339844,
+    226.32200622558594
+   ],
+   [
+    314.5072021484375,
+    225.91299438476562,
+    578.6006469726562,
+    239.8939971923828
+   ],
+   [
+    315.54339599609375,
+    238.91299438476562,
+    578.3804931640625,
+    252.8939971923828
+   ],
+   [
+    315.24420166015625,
+    251.91299438476562,
+    569.2760620117188,
+    265.8940124511719
+   ],
+   [
+    315.4718933105469,
+    265.1109924316406,
+    385.200927734375,
+    278.3219909667969
+   ],
+   [
+    315.14520263671875,
+    277.9129943847656,
+    578.8634643554688,
+    291.8940124511719
+   ],
+   [
+    315.2673034667969,
+    290.9129943847656,
+    578.1751708984375,
+    304.8940124511719
+   ],
+   [
+    315.54339599609375,
+    303.9129943847656,
+    578.4326782226562,
+    317.8940124511719
+   ],
+   [
+    315.24420166015625,
+    316.9129943847656,
+    466.6240234375,
+    330.8940124511719
+   ]
+  ],
+  "en": "**Learning Effects & Forms** A character can use any form when creating an unconventional spell, but may only utilize effects from schools of magic in which they are trained (meaning the skill is novice rank or higher). **Spell Attributes** Spell attributes are “tags” that modify the rules of a spell or clarify how they function in game terms. Effects and forms each have spell attributes associated with them that are combined when the complete spell profile is created.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0242004394531,
+    343.1109924316406,
+    403.2210388183594,
+    356.3219909667969
+   ],
+   [
+    314.5072021484375,
+    355.9129943847656,
+    578.2135009765625,
+    369.8940124511719
+   ],
+   [
+    315.2991943359375,
+    368.9129943847656,
+    545.7034301757812,
+    382.8940124511719
+   ]
+  ],
+  "en": "**Reference Materials** A complete list of effects, forms, and spell attributes can be found in the Spell Making Reference in the Appendix.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.4104919433594,
+    394.9129943847656,
+    538.4564208984375,
+    408.8940124511719
+   ]
+  ],
+  "en": "To create an unconventional spell, follow these steps:",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.16729736328125,
+    420.3919982910156,
+    433.37811279296875,
+    434.3840026855469
+   ]
+  ],
+  "en": "Step 1: Create Spell Parts",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.92529296875,
+    433.9129943847656,
+    577.947021484375,
+    447.8940124511719
+   ],
+   [
+    315.1893005371094,
+    446.9129943847656,
+    460.520263671875,
+    460.8940124511719
+   ]
+  ],
+  "en": "First pick the combination(s) of effects and forms that will make up the various part(s) of the spell.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.16729736328125,
+    472.3919982910156,
+    483.8153381347656,
+    486.3840026855469
+   ]
+  ],
+  "en": "Step 2: Determine Spell Parameters",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8504943847656,
+    485.9129943847656,
+    578.6619873046875,
+    499.8940124511719
+   ],
+   [
+    315.46649169921875,
+    498.9129943847656,
+    579.1416015625,
+    512.8939819335938
+   ],
+   [
+    315.2442932128906,
+    511.9129943847656,
+    578.1679077148438,
+    525.8939819335938
+   ],
+   [
+    315.2992858886719,
+    524.9130249023438,
+    392.0232238769531,
+    538.8939819335938
+   ]
+  ],
+  "en": "Next, decide on the parameters of each effect/form. Each effect and form have associated parameters (spell level and magnitude) that determine the strength of the effect and the size of the form, respectively.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.16729736328125,
+    550.3920288085938,
+    453.6473388671875,
+    564.3839721679688
+   ]
+  ],
+  "en": "Step 3: Determine Spell Cost",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0903015136719,
+    563.9130249023438,
+    578.950439453125,
+    577.8939819335938
+   ],
+   [
+    315.45550537109375,
+    576.9130249023438,
+    578.4443969726562,
+    590.8939819335938
+   ],
+   [
+    314.8328857421875,
+    589.9130249023438,
+    578.6069946289062,
+    603.8939819335938
+   ],
+   [
+    315.46649169921875,
+    602.9130249023438,
+    578.291748046875,
+    616.8939819335938
+   ],
+   [
+    315.2773132324219,
+    615.9130249023438,
+    421.5373840332031,
+    629.8939819335938
+   ]
+  ],
+  "en": "Once the spell parameters are decided, simply “plug in” your chosen values into the effect cost and form cost formulas provided for your chosen effect(s) and form(s). The total cost of all these values added together for each spell part is the total magicka cost of the spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.16729736328125,
+    641.3920288085938,
+    503.32733154296875,
+    655.3839721679688
+   ]
+  ],
+  "en": "Step 4: Determine Spell Level & School",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.9584045410156,
+    654.9130249023438,
+    578.641357421875,
+    668.8939819335938
+   ],
+   [
+    315.5434875488281,
+    667.9130249023438,
+    578.2726440429688,
+    681.8939819335938
+   ],
+   [
+    315.2773132324219,
+    680.9130249023438,
+    578.2423706054688,
+    694.8939819335938
+   ],
+   [
+    315.2442932128906,
+    693.9130249023438,
+    578.4359741210938,
+    707.8939819335938
+   ],
+   [
+    315.5434875488281,
+    706.9130249023438,
+    357.1004333496094,
+    720.8939819335938
+   ]
+  ],
+  "en": "The spell level of an unconventional spell is equal to the highest spell level used in one of that spell’s parts. If the parent spell has multiple parts, increase this level by one for each part beyond the first. The school of a spell is the school of its highest level spell part.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ }
+]

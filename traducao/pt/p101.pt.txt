@@ -1,0 +1,74 @@
+@@ 1 titulo
+Atacar e Defender
+
+@@ 2 par
+O combate é resolvido como uma troca de golpes entre dois personagens. Essa troca é simulada pela {Rolagem de Combate}, que compara um teste de ataque e um de defesa.
+
+@@ 3 titulo
+Etapa 1: Atacar
+
+@@ 4 par
+Antes de fazer o teste de ataque e aplicar os modificadores circunstanciais pertinentes, o atacante escolhe o alvo, a arma e o Estilo de Combate. **Ataques e defesas com armas não incluídas no Estilo de Combate do personagem sofrem a penalidade padrão de -20 por destreinamento.**
+
+@@ 5 item
+**Ataques com Armas Corpo a Corpo:** O atacante faz um teste de Estilo de Combate usando *Força ou Agilidade* contra um alvo dentro do alcance da arma.
+
+@@ 6 item
+**Ataques com Armas à Distância:** O atacante faz um teste de Estilo de Combate usando *Agilidade* contra um alvo dentro do alcance da arma.
+
+@@ 7 item
+**Ataques com Conjuração:** O conjurador atacante faz um teste da perícia correspondente à escola do feitiço.
+
+@@ 8 titulo
+Etapa 2: Defender
+
+@@ 9 par
+O defensor escolhe o método de defesa e o Estilo de Combate antes de fazer o teste. Um personagem precisa perceber o ataque para se defender e deve escolher sua defesa antes de o atacante rolar.
+
+@@ 10 item
+**Esquivar:** O defensor faz um teste de Esquiva (*Agilidade*).
+
+@@ 11 item
+**Aparar:** Armas corpo a corpo e escudos podem aparar ataques corpo a corpo. O defensor faz um teste de Estilo de Combate usando *Força ou Agilidade*.
+
+@@ 12 item
+**Bloquear:** Escudos podem bloquear ataques corpo a corpo ou à distância. O defensor faz um teste de Estilo de Combate usando *Força*.
+
+@@ 13 item
+**Contra-Ataque:** Os dois personagens tentam atingir um ao outro enquanto aparam os golpes do adversário. O defensor também faz um ataque corpo a corpo, seguindo as regras acima. Na etapa 3, ambos contam como atacantes.
+
+@@ 14 titulo
+Etapa 3: Rolar os Testes e Determinar o Resultado
+
+@@ 15 par
+Quando um personagem obtém uma vantagem significativa sobre o oponente em combate corpo a corpo, diz-se que conquistou uma {Vantagem}. Se o defensor não tentar se defender ou não puder fazê-lo, é tratado como se tivesse fracassado automaticamente.
+
+@@ 16 item
+**Ambos fracassam:** Nem o ataque nem a defesa produzem efeito.
+
+@@ 17 item
+**Um personagem fracassa:** O vencedor ganha uma Vantagem, se o combate for corpo a corpo.
+
+@@ 18 item
+**Atacante vence:** O ataque tem sucesso; o atacante escolhe como usar sua Vantagem e resolve o efeito.
+
+@@ 19 item
+**Defensor vence:** A defesa tem sucesso; o defensor escolhe como usar sua Vantagem e resolve o efeito.
+
+@@ 20 item
+**Ambos têm sucesso:** Nenhum personagem ganha Vantagem.
+
+@@ 21 item
+**Ataque contra Bloqueio:** O defensor bloqueia o ataque independentemente dos Graus de Sucesso do atacante. Resolva o bloqueio pelas regras da etapa 4 como se o defensor tivesse vencido.
+
+@@ 22 item
+**Ataque contra Aparar ou Esquivar:** A defesa é anulada se o atacante tiver mais Graus de Sucesso. Resolva o ataque.
+
+@@ 23 item
+**Contra-Ataque:** O personagem com mais Graus de Sucesso atinge o outro. Se ambos obtiverem o mesmo número de Graus de Sucesso, nem o Ataque nem o Contra-Ataque produzem efeito.
+
+@@ 24 par
+**Sucesso/Fracasso Crítico** Se um personagem obtiver Sucesso Crítico, trate-o como se tivesse mais GS que o oponente, caso este também tenha sucesso. Ele também ganha uma Vantagem. Se um personagem obtiver Fracasso Crítico e seu oponente tiver sucesso, o oponente conta como se tivesse obtido Sucesso Crítico. Se um obtiver Sucesso Crítico e o outro fracassar, ou se um tiver sucesso e o outro obtiver Fracasso Crítico, quem teve sucesso ganha duas Vantagens, que podem se acumular quando aplicável. Se ambos obtiverem Sucesso Crítico ou Fracasso Crítico, ninguém ganha Vantagem e nem o ataque nem a defesa produzem efeito.
+
+@@ 25 par
+**Nota sobre Regra Opcional: Ferimentos Alternativos** Se usar as regras de Ferimentos Alternativos apresentadas em Saúde Física adiante neste capítulo, um ataque com Sucesso Crítico causa um Ferimento no Local de Acerto.

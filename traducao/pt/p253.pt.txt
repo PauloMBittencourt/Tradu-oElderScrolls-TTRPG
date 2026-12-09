@@ -1,0 +1,161 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+Presença]
+
+@@ 6 celula
+Curar
+
+@@ 7 celula
+O alvo recupera 2 × NF PV.
+
+@@ 8 celula
+Poção, Instantâneo
+
+@@ 9 celula
+2 × NF
+
+@@ 10 celula
+Manutenção, Poção, Instantâneo
+
+@@ 11 celula
+Resistência à Magia
+
+@@ 12 celula
+O alvo ganha Resistência (magia, NF) por 1 rodada.
+
+@@ 13 celula
+Manutenção, Poção, Instantâneo
+
+@@ 14 celula
+4 × NF
+
+@@ 15 centro
+**Efeitos de Restauração**
+
+@@ 16 par
+O alvo remove Doença de nível NF. Nível 2: comum;
+
+@@ 17 par
+Curar Doença
+
+@@ 18 centro
+nível 4: mágica.
+
+@@ 19 par
+*Nota: só pode ser nível 2 ou 4.* O alvo deixa de estar Paralisado.
+
+@@ 20 par
+Curar Paralisia
+
+@@ 21 centro
+*Nota: este efeito sempre conta como nível 2.*
+
+@@ 22 par
+Fortificar
+
+@@ 23 centro
+O alvo aumenta [característica] em 5 × NF por 1 rodada.
+
+@@ 24 par
+[Característica]
+
+@@ 25 centro
+O alvo recupera 1 Ponto de Vigor **ou** remove 1 nível de Fadiga.
+
+@@ 26 par
+Rejuvenescer
+
+@@ 27 par
+*Nota: este efeito sempre conta como nível 3.* Alvo a até 1 m recupera 2 × NF PM ou o custo de conjuração, o menor.
+
+@@ 28 par
+Repor Magicka
+
+@@ 29 centro
+*Nota: não pode usar a forma Pessoal.*
+
+@@ 30 par
+Resistência Elemental
+
+@@ 31 centro
+O alvo ganha Resistência ([tipo], NF) por 1 rodada.
+
+@@ 32 centro
+Estabiliza um alvo moribundo.
+
+@@ 33 par
+Estabilizar
+
+@@ 34 par
+*Nota: sempre nível 1.* Um Morto-vivo testa Vontade com 30 − 10 × NF. Se falhar, deve gastar PA, Vigor e outros recursos no próximo turno para fugir
+
+@@ 35 par
+Repelir Mortos-vivos
+
+@@ 36 par
+até ficar a pelo menos 40 m. Pode ser conjurado como Reação a um ataque no lugar da defesa, sem Ataques de Oportunidade. Cria proteção mágica com
+
+@@ 37 par
+Proteção
+
+@@ 38 par
+[5 + NF] RB física e mágica. Bloqueio Poderoso é incompatível.
+
+@@ 39 centro
+Poção, Instantâneo
+
+@@ 40 centro
+3 × NF
+
+@@ 41 centro
+Poção, Instantâneo
+
+@@ 42 par
+Manutenção, Poção, [Força, Resistência, Agilidade, Inteligência,
+
+@@ 43 centro
+8 × NF
+
+@@ 44 centro
+Vontade, Percepção,
+
+@@ 45 centro
+Poção, Instantâneo
+
+@@ 46 centro
+Poção, Instantâneo
+
+@@ 47 centro
+3 × NF
+
+@@ 48 par
+[Fogo, Gelo, Choque, Veneno],
+
+@@ 49 centro
+2 × NF
+
+@@ 50 centro
+Poção, Instantâneo
+
+@@ 51 centro
+Manutenção, Toxina
+
+@@ 52 centro
+3 × NF
+
+@@ 53 centro
+Instantâneo, Reforço
+
+@@ 54 centro
+2 × NF

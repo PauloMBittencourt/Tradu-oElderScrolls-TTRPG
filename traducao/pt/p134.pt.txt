@@ -1,0 +1,143 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+**Criatura Invocada**
+
+@@ 5 celula
+**Nível**
+
+@@ 6 celula
+**Custo**
+
+@@ 7 celula
+**Força do Feitiço**
+
+@@ 8 celula
+Atronach de Carne
+
+@@ 9 celula
+Atronach de Carne Gigante
+
+@@ 10 celula
+**Criatura Invocada**
+
+@@ 11 celula
+**Nível**
+
+@@ 12 celula
+**Custo**
+
+@@ 13 celula
+**Força do Feitiço**
+
+@@ 14 celula
+Rato Daédrico
+
+@@ 15 celula
+Scamp
+
+@@ 16 celula
+Banekin
+
+@@ 17 celula
+Cão Infernal
+
+@@ 18 celula
+Clannfear
+
+@@ 19 celula
+Atronach de Fogo
+
+@@ 20 celula
+Hunger
+
+@@ 21 celula
+Dremora Churl
+
+@@ 22 celula
+Dremora Caitiff
+
+@@ 23 celula
+Atronach de Gelo
+
+@@ 24 celula
+Ogrim
+
+@@ 25 celula
+Daedra-Aranha
+
+@@ 26 celula
+Atronach de Choque
+
+@@ 27 celula
+Dremora Kynmarcher
+
+@@ 28 celula
+Auroran
+
+@@ 29 celula
+Crepúsculo Alado
+
+@@ 30 celula
+Aureal (Santa Dourada)
+
+@@ 31 celula
+Mazken (Sedutora Sombria)
+
+@@ 32 celula
+Xivilai
+
+@@ 33 celula
+Lorde Dremora
+
+@@ 34 celula
+Daedroth
+
+@@ 35 titulo
+Romper Vínculo
+
+@@ 36 par
+*O conjurador concentra sua vontade para romper o vínculo de uma criatura invocada que possa ver.* **Direto; Romper Vínculo também é um feitiço de Misticismo**
+
+@@ 37 par
+O conjurador escolhe um alvo a até 50 m com o Traço Invocado. O alvo faz um Teste de Vontade resistido pelo do conjurador, com modificador de [Força do Feitiço], ou é enviado de volta a seu lugar de origem.
+
+@@ 38 titulo
+Invocar Construto
+
+@@ 39 par
+*Invoca um Construto dos reinos de Oblivion e o vincula à vontade do conjurador por algum tempo.* **Manutenção, Elo Mental (Força do Feitiço)**
+
+@@ 40 par
+Invoca um Construto com o Traço Invocado, que aparece a até cinco metros do conjurador. Em seguida, ele faz um teste de Vontade contra os GS do teste de Conjuração. Se o conjurador vencer, o Construto recebe o Traço Vinculado e permanece por **uma rodada**. Se o Construto vencer, não fica Vinculado e pode agir livremente, geralmente matando quem o invocou. Um Construto desvinculado pode testar Vontade ao fim de cada rodada para permanecer em Mundus.
+
+@@ 41 par
+Manter o Construto sob controle impõe ao conjurador Elo Mental igual à [Força do Feitiço]. Role a iniciativa do Construto quando ele surgir; age em seu próprio Turno. Se o feitiço terminar porque o conjurador não fizer Manutenção e a criatura tiver o Traço Vinculado, ela perde o Traço Invocado e retorna ao plano de origem.
+
+@@ 42 par
+Se o feitiço for contido, o máximo de PA da criatura invocada diminui em 1 enquanto ela estiver Vinculada. Se for mantido, ela não repete o teste de Vontade.
+
+@@ 43 par
+Cada vez que comprar o feitiço, escolha um perfil da tabela acima.
+
+@@ 44 titulo
+Invocar Daedra
+
+@@ 45 par
+*Invoca um Daedra dos reinos de Oblivion e o vincula à vontade do conjurador por algum tempo.* **Manutenção, Elo Mental (Força do Feitiço)**
+
+@@ 46 par
+Invoca um Daedra com o Traço Invocado, que aparece a até cinco metros do conjurador. Em seguida, ele faz um teste de Vontade contra os GS do teste de Conjuração. Se o conjurador vencer, o Daedra recebe o Traço Vinculado e permanece por **uma rodada**. Se o Daedra vencer, não fica Vinculado e pode agir livremente, geralmente matando quem o invocou. Um Daedra desvinculado pode testar Vontade ao fim de cada rodada para permanecer em Mundus.
+
+@@ 47 par
+Manter o Daedra sob controle impõe ao conjurador Elo Mental igual à [Força do Feitiço]. Role a iniciativa do Daedra quando ele surgir; age em seu próprio Turno. Se o feitiço terminar porque o conjurador não fizer Manutenção e a criatura tiver o Traço Vinculado, ela perde o Traço Invocado e retorna ao plano de origem.
+
+@@ 48 par
+Se o feitiço for contido, o máximo de PA da criatura invocada diminui em 1 enquanto ela estiver Vinculada. Se for mantido, ela não repete o teste de Vontade. Cada vez que comprar o feitiço, escolha um perfil da tabela acima.

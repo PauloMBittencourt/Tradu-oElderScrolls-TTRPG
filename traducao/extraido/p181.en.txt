@@ -1,0 +1,242 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**ENC**
+
+@@ 3 celula
+**Price**
+
+@@ 4 celula
+Abacus
+
+@@ 5 celula
+Backpack (small) (holds 10 ENC)
+
+@@ 6 celula
+Backpack (large) (holds 20 ENC)
+
+@@ 7 celula
+Bedroll
+
+@@ 8 celula
+Blanket
+
+@@ 9 celula
+Bottle (glass)
+
+@@ 10 celula
+Caltrops (bag of 20)
+
+@@ 11 celula
+Candle
+
+@@ 12 celula
+Case (map/scroll)
+
+@@ 13 celula
+Chain (3 meters)
+
+@@ 14 celula
+Chalk (piece)
+
+@@ 15 celula
+Chest (holds 20 ENC)
+
+@@ 16 celula
+Climber’s Kit
+
+@@ 17 celula
+Crowbar
+
+@@ 18 celula
+Flask
+
+@@ 19 celula
+Grappling Hook
+
+@@ 20 celula
+Hammer/Saw/Mallet/Chisel
+
+@@ 21 celula
+Healer’s Kit
+
+@@ 22 celula
+Holy Symbol
+
+@@ 23 celula
+Hourglass
+
+@@ 24 celula
+Hunting Trap (small cage)
+
+@@ 25 celula
+Hunting Trap (large jaws)
+
+@@ 26 celula
+Ink (bottle)
+
+@@ 27 celula
+Ink Pen
+
+@@ 28 celula
+Iron Spike
+
+@@ 29 celula
+Jug
+
+@@ 30 celula
+Ladder (rope, 3 meters)
+
+@@ 31 celula
+Lantern (bullseye)
+
+@@ 32 celula
+Lantern (hooded)
+
+@@ 33 celula
+Lock (per success threshold)
+
+@@ 34 celula
+Magnifying Glass
+
+@@ 35 celula
+Manacles
+
+@@ 36 celula
+Mirror (small)
+
+@@ 37 celula
+**Type**
+
+@@ 38 celula
+**ENC**
+
+@@ 39 celula
+**Price**
+
+@@ 40 celula
+Oil (flask)
+
+@@ 41 celula
+Paper (10 sheets)
+
+@@ 42 celula
+Parchment (10 sheets)
+
+@@ 43 celula
+Pick (miner)
+
+@@ 44 celula
+Pole (3 meter)
+
+@@ 45 celula
+Pot
+
+@@ 46 celula
+Pouch (holds 5 ENC)
+
+@@ 47 celula
+Quiver (holds 30 arrows/bolts)
+
+@@ 48 celula
+Rations (2 days)
+
+@@ 49 celula
+Rope (hempen, 20 meters)
+
+@@ 50 celula
+Rope (silk, 20 meters)
+
+@@ 51 celula
+in at least one hand)
+
+@@ 52 celula
+Scale (merchant’s)
+
+@@ 53 celula
+Shovel
+
+@@ 54 celula
+Spyglass
+
+@@ 55 celula
+Survival Kit (tinderbox, knife, etc)
+
+@@ 56 celula
+Tent (per person)
+
+@@ 57 celula
+Torch (includes oil)
+
+@@ 58 celula
+Vial (1 potion)
+
+@@ 59 celula
+Water-skin (2 liters)
+
+@@ 60 celula
+Whistle
+
+@@ 61 celula
+**Type**
+
+@@ 62 celula
+**ENC**
+
+@@ 63 celula
+**Price**
+
+@@ 64 celula
+Alchemist (Field) (max depth 4 ingredients)
+
+@@ 65 celula
+Alchemist (Lab)
+
+@@ 66 celula
+*
+
+@@ 67 celula
+Smithy
+
+@@ 68 celula
+*
+
+@@ 69 celula
+Delicate Craft (jeweler, cartographer, etc)
+
+@@ 70 celula
+Simple Craft (potter, carpenter, etc)
+
+@@ 71 celula
+Thief (lockpicks, probes, etc)
+
+@@ 72 celula
+Cooking (travel)
+
+@@ 73 titulo
+Adventuring Gear
+
+@@ 74 par
+Between tools and supplies there are plenty of things that an adventurer might find themselves needing on the road. A superior quality item provides a +10 bonus to any tests associated with it, while an inferior quality one imposes a -10 penalty.
+
+@@ 75 par
+**Containers like the sack, backpack, or chest hold the listed amount of ENC, but halve the total effective value of the ENC contained within them as long as the objects could reasonably fit.**
+
+@@ 76 centro
+**Adventuring Gear**
+
+@@ 77 centro
+Sack (holds 30 ENC, must be carried
+
+@@ 78 titulo
+Tools
+
+@@ 79 par
+Some characters need specialized tools for their profession. Some of these can be easily carried, while others cannot. A superior quality tool set provides a +10 bonus to any tests associated with it, while an inferior quality one imposes a -10 penalty.
+
+@@ 80 centro
+**Tools**
+
+@@ 81 par
+*This tool set is too large for one person to carry and instead requires a small space of its own.

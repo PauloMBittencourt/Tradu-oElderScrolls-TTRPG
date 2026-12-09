@@ -1,0 +1,113 @@
+@@ 1 celula
+**Summoned Creature**
+
+@@ 2 celula
+**Level**
+
+@@ 3 celula
+**Cost**
+
+@@ 4 celula
+**Spell Strength**
+
+@@ 5 celula
+Mudcrab
+
+@@ 6 celula
+Cave Rat
+
+@@ 7 celula
+Slaughterfish
+
+@@ 8 celula
+Dog
+
+@@ 9 celula
+Horker
+
+@@ 10 celula
+Wolf
+
+@@ 11 celula
+Giant Bat
+
+@@ 12 celula
+Giant Snake
+
+@@ 13 celula
+Horse
+
+@@ 14 celula
+Durzog
+
+@@ 15 celula
+Giant Spider
+
+@@ 16 celula
+Lion
+
+@@ 17 celula
+Crocodile
+
+@@ 18 celula
+Dreugh / Land Dreugh
+
+@@ 19 celula
+Bear
+
+@@ 20 celula
+Ogre
+
+@@ 21 celula
+Cave Troll
+
+@@ 22 celula
+Giant
+
+@@ 23 titulo
+Tales of the Wild Hunt
+
+@@ 24 par
+*The Warden has been bestowed the tale of ancient times where monsters were truly wild, unconstrained by the Green Pact, and can empower their familiar with this power.* **Master (Willpower, Personality) Requires: Tales of Brotherhood (X)** The Character’s Familiar summoned with the Tales of Brotherhood may gain the Wild Shape Racial Ability of the Bosmer: Unglamoured on page 38, the effects of which are chosen upon the summoning of the Familiar. Additionally, the familiar gains the Magic quality on all attacks with its natural weapons. Lastly, if the familiar perishes from injury, the Warden can spend a Stamina Point and pay the cost of summoning the Familiar to magically restore it to full health. This can only be done once for each time the familiar is summoned.
+
+@@ 25 titulo
+Frozen Gate
+
+@@ 26 par
+*The Warden tells the tales of people who went into the raging snow of the Frostfall, never to be seen again.* **Journeyman (Willpower, Personality)** The Warden can test Conte Frostfall(+0) and spend 20 Magicka using a Cast Magic Secondary Action to create a portal of ice underneath a target character within 25 meters, causing the target to immediately appear on the ground before the caster within 3 meters. If a valid location is unavailable the effect fails automatically. On a successful cast, the Warden rolls Willpower opposed by the Target’s Evade or Athletics skill if they want to avoid it. This counts as a 4th Level Spell.
+
+@@ 27 titulo
+Secluded Grove
+
+@@ 28 par
+*Through Y’ffre, nature provides a sanctuary in which the Warden and their allies can rest deeply or in safety.* **Adept (Willpower, Personality)** The Warden can choose to invoke the nature’s spirits to provide comfort or safety, within the confines of a small natural area. Calling upon this boon costs 5 Magicka for a Short rest and 15 Magicka for a long rest, spent upon completion of the rest. Choose one of the following:
+
+@@ 29 item
+**Comfort:** The Warden and their allies double the effects gained from a Long or Short rest taken in the defined area. A character can choose to forgo this benefit to instead treat a single Wound of the character’s choice.
+
+@@ 30 item
+**Safety:** The Warden and their allies will not be disturbed by any wildlife with the Bestial trait during their sleep. Additionally, they count as if they had the Light Sleeper Talent. If they already have this talent, they instead gain a +20 bonus to their Observe test for the purposes of noticing potential threats.
+
+@@ 31 titulo
+Conte Y’ffre Spells
+
+@@ 32 par
+This section contains a number of spells for the Conte Y’ffre skill that Wardens may learn through their innate connection with Y’ffre, Lord of the Wild.
+
+@@ 33 par
+These spells have no associated individual spell effects and, as such, cannot be used for enchantments, unconventional spells, or alchemy. Otherwise, casting Conte Y’ffre spells follows the same rules for standard spellcasting.
+
+@@ 34 par
+**{New Spell Attribute: Natural}** Only targets standing on a surface that could sustain natural life in some capacity, such as a forest floor, a dirt road, or a riverbed, can be affected by this spell.
+
+@@ 35 titulo
+Call of Nature
+
+@@ 36 par
+*“... they surged forth, the savage wolves making short work of the poachers and bring peace once more!”* **Upkeep, Mindlock (Spell Strength)**
+
+@@ 37 par
+Summons a creature with the Summoned and Bound traits, which appears within five meters of the caster. The summoned creature persists for 1 round.
+
+@@ 38 par
+Keeping the animal apparition manifested in the world imposes [Spell Str] Mindlock on the caster. Roll initiative for the creature when it’s summoned as it acts on its own Turn. If the spell ends because the caster chooses not to upkeep this spell, the creature loses the Summoned and Bound traits and returns to their plane of origin.

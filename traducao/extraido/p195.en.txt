@@ -1,0 +1,59 @@
+@@ 1 titulo
+Fleshmend
+
+@@ 2 par
+*Used frequently to heal grievous wounds, Fleshmend is popular among any Pain Sorcerer expecting trouble*. **Cost: 125 XP 2 PP per d10** If Fleshmend meets or exceeds the target’s Endurance score, all of the target’s Wounds are immediately considered treated, and the character regains (EB) HP.
+
+@@ 3 par
+If the spell falls short of the target’s Endurance score, the target instead heals for only EB HP. This spell can bring a character to full HP while they have active wounds without maiming them.
+
+@@ 4 titulo
+Trollblood
+
+@@ 5 par
+*Harnessing the power of hypermetabolism and taking inspiration from the trolls that plague Cyrodiil’s wilderness, the Trollblood spell is popular for obvious reasons.* **Cost: 125 XP 2 PP per d10** If Trollblood meets or exceeds the target’s Endurance score, the character gains the Regeneration ([Caster’s WB]) trait for one minute. If the spell falls short of the target’s Endurance score, the target instead gains the Regeneration (1) trait for one minute.
+
+@@ 6 titulo
+Painsurge
+
+@@ 7 par
+*The Pain Sorcerer harnesses the raw power of agony, and lights their targets’ nerves alight.* **Cost: 125 XP 2 PP per d10** If Painsurge meets or exceeds the target’s Endurance score, the target is wracked with crippling pain, and suffers a -30 on all tests for 1 minute.
+
+@@ 8 par
+If the spell falls short of the target’s Endurance score, the target instead suffers a -10 on all tests for one round. This spell does not cause the target to gain Fatigue.
+
+@@ 9 titulo
+Hemorrhage
+
+@@ 10 par
+*Ayleid Pain Sorcerers could use their magics to rupture the organs and blood vessels of their foes.* **Cost: 125 XP 2 PP per d10** If Hemorrhage meets or exceeds the target’s Endurance score, the target immediately gains the Bleeding (2) condition, and suffers the Organ Damage condition, which must be treated exactly as if it were a wound.
+
+@@ 11 par
+If the spell falls short of the target’s Endurance score, the target instead gains the Bleeding (1) condition. This spell does not cause the target to gain Fatigue.
+
+@@ 12 titulo
+Siphon Life
+
+@@ 13 par
+*The Pain Sorcerer strips the flesh and blood off their target to mend their own wounds.* **Cost: 150 XP 3 PP per d10** If Siphon Life meets or exceeds the target’s Endurance score, the target immediately takes 2d10 Magic damage, and the caster is healed for the amount of damage dealt. This ignores Natural Toughness.
+
+@@ 14 par
+If the spell falls short of the target’s Endurance score, the target instead takes 1d10 Magic damage, and the caster heals for half the amount of damage dealt. If a target dies from this spell’s damage, they explode into a fine mist of bone and blood, and cause a Horror -10 test for all characters in the immediate vicinity of the unfortunate victim. This spell does not cause the target to gain Fatigue.
+
+@@ 15 titulo
+Disguise Flesh
+
+@@ 16 par
+*The Pain Sorcerer can disguise and shape the flesh of their target to appear as another.* **Cost: 100 XP 1 PP per d10** If Disguise Flesh meets or exceeds the target’s Endurance score, the target is successfully disguised and can take the form of a specific character or creature the caster personally has seen and memorized the appearance of for one hour.
+
+@@ 17 par
+If the spell falls short of the target’s Endurance score, the target instead can be disguised as a member of a different race or species, but no one in particular for one hour.
+
+@@ 18 titulo
+Blood Frenzy
+
+@@ 19 par
+*The Pain Sorcerer drives their target into a furious blood rage.* **Cost: 100 XP 1 PP per d10** If Blood Frenzy meets or exceeds the target’s Endurance score, the target gains the Frenzy condition and the caster can choose if they maintain their composure or attack the nearest target (friend or foe) for 1 minute.
+
+@@ 20 par
+If the spell falls short of the target’s Endurance score, they gain the Frenzy condition for 1 minute.

@@ -1,0 +1,65 @@
+@@ 1 titulo
+Wounds
+
+@@ 2 par
+{Wounds} represent devestating injuries caused by more damaging attacks, and not just simple cuts and bruises. If a character ever takes damage from a single attack (including enchantments and/ or poisons) in excess of their Wound Threshold (WT), then they take a wound. **Record the amount of damage and hit location**, then follow these steps:
+
+@@ 3 titulo
+Shock Effects
+
+@@ 4 par
+First, the character must make a special Endurance test known as a {Shock Test}, which represents how well the character fares against the initial effects.
+
+@@ 5 item
+If the wound is to the **body**, the character loses an Action Point. If they have none remaining, they begin the next round with one less. If they fail the shock test then they also suffer the crippled body condition.
+
+@@ 6 item
+If the wound is to a **limb**, the character suffers the crippled limb condition (blows to the head instead stun for 1 round). If they fail the shock test, then they also suffer the lost limb condition (lost ear or lost eye for the head). If the wound was caused by magic damage, the following applies:
+
+@@ 7 item
+If the wound is by an attack which includes **fire** damage, the character also must pass a Strength or Agility test or gain the Burning (1) condition.
+
+@@ 8 item
+If the wound is from an attack which includes **magic**, **frost**, or **poison** damage, the character also loses a Stamina point.
+
+@@ 9 item
+If the wound is from an attack which includes **shock** damage, the character also loses Magicka points equal to the damage inflicted.
+
+@@ 10 item
+If the wound is from an attack which includes **multiple magic damage types**, the type that contributed the most damage determines this effect. In case of a tie, the attacker chooses which effect is applied.
+
+@@ 11 par
+**Optional Rule Note: Turn Based AP Refreshing** If you’re using the alternate ruleset for AP refreshing, modify the text in the body Shock Effect from “they begin the next round with one less” to “they begin their next Turn with one less”.
+
+@@ 12 titulo
+Passive Effects
+
+@@ 13 par
+After the shock test has been resolved, the character suffers a -20 to all tests and a -2 to future initiative rolls until the wound is fully healed. The character has 30 seconds (5 rounds) before they drop to 0 HP through blood loss. These effects can be removed by first aid (a Survival or Profession [Medicine] skill test must be performed, which takes 1 Turn and requires a healer’s kit or other supplies), or delayed with magical healing (see below).
+
+@@ 14 par
+**Optional Rule: Alternate Wounds** If your group prefers less bookkeeping and a more forgiving experience, you can use this rule instead of the standard rules for Wounds: Instead of a character taking a Wound when they take damage in excess of their WT, they take a wound if they ever take damage from a critical success on an attack or if an attack reduces them to 0 Health Points.
+
+@@ 15 titulo
+Healing
+
+@@ 16 par
+There are two means by which characters can heal damage and wounds which have been dealt to them: natural healing, and magic healing.
+
+@@ 17 titulo
+Restoring HP
+
+@@ 18 par
+Both magical and natural healing can restore missing HP.
+
+@@ 19 par
+**Magical Healing** Magical healing will always specify an amount of missing HP that it restores, and this happens instantly unless otherwise noted.
+
+@@ 20 par
+**Natural Healing** Characters naturally regenerate a number of missing HP equal to their Endurance bonus each time they take a long rest as long as they have no untreated wounds. This amount is doubled if the character is not doing anything strenuous and is focused entirely on healing themselves (or if another person is caring for them).
+
+@@ 21 titulo
+Healing Wounds
+
+@@ 22 par
+In order for a character to begin to heal wounds, those wounds must be treated first. If a wound is not treated within a number of days equal to the character’s Endurance bonus, the character becomes {Maimed}: any body parts crippled by the wound become crippled permanently and count as being lost.

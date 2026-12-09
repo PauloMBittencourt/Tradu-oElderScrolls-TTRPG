@@ -1,0 +1,107 @@
+@@ 1 celula
+**Type**
+
+@@ 2 celula
+**Strength**
+
+@@ 3 celula
+**Depth**
+
+@@ 4 celula
+**Price**
+
+@@ 5 celula
+Ubiquitous
+
+@@ 6 celula
+Plentiful
+
+@@ 7 celula
+Common
+
+@@ 8 celula
+Uncommon
+
+@@ 9 celula
+Rare
+
+@@ 10 celula
+Very Rare
+
+@@ 11 celula
+Extremely Rare
+
+@@ 12 celula
+Legendary
+
+@@ 13 celula
+**DoS**
+
+@@ 14 celula
+**Maximum Result (any school)**
+
+@@ 15 celula
+2 Common Ingredients
+
+@@ 16 celula
+1 Uncommon Ingredients
+
+@@ 17 celula
+1 Rare Ingredient
+
+@@ 18 celula
+1 Very Rare Ingredient
+
+@@ 19 celula
+1 Extremely Rare Ingredient
+
+@@ 20 celula
+1 Legendary Ingredient
+
+@@ 21 titulo
+Alchemy
+
+@@ 22 par
+Alchemy is the mixing of ingredients, natural and unnatural, in a way that produces a potion magically infused with a particular effect. Alchemists take advantage of magicka stored within the ingredients in order to create potions that can replicate many of the same effects that can be achieved via spellcasting, or deadly poisons to quickly bring their enemies to their knees.
+
+@@ 23 par
+{Potions} are one-use vials of alchemically prepared mixtures, created from alchemical ingredients, that can grant particular magical effects to characters. A list of common potions is provided in Chapter 7. Potions have an ENC of 0.
+
+@@ 24 titulo
+Alchemical Ingredients
+
+@@ 25 par
+The potential power of any potion is limited by the strength of the ingredients used to create it. {Alchemical Ingredients} have three primary attributes: their school, strength, and depth.
+
+@@ 26 par
+The {School} of an ingredient determines which types of effects it can be used to produce. For each effect a character wishes to include within a potion they must use an ingredient corresponding to the school of that effect.
+
+@@ 27 par
+The {Strength} of an ingredient determines the amount of stored magicka within it. The cost of the effect an alchemist wishes to create with those ingredients is limited by the strength of those ingredients. Higher quality ingredients have higher strength values, allowing for more powerful effects to be stored.
+
+@@ 28 par
+The {Depth} of an ingredient determines the complexity and power of effects it can be used to produce. Effects created with this ingredient may not have a spell level above this value.
+
+@@ 29 titulo
+Ingredient Quality
+
+@@ 30 par
+Higher quality ingredients have higher Strength and Depth, allowing for more powerful effects. The following table lists the various quality levels and costs of alchemical ingredients of any given type and their corresponding strength and depth values:
+
+@@ 31 centro
+**Alchemical Ingredients (any school)**
+
+@@ 32 titulo
+Gathering Ingredients
+
+@@ 33 par
+Anyone with a cursory knowledge of Alchemy can identify the most common ingredients, but more skilled alchemists know where to look for higher quality ingredients. To search for ingredients of any type, a character must make an Alchemy skill test for every four hours they spend searching (a maximum of 2 tests per day of downtime spent gathering). Compare their degrees of success to the table below to determine what they find. Characters may choose any school they wish for any ingredients that they gather.
+
+@@ 34 centro
+**Ingredient Gathering (Quality)**
+
+@@ 35 par
+8 Ubiquitious Ingredients OR 4 Plentiful Ingredients OR
+
+@@ 36 par
+A character may also choose to “downgrade” a result to a lower roll. **If a character rolls a critical success when gathering ingredients, they count as having rolled the highest possi ble degrees of success for their target number plus one** (for example, 8 DoS for a TN 74).

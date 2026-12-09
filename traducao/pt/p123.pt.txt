@@ -1,0 +1,113 @@
+@@ 1 par
+**Forma Bestial** O licantropo pode assumir sua Forma Bestial gastando 3 PA numa Ação Principal Estendida. Ao fazê-lo, deixa cair todo o equipamento. A armadura que estiver usando recebe a qualidade Danificado (1). Em seguida, recebe o seguinte:
+
+@@ 2 item
+Recupera PVg até seu máximo e mais 2 PVg acima dele. Os PVg excedentes desaparecem quando a transformação termina.
+
+@@ 3 item
+Aumenta o máximo de PV, mas não os PV atuais, em 10.
+
+@@ 4 item
+Dobra seu Traço Marcado pela Prata.
+
+@@ 5 item
+Traço Visão no Escuro.
+
+@@ 6 item
+Traço Quadrúpede.
+
+@@ 7 item
+Traço Mandíbulas Fortes.
+
+@@ 8 item
+Reduz à metade as penalidades por saltar.
+
+@@ 9 par
+Além disso, recebe o seguinte conforme sua cepa de licantropia:
+
+@@ 10 par
+**Lobisomem**
+
+@@ 11 item
+Armas Naturais (Presas, 1d8 Fendente)
+
+@@ 12 item
+Armas Naturais (Garras, 1d10 Cortante)
+
+@@ 13 item
+Robustez Natural (3)
+
+@@ 14 item
+Agarrar com os Dentes (1 PVg): Se a mordida do lobisomem acertar e resultar num Agarrão, ele se prende ao alvo com toda a força. O Local de Acerto mordido conta como Membro Aleijado até que o Agarrão termine.
+
+@@ 15 par
+**Javali-Homem**
+
+@@ 16 item
+Armas Naturais (Presas, 1d8 Cortante)
+
+@@ 17 item
+Armas Naturais (Garras, 1d10 Cortante)
+
+@@ 18 item
+Robustez Natural (5)
+
+@@ 19 item
+Chifrada (1 PVg): Ao causar dano com um ataque de Presas, o javali-homem pode gastar 1 PVg para causar imediatamente Dano adicional igual a seu BFo.
+
+@@ 20 par
+**Urso-Homem**
+
+@@ 21 item
+Armas Naturais (Presas, 1d10 Fendente ou Esmagamento)
+
+@@ 22 item
+Armas Naturais (Garras, 1d12 Cortante ou Esmagamento)
+
+@@ 23 item
+Robustez Natural (4)
+
+@@ 24 item
+Esmagar (1 PA + 2 PVg): Como Ação Principal, o urso faz um ataque corpo a corpo que causa 2d8 de Dano de Esmagamento a um alvo a até 1 metro. Todas as criaturas de tamanho Padrão ou menor a seu alcance também devem passar num teste de Acrobacia ou Atletismo ou cair.
+
+@@ 25 par
+Por fim, recebe uma nova perícia no Grau 0:
+
+@@ 26 par
+**Instinto Bestial (For, Agi, Per)** Esta perícia representa as capacidades instintivas do licantropo em Forma Bestial. Seus Graus só podem ser aumentados pela compra de Talentos, nunca diretamente. Apenas na Forma Bestial, o licantropo pode usar esta perícia no lugar de qualquer uma das seguintes, com a Característica Regente apropriada:
+
+@@ 27 item
+Estilo de Combate desarmado
+
+@@ 28 item
+Esquiva
+
+@@ 29 item
+Sobrevivência
+
+@@ 30 item
+Furtividade
+
+@@ 31 item
+Atletismo
+
+@@ 32 item
+Acrobacia
+
+@@ 33 item
+Navegação
+
+@@ 34 item
+Observação
+
+@@ 35 par
+**Transformação e Alimentação** O licantropo pode escolher assumir sua Forma Bestial uma vez por dia. Se fizer isso, deve passar num teste de Vontade com penalidade de -5 por dia desde sua última Alimentação Suficiente. Se fracassar, torna-se feroz e hostil a todas as criaturas próximas até se alimentar o bastante.
+
+@@ 36 par
+Uma Alimentação Suficiente exige consumir o equivalente a pelo menos duas criaturas vivas de tamanho Padrão ou o coração de uma criatura de Alma Negra. Em ambos os casos, as vítimas devem ter sido mortas pelo licantropo durante a transformação atual.
+
+@@ 37 par
+Consumir um cadáver exige uma Ação Secundária Estendida de 2 PA. Depois, o licantropo recupera PV iguais ao Bônus de Resistência da criatura consumida. Consumir o coração exige uma Ação Secundária Estendida de 3 PA e restaura PV iguais ao dobro desse Bônus. Isso só conta como Alimentação Suficiente se a criatura tiver Alma Negra.
+
+@@ 38 par
+Uma transformação dura 6 horas. O licantropo pode tentar encerrá-la antes gastando 3 PA e passando num teste de Vontade. O teste sofre -10 por tentativa após a primeira e mais -10 se ele ainda não tiver se alimentado suficientemente nessa transformação. Não pode tentar se estiver feroz. Na lua cheia, é obrigado a se transformar, mesmo que já tenha usado a capacidade naquele dia, e fracassa automaticamente no teste de Vontade dessa transformação.

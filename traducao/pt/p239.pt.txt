@@ -1,0 +1,167 @@
+@@ 1 celula
+**Car.**
+
+@@ 2 celula
+*****
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+*****
+
+@@ 5 celula
+**Proficiências**
+
+@@ 6 celula
+*****
+
+@@ 7 celula
+For
+
+@@ 8 celula
+PV
+
+@@ 9 celula
+Combate
+
+@@ 10 celula
+Res
+
+@@ 11 celula
+LF
+
+@@ 12 celula
+Mágica
+
+@@ 13 celula
+Agi
+
+@@ 14 celula
+PM
+
+@@ 15 celula
+Esquiva
+
+@@ 16 celula
+Int
+
+@@ 17 celula
+PVg
+
+@@ 18 celula
+Observar
+
+@@ 19 celula
+Von
+
+@@ 20 celula
+RI
+
+@@ 21 celula
+Furtividade
+
+@@ 22 celula
+Per
+
+@@ 23 celula
+PA
+
+@@ 24 celula
+Conhecimento
+
+@@ 25 celula
+Pre
+
+@@ 26 celula
+Velocidade
+
+@@ 27 celula
+12 m
+
+@@ 28 celula
+Social
+
+@@ 29 celula
+Moral
+
+@@ 30 celula
+Tamanho
+
+@@ 31 celula
+Grande
+
+@@ 32 celula
+Físico
+
+@@ 33 titulo
+Fragmento de Umbra’Keth
+
+@@ 34 par
+*Umbra’Keth, a Sombra do Conflito, nasceu da Guerra de Bend’r-mahk. Um herói desconhecido o destruiu, mas cada fragmento reteve parte de seu poder. Agora percorrem os espaços entre realidades, passado e futuro, caçando quem atrai sua atenção.* **Sombra; Extremo**
+
+@@ 35 titulo
+Armas e Armadura
+
+@@ 36 item
+**Tentáculos Penumbrais:** 2d6; Esmagamento ou Cortante, Explorar Fraqueza, Laço, Mágica, Comprovada; Alcance 3 m.
+
+@@ 37 item
+**Tentáculos Agarradores:** —; Enredante, Mágica; Alcance 3 m.
+
+@@ 38 item
+**Garras Penumbrais:** 2d8; Fendente, Concussiva, Gancho, Quebra-Escudos, Mágica, Comprovada; Alcance 2 m.
+
+@@ 39 item
+**Resistência Natural (8)**
+
+@@ 40 titulo
+Habilidades Especiais
+
+@@ 41 item
+**Sombras do Além (1 PA + 1 PVg):** uma nuvem negra cobre um raio de 50 m. Luz natural se apaga e a visão de todos na área cai para 2 m. Criaturas Marcadas pelo Sol não sofrem seu efeito enquanto ali estiverem.
+
+@@ 42 item
+**Mestre das Sombras (1 PA):** usa qualquer Poder de Congruência com a ação Conjurar Magia; conhece todos eles.
+
+@@ 43 titulo
+Traços
+
+@@ 44 item
+**Cacofonia de Mundos:** Magia das Sombras usada a até 100 m sofre -10; some +10 às rolagens de Desarmonia.
+
+@@ 45 item
+**Índice de Convergência (8)**
+
+@@ 46 item
+**Criatura da Escuridão:** nunca causa Desarmonia, não possui Magicka e é imune a Magia das Sombras usada contra ela.
+
+@@ 47 item
+**Medo das Sombras:** ao vê-lo pela primeira vez, teste Horror +10; em encontros seguintes, Pânico +10.
+
+@@ 48 item
+**Imunidade (Doença, Veneno, Pânico, Horror, Efeitos de Ilusão, Armas Normais)**
+
+@@ 49 item
+**Resistente à Magia:** repete testes de resistência a magia em que falhar.
+
+@@ 50 item
+**Crânio Grosso:** imune a Atordoamento e Desorientação.
+
+@@ 51 item
+**Resistência (Todo Dano, 2)**
+
+@@ 52 item
+**Sentido Sombrio:** testa Observar para detectar usuários de Magia das Sombras a até 5 km.
+
+@@ 53 item
+**Refletir Feitiço (2):** ao ser afetado por feitiço, role 1d10. Com 2 ou menos, fica imune e o feitiço afeta o conjurador.
+
+@@ 54 item
+**Marcado pelo Sol (3):** perde 1 Ponto de Vigor por hora sob luz solar normal; céu nublado reduz essa perda à metade. Precisa de 1 hora no escuro para remover Fadiga ou recuperar o Vigor perdido assim.
+
+@@ 55 titulo
+Poderes de Congruência
+
+@@ 56 par
+Conhece todos os Poderes de Congruência.

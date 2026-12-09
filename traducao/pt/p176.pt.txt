@@ -1,0 +1,89 @@
+@@ 1 celula
+**Qualidade**
+
+@@ 2 celula
+**Mudança no Perfil**
+
+@@ 3 celula
+**Preço**
+
+@@ 4 celula
+Inferior
+
+@@ 5 celula
+Aumenta a classe de peso em 1 grau.
+
+@@ 6 celula
+Comum
+
+@@ 7 celula
+Sem alteração
+
+@@ 8 celula
+Superior
+
+@@ 9 celula
+Reduz a classe de peso em 1 grau.
+
+@@ 10 titulo
+Armaduras
+
+@@ 11 par
+Os povos de Tamriel usam muitos estilos de armadura para se defender. Esta seção explica as armaduras vestidas e os escudos.
+
+@@ 12 par
+*No campo de batalha, a armadura de um soldado deve refletir sua função. Batedores, cavalaria leve, arqueiros e escaramuçadores devem usar armadura leve. Para essas tropas, mobilidade e velocidade são essenciais.*
+
+@@ 13 centro
+*— Manual de Armaduras*
+
+@@ 14 titulo
+Qualidade de Armaduras e Escudos
+
+@@ 15 par
+A qualidade de fabricação afeta muito a eficácia em combate. A tabela mostra o efeito de cada nível no perfil da armadura ou do escudo.
+
+@@ 16 centro
+**Qualidade de Armaduras e Escudos**
+
+@@ 17 par
+**Qualidades Especiais de Armadura:** Podem aprimorar armaduras existentes e geralmente exigem artesãos habilidosos.
+
+@@ 18 item
+**Rúnica (+25% no preço):** Recebe Mágica e 1 de RA Mágica.
+
+@@ 19 titulo
+Qualidades das Armaduras
+
+@@ 20 par
+Armaduras e escudos podem ter regras especiais chamadas {Qualidades de Armadura}, que representam efeitos e diferenças entre seus tipos.
+
+@@ 21 par
+**Mágica:** Protege contra certos ataques, como os de seres incorpóreos. Escudos com esta qualidade podem bloqueá-los.
+
+@@ 22 par
+**Danificada (X):** Reduz em X todas as RA da peça (física, mágica e outras) ou a RB do escudo. Se a RA ou RB chegar a zero, o item é destruído. Armadura Natural não pode receber a qualidade. Instâncias se acumulam.
+
+@@ 23 titulo
+Classes de Peso
+
+@@ 24 par
+A maioria das armaduras e escudos tem uma classe de peso, expressa pelas qualidades abaixo. Ao combinar peças de tipos diferentes ou carregar escudo, use os efeitos da peça mais pesada.
+
+@@ 25 par
+**(Sem classe):** É leve o suficiente para não impor penalidade.
+
+@@ 26 par
+**Leve:** Impõe −10 em testes de Acrobacia.
+
+@@ 27 par
+**Média:** Impõe −10 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 1.
+
+@@ 28 par
+**Pesada:** Impõe −20 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 2.
+
+@@ 29 par
+**Superpesada:** Impõe −30 em testes baseados em Agilidade (exceto Estilo de Combate) e reduz a Velocidade em 3.
+
+@@ 30 par
+**(Incapacitante):** O personagem não pode se mover e sofre −40 em todos os testes.

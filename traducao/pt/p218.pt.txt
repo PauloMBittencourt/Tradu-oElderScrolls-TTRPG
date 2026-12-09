@@ -1,0 +1,59 @@
+@@ 1 titulo
+Rituais Thu’um
+
+@@ 2 par
+O Thu’um é uma arte antiga com muitas formas ao longo dos séculos. Embora as Palavras de Poder sejam sua manifestação mais conhecida, os nórdicos descobriram outras maneiras de impor a vontade ao mundo com a Voz.
+
+@@ 3 par
+O ritual abaixo mostra um modo, hoje quase esquecido, de as antigas Línguas canalizarem sua Voz.
+
+@@ 4 titulo
+A Língua Atada (GRON SIK)
+
+@@ 5 par
+*Antigamente, as Línguas arrancavam a língua dos maiores inimigos, trançavam-nas numa corda e as imbuíam de Fala. A corda de tendões, chamada Gron-Sik, “atar palavras”, guardava parte do sopro da Língua e podia Falar. O sopro lhe dava força; nós prendiam-no até serem desatados para liberar seu poder. Mas mantê-la viva exigia uma parte do próprio fôlego da Língua.*
+
+@@ 6 par
+O ritual imbui uma corda preparada com línguas inimigas e parte do poder da Língua. Ela permite uso limitado da Voz até quando o usuário está exausto ou impedido de falar.
+
+@@ 7 par
+Criar a corda não exige teste. São necessárias línguas de três adversários poderosos e dignos, cerne fresco de uma spriggan (ingrediente de Restauração extremamente raro) para defumar e animar a carne, e Essência de Aparição de Gelo (ingrediente muito raro de Restauração/Destruição) para evitar que apodreça.
+
+@@ 8 par
+Depois, imbua a corda com uma ou mais Palavras de Poder de um mesmo Grito não lendário que conheça. Escolha as palavras e teste Thu’um como se usasse o Grito, com -10 adicional por palavra após a primeira. Em caso de sucesso, as runas dracônicas aparecem na corda. Todos os ingredientes, exceto as línguas, são consumidos qualquer que seja o resultado.
+
+@@ 9 par
+Anote no perfil da Gron-Sik:
+
+@@ 10 item
+O nome escolhido, geralmente Gron-Sik de “nome do Grito”.
+
+@@ 11 item
+As palavras imbuídas na Gron-Sik.
+
+@@ 12 item
+Os graus de sucesso ao imbuir, chamados de Força de Ligação.
+
+@@ 13 item
+A palavra “Nós” e um espaço para o número.
+
+@@ 14 par
+Ative a Gron-Sik com a ação Conjurar Magia, gastando 1 Nó para usar todas as palavras imbuídas. O Grito tem sucesso automático com graus iguais à Força de Ligação. Em teste resistido, use o bônus de Vontade do portador.
+
+@@ 15 par
+Para alimentá-la, a Língua entrega 1 Ponto de Vigor por Nó desejado, inclusive durante um Descanso Longo. Enquanto atados à Gron-Sik, esses pontos não podem ser recuperados por meios comuns ou mágicos.
+
+@@ 16 titulo
+Exemplo
+
+@@ 17 par
+Gron-Sik de Sopro de Fogo (Yol; Força de Ligação 2; Nós [2])
+
+@@ 18 par
+Essa corda pode ser ativada duas vezes antes de recarregar. Ao usá-la, profere Yol, primeira palavra de Sopro de Fogo, com 2 graus de sucesso automáticos.
+
+@@ 19 titulo
+Quais línguas são dignas?
+
+@@ 20 par
+Isso é subjetivo. Pergunte ao Mestre. Em geral, um adversário digno é um desafio importante, como um antagonista secundário, oficial inimigo, gigante, rei goblin ou, sobretudo, outra Língua.

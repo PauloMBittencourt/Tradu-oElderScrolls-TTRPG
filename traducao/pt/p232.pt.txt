@@ -1,0 +1,23 @@
+@@ 1 par
+**Passo Sombrio** *O personagem entra nas sombras e usa suas correntes para viajar mais rápido.* **Custo:** 100 XP **Dificuldade:** +0 **Efeito (Ação Secundária):** desaparece e reaparece num ponto visível a até IC × 5 metros da posição inicial.
+
+@@ 2 par
+**Pressentimento** *A ligação com as sombras revela perigos iminentes.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito (Ação Secundária):** o próximo ataque bem-sucedido contra o personagem perde tantos graus de sucesso quanto o IC comprometido. Se cair a 0 ou menos, o ataque falha. Dura até o próximo Descanso Longo.
+
+@@ 3 par
+**Desaparecer** *O personagem se esconde nas sombras.* **Custo:** 50 XP **Dificuldade:** +10 **Efeito (Ação Secundária):** fica Invisível por IC rodadas; o efeito termina se atacar, conjurar ou ativar outro poder.
+
+@@ 4 par
+**Imagem Espelhada** *As sombras mostram várias imagens do personagem.* **Custo:** 100 XP **Dificuldade:** +10 − (10 × X) **Efeito (Ação Primária):** cria uma cópia ilusória que surge de seu corpo e dura X minutos. Controla-a com Ação Livre; ela se move normalmente, mas não pode afastar-se mais de IC quilômetros, atacar nem interagir fisicamente. Para distinguir original e cópia ao vê-los juntos pela primeira vez, outros testam Percepção com -5 por ponto de IC. O personagem vê, ouve e fala por meio da cópia.
+
+@@ 5 par
+**Armadura Sombria** *As inúmeras possibilidades das sombras dificultam golpes decisivos.* **Custo:** 75 XP **Dificuldade:** -10 − (5 × X) **Efeito (Ação Secundária):** escolha duração X em rodadas. Ataques contra o personagem sofrem -5 × IC durante esse período.
+
+@@ 6 par
+**Dreno Sombrio** *A translocação suga a essência do alvo.* **Custo:** 75 XP **Dificuldade:** +0 − (5 × X) **Efeito (Ação Primária, Ataque):** escolha alcance X. Um alvo a até X × 5 m sofre imediatamente 2 × IC de dano de Sombra; o personagem se cura na mesma quantidade.
+
+@@ 7 par
+**Fusão Sombria** *O personagem se une a partes de si de outra realidade.* **Custo:** 75 XP **Dificuldade:** -20 **Efeito (Ação Primária):** aumenta uma característica escolhida em 5 × IC por 1 rodada.
+
+@@ 8 par
+**Visão Sombria** *Os olhos se abrem aos segredos das sombras.* **Custo:** 50 XP **Dificuldade:** +20 − (5 × X) **Efeito (Ação Secundária):** escolha X minutos de duração. Enxerga através de sombras e objetos sólidos e ganha Sentidos Sobrenaturais (Vida, 10 × IC) até o fim.

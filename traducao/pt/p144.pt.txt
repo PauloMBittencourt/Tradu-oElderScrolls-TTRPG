@@ -1,0 +1,50 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Nível:**
+
+@@ 3 celula
+**Custo:**
+
+@@ 4 celula
+**[Força]**
+
+@@ 5 celula
+**Nível:**
+
+@@ 6 celula
+**Custo:**
+
+@@ 7 celula
+**[Força]**
+
+@@ 8 titulo
+Estabilizar
+
+@@ 9 par
+*“Espero que nunca precise deste feitiço, mas você ficará grato por conhecê-lo.”* **Direto, Instantâneo**
+
+@@ 10 centro
+**Custo:** 2
+
+@@ 11 par
+Estabiliza um personagem moribundo a até 1 m.
+
+@@ 12 titulo
+Expulsar Mortos-Vivos
+
+@@ 13 par
+*“Ao contrário do que pensam alguns aspirantes a lich, este feitiço serve para repelir os mortos-vivos.”* **Direto, Manutenção**
+
+@@ 14 par
+Um personagem com o Traço Morto-Vivo a até 50 m deve passar em um teste de Vontade com modificador de [Força do Feitiço]. Se falhar, deve gastar no próximo turno os PA, PVg e demais recursos necessários para fugir do conjurador até estar a pelo menos 40 m dele.
+
+@@ 15 titulo
+Proteção
+
+@@ 16 par
+*“Outro modo confiável de reduzir a nada o esforço do inimigo para matar você.”* **Reforçar, Instantâneo; Barreira também é um feitiço de Alteração**
+
+@@ 17 par
+Pode ser lançado como reação a um ataque em vez da defesa normal, sem provocar Ataques de Oportunidade. O conjurador cria uma barreira mágica que funciona como escudo contra todo dano e recebe [Força do Feitiço] de RB Mágica e Física. Bloqueio Poderoso é incompatível com esse escudo.

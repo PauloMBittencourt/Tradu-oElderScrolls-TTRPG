@@ -1,0 +1,38 @@
+@@ 1 titulo
+Rituais da Dor
+
+@@ 2 par
+Rituais de tortura, sofrimento e luz lunar. A maioria prepara uma área para aumentar a eficácia da Magia da Carne lançada nela.
+
+@@ 3 titulo
+Rito da Profanação
+
+@@ 4 par
+**Custo: 100 XP.** Prepare uma sala média ou grande com ritos e invocações. Em geral, custa 1.000 drakes e 1 dia; o Feiticeiro da Dor sempre recebe um Efeito de Corrupção aleatório. O Mestre ajusta tempo e custo pelo tamanho. Faça um teste de Magia da Carne com −10; se falhar, é preciso repetir o tempo de preparo para tentar de novo. No santuário, não há limite de PD, e eles não se perdem com Descanso Longo enquanto o personagem permanecer ali. Ao sair, mantém os PD adquiridos, reduzindo-os ao limite normal se necessário.
+
+@@ 5 par
+O rito costuma permitir lançar outros Rituais da Dor, cujos custos elevados em PD seriam impossíveis de pagar normalmente.
+
+@@ 6 titulo
+Rito da Transformação
+
+@@ 7 par
+**Custo: 200 XP.** Escolha um feitiço de Magia da Carne. O rito custa 100 vezes o custo em PD do feitiço e exige teste de Magia da Carne com −30. Se passar e lançar o feitiço, seus efeitos se tornam permanentes no alvo. Funciona com a maioria dos feitiços, **exceto**:
+
+@@ 8 item
+Remendar Carne
+
+@@ 9 item
+Sifonar Vida
+
+@@ 10 item
+Hemorragia
+
+@@ 11 item
+Sangue de Troll
+
+@@ 12 titulo
+Rito da Feitiçaria Superior
+
+@@ 13 par
+**Custo: 300 XP.** Este rito fortalece um feitiço da dor e pode evitar efeitos negativos no usuário. Por 50 vezes o custo do feitiço em PD, ele produz o efeito completo sem precisar superar a Resistência do alvo e dura o dobro do normal. Exige teste de Magia da Carne com −20.

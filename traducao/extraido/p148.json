@@ -1,0 +1,648 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    65.93599700927734,
+    147.47438049316406,
+    84.2239990234375
+   ]
+  ],
+  "en": "Rite of Conjuring",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    299.0993957519531,
+    96.89399719238281
+   ],
+   [
+    36.466400146484375,
+    95.91300201416016,
+    299.2444152832031,
+    109.89399719238281
+   ],
+   [
+    36.45539855957031,
+    108.91300201416016,
+    299.6453552246094,
+    122.89399719238281
+   ],
+   [
+    36.277198791503906,
+    121.91300201416016,
+    299.1320495605469,
+    135.8939971923828
+   ],
+   [
+    36.24420166015625,
+    134.91299438476562,
+    299.5902404785156,
+    148.8939971923828
+   ],
+   [
+    36.11220169067383,
+    147.91299438476562,
+    301.46038818359375,
+    161.8939971923828
+   ],
+   [
+    34.95830154418945,
+    160.91299438476562,
+    299.14801025390625,
+    174.8939971923828
+   ],
+   [
+    36.543399810791016,
+    173.91299438476562,
+    301.5968017578125,
+    187.8939971923828
+   ],
+   [
+    35.507198333740234,
+    186.91299438476562,
+    301.3675537109375,
+    200.8939971923828
+   ],
+   [
+    36.24420166015625,
+    199.91299438476562,
+    232.0969696044922,
+    213.8939971923828
+   ]
+  ],
+  "en": "The Rite of Conjuring creates a magic circle that is able to hold a Daedric being in place, at the mercy of the whims of the caster. Creating the magic circle requires 1000 drakes worth of mystic incense, candles, and paints and 5 hours of work. The test to create the circle properly is a -30 Lore test, limited by Conjuration. This roll should be made in secret by the GM. The character can choose to test Observe limited by Lore to see if their circle is perfect or imperfect before proceeding. An imperfect circle cannot be fixed, and must be started over, including a new set of supplies and a new test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    225.91299438476562,
+    299.4267578125,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    301.5700988769531,
+    252.8939971923828
+   ],
+   [
+    35.507198333740234,
+    251.91299438476562,
+    299.3836669921875,
+    265.8940124511719
+   ],
+   [
+    36.277198791503906,
+    264.9129943847656,
+    299.1323547363281,
+    278.8940124511719
+   ],
+   [
+    36.25630187988281,
+    277.9129943847656,
+    299.1551513671875,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    299.734130859375,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    299.456298828125,
+    317.8940124511719
+   ],
+   [
+    36.277198791503906,
+    316.9129943847656,
+    299.20819091796875,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    299.4788513183594,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.0867614746094,
+    356.8940124511719
+   ],
+   [
+    35.81740188598633,
+    355.9129943847656,
+    299.1929016113281,
+    369.8940124511719
+   ],
+   [
+    36.466400146484375,
+    368.9129943847656,
+    299.1892395019531,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    299.2156066894531,
+    395.8940124511719
+   ],
+   [
+    36.11220169067383,
+    394.9129943847656,
+    299.10052490234375,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    253.570068359375,
+    421.8940124511719
+   ]
+  ],
+  "en": "After creating the circle, the character can summon a Daedra exactly as normal using the Summoning spell into the circle. After summoning the Daedra, the conjurer and the Daedra must test Opposed Willpower over an Extended test that takes place over a minute. The Daedra cannot leave the magic circle or otherwise affect the world beyond the circle. If the Conjurer achieves 10 DoS before the Daedra, it is successfully Bound to both Mundus and the Conjurer’s will. The Daedra functions exactly the same as a regular summoned Daedra, including imposing the regular Mindlock trait, but it no longer costs Magicka Points to maintain the summoned creature’s presence and loses the Summoned trait, and if it dies, its body remains in Mundus. If the Daedra wins the Opposed Willpower, the Conjurer can choose to retry the test, but must pay the Magicka to keep the Daedra in Mundus for another minute.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    433.9129943847656,
+    301.70556640625,
+    447.8940124511719
+   ],
+   [
+    36.45539855957031,
+    446.9129943847656,
+    299.2658996582031,
+    460.8940124511719
+   ],
+   [
+    36.277198791503906,
+    459.9129943847656,
+    281.23175048828125,
+    473.8940124511719
+   ]
+  ],
+  "en": "If the circle is imperfect the Daedra is summoned unbound, cannot be subjugated, and is free to cross the threshold and murder the conjurer and everyone in the immediate area.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    485.9129943847656,
+    299.0382995605469,
+    499.8940124511719
+   ],
+   [
+    36.0077018737793,
+    498.9129943847656,
+    299.380126953125,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.378173828125,
+    525.8939819335938
+   ],
+   [
+    36.24420166015625,
+    524.9130249023438,
+    299.391845703125,
+    538.8939819335938
+   ],
+   [
+    36.0077018737793,
+    537.9130249023438,
+    146.27059936523438,
+    551.8939819335938
+   ]
+  ],
+  "en": "Additionally, the caster may choose to conjure a bound Daedric weapon instead of creature. To do so, create the circle as normal and place an ebony item in it. Make the Conjuration test as normal, as well as spend either a Daedra heart or soul gem filled with the soul of a Daedra.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    563.9130249023438,
+    299.1065673828125,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    299.36334228515625,
+    590.8939819335938
+   ],
+   [
+    36.466400146484375,
+    589.9130249023438,
+    299.8173828125,
+    603.8939819335938
+   ],
+   [
+    36.466400146484375,
+    602.9130249023438,
+    299.831298828125,
+    616.8939819335938
+   ],
+   [
+    36.0077018737793,
+    615.9130249023438,
+    206.40646362304688,
+    629.8939819335938
+   ]
+  ],
+  "en": "If successful, the ebony item is transformed into a Daedric item of the same type. If the Daedra in which the heart or soul energy came from was 500 or lower, the weapon is of Inferior quality, if it was 501-1000, it is of standard quality, and if it was 1001-1500, it is of Superior quality.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    65.93599700927734,
+    498.04888916015625,
+    84.2239990234375
+   ]
+  ],
+  "en": "Rite of the Creation of Flesh",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9142150878906,
+    82.91300201416016,
+    578.2120971679688,
+    96.89399719238281
+   ],
+   [
+    315.0351867675781,
+    95.91300201416016,
+    578.1528930664062,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    367.6152648925781,
+    122.89399719238281
+   ]
+  ],
+  "en": "Powerful mages, often necromancers, know the ritual to use flesh and the essence of Daedra to form a Flesh Atronach bound to their will.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.410400390625,
+    134.91299438476562,
+    578.3204956054688,
+    148.8939971923828
+   ],
+   [
+    315.0902099609375,
+    147.91299438476562,
+    578.2420654296875,
+    161.8939971923828
+   ],
+   [
+    314.9031982421875,
+    160.91299438476562,
+    580.4981689453125,
+    174.8939971923828
+   ],
+   [
+    315.4664001464844,
+    173.91299438476562,
+    578.4268798828125,
+    187.8939971923828
+   ],
+   [
+    314.9031982421875,
+    186.91299438476562,
+    578.3862915039062,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    577.6668090820312,
+    213.8939971923828
+   ]
+  ],
+  "en": "To do so requires 6 hours of work correctly filling a circle with Osseous Marrow, Dermis Membrane, Essence of Breath and Blood Liqueur. These special ingredients can rarely be bought, and must instead be found. They can be harvested from slain Daedra by making a -20 Alchemy test limited by Lore, though a single Daedra can only usually supply one of these at a time.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.0902099609375,
+    225.91299438476562,
+    580.5027465820312,
+    239.8939971923828
+   ],
+   [
+    315.4664001464844,
+    238.91299438476562,
+    578.7734375,
+    252.8939971923828
+   ],
+   [
+    314.85040283203125,
+    251.91299438476562,
+    578.3047485351562,
+    265.8940124511719
+   ],
+   [
+    315.24420166015625,
+    264.9129943847656,
+    578.6751708984375,
+    278.8940124511719
+   ],
+   [
+    315.0076904296875,
+    277.9129943847656,
+    578.4208984375,
+    291.8940124511719
+   ],
+   [
+    315.2673034667969,
+    290.9129943847656,
+    580.552978515625,
+    304.8940124511719
+   ],
+   [
+    315.4664001464844,
+    303.9129943847656,
+    533.6624755859375,
+    317.8940124511719
+   ]
+  ],
+  "en": "Once the ingredients are harvested and placed in the circle, as well as the 6 hours have passed, make a +0 Conjuration or Necromancy test. On a success, the Flesh Atronach raises from the circle with the Bound trait. The atronach has no weaponry when raised, so you must affix it yourself. Your GM should handle how you may find or create the atronach’s weaponry, either by finding a smith to do it or something else.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    329.9129943847656,
+    578.8724975585938,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    578.2827758789062,
+    356.8940124511719
+   ],
+   [
+    315.2221984863281,
+    355.9129943847656,
+    373.7411193847656,
+    369.8940124511719
+   ]
+  ],
+  "en": "If the character wishes to create a Hulking Flesh Atronach it instead requires two of each ingredient but follows the same ritual process.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    377.9360046386719,
+    400.25042724609375,
+    396.2239990234375
+   ]
+  ],
+  "en": "Rite of Focus",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    394.9129943847656,
+    581.7113037109375,
+    408.8940124511719
+   ],
+   [
+    315.24420166015625,
+    407.9129943847656,
+    578.4583129882812,
+    421.8940124511719
+   ],
+   [
+    315.2673034667969,
+    420.9129943847656,
+    578.2874755859375,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    578.1793212890625,
+    447.8940124511719
+   ],
+   [
+    315.25628662109375,
+    446.9129943847656,
+    578.4891357421875,
+    460.8940124511719
+   ],
+   [
+    315.54339599609375,
+    459.9129943847656,
+    555.5381469726562,
+    473.8940124511719
+   ]
+  ],
+  "en": "Allows a character to turn a weapon into a magical “focus” through which Magicka can be channeled. This requires an hour of ritual preparation followed by a five minute ritual and an Enchant test made at a +0 bonus. The character must also pay 200 magicka from any source using the rules for ritual spellcasting. On success, weapon gains the Focus quality.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    314.9880065917969,
+    481.9360046386719,
+    522.08251953125,
+    500.2239990234375
+   ]
+  ],
+  "en": "Rite of Morpholithic Inscription",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    498.9129943847656,
+    578.4013671875,
+    512.8939819335938
+   ],
+   [
+    314.9031982421875,
+    511.9129943847656,
+    578.578857421875,
+    525.8939819335938
+   ],
+   [
+    315.0902099609375,
+    524.9130249023438,
+    578.13330078125,
+    538.8939819335938
+   ],
+   [
+    315.2771911621094,
+    537.9130249023438,
+    578.1541748046875,
+    551.8939819335938
+   ],
+   [
+    315.4554138183594,
+    550.9130249023438,
+    578.5775756835938,
+    564.8939819335938
+   ],
+   [
+    315.4664001464844,
+    563.9130249023438,
+    578.1082763671875,
+    577.8939819335938
+   ],
+   [
+    315.0351867675781,
+    576.9130249023438,
+    578.7051391601562,
+    590.8939819335938
+   ],
+   [
+    315.2771911621094,
+    589.9130249023438,
+    578.1334838867188,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    464.9112854003906,
+    616.8939819335938
+   ]
+  ],
+  "en": "Allows a character to create a Sigil Stone. This requires a rare Daedric morpholith: a variety of soul gem found only in Oblivion. This ritual is guarded knowledge known only to the most experienced masters of Conjuration and Mysticism. The character must first prepare a chamber sealed against all daylight and disturbances, roofed and walled with white stone, and floored with black tiles. All surfaces within the chamber must be ritually purified with a solution of void salts (an expensive alchemical ingredient [mysticism]).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    628.9130249023438,
+    578.1294555664062,
+    642.8939819335938
+   ],
+   [
+    315.4664001464844,
+    641.9130249023438,
+    578.4405517578125,
+    655.8939819335938
+   ],
+   [
+    315.0076904296875,
+    654.9130249023438,
+    578.5576782226562,
+    668.8939819335938
+   ],
+   [
+    315.24420166015625,
+    667.9130249023438,
+    578.4413452148438,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    424.00115966796875,
+    694.8939819335938
+   ]
+  ],
+  "en": "A foursquare table must be placed in the center of a room with a dish to receive the morpholith. Four censers shall be prepared with incense compounded from gorvix (an expensive alchemical ingredient [mysticism]) and harrada (an expensive alchemical ingredient [conjuration]).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

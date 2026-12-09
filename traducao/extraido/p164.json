@@ -1,0 +1,1248 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    81.07420349121094,
+    476.2599182128906,
+    104.94419860839844,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Name**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    285.676513671875,
+    476.2599182128906,
+    382.9255676269531,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Effect (SL = Spell Level)**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    537.8619995117188,
+    476.2599182128906,
+    556.7219848632812,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Cost**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    491.6841735839844,
+    144.06370544433594,
+    504.3941955566406
+   ]
+  ],
+  "en": "[Fire, Frost, Shock, Poison]",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    491.6841735839844,
+    325.05157470703125,
+    504.3941955566406
+   ]
+  ],
+  "en": "Weapon deals SL additional [Type] damage.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    491.6841735839844,
+    564.6619262695312,
+    504.3941955566406
+   ]
+  ],
+  "en": "300 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    506.9341125488281,
+    67.23470306396484,
+    519.6441040039062
+   ]
+  ],
+  "en": "Fatigue",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    506.9341125488281,
+    493.9895935058594,
+    519.6441040039062
+   ]
+  ],
+  "en": "Weapon causes the target to test Endurance with a (30-[10 x SL]) modifier or lose 1 SP.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    506.9341125488281,
+    564.6619262695312,
+    519.6441040039062
+   ]
+  ],
+  "en": "200 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    522.1840209960938,
+    71.85469818115234,
+    534.8939819335938
+   ]
+  ],
+  "en": "Sunlight",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 10
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    522.1840209960938,
+    389.1015625,
+    534.8939819335938
+   ]
+  ],
+  "en": "Weapon deals SL additional fire damage. Counts as sunlight.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 11
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    522.1840209960938,
+    564.6619262695312,
+    534.8939819335938
+   ]
+  ],
+  "en": "400 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 12
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    537.4338989257812,
+    97.40470123291016,
+    550.1438598632812
+   ]
+  ],
+  "en": "Drain Magicka",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 13
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    537.4338989257812,
+    324.5815124511719,
+    550.1438598632812
+   ]
+  ],
+  "en": "Weapon causes the target to lose 4 x SL MP.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 14
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    537.4338989257812,
+    564.6619262695312,
+    550.1438598632812
+   ]
+  ],
+  "en": "200 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 15
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    564.683837890625,
+    138.1337127685547,
+    577.393798828125
+   ]
+  ],
+  "en": "[fire, frost, shock, poison]",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 16
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    558.683837890625,
+    442.78961181640625,
+    571.393798828125
+   ]
+  ],
+  "en": "Weapon causes the target to gain Weakness ([Type], SL) trait for Y rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 17
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    522.4669799804688,
+    558.683837890625,
+    572.1170043945312,
+    571.393798828125
+   ]
+  ],
+  "en": "200 x SL x Y",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 18
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    579.9337158203125,
+    113.4237060546875,
+    592.6436767578125
+   ]
+  ],
+  "en": "Weakness to Magic",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 19
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    579.9337158203125,
+    440.30059814453125,
+    592.6436767578125
+   ]
+  ],
+  "en": "Weapon causes the target to gain Weakness (magic, SL) trait for Y rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 20
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    522.4669799804688,
+    579.9337158203125,
+    572.1170043945312,
+    592.6436767578125
+   ]
+  ],
+  "en": "300 x SL x Y",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 21
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    595.1836547851562,
+    70.10470581054688,
+    607.8936157226562
+   ]
+  ],
+  "en": "Paralyze",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 22
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    595.1836547851562,
+    462.11962890625,
+    607.8936157226562
+   ]
+  ],
+  "en": "Target tests Willpower at a (30-[10 x SL]) modifier or is Paralyzed for Y rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 23
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    522.4669799804688,
+    595.1836547851562,
+    572.1170043945312,
+    607.8936157226562
+   ]
+  ],
+  "en": "300 x SL x Y",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 24
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    616.4335327148438,
+    140.73471069335938,
+    629.1434936523438
+   ]
+  ],
+  "en": "Soul Trap (counts as SL 2)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 25
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    622.4335327148438,
+    494.6294860839844,
+    635.1434936523438
+   ]
+  ],
+  "en": "ate soul gem of the wielder’s choice (soul energy cannot exceed the max size of the gem).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 26
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    637.6834106445312,
+    84.0947036743164,
+    650.3933715820312
+   ]
+  ],
+  "en": "Absorb Life",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 27
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    637.6834106445312,
+    497.91265869140625,
+    650.3933715820312
+   ]
+  ],
+  "en": "The wielder regenerates SL HP, capped at the damage dealt for that hit (after mitigation).",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 28
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    637.6834106445312,
+    564.6619262695312,
+    650.3933715820312
+   ]
+  ],
+  "en": "375 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 29
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    652.9332885742188,
+    102.06470489501953,
+    665.6432495117188
+   ]
+  ],
+  "en": "Absorb Magicka",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 30
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    652.9332885742188,
+    500.9004821777344,
+    665.6432495117188
+   ]
+  ],
+  "en": "Weapon causes the target to lose 4 x SL MP, wielder regains MP equal to the amount lost.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 31
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    652.9332885742188,
+    564.6619262695312,
+    665.6432495117188
+   ]
+  ],
+  "en": "300 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 32
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    668.1832275390625,
+    66.59469604492188,
+    680.8931884765625
+   ]
+  ],
+  "en": "Dispel",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 33
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    668.1832275390625,
+    470.95953369140625,
+    680.8931884765625
+   ]
+  ],
+  "en": "Dispels magical effects of SL or lower. Constant enchants return after 1d4 rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 34
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    668.1832275390625,
+    564.6619262695312,
+    680.8931884765625
+   ]
+  ],
+  "en": "300 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 35
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    683.43310546875,
+    86.2947006225586,
+    696.14306640625
+   ]
+  ],
+  "en": "Disintegrate",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 36
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    683.43310546875,
+    492.4786071777344,
+    696.14306640625
+   ]
+  ],
+  "en": "Weapon applies Damaged (SL) to armor struck, or weapons used to parry or counter it.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 37
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    529.921875,
+    683.43310546875,
+    564.6619262695312,
+    696.14306640625
+   ]
+  ],
+  "en": "500 x SL",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 38
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    698.6830444335938,
+    91.13468933105469,
+    711.3930053710938
+   ]
+  ],
+  "en": "Turn Undead",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 39
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    698.6830444335938,
+    505.858642578125,
+    711.3930053710938
+   ]
+  ],
+  "en": "Target w/Undead trait tests Willpower with a (30-[10 x SL]) modifier or flees for Y rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 40
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    522.4669799804688,
+    698.6830444335938,
+    572.1170043945312,
+    711.3930053710938
+   ]
+  ],
+  "en": "150 x SL x Y",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 41
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    39.11470031738281,
+    713.9330444335938,
+    66.0947036743164,
+    726.6430053710938
+   ]
+  ],
+  "en": "Silence",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 42
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    154.90350341796875,
+    713.9330444335938,
+    458.109619140625,
+    726.6430053710938
+   ]
+  ],
+  "en": "Target tests Willpower at a (30-[10 x SL]) modifier or is Silenced for Y rounds.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 43
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    522.4669799804688,
+    713.9330444335938,
+    572.1170043945312,
+    726.6430053710938
+   ]
+  ],
+  "en": "200 x SL x Y",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 44
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.06119918823242,
+    65.93599700927734,
+    173.04200744628906,
+    84.2239990234375
+   ]
+  ],
+  "en": "Strike Enchantments",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 45
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    82.91300201416016,
+    298.3583984375,
+    96.89399719238281
+   ]
+  ],
+  "en": "This section contains rules for creating/using strike enchantments.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 46
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.25090026855469,
+    109.11100006103516,
+    82.04490661621094,
+    122.3219985961914
+   ],
+   [
+    36.145198822021484,
+    121.91300201416016,
+    299.5422058105469,
+    135.8939971923828
+   ],
+   [
+    36.416900634765625,
+    134.91299438476562,
+    299.3927001953125,
+    148.8939971923828
+   ],
+   [
+    36.45539855957031,
+    147.91299438476562,
+    299.2325134277344,
+    161.8939971923828
+   ],
+   [
+    36.4994010925293,
+    160.91299438476562,
+    299.22210693359375,
+    174.8939971923828
+   ],
+   [
+    36.24420166015625,
+    173.91299438476562,
+    299.2420959472656,
+    187.8939971923828
+   ],
+   [
+    36.543399810791016,
+    186.91299438476562,
+    298.684326171875,
+    200.8939971923828
+   ]
+  ],
+  "en": "**The Basics** Strike enchantments are augmentations applied to weapons that grant some sort of offensive effect when the weapon is used in combat. **The effects of strike enchantments are applied on any successful hit with the weapon.** Strike enchantments do not need to be recharged like cast enchantments and have no soul energy pool. Ammo enchanted this way only works once.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 47
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0098991394043,
+    213.11099243164062,
+    108.70891571044922,
+    226.32200622558594
+   ],
+   [
+    36.145198822021484,
+    225.91299438476562,
+    299.5157775878906,
+    239.8939971923828
+   ],
+   [
+    36.24420166015625,
+    238.91299438476562,
+    105.2571029663086,
+    252.8939971923828
+   ]
+  ],
+  "en": "**Learning Effects** Strike enchantments use a unique set of effects drawn from the table below.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 48
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    264.3919982910156,
+    129.25120544433594,
+    278.3840026855469
+   ]
+  ],
+  "en": "Step 1: Choose Item",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 49
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.925201416015625,
+    277.9129943847656,
+    299.1452941894531,
+    291.8940124511719
+   ],
+   [
+    36.466400146484375,
+    290.9129943847656,
+    301.5113525390625,
+    304.8940124511719
+   ],
+   [
+    36.277198791503906,
+    303.9129943847656,
+    299.412841796875,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    301.4226379394531,
+    330.8940124511719
+   ],
+   [
+    35.507198333740234,
+    329.9129943847656,
+    299.0702819824219,
+    343.8940124511719
+   ],
+   [
+    36.24420166015625,
+    342.9129943847656,
+    299.38616943359375,
+    356.8940124511719
+   ],
+   [
+    36.26729965209961,
+    355.9129943847656,
+    111.43030548095703,
+    369.8940124511719
+   ]
+  ],
+  "en": "First the enchanter must pick an item to enchant. Strike enchantments can be applied to any ranged or melee weapon, but only some weapons will have an enchantment level high enough to reasonably support more powerful enchantments. Ammunition can be enchanted in “batches” of 25 shots (use the EL of one shot). Items without a listed enchantment level have an EL of 10.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 50
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    381.3919982910156,
+    157.47520446777344,
+    395.3840026855469
+   ]
+  ],
+  "en": "Step 2: Choose Soul Gem",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 51
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.850399017333984,
+    394.9129943847656,
+    299.60614013671875,
+    408.8940124511719
+   ],
+   [
+    36.24420166015625,
+    407.9129943847656,
+    301.389404296875,
+    421.8940124511719
+   ],
+   [
+    36.0901985168457,
+    420.9129943847656,
+    299.1441650390625,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    203.7862548828125,
+    447.8940124511719
+   ]
+  ],
+  "en": "Next the enchanter must pick the soul gem they will use for the enchantment. This gem must contain stored soul energy. Once a soul gem has been used to create an enchantment it is destroyed, and any excess energy is lost.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 52
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    259.10211181640625,
+    460.1109924316406,
+    352.8990478515625,
+    473.3219909667969
+   ]
+  ],
+  "en": "**Strike Enchantments**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 53
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    39.11470031738281,
+    552.683837890625,
+    117.58470916748047,
+    565.393798828125
+   ]
+  ],
+  "en": "Elemental Weakness",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 54
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    154.90350341796875,
+    610.4335327148438,
+    512.6076049804688,
+    623.1434936523438
+   ]
+  ],
+  "en": "If a target struck by this weapon dies within 1 minute, its soul is trapped within an appropri",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 55
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    483.382080078125,
+    70.38400268554688
+   ]
+  ],
+  "en": "Step 3: Choose Enchantment Effect",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 56
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    69.91300201416016,
+    578.5159301757812,
+    83.89399719238281
+   ],
+   [
+    315.24420166015625,
+    82.91300201416016,
+    579.2938842773438,
+    96.89399719238281
+   ],
+   [
+    315.4554138183594,
+    95.91300201416016,
+    578.021484375,
+    109.89399719238281
+   ],
+   [
+    315.24420166015625,
+    108.91300201416016,
+    578.1558227539062,
+    122.89399719238281
+   ],
+   [
+    315.24420166015625,
+    121.91300201416016,
+    578.474365234375,
+    135.8939971923828
+   ],
+   [
+    315.24420166015625,
+    134.91299438476562,
+    580.5445556640625,
+    148.8939971923828
+   ],
+   [
+    315.24420166015625,
+    147.91299438476562,
+    396.0502624511719,
+    161.8939971923828
+   ]
+  ],
+  "en": "Strike enchantments use a unique set of effects drawn from the table Strike Enchantments table at the end of this section: choose the desired effect (at most one, unless the character has the Manifold Enchanter (page 77) talent and spell level. The total cost of the effects chosen must be equal to or lower than the soul energy contained in the chosen gem and, by extension, the EL of the item.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 57
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    173.39199829101562,
+    466.4512023925781,
+    187.38400268554688
+   ]
+  ],
+  "en": "Step 4: Create the Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 58
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.85040283203125,
+    186.91299438476562,
+    580.2913818359375,
+    200.8939971923828
+   ],
+   [
+    313.95831298828125,
+    199.91299438476562,
+    578.1887817382812,
+    213.8939971923828
+   ],
+   [
+    315.4554138183594,
+    212.91299438476562,
+    543.2083129882812,
+    226.8939971923828
+   ],
+   [
+    313.95831298828125,
+    225.91299438476562,
+    578.7589721679688,
+    239.8939971923828
+   ],
+   [
+    315.2991943359375,
+    238.91299438476562,
+    578.0271606445312,
+    252.8939971923828
+   ],
+   [
+    315.4664001464844,
+    251.91299438476562,
+    578.5125122070312,
+    265.8940124511719
+   ],
+   [
+    315.2771911621094,
+    264.9129943847656,
+    513.9482421875,
+    278.8940124511719
+   ]
+  ],
+  "en": "Now the enchanter can attempt to create the enchantment. This requires a ritual that lasts approximately eight hours and consumes materials worth approximately 100 drakes. The enchanter then makes an enchant skill test with a -10 penalty for each level by which the total spell levels of all chosen effects exceed their enchant skill rank (if applicable). Failing the test means that effect is not successfully enchanted.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 59
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    290.3919982910156,
+    452.1831970214844,
+    304.3840026855469
+   ]
+  ],
+  "en": "Step 5: Finalize Enchantment",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 60
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    303.9129943847656,
+    578.2705688476562,
+    317.8940124511719
+   ],
+   [
+    315.4664001464844,
+    316.9129943847656,
+    578.5581665039062,
+    330.8940124511719
+   ],
+   [
+    315.54339599609375,
+    329.9129943847656,
+    578.1970825195312,
+    343.8940124511719
+   ],
+   [
+    315.54339599609375,
+    342.9129943847656,
+    487.3612365722656,
+    356.8940124511719
+   ]
+  ],
+  "en": "Regardless of the outcome of the tests, the soul gem is destroyed and its energy is lost. If the enchanter passes a test, then they successfully create the enchanted item. Write down the details somewhere you can reference them later.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 61
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    333.0649108886719,
+    369.8299865722656,
+    519.352294921875,
+    382.5400085449219
+   ],
+   [
+    332.9725036621094,
+    382.8299865722656,
+    539.1325073242188,
+    395.5400085449219
+   ],
+   [
+    333.5015869140625,
+    395.8299865722656,
+    543.4896850585938,
+    408.5400085449219
+   ],
+   [
+    333.1859130859375,
+    408.8299865722656,
+    524.9940795898438,
+    421.5400085449219
+   ]
+  ],
+  "en": "**Optional Rule - Strike Enchantment Charges** If you want strike enchantments to function like cast enchantments, divide the final cost by ten and use the Soul Energy and Enchant Levels (page 165) rules.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 62
+ }
+]

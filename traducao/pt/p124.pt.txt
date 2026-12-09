@@ -1,0 +1,98 @@
+@@ 1 celula
+**Linhagem**
+
+@@ 2 celula
+**For**
+
+@@ 3 celula
+**Res**
+
+@@ 4 celula
+**Agi**
+
+@@ 5 celula
+**Von**
+
+@@ 6 celula
+**Per**
+
+@@ 7 celula
+**Pre**
+
+@@ 8 celula
+Aundae
+
+@@ 9 celula
+Berne
+
+@@ 10 celula
+Cyrodílica
+
+@@ 11 celula
+Quarra
+
+@@ 12 celula
+Volkihar
+
+@@ 13 titulo
+Vampirismo
+
+@@ 14 par
+Personagens que completam a transformação em vampiros recebem os seguintes Traços:
+
+@@ 15 item
+Marcado pelo Sol (2)
+
+@@ 16 item
+Amaldiçoado pela Aurora (1)
+
+@@ 17 item
+Visão no Escuro
+
+@@ 18 item
+Fraqueza (Fogo, 2)
+
+@@ 19 item
+Resistir a Armas Comuns (2)
+
+@@ 20 item
+Morto-Vivo
+
+@@ 21 item
+Armas Naturais (Presas, 1d6 Fendente, Magia)
+
+@@ 22 item
+Doente (-20, [Cepa + Linhagem]) Além disso, o perfil das Armas Naturais que o personagem já possuía ganha a qualidade Cortante.
+
+@@ 23 par
+**Linhagens** Todo vampiro pertence a uma linhagem específica. As mais comuns são Aundae, Quarra, Berne, Cyrodílica e Volkihar. A linhagem é transmitida aos vampiros que ele cria por meio da cepa de sua doença. Vampiros recebem aumentos permanentes em suas Características conforme a linhagem, como mostra a tabela abaixo:
+
+@@ 24 par
+Também recebem um dos benefícios passivos abaixo, conforme a linhagem:
+
+@@ 25 par
+**Aundae: Sangue Arcano** O personagem recebe o Traço Poço de Poder (10).
+
+@@ 26 par
+**Berne: Invisível, Inaudível, Desconhecido** O personagem recebe o Traço Camaleão (-10) sob luz fraca, na escuridão ou, a critério do Mestre, em áreas lotadas.
+
+@@ 27 par
+**Cyrodílica: Máscara Mortal** O personagem ignora o dano do Traço Amaldiçoado pela Aurora. Sob luz solar direta e sem cobertura suficiente, seu máximo de PA diminui em 1. Testes de Observação ou Investigação para identificar sua natureza vampírica sofrem -50.
+
+@@ 28 par
+**Quarra: Vigor do Túmulo** O máximo de PVg do personagem aumenta em 1.
+
+@@ 29 par
+**Volkihar: Caminhante do Gelo** O personagem pode atravessar livremente gelo sólido. Se terminar o Turno dentro do gelo, é esmagado aos poucos e sofre 2d8 de dano que ignora Proteção ao fim de cada Turno.
+
+@@ 30 par
+**A Sede** Vampiros devem se alimentar de uma criatura de Alma Negra pelo menos uma vez por dia. Se passarem mais de um dia sem se alimentar, não recebem os benefícios de Descanso Curto nem Longo e perdem o benefício passivo da linhagem até se alimentarem novamente.
+
+@@ 31 par
+Para se alimentar, o alvo deve estar Contido, indefeso, enfeitiçado ou vulnerável de outra forma. O vampiro faz um ataque padrão com suas Presas e recupera PV iguais ao dano causado após a mitigação. Se causar pelo menos 1 ponto de dano dessa forma, a Resistência do alvo diminui em 10 até após seu próximo Descanso Longo. Se não causar dano, isso não conta como alimentação adequada naquele dia.
+
+@@ 32 par
+Se o alvo estiver indefeso ou preencher as condições para um Golpe de Misericórdia, o vampiro pode gastar 2 PA para drenar todo o seu sangue, matando-o e recuperando PV iguais aos PV restantes do alvo. Depois disso, perde todos os PA restantes. Isso sacia sua sede por dois dias.
+
+@@ 33 par
+**Sanguifagia** Vampiros às vezes se alimentam de outros vampiros para obter seus poderes. Se matar outro vampiro ao se alimentar dele, o personagem recebe a capacidade passiva da linhagem da vítima por um dia.

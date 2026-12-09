@@ -1,0 +1,29 @@
+@@ 1 titulo
+Become Ethereal
+
+@@ 2 par
+*The Thu’um reaches out to the Void, changing your form to one that cannot harm, or be harmed.* **Difficulty:** -10, -10 for each word beyond the first. F2M **Feim : Fade** Character cannot be affected by attacks, spell effects, or other aspects of the physicial world for four rounds. Additionally, they can move through the world as if they had the Incorporeal trait. They may end this effect before the duration ends as a Free Action. Z3 **Zii : Spirit** Same as Feim, except the duration is eight rounds. GRON **Gron : Bind** Same as Feim, except the duration is sixteen rounds.
+
+@@ 3 titulo
+Clear Skies
+
+@@ 4 par
+*The winds themselves yield before the Thu’um, as you clear away fog and inclement weather.* **Difficulty:** +0, -10 for each word beyond the first. LOK **Lok : Sky** Clears weather/particle-based environmental effects (fog, dust clouds, clouds, snow, rain) from an area of several miles for up to six hours. V4 **Vah : Spring** Same as Lok, except the duration is up to a day instead. **K8R Koor : Summer** Same as Lok, but the duration is up to a week instead.
+
+@@ 5 titulo
+Cure Disease
+
+@@ 6 par
+*Your Thu’um soothes and cures another of their ills.* **Difficulty:** -10, -10 for each word beyond the first. KRAS4R**Krasaar : Sickness** Character cures target character (they can choose themselves as well) within five meters of all common diseases. KOPR4N **Kopraan : Body** Same as Krasaar, except the character is cured of all magical diseases as well. GOVEY **Govey : Free** Same as Kopraan, except all magically applied effects are removed from the character as well.
+
+@@ 7 titulo
+Cyclone
+
+@@ 8 par
+*Your Thu’um creates a whirling cyclone that sows chaos among your enemies.* **Attack Difficulty:** -20, -10 for each word beyond the first. VEN **Ven : Wind** Creates a whirling cyclone centered on the character. Characters who come within 1 meter of the character must make a Strength test each round they remain within range. Those that fail the test are knocked to the ground. All ranged attacks that pass through the affected area, including the character’s, are made at -10. The cyclone persists for five rounds. G1R **Gaar : Unleash** Same as Ven, except the cyclone’s range is increased to 2m, and picks up enough debris that it causes 1d8 damage with the Crushing (1) quality to all characters within range each round. The Strength test is made at a -10 modifier and the Ranged penalty is increased to -20. NOS **Nos : Strike** Same as Gaar, except the radius of the Cyclone is increased to fifty meters, and the Cyclone deals 1d12 damage with the Crushing (2) quality instead. The Strength test is made at a -20 modifier and the Ranged penalty is increased to -30 instead.
+
+@@ 9 titulo
+Decoy
+
+@@ 10 par
+*A Shout projects a decoy image to fool your enemies.* **Difficulty:** +10, -10 for each word beyond the first. F3K **Fiik : Mirror** Creates an illusory representation of the character at target location within twenty five meters of the character. The double mirrors their exact movements and persists for 1 minute. LO **Lo : Deceive** Same as Fiik, except the character may either double the range or the duration. SAH **Sah : Phantom** Same as Lo, except the character may control the decoy with their mind (they don’t need to move) and it may also speak with their voice (it cannot use shouts, however).

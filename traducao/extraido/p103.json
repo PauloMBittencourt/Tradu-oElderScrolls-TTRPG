@@ -1,0 +1,622 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    75.16529846191406,
+    476.2599182128906,
+    110.9653091430664,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Modifier**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    180.91529846191406,
+    476.2599182128906,
+    261.07427978515625,
+    488.2698974609375
+   ]
+  ],
+  "en": "**Common Examples**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    42.218101501464844,
+    491.32977294921875,
+    143.50711059570312,
+    504.039794921875
+   ]
+  ],
+  "en": "Minor Disadvantage (-10)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    171.85960388183594,
+    491.32977294921875,
+    272.2577209472656,
+    504.039794921875
+   ]
+  ],
+  "en": "Fighting in poor visibility.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    42.316001892089844,
+    506.5796813964844,
+    116.10599517822266,
+    519.2896728515625
+   ]
+  ],
+  "en": "Disadvantage (-20)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    151.8437042236328,
+    506.5796813964844,
+    294.6582946777344,
+    519.2896728515625
+   ]
+  ],
+  "en": "Fighting from lower ground or prone.",
+  "tam": 9.9,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    42.218101501464844,
+    521.8296508789062,
+    142.25711059570312,
+    534.5396118164062
+   ]
+  ],
+  "en": "Major Disadvantage (-30)",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    193.08419799804688,
+    521.8296508789062,
+    251.03424072265625,
+    534.5396118164062
+   ]
+  ],
+  "en": "Fighting blind.",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "centro",
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.354000091552734,
+    273.9360046386719,
+    133.40040588378906,
+    292.2239990234375
+   ]
+  ],
+  "en": "Melee Combat",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    290.9129943847656,
+    301.55487060546875,
+    304.8940124511719
+   ],
+   [
+    36.0077018737793,
+    303.9129943847656,
+    301.40936279296875,
+    317.8940124511719
+   ],
+   [
+    34.95830154418945,
+    316.9129943847656,
+    299.9867858886719,
+    330.8940124511719
+   ],
+   [
+    36.11220169067383,
+    329.9129943847656,
+    123.14422607421875,
+    343.8940124511719
+   ]
+  ],
+  "en": "Melee combat is any combat that happens within several meters, where participants fight either with wielded or natural weapons. The melee weapons a character can use are listed as part of their Combat Style skills.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    355.3919982910156,
+    225.5878143310547,
+    369.3840026855469
+   ]
+  ],
+  "en": "Melee Combat Circumstance Modifiers",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.84489822387695,
+    368.9129943847656,
+    299.3000793457031,
+    382.8940124511719
+   ],
+   [
+    36.543399810791016,
+    381.9129943847656,
+    299.3298645019531,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.4581298828125,
+    408.8940124511719
+   ],
+   [
+    36.543399810791016,
+    407.9129943847656,
+    299.42041015625,
+    421.8940124511719
+   ],
+   [
+    36.24420166015625,
+    420.9129943847656,
+    299.30352783203125,
+    434.8940124511719
+   ],
+   [
+    36.543399810791016,
+    433.9129943847656,
+    143.1553955078125,
+    447.8940124511719
+   ]
+  ],
+  "en": "Like all tests, tests made in melee combat should always be subject to difficulty based on the environment or circumstances in which the combat is happening. Disadvantageous circumstances can be rated in a simple scale by the GM and should not usually be worse than -30. The table below provides the scale and some examples.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    86.33439636230469,
+    461.010009765625,
+    246.20338439941406,
+    473.0199890136719
+   ]
+  ],
+  "en": "**Melee Combat Circumstance Modifiers**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    563.3920288085938,
+    121.73019409179688,
+    577.3839721679688
+   ]
+  ],
+  "en": "Mounted Combat",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.81740188598633,
+    576.9130249023438,
+    299.4472961425781,
+    590.8939819335938
+   ],
+   [
+    36.299198150634766,
+    589.9130249023438,
+    118.79811096191406,
+    603.8939819335938
+   ]
+  ],
+  "en": "Mounted combat functions like normal combat, but with a few key differences:",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    615.9130249023438,
+    299.04888916015625,
+    629.8939819335938
+   ],
+   [
+    55.122100830078125,
+    628.9130249023438,
+    299.02691650390625,
+    642.8939819335938
+   ],
+   [
+    55.144100189208984,
+    641.9130249023438,
+    301.16314697265625,
+    655.8939819335938
+   ]
+  ],
+  "en": "Mounted characters can evade ranged attacks but only while moving. They cannot evade melee attacks (except those from other mounted characters), though their mount can.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    654.9130249023438,
+    299.224609375,
+    668.8939819335938
+   ],
+   [
+    55.067100524902344,
+    667.9130249023438,
+    223.2350616455078,
+    681.8939819335938
+   ]
+  ],
+  "en": "Mounted characters may parry or Counter-Attack in response to attacks against their mount.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    680.9130249023438,
+    245.22406005859375,
+    694.8939819335938
+   ]
+  ],
+  "en": "Mounted characters use their mount’s Speed.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 18
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    693.9130249023438,
+    298.4025573730469,
+    707.8939819335938
+   ],
+   [
+    55.31129837036133,
+    706.9130249023438,
+    259.65826416015625,
+    720.8939819335938
+   ]
+  ],
+  "en": "The GM may rule that ranged attacks that miss the character or their mount hit the other target instead.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    277.3919982910156,
+    413.5942687988281,
+    291.3840026855469
+   ]
+  ],
+  "en": "Multiple Opponents",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9252014160156,
+    290.9129943847656,
+    578.6173095703125,
+    304.8940124511719
+   ],
+   [
+    315.54339599609375,
+    303.9129943847656,
+    578.2014770507812,
+    317.8940124511719
+   ],
+   [
+    315.54339599609375,
+    316.9129943847656,
+    578.1510620117188,
+    330.8940124511719
+   ],
+   [
+    315.24420166015625,
+    329.9129943847656,
+    578.3529052734375,
+    343.8940124511719
+   ],
+   [
+    315.2771911621094,
+    342.9129943847656,
+    578.7607421875,
+    356.8940124511719
+   ],
+   [
+    315.4664001464844,
+    355.9129943847656,
+    578.7470703125,
+    369.8940124511719
+   ],
+   [
+    315.4664001464844,
+    368.9129943847656,
+    491.2684631347656,
+    382.8940124511719
+   ]
+  ],
+  "en": "Facing multiple opponents can be dangerous. While a character suffers no direct penalties for doing so, they can soon become swamped and run out of action points with which to defend themself. Remember that once all their AP for a round have been expended the character is treated as having failed their defense roll against any subsequent attacks, meaning they quickly becomes vulnerable to the others.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    394.3919982910156,
+    384.47265625,
+    408.3840026855469
+   ]
+  ],
+  "en": "Dual Wielding",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.14520263671875,
+    407.9129943847656,
+    578.2203979492188,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    580.3543701171875,
+    434.8940124511719
+   ],
+   [
+    315.4664001464844,
+    433.9129943847656,
+    464.0533447265625,
+    447.8940124511719
+   ]
+  ],
+  "en": "Some characters fight with two one handed weapons at once as a part of their Combat Style and may choose to attack, parry, or Counter-Attack with either one.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.04730224609375,
+    459.3919982910156,
+    343.5592956542969,
+    473.3840026855469
+   ]
+  ],
+  "en": "Cover",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    472.9129943847656,
+    580.4882202148438,
+    486.8940124511719
+   ],
+   [
+    315.4664001464844,
+    485.9129943847656,
+    578.8135375976562,
+    499.8940124511719
+   ],
+   [
+    315.2771911621094,
+    498.9129943847656,
+    577.5064086914062,
+    512.8939819335938
+   ]
+  ],
+  "en": "Cover is used by characters to obstruct attacks against them, either in ranged or close combat. This occurs by either physically blocking a blow or by obscuring the exact location of the target.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    524.9130249023438,
+    578.8207397460938,
+    538.8939819335938
+   ],
+   [
+    315.4554138183594,
+    537.9130249023438,
+    578.54248046875,
+    551.8939819335938
+   ],
+   [
+    315.24420166015625,
+    550.9130249023438,
+    578.933837890625,
+    564.8939819335938
+   ],
+   [
+    315.24420166015625,
+    563.9130249023438,
+    578.8963012695312,
+    577.8939819335938
+   ],
+   [
+    315.4554138183594,
+    576.9130249023438,
+    578.597412109375,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    355.7462158203125,
+    603.8939819335938
+   ]
+  ],
+  "en": "If the character is incapable of seeing their target, they simply cannot attack them unless they have another way of knowing that they are there. Otherwise they suffer a circumstance penalty to attack targets who are trying to use cover that their attack cannot penetrate based on the GM’s judgment of the level of the cover.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    615.9130249023438,
+    578.1688232421875,
+    629.8939819335938
+   ],
+   [
+    315.0076904296875,
+    628.9130249023438,
+    578.1531982421875,
+    642.8939819335938
+   ],
+   [
+    315.24420166015625,
+    641.9130249023438,
+    510.4590759277344,
+    655.8939819335938
+   ]
+  ],
+  "en": "If the target is protected by cover that the attack can penetrate with relative ease, the attacker suffers no penalty to hit but rolls twice and chooses the lower value for damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ }
+]

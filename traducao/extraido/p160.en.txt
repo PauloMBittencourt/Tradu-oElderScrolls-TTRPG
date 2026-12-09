@@ -1,0 +1,89 @@
+@@ 1 celula
+**Result**
+
+@@ 2 celula
+**Effect**
+
+@@ 3 celula
+**Result**
+
+@@ 4 celula
+**Effect**
+
+@@ 5 celula
+**Result**
+
+@@ 6 celula
+**Effect**
+
+@@ 7 celula
+Character’s eyes turn blue for 1d5 hours.
+
+@@ 8 celula
+Character’s breath is minty fresh for 1d5 hours.
+
+@@ 9 celula
+Character gains a strange scar at random.
+
+@@ 10 celula
+Character is invisible to themself.
+
+@@ 11 celula
+Character’s hair turns green for 1d5 hours.
+
+@@ 12 celula
+Character’s skin turns transparent for 1d5 minutes.
+
+@@ 13 celula
+Character’s breath stinks for 1d5 hours.
+
+@@ 14 celula
+Character smells smoke for the next 1d5 hours.
+
+@@ 15 celula
+Character sweats profusely for 1d5 minutes.
+
+@@ 16 celula
+Character becomes extremely thirsty.
+
+@@ 17 celula
+Character begins to itch all over for 1d5 minutes.
+
+@@ 18 celula
+Character experiences a strange aftertaste.
+
+@@ 19 celula
+Character’s voice grows deeper for 1d5 hours.
+
+@@ 20 celula
+Character smells great for the next 1d5 minutes.
+
+@@ 21 celula
+Character’s hair grows rapidly for the next week.
+
+@@ 22 titulo
+Alchemical Backfires
+
+@@ 23 par
+Backfire effects for potions are divided into two types: creation backfires and potion backfires. **By default you should roll a d4 on the appropriate table to determine the effect.** You will typically be called to add the level of the backfiring effect to this result. The exact amount will be specified in the relevant section.
+
+@@ 24 centro
+**Creation Backfire Effects**
+
+@@ 25 par
+**Nothing!** The potion seems to be fizzling with no sign of stopping but is otherwise fine and can be used normally. **Nothing!** The potion is created, and apart from being thick, brown, and smelly, it appears fine. The potion counts as backfired. **Poof!** The potion suddenly erupts into a semi- solid pillar of foam, making a huge mess. The potion is lost. **Whoops!** The potion has congealed into a solid, rubbery mass and has potentially ruined the tools used to make it. The potion is lost, and the character must make a Luck test or the toolset used to make it is completely destroyed. **Yuck!** The potion smells awful and seems to be slightly chunky. The potion counts as backfired. ***Fizz*** The potions begins boiling uncontrollably, filling the air with terrible smelling fumes. The potion is lost, and everyone in the area must pass a Willpower test or begin vomiting. **Poison!** The potion begins giving off toxic fumes and is now obviously poison. Everyone who breathes the fumes takes 1d8 poison damage to the body (ignores armor). Anyone who drinks the potion takes 3d8 poison damage to the body (ignores armor). **It Burns!** The potion has turned to a boiling acid and burned through its container onto whatever lies below. The character must pass an Agility test or take 1d6 damage to a random hit location. The potion and the tools used to create it are lost. **Wh-What?** The potion has turned black, is bubbling uncontrollably, and is giving off steam in a way that sounds like inhuman screaming. The potion counts as backfired. **Boom!** The potion explodes, dealing 2d8 fire damage to anyone within 5 meters. The potion, tools, and a fair amount of hair are all lost.
+
+@@ 26 titulo
+Potion Backfire Effects
+
+@@ 27 par
+Some results on the above table indicate that the potion itself has backfired. This means that the potion has gained some additional (typically negative) effect beyond what the alchemist intended. Mark the potion as “backfired” on the character’s sheet and roll 1d10 on the potion backfire table below when it is consumed:
+
+@@ 28 centro
+**Potion Backfire Effects**
+
+@@ 29 par
+**Could be Worse!** Roll 2d8 on the minor effects table below and apply the result along with the normal ones. **Nothing!** Nothing happens. **Yuck!** The potion applies its effects as usual, but it tastes terrible! The character must pass a Willpower test with a -20 penalty or vomit uncontrollably, rendering them helpless for 1 round. **Poison!** When a character consumes the potion they take 2d10 poison damage to the body (ignores armor) in addition to the usual effects. **I can’t See!** When a character consumes the potion, they gain the blinded condition for 1d5 hours in addition to the usual effects as their vision goes dark. **It Burns!** When a character consumes the potion they burst into flames, gaining the burning (1) condition on the body in addition to the usual effects. **Paralysis!** When a character consumes the potion, they are also instantly paralyzed for 1d5 rounds. **Lethal Poison!** When a character consumes the potion, they take 3d8 poison damage to the body (ignoring armor) in addition to the usual effects.
+
+@@ 30 centro
+**Minor Effects**

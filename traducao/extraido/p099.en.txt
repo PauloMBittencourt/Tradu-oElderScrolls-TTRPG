@@ -1,0 +1,65 @@
+@@ 1 par
+AP and may insert their delayed Turn into the order as a free reaction if the conditions are met. If the delayed Turn is not taken before the character’s next Turn would occur, then the Action Points are lost entirely.
+
+@@ 2 par
+**Defensive Stance** Using this action grants the character +10 on any defensive tests made until their next Turn. Taking this action reduces the character’s Attack limit to 0 until their next Turn.
+
+@@ 3 titulo
+Secondary Actions
+
+@@ 4 par
+The following Secondary Actions are actions that can be taken during a character’s own Turn **or as reactions** for 1 AP.
+
+@@ 5 par
+**Aim** A character can spend an Action Point to aim, gaining a +10 bonus to their next ranged attack, including spells with the Bolt form. This bonus can stack if the character takes this action multiple consecutive times before the next ranged or bolt attack, but only up to three times for a maximum bonus of +30. The “chain” of aim actions can stretch across rounds. This chain is broken and the bonus lost if the character makes an attack with another weapon or takes any actions or reactions other than to continue aiming or fire the aimed weapon or spell. Once the aimed weapon is fired, the bonuses from this action are reset to +0.
+
+@@ 6 par
+**Cast Magic (Instant only)** The character casts a spell that they know using the rules for spellcasting found in Chapter 6. This may only be used to cast spells that have the Instant spell attribute.
+
+@@ 7 par
+**Dash** The character can use this action in order to move up to their speed. If this is done on their Turn, this movement is added to their base movement for that Turn. This action can be used to allow a character to move several times their speed during a round.
+
+@@ 8 par
+**Hide** The character can use this action to attempt to hide from foes. If anyone might detect them while they do this, they must make a Stealth skill test opposed by the Observe of anyone who might spot them. On success, they gain the Hidden condition.
+
+@@ 9 par
+**Ready Weapon / Drink Potion** The character may draw, sheath, withdraw, or reload a weapon. This action may also be used to drink a potion, assuming it is accessible to the character, but this costs 2 AP instead. Some missile weapons may require several AP to reload, in which case this action must be extended.
+
+@@ 10 titulo
+Reactions
+
+@@ 11 par
+Reactions can be used at any time during the combat round in response to a threat or event **that a character is aware of** by spending an AP. Reactions can be triggered by other reactions: if this happens, resolve them however makes the most sense.
+
+@@ 12 par
+**Attack of Opportunity** This reaction allows a character to take advantage of an opening to make a melee attack (max 2 attacks per round) against an opponent when they are vulnerable. Attacks of Opportunity are resolved before the action they are being made in reaction to is resolved. Any character may use a reaction to an Attack of Opportunity without interrupting their current action, but they must be able to see their target. An Attack of Opportunity may be triggered by the following:
+
+@@ 13 item
+**Retreat:** When an opponent voluntarily moves out of the character’s melee range without taking the Disengage action.
+
+@@ 14 item
+**Approach:** When an opponent moves closer to the character *within* their melee range (such as from 3 meters away to 2 meters away against a 3m range weapon).
+
+@@ 15 item
+**Spellcast:** When an opponent casts a spell within their melee range (unless the spell counts as a melee attack).
+
+@@ 16 item
+**Standing Up:** When a prone character stands up within their melee range without using the Arise action.
+
+@@ 17 item
+**Ranged Attack:** When an opponent makes a ranged attack within the character’s engagement range.
+
+@@ 18 item
+**Ready:** When an opponent readies a weapon, reloads a weapon, or drinks a potion within their melee range. If the opponent does so as a Free Action, it does not allow for an attack of opportunity.
+
+@@ 19 par
+**Block, Parry, Evade** The character tries to defend against an incoming ranged or melee attack. See the Attacking & Defending section for details.
+
+@@ 20 par
+**Counter-Attack** The character attempts to make a standard melee Counter-Attack (still subject to the two attack per round limit) in response to an attack from an opponent they are aware of through the use of their Combat Style skill. See Attacking & Defending.
+
+@@ 21 titulo
+Free Actions
+
+@@ 22 par
+Free actions can be performed at any time during the combat round and cost no Action Points. They include things like talking, signaling, observing one’s surroundings, dropping items, and so forth. Use common sense when deciding what is a Free Action.

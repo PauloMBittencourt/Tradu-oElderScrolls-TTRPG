@@ -1,0 +1,659 @@
+[
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    114.54879760742188,
+    567.2598876953125,
+    158.24879455566406,
+    579.2698974609375
+   ]
+  ],
+  "en": "**Spell Level**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "centro",
+  "id": 1
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.96470642089844,
+    567.2598876953125,
+    190.83470153808594,
+    579.2698974609375
+   ]
+  ],
+  "en": "**Name**",
+  "tam": 10.0,
+  "estilo": "b",
+  "cor": 16777215,
+  "alinha": "esq",
+  "id": 2
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.8843994140625,
+    582.6841430664062,
+    196.46441650390625,
+    595.3941040039062
+   ]
+  ],
+  "en": "Novice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 3
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.22109985351562,
+    597.9341430664062,
+    211.0011444091797,
+    610.6441040039062
+   ]
+  ],
+  "en": "Apprentice",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 4
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.6204071044922,
+    613.1840209960938,
+    213.82040405273438,
+    625.8939819335938
+   ]
+  ],
+  "en": "Journeyman",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 5
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.22109985351562,
+    628.4338989257812,
+    189.5211181640625,
+    641.1438598632812
+   ]
+  ],
+  "en": "Adept",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 6
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.80520629882812,
+    643.683837890625,
+    194.90524291992188,
+    656.393798828125
+   ]
+  ],
+  "en": "Expert",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 7
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.7194061279297,
+    658.9337158203125,
+    195.83941650390625,
+    671.6436767578125
+   ]
+  ],
+  "en": "Master",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 8
+ },
+ {
+  "tipo": "celula",
+  "rects": [
+   [
+    166.7480010986328,
+    674.18359375,
+    217.16799926757812,
+    686.8935546875
+   ]
+  ],
+  "en": "Grandmaster",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "alinha": "esq",
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.076499938964844,
+    250.5600128173828,
+    137.00230407714844,
+    273.4200134277344
+   ]
+  ],
+  "en": "Spellcasting",
+  "tam": 20.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.145198822021484,
+    290.9129943847656,
+    298.93927001953125,
+    304.8940124511719
+   ],
+   [
+    36.24420166015625,
+    303.9129943847656,
+    299.4696960449219,
+    317.8940124511719
+   ],
+   [
+    36.277198791503906,
+    316.9129943847656,
+    299.421142578125,
+    330.8940124511719
+   ],
+   [
+    36.24420166015625,
+    329.9129943847656,
+    121.49421691894531,
+    343.8940124511719
+   ]
+  ],
+  "en": "Spellcasting is the act of drawing on one’s own magicka reserves in order to generate some sort of effect on the world. Spells can be used to create, change, destroy, or manipulate the world and the beings within it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    355.3919982910156,
+    124.56999969482422,
+    369.3840026855469
+   ]
+  ],
+  "en": "Spell Components",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.11220169067383,
+    368.9129943847656,
+    299.19915771484375,
+    382.8940124511719
+   ],
+   [
+    35.58530044555664,
+    381.9129943847656,
+    299.4771423339844,
+    395.8940124511719
+   ],
+   [
+    36.24420166015625,
+    394.9129943847656,
+    299.538330078125,
+    408.8940124511719
+   ],
+   [
+    36.45539855957031,
+    407.9129943847656,
+    298.9924011230469,
+    421.8940124511719
+   ],
+   [
+    36.45539855957031,
+    420.9129943847656,
+    299.2492980957031,
+    434.8940124511719
+   ],
+   [
+    36.466400146484375,
+    433.9129943847656,
+    251.0972442626953,
+    447.8940124511719
+   ]
+  ],
+  "en": "Casting spells requires a combination of physical components (typically precise hand motions), verbal components (incantations or words of power), and the mental component of channeling one’s magicka into the desired effect. Characters can combine all three of these components in order to produce a magical effect, which is known as casting a spell.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    459.3919982910156,
+    92.62600708007812,
+    473.3840026855469
+   ]
+  ],
+  "en": "Spell Levels",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.899898529052734,
+    472.9129943847656,
+    299.48388671875,
+    486.8940124511719
+   ],
+   [
+    36.277198791503906,
+    485.9129943847656,
+    299.3680419921875,
+    499.8940124511719
+   ],
+   [
+    36.24530029296875,
+    498.9129943847656,
+    299.1601867675781,
+    512.8939819335938
+   ],
+   [
+    36.466400146484375,
+    511.9129943847656,
+    299.239990234375,
+    525.8939819335938
+   ],
+   [
+    36.4828987121582,
+    524.9130249023438,
+    299.8630065917969,
+    538.8939819335938
+   ]
+  ],
+  "en": "Each spell’s {Spell Level} is used to determine how much magicka it costs for a character to cast (the specific cost will be listed with the spell). Higher level spells produce more powerful effects. **Each level of a spell is its own distinct spell and must be learned separately. Some spells have fewer than 7 levels.**",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    127.26110076904297,
+    552.010009765625,
+    205.39010620117188,
+    564.02001953125
+   ]
+  ],
+  "en": "**Spell Levels/Names**",
+  "tam": 10.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.0098991394043,
+    694.1110229492188,
+    299.11822509765625,
+    707.322021484375
+   ],
+   [
+    36.521400451660156,
+    707.1110229492188,
+    298.95440673828125,
+    720.322021484375
+   ],
+   [
+    36.4994010925293,
+    720.1110229492188,
+    196.86619567871094,
+    733.322021484375
+   ]
+  ],
+  "en": "**Learning a spell takes a number of days equal to the level of the spell and typically requires a character to study from a spell tome or learn from a teacher.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3233947753906,
+    251.45199584960938,
+    380.57220458984375,
+    265.3840026855469
+   ]
+  ],
+  "en": "Spell Schools",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 18
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    264.9129943847656,
+    578.1299438476562,
+    278.8940124511719
+   ],
+   [
+    315.2221984863281,
+    277.9129943847656,
+    578.2102661132812,
+    291.8940124511719
+   ],
+   [
+    315.0076904296875,
+    290.9129943847656,
+    547.0836181640625,
+    304.8940124511719
+   ]
+  ],
+  "en": "Each spell has one or more associated schools of magic. These reflect the type of effect the spell generates and also determine which skill(s) the character must use in order to cast it.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 19
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    316.3919982910156,
+    368.4820251464844,
+    330.3840026855469
+   ]
+  ],
+  "en": "Spell Types",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 20
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9361877441406,
+    329.9129943847656,
+    578.4302978515625,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    577.6802368164062,
+    356.8940124511719
+   ]
+  ],
+  "en": "In addition to whatever school it is associated with, spells fall into one of two types: Conventional or Unconventional spells.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 21
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.1122131347656,
+    368.9129943847656,
+    578.7549438476562,
+    382.8940124511719
+   ],
+   [
+    315.0076904296875,
+    381.9129943847656,
+    577.9877319335938,
+    395.8940124511719
+   ],
+   [
+    315.54339599609375,
+    394.9129943847656,
+    578.5711669921875,
+    408.8940124511719
+   ],
+   [
+    314.410400390625,
+    407.9129943847656,
+    578.0563354492188,
+    421.8940124511719
+   ],
+   [
+    315.4664001464844,
+    420.9129943847656,
+    578.9201049804688,
+    434.8940124511719
+   ],
+   [
+    315.3222961425781,
+    434.1109924316406,
+    580.0110473632812,
+    447.3219909667969
+   ]
+  ],
+  "en": "{Conventional Spells} are “tried and true” spells that fall clearly within a single school and produce only a single effect. They are spells that have been refined over generations by the mages of Tamriel: simple incantations and patterns that produce reliable effects. **In game terms conventional spells are premade spells; they exist as a set of easy premade options to choose from.**",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 22
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.7403869628906,
+    459.9129943847656,
+    578.2716064453125,
+    473.8940124511719
+   ],
+   [
+    315.54339599609375,
+    472.9129943847656,
+    578.3118896484375,
+    486.8940124511719
+   ],
+   [
+    315.54339599609375,
+    485.9129943847656,
+    580.640869140625,
+    499.8940124511719
+   ],
+   [
+    313.95831298828125,
+    498.9129943847656,
+    578.1543579101562,
+    512.8939819335938
+   ],
+   [
+    315.4664001464844,
+    511.9129943847656,
+    578.4689331054688,
+    525.8939819335938
+   ],
+   [
+    315.2221984863281,
+    524.9130249023438,
+    577.7630004882812,
+    538.8939819335938
+   ],
+   [
+    315.4993896484375,
+    538.1110229492188,
+    577.9680786132812,
+    551.322021484375
+   ]
+  ],
+  "en": "{Unconventional Spells} are spells that produce more than a single effect, can be classified as belonging to more than one school, or are simply a unique variation on a standard effect. These spells are considered the realm of over-eager apprentices and learned masters: experimental magic that can bring great risks and great rewards. **In game terms unconventional spells are custom spells; they are how players can tinker with magic.**",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 23
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    563.3920288085938,
+    390.5860290527344,
+    577.3839721679688
+   ]
+  ],
+  "en": "Spell Attributes",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 24
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.8174133300781,
+    576.9130249023438,
+    578.8440551757812,
+    590.8939819335938
+   ],
+   [
+    315.24420166015625,
+    589.9130249023438,
+    578.3406372070312,
+    603.8939819335938
+   ],
+   [
+    315.4664001464844,
+    602.9130249023438,
+    578.4676513671875,
+    616.8939819335938
+   ],
+   [
+    315.14520263671875,
+    615.9130249023438,
+    458.6928405761719,
+    629.8939819335938
+   ]
+  ],
+  "en": "Many spells have attributes listed in their profiles that modify their rules or clarify how they function in game terms. The effects for these attributes are detailed in the Conventional Spells section later in this chapter.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 25
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    641.3920288085938,
+    393.914794921875,
+    655.3839721679688
+   ]
+  ],
+  "en": "Effect Durations",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 26
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.89990234375,
+    654.9130249023438,
+    578.7777709960938,
+    668.8939819335938
+   ],
+   [
+    315.4664001464844,
+    667.9130249023438,
+    580.498291015625,
+    681.8939819335938
+   ],
+   [
+    315.24420166015625,
+    680.9130249023438,
+    578.5258178710938,
+    694.8939819335938
+   ],
+   [
+    315.54339599609375,
+    693.9130249023438,
+    578.96435546875,
+    707.8939819335938
+   ],
+   [
+    314.5852966308594,
+    706.9130249023438,
+    577.904541015625,
+    720.8939819335938
+   ],
+   [
+    315.24420166015625,
+    719.9130249023438,
+    387.272216796875,
+    733.8939819335938
+   ]
+  ],
+  "en": "Effect durations are measured in rounds and end immediately after the initiative step on which they took effect. For example, if an Orc is stunned for 2 rounds on their Turn, they remain stunned until right after the end of their Turn 2 rounds later (assuming their Turn takes place at the same initiative “step” as it did originally).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 27
+ }
+]

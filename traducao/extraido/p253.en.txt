@@ -1,0 +1,161 @@
+@@ 1 celula
+**Effect**
+
+@@ 2 celula
+**Rules**
+
+@@ 3 celula
+**Attributes**
+
+@@ 4 celula
+**Cost**
+
+@@ 5 celula
+Personality]
+
+@@ 6 celula
+Heal
+
+@@ 7 celula
+Affected target regains 2 x SL HP.
+
+@@ 8 celula
+Potion, Instant
+
+@@ 9 celula
+2 x SL
+
+@@ 10 celula
+Upkeep, Potion, Instant
+
+@@ 11 celula
+Resistance to Magic
+
+@@ 12 celula
+Affected target gains the Resistance (magic, SL) trait for 1 round.
+
+@@ 13 celula
+Upkeep, Potion, Instant
+
+@@ 14 celula
+4 x SL
+
+@@ 15 centro
+**Restoration Spell Effects**
+
+@@ 16 par
+Affected target removes the Diseased SL Condition Spell Level 2 = Common
+
+@@ 17 par
+Cure Disease
+
+@@ 18 centro
+Spell Level 4 = Magical
+
+@@ 19 par
+Note: This effect always counts as being either Spell Level 2 or Spell Level 4 Affected target loses the Paralyzed condition.
+
+@@ 20 par
+Cure Paralysis
+
+@@ 21 centro
+*Note: This effect always counts as being Spell Level 2.*
+
+@@ 22 par
+Fortify
+
+@@ 23 centro
+Affected target increases their [characteristic] score by 5*SL for 1 round.
+
+@@ 24 par
+[Characteristic]
+
+@@ 25 centro
+Affected target regains 1 SP **OR** removes 1 level of fatigue if they have any.
+
+@@ 26 par
+Rejuvenate
+
+@@ 27 par
+*Note: This effect always counts as being Spell Level 3.* Target character within 1 meter regains [2 x SL] MP or [Casting Cost] MP, whichever is lower.
+
+@@ 28 par
+Replenish
+
+@@ 29 centro
+*Note: This effect cannot be used with the self form.*
+
+@@ 30 par
+Elemental Resistance
+
+@@ 31 centro
+Affected target gains the Resistance ([type], SL) trait for 1 round.
+
+@@ 32 centro
+Affected target is stabilized if they were dying.
+
+@@ 33 par
+Stabilize
+
+@@ 34 par
+*Note: This effect always counts as being Spell Level 1.* Affected target with the Undead trait must make a Willpower test with a 30 - (10 x SL). On a failure, the target must spend any AP, SP, or any other
+
+@@ 35 par
+Turn Undead
+
+@@ 36 par
+resources necessary on their next Turn to attempt to flee from the caster until they are at least 40m away from them. May be cast as a reaction to an attack in place of the character’s normal defense and does not provoke Attacks of Opportunity. Caster generates a magical ward that acts as a shield for all damage, gaining
+
+@@ 37 par
+Ward
+
+@@ 38 par
+[5 + SL] Magical and Physical BR. Power Block is incompatible with this shield.
+
+@@ 39 centro
+Potion, Instant
+
+@@ 40 centro
+3 x SL
+
+@@ 41 centro
+Potion, Instant
+
+@@ 42 par
+Upkeep, Potion, [Strength, Endurance, Agility, Intelligence,
+
+@@ 43 centro
+8 x SL
+
+@@ 44 centro
+Willpower, Perception,
+
+@@ 45 centro
+Potion, Instant
+
+@@ 46 centro
+Potion, Instant
+
+@@ 47 centro
+3 x SL
+
+@@ 48 par
+[Fire, Frost, Shock, Poison],
+
+@@ 49 centro
+2 x SL
+
+@@ 50 centro
+Potion, Instant
+
+@@ 51 centro
+Upkeep, Toxin
+
+@@ 52 centro
+3 x SL
+
+@@ 53 centro
+Instant, Reinforce
+
+@@ 54 centro
+2 x SL

@@ -1,0 +1,155 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 celula
+Manutenção, Poção, Instantâneo
+
+@@ 6 celula
+3 × NF
+
+@@ 7 centro
+**Efeitos de Misticismo**
+
+@@ 8 par
+Escolha uma característica ao comprar. Por 1 rodada, o alvo sofre -5 × NF em seus testes, e
+
+@@ 9 par
+Absorver
+
+@@ 10 centro
+o conjurador ganha igual bônus nos testes da mesma
+
+@@ 11 par
+[Característica]
+
+@@ 12 par
+característica. Refletido, não produz efeito líquido. O alvo sofre [dado] de dano mágico; o conjurador recupera PV iguais à metade do dano após mitigação, arredondada para cima. Refletido, não produz efeito líquido.
+
+@@ 13 par
+Absorver Vida
+
+@@ 14 par
+*Nota:* o NF define o dado: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo testa Vontade ou perde [dado] de Magicka, que o conjurador recupera. Refletido, não produz efeito líquido.
+
+@@ 15 par
+Absorver Magicka
+
+@@ 16 par
+*Nota:* o NF define o dado: 1d4, 1d6, 1d8, 1d10, 2d6, 2d8, 2d10. O alvo consegue ver objetos e efeitos do [tipo]
+
+@@ 17 par
+Detectar [Tipo]
+
+@@ 18 par
+até 10 × NF m como contornos tênues, mesmo no escuro, através de objetos ou se estiver cego, por 1 minuto. Remove do alvo efeitos mágicos de nível NF ou menor,
+
+@@ 19 par
+Dissipar
+
+@@ 20 par
+sejam poções, feitiços ou encantamentos. Encantamentos constantes voltam após 1d4 rodadas. O alvo ganha Incorpóreo por 1 rodada.
+
+@@ 21 par
+Forma Etérea
+
+@@ 22 par
+*Nota: este efeito sempre conta como nível 5.* Deixa uma marca mágica invisível na posição do alvo. Pode manter tantas marcas quanto seu bônus de Inteligência.
+
+@@ 23 par
+Marcar
+
+@@ 24 par
+*Nota: este efeito sempre conta como nível 2 e só usa a forma Pessoal.* Transporta imediatamente um alvo voluntário a uma marca feita pelo conjurador. Não permite
+
+@@ 25 par
+Recordar
+
+@@ 26 centro
+viajar entre planos.
+
+@@ 27 par
+*Nota: este efeito sempre conta como nível 3.* Quando um feitiço atingir o alvo, após defesas e antes dos efeitos,
+
+@@ 28 par
+Refletir
+
+@@ 29 par
+role 1d10. Se sair NF ou menos, aplique o feitiço ao conjurador original. Dura 1 rodada.
+
+@@ 30 par
+Vincula magicamente a alma de um alvo a até 50 m a uma gema de alma vazia e adequada, escolhida pelo conjurador a até 1 m dele. Só gemas negras guardam almas de humanos, mer e povos-fera.
+
+@@ 31 par
+Aprisionar Alma
+
+@@ 32 par
+Se o alvo morrer em 1 minuto, a alma fica presa e a gema ganha energia conforme seu tamanho.
+
+@@ 33 centro
+*Nota: este efeito sempre conta como nível 2.*
+
+@@ 34 par
+Absorção de Feitiços
+
+@@ 35 centro
+O alvo ganha Absorção de Feitiços (NF) por 1 rodada.
+
+@@ 36 centro
+Manutenção
+
+@@ 37 centro
+8 × NF
+
+@@ 38 centro
+Sobrecarga (+BVo ao dano),
+
+@@ 39 centro
+3 × NF
+
+@@ 40 centro
+Ataque
+
+@@ 41 centro
+3 × NF
+
+@@ 42 centro
+[Vida, Magia, Morto-vivo, outro],
+
+@@ 43 centro
+5 × NF
+
+@@ 44 centro
+Manutenção, Poção, Instantâneo
+
+@@ 45 centro
+Poção
+
+@@ 46 centro
+4 × NF
+
+@@ 47 centro
+Manutenção, Poção
+
+@@ 48 centro
+Poção, Instantâneo
+
+@@ 49 centro
+Poção, Instantâneo
+
+@@ 50 centro
+Manutenção, Poção, Instantâneo
+
+@@ 51 centro
+3 × NF
+
+@@ 52 centro
+Manutenção

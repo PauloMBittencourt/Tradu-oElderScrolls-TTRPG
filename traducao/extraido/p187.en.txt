@@ -1,0 +1,47 @@
+@@ 1 celula
+**Quality**
+
+@@ 2 celula
+**Willpower**
+
+@@ 3 celula
+Inferior
+
+@@ 4 celula
+<40
+
+@@ 5 celula
+Common
+
+@@ 6 celula
+Superior
+
+@@ 7 titulo
+Runed Weapons & Armor
+
+@@ 8 par
+Characters with knowledge of Enchanting can imbue weapons and armor with magic runes that make them effective against certain types of enemies. The character must pass an Enchant test **when creating the item**. On success, add the Magic quality to the armor or weapon and, if creating armor, add 1 Magic AR. On failure, the item is created without the Magic quality and the test cannot be repeated for this item.
+
+@@ 9 titulo
+Repairing Weapons & Armor
+
+@@ 10 par
+Much like people, gear does not always survive combat. In the event that a weapon or piece of armor is damaged, a character can attempt to repair it with a Profession [Smithing] skill test. This takes about an hour and requires raw materials worth five percent of the price of the item. Given a successful skill test, the character can reduce the X value of the Damaged (X) weapon/ armor quality on the damaged item by their degrees of success.
+
+@@ 11 titulo
+Daedric Weapons & Armor
+
+@@ 12 par
+The Daedra are undisputed masters of craftsmanship, and it is possible for mortals to utilize many of their secret ritual techniques to create Daedric armor and weaponry, which draw power from a Daedric soul consumed during the creation of the item itself. However, detailed knowledge of the specifics of this process can be hard to come across. Daedric equipment is made by binding Daedric essence to ebony.
+
+@@ 13 par
+As such, the process for creating Daedric armor or weaponry is mostly the same as it would be for the ebony equivalent but with a -40 penalty to the crafting test rather than the usual -30. Additionally, the character may only work at night and must have a Soul Gem containing the captured soul of a Daedra.
+
+@@ 14 par
+Halfway through the process the character must make a -10 Enchant skill test. On failure they are unable to bind the soul properly and the only thing that they can salvage from their efforts is the ebony version of the item. On success, the soul is bound to the item and its power begins to twist the item into its Daedric form. The Willpower of the captured Daedra caps the item’s quality as specified below. Either way, the soul gem is destroyed and the energy within is lost.
+
+@@ 15 centro
+**Daedra Willpower Requirements**
+
+@@ 16 centro
+**Daedra’s**

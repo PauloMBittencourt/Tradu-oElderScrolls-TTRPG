@@ -1,0 +1,68 @@
+@@ 1 titulo
+Conjurando Feitiços
+
+@@ 2 par
+No tempo estruturado, personagens usam a ação Conjurar Magia para lançar feitiços. Siga estas etapas:
+
+@@ 3 titulo
+Etapa 1: Declarar o Feitiço e os Alvos
+
+@@ 4 par
+Primeiro, o conjurador escolhe um feitiço que conhece. Se ele afetar outros alvos além do próprio conjurador, deve escolhê-los agora, respeitando as condições do feitiço, como o alcance.
+
+@@ 5 titulo
+Etapa 2: Teste de Conjuração
+
+@@ 6 par
+O conjurador testa a perícia da escola do feitiço: Destruição para feitiços de Destruição e assim por diante. O teste sofre -10 para cada nível em que o Nível do Feitiço superar o {Nível de Conjuração} do personagem com ele. Para calcular o Nível de Conjuração, some um ao Grau na perícia da escola. Se o personagem não for treinado na perícia, seu Nível de Conjuração nessa escola é zero e ele não pode conjurar feitiços dela.
+
+@@ 7 par
+**Componentes dos Feitiços** Se não puder falar, o personagem sofre -20 no teste de conjuração. Sofre mais -20 se não tiver as duas mãos livres, por estar segurando objetos ou ter os movimentos restringidos.
+
+@@ 8 titulo
+Etapa 3: Resolver o Feitiço
+
+@@ 9 par
+Tendo sucesso ou fracassando, o conjurador reduz sua Magicka pelo custo indicado. Se isso deixar sua Magicka abaixo de zero, o feitiço não é conjurado com sucesso.
+
+@@ 10 par
+Se passar no teste, resolva os efeitos descritos. Se conjurar um feitiço com várias partes, resolva todas simultaneamente; nenhuma
+
+@@ 11 par
+parte se beneficia dos efeitos das outras. **Feitiços de Ataque** Feitiços com o Atributo Ataque contam como ataques e são resolvidos conforme o tipo, à distância ou corpo a corpo:
+
+@@ 12 item
+O teste de conjuração também é o teste de ataque, e os GS do conjurador são comparados aos do defensor.
+
+@@ 13 item
+Testes de conjuração **podem** sofrer modificadores circunstanciais que o Mestre considere apropriados.
+
+@@ 14 item
+Feitiços **não podem** ganhar Vantagens nem se beneficiar delas.
+
+@@ 15 item
+Feitiços **não podem** ser Aparados nem Contra-Atacados, apenas Bloqueados ou Esquivados.
+
+@@ 16 item
+Um Sucesso Crítico faz feitiços de dano causarem dano máximo. Nos demais feitiços, dobra a redução do custo de Magicka por Contenção de Feitiço, respeitando o custo mínimo de 1.
+
+@@ 17 item
+Feitiços **não podem** se beneficiar de capacidades que gastem PVg.
+
+@@ 18 item
+Feitiços com o Atributo Área de Efeito são resolvidos como Ataques de Área.
+
+@@ 19 par
+**Contenção de Feitiço** Após conjurar com sucesso, o mago pode usar sua vontade para limitar o gasto excessivo de Magicka. Isso é {Contenção de Feitiço}. Ele pode reduzir o custo do feitiço pelo seu Bônus de Vontade, até o mínimo de 1.
+
+@@ 20 par
+Embora geralmente seja desejável, conjurar sem contenção às vezes traz benefícios extras. Feitiços com o Atributo {Sobrecarga} indicam os efeitos adicionais obtidos quando o conjurador não contém o feitiço.
+
+@@ 21 par
+**Efeitos Adversos da Magia** Se obtiver Fracasso Crítico ao conjurar, ou fracassar normalmente num Feitiço Não Convencional **ou** num feitiço cujo nível supere seu Nível de Conjuração naquela escola, o personagem sofre um Efeito Adverso da Magia. É uma consequência descontrolada, muitas vezes nociva, da manipulação incorreta de magia desconhecida. Consulte a tabela da escola correspondente em Acidentes Mágicos (página 156), role 1d4 e some o Nível do Feitiço.
+
+@@ 22 par
+**Efeitos de Feitiços Opostos** Alguns efeitos se opõem, como Frenesi e Calma, e podem causar dúvidas quando um alvo sofre ambos. Nesses casos, o efeito mais recente substitui o anterior.
+
+@@ 23 par
+**Salvo indicação em contrário, efeitos de um feitiço não se acumulam consigo mesmos; por exemplo, vários feitiços Fortalecer não se somam.**

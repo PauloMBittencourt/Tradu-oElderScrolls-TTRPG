@@ -1,0 +1,122 @@
+@@ 1 celula
+**Efeito**
+
+@@ 2 celula
+**Regras**
+
+@@ 3 celula
+**Atributos**
+
+@@ 4 celula
+**Custo**
+
+@@ 5 titulo
+Efeitos de Feitiço
+
+@@ 6 par
+As páginas seguintes listam os efeitos disponíveis. Um {Efeito} é o conteúdo mecânico do feitiço. Em geral, custa um multiplicador fixo vezes o nível escolhido (NF). **Muitos efeitos concedem atributos ao feitiço final.**
+
+@@ 7 par
+**Salvo indicação contrária, efeitos de feitiço não se acumulam consigo mesmos** (duas Fortificações, por exemplo).
+
+@@ 8 par
+Em feitiços de várias partes, resolva todas simultaneamente; nenhuma se beneficia das demais.
+
+@@ 9 centro
+**Efeitos de Alteração**
+
+@@ 10 par
+Armadura Elemental
+
+@@ 11 centro
+O alvo ganha NF de RA do [tipo] escolhido por 1 minuto.
+
+@@ 12 par
+Armadura Mágica
+
+@@ 13 centro
+O alvo ganha NF de RA mágica por 1 minuto.
+
+@@ 14 par
+Armadura
+
+@@ 15 centro
+O alvo ganha NF de RA por 1 minuto.
+
+@@ 16 par
+O alvo testa Força com 30 − 10 × NF ou aumenta seu nível de Carga em 1 por 1 rodada.
+
+@@ 17 par
+Fardo
+
+@@ 18 par
+Pode acumular-se; mantenha cada instância separadamente. O alvo reduz a Carga em 1 grau por 1 rodada e trata a armadura como uma classe de peso mais leve, mesmo sem treinamento para usá-la.
+
+@@ 19 par
+Pluma
+
+@@ 20 centro
+normalmente não poderia usá-la.
+
+@@ 21 par
+*Nota: este efeito sempre conta como nível 3.* O alvo ganha uma barreira mágica com NF PV por 1 rodada, que absorve dano físico antes do alvo.
+
+@@ 22 par
+Escudo
+
+@@ 23 par
+Esses PV pertencem à barreira. Se restarem PV ao fim, a manutenção é gratuita e restaura todos; se acabar, não pode mantê-la e é preciso conjurar de novo. O alvo ganha uma barreira com NF PV por 1 rodada que absorve dano mágico.
+
+@@ 24 par
+Escudo Mágico
+
+@@ 25 par
+Os PV pertencem à barreira. Se restarem ao fim, a manutenção é gratuita e restaura todos; se acabarem, é preciso conjurar novamente.
+
+@@ 26 par
+[Fogo, Gelo, Choque, Veneno], Manutenção, Poção, Reforço,
+
+@@ 27 centro
+4 × NF
+
+@@ 28 par
+Instantâneo, Manutenção, Poção, Reforço,
+
+@@ 29 centro
+6 × NF
+
+@@ 30 par
+Instantâneo, Manutenção, Poção, Reforço,
+
+@@ 31 centro
+5 × NF
+
+@@ 32 centro
+Instantâneo
+
+@@ 33 centro
+Manutenção, Toxina
+
+@@ 34 centro
+3 × NF
+
+@@ 35 centro
+Manutenção, Poção, Instantâneo
+
+@@ 36 centro
+Reforço, Manutenção, Poção,
+
+@@ 37 centro
+2 × NF
+
+@@ 38 centro
+Instantâneo
+
+@@ 39 centro
+Reforço, Manutenção, Poção,
+
+@@ 40 centro
+2 × NF
+
+@@ 41 centro
+Instantâneo

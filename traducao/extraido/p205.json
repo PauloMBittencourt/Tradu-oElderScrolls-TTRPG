@@ -1,0 +1,534 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    33.973201751708984,
+    52.93600082397461,
+    106.82921600341797,
+    71.51200103759766
+   ]
+  ],
+  "en": "The Shehai",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    69.91300201416016,
+    299.5095520019531,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.45440673828125,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    301.5483703613281,
+    109.89399719238281
+   ],
+   [
+    36.277198791503906,
+    108.91300201416016,
+    299.4256286621094,
+    122.89399719238281
+   ],
+   [
+    36.145198822021484,
+    121.91300201416016,
+    299.826171875,
+    135.8939971923828
+   ],
+   [
+    36.0077018737793,
+    134.91299438476562,
+    299.85443115234375,
+    148.8939971923828
+   ],
+   [
+    36.466400146484375,
+    147.91299438476562,
+    96.91029357910156,
+    161.8939971923828
+   ]
+  ],
+  "en": "The Shehai, or “Spirit Sword,” is at the same time an integral part of sword-singing, and something separate from it. The Shehai is not needed for the techniques of Aberrant Swordsmanship, but the same process used to shape the world through Aberrant Swordsmanship is used to manifest the Shehai. A sword-singer who can manifest the Shehai is known as an Ansei, or “Saint of the Sword.”",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.95830154418945,
+    173.91299438476562,
+    299.9298095703125,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    299.1407470703125,
+    200.8939971923828
+   ],
+   [
+    36.466400146484375,
+    199.91299438476562,
+    301.5652160644531,
+    213.8939971923828
+   ],
+   [
+    36.466400146484375,
+    212.91299438476562,
+    270.4814147949219,
+    226.8939971923828
+   ]
+  ],
+  "en": "The Shehai itself is an incorporeal weapon, ranging from a barely defined misty shape, to a fantastical sword of pure thought. There are a total of three levels at which a Shehai may be manifested, and the form in which it manifests is shaped by its user.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.14739990234375,
+    238.39199829101562,
+    146.5233917236328,
+    252.38400268554688
+   ]
+  ],
+  "en": "Manifesting the Shehai",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.93619918823242,
+    251.91299438476562,
+    299.3962707519531,
+    265.8940124511719
+   ],
+   [
+    36.24420166015625,
+    264.9129943847656,
+    299.4825744628906,
+    278.8940124511719
+   ],
+   [
+    36.145198822021484,
+    277.9129943847656,
+    299.6593322753906,
+    291.8940124511719
+   ],
+   [
+    35.832801818847656,
+    290.9129943847656,
+    299.0945129394531,
+    304.8940124511719
+   ],
+   [
+    36.466400146484375,
+    303.9129943847656,
+    301.41357421875,
+    317.8940124511719
+   ]
+  ],
+  "en": "In game terms, the Shehai may be manifested in structured time with the use of the Cast Magic Secondary Action and a Shehai Shen She Ru (WP) skill test, the difficulty of which will vary with the desired Shehai level. Characters must have the appropriate talent in order to manifest a Shehai of a given level.",
+  "tam": 11.1,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    329.9129943847656,
+    299.4342956542969,
+    343.8940124511719
+   ],
+   [
+    54.145198822021484,
+    342.9129943847656,
+    298.935791015625,
+    356.8940124511719
+   ],
+   [
+    54.277198791503906,
+    355.9129943847656,
+    295.88885498046875,
+    369.8940124511719
+   ]
+  ],
+  "en": "Manifesting a Shehai of the First Level Requires: a Shehai Shen She Ru (WP) skill test with a -10 penalty. Failing the manifestation roll costs the Swordsinger a Stamina Point.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    368.9129943847656,
+    299.4963684082031,
+    382.8940124511719
+   ],
+   [
+    54.145198822021484,
+    381.9129943847656,
+    298.935791015625,
+    395.8940124511719
+   ],
+   [
+    54.277198791503906,
+    394.9129943847656,
+    298.6665954589844,
+    408.8940124511719
+   ]
+  ],
+  "en": "Manifesting a Shehai of the Second Level Requires: a Shehai Shen She Ru (WP) skill test with a -30 penalty. Failing the manifestation roll costs the Swordsinger two Stamina Points.",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "item",
+  "rects": [
+   [
+    42.1432991027832,
+    407.9129943847656,
+    299.4490966796875,
+    421.8940124511719
+   ],
+   [
+    54.145198822021484,
+    420.9129943847656,
+    299.45611572265625,
+    434.8940124511719
+   ],
+   [
+    54.24420166015625,
+    433.9129943847656,
+    299.33648681640625,
+    447.8940124511719
+   ],
+   [
+    53.91419982910156,
+    446.9129943847656,
+    299.3713684082031,
+    460.8940124511719
+   ],
+   [
+    54.466400146484375,
+    459.9129943847656,
+    299.4473571777344,
+    473.8940124511719
+   ],
+   [
+    54.24420166015625,
+    472.9129943847656,
+    299.22467041015625,
+    486.8940124511719
+   ],
+   [
+    54.24420166015625,
+    485.9129943847656,
+    300.0364685058594,
+    499.8940124511719
+   ],
+   [
+    54.466400146484375,
+    498.9129943847656,
+    298.9267578125,
+    512.8939819335938
+   ],
+   [
+    52.99020004272461,
+    511.9129943847656,
+    254.30996704101562,
+    525.8939819335938
+   ],
+   [
+    35.507198333740234,
+    524.9130249023438,
+    299.69415283203125,
+    538.8939819335938
+   ],
+   [
+    36.277198791503906,
+    537.9130249023438,
+    299.82611083984375,
+    551.8939819335938
+   ],
+   [
+    36.0077018737793,
+    550.9130249023438,
+    299.7203063964844,
+    564.8939819335938
+   ],
+   [
+    36.24420166015625,
+    563.9130249023438,
+    299.3372802734375,
+    577.8939819335938
+   ],
+   [
+    36.0077018737793,
+    576.9130249023438,
+    295.89483642578125,
+    590.8939819335938
+   ]
+  ],
+  "en": "Manifesting a Shehai of the third Level Requires: a Shehai Shen She Ru (WP) skill test with a -60 penalty. Failing the manifestation roll costs the Swordsinger three Stamina Points. On success, the character manifests the Shehai in an open hand. The weapon type of the manifested Shehai is determined in advance when the character purchases the necessary talent. A Shehai persists until the character dismisses it, or for a number of hours equal to the character’s Willpower bonus minus the level of the Shehai. A Shehai cannot be taken from the character in any way, and it may not be thrown without dissipating, as it is bound by their will. The Shehai is transparent, but is very much capable of interacting with physical objects: it can make attacks, applies all weapon qualities normally, and be defended against normally.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.167198181152344,
+    602.3920288085938,
+    151.89401245117188,
+    616.3839721679688
+   ]
+  ],
+  "en": "Shehai of the First Level",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.507198333740234,
+    615.9130249023438,
+    294.7947692871094,
+    629.8939819335938
+   ],
+   [
+    36.277198791503906,
+    628.9130249023438,
+    299.44000244140625,
+    642.8939819335938
+   ],
+   [
+    36.0077018737793,
+    641.9130249023438,
+    301.47222900390625,
+    655.8939819335938
+   ],
+   [
+    36.466400146484375,
+    654.9130249023438,
+    299.1541442871094,
+    668.8939819335938
+   ],
+   [
+    35.58530044555664,
+    667.9130249023438,
+    299.4105224609375,
+    681.8939819335938
+   ],
+   [
+    35.91419982910156,
+    680.9130249023438,
+    115.39361572265625,
+    694.8939819335938
+   ]
+  ],
+  "en": "A Shehai of this level may vaguely resemble a certain weapon, but it is very weak. Use the base weapon profile for the chosen weapon type, but add half the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus (round up) to the damage, and give the weapon the Magic and Primitive qualities.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    56.391998291015625,
+    444.5620422363281,
+    70.38400268554688
+   ]
+  ],
+  "en": "Shehai of the Second Level",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    69.91300201416016,
+    580.3615112304688,
+    83.89399719238281
+   ],
+   [
+    314.7403869628906,
+    82.91300201416016,
+    578.2445068359375,
+    96.89399719238281
+   ],
+   [
+    315.24420166015625,
+    95.91300201416016,
+    580.4970703125,
+    109.89399719238281
+   ],
+   [
+    315.4664001464844,
+    108.91300201416016,
+    577.9439697265625,
+    122.89399719238281
+   ],
+   [
+    315.0076904296875,
+    121.91300201416016,
+    518.3890380859375,
+    135.8939971923828
+   ]
+  ],
+  "en": "A Shehai of this level is clearly a weapon, and is quite potent. Use the base weapon profile for the chosen weapon type, but add the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus to the damage of the weapon, and give the weapon the Magic quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    147.39199829101562,
+    434.6488342285156,
+    161.38400268554688
+   ]
+  ],
+  "en": "Shehai of the Third Level",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.5072021484375,
+    160.91299438476562,
+    580.3638916015625,
+    174.8939971923828
+   ],
+   [
+    314.7403869628906,
+    173.91299438476562,
+    578.642578125,
+    187.8939971923828
+   ],
+   [
+    315.4664001464844,
+    186.91299438476562,
+    580.5390014648438,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    578.0747680664062,
+    213.8939971923828
+   ],
+   [
+    315.4664001464844,
+    212.91299438476562,
+    546.0067749023438,
+    226.8939971923828
+   ]
+  ],
+  "en": "A Shehai of this level is a legendary weapon of incredible power. Use the base weapon profile for the chosen weapon type, but add twice the character’s unmodified (by spells, enchantments, alchemy, or any other sources) Willpower bonus to the damage of the weapon, and give the weapon the Magic quality.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    328.7463073730469,
+    238.91299438476562,
+    559.8219604492188,
+    252.71800231933594
+   ],
+   [
+    333.1308898925781,
+    251.91299438476562,
+    559.9920043945312,
+    265.7179870605469
+   ],
+   [
+    330.2829895019531,
+    264.9129943847656,
+    559.9398193359375,
+    278.7179870605469
+   ],
+   [
+    332.9659118652344,
+    277.9129943847656,
+    564.9424438476562,
+    291.7179870605469
+   ]
+  ],
+  "en": "*“Our people once were artisans, poets, and scholars, but the ever evolving strife made the way the sword inevitable - the song of the blade through the air, through flesh and bone, its ring against armor: an answer to our prayers.”*",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "centro",
+  "rects": [
+   [
+    386.99884033203125,
+    290.9129943847656,
+    557.8525390625,
+    304.7179870605469
+   ]
+  ],
+  "en": "*-Redguards, Their History, and Their Heroes*",
+  "tam": 10.9,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 16
+ }
+]

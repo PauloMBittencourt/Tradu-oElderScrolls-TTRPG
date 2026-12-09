@@ -1,0 +1,38 @@
+@@ 1 titulo
+Rite of Sight
+
+@@ 2 par
+Allows a character to cast their vision great distances, even across time. Requires the use of either a Scrying Stone (exceedingly rare artifacts), or a live animal/person to sacrifice. Knowledge of this ritual is uncommon outside advanced students of Mysticism. This ritual can only be performed at night and requires the stone be exposed to moonlight. The character must perform a set of incantations beginning ten minutes prior to midnight, which requires a Mysticism skill test with a -10 penalty. During this time the character must mentally focus on the person, place, event, or thing they wish to scry. Characters can only scry things within Mundus.
+
+@@ 3 par
+Alternatively, the character can do away with a Scyring Stone, instead killing a live animal or person and reading their entrails just before midnight under the light of the moon. This still requires the Mysticism test, but it is at an additional -20 penalty if the victim has a White soul (animals, beasts, and so forth). Either way, on success when the clock strikes midnight the character begins to receive visions of the desired target. These visions appear either in the stone, or mentally as the character reads the entrails of their victim. The nature of the visions is left to the GM. They can be visions of the past, present, or future of the target. The more degrees of success achieved on the test, the more information the character receives.
+
+@@ 4 titulo
+Rite of Textual Inscription
+
+@@ 5 par
+Allows a character to imbue a text with magic runes that trigger when the text is read. First employed frequently by the Direnni Hegemony to protect their writings, this technique is used by a number of mages to keep their secrets safe from prying eyes.
+
+@@ 6 par
+This ritual requires several hours of inscription, in which runes are written on a number of pages in a precise order to achieve the desired effect. The character creates a single magic component as if they were creating a non-standard spell, except they must use the Touch form when doing so. Once the cost, effects, and difficulty of the spell have been calculated the character must make a test with the appropriate skill for the chosen school of magic at the level of the spell plus an additional -10 penalty. On success, the spell is bound to the text. The next person unfortunate enough to read the book without being informed of how to avoid the trap will trigger it, and the magic will automatically cast from the book onto them: it may not be evaded or otherwise defended against.
+
+@@ 7 titulo
+Rite of Undeath
+
+@@ 8 par
+This ritual requires corpses, either skeletons or fresh corpses. A corpse cannot be used if it was buried using the proper burial rites of Arkay (a common practice used to ward against Necromancy in some regions). This ritual is fairly common amongst Necromancers, but widely forbidden by the various peoples of Tamriel.
+
+@@ 9 par
+An undead creature raised using these Rites exists permanently in Mundus until destroyed or otherwise vanquished. When created, the necromancer must issue a single, simple order to the undead. These are its Binding Words, and the undead is considered to the bound to this task to the exception of all others. The necromancer can make a +20 Necromancy test as a Secondary Action to command their undead with a new order, which the undead will attempt to fulfill before resuming the duties of their Binding Words. An undead creature created using these rituals counts as a Henchman.
+
+@@ 10 par
+The profane rituals of animating the dead are detailed here. Different undead creatures require different components and levels of expertise. Each of these creatures is considered a separate ritual for the purposes of learning the rituals. All of these rituals are a +20 Necromancy (Intelligence) test that, if failed, raises the undead as uncontrolled revenants who immediately attack the necromancer.
+
+@@ 11 par
+A Necromancer can repair any of their undead to full HP with a simple 30 minute ritual using supplies worth a number of drakes equal to the HP healed.
+
+@@ 12 par
+**Bonewalker** Bonewalkers require 100 Magicka to raise, and require 30 minutes of ritual time. A bonewalker requires a fresh humanoid corpse, and an additional humanoid skeleton. The skeleton’s bones must be broken and embedded into the bonewalker in a process that takes 4 hours, and the body must be washed in sacred oils and ointments, which takes about an hour and requires supplies that cost 100 drakes.
+
+@@ 13 par
+A bonewalker must be imbued with the sorceries it can cast, and as a result must be charged with Paralzying magics. A Bonewalker requires a Spell Level 5 or higher Paralyze spell to be cast upon it before it is reanimated, at the end of the raising ritual. If a Paralyze spell is not cast upon it, it cannot use it’s Paralyzing Touch ability, nor can it use its Drain ability.

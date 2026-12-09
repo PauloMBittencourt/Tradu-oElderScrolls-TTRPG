@@ -1,0 +1,484 @@
+[
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.046199798583984,
+    57.111000061035156,
+    77.2302017211914,
+    70.3219985961914
+   ],
+   [
+    35.93619918823242,
+    69.91300201416016,
+    299.96746826171875,
+    83.89399719238281
+   ],
+   [
+    36.466400146484375,
+    82.91300201416016,
+    299.3600158691406,
+    96.89399719238281
+   ],
+   [
+    36.24420166015625,
+    95.91300201416016,
+    299.76910400390625,
+    109.89399719238281
+   ],
+   [
+    36.466400146484375,
+    108.91300201416016,
+    301.4954833984375,
+    122.89399719238281
+   ]
+  ],
+  "en": "**Impaling** If this weapon is used to make an attack of opportunity against a character who is approaching the wielder, and that attack causes the target to lose HP, the target does not advance and instead halts their movement for the Turn.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 1
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9911994934082,
+    135.11099243164062,
+    101.62820434570312,
+    148.32200622558594
+   ],
+   [
+    34.95830154418945,
+    147.91299438476562,
+    299.47247314453125,
+    161.8939971923828
+   ],
+   [
+    36.45539855957031,
+    160.91299438476562,
+    301.6109619140625,
+    174.8939971923828
+   ],
+   [
+    35.507198333740234,
+    173.91299438476562,
+    299.2159423828125,
+    187.8939971923828
+   ],
+   [
+    36.466400146484375,
+    186.91299438476562,
+    280.05810546875,
+    200.8939971923828
+   ]
+  ],
+  "en": "**Hand to Hand** This weapon can be used with Unarmed Combat Style and counts as Unarmed for the purposes of resolving damage. Additionally, the wielder can perform actions that require an open hand while wielding these weapons at a -10 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.9911994934082,
+    213.11099243164062,
+    72.39019775390625,
+    226.32200622558594
+   ],
+   [
+    34.95830154418945,
+    225.91299438476562,
+    299.9421081542969,
+    239.8939971923828
+   ],
+   [
+    36.466400146484375,
+    238.91299438476562,
+    299.1783142089844,
+    252.8939971923828
+   ],
+   [
+    36.45539855957031,
+    251.91299438476562,
+    299.2745666503906,
+    265.8940124511719
+   ],
+   [
+    36.466400146484375,
+    264.9129943847656,
+    128.20530700683594,
+    278.8940124511719
+   ]
+  ],
+  "en": "**Hooked** This weapon has a hook that can be used to trip and yank opponents and their weapons. Attempts to defend against the character’s Disarm, Take Weapon & Trip Special Actions is done at a -10 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    291.1109924316406,
+    63.82890319824219,
+    304.3219909667969
+   ],
+   [
+    34.99020004272461,
+    303.9129943847656,
+    299.2981872558594,
+    317.8940124511719
+   ],
+   [
+    36.466400146484375,
+    316.9129943847656,
+    299.4300231933594,
+    330.8940124511719
+   ],
+   [
+    36.466400146484375,
+    329.9129943847656,
+    121.28741455078125,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Magic** Weapons with this quality are able to harm targets that would otherwise resist or be impervious to damage from normal weapons, such as ghosts.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.1088981628418,
+    356.1109924316406,
+    77.6229019165039,
+    369.3219909667969
+   ],
+   [
+    34.99020004272461,
+    368.9129943847656,
+    299.1527404785156,
+    382.8940124511719
+   ],
+   [
+    36.24420166015625,
+    381.9129943847656,
+    289.57086181640625,
+    395.8940124511719
+   ]
+  ],
+  "en": "**Mounted** Weapons with this quality can only be used while mounted due to their weight and balance and only if the character moves.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    408.1109924316406,
+    77.60420227050781,
+    421.3219909667969
+   ],
+   [
+    35.925201416015625,
+    420.9129943847656,
+    291.0558776855469,
+    434.8940124511719
+   ]
+  ],
+  "en": "**Primitive** Roll twice and use the lower value for this weapon’s damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.068199157714844,
+    447.1109924316406,
+    67.2092056274414,
+    460.3219909667969
+   ],
+   [
+    35.925201416015625,
+    459.9129943847656,
+    294.9938659667969,
+    473.8940124511719
+   ]
+  ],
+  "en": "**Proven** Roll twice and use the higher value for this weapon’s damage.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.024200439453125,
+    486.1109924316406,
+    84.76519775390625,
+    499.3219909667969
+   ],
+   [
+    35.507198333740234,
+    498.9129943847656,
+    300.1275329589844,
+    512.8939819335938
+   ],
+   [
+    36.18920135498047,
+    511.9129943847656,
+    299.4293518066406,
+    525.8939819335938
+   ],
+   [
+    36.277198791503906,
+    524.9130249023438,
+    187.7251739501953,
+    538.8939819335938
+   ]
+  ],
+  "en": "**Reload (X)** After attacking with this weapon, characters must spend X AP using a Ready Secondary Action in order to reload this weapon before they can attack with it again.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    551.1110229492188,
+    100.57991027832031,
+    564.322021484375
+   ],
+   [
+    35.507198333740234,
+    563.9130249023438,
+    299.46014404296875,
+    577.8939819335938
+   ],
+   [
+    36.24420166015625,
+    576.9130249023438,
+    110.7362060546875,
+    590.8939819335938
+   ]
+  ],
+  "en": "**Shield Splitter** Attacks from this weapon halve the BR of shields used to block them (round up).",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    36.471900939941406,
+    603.1110229492188,
+    59.36289978027344,
+    616.322021484375
+   ],
+   [
+    34.95830154418945,
+    615.9130249023438,
+    301.3305358886719,
+    629.8939819335938
+   ],
+   [
+    36.24420166015625,
+    628.9130249023438,
+    301.36627197265625,
+    642.8939819335938
+   ],
+   [
+    35.507198333740234,
+    641.9130249023438,
+    298.9461975097656,
+    655.8939819335938
+   ],
+   [
+    36.0077018737793,
+    654.9130249023438,
+    271.14251708984375,
+    668.8939819335938
+   ]
+  ],
+  "en": "**Sling** This weapon does not use conventional ammunition; instead, it uses small rocks and other similarly-sized and shaped objects. Ammunition can be specifically purchased or crafted for this weapon but the material’s damage bonus is not applied.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    57.111000061035156,
+    340.62890625,
+    70.3219985961914
+   ],
+   [
+    313.95831298828125,
+    69.91300201416016,
+    578.5580444335938,
+    83.89399719238281
+   ],
+   [
+    315.2673034667969,
+    82.91300201416016,
+    578.7933959960938,
+    96.89399719238281
+   ],
+   [
+    315.2771911621094,
+    95.91300201416016,
+    578.1773681640625,
+    109.89399719238281
+   ],
+   [
+    315.0076904296875,
+    108.91300201416016,
+    578.85302734375,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    529.4374389648438,
+    135.8939971923828
+   ]
+  ],
+  "en": "**Small** This weapon cannot be used to Parry or Counter attacks from 2 handed weapons. Readying it does not cost an AP. The wielder may make a Subterfuge skill test to conceal the weapon. Enemies with normal weapons can make opportunity attacks against characters with this weapon who enter their range.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    315.4718933105469,
+    148.11099243164062,
+    340.1778564453125,
+    161.32200622558594
+   ],
+   [
+    313.95831298828125,
+    160.91299438476562,
+    578.4096069335938,
+    174.8939971923828
+   ],
+   [
+    314.5072021484375,
+    173.91299438476562,
+    578.4142456054688,
+    187.8939971923828
+   ],
+   [
+    315.54339599609375,
+    186.91299438476562,
+    578.3359985351562,
+    200.8939971923828
+   ],
+   [
+    315.4664001464844,
+    199.91299438476562,
+    459.48834228515625,
+    213.8939971923828
+   ]
+  ],
+  "en": "**Snare** This weapon can be used to perform the Bash and Trip Special Actions while ignoring the 2 meter range limitation. Doing so always uses the attacker’s Combat Style skill against the defender’s Athletics or Evade skill.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.2508850097656,
+    226.11099243164062,
+    387.4118957519531,
+    239.32200622558594
+   ],
+   [
+    313.95831298828125,
+    238.91299438476562,
+    578.706298828125,
+    252.8939971923828
+   ],
+   [
+    315.0076904296875,
+    251.91299438476562,
+    578.69873046875,
+    265.8940124511719
+   ],
+   [
+    314.5852966308594,
+    264.9129943847656,
+    578.0296630859375,
+    278.8940124511719
+   ],
+   [
+    315.24420166015625,
+    277.9129943847656,
+    562.3341674804688,
+    291.8940124511719
+   ]
+  ],
+  "en": "**Thrown (X/Y/Z)** This weapon can be thrown as a ranged attack against a target within X/Y/Z meters. Resolve this like a normal ranged attack (though Strength can be a base for the test), dealing the weapon’s normal damage and ignoring Slashing/Crushing/Splitting.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.9328918457031,
+    304.1109924316406,
+    358.05291748046875,
+    317.3219909667969
+   ],
+   [
+    314.5072021484375,
+    316.9129943847656,
+    578.8153076171875,
+    330.8940124511719
+   ],
+   [
+    315.4664001464844,
+    329.9129943847656,
+    375.55828857421875,
+    343.8940124511719
+   ]
+  ],
+  "en": "**Unwieldy** Attempts to parry or Counter-Attack using this weapon suffer a -20 penalty.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 14
+ }
+]

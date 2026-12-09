@@ -1,0 +1,538 @@
+[
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    35.987998962402344,
+    52.93600082397461,
+    167.31280517578125,
+    71.51200103759766
+   ]
+  ],
+  "en": "Pain Sorcery Talents",
+  "tam": 16.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 1
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    82.39199829101562,
+    116.5967025756836,
+    96.38400268554688
+   ]
+  ],
+  "en": "Power From Pain",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 2
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    95.91300201416016,
+    298.9759216308594,
+    109.71800231933594
+   ],
+   [
+    36.1088981628418,
+    109.11100006103516,
+    180.74786376953125,
+    122.3219985961914
+   ],
+   [
+    34.95830154418945,
+    121.91300201416016,
+    299.3511047363281,
+    135.8939971923828
+   ],
+   [
+    36.543399810791016,
+    134.91299438476562,
+    299.4754333496094,
+    148.8939971923828
+   ],
+   [
+    36.24420166015625,
+    147.91299438476562,
+    299.7778015136719,
+    161.8939971923828
+   ],
+   [
+    36.26729965209961,
+    160.91299438476562,
+    103.33319091796875,
+    174.8939971923828
+   ]
+  ],
+  "en": "*The character has gained the ability to exchange pain for magicka.* **Expert (Willpower, Intelligence)** The character has trained extensively with using the pain and suffering of others, and has developed a way of transforming that into pure magicka. They may now turn every 1 PP they have into 2 MP.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 3
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    186.39199829101562,
+    98.1875,
+    200.38400268554688
+   ]
+  ],
+  "en": "Blood Magic",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 4
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    199.91299438476562,
+    295.9786682128906,
+    213.71800231933594
+   ],
+   [
+    36.079200744628906,
+    212.91299438476562,
+    203.6950225830078,
+    226.71800231933594
+   ],
+   [
+    36.1088981628418,
+    226.11099243164062,
+    124.58189392089844,
+    239.32200622558594
+   ],
+   [
+    35.899898529052734,
+    238.91299438476562,
+    299.44427490234375,
+    252.8939971923828
+   ],
+   [
+    36.222198486328125,
+    251.91299438476562,
+    299.3200988769531,
+    265.8940124511719
+   ],
+   [
+    35.925201416015625,
+    264.9129943847656,
+    164.58010864257812,
+    278.8940124511719
+   ]
+  ],
+  "en": "*The character has developed vampiric tendencies and can use their life essence to cast their Flesh Magic spells.* **Master (Willpower)** Experimenting with their own body, and taking a bit of inspiration from more vampiric magic, the caster can now expend HP in place of PP at 1:1 ratio.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 5
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    290.3919982910156,
+    100.87670135498047,
+    304.3840026855469
+   ]
+  ],
+  "en": "Red Osmosis",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 6
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    34.61289978027344,
+    303.9129943847656,
+    298.78900146484375,
+    317.7179870605469
+   ],
+   [
+    36.13090133666992,
+    316.9129943847656,
+    236.93482971191406,
+    330.7179870605469
+   ],
+   [
+    36.1088981628418,
+    330.1109924316406,
+    129.58689880371094,
+    343.3219909667969
+   ],
+   [
+    35.81740188598633,
+    342.9129943847656,
+    299.60443115234375,
+    356.8940124511719
+   ],
+   [
+    36.45539855957031,
+    355.9129943847656,
+    300.8164367675781,
+    369.8940124511719
+   ],
+   [
+    36.222198486328125,
+    368.9129943847656,
+    176.77796936035156,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The character can meditate during a rest and sacrifice their power to heal themselves of their injuries at a faster pace.* **Master (Intelligence)** Meditating on their own wicked deeds while resting, the caster can now convert leftover PP into HP during a long rest at a 2:1 ratio, and 5:1 during a short rest.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 7
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    36.3046989440918,
+    394.3919982910156,
+    113.42869567871094,
+    408.3840026855469
+   ]
+  ],
+  "en": "Dark Inspiration",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 8
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    35.07490158081055,
+    407.9129943847656,
+    289.2815856933594,
+    421.7179870605469
+   ],
+   [
+    36.11220169067383,
+    420.9129943847656,
+    123.9131088256836,
+    434.7179870605469
+   ],
+   [
+    36.1088981628418,
+    434.1109924316406,
+    128.4759063720703,
+    447.3219909667969
+   ],
+   [
+    34.95830154418945,
+    446.9129943847656,
+    299.6789855957031,
+    460.8940124511719
+   ],
+   [
+    36.277198791503906,
+    459.9129943847656,
+    299.1119689941406,
+    473.8940124511719
+   ],
+   [
+    35.55780029296875,
+    472.9129943847656,
+    299.2049865722656,
+    486.8940124511719
+   ],
+   [
+    36.45539855957031,
+    485.9129943847656,
+    188.1343994140625,
+    499.8940124511719
+   ]
+  ],
+  "en": "*Using their dark power, the character can now make themselves appeal more to others.* **Expert (Intelligence)** The character has harnessed the power of pain to boost their mental capacity and charismatic prowess. They may now spend 4 Pain Points for +10 on an Intelligence or Personality test. This can be done multiple times per test.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 9
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.3046875,
+    56.391998291015625,
+    373.7446594238281,
+    70.38400268554688
+   ]
+  ],
+  "en": "Dark Vigour",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 10
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    314.2839050292969,
+    69.91300201416016,
+    578.1329956054688,
+    83.71800231933594
+   ],
+   [
+    315.1122131347656,
+    82.91300201416016,
+    500.28399658203125,
+    96.71800231933594
+   ],
+   [
+    315.10888671875,
+    96.11100006103516,
+    402.4709167480469,
+    109.3219985961914
+   ],
+   [
+    314.7403869628906,
+    108.91300201416016,
+    578.1268920898438,
+    122.89399719238281
+   ],
+   [
+    315.4554138183594,
+    121.91300201416016,
+    578.2377319335938,
+    135.8939971923828
+   ],
+   [
+    315.4664001464844,
+    134.91299438476562,
+    578.18310546875,
+    148.8939971923828
+   ],
+   [
+    315.4554138183594,
+    147.91299438476562,
+    543.9793701171875,
+    161.8939971923828
+   ]
+  ],
+  "en": "*Fueling themselves with the pain they cause upon others, the character can now unnaturally fortify their bodies.* **Expert (Willpower)** Using their flesh magic to boost their own physical prowess the caster may now spend 4 Pain Points for a +10 on an Endurance or Strength test. If this is used on a Combat Style (Str) test, the caster also gains a +1 StB on a successful melee attack.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 11
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.1672058105469,
+    173.39199829101562,
+    410.3260192871094,
+    187.38400268554688
+   ]
+  ],
+  "en": "Stuff of Nightmares",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 12
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    186.91299438476562,
+    578.0408325195312,
+    200.71800231933594
+   ],
+   [
+    314.9867858886719,
+    199.91299438476562,
+    391.9427795410156,
+    213.71800231933594
+   ],
+   [
+    314.55120849609375,
+    213.11099243164062,
+    478.4842224121094,
+    226.32200622558594
+   ],
+   [
+    315.14520263671875,
+    225.91299438476562,
+    578.8033447265625,
+    239.8939971923828
+   ],
+   [
+    315.25628662109375,
+    238.91299438476562,
+    578.8450927734375,
+    252.8939971923828
+   ],
+   [
+    315.4169006347656,
+    251.91299438476562,
+    578.108154296875,
+    265.8940124511719
+   ],
+   [
+    315.4664001464844,
+    264.9129943847656,
+    513.4202880859375,
+    278.8940124511719
+   ]
+  ],
+  "en": "*The character has developed the ability to draw more power from frightened enemies.* **Apprentice (Willpower, Intelligence)** Screams of terror and fleeing enemies fan the flames of your power far beyond what they used to. When the Pain Sorcerer gains a Pain Point from a character or creature failing a Panic or Horror test, they instead gain 2 Pain Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 13
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.2200012207031,
+    290.3919982910156,
+    395.1268310546875,
+    304.3840026855469
+   ]
+  ],
+  "en": "Fires of Oblivion",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 14
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    303.9129943847656,
+    565.9618530273438,
+    317.7179870605469
+   ],
+   [
+    314.55120849609375,
+    317.1109924316406,
+    478.4842224121094,
+    330.3219909667969
+   ],
+   [
+    315.14520263671875,
+    329.9129943847656,
+    566.7581787109375,
+    343.8940124511719
+   ],
+   [
+    315.24420166015625,
+    342.9129943847656,
+    575.689208984375,
+    356.8940124511719
+   ],
+   [
+    315.24420166015625,
+    355.9129943847656,
+    575.5531005859375,
+    369.8940124511719
+   ],
+   [
+    314.9031982421875,
+    368.9129943847656,
+    488.5360107421875,
+    382.8940124511719
+   ]
+  ],
+  "en": "*The character can now draw more power from ignited enemies.* **Apprentice (Willpower, Intelligence)** Studying fire, the caster has honed their senses to be able to take more power from those under it’s searing embrace.When the Pain Sorcerer gains a Pain Point from a character or creature Burning, they instead gain 2 Pain Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 15
+ },
+ {
+  "tipo": "titulo",
+  "rects": [
+   [
+    315.14739990234375,
+    394.3919982910156,
+    398.0541687011719,
+    408.3840026855469
+   ]
+  ],
+  "en": "Morbid Curiosity",
+  "tam": 12.0,
+  "estilo": "",
+  "cor": 8323072,
+  "id": 16
+ },
+ {
+  "tipo": "par",
+  "rects": [
+   [
+    313.6129150390625,
+    407.9129943847656,
+    577.82177734375,
+    421.7179870605469
+   ],
+   [
+    314.9867858886719,
+    420.9129943847656,
+    459.8545837402344,
+    434.7179870605469
+   ],
+   [
+    314.55120849609375,
+    434.1109924316406,
+    478.4842224121094,
+    447.3219909667969
+   ],
+   [
+    314.9252014160156,
+    446.9129943847656,
+    578.4899291992188,
+    460.8940124511719
+   ],
+   [
+    315.54339599609375,
+    459.9129943847656,
+    578.2835693359375,
+    473.8940124511719
+   ],
+   [
+    314.9142150878906,
+    472.9129943847656,
+    578.0270385742188,
+    486.8940124511719
+   ],
+   [
+    315.2771911621094,
+    485.9129943847656,
+    558.968017578125,
+    499.8940124511719
+   ]
+  ],
+  "en": "*The character has studied the deceased enough to gain more power from those approaching death’s door.* **Apprentice (Willpower, Intelligence)** Harnessing the power of death itself, the caster has unlocked secrets that gain them more power from the slain. When the Pain Sorcerer gains a Pain Point from a character or creature being slain or Wounded, they instead gain 2 Paint Points.",
+  "tam": 11.0,
+  "estilo": "",
+  "cor": 2301728,
+  "id": 17
+ }
+]

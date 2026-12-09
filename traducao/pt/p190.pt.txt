@@ -1,0 +1,53 @@
+@@ 1 titulo
+Equipamento Ayleid
+
+@@ 2 titulo
+Equipamento Welkynd
+
+@@ 3 par
+Ao forjar armas ou armaduras de Pedra da Lua, quem tem Padrões dos Ayleids pode imbuí-las com o poder de uma Pedra Welkynd intacta ou dez pitadas de seu pó. Fabrique normalmente, mas limite o teste de Profissão [Ferraria] por Saber ou Misticismo, à escolha. Se Ferraria passaria e a perícia limitadora falhar, o item é criado como Pedra da Lua comum, sem o poder Ayleid.
+
+@@ 4 par
+Se passar, o item recebe o poder da Pedra Welkynd. Continua sendo de Pedra da Lua, mas ganha uma das qualidades seguintes, conforme o tipo.
+
+@@ 5 par
+**Qualidade de Armadura Welkynd:** Quando for alvo de um feitiço, role 1d10. Com 3 ou menos, o efeito não ocorre; a magicka gasta é conduzida pelo pó de Welkynd da armadura e acrescentada aos PM do personagem.
+
+@@ 6 par
+**Qualidade de Arma Welkynd:** A arma recebe Foco e uma carga de Luz Estelar. Gaste uma carga para receber +20 no teste de conjuração de um feitiço enquanto a empunha. Após 4 horas sob as estrelas, recupera uma carga, até o máximo de três. Também pode emitir luz intensa a até 10 m como Ação Livre.
+
+@@ 7 titulo
+Equipamento Varla
+
+@@ 8 par
+Ao forjar armadura de Malaquita, use uma Pedra Varla intacta ou dez pitadas de seu pó para imbuí-la. Fabrique normalmente, limitando o teste de Ferraria por Saber e Misticismo. Se Ferraria passaria, mas a perícia limitadora falhar, o item é criado como Malaquita comum.
+
+@@ 9 par
+Se passar, a arma ou armadura recebe o poder da Pedra Varla. Continua sendo de Malaquita, com uma das propriedades seguintes.
+
+@@ 10 par
+**Qualidade de Armadura Varla:** Quando for alvo de um feitiço, role 1d10. Com 5 ou menos, o efeito não ocorre; a magicka gasta é conduzida pelo pó de Varla da armadura e acrescentada aos PM do personagem.
+
+@@ 11 par
+**Qualidade de Arma Varla:** Recebe Foco e duas cargas de Luz Estelar. Gaste uma carga para receber +30 no teste de conjuração enquanto empunha a arma. Após 4 horas sob as estrelas, recupera uma carga, até o máximo de cinco. Também pode emitir luz intensa a até 15 m como Ação Livre.
+
+@@ 12 titulo
+Lanternas Welkynd
+
+@@ 13 par
+Uma lanterna Welkynd usa magicka num cristal refinado em vez de óleo ou vela. Fácil de operar e pouco exigente em magicka, pode iluminar uma área ampla ou produzir luz fraca e discreta.
+
+@@ 14 par
+Tem ENC 1 e, por ser mágica, funciona até debaixo d’água ou em Oblivion, onde fogo comum não acende. Não produz cheiro, som ou fumaça.
+
+@@ 15 par
+Como Ação Secundária, toque a lanterna para acendê-la e gaste até 10 PM. Cada PM ilumina intensamente até 10 m por 4 horas. Toque para apagá-la; acendê-la de novo exige pagar o custo integral outra vez.
+
+@@ 16 par
+Para dissipação mágica, a luz da lanterna conta como feitiço de nível 3.
+
+@@ 17 titulo
+Pedras Welkynd
+
+@@ 18 par
+Pedras Welkynd são cristais azul-esverdeados encontrados em cidades Ayleid, com bases de ferro meteórico. Com uma Ação Secundária Conjurar Magia, o personagem esgota a pedra e recupera todos os PM. Ela então se desfaz numa pitada de Pó de Pedra Welkynd.

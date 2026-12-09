@@ -1,0 +1,50 @@
+@@ 1 titulo
+Armadura Vestida
+
+@@ 2 par
+Inclui qualquer peça usada pelo personagem para proteger o corpo.
+
+@@ 3 titulo
+Resistência da Armadura e Locais de Acerto
+
+@@ 4 par
+Cada peça protege um local de acerto. O uniforme comum de um legionário imperial, por exemplo, tem peitoral de aço (corpo), elmo (cabeça), ombreiras e braçadeiras (braços), grevas e botas (pernas).
+
+@@ 5 par
+A {Resistência da Armadura} (RA) mede a proteção desse local: **ataques físicos que o atinjam têm seu dano reduzido pela RA.** Algumas armaduras também protegem contra outros tipos de dano, com valores adicionais como RA Mágica.
+
+@@ 6 titulo
+Classes de Armadura
+
+@@ 7 par
+Em vez de registrar cada estilo existente, UESRPG divide as armaduras em duas classes: parcial e completa.
+
+@@ 8 par
+{Armadura Parcial} não cobre totalmente o local protegido. Em geral protege menos que a completa, mas pesa bem menos.
+
+@@ 9 par
+{Armadura Completa} cobre quase todo o local. Protege melhor, mas pesa mais. Classe e material formam seu perfil completo, usado para escolher a armadura. **As tabelas da página seguinte já incluem os efeitos do material**, ao contrário das tabelas de armas; basta escolher uma opção.
+
+@@ 10 par
+*Exemplo: O uniforme imperial acima é uma armadura parcial de aço; uma armadura de placas seria completa de aço. Essas classes são deliberadamente abstratas.*
+
+@@ 11 titulo
+Atributos das Armaduras
+
+@@ 12 par
+Todas as peças de armadura têm estes atributos:
+
+@@ 13 item
+**Resistência da Armadura (RA):** Valores de RA concedidos ao local protegido.
+
+@@ 14 item
+**Qualidades:** Qualidades da armadura.
+
+@@ 15 item
+**ENC:** Carga da peça. O ENC é reduzido pela metade quando a armadura é vestida (mas não para escudos carregados).
+
+@@ 16 item
+**Nível de Encantamento (NE):** Energia máxima da alma de um encantamento aplicado à peça.
+
+@@ 17 item
+**Preço:** Custo em drakes de uma peça individual (um local) e do traje completo.

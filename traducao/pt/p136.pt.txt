@@ -1,0 +1,200 @@
+@@ 1 celula
+**Nível:**
+
+@@ 2 celula
+**Custo:**
+
+@@ 3 celula
+**[Força]**
+
+@@ 4 celula
+1d4
+
+@@ 5 celula
+1d6
+
+@@ 6 celula
+1d8
+
+@@ 7 celula
+1d10
+
+@@ 8 celula
+2d6
+
+@@ 9 celula
+2d8
+
+@@ 10 celula
+2d10
+
+@@ 11 celula
+**Nível:**
+
+@@ 12 celula
+**Custo:**
+
+@@ 13 celula
+**[Força]**
+
+@@ 14 celula
+1d4
+
+@@ 15 celula
+1d6
+
+@@ 16 celula
+1d8
+
+@@ 17 celula
+1d10
+
+@@ 18 celula
+2d6
+
+@@ 19 celula
+2d8
+
+@@ 20 celula
+2d10
+
+@@ 21 celula
+**Nível:**
+
+@@ 22 celula
+**Custo:**
+
+@@ 23 celula
+**[Força]**
+
+@@ 24 celula
+1d4
+
+@@ 25 celula
+1d6
+
+@@ 26 celula
+1d8
+
+@@ 27 celula
+1d10
+
+@@ 28 celula
+2d6
+
+@@ 29 celula
+2d8
+
+@@ 30 celula
+2d10
+
+@@ 31 celula
+**Nível:**
+
+@@ 32 celula
+**Custo:**
+
+@@ 33 celula
+**[Força]**
+
+@@ 34 celula
+1d4
+
+@@ 35 celula
+1d6
+
+@@ 36 celula
+1d8
+
+@@ 37 celula
+1d10
+
+@@ 38 celula
+2d6
+
+@@ 39 celula
+2d8
+
+@@ 40 celula
+2d10
+
+@@ 41 celula
+**Nível:**
+
+@@ 42 celula
+**Custo:**
+
+@@ 43 celula
+**[Força]**
+
+@@ 44 celula
+1d4
+
+@@ 45 celula
+1d6
+
+@@ 46 celula
+1d8
+
+@@ 47 celula
+1d10
+
+@@ 48 celula
+2d6
+
+@@ 49 celula
+2d8
+
+@@ 50 celula
+2d10
+
+@@ 51 titulo
+Bola de [Tipo]
+
+@@ 52 par
+*“Perfeito para dispersar multidões. Só tente não acertar seus amigos.”* **Área de Efeito (esfera de 2 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 53 par
+Um ponto a até 100 m explode em energia elemental, causando [Força do Feitiço] de dano de [Tipo] a todos os alvos em um raio de 2 m.
+
+@@ 54 titulo
+Mordida de [Tipo]
+
+@@ 55 par
+*“Um clássico do arsenal do espadachim arcano. Simples e eficiente.”* **Corpo a Corpo (1 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 56 par
+Dispara uma rajada de energia elemental contra um personagem a até 1 m, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 57 titulo
+Projétil de [Tipo]
+
+@@ 58 par
+*“Seja a fúria do Projétil de Fogo ou o frio do Projétil de Gelo, são estes os feitiços que uma pessoa comum imagina ao pensar em Destruição.”* **À Distância (100 m), Ataque, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 59 par
+Dispara um projétil de energia elemental contra um personagem a até 100 m, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 60 titulo
+Manto de [Tipo]
+
+@@ 61 par
+*“Como os espinhos de um Durzog, os feitiços de Manto avisam que quem chegar perto vai se arrepender.”* **Manutenção, Sobrecarga (+BVo no Dano), [Fogo, Gelo, Choque]**
+
+@@ 62 par
+Energia elemental rodopia em torno do conjurador por 1 rodada. Ao fim de cada um de seus turnos, causa [Força do Feitiço] de dano de [Tipo] a todos os alvos a até 1 m enquanto o feitiço estiver ativo.
+
+@@ 63 titulo
+Cone de [Tipo]
+
+@@ 64 par
+*“Aponte para algo de que não goste. Lance o feitiço. Gargalhe enquanto tudo queima, congela ou se desfaz.”* **Área de Efeito (cone de 5 m), Ataque, [Fogo, Gelo, Choque], Sobrecarga (+BVo no Dano)**
+
+@@ 65 par
+Um fluxo de energia elemental atinge todos os alvos em um cone de 5 m a partir do conjurador, causando [Força do Feitiço] de dano de [Tipo].
+
+@@ 66 par
+*“Ha! Hoje pus fogo no cabelo daquela bretã metida e até consegui lançar um raio. Acertei o alvo! Não acredito; aqueles livros eram tudo de que eu precisava. Pareciam difíceis, mas bastou esvaziar a mente e não deixar os nervos atrapalharem. E Guzgikh? Ele começou do mesmo jeito: passou anos sem lançar um feitiço, mas logo já podia destruir uma aldeia inteira! Que maravilha!”*
+
+@@ 67 centro
+*Diário de Destruição de Oshgura*

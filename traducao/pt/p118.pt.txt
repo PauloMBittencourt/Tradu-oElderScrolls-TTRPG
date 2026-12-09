@@ -1,0 +1,101 @@
+@@ 1 titulo
+Membros Gélidos
+
+@@ 2 par
+*d100: 51–52* Uma doença relativamente obscura, Membros Gélidos provoca frio intenso nos braços e pernas da vítima, sobretudo nos dedos. Isso prejudica muito a motricidade fina e amplia os efeitos do Dano de Gelo.
+
+@@ 3 par
+**Sintomas:**
+
+@@ 4 item
+-10 em testes que exigem motricidade fina
+
+@@ 5 item
+Recebe Fraqueza (Gelo, 3)
+
+@@ 6 par
+**Portadores:** Trolls, Mamutes, Falmer
+
+@@ 7 titulo
+Esporos Verdes
+
+@@ 8 par
+*d100: 53–55* Transmitidos principalmente por peixes-assassinos, os Esporos Verdes são um fungo que afeta a mente, causando irritabilidade e leve demência. Os esporos se instalam no cérebro da vítima, mas podem ser tratados facilmente no início. Em estágio avançado, podem causar dano cerebral permanente.
+
+@@ 9 par
+**Sintomas:**
+
+@@ 10 item
+Drena 15 pontos de Personalidade
+
+@@ 11 par
+**Portadores:** Peixes-Assassinos, Zumbis
+
+@@ 12 titulo
+Articulações Infernais
+
+@@ 13 par
+*d100: 56–60* Articulações Infernais é uma doença inflamatória leve que provoca inchaço nas articulações e dor incômoda. É muito comum em climas setentrionais e fácil de contrair. Felizmente, também é fácil de curar.
+
+@@ 14 par
+**Sintomas:**
+
+@@ 15 item
+Drena 10 pontos de Agilidade
+
+@@ 16 par
+**Portadores:** Zumbis, Cliffracers, Lobos
+
+@@ 17 titulo
+Tremores
+
+@@ 18 par
+*d100: 61–65* Os Tremores são uma doença leve que causa pequenos tiques nervosos, movimentos involuntários dos dedos e esquecimentos. Os infectados parecem inquietos a ponto de irritar os outros, embora não percebam os próprios tiques sem prestar atenção neles.
+
+@@ 19 par
+**Sintomas:**
+
+@@ 20 item
+-10 em testes de Agilidade que exigem motricidade fina
+
+@@ 21 item
+Drena 10 pontos de Vontade
+
+@@ 22 par
+**Portadores:** Ratos das Cavernas, Cães-Nix, Chaurus, Zumbis, Esqueletos
+
+@@ 23 titulo
+Febre Vermelha
+
+@@ 24 par
+*d100: 66–70* Conhecida e comum, a Febre Vermelha costuma surgir no fim do outono ou após contato com lobos e cães selvagens. É breve, mas intensa, causando suor excessivo, febre, vômitos e outros sintomas desagradáveis. Mesmo os guerreiros mais fortes podem ficar prostrados durante sua curta, porém infernal, duração.
+
+@@ 25 par
+**Sintomas:**
+
+@@ 26 item
+Passar num teste de Carga a -40 ou ficar completamente incapacitado, mas consciente, pelos sintomas violentos da doença durante 24 horas
+
+@@ 27 par
+**Portadores:** Lobos, Cães, Ratos das Cavernas
+
+@@ 28 par
+**Efeito Adicional:** Após três dias, a doença é curada automaticamente.
+
+@@ 29 titulo
+Articulações Pétreas
+
+@@ 30 par
+*d100: 71–80* Articulações Pétreas é uma doença disseminada por todo Tamriel. Quase todo aventureiro, nobre ou camponês já a teve ou conhece alguém que a teve. Ela incha joelhos e cotovelos com fluidos dolorosos que depois enrijecem e, sem tratamento, podem causar imobilidade total.
+
+@@ 31 par
+**Sintomas:**
+
+@@ 32 item
+Drena 20 pontos de Agilidade
+
+@@ 33 item
+Reduz BFo em 1
+
+@@ 34 par
+**Portadores:** Guar, Alit, Lobos, Ratos das Cavernas, Ursos, Horkers, Raposas, Armadilhas, Zumbis

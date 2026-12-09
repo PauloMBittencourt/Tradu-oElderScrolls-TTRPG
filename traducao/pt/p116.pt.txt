@@ -1,0 +1,95 @@
+@@ 1 titulo
+Doenças
+
+@@ 2 par
+Doenças são contraídas pelo contato com pessoas ou animais doentes, ou com outras criaturas imundas, como skeevers e caranguejos da lama. Às vezes, vêm de armadilhas, venenos ou efeitos ambientais, como Corprus.
+
+@@ 3 par
+**Considerações sobre o Uso de Doenças** Alguns grupos gostam de incluir doenças porque elas trazem oportunidades de aventura e adversidades, além de acrescentar realismo. Também dão destaque a personagens hábeis em Ofício [Medicina] ou resistentes ou imunes a doenças. Outros grupos podem considerar o registro excessivo e usar doenças apenas para criar efeitos dramáticos. Outros ainda podem ignorá-las inteiramente.
+
+@@ 4 par
+Cabe ao grupo e ao Mestre decidir quanto dessas regras usar. Lembre-se, porém, de que certas doenças são bastante severas e podem tirar a diversão de um jogador se debilitarem completamente seu personagem sem uma solução satisfatória. Por isso, o Mestre deve aplicá-las com cuidado e, quando necessário, oferecer um caminho plausível ou interessante para a cura.
+
+@@ 5 titulo
+Contraindo uma Doença
+
+@@ 6 par
+Uma doença pode ser contraída após um encontro com uma criatura que tenha o Traço Doente (+/- X) ou com um efeito mágico ou ambiental.
+
+@@ 7 par
+Num encontro com criaturas, há risco de contágio quando o ataque de uma criatura Doente causa um Ferimento. O alvo deve então passar num teste de Resistência +/- X ou contrair a doença da criatura. No caso de um efeito mágico, ambiental ou semelhante, a descrição do efeito determina quando testar Resistência e qual a dificuldade.
+
+@@ 8 titulo
+Doenças Comuns
+
+@@ 9 par
+As Doenças Comuns são contraídas com mais frequência por armadilhas, venenos ou no combate com animais ou pessoas Doentes. Muitas se espalham por contato ou fluidos corporais, o que impede que se transformem em grandes epidemias.
+
+@@ 10 par
+Doenças Comuns carregam um leve estigma social, que em casos extremos pode chegar ao nojo e à desconfiança. Como são fáceis de tratar, costumam afligir apenas os muito pobres ou os considerados ímpios, a quem muitos veem como merecedores da doença.
+
+@@ 11 titulo
+Efeitos Compartilhados das Doenças Comuns
+
+@@ 12 par
+Todas as Doenças Comuns causam os seguintes efeitos:
+
+@@ 13 item
+Doente (+0)
+
+@@ 14 item
+Recebe o Traço de Personagem Estigma Social (1)
+
+@@ 15 par
+Qualquer Doença Comum pode ser curada com o feitiço Curar Doença de qualquer nível ou com uma poção. Também pode ser curada por arrependimento sincero e devoção num santuário de um dos Oito e Um. Animais infectados geralmente ignoram os efeitos das Doenças Comuns que carregam.
+
+@@ 16 par
+As doenças incluem um resultado de d100 para quem quiser determinar aleatoriamente o contágio, sem levar em conta as criaturas que normalmente as transmitem.
+
+@@ 17 par
+Após o contágio, uma Doença Comum começa a surtir efeito quando o personagem fizer um Descanso Longo ou na manhã seguinte, o que ocorrer primeiro.
+
+@@ 18 titulo
+Ataxia
+
+@@ 19 par
+*d100: 1–10* A Ataxia é uma doença comum e relativamente leve, presente em todo Tamriel. Seus sintomas incluem dores gerais, rigidez muscular e anemia. Os infectados costumam ficar pálidos, sonolentos e irritáveis. Bandidos e fabricantes de armadilhas particularmente cruéis às vezes colocam fluidos corporais de animais mortos que carregavam a doença em frascos ou pontas de pregos.
+
+@@ 20 par
+**Sintomas:**
+
+@@ 21 item
+Drena 5 pontos de Agilidade
+
+@@ 22 item
+Drena 5 pontos de Força
+
+@@ 23 item
+-10 em testes de Subterfúgio baseados em Agilidade
+
+@@ 24 item
+-10 em testes de Bloqueio
+
+@@ 25 par
+**Portadores:** Ratos das Cavernas, Ursos, Alit, Aranhas Gigantes, Peixes-Assassinos, Zumbis, Armadilhas
+
+@@ 26 titulo
+Podridão Cerebral
+
+@@ 27 par
+*d100: 11–15* A Podridão Cerebral afeta a mente e piora progressivamente. Reduz a inteligência, a intuição e a agudeza mental de suas vítimas. Com o tempo, destrói sua sanidade e identidade, deixando-as vagar entorpecidas até serem curadas ou morrerem.
+
+@@ 28 par
+**Sintomas:**
+
+@@ 29 item
+Drena 15 Pontos de Magicka
+
+@@ 30 item
+Drena 15 pontos de Inteligência
+
+@@ 31 item
+Drena 15 pontos de Personalidade
+
+@@ 32 par
+**Portadores:** Ratos das Cavernas, Zumbis, Bruxas-Corvo, Armadilhas

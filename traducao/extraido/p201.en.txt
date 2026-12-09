@@ -1,0 +1,23 @@
+@@ 1 titulo
+The Ephemeral Feint
+
+@@ 2 par
+*“Breathe in and then forget the breath; you cannot replace it until he is down, to fight as if dead: second principle of pneumansu.”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Apprentice) **Cost:** 200 XP **Difficulty:** +0, with a -10 imposed for each activation of this ability beyond the first per Long Rest. **Effect:** The character can activate this technique after being successfully attacked by a melee, ranged, or bolt form spell attack. This technique is activated as a Free AAction before the character declares a defensive reaction. The character then immediately makes a Shehai Shen She Ru test with the appropriate difficulty. If successful, the character reduces the DoS of the attacker’s attack roll by the DoS on the Shehai Shen She Ru test. If the attacker’s DoS are reduced to 0 or less, they count as having failed their attack. The character can then choose to declare a defensive reaction if they wish, as normal.
+
+@@ 3 titulo
+The Zero-Sum Interrupt
+
+@@ 4 par
+*“... I would prefer to imagine that you could. It would mean that I would bleed prior to the cut itself, bypassing all healing; moreso, and this is what pleases me utmost... it would mean that I have indeed helped you.”* **Type:** Active (Primary Action) **Requires:** Shehai Shen She Ru (Adept) **Cost:** 400 XP **Difficulty:** -20 **Effect:** Before the technique test, the character chooses a target within melee range. On success they may immediately make a standard melee attack against the target as a Free Action, using the results of their technique test in place of their attack test. For the purposes of resolving this attack, the target does not benefit from any Armour, Natural Toughness, or Resistances and the character’s weapon gains the Magic quality.
+
+@@ 5 titulo
+The Havoc Canal
+
+@@ 6 par
+*“Cyrus moved to Havoc Canal, and Vivec nodded. ‘Better. Your build favors that. But what if I’ve enchanted my skin to harden at each instance?”* **Type:** Active (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Difficulty:** -20 **Effect:** This technique is activated as a Free Action before a melee attack. On the character’s next successful standard melee attack this Turn they can choose a hit location for the attack. If the attack test succeeds with more than five degrees of success, the character can immediately make another standard melee attack as a Free Action, which is automatically resolved against the chosen hit location. This second attack cannot be defended against but cannot gain advantages. These attacks are resolved simultaneously, so any advantages from the initial attack do not apply when resolving the bonus attack. This bonus attack does not count against the usual limit of attacks per round.
+
+@@ 7 titulo
+The Tempest Attrition
+
+@@ 8 par
+*“Cyrus drew his saber, holding it left-handed in the Tempest Attrition. Vivec was impressed and said so. ‘That stance allows you a riposte,’ he said. Then he smiled again. ‘If you’re quick enough.’”* **Type:** Passive (Free Action) **Requires:** Shehai Shen She Ru (Journeyman) **Cost:** 300 XP **Effect:** This technique must be activated as a Free Action at the beginning of a round and its effect remains until the end of that round. The character takes a -20 penalty to attack tests made with Shehai Shen She Ru for the duration. In exchange they gain a +20 bonus on defense tests (including Counter Attacks) made with Shehai Shen She Ru.
